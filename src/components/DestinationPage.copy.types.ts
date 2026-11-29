@@ -32,7 +32,7 @@ export const en = {
     anchorLead: 'Each name opens the property\'s own page at our booking partner, with prices for your dates.',
     gettingThereH2: (n: string) => `Transport to ${n}`,
     transportLead: 'Check timetables and fares on the operator\'s own site before you travel.',
-    rentCarLabel: 'Rent a car · EconomyBookings',
+    rentCarLabel: 'Rent a car · DiscoverCars',
     sampleItinerary: 'Sample itinerary',
     dayPlanH2: (n: number, name: string) => `A ${n}-day ${name} plan`,
     dayPlanLead: 'The shape of a typical aurora-season trip. Adjust by skill level; these are starting points, not prescriptions.',

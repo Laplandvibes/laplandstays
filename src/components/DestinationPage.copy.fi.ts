@@ -41,7 +41,7 @@ const copy: Copy = {
     anchorLead: 'Kohteen nimestä aukeaa sen sivu varauskumppanimme palvelussa, jossa näet ajantasaiset hinnat valitsemillesi päiville.',
     gettingThereH2: (n: string) => `Näin pääset ${ill(n)}`,
     transportLead: 'Tarkista aikataulut ja hinnat liikennöitsijän omilta sivuilta ennen matkaa.',
-    rentCarLabel: 'Vuokraa auto · EconomyBookings',
+    rentCarLabel: 'Vuokraa auto · DiscoverCars',
     sampleItinerary: 'Esimerkkimatka',
     dayPlanH2: (n: number, name: string) => `${n} päivää ${loc(name)}`,
     dayPlanLead: 'Esimerkki tavallisesta matkasta revontulikaudella. Muokkaa suunnitelmaa omien taitojesi mukaan: tämä on lähtökohta, ei valmis ohjelma.',

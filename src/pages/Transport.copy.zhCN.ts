@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: '火車+租車組合',
     comboBody: '許多旅客選擇搭夜車到羅瓦涅米，在車站取租車，然後開到小屋。省了一次航班、享受了夜車的浪漫，餘下行程也有車可用。',
     carAtRvn: '羅瓦涅米租車',
-    verifiedRates: 'EconomyBookings · 經核實的價格',
+    carsVia: '租車服務由 DiscoverCars 提供',
     carEyebrow: '開車',
     carH2: '何時該租車',
     yesTitle: '是。這些情況請租車',

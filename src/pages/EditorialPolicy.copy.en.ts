@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Affiliate independence",
-        "body": "LaplandStays earns an affiliate commission on bookings made through partner links (Sembo via Adtraction and Trip.com for hotels, EconomyBookings via Travelpayouts for cars, GetYourGuide for activities). The commission rate is similar across the partner programme, so it has no influence on which properties are recommended. A non-affiliate operator is also recommended (e.g. VR for trains) when it is the right answer, see the /transport page for an example."
+        "body": "LaplandStays earns an affiliate commission on bookings made through partner links (Sembo via Adtraction and Trip.com for hotels, DiscoverCars via Travelpayouts for cars, GetYourGuide for activities). The commission rate is similar across the partner programme, so it has no influence on which properties are recommended. A non-affiliate operator is also recommended (e.g. VR for trains) when it is the right answer, see the /transport page for an example."
       },
       {
         "title": "Corrections, not silent edits",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "Direct rate verification when partner inventory is incomplete (e.g. Kakslauttanen own booking, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "Car rental rates from KTT / RVN / IVL airports and Helsinki one-way pickups."
       },
       {

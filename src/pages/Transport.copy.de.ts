@@ -38,7 +38,7 @@ const copy: PageCopy = {
     comboKicker: 'Zug + Mietwagen-Kombination',
     comboBody: 'Viele Reisende nehmen den Nachtzug nach Rovaniemi, holen einen Mietwagen am Bahnhof ab und fahren zu ihrer Hütte. Spart einen Flug, gibt Ihnen die Romantik des Zuges und vier Räder für den Rest der Reise.',
     carAtRvn: 'Mietwagen in Rovaniemi',
-    verifiedRates: 'EconomyBookings · geprüfte Preise',
+    carsVia: 'Autovermietung über DiscoverCars',
     carEyebrow: 'Per Auto',
     carH2: 'Wann sich ein Mietwagen lohnt',
     yesTitle: 'Ja, mieten Sie, wenn',

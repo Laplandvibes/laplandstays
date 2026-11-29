@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "제휴로부터의 독립",
-        "body": "LaplandStays는 파트너 링크(호텔은 Adtraction을 통한 Sembo와 Trip.com, 렌터카는 Travelpayouts를 통한 EconomyBookings, 액티비티는 GetYourGuide)를 통한 예약에서 제휴 수수료를 받습니다. 파트너 프로그램 전반의 수수료율이 비슷하기 때문에 추천 숙소 선정에는 영향을 주지 않습니다. 비제휴 운영사라도 정답이라면 추천합니다(예: 열차는 VR). /transport 페이지가 그 예시입니다."
+        "body": "LaplandStays는 파트너 링크(호텔은 Adtraction을 통한 Sembo와 Trip.com, 렌터카는 Travelpayouts를 통한 DiscoverCars, 액티비티는 GetYourGuide)를 통한 예약에서 제휴 수수료를 받습니다. 파트너 프로그램 전반의 수수료율이 비슷하기 때문에 추천 숙소 선정에는 영향을 주지 않습니다. 비제휴 운영사라도 정답이라면 추천합니다(예: 열차는 VR). /transport 페이지가 그 예시입니다."
       },
       {
         "title": "정정 기록, 조용한 수정 금지",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "파트너 재고가 불완전할 때 직접 요금 확인(예: Kakslauttanen 직영 예약, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "KTT / RVN / IVL 공항 및 헬싱키 편도 픽업 렌터카 요금."
       },
       {

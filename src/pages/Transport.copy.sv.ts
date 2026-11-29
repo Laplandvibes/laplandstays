@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: 'Tåg + hyrbil i kombination',
     comboBody: 'Många tar nattåget till Rovaniemi, hämtar en hyrbil vid stationen och kör vidare till stugan. Det sparar en flygning, ger dig tågresans charm och hjul för resten av resan.',
     carAtRvn: 'Hyrbil i Rovaniemi',
-    verifiedRates: 'EconomyBookings · verifierade priser',
+    carsVia: 'Biluthyrning via DiscoverCars',
     carEyebrow: 'Med bil',
     carH2: 'När det lönar sig att hyra bil',
     yesTitle: 'Ja, hyr om',

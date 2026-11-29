@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: 'Combo trem + aluguel',
     comboBody: 'Muitos viajantes pegam o noturno até Rovaniemi, retiram um carro alugado na estação e dirigem até a cabana. Economiza um voo, garante o romance do trem e te dá rodas pro resto da viagem.',
     carAtRvn: 'Carro alugado em Rovaniemi',
-    verifiedRates: 'EconomyBookings · tarifas verificadas',
+    carsVia: 'Aluguel de carro via DiscoverCars',
     carEyebrow: 'De carro',
     carH2: 'Quando vale alugar carro',
     yesTitle: 'Sim, alugue se',

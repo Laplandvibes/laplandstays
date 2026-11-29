@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: 'Combo train + location',
     comboBody: 'Beaucoup prennent le train de nuit jusqu\'à Rovaniemi, récupèrent une voiture de location à la gare et roulent jusqu\'au chalet. On économise un vol, on garde le romantisme du train et on a les roues pour le reste du séjour.',
     carAtRvn: 'Location à Rovaniemi',
-    verifiedRates: 'EconomyBookings · tarifs vérifiés',
+    carsVia: 'Location de voiture via DiscoverCars',
     carEyebrow: 'En voiture',
     carH2: 'Quand louer une voiture en vaut la peine',
     yesTitle: 'Oui, louez si',

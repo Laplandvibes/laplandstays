@@ -11,7 +11,7 @@ import { BY, PICTURED, SUPPLIED } from './PhotoMark'
 // partners. Two advertisers, each in their OWN brand skin:
 //   • Lomarengas (Home / yellow + navy), Finland's biggest holiday-cottage agency,
 //     direct Adtraction deep-link (channel as=2086870803; no client SID slot).
-//   • Car rental (Car / teal), EconomyBookings via go.laplandvibes.com/go/cars.
+//   • Car rental (Car / teal), DiscoverCars via go.laplandvibes.com/go/discovercars.
 // Direct links come from _affiliate/affiliate-links.json.
 //
 // Retired units — restore from git history if a slot ever calls for them:
@@ -26,7 +26,7 @@ import { BY, PICTURED, SUPPLIED } from './PhotoMark'
 // "Mainos / Ad" unit. The card is rendered in this site's LIGHT editorial idiom
 // (warm paper-white .lvs-card with the advertiser's accent as a top rule + soft
 // corner wash) so it reads as an authentic partner placement that still belongs
-// on the cream page — Lomarengas yellow with its navy ink and EconomyBookings
+// on the cream page — Lomarengas yellow with its navy ink and the car-rental
 // teal both sit cleanly on white. Offers are EVERGREEN and accurate (no time-limited promos
 // hardcoded, no invented stats), per the affiliate creative rule.
 //
@@ -64,19 +64,19 @@ const CONFIG: Record<PartnerKey, PartnerConfig> = {
     icon: Home,
     trackKey: 'lomarengas',
   },
-  // Car rental (EconomyBookings via the go.laplandvibes.com/go/cars Worker).
-  // Replaced the Kiwitaxi transfer ad 2026-07-09 — Kiwitaxi doesn't serve
-  // Lapland airports (Vesa tested it), so it was misleading; car rental works
-  // from Rovaniemi/Kittilä/Ivalo. No logo (DiscoverCars is pending TP approval,
-  // EconomyBookings has none) → the card shows the brand wordmark. Teal.
+  // Car rental: DiscoverCars via the go.laplandvibes.com/go/discovercars Worker
+  // (Vesa 29.11.2026: every car-rental button to DiscoverCars; EconomyBookings
+  // stays only on social posts). Replaced the Kiwitaxi transfer ad 2026-07-09:
+  // Kiwitaxi doesn't serve Lapland airports (Vesa tested it). No logo: the
+  // DiscoverCars programme forbids combining its logo with our graphics, so the
+  // card shows the name as a wordmark. Teal (category colour, not a brand colour).
   cars: {
-    brand: 'EconomyBookings',
-    logo: '/images/partners/economybookings.svg',
+    brand: 'DiscoverCars',
     accent: '#0F766E',
     accentDark: '#0B5E57',
     accentInk: '#FFFFFF',
     icon: Car,
-    trackKey: 'cars',
+    trackKey: 'discovercars',
   },
 }
 
@@ -214,7 +214,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'Lapissa välimatkat ovat pitkät ja julkinen liikenne harvassa. Omalla autolla ehdit hotellilta hiihtokeskukseen, husky-tilalle ja parhaille revontulipaikoille ilman aikatauluja. Nouto suoraan lentokentältä, ja talvirenkaat kuuluvat Suomessa vakiona.',
     trust: ['Nouto lentokentältä', 'Talvirenkaat vakiona', 'Vertaa vuokraamoja'],
     cta: 'Katso vuokra-autot',
-    poweredBy: 'Autovuokraus EconomyBookingsin kautta',
+    poweredBy: 'Autovuokraus DiscoverCarsin kautta',
   },
   en: {
     adLabel: 'Ad',
@@ -223,7 +223,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'Distances in Lapland are long and public transport is sparse. With your own car you get from the hotel to the ski resort, the husky farm and the best aurora spots without waiting for a bus. Pick up right at the airport, and winter tyres come as standard in Finland.',
     trust: ['Pick up at the airport', 'Winter tyres included', 'Compare rental companies'],
     cta: 'See rental cars',
-    poweredBy: 'Car rental via EconomyBookings',
+    poweredBy: 'Car rental via DiscoverCars',
   },
   de: {
     adLabel: 'Anzeige',
@@ -232,7 +232,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'In Lappland sind die Entfernungen groß und öffentliche Verkehrsmittel selten. Mit dem eigenen Auto kommen Sie ohne Fahrplan vom Hotel zum Skigebiet, zur Huskyfarm und zu den besten Nordlicht-Plätzen. Abholung direkt am Flughafen, Winterreifen sind in Finnland Standard.',
     trust: ['Abholung am Flughafen', 'Winterreifen inklusive', 'Autovermietungen vergleichen'],
     cta: 'Mietwagen ansehen',
-    poweredBy: 'Autovermietung über EconomyBookings',
+    poweredBy: 'Autovermietung über DiscoverCars',
   },
   ja: {
     adLabel: '広告',
@@ -241,7 +241,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'ラップランドは距離が長く、公共交通は限られています。自分の車があれば、ホテルからスキー場、ハスキー牧場、オーロラの名所まで時刻表を気にせず移動できます。空港で直接受け取り、フィンランドでは冬用タイヤが標準装備です。',
     trust: ['空港で受け取り', '冬用タイヤ標準装備', 'レンタカー会社を比較'],
     cta: 'レンタカーを見る',
-    poweredBy: 'レンタカーはEconomyBookings経由',
+    poweredBy: 'レンタカーはDiscoverCars経由',
   },
   es: {
     adLabel: 'Anuncio',
@@ -250,7 +250,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'En Laponia las distancias son largas y el transporte público escaso. Con su propio coche va del hotel a la estación de esquí, a la granja de huskies y a los mejores puntos para ver auroras sin esperar el autobús. Recogida en el aeropuerto y neumáticos de invierno de serie en Finlandia.',
     trust: ['Recogida en el aeropuerto', 'Neumáticos de invierno incluidos', 'Compare empresas de alquiler'],
     cta: 'Ver coches de alquiler',
-    poweredBy: 'Alquiler de coches vía EconomyBookings',
+    poweredBy: 'Alquiler de coches vía DiscoverCars',
   },
   'pt-BR': {
     adLabel: 'Anúncio',
@@ -259,7 +259,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'Na Lapônia as distâncias são longas e o transporte público é escasso. Com o seu carro você vai do hotel à estação de esqui, à fazenda de huskies e aos melhores pontos de aurora sem esperar ônibus. Retirada no aeroporto e pneus de inverno de série na Finlândia.',
     trust: ['Retirada no aeroporto', 'Pneus de inverno incluídos', 'Compare locadoras'],
     cta: 'Ver carros para alugar',
-    poweredBy: 'Aluguel de carro via EconomyBookings',
+    poweredBy: 'Aluguel de carro via DiscoverCars',
   },
   'zh-CN': {
     adLabel: '廣告',
@@ -268,7 +268,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: '拉普蘭地廣人稀，公共交通班次很少。自駕就能隨時從飯店前往滑雪場、哈士奇農場和最佳極光地點，不必等巴士。機場直接取車，芬蘭的租車標配冬季輪胎。',
     trust: ['機場取車', '標配冬季輪胎', '比較租車公司'],
     cta: '檢視租車',
-    poweredBy: '租車服務由 EconomyBookings 提供',
+    poweredBy: '租車服務由 DiscoverCars 提供',
   },
   ko: {
     adLabel: '광고',
@@ -277,7 +277,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: '라플란드는 이동 거리가 길고 대중교통이 드뭅니다. 렌터카가 있으면 버스를 기다리지 않고 호텔에서 스키장, 허스키 농장, 최고의 오로라 명소까지 갈 수 있습니다. 공항에서 바로 픽업하고, 핀란드에서는 겨울용 타이어가 기본입니다.',
     trust: ['공항에서 픽업', '겨울용 타이어 기본', '렌터카 업체 비교'],
     cta: '렌터카 보기',
-    poweredBy: '렌터카는 EconomyBookings 제공',
+    poweredBy: '렌터카는 DiscoverCars 제공',
   },
   fr: {
     adLabel: 'Annonce',
@@ -286,7 +286,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: "En Laponie les distances sont longues et les transports en commun rares. Avec votre propre voiture, vous allez de l'hôtel à la station de ski, à la ferme de huskies et aux meilleurs spots d'aurores sans attendre le bus. Retrait directement à l'aéroport, pneus hiver de série en Finlande.",
     trust: ['Retrait à l’aéroport', 'Pneus hiver inclus', 'Comparez les loueurs'],
     cta: 'Voir les voitures',
-    poweredBy: 'Location de voiture via EconomyBookings',
+    poweredBy: 'Location de voiture via DiscoverCars',
   },
   it: {
     adLabel: 'Annuncio',
@@ -295,7 +295,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: "In Lapponia le distanze sono lunghe e i mezzi pubblici scarsi. Con un’auto propria raggiunge dall'hotel la stazione sciistica, la fattoria degli husky e i punti migliori per l'aurora senza aspettare il bus. Ritiro direttamente in aeroporto, pneumatici invernali di serie in Finlandia.",
     trust: ['Ritiro in aeroporto', 'Pneumatici invernali inclusi', 'Confronti gli autonoleggi'],
     cta: 'Vedi le auto a noleggio',
-    poweredBy: 'Autonoleggio tramite EconomyBookings',
+    poweredBy: 'Autonoleggio tramite DiscoverCars',
   },
   nl: {
     adLabel: 'Advertentie',
@@ -304,7 +304,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'In Lapland zijn de afstanden groot en het openbaar vervoer schaars. Met uw eigen auto rijdt u van het hotel naar het skigebied, de huskyfarm en de beste noorderlichtplekken zonder op de bus te wachten. Ophalen direct op de luchthaven, en winterbanden zijn in Finland standaard.',
     trust: ['Ophalen op de luchthaven', 'Winterbanden inbegrepen', 'Vergelijk verhuurbedrijven'],
     cta: 'Bekijk huurauto’s',
-    poweredBy: 'Autohuur via EconomyBookings',
+    poweredBy: 'Autohuur via DiscoverCars',
   },
   sv: {
     adLabel: 'Annons',
@@ -313,7 +313,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     sub: 'Avstånden i Lappland är långa och kollektivtrafiken gles. Med egen bil tar du dig från hotellet till skidorten, huskygården och de bästa norrskensplatserna utan att vänta på bussen. Hämta direkt på flygplatsen, och vinterdäck ingår som standard i Finland.',
     trust: ['Hämta på flygplatsen', 'Vinterdäck ingår', 'Jämför biluthyrare'],
     cta: 'Se hyrbilar',
-    poweredBy: 'Biluthyrning via EconomyBookings',
+    poweredBy: 'Biluthyrning via DiscoverCars',
   },
 }
 
@@ -326,9 +326,10 @@ interface PartnerStayAdProps {
   partner: PartnerKey
   /** snake_case GA4/attribution SID. */
   sid: string
-  /** cars: IATA pickup for the deep results page. NEVER omit into a generic
-   *  search — Rovaniemi is the floor default (Vesa 2026-08-09: the ad landed
-   *  on EB's front page with an empty pickup field, "aivan kamala suoritus"). */
+  /** cars: IATA pick-up airport for the DiscoverCars airport page. NEVER omit
+   *  into a generic search — Rovaniemi is the floor default (Vesa 2026-08-09: the
+   *  ad landed on a partner front page with an empty pickup field, "aivan kamala
+   *  suoritus"). */
   carsPickup?: string
   /** lomarengas: cottage-search area for the deep link (default: all Lapland).
    *  Same rule — the ad must never land on lomarengas.fi's front page. */
@@ -347,13 +348,13 @@ export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomare
   const cfg = CONFIG[partner]
   const c = COPY[partner][lang] ?? COPY[partner].en
   const Icon = cfg.icon
-  // Deep links only: cars → the airport's EB results (pickup preselected),
+  // Deep links only: cars → the airport's DiscoverCars page (pickup preselected),
   // lomarengas → the area's cottage-search listing, both locale-aware and
   // carrying the REAL placement sid (the old fixed 'stays_partner' blended
   // every placement into one attribution row).
   const href = partner === 'lomarengas'
     ? buildLomarengasUrl(lomarengasArea, sid, lang)
-    : buildAffiliateUrl({ partner: 'cars', sid, destination: carsPickup, lang })
+    : buildAffiliateUrl({ partner: 'discovercars', sid, destination: carsPickup, lang })
 
   return (
     <section

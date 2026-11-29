@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: '열차 + 렌터카 조합',
     comboBody: '많은 여행자가 야간열차로 로바니에미까지 가서 역에서 렌터카를 받아 캐빈으로 이동합니다. 항공편 한 번을 줄이고, 열차의 낭만은 살리며, 남은 여정에는 바퀴가 생깁니다.',
     carAtRvn: '로바니에미에서 렌터카',
-    verifiedRates: 'EconomyBookings · 검증된 요금',
+    carsVia: '렌터카는 DiscoverCars 제공',
     carEyebrow: '자동차로',
     carH2: '렌터카가 값진 경우',
     yesTitle: '필요합니다. 이런 경우에는 빌리세요',

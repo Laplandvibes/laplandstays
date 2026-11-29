@@ -21,7 +21,7 @@ const copy: Copy = {
     anchorLead: 'Varje namn öppnar boendets sida hos vår bokningspartner, med priser för dina datum.',
     gettingThereH2: (n: string) => `Transport till ${n}`,
     transportLead: 'Kontrollera tidtabeller och priser på respektive bolags webbplats innan du reser.',
-    rentCarLabel: 'Hyr bil · EconomyBookings',
+    rentCarLabel: 'Hyr bil · DiscoverCars',
     sampleItinerary: 'Exempel på resplan',
     dayPlanH2: (n: number, name: string) => `En resplan på ${n} dagar i ${name}`,
     dayPlanLead: 'Så ser en typisk resa under norrskenssäsongen ut. Anpassa efter din nivå – det här är utgångspunkter, inte regler.',

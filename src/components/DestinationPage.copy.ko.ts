@@ -21,7 +21,7 @@ const copy: Copy = {
     anchorLead: '숙소 이름을 누르면 예약 파트너 사이트에서 해당 숙소 페이지가 열리고, 원하시는 날짜의 요금을 확인하실 수 있습니다.',
     gettingThereH2: (n: string) => `${n}까지 가는 길`,
     transportLead: '출발 전에 운영사 공식 웹사이트에서 시간표와 요금을 확인하세요.',
-    rentCarLabel: '렌터카 · EconomyBookings',
+    rentCarLabel: '렌터카 · DiscoverCars',
     sampleItinerary: '추천 일정',
     dayPlanH2: (n: number, name: string) => `${name} ${n}일 코스`,
     dayPlanLead: '오로라 시즌의 전형적인 여행 흐름입니다. 본인의 페이스에 맞춰 조정해 보세요. 정답이 아닌 출발점일 뿐입니다.',

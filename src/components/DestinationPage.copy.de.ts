@@ -21,7 +21,7 @@ const copy: Copy = {
     anchorLead: 'Ein Klick auf den Namen öffnet die Seite der jeweiligen Unterkunft bei unserem Buchungspartner, mit den Preisen für Ihre Reisedaten.',
     gettingThereH2: (n: string) => `Anreise nach ${n}`,
     transportLead: 'Prüfen Sie Fahrpläne und Preise vor der Reise auf der Website des jeweiligen Anbieters.',
-    rentCarLabel: 'Mietwagen · EconomyBookings',
+    rentCarLabel: 'Mietwagen · DiscoverCars',
     sampleItinerary: 'Beispiel-Reiseplan',
     dayPlanH2: (n: number, name: string) => `Ein ${n}-Tages-Plan für ${name}`,
     dayPlanLead: 'Die Struktur einer typischen Polarlicht-Saison-Reise. Passen Sie sie an Ihr Können an, das sind Ausgangspunkte, keine Vorschriften.',

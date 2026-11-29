@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Independência de afiliação",
-        "body": "O LaplandStays ganha comissão de afiliação por reservas feitas via links de parceiros (Sembo via Adtraction e Trip.com pra hotéis, EconomyBookings via Travelpayouts pra carros, GetYourGuide pra atividades). A taxa é similar em todo o programa, então não influencia o que é recomendado. Um operador não-afiliado também é recomendado (ex.: VR pra trens) quando é a resposta certa, veja a página /transport como exemplo."
+        "body": "O LaplandStays ganha comissão de afiliação por reservas feitas via links de parceiros (Sembo via Adtraction e Trip.com pra hotéis, DiscoverCars via Travelpayouts pra carros, GetYourGuide pra atividades). A taxa é similar em todo o programa, então não influencia o que é recomendado. Um operador não-afiliado também é recomendado (ex.: VR pra trens) quando é a resposta certa, veja a página /transport como exemplo."
       },
       {
         "title": "Correções, não edições silenciosas",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "Verificação direta de tarifas quando o inventário do parceiro está incompleto (ex.: reserva própria de Kakslauttanen, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "Tarifas de aluguel dos aeroportos KTT / RVN / IVL e retiradas one-way de Helsinque."
       },
       {

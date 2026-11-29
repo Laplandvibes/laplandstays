@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Kumppanuusriippumattomuus",
-        "body": "LaplandStays ansaitsee kumppanuusprovision varauksista, jotka tehdään kumppanilinkkien kautta (hotellit Sembon (Adtraction) ja Trip.comin kautta, autot EconomyBookings (Travelpayouts), aktiviteetit GetYourGuide). Provisioaste on samaa luokkaa kaikissa kumppaniohjelmissa, joten se ei vaikuta siihen, mitä suositellaan. Suositellaan myös ei-kumppania (esim. VR junamatkoilla), kun se on oikea vastaus, katso /transport-sivu esimerkkinä."
+        "body": "LaplandStays ansaitsee kumppanuusprovision varauksista, jotka tehdään kumppanilinkkien kautta (hotellit Sembon (Adtraction) ja Trip.comin kautta, autot DiscoverCars (Travelpayouts), aktiviteetit GetYourGuide). Provisioaste on samaa luokkaa kaikissa kumppaniohjelmissa, joten se ei vaikuta siihen, mitä suositellaan. Suositellaan myös ei-kumppania (esim. VR junamatkoilla), kun se on oikea vastaus, katso /transport-sivu esimerkkinä."
       },
       {
         "title": "Korjauksia, ei hiljaisia muokkauksia",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "Suora hintojen tarkistus kun kumppanin tarjonta on epätäydellinen (esim. Kakslauttasen oma varaus, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "Vuokra-autohinnat KTT / RVN / IVL -lentokentiltä ja Helsingin yhdensuuntaisista noudoista."
       },
       {

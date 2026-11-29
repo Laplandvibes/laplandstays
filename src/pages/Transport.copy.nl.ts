@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: 'Trein + huurauto combinatie',
     comboBody: 'Veel reizigers nemen de nachttrein naar Rovaniemi, pakken een huurauto op het station en rijden door naar hun hut. Bespaart een vlucht, geeft de romantiek van de trein en u heeft wielen voor de rest van de reis.',
     carAtRvn: 'Huurauto in Rovaniemi',
-    verifiedRates: 'EconomyBookings · geverifieerde tarieven',
+    carsVia: 'Autohuur via DiscoverCars',
     carEyebrow: 'Per auto',
     carH2: 'Wanneer een huurauto de moeite waard is',
     yesTitle: 'Ja, huren als',

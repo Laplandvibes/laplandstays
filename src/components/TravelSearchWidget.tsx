@@ -45,33 +45,33 @@ const HOTEL_MUNICIPALITIES = [
   'Kemi', 'Keminmaa', 'Tervola', 'Simo', 'Savukoski', 'Pelkosenniemi',
 ].map((name) => ({ label: name, value: `${name}, Finland` }))
 
-// EconomyBookings pickup points with real inventory (hascontracts=true),
-// harvested 2026-07-24 from EB's own /gapi searchLocations index — the same
-// source the redirect Worker's EB_PLC map was verified against (2026-05-02).
-// plc = EB MergedLocationId. The widget builds the /cars/results deep link
-// itself and sends it via dest=, so the Worker's Travelpayouts click wrap
-// keeps tracking identical to the IATA path while covering town offices the
-// Worker's 4-airport map does not. Enontekiö (ENF) has no EB office → omitted.
+// Car rental: DiscoverCars (Vesa 29.11.2026, every car-rental button; EconomyBookings
+// stays only on social posts). The Worker opens DiscoverCars' page of one airport
+// (pickup_location = IATA, plus that page in the reader's language: lib/discoverCars.ts),
+// so a town or resort opens the nearest airport the Worker knows, and the note under the
+// field says so. DiscoverCars takes no dates in the address: the tab has no date fields
+// and the reader picks the dates on DiscoverCars. Enontekiö (ENF) has no DiscoverCars
+// page and is not offered. Nearest airport by straight-line distance.
 const CAR_AIRPORTS = [
-  { label: 'Rovaniemi (RVN)', plc: '61909' },
-  { label: 'Kittilä (KTT)', plc: '61893' },
-  { label: 'Ivalo (IVL)', plc: '61888' },
-  { label: 'Kemi-Tornio (KEM)', plc: '61892' },
-  { label: 'Kuusamo (KAO)', plc: '61897' },
-  { label: 'Helsinki-Vantaa (HEL)', plc: '61885' },
+  { id: 'RVN', label: 'Rovaniemi (RVN)', iata: 'RVN' },
+  { id: 'KTT', label: 'Kittilä (KTT)', iata: 'KTT' },
+  { id: 'IVL', label: 'Ivalo (IVL)', iata: 'IVL' },
+  { id: 'KEM', label: 'Kemi-Tornio (KEM)', iata: 'KEM' },
+  { id: 'KAO', label: 'Kuusamo (KAO)', iata: 'KAO' },
+  { id: 'HEL', label: 'Helsinki-Vantaa (HEL)', iata: 'HEL' },
 ]
 const CAR_TOWNS = [
-  { label: 'Rovaniemi', plc: '61911' },
-  { label: 'Levi (Sirkka)', plc: '172926' },
-  { label: 'Kittilä', plc: '440633' },
-  { label: 'Saariselkä', plc: '371231' },
-  { label: 'Ivalo', plc: '402167' },
-  { label: 'Sodankylä', plc: '261587' },
-  { label: 'Muonio', plc: '261574' },
-  { label: 'Kemi', plc: '261566' },
-  { label: 'Kemijärvi', plc: '261567' },
-  { label: 'Tornio', plc: '172953' },
-  { label: 'Pello', plc: '261578' },
+  { id: 'town-rovaniemi', label: 'Rovaniemi', iata: 'RVN' },
+  { id: 'town-levi', label: 'Levi (Sirkka)', iata: 'KTT' },
+  { id: 'town-kittila', label: 'Kittilä', iata: 'KTT' },
+  { id: 'town-saariselka', label: 'Saariselkä', iata: 'IVL' },
+  { id: 'town-ivalo', label: 'Ivalo', iata: 'IVL' },
+  { id: 'town-sodankyla', label: 'Sodankylä', iata: 'KTT' },
+  { id: 'town-muonio', label: 'Muonio', iata: 'KTT' },
+  { id: 'town-kemi', label: 'Kemi', iata: 'KEM' },
+  { id: 'town-kemijarvi', label: 'Kemijärvi', iata: 'RVN' },
+  { id: 'town-tornio', label: 'Tornio', iata: 'KEM' },
+  { id: 'town-pello', label: 'Pello', iata: 'RVN' },
 ]
 
 // Flights tab (Trip.com): Helsinki → Lapland airport. Trip.com handles the
@@ -96,28 +96,6 @@ function buildHotelsUrl(dest: string, checkIn: string, checkOut: string, adults:
     query: { checkin: checkIn, checkout: checkOut, adults },
     lang,
   })
-}
-
-// EconomyBookings results-page deep link (plc/dlc = EB location id, date split
-// py/pm/pd) — mirrors the Worker's own builder so the visitor lands on a
-// results page with cars listed, never the empty EB front page.
-function buildEbResultsUrl(plc: string, pickUpDate: string, dropOffDate: string, lang: Lang): string {
-  const site = lang === 'fi' ? 'fi' : 'en'
-  const [py, pm, pd] = pickUpDate.split('-')
-  const [dy, dm, dd] = dropOffDate.split('-')
-  const u = new URL(`https://www.economybookings.com/${site}/cars/results`)
-  u.searchParams.set('plc', plc)
-  u.searchParams.set('dlc', plc)
-  u.searchParams.set('cr', '73')
-  u.searchParams.set('crcy', 'EUR')
-  u.searchParams.set('lang', site)
-  u.searchParams.set('age', '35')
-  u.searchParams.set('pcntry', 'FI')
-  u.searchParams.set('pt', '1000')
-  u.searchParams.set('dt', '1000')
-  u.searchParams.set('py', py); u.searchParams.set('pm', pm); u.searchParams.set('pd', pd)
-  u.searchParams.set('dy', dy); u.searchParams.set('dm', dm); u.searchParams.set('dd', dd)
-  return u.toString()
 }
 
 function getDefaults() {
@@ -172,9 +150,7 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', className = 
   const [flightDepart, setFlightDepart] = useState(defaults.checkIn)
   const [flightReturn, setFlightReturn] = useState(defaults.checkOut)
 
-  const [carLocation, setCarLocation] = useState(CAR_AIRPORTS[0].plc)
-  const [carPickUp, setCarPickUp] = useState(defaults.checkIn)
-  const [carDropOff, setCarDropOff] = useState(defaults.checkOut)
+  const [carLocation, setCarLocation] = useState(CAR_AIRPORTS[0].id)
 
   const handleSearch = () => {
     let url = ''
@@ -198,14 +174,14 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', className = 
       partner = 'tripcom'
       type = `flight:hel_${opt.iata}`
     } else {
-      const ebUrl = buildEbResultsUrl(carLocation, carPickUp, carDropOff, lang)
+      const iata = [...CAR_AIRPORTS, ...CAR_TOWNS].find((l) => l.id === carLocation)?.iata ?? 'RVN'
       url = buildAffiliateUrl({
-        partner: 'cars',
+        partner: 'discovercars',
         sid: 'hero_widget_cars',
-        query: { dest: ebUrl },
+        destination: iata,
         lang,
       })
-      partner = 'economybookings'
+      partner = 'discovercars'
       type = 'car-rental'
     }
     trackAffiliateClick(partner, type, url)
@@ -219,7 +195,7 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', className = 
     // fi/sv/de/en → Sembo, the rest → Trip.com.
     { key: 'hotels', label: wc.tabs.hotels, icon: Hotel, provider: ['fi', 'sv', 'de', 'en'].includes(lang) ? 'Sembo' : 'Trip.com' },
     { key: 'flights', label: wc.tabs.flights, icon: Plane, provider: 'Trip.com' },
-    { key: 'cars', label: wc.tabs.cars, icon: Car, provider: 'EconomyBookings' },
+    { key: 'cars', label: wc.tabs.cars, icon: Car, provider: 'DiscoverCars' },
   ]
 
   // Light card over the dark hero (Vesa 24.10.2026: "widget on liian tumma"): the navy box sat on a navy
@@ -338,36 +314,21 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', className = 
           )}
 
           {activeTab === 'cars' && (
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div>
-                <label className={labelCls}>{wc.pickUpLocation}</label>
-                <div className="relative">
-                  <Car className={iconCls} />
-                  <select aria-label={wc.pickUpLocation} value={carLocation} onChange={(e) => setCarLocation(e.target.value)} className={selectCls}>
-                    <optgroup label={wc.groups.airports} style={optStyle}>
-                      {CAR_AIRPORTS.map(l => <option key={l.plc} value={l.plc} style={optStyle}>{l.label}</option>)}
-                    </optgroup>
-                    <optgroup label={wc.groups.towns} style={optStyle}>
-                      {CAR_TOWNS.map(l => <option key={l.plc} value={l.plc} style={optStyle}>{l.label}</option>)}
-                    </optgroup>
-                  </select>
-                  <ChevronDown className={chevronCls} aria-hidden="true" />
-                </div>
+            <div>
+              <label className={labelCls}>{wc.pickUpLocation}</label>
+              <div className="relative">
+                <Car className={iconCls} />
+                <select aria-label={wc.pickUpLocation} value={carLocation} onChange={(e) => setCarLocation(e.target.value)} className={selectCls}>
+                  <optgroup label={wc.groups.airports} style={optStyle}>
+                    {CAR_AIRPORTS.map(l => <option key={l.id} value={l.id} style={optStyle}>{l.label}</option>)}
+                  </optgroup>
+                  <optgroup label={wc.groups.towns} style={optStyle}>
+                    {CAR_TOWNS.map(l => <option key={l.id} value={l.id} style={optStyle}>{l.label}</option>)}
+                  </optgroup>
+                </select>
+                <ChevronDown className={chevronCls} aria-hidden="true" />
               </div>
-              <div>
-                <label className={labelCls}>{wc.pickUpDate}</label>
-                <div className="relative">
-                  <Calendar className={iconCls} />
-                  <input aria-label={wc.pickUpDate} type="date" value={carPickUp} onChange={(e) => setCarPickUp(e.target.value)} className={dateCls} />
-                </div>
-              </div>
-              <div>
-                <label className={labelCls}>{wc.dropOffDate}</label>
-                <div className="relative">
-                  <Calendar className={iconCls} />
-                  <input aria-label={wc.dropOffDate} type="date" value={carDropOff} onChange={(e) => setCarDropOff(e.target.value)} className={dateCls} />
-                </div>
-              </div>
+              <p className="text-charcoal/70 text-xs mt-3">{wc.carsDatesNote}</p>
             </div>
           )}
 

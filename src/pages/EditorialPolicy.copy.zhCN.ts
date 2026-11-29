@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "聯盟獨立",
-        "body": "LaplandStays通過合作連結的預訂賺取聯盟佣金（飯店為經Adtraction的Sembo和Trip.com，租車為經Travelpayouts的EconomyBookings，活動為GetYourGuide）。合作夥伴計劃中各方佣金率相似，因此不會影響推薦。當非聯盟的業者是正確答案時，我們也會推薦（如火車的VR）。詳見/transport頁面。"
+        "body": "LaplandStays通過合作連結的預訂賺取聯盟佣金（飯店為經Adtraction的Sembo和Trip.com，租車為經Travelpayouts的DiscoverCars，活動為GetYourGuide）。合作夥伴計劃中各方佣金率相似，因此不會影響推薦。當非聯盟的業者是正確答案時，我們也會推薦（如火車的VR）。詳見/transport頁面。"
       },
       {
         "title": "更正，而非默默修改",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "當合作夥伴庫存不完整時直接核實房價（如Kakslauttanen自營預訂、Levin Iglut、Aurora Village）。"
       },
       {
-        "label": "EconomyBookings(Travelpayouts)",
+        "label": "DiscoverCars(Travelpayouts)",
         "use": "KTT / RVN / IVL機場租車價格，以及赫爾辛基單向取車。"
       },
       {

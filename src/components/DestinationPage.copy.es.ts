@@ -21,7 +21,7 @@ const copy: Copy = {
     anchorLead: 'Cada nombre abre la ficha del alojamiento en la web de nuestro socio de reservas, con los precios para sus fechas.',
     gettingThereH2: (n: string) => `Cómo llegar a ${n}`,
     transportLead: 'Consulte horarios y precios en la web del operador antes de viajar.',
-    rentCarLabel: 'Alquilar coche · EconomyBookings',
+    rentCarLabel: 'Alquilar coche · DiscoverCars',
     sampleItinerary: 'Itinerario tipo',
     dayPlanH2: (n: number, name: string) => `Plan de ${n} días en ${name}`,
     dayPlanLead: 'La forma de un viaje típico en temporada de aurora. Ajuste por nivel, son puntos de partida, no recetas.',

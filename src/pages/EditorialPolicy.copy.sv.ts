@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Oberoende av affiliatepartner",
-        "body": "LaplandStays tjänar en affiliateprovision på bokningar via partnerlänkar (Sembo via Adtraction och Trip.com för hotell, EconomyBookings via Travelpayouts för hyrbilar, GetYourGuide för aktiviteter). Provisionsnivån är likartad i hela partnerprogrammet, så den påverkar inte vilka boenden som rekommenderas. En leverantör utan affiliateavtal rekommenderas också (t.ex. VR för tåg) när det är rätt svar, se sidan /transport för ett exempel."
+        "body": "LaplandStays tjänar en affiliateprovision på bokningar via partnerlänkar (Sembo via Adtraction och Trip.com för hotell, DiscoverCars via Travelpayouts för hyrbilar, GetYourGuide för aktiviteter). Provisionsnivån är likartad i hela partnerprogrammet, så den påverkar inte vilka boenden som rekommenderas. En leverantör utan affiliateavtal rekommenderas också (t.ex. VR för tåg) när det är rätt svar, se sidan /transport för ett exempel."
       },
       {
         "title": "Rättelser, inte tysta ändringar",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "Direkt priskontroll när utbudet hos partnern är ofullständigt (t.ex. Kakslauttanens egen bokning, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "Hyrbilspriser från flygplatserna KTT / RVN / IVL och hyrbil för enkel resa från Helsingfors."
       },
       {

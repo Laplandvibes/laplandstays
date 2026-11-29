@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Onafhankelijk van partners",
-        "body": "LaplandStays ontvangt een affiliate-commissie op boekingen via partnerlinks (Sembo via Adtraction en Trip.com voor hotels, EconomyBookings via Travelpayouts voor huurauto's, GetYourGuide voor activiteiten). De commissiepercentages binnen het partnerprogramma zijn vergelijkbaar, dus dit heeft geen invloed op welke accommodaties worden aanbevolen. Een niet-affiliate aanbieder wordt ook aanbevolen (bijv. VR voor de trein) wanneer dat het juiste antwoord is, zie de pagina /transport."
+        "body": "LaplandStays ontvangt een affiliate-commissie op boekingen via partnerlinks (Sembo via Adtraction en Trip.com voor hotels, DiscoverCars via Travelpayouts voor huurauto's, GetYourGuide voor activiteiten). De commissiepercentages binnen het partnerprogramma zijn vergelijkbaar, dus dit heeft geen invloed op welke accommodaties worden aanbevolen. Een niet-affiliate aanbieder wordt ook aanbevolen (bijv. VR voor de trein) wanneer dat het juiste antwoord is, zie de pagina /transport."
       },
       {
         "title": "Correcties, geen stille aanpassingen",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "Directe tariefcontrole wanneer de partnervoorraad onvolledig is (bijv. directe boeking Kakslauttanen, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "Huurautotarieven vanaf KTT / RVN / IVL en eenrichtingsritten vanuit Helsinki."
       },
       {

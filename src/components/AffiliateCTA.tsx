@@ -67,8 +67,8 @@ function partnerToTrackingLabel(partner: Partner): string {
     case 'hotels-seasonal':
     case 'hotels-budget':
       return 'lodging'
-    case 'cars':
-      return 'economybookings'
+    case 'discovercars':
+      return 'discovercars'
     case 'activities':
       return 'getyourguide'
   }

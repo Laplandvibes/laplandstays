@@ -21,7 +21,7 @@ const copy: Copy = {
     anchorLead: '點選住宿名稱，即可在我們訂房合作夥伴的網站開啟該住宿的頁面，查看您選定日期的價格。',
     gettingThereH2: (n: string) => `前往${n}的交通`,
     transportLead: '出發前，請至各業者官網確認時刻表與票價。',
-    rentCarLabel: '租車 · EconomyBookings',
+    rentCarLabel: '租車 · DiscoverCars',
     sampleItinerary: '樣本行程',
     dayPlanH2: (n: number, name: string) => `${name}的${n}日方案`,
     dayPlanLead: '典型極光季旅程的輪廓。可按程度自行調整。這些是起點，不是處方。',

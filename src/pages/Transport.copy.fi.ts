@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: 'Juna + vuokra-auto -yhdistelmä',
     comboBody: 'Moni matkailija ottaa yöjunan Rovaniemelle, noutaa vuokra-auton asemalta ja ajaa mökille. Säästää lennon, antaa junan romantiikan ja pyörät loppumatkalle.',
     carAtRvn: 'Vuokra-auto Rovaniemellä',
-    verifiedRates: 'EconomyBookings · tarkistetut hinnat',
+    carsVia: 'Autovuokraus DiscoverCarsin kautta',
     carEyebrow: 'Autolla',
     carH2: 'Milloin auton vuokraus kannattaa',
     yesTitle: 'Kyllä, vuokraa jos',

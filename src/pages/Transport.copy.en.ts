@@ -35,7 +35,7 @@ const copy = {
     comboKicker: 'Train + rental combo',
     comboBody: 'Many travellers take the sleeper to Rovaniemi, pick up a rental car at the station, and drive to their cabin. Saves a flight, gets you the romance of the train, and gives you wheels for the rest of the trip.',
     carAtRvn: 'Rental car at Rovaniemi',
-    verifiedRates: 'EconomyBookings · verified rates',
+    carsVia: 'Car rental via DiscoverCars',
     carEyebrow: 'By car',
     carH2: 'When renting a car is worth it',
     yesTitle: 'Yes, rent if',

@@ -648,7 +648,7 @@ export default function DestinationPage(p: DestinationPageProps) {
                   )}
                   {s.cta && (() => {
                     const ctaHref = buildAffiliateUrl({
-                      partner: s.cta.kind === 'cars' ? 'cars' : 'hotels',
+                      partner: s.cta.kind === 'cars' ? 'discovercars' : 'hotels',
                       sid: s.cta.sid,
                       destination: s.cta.destination,
                       lang,
@@ -659,7 +659,7 @@ export default function DestinationPage(p: DestinationPageProps) {
                           href={ctaHref}
                           target="_blank"
                           rel="sponsored nofollow noopener"
-                          onClick={() => trackAffiliateClick(s.cta!.kind === 'cars' ? 'economybookings' : 'lodging', s.cta!.sid, ctaHref)}
+                          onClick={() => trackAffiliateClick(s.cta!.kind === 'cars' ? 'discovercars' : 'lodging', s.cta!.sid, ctaHref)}
                           className="inline-flex items-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white font-semibold px-6 py-3.5 rounded-xl transition-all duration-300 text-sm uppercase tracking-widest shadow-md hover:shadow-lg hover:-translate-y-0.5"
                         >
                           {s.cta.label}
@@ -904,7 +904,7 @@ export default function DestinationPage(p: DestinationPageProps) {
                     href={b.carRental.href}
                     target="_blank"
                     rel="sponsored nofollow noopener"
-                    onClick={() => trackAffiliateClick('economybookings', b.carRental!.sid, b.carRental!.href)}
+                    onClick={() => trackAffiliateClick('discovercars', b.carRental!.sid, b.carRental!.href)}
                     className="mt-6 group flex items-center justify-between gap-4 px-5 py-4 rounded-xl bg-gradient-to-r from-pink/15 to-pink/5 border border-pink/30 hover:border-pink/60 hover:from-pink/25 hover:to-pink/15 transition-all"
                   >
                     <div className="min-w-0">

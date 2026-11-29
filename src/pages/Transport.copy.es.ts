@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: 'Combo tren + alquiler',
     comboBody: 'Muchos viajeros toman el nocturno a Rovaniemi, recogen un coche de alquiler en la estación y conducen a su cabaña. Ahorra un vuelo, conserva el romanticismo del tren y le da ruedas para el resto del viaje.',
     carAtRvn: 'Coche de alquiler en Rovaniemi',
-    verifiedRates: 'EconomyBookings · tarifas verificadas',
+    carsVia: 'Alquiler de coches vía DiscoverCars',
     carEyebrow: 'En coche',
     carH2: 'Cuándo merece la pena alquilar coche',
     yesTitle: 'Sí, alquile si',

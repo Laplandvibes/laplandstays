@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: '列車+レンタカーの組み合わせ',
     comboBody: '多くの旅行者は夜行列車でロヴァニエミに到着し、駅でレンタカーを借りてロッジまで運転します。フライトを1本節約でき、列車の旅情も楽しめて、その後の移動には車も手配できます。',
     carAtRvn: 'ロヴァニエミでレンタカー',
-    verifiedRates: 'EconomyBookings · 確認済み料金',
+    carsVia: 'レンタカーはDiscoverCars経由',
     carEyebrow: '車で',
     carH2: 'レンタカーが必要なとき',
     yesTitle: 'はい。こんな場合は借りる',

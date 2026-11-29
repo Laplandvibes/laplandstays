@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Indépendance vis-à-vis des partenaires",
-        "body": "LaplandStays perçoit une commission d'affiliation sur les réservations effectuées via les liens partenaires (Sembo via Adtraction et Trip.com pour les hôtels, EconomyBookings via Travelpayouts pour les voitures, GetYourGuide pour les activités). Les taux de commission sont comparables au sein du programme, ce qui n'influence donc pas le choix des hébergements recommandés. Un opérateur sans affiliation est aussi recommandé (par exemple VR pour les trains) lorsque c'est la bonne réponse, voyez la page /transport."
+        "body": "LaplandStays perçoit une commission d'affiliation sur les réservations effectuées via les liens partenaires (Sembo via Adtraction et Trip.com pour les hôtels, DiscoverCars via Travelpayouts pour les voitures, GetYourGuide pour les activités). Les taux de commission sont comparables au sein du programme, ce qui n'influence donc pas le choix des hébergements recommandés. Un opérateur sans affiliation est aussi recommandé (par exemple VR pour les trains) lorsque c'est la bonne réponse, voyez la page /transport."
       },
       {
         "title": "Des corrections, pas des modifications silencieuses",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "Vérification directe des tarifs lorsque le stock partenaire est incomplet (par ex. réservations directes Kakslauttanen, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "Tarifs de location de voiture depuis KTT / RVN / IVL et prises en charge aller simple à Helsinki."
       },
       {

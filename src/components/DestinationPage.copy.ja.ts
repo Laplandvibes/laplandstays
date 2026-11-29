@@ -21,7 +21,7 @@ const copy: Copy = {
     anchorLead: '施設名をクリックすると、予約パートナーのサイトでその施設のページが開き、ご希望の日程の料金を確認できます。',
     gettingThereH2: (n: string) => `${n}までの交通`,
     transportLead: 'ご旅行の前に、各運行会社の公式サイトで時刻表と料金をご確認ください。',
-    rentCarLabel: 'レンタカー · EconomyBookings',
+    rentCarLabel: 'レンタカー · DiscoverCars',
     sampleItinerary: 'モデル日程',
     dayPlanH2: (n: number, name: string) => `${name}の${n}日間プラン`,
     dayPlanLead: '典型的なオーロラシーズンの旅の流れです。ご経験に合わせて調整してください。これは出発点であって、決まりではありません。',

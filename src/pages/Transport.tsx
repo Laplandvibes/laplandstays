@@ -71,7 +71,7 @@ const airportMetaFor = (lang: Lang) => [
   { iata: 'rvn', carsHref: CARS_FOR(lang).fromRovaniemi, carsSid: 'transport_cars_rvn', flightSid: 'transport_flight_hel_rvn' },
   { iata: 'ktt', carsHref: CARS_FOR(lang).fromKittila, carsSid: 'transport_cars_ktt', flightSid: 'transport_flight_hel_ktt' },
   { iata: 'ivl', carsHref: CARS_FOR(lang).fromIvalo, carsSid: 'transport_cars_ivl', flightSid: 'transport_flight_hel_ivl' },
-  { iata: 'enf', carsHref: CARS_FOR(lang).generic, carsSid: 'transport_cars_enf', flightSid: 'transport_flight_hel_enf' },
+  { iata: 'enf', carsHref: CARS_FOR(lang).fromEnontekio, carsSid: 'transport_cars_enf', flightSid: 'transport_flight_hel_enf' },
 ]
 
 export default function Transport() {
@@ -79,11 +79,11 @@ export default function Transport() {
   const lang = useLang()
   const copy = usePageCopy()
   const { seo, ui } = copy
-  const onClick = (sid: string, href: string) => () => trackAffiliateClick('economybookings', sid, href)
+  const onClick = (sid: string, href: string) => () => trackAffiliateClick('discovercars', sid, href)
   const onHotels = (sid: string, href: string) => () => trackAffiliateClick('lodging', sid, href)
 
   const carsFromHelsinki = CARS_FOR(lang).fromHelsinki
-  const carsRovaniemiOneWay = buildAffiliateUrl({ partner: 'cars', sid: 'transport_cars_rvn_oneway', query: { pickup_location: 'RVN' }, lang })
+  const carsRovaniemiOneWay = buildAffiliateUrl({ partner: 'discovercars', sid: 'transport_cars_rvn_oneway', destination: 'RVN', lang })
 
   return (
     <>
@@ -266,7 +266,7 @@ export default function Transport() {
               {ui.carAtRvn}
               <ArrowRight className="w-4 h-4" />
             </a>
-            <p className="text-[11px] text-white/60 mt-3 text-center">{ui.verifiedRates}</p>
+            <p className="text-[11px] text-white/60 mt-3 text-center">{ui.carsVia}</p>
           </div>
         </div>
       </section>

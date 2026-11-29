@@ -20,6 +20,7 @@
 // left it undefined because it switched host to getyourguide.de instead.
 
 import { PROPERTY_BOOKING } from '../data/propertyBooking'
+import { discoverCarsUrl } from './discoverCars'
 
 const REDIRECT_BASE = 'https://go.laplandvibes.com'
 // No GYG_PARTNER_ID / SITE_ID here on purpose. The Worker owns the partner id
@@ -30,7 +31,7 @@ export type Partner =
   | 'hotels'
   | 'hotels-seasonal'
   | 'hotels-budget'
-  | 'cars'
+  | 'discovercars'
   | 'activities'
 
 
@@ -49,21 +50,6 @@ const HOTELS_LOCALE: Record<Lang, string> = {
   it: "it_IT",
   nl: "nl_NL",
   sv: "sv_SE",
-};
-
-const CARS_LANG: Record<Lang, string> = {
-  en: "en",
-  fi: "fi",
-  de: "de",
-  ja: "ja",
-  es: "es",
-  "pt-BR": "pt",
-  "zh-CN": "zh",
-  ko: "ko",
-  fr: "fr",
-  it: "it",
-  nl: "nl",
-  sv: "sv",
 };
 
 // GetYourGuide's own language codes, handed to the WORKER as `language=`.
@@ -87,9 +73,10 @@ const GYG_LANGUAGE: Record<Lang, string | undefined> = {
 export interface BuildAffiliateOptions {
   partner: Partner
   sid: string
-  /** Hotels: property/city query (?ss=). Activities: GYG slug (e.g. `rovaniemi-l2653`). */
+  /** Hotels: property/city query (?ss=). Activities: GYG slug (e.g. `rovaniemi-l2653`).
+   *  discovercars: pick-up airport IATA (lib/discoverCars.ts). */
   destination?: string
-  /** Any additional query params (checkin, pickup_date, adults, etc). */
+  /** Any additional query params (checkin, adults, etc). Not used for discovercars. */
   query?: Record<string, string | number | undefined>
   /** Active site language. REQUIRED: it becomes the `locale` param, and the
    *  go/hotels Worker routes fi_FI to Sembo and everything else to Trip.com.
@@ -125,21 +112,21 @@ export function buildAffiliateUrl({
     return `${REDIRECT_BASE}/go/activities${path ? `/${path}` : ""}?${params.toString()}`;
   }
 
-  // ─── Hotels / Cars via Worker ─────────────────────────────────────────
+  // ─── Car hire: DiscoverCars (Vesa 29.11.2026, every car-rental button) ──────
+  // Pick-up airport + DiscoverCars' own page in the page language, no dates:
+  // see lib/discoverCars.ts. EconomyBookings (/go/cars) stays only on social posts.
+  if (partner === "discovercars") {
+    return discoverCarsUrl(destination || String(query?.pickup_location ?? '') || 'RVN', lang, sid);
+  }
+
+  // ─── Hotels via Worker ────────────────────────────────────────────────
   const params = new URLSearchParams();
   params.set("sid", sid);
 
-  if (destination) {
-    // 🔴 cars käyttää pickup_location=IATA, EI ss:ää — ss=IATA valuu EB:n
-    // ?location=-tekstihakuun, jonka EB pudottaa tyhjäksi etusivuksi (3.8.2026).
-    if (partner === "cars") params.set('pickup_location', destination);
-    else params.set('ss', anchorHotelsSs(partner, destination));
-  }
+  if (destination) params.set('ss', anchorHotelsSs(partner, destination));
 
   if (partner === "hotels" || partner === "hotels-seasonal" || partner === "hotels-budget") {
     params.set("locale", HOTELS_LOCALE[lang]);
-  } else if (partner === "cars") {
-    params.set("lang", CARS_LANG[lang]);
   }
 
   if (query) {
@@ -294,15 +281,17 @@ function buildPropertySearchLang(lang: Lang = "en") {
   };
 }
 
-// ─── EconomyBookings (cars) ──────────────────────────────────────────────────
+// ─── Car hire (DiscoverCars, per airport) ────────────────────────────────────
 function buildCarsLang(lang: Lang = "en") {
   return {
-  fromHelsinki: buildAffiliateUrl({ partner: 'cars', sid: 'cars_helsinki', query: { pickup_location: 'HEL' }, lang }),
-  fromRovaniemi: buildAffiliateUrl({ partner: 'cars', sid: 'cars_rovaniemi', query: { pickup_location: 'RVN' }, lang }),
-  fromKittila: buildAffiliateUrl({ partner: 'cars', sid: 'cars_kittila', query: { pickup_location: 'KTT' }, lang }),
-  fromIvalo: buildAffiliateUrl({ partner: 'cars', sid: 'cars_ivalo', query: { pickup_location: 'IVL' }, lang }),
-  fromKuusamo: buildAffiliateUrl({ partner: 'cars', sid: 'cars_kuusamo', query: { pickup_location: 'KAO' }, lang }),
-  generic: buildAffiliateUrl({ partner: 'cars', sid: 'cars_generic', lang }),
+  fromHelsinki: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_helsinki', destination: 'HEL', lang }),
+  fromRovaniemi: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_rovaniemi', destination: 'RVN', lang }),
+  fromKittila: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_kittila', destination: 'KTT', lang }),
+  fromIvalo: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_ivalo', destination: 'IVL', lang }),
+  fromKuusamo: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_kuusamo', destination: 'KAO', lang }),
+  // Enontekiö has no DiscoverCars page: the link opens Kittilä, the nearest airport that has one
+  // (the Worker does the same). The sid is the one this link had before the switch.
+  fromEnontekio: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_generic', destination: 'ENF', lang }),
   };
 }
 

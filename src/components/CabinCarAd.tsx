@@ -14,10 +14,13 @@ import { BY, PICTURED } from './PhotoMark'
  * THIS page's reader needs the product right now, the options are shown as separate
  * measurable clicks, and the context (airport by resort) is carried into the Worker link.
  *
- * Four airport pills → go.laplandvibes.com/go/cars?pickup_location=<IATA>, each with its
- * own sid (home_cars_ktt …), so the click log tells which resort's readers rent cars.
- * ENF (Enontekiö) is not offered: EconomyBookings has no inventory there (Worker aliases
- * it to KTT anyway). No prices in copy — they are on the results page before booking.
+ * Four airport pills → go.laplandvibes.com/go/discovercars?pickup_location=<IATA> (DiscoverCars
+ * since 29.11.2026, Vesa: every car-rental button; the airport page in the reader's language,
+ * lib/discoverCars.ts), each with its own sid (home_cars_ktt …), so the click log tells which
+ * resort's readers rent cars. ENF (Enontekiö) is not offered: DiscoverCars has no page for it
+ * (the Worker sends it to KTT). No prices in copy: they are on DiscoverCars before booking.
+ * No partner logo: the DiscoverCars programme forbids combining its logo with our graphics, so
+ * the name is plain text.
  */
 
 type Copy = {
@@ -196,15 +199,7 @@ export default function CabinCarAd({ className = '' }: { className?: string }) {
               {c.eyebrow}
             </p>
           </div>
-          <img
-            src="/images/partners/economybookings.svg"
-            alt="EconomyBookings"
-            width={260}
-            height={80}
-            loading="lazy"
-            decoding="async"
-            className="h-10 sm:h-12 w-auto max-w-[200px] shrink-0 self-start"
-          />
+          <span className="font-heading text-2xl sm:text-3xl text-night tracking-wide shrink-0 self-start">DiscoverCars</span>
         </div>
 
         <h3 className="font-heading text-2xl sm:text-3xl text-night tracking-wide leading-tight mb-3 max-w-2xl text-balance">
@@ -219,14 +214,14 @@ export default function CabinCarAd({ className = '' }: { className?: string }) {
         <ul className="flex flex-wrap gap-2.5">
           {AIRPORTS.map((iata, i) => {
             const sid = `home_cars_${iata.toLowerCase()}`
-            const href = buildAffiliateUrl({ partner: 'cars', sid, query: { pickup_location: iata }, lang })
+            const href = buildAffiliateUrl({ partner: 'discovercars', sid, destination: iata, lang })
             return (
               <li key={iata}>
                 <a
                   href={href}
                   target="_blank"
                   rel="sponsored nofollow noopener"
-                  onClick={() => trackAffiliateClick('cars', `stay_ad:${sid}`, href)}
+                  onClick={() => trackAffiliateClick('discovercars', `stay_ad:${sid}`, href)}
                   className="group inline-flex min-h-11 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold text-night no-underline transition-colors hover:text-white"
                   style={{ borderColor: `${ACCENT}66`, background: `${ACCENT}0F` }}
                   onMouseEnter={(e) => { e.currentTarget.style.background = ACCENT }}

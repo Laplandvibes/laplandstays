@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "アフィリエイトの独立性",
-        "body": "LaplandStaysは、パートナーリンク（ホテルはAdtraction経由のSemboとTrip.com、レンタカーはTravelpayouts経由のEconomyBookings、アクティビティはGetYourGuide）を通じた予約からアフィリエイト手数料を得ています。手数料率はパートナープログラム全体でほぼ同程度のため、どの施設を推薦するかには影響しません。正解であればアフィリエイト外の事業者（鉄道のVRなど）も推薦します。例は/transportページをご覧ください。"
+        "body": "LaplandStaysは、パートナーリンク（ホテルはAdtraction経由のSemboとTrip.com、レンタカーはTravelpayouts経由のDiscoverCars、アクティビティはGetYourGuide）を通じた予約からアフィリエイト手数料を得ています。手数料率はパートナープログラム全体でほぼ同程度のため、どの施設を推薦するかには影響しません。正解であればアフィリエイト外の事業者（鉄道のVRなど）も推薦します。例は/transportページをご覧ください。"
       },
       {
         "title": "訂正は明示、こっそり修正はしない",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "パートナーの在庫が不完全な場合の直接的な料金確認（例：カクスラウッタネン自社予約、レヴィ・イグル、オーロラ・ヴィレッジ）。"
       },
       {
-        "label": "EconomyBookings(Travelpayouts)",
+        "label": "DiscoverCars(Travelpayouts)",
         "use": "KTT / RVN / IVL各空港およびヘルシンキ片道ピックアップのレンタカー料金。"
       },
       {

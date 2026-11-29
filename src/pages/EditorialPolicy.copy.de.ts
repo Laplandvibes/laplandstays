@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Partner-Unabhängigkeit",
-        "body": "LaplandStays erzielt eine Partnerprovision auf Buchungen über Partnerlinks (Sembo via Adtraction und Trip.com für Hotels, EconomyBookings via Travelpayouts für Mietwagen, GetYourGuide für Aktivitäten). Der Provisionssatz ist im Partnerprogramm ähnlich, sodass er keinen Einfluss darauf hat, welche Unterkünfte empfohlen werden. Ein nicht-affiliierter Anbieter wird ebenfalls empfohlen (z. B. VR für Züge), wenn er die richtige Antwort ist, siehe die /transport-Seite als Beispiel."
+        "body": "LaplandStays erzielt eine Partnerprovision auf Buchungen über Partnerlinks (Sembo via Adtraction und Trip.com für Hotels, DiscoverCars via Travelpayouts für Mietwagen, GetYourGuide für Aktivitäten). Der Provisionssatz ist im Partnerprogramm ähnlich, sodass er keinen Einfluss darauf hat, welche Unterkünfte empfohlen werden. Ein nicht-affiliierter Anbieter wird ebenfalls empfohlen (z. B. VR für Züge), wenn er die richtige Antwort ist, siehe die /transport-Seite als Beispiel."
       },
       {
         "title": "Korrekturen, keine stillen Änderungen",
@@ -42,7 +42,7 @@ const copy: PageCopy = {
         "use": "Direkte Preisprüfung, wenn das Partner-Kontingent unvollständig ist (z. B. Kakslauttanen-Eigenbuchung, Levin Iglut, Aurora Village)."
       },
       {
-        "label": "EconomyBookings (Travelpayouts)",
+        "label": "DiscoverCars (Travelpayouts)",
         "use": "Mietwagenpreise ab den Flughäfen KTT / RVN / IVL und Helsinki-Einweg-Abholungen."
       },
       {

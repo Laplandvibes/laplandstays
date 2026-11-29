@@ -37,7 +37,7 @@ const copy: PageCopy = {
     comboKicker: 'Combinazione treno + noleggio',
     comboBody: 'Molti viaggiatori prendono il notturno fino a Rovaniemi, ritirano l\'auto a noleggio in stazione e guidano fino al cottage. Si risparmia un volo, si gode il fascino del treno e si hanno le ruote per il resto del viaggio.',
     carAtRvn: 'Auto a noleggio a Rovaniemi',
-    verifiedRates: 'EconomyBookings · tariffe verificate',
+    carsVia: 'Autonoleggio tramite DiscoverCars',
     carEyebrow: 'In auto',
     carH2: 'Quando conviene noleggiare l\'auto',
     yesTitle: 'Sì, noleggi se',
