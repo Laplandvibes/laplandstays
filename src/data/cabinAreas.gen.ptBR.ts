@@ -31,6 +31,7 @@ export const cabinAreas = {
       "Levin hiihtäjä, Levi (Kittilä), a menos de 1 km de Levi: para 10 pessoas, 5 quartos, 170 m², 4 estrelas.",
       "Levin kunkku c11, Levi (Kittilä), a menos de 1 km de Levi: para 10 pessoas, 3 quartos, 97 m², 4 estrelas.",
       "Lumilinna, Levi (Kittilä), a cerca de 4 km de Levi: para 10 pessoas, 3 quartos, 90 m², 4 estrelas.",
+      "Kiehislevi a, Levi (Kittilä), a cerca de 1 km de Levi: para 9 pessoas, 2 quartos, 77 m², 4 estrelas.",
       "Levin hetki b, Levi (Kittilä), a cerca de 3 km de Levi: para 9 pessoas, 3 quartos, 90 m², 4 estrelas.",
       "Aspilevi, Levi (Kittilä), a cerca de 2 km de Levi: para 8 pessoas, 2 quartos, 117 m², 4 estrelas.",
       "Atrin suvanto a, Levi (Kittilä), a cerca de 1 km de Levi: para 8 pessoas, 3 quartos, 130 m², 4 estrelas.",
@@ -65,13 +66,12 @@ export const cabinAreas = {
       "Villa valoki, Levi (Kittilä), a menos de 1 km de Levi: para 7 pessoas, 2 quartos, 61 m², 4 estrelas.",
       "Cranberry c23, Levi (Kittilä), a menos de 1 km de Levi: para 6 pessoas, 2 quartos, 54 m², 4 estrelas.",
       "Halla, Levi (Kittilä), a cerca de 2 km de Levi: para 6 pessoas, 2 quartos, 76 m², 4 estrelas.",
-      "Kolorakka 1, Levi (Kittilä), a cerca de 2 km de Levi: para 6 pessoas, 2 quartos, 50 m², 4 estrelas.",
-      "Kotkanpesä, Levi (Kittilä), a cerca de 2 km de Levi: para 6 pessoas, 2 quartos, 83 m², 4 estrelas."
+      "Kolorakka 1, Levi (Kittilä), a cerca de 2 km de Levi: para 6 pessoas, 2 quartos, 50 m², 4 estrelas."
     ]
   },
   "yllas": {
     "title": "Cabanas em Ylläs",
-    "intro": "Cabanas em Ylläs: 272 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Ylläs: 253 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), a cerca de 2 km de Äkäslompolo: para 8 pessoas, 2 quartos, 127 m², 5 estrelas.",
       "Vanamoinen, Ylläsjärvi (Kolari), a cerca de 3 km de Ylläsjärvi: para 6 pessoas, 3 quartos, 120 m², 5 estrelas.",
@@ -95,7 +95,6 @@ export const cabinAreas = {
       "Nordic chalet 9506, Ylläsjärvi (Kolari), a cerca de 4 km de Ylläsjärvi: para 8 pessoas, 2 quartos, 77 m², 4 estrelas.",
       "Onnela, Äkäslompolo (Kolari), a cerca de 1 km de Äkäslompolo: para 8 pessoas, 4 quartos, 150 m², 4 estrelas.",
       "Rölli 2, Äkäslompolo (Kolari), a cerca de 2 km de Äkäslompolo: para 8 pessoas, 3 quartos, 127 m², 4 estrelas.",
-      "Ski chalets 6405, Ylläsjärvi (Kolari), a cerca de 4 km de Ylläsjärvi: para 8 pessoas, 3 quartos, 73 m², 4 estrelas.",
       "Ski chalets 7305, Ylläsjärvi (Kolari), a cerca de 4 km de Ylläsjärvi: para 8 pessoas, 3 quartos, 91 m², 4 estrelas.",
       "Villa aava, Ylläsjärvi (Kolari), a cerca de 3 km de Ylläsjärvi: para 8 pessoas, 2 quartos, 90 m², 4 estrelas.",
       "Villa jussi, Äkäslompolo (Kolari), a cerca de 1 km de Äkäslompolo: para 8 pessoas, 3 quartos, 124 m², 4 estrelas.",
@@ -132,12 +131,13 @@ export const cabinAreas = {
       "Ylläs mustikka b, Ylläsjärvi (Kolari), a cerca de 3 km de Ylläsjärvi: para 6 pessoas, 1 quarto, 70 m², 4 estrelas.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), a cerca de 4 km de Ylläsjärvi: para 6 pessoas, 3 quartos, 108 m², 4 estrelas.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), a cerca de 2 km de Ylläsjärvi: para 6 pessoas, 1 quarto, 66 m², 4 estrelas.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), a cerca de 1 km de Äkäslompolo: para 6 pessoas, 1 quarto, 70 m², 4 estrelas."
+      "Villa hytönen 2, Äkäslompolo (Kolari), a cerca de 1 km de Äkäslompolo: para 6 pessoas, 1 quarto, 70 m², 4 estrelas.",
+      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), a cerca de 3 km de Ylläsjärvi: para 6 pessoas, 2 quartos, 51 m², 4 estrelas."
     ]
   },
   "ruka": {
     "title": "Cabanas em Ruka",
-    "intro": "Cabanas em Ruka: 246 cabanas da Lomarengas para alugar em Ruka e a até 10 km do vilarejo de Ruka, e outras 65 mais afastadas, na região de lagos de Kuusamo. Para cada cabana, a distância até Ruka, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Ruka: 251 cabanas da Lomarengas para alugar em Ruka e a até 10 km do vilarejo de Ruka, e outras 65 mais afastadas, na região de lagos de Kuusamo. Para cada cabana, a distância até Ruka, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 14 pessoas, 4 quartos, 300 m², 5 estrelas.",
       "Holy lake chalet b, Kuusamo, a cerca de 5 km de Ruka: para 10 pessoas, 4 quartos, 320 m², 5 estrelas.",
@@ -167,6 +167,7 @@ export const cabinAreas = {
       "Rukan tunturituuli, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 9 pessoas, 3 quartos, 120 m², 4 estrelas.",
       "Villa lumimarja, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 9 pessoas, 4 quartos, 99 m², 4 estrelas.",
       "Harmaja, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 8 pessoas, 2 quartos, 107 m², 4 estrelas.",
+      "Jussintupa, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 8 pessoas, 2 quartos, 80 m², 4 estrelas.",
       "Kelotorppa b, Ruka (Kuusamo), a cerca de 1 km de Ruka: para 8 pessoas, 2 quartos, 95 m², 4 estrelas.",
       "Kelovarila, Kuusamo, a cerca de 7 km de Ruka: para 8 pessoas, 2 quartos, 74 m², 4 estrelas.",
       "Lana-tupa, Ruka (Kuusamo), a menos de 1 km de Ruka: para 8 pessoas, 3 quartos, 89 m², 4 estrelas.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Villa rytilampi b, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 8 pessoas, 3 quartos, 105 m², 4 estrelas.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), a menos de 1 km de Ruka: para 7 pessoas, 3 quartos, 64 m², 4 estrelas.",
       "Kesäjärventie 41 as.3, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 7 pessoas, 3 quartos, 74 m², 4 estrelas.",
-      "Ritula, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 7 pessoas, 2 quartos, 70 m², 4 estrelas.",
-      "Rukan rusti, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 7 pessoas, 2 quartos, 90 m², 4 estrelas."
+      "Ritula, Ruka (Kuusamo), a cerca de 2 km de Ruka: para 7 pessoas, 2 quartos, 70 m², 4 estrelas."
     ]
   },
   "saariselka": {
     "title": "Cabanas em Saariselkä",
-    "intro": "Cabanas em Saariselkä: 278 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Saariselkä: 287 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 12 pessoas, 6 quartos, 254 m², 5 estrelas.",
       "Kairapolanne b, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 10 pessoas, 5 quartos, 205 m², 5 estrelas.",
@@ -242,13 +242,14 @@ export const cabinAreas = {
       "Kelowaskooli, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 3 quartos, 110 m², 4 estrelas.",
       "Kiehinen 2, Saariselkä (Inari), a cerca de 1 km de Saariselkä: para 8 pessoas, 2 quartos, 85 m², 4 estrelas.",
       "Kotka a, Saariselkä (Inari), a cerca de 1 km de Saariselkä: para 8 pessoas, 3 quartos, 103 m², 4 estrelas.",
+      "Lomarati 8, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 4 quartos, 155 m², 4 estrelas.",
       "Moitakuru a23, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 4 quartos, 85 m², 4 estrelas.",
       "Nilikuru e 12, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 3 quartos, 100 m², 4 estrelas.",
       "Sokosti, Saariselkä (Inari), a cerca de 3 km de Saariselkä: para 8 pessoas, 2 quartos, 86 m², 4 estrelas.",
       "Teerenpesue a 5, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 3 quartos, 100 m², 4 estrelas.",
       "Villa kajo, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 4 quartos, 174 m², 4 estrelas.",
-      "Vuolkuma a, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 4 quartos, 150 m², 4 estrelas.",
       "Kotka b, Saariselkä (Inari), a cerca de 1 km de Saariselkä: para 8 pessoas, 3 quartos, 103 m², 4 estrelas.",
+      "Vuolkuma a, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 8 pessoas, 4 quartos, 150 m², 4 estrelas.",
       "Karhu a, Saariselkä (Inari), a cerca de 1 km de Saariselkä: para 7 pessoas, 3 quartos, 109 m², 4 estrelas.",
       "Kelotähti 1 a8, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 7 pessoas, 2 quartos, 75 m², 4 estrelas.",
       "Vahtamantie 8 b, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 7 pessoas, 4 quartos, 90 m², 4 estrelas.",
@@ -259,17 +260,16 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), a cerca de 1 km de Saariselkä: para 7 pessoas, 3 quartos, 109 m², 4 estrelas.",
       "Kirakka-huoneisto, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 68 m², 4 estrelas.",
       "Laanitovi, Saariselkä (Inari), a cerca de 3 km de Saariselkä: para 6 pessoas, 2 quartos, 67 m², 4 estrelas.",
-      "Lomarati 4, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 54 m², 4 estrelas.",
+      "Lomarati 1, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 60 m², 4 estrelas.",
       "Nilikuru f15, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 63 m², 4 estrelas.",
       "Kauniskelo b, Saariselkä (Inari), a cerca de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 80 m², 4 estrelas.",
       "Nilikuru f16, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 76 m², 4 estrelas.",
-      "Nilikuru g18, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 74 m², 4 estrelas.",
-      "Pikku-tieva, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 3 quartos, 80 m², 4 estrelas."
+      "Nilikuru g18, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 6 pessoas, 2 quartos, 74 m², 4 estrelas."
     ]
   },
   "pyha-luosto": {
     "title": "Cabanas em Pyhä e Luosto",
-    "intro": "Cabanas em Pyhä e Luosto: 99 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Pyhä e Luosto: 98 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Pyhän kivi, Pyhä (Pelkosenniemi), a cerca de 2 km de Pyhä: para 14 pessoas, 6 quartos, 300 m², 5 estrelas.",
       "Satukero, Pyhä (Pelkosenniemi), a cerca de 2 km de Pyhä: para 14 pessoas, 5 quartos, 190 m², 5 estrelas.",
@@ -285,7 +285,6 @@ export const cabinAreas = {
       "Lumi b 10, Pyhä (Pelkosenniemi), a menos de 1 km de Pyhä: para 3 pessoas, 1 quarto, 42 m², 5 estrelas.",
       "Pikkuhippu, Pyhä (Pelkosenniemi), a menos de 1 km de Pyhä: para 2 pessoas, 1 quarto, 42 m², 5 estrelas.",
       "Holy rock, Pyhä (Pelkosenniemi), a cerca de 1 km de Pyhä: para 19 pessoas, 5 quartos, 225 m², 4 estrelas.",
-      "Luoston väärtin kammi, Luosto (Sodankylä), a menos de 1 km de Luosto: para 14 pessoas, 1 quarto, 126 m², 4 estrelas.",
       "Tervakko, Sodankylä, a cerca de 9 km de Luosto: para 14 pessoas, 6 quartos, 201 m², 4 estrelas.",
       "Pyhän huave, Pyhä (Pelkosenniemi), a cerca de 1 km de Pyhä: para 11 pessoas, 4 quartos, 165 m², 4 estrelas.",
       "Villa heksa, Pyhä (Pelkosenniemi), a cerca de 2 km de Pyhä: para 11 pessoas, 5 quartos, 172 m², 4 estrelas.",
@@ -330,7 +329,8 @@ export const cabinAreas = {
       "Pyhä-kohu, Pyhä (Pelkosenniemi), a cerca de 1 km de Pyhä: para 7 pessoas, 1 quarto, 64 m², 3 estrelas.",
       "Ummelo, Pyhä (Pelkosenniemi), a cerca de 4 km de Pyhä: para 7 pessoas, 3 quartos, 84 m², 3 estrelas.",
       "Aslakin helmi a, Pyhä (Pelkosenniemi), a cerca de 3 km de Pyhä: para 6 pessoas, 60 m², 3 estrelas.",
-      "Hopukka a2, Luosto (Sodankylä), a cerca de 1 km de Luosto: para 6 pessoas, 2 quartos, 52 m², 3 estrelas."
+      "Hopukka a2, Luosto (Sodankylä), a cerca de 1 km de Luosto: para 6 pessoas, 2 quartos, 52 m², 3 estrelas.",
+      "Luostonseita 3, Luosto (Sodankylä), a menos de 1 km de Luosto: para 8 pessoas, 2 quartos, 61 m², 3 estrelas."
     ]
   },
   "rovaniemi": {
@@ -389,8 +389,8 @@ export const cabinAreas = {
     "intro": "Cabanas em Enontekiö: 58 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), a cerca de 5 km de Raattama: para 10 pessoas, 3 quartos, 200 m², 4 estrelas.",
-      "Loimu, Enontekiö, a cerca de 6 km de Kilpisjärvi: para 8 pessoas, 3 quartos, 88 m², 4 estrelas.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), a cerca de 5 km de Kilpisjärvi: para 6 pessoas, 2 quartos, 101 m², 4 estrelas.",
+      "Loimu, Enontekiö, a cerca de 6 km de Kilpisjärvi: para 6 pessoas, 3 quartos, 88 m², 4 estrelas.",
       "Saanan helmi, Enontekiö, a cerca de 6 km de Kilpisjärvi: para 6 pessoas, 3 quartos, 88 m², 4 estrelas.",
       "Saanan taika, Enontekiö, a cerca de 6 km de Kilpisjärvi: para 6 pessoas, 3 quartos, 88 m², 4 estrelas.",
       "Villa anna, Raattama (Enontekiö), a cerca de 5 km de Raattama: para 6 pessoas, 2 quartos, 114 m², 4 estrelas.",
@@ -535,7 +535,7 @@ export const cabinAreas = {
   },
   "salla": {
     "title": "Cabanas em Salla",
-    "intro": "Cabanas em Salla: 56 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Salla: 57 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), a cerca de 2 km do Sallatunturi: para 10 pessoas, 3 quartos, 164 m², 4 estrelas.",
       "Rantahovi, Sallatunturi (Salla), a cerca de 1 km do Sallatunturi: para 10 pessoas, 3 quartos, 150 m², 4 estrelas.",
@@ -577,9 +577,10 @@ export const cabinAreas = {
       "Kelokota, Sallatunturi (Salla), a cerca de 1 km do Sallatunturi: para 4 pessoas, 1 quarto, 62 m², 3 estrelas.",
       "Keselmäkangas, Sallatunturi (Salla), a cerca de 2 km do Sallatunturi: para 4 pessoas, 55 m², 3 estrelas.",
       "Kymppi, Sallatunturi (Salla), a cerca de 1 km do Sallatunturi: para 4 pessoas, 1 quarto, 55 m², 3 estrelas.",
+      "Little reindeer&apos;s cottage, Sallatunturi (Salla), a menos de 1 km do Sallatunturi: para 4 pessoas, 1 quarto, 60 m², 3 estrelas.",
       "Lomaväinö 13, Salla, a cerca de 4 km do vilarejo de Salla: para 4 pessoas, 36 m², 3 estrelas.",
-      "Samruam b aurora cabin, Sallatunturi (Salla), a menos de 1 km do Sallatunturi: para 4 pessoas, 32 m², 3 estrelas.",
       "Susitupa 6, Sallatunturi (Salla), a menos de 1 km do Sallatunturi: para 6 pessoas, 1 quarto, 47 m², 3 estrelas.",
+      "Samruam b aurora cabin, Sallatunturi (Salla), a menos de 1 km do Sallatunturi: para 4 pessoas, 32 m², 3 estrelas.",
       "The cozy loggers suite, Salla, a menos de 1 km do vilarejo de Salla: para 4 pessoas, 1 quarto, 68 m², 3 estrelas.",
       "Luppokero, Sallatunturi (Salla), a cerca de 2 km do Sallatunturi: para 2 pessoas, 1 quarto, 75 m², 3 estrelas.",
       "Kelloselkä a, Salla, a cerca de 15 km do vilarejo de Salla: para 6 pessoas, 2 quartos, 65 m², 3 estrelas.",
@@ -721,7 +722,7 @@ export const cabinAreas = {
     "intro": "Cabanas em Sodankylä: 13 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, a cerca de 11 km do vilarejo de Sodankylä: para 5 pessoas, 2 quartos, 80 m², 3 estrelas.",
-      "Luonnonrauha a, Sodankylä, a cerca de 33 km do vilarejo de Sodankylä: para 6 pessoas, 1 quarto, 60 m², 3 estrelas.",
+      "Luonnonrauha a, Sodankylä, a cerca de 33 km do vilarejo de Sodankylä: para 6 pessoas, 1 quarto, 80 m², 3 estrelas.",
       "Lysthilä 4a, Sodankylä, a cerca de 33 km do vilarejo de Sodankylä: para 7 pessoas, 2 quartos, 81 m², 3 estrelas.",
       "Misskiss, Sodankylä, a cerca de 47 km do vilarejo de Sodankylä: para 5 pessoas, 25 m², 1 estrela.",
       "Mokko-mökki, Sodankylä, a cerca de 48 km do vilarejo de Sodankylä: para 5 pessoas, 2 quartos, 75 m², 3 estrelas.",

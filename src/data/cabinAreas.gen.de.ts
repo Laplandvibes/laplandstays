@@ -31,6 +31,7 @@ export const cabinAreas = {
       "Levin hiihtäjä, Levi (Kittilä), unter 1 km von Levi: 10 Personen, 5 Schlafzimmer, 170 m², 4 Sterne.",
       "Levin kunkku c11, Levi (Kittilä), unter 1 km von Levi: 10 Personen, 3 Schlafzimmer, 97 m², 4 Sterne.",
       "Lumilinna, Levi (Kittilä), etwa 4 km von Levi: 10 Personen, 3 Schlafzimmer, 90 m², 4 Sterne.",
+      "Kiehislevi a, Levi (Kittilä), etwa 1 km von Levi: 9 Personen, 2 Schlafzimmer, 77 m², 4 Sterne.",
       "Levin hetki b, Levi (Kittilä), etwa 3 km von Levi: 9 Personen, 3 Schlafzimmer, 90 m², 4 Sterne.",
       "Aspilevi, Levi (Kittilä), etwa 2 km von Levi: 8 Personen, 2 Schlafzimmer, 117 m², 4 Sterne.",
       "Atrin suvanto a, Levi (Kittilä), etwa 1 km von Levi: 8 Personen, 3 Schlafzimmer, 130 m², 4 Sterne.",
@@ -65,13 +66,12 @@ export const cabinAreas = {
       "Villa valoki, Levi (Kittilä), unter 1 km von Levi: 7 Personen, 2 Schlafzimmer, 61 m², 4 Sterne.",
       "Cranberry c23, Levi (Kittilä), unter 1 km von Levi: 6 Personen, 2 Schlafzimmer, 54 m², 4 Sterne.",
       "Halla, Levi (Kittilä), etwa 2 km von Levi: 6 Personen, 2 Schlafzimmer, 76 m², 4 Sterne.",
-      "Kolorakka 1, Levi (Kittilä), etwa 2 km von Levi: 6 Personen, 2 Schlafzimmer, 50 m², 4 Sterne.",
-      "Kotkanpesä, Levi (Kittilä), etwa 2 km von Levi: 6 Personen, 2 Schlafzimmer, 83 m², 4 Sterne."
+      "Kolorakka 1, Levi (Kittilä), etwa 2 km von Levi: 6 Personen, 2 Schlafzimmer, 50 m², 4 Sterne."
     ]
   },
   "yllas": {
     "title": "Ferienhäuser in Ylläs",
-    "intro": "Ferienhäuser in Ylläs: 272 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
+    "intro": "Ferienhäuser in Ylläs: 253 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), etwa 2 km von Äkäslompolo: 8 Personen, 2 Schlafzimmer, 127 m², 5 Sterne.",
       "Vanamoinen, Ylläsjärvi (Kolari), etwa 3 km von Ylläsjärvi: 6 Personen, 3 Schlafzimmer, 120 m², 5 Sterne.",
@@ -95,7 +95,6 @@ export const cabinAreas = {
       "Nordic chalet 9506, Ylläsjärvi (Kolari), etwa 4 km von Ylläsjärvi: 8 Personen, 2 Schlafzimmer, 77 m², 4 Sterne.",
       "Onnela, Äkäslompolo (Kolari), etwa 1 km von Äkäslompolo: 8 Personen, 4 Schlafzimmer, 150 m², 4 Sterne.",
       "Rölli 2, Äkäslompolo (Kolari), etwa 2 km von Äkäslompolo: 8 Personen, 3 Schlafzimmer, 127 m², 4 Sterne.",
-      "Ski chalets 6405, Ylläsjärvi (Kolari), etwa 4 km von Ylläsjärvi: 8 Personen, 3 Schlafzimmer, 73 m², 4 Sterne.",
       "Ski chalets 7305, Ylläsjärvi (Kolari), etwa 4 km von Ylläsjärvi: 8 Personen, 3 Schlafzimmer, 91 m², 4 Sterne.",
       "Villa aava, Ylläsjärvi (Kolari), etwa 3 km von Ylläsjärvi: 8 Personen, 2 Schlafzimmer, 90 m², 4 Sterne.",
       "Villa jussi, Äkäslompolo (Kolari), etwa 1 km von Äkäslompolo: 8 Personen, 3 Schlafzimmer, 124 m², 4 Sterne.",
@@ -132,12 +131,13 @@ export const cabinAreas = {
       "Ylläs mustikka b, Ylläsjärvi (Kolari), etwa 3 km von Ylläsjärvi: 6 Personen, 1 Schlafzimmer, 70 m², 4 Sterne.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), etwa 4 km von Ylläsjärvi: 6 Personen, 3 Schlafzimmer, 108 m², 4 Sterne.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), etwa 2 km von Ylläsjärvi: 6 Personen, 1 Schlafzimmer, 66 m², 4 Sterne.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), etwa 1 km von Äkäslompolo: 6 Personen, 1 Schlafzimmer, 70 m², 4 Sterne."
+      "Villa hytönen 2, Äkäslompolo (Kolari), etwa 1 km von Äkäslompolo: 6 Personen, 1 Schlafzimmer, 70 m², 4 Sterne.",
+      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), etwa 3 km von Ylläsjärvi: 6 Personen, 2 Schlafzimmer, 51 m², 4 Sterne."
     ]
   },
   "ruka": {
     "title": "Ferienhäuser in Ruka",
-    "intro": "Ferienhäuser in Ruka: Lomarengas bietet 246 Ferienhäuser in Ruka und bis zu 10 km vom Ort Ruka entfernt sowie 65 weitere in der Seenlandschaft von Kuusamo. Entfernung nach Ruka, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
+    "intro": "Ferienhäuser in Ruka: Lomarengas bietet 251 Ferienhäuser in Ruka und bis zu 10 km vom Ort Ruka entfernt sowie 65 weitere in der Seenlandschaft von Kuusamo. Entfernung nach Ruka, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), etwa 2 km von Ruka: 14 Personen, 4 Schlafzimmer, 300 m², 5 Sterne.",
       "Holy lake chalet b, Kuusamo, etwa 5 km von Ruka: 10 Personen, 4 Schlafzimmer, 320 m², 5 Sterne.",
@@ -167,6 +167,7 @@ export const cabinAreas = {
       "Rukan tunturituuli, Ruka (Kuusamo), etwa 2 km von Ruka: 9 Personen, 3 Schlafzimmer, 120 m², 4 Sterne.",
       "Villa lumimarja, Ruka (Kuusamo), etwa 2 km von Ruka: 9 Personen, 4 Schlafzimmer, 99 m², 4 Sterne.",
       "Harmaja, Ruka (Kuusamo), etwa 2 km von Ruka: 8 Personen, 2 Schlafzimmer, 107 m², 4 Sterne.",
+      "Jussintupa, Ruka (Kuusamo), etwa 2 km von Ruka: 8 Personen, 2 Schlafzimmer, 80 m², 4 Sterne.",
       "Kelotorppa b, Ruka (Kuusamo), etwa 1 km von Ruka: 8 Personen, 2 Schlafzimmer, 95 m², 4 Sterne.",
       "Kelovarila, Kuusamo, etwa 7 km von Ruka: 8 Personen, 2 Schlafzimmer, 74 m², 4 Sterne.",
       "Lana-tupa, Ruka (Kuusamo), unter 1 km von Ruka: 8 Personen, 3 Schlafzimmer, 89 m², 4 Sterne.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Villa rytilampi b, Ruka (Kuusamo), etwa 2 km von Ruka: 8 Personen, 3 Schlafzimmer, 105 m², 4 Sterne.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), unter 1 km von Ruka: 7 Personen, 3 Schlafzimmer, 64 m², 4 Sterne.",
       "Kesäjärventie 41 as.3, Ruka (Kuusamo), etwa 2 km von Ruka: 7 Personen, 3 Schlafzimmer, 74 m², 4 Sterne.",
-      "Ritula, Ruka (Kuusamo), etwa 2 km von Ruka: 7 Personen, 2 Schlafzimmer, 70 m², 4 Sterne.",
-      "Rukan rusti, Ruka (Kuusamo), etwa 2 km von Ruka: 7 Personen, 2 Schlafzimmer, 90 m², 4 Sterne."
+      "Ritula, Ruka (Kuusamo), etwa 2 km von Ruka: 7 Personen, 2 Schlafzimmer, 70 m², 4 Sterne."
     ]
   },
   "saariselka": {
     "title": "Ferienhäuser in Saariselkä",
-    "intro": "Ferienhäuser in Saariselkä: 278 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
+    "intro": "Ferienhäuser in Saariselkä: 287 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), unter 1 km von Saariselkä: 12 Personen, 6 Schlafzimmer, 254 m², 5 Sterne.",
       "Kairapolanne b, Saariselkä (Inari), unter 1 km von Saariselkä: 10 Personen, 5 Schlafzimmer, 205 m², 5 Sterne.",
@@ -242,13 +242,14 @@ export const cabinAreas = {
       "Kelowaskooli, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 3 Schlafzimmer, 110 m², 4 Sterne.",
       "Kiehinen 2, Saariselkä (Inari), etwa 1 km von Saariselkä: 8 Personen, 2 Schlafzimmer, 85 m², 4 Sterne.",
       "Kotka a, Saariselkä (Inari), etwa 1 km von Saariselkä: 8 Personen, 3 Schlafzimmer, 103 m², 4 Sterne.",
+      "Lomarati 8, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 4 Schlafzimmer, 155 m², 4 Sterne.",
       "Moitakuru a23, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 4 Schlafzimmer, 85 m², 4 Sterne.",
       "Nilikuru e 12, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 3 Schlafzimmer, 100 m², 4 Sterne.",
       "Sokosti, Saariselkä (Inari), etwa 3 km von Saariselkä: 8 Personen, 2 Schlafzimmer, 86 m², 4 Sterne.",
       "Teerenpesue a 5, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 3 Schlafzimmer, 100 m², 4 Sterne.",
       "Villa kajo, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 4 Schlafzimmer, 174 m², 4 Sterne.",
-      "Vuolkuma a, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 4 Schlafzimmer, 150 m², 4 Sterne.",
       "Kotka b, Saariselkä (Inari), etwa 1 km von Saariselkä: 8 Personen, 3 Schlafzimmer, 103 m², 4 Sterne.",
+      "Vuolkuma a, Saariselkä (Inari), unter 1 km von Saariselkä: 8 Personen, 4 Schlafzimmer, 150 m², 4 Sterne.",
       "Karhu a, Saariselkä (Inari), etwa 1 km von Saariselkä: 7 Personen, 3 Schlafzimmer, 109 m², 4 Sterne.",
       "Kelotähti 1 a8, Saariselkä (Inari), unter 1 km von Saariselkä: 7 Personen, 2 Schlafzimmer, 75 m², 4 Sterne.",
       "Vahtamantie 8 b, Saariselkä (Inari), unter 1 km von Saariselkä: 7 Personen, 4 Schlafzimmer, 90 m², 4 Sterne.",
@@ -259,17 +260,16 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), etwa 1 km von Saariselkä: 7 Personen, 3 Schlafzimmer, 109 m², 4 Sterne.",
       "Kirakka-huoneisto, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 68 m², 4 Sterne.",
       "Laanitovi, Saariselkä (Inari), etwa 3 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 67 m², 4 Sterne.",
-      "Lomarati 4, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 54 m², 4 Sterne.",
+      "Lomarati 1, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 60 m², 4 Sterne.",
       "Nilikuru f15, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 63 m², 4 Sterne.",
       "Kauniskelo b, Saariselkä (Inari), etwa 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 80 m², 4 Sterne.",
       "Nilikuru f16, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 76 m², 4 Sterne.",
-      "Nilikuru g18, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 74 m², 4 Sterne.",
-      "Pikku-tieva, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 3 Schlafzimmer, 80 m², 4 Sterne."
+      "Nilikuru g18, Saariselkä (Inari), unter 1 km von Saariselkä: 6 Personen, 2 Schlafzimmer, 74 m², 4 Sterne."
     ]
   },
   "pyha-luosto": {
     "title": "Ferienhäuser in Pyhä und Luosto",
-    "intro": "Ferienhäuser in Pyhä und Luosto: 99 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
+    "intro": "Ferienhäuser in Pyhä und Luosto: 98 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Pyhän kivi, Pyhä (Pelkosenniemi), etwa 2 km von Pyhä: 14 Personen, 6 Schlafzimmer, 300 m², 5 Sterne.",
       "Satukero, Pyhä (Pelkosenniemi), etwa 2 km von Pyhä: 14 Personen, 5 Schlafzimmer, 190 m², 5 Sterne.",
@@ -285,7 +285,6 @@ export const cabinAreas = {
       "Lumi b 10, Pyhä (Pelkosenniemi), unter 1 km von Pyhä: 3 Personen, 1 Schlafzimmer, 42 m², 5 Sterne.",
       "Pikkuhippu, Pyhä (Pelkosenniemi), unter 1 km von Pyhä: 2 Personen, 1 Schlafzimmer, 42 m², 5 Sterne.",
       "Holy rock, Pyhä (Pelkosenniemi), etwa 1 km von Pyhä: 19 Personen, 5 Schlafzimmer, 225 m², 4 Sterne.",
-      "Luoston väärtin kammi, Luosto (Sodankylä), unter 1 km von Luosto: 14 Personen, 1 Schlafzimmer, 126 m², 4 Sterne.",
       "Tervakko, Sodankylä, etwa 9 km von Luosto: 14 Personen, 6 Schlafzimmer, 201 m², 4 Sterne.",
       "Pyhän huave, Pyhä (Pelkosenniemi), etwa 1 km von Pyhä: 11 Personen, 4 Schlafzimmer, 165 m², 4 Sterne.",
       "Villa heksa, Pyhä (Pelkosenniemi), etwa 2 km von Pyhä: 11 Personen, 5 Schlafzimmer, 172 m², 4 Sterne.",
@@ -330,7 +329,8 @@ export const cabinAreas = {
       "Pyhä-kohu, Pyhä (Pelkosenniemi), etwa 1 km von Pyhä: 7 Personen, 1 Schlafzimmer, 64 m², 3 Sterne.",
       "Ummelo, Pyhä (Pelkosenniemi), etwa 4 km von Pyhä: 7 Personen, 3 Schlafzimmer, 84 m², 3 Sterne.",
       "Aslakin helmi a, Pyhä (Pelkosenniemi), etwa 3 km von Pyhä: 6 Personen, 60 m², 3 Sterne.",
-      "Hopukka a2, Luosto (Sodankylä), etwa 1 km von Luosto: 6 Personen, 2 Schlafzimmer, 52 m², 3 Sterne."
+      "Hopukka a2, Luosto (Sodankylä), etwa 1 km von Luosto: 6 Personen, 2 Schlafzimmer, 52 m², 3 Sterne.",
+      "Luostonseita 3, Luosto (Sodankylä), unter 1 km von Luosto: 8 Personen, 2 Schlafzimmer, 61 m², 3 Sterne."
     ]
   },
   "rovaniemi": {
@@ -389,8 +389,8 @@ export const cabinAreas = {
     "intro": "Ferienhäuser in Enontekiö: 58 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), etwa 5 km von Raattama: 10 Personen, 3 Schlafzimmer, 200 m², 4 Sterne.",
-      "Loimu, Enontekiö, etwa 6 km von Kilpisjärvi: 8 Personen, 3 Schlafzimmer, 88 m², 4 Sterne.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), etwa 5 km von Kilpisjärvi: 6 Personen, 2 Schlafzimmer, 101 m², 4 Sterne.",
+      "Loimu, Enontekiö, etwa 6 km von Kilpisjärvi: 6 Personen, 3 Schlafzimmer, 88 m², 4 Sterne.",
       "Saanan helmi, Enontekiö, etwa 6 km von Kilpisjärvi: 6 Personen, 3 Schlafzimmer, 88 m², 4 Sterne.",
       "Saanan taika, Enontekiö, etwa 6 km von Kilpisjärvi: 6 Personen, 3 Schlafzimmer, 88 m², 4 Sterne.",
       "Villa anna, Raattama (Enontekiö), etwa 5 km von Raattama: 6 Personen, 2 Schlafzimmer, 114 m², 4 Sterne.",
@@ -535,7 +535,7 @@ export const cabinAreas = {
   },
   "salla": {
     "title": "Ferienhäuser in Salla",
-    "intro": "Ferienhäuser in Salla: 56 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
+    "intro": "Ferienhäuser in Salla: 57 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), etwa 2 km von Sallatunturi: 10 Personen, 3 Schlafzimmer, 164 m², 4 Sterne.",
       "Rantahovi, Sallatunturi (Salla), etwa 1 km von Sallatunturi: 10 Personen, 3 Schlafzimmer, 150 m², 4 Sterne.",
@@ -577,9 +577,10 @@ export const cabinAreas = {
       "Kelokota, Sallatunturi (Salla), etwa 1 km von Sallatunturi: 4 Personen, 1 Schlafzimmer, 62 m², 3 Sterne.",
       "Keselmäkangas, Sallatunturi (Salla), etwa 2 km von Sallatunturi: 4 Personen, 55 m², 3 Sterne.",
       "Kymppi, Sallatunturi (Salla), etwa 1 km von Sallatunturi: 4 Personen, 1 Schlafzimmer, 55 m², 3 Sterne.",
+      "Little reindeer&apos;s cottage, Sallatunturi (Salla), unter 1 km von Sallatunturi: 4 Personen, 1 Schlafzimmer, 60 m², 3 Sterne.",
       "Lomaväinö 13, Salla, etwa 4 km vom Ort Salla: 4 Personen, 36 m², 3 Sterne.",
-      "Samruam b aurora cabin, Sallatunturi (Salla), unter 1 km von Sallatunturi: 4 Personen, 32 m², 3 Sterne.",
       "Susitupa 6, Sallatunturi (Salla), unter 1 km von Sallatunturi: 6 Personen, 1 Schlafzimmer, 47 m², 3 Sterne.",
+      "Samruam b aurora cabin, Sallatunturi (Salla), unter 1 km von Sallatunturi: 4 Personen, 32 m², 3 Sterne.",
       "The cozy loggers suite, Salla, unter 1 km vom Ort Salla: 4 Personen, 1 Schlafzimmer, 68 m², 3 Sterne.",
       "Luppokero, Sallatunturi (Salla), etwa 2 km von Sallatunturi: 2 Personen, 1 Schlafzimmer, 75 m², 3 Sterne.",
       "Kelloselkä a, Salla, etwa 15 km vom Ort Salla: 6 Personen, 2 Schlafzimmer, 65 m², 3 Sterne.",
@@ -721,7 +722,7 @@ export const cabinAreas = {
     "intro": "Ferienhäuser in Sodankylä: 13 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, etwa 11 km vom Ort Sodankylä: 5 Personen, 2 Schlafzimmer, 80 m², 3 Sterne.",
-      "Luonnonrauha a, Sodankylä, etwa 33 km vom Ort Sodankylä: 6 Personen, 1 Schlafzimmer, 60 m², 3 Sterne.",
+      "Luonnonrauha a, Sodankylä, etwa 33 km vom Ort Sodankylä: 6 Personen, 1 Schlafzimmer, 80 m², 3 Sterne.",
       "Lysthilä 4a, Sodankylä, etwa 33 km vom Ort Sodankylä: 7 Personen, 2 Schlafzimmer, 81 m², 3 Sterne.",
       "Misskiss, Sodankylä, etwa 47 km vom Ort Sodankylä: 5 Personen, 25 m², 1 Stern.",
       "Mokko-mökki, Sodankylä, etwa 48 km vom Ort Sodankylä: 5 Personen, 2 Schlafzimmer, 75 m², 3 Sterne.",

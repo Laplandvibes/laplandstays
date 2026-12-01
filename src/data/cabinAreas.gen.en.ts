@@ -31,6 +31,7 @@ export const cabinAreas = {
       "Levin hiihtäjä, Levi (Kittilä), under 1 km from Levi: sleeps 10, 5 bedrooms, 170 m², 4 stars.",
       "Levin kunkku c11, Levi (Kittilä), under 1 km from Levi: sleeps 10, 3 bedrooms, 97 m², 4 stars.",
       "Lumilinna, Levi (Kittilä), about 4 km from Levi: sleeps 10, 3 bedrooms, 90 m², 4 stars.",
+      "Kiehislevi a, Levi (Kittilä), about 1 km from Levi: sleeps 9, 2 bedrooms, 77 m², 4 stars.",
       "Levin hetki b, Levi (Kittilä), about 3 km from Levi: sleeps 9, 3 bedrooms, 90 m², 4 stars.",
       "Aspilevi, Levi (Kittilä), about 2 km from Levi: sleeps 8, 2 bedrooms, 117 m², 4 stars.",
       "Atrin suvanto a, Levi (Kittilä), about 1 km from Levi: sleeps 8, 3 bedrooms, 130 m², 4 stars.",
@@ -65,13 +66,12 @@ export const cabinAreas = {
       "Villa valoki, Levi (Kittilä), under 1 km from Levi: sleeps 7, 2 bedrooms, 61 m², 4 stars.",
       "Cranberry c23, Levi (Kittilä), under 1 km from Levi: sleeps 6, 2 bedrooms, 54 m², 4 stars.",
       "Halla, Levi (Kittilä), about 2 km from Levi: sleeps 6, 2 bedrooms, 76 m², 4 stars.",
-      "Kolorakka 1, Levi (Kittilä), about 2 km from Levi: sleeps 6, 2 bedrooms, 50 m², 4 stars.",
-      "Kotkanpesä, Levi (Kittilä), about 2 km from Levi: sleeps 6, 2 bedrooms, 83 m², 4 stars."
+      "Kolorakka 1, Levi (Kittilä), about 2 km from Levi: sleeps 6, 2 bedrooms, 50 m², 4 stars."
     ]
   },
   "yllas": {
     "title": "Cabins in Ylläs",
-    "intro": "Cabins in Ylläs: 272 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Ylläs: 253 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), about 2 km from Äkäslompolo: sleeps 8, 2 bedrooms, 127 m², 5 stars.",
       "Vanamoinen, Ylläsjärvi (Kolari), about 3 km from Ylläsjärvi: sleeps 6, 3 bedrooms, 120 m², 5 stars.",
@@ -95,7 +95,6 @@ export const cabinAreas = {
       "Nordic chalet 9506, Ylläsjärvi (Kolari), about 4 km from Ylläsjärvi: sleeps 8, 2 bedrooms, 77 m², 4 stars.",
       "Onnela, Äkäslompolo (Kolari), about 1 km from Äkäslompolo: sleeps 8, 4 bedrooms, 150 m², 4 stars.",
       "Rölli 2, Äkäslompolo (Kolari), about 2 km from Äkäslompolo: sleeps 8, 3 bedrooms, 127 m², 4 stars.",
-      "Ski chalets 6405, Ylläsjärvi (Kolari), about 4 km from Ylläsjärvi: sleeps 8, 3 bedrooms, 73 m², 4 stars.",
       "Ski chalets 7305, Ylläsjärvi (Kolari), about 4 km from Ylläsjärvi: sleeps 8, 3 bedrooms, 91 m², 4 stars.",
       "Villa aava, Ylläsjärvi (Kolari), about 3 km from Ylläsjärvi: sleeps 8, 2 bedrooms, 90 m², 4 stars.",
       "Villa jussi, Äkäslompolo (Kolari), about 1 km from Äkäslompolo: sleeps 8, 3 bedrooms, 124 m², 4 stars.",
@@ -132,12 +131,13 @@ export const cabinAreas = {
       "Ylläs mustikka b, Ylläsjärvi (Kolari), about 3 km from Ylläsjärvi: sleeps 6, 1 bedroom, 70 m², 4 stars.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), about 4 km from Ylläsjärvi: sleeps 6, 3 bedrooms, 108 m², 4 stars.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), about 2 km from Ylläsjärvi: sleeps 6, 1 bedroom, 66 m², 4 stars.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), about 1 km from Äkäslompolo: sleeps 6, 1 bedroom, 70 m², 4 stars."
+      "Villa hytönen 2, Äkäslompolo (Kolari), about 1 km from Äkäslompolo: sleeps 6, 1 bedroom, 70 m², 4 stars.",
+      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), about 3 km from Ylläsjärvi: sleeps 6, 2 bedrooms, 51 m², 4 stars."
     ]
   },
   "ruka": {
     "title": "Cabins in Ruka",
-    "intro": "Cabins in Ruka: 246 Lomarengas rental cabins in Ruka and up to 10 km from Ruka village, and 65 more further out in the Kuusamo lake country. Distance to Ruka, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Ruka: 251 Lomarengas rental cabins in Ruka and up to 10 km from Ruka village, and 65 more further out in the Kuusamo lake country. Distance to Ruka, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), about 2 km from Ruka: sleeps 14, 4 bedrooms, 300 m², 5 stars.",
       "Holy lake chalet b, Kuusamo, about 5 km from Ruka: sleeps 10, 4 bedrooms, 320 m², 5 stars.",
@@ -167,6 +167,7 @@ export const cabinAreas = {
       "Rukan tunturituuli, Ruka (Kuusamo), about 2 km from Ruka: sleeps 9, 3 bedrooms, 120 m², 4 stars.",
       "Villa lumimarja, Ruka (Kuusamo), about 2 km from Ruka: sleeps 9, 4 bedrooms, 99 m², 4 stars.",
       "Harmaja, Ruka (Kuusamo), about 2 km from Ruka: sleeps 8, 2 bedrooms, 107 m², 4 stars.",
+      "Jussintupa, Ruka (Kuusamo), about 2 km from Ruka: sleeps 8, 2 bedrooms, 80 m², 4 stars.",
       "Kelotorppa b, Ruka (Kuusamo), about 1 km from Ruka: sleeps 8, 2 bedrooms, 95 m², 4 stars.",
       "Kelovarila, Kuusamo, about 7 km from Ruka: sleeps 8, 2 bedrooms, 74 m², 4 stars.",
       "Lana-tupa, Ruka (Kuusamo), under 1 km from Ruka: sleeps 8, 3 bedrooms, 89 m², 4 stars.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Villa rytilampi b, Ruka (Kuusamo), about 2 km from Ruka: sleeps 8, 3 bedrooms, 105 m², 4 stars.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), under 1 km from Ruka: sleeps 7, 3 bedrooms, 64 m², 4 stars.",
       "Kesäjärventie 41 as.3, Ruka (Kuusamo), about 2 km from Ruka: sleeps 7, 3 bedrooms, 74 m², 4 stars.",
-      "Ritula, Ruka (Kuusamo), about 2 km from Ruka: sleeps 7, 2 bedrooms, 70 m², 4 stars.",
-      "Rukan rusti, Ruka (Kuusamo), about 2 km from Ruka: sleeps 7, 2 bedrooms, 90 m², 4 stars."
+      "Ritula, Ruka (Kuusamo), about 2 km from Ruka: sleeps 7, 2 bedrooms, 70 m², 4 stars."
     ]
   },
   "saariselka": {
     "title": "Cabins in Saariselkä",
-    "intro": "Cabins in Saariselkä: 278 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Saariselkä: 287 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 12, 6 bedrooms, 254 m², 5 stars.",
       "Kairapolanne b, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 10, 5 bedrooms, 205 m², 5 stars.",
@@ -242,13 +242,14 @@ export const cabinAreas = {
       "Kelowaskooli, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 3 bedrooms, 110 m², 4 stars.",
       "Kiehinen 2, Saariselkä (Inari), about 1 km from Saariselkä: sleeps 8, 2 bedrooms, 85 m², 4 stars.",
       "Kotka a, Saariselkä (Inari), about 1 km from Saariselkä: sleeps 8, 3 bedrooms, 103 m², 4 stars.",
+      "Lomarati 8, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 4 bedrooms, 155 m², 4 stars.",
       "Moitakuru a23, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 4 bedrooms, 85 m², 4 stars.",
       "Nilikuru e 12, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 3 bedrooms, 100 m², 4 stars.",
       "Sokosti, Saariselkä (Inari), about 3 km from Saariselkä: sleeps 8, 2 bedrooms, 86 m², 4 stars.",
       "Teerenpesue a 5, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 3 bedrooms, 100 m², 4 stars.",
       "Villa kajo, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 4 bedrooms, 174 m², 4 stars.",
-      "Vuolkuma a, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 4 bedrooms, 150 m², 4 stars.",
       "Kotka b, Saariselkä (Inari), about 1 km from Saariselkä: sleeps 8, 3 bedrooms, 103 m², 4 stars.",
+      "Vuolkuma a, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 8, 4 bedrooms, 150 m², 4 stars.",
       "Karhu a, Saariselkä (Inari), about 1 km from Saariselkä: sleeps 7, 3 bedrooms, 109 m², 4 stars.",
       "Kelotähti 1 a8, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 7, 2 bedrooms, 75 m², 4 stars.",
       "Vahtamantie 8 b, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 7, 4 bedrooms, 90 m², 4 stars.",
@@ -259,17 +260,16 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), about 1 km from Saariselkä: sleeps 7, 3 bedrooms, 109 m², 4 stars.",
       "Kirakka-huoneisto, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 2 bedrooms, 68 m², 4 stars.",
       "Laanitovi, Saariselkä (Inari), about 3 km from Saariselkä: sleeps 6, 2 bedrooms, 67 m², 4 stars.",
-      "Lomarati 4, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 2 bedrooms, 54 m², 4 stars.",
+      "Lomarati 1, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 2 bedrooms, 60 m², 4 stars.",
       "Nilikuru f15, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 2 bedrooms, 63 m², 4 stars.",
       "Kauniskelo b, Saariselkä (Inari), about 1 km from Saariselkä: sleeps 6, 2 bedrooms, 80 m², 4 stars.",
       "Nilikuru f16, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 2 bedrooms, 76 m², 4 stars.",
-      "Nilikuru g18, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 2 bedrooms, 74 m², 4 stars.",
-      "Pikku-tieva, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 3 bedrooms, 80 m², 4 stars."
+      "Nilikuru g18, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 6, 2 bedrooms, 74 m², 4 stars."
     ]
   },
   "pyha-luosto": {
     "title": "Cabins in Pyhä and Luosto",
-    "intro": "Cabins in Pyhä and Luosto: 99 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Pyhä and Luosto: 98 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Pyhän kivi, Pyhä (Pelkosenniemi), about 2 km from Pyhä: sleeps 14, 6 bedrooms, 300 m², 5 stars.",
       "Satukero, Pyhä (Pelkosenniemi), about 2 km from Pyhä: sleeps 14, 5 bedrooms, 190 m², 5 stars.",
@@ -285,7 +285,6 @@ export const cabinAreas = {
       "Lumi b 10, Pyhä (Pelkosenniemi), under 1 km from Pyhä: sleeps 3, 1 bedroom, 42 m², 5 stars.",
       "Pikkuhippu, Pyhä (Pelkosenniemi), under 1 km from Pyhä: sleeps 2, 1 bedroom, 42 m², 5 stars.",
       "Holy rock, Pyhä (Pelkosenniemi), about 1 km from Pyhä: sleeps 19, 5 bedrooms, 225 m², 4 stars.",
-      "Luoston väärtin kammi, Luosto (Sodankylä), under 1 km from Luosto: sleeps 14, 1 bedroom, 126 m², 4 stars.",
       "Tervakko, Sodankylä, about 9 km from Luosto: sleeps 14, 6 bedrooms, 201 m², 4 stars.",
       "Pyhän huave, Pyhä (Pelkosenniemi), about 1 km from Pyhä: sleeps 11, 4 bedrooms, 165 m², 4 stars.",
       "Villa heksa, Pyhä (Pelkosenniemi), about 2 km from Pyhä: sleeps 11, 5 bedrooms, 172 m², 4 stars.",
@@ -330,7 +329,8 @@ export const cabinAreas = {
       "Pyhä-kohu, Pyhä (Pelkosenniemi), about 1 km from Pyhä: sleeps 7, 1 bedroom, 64 m², 3 stars.",
       "Ummelo, Pyhä (Pelkosenniemi), about 4 km from Pyhä: sleeps 7, 3 bedrooms, 84 m², 3 stars.",
       "Aslakin helmi a, Pyhä (Pelkosenniemi), about 3 km from Pyhä: sleeps 6, 60 m², 3 stars.",
-      "Hopukka a2, Luosto (Sodankylä), about 1 km from Luosto: sleeps 6, 2 bedrooms, 52 m², 3 stars."
+      "Hopukka a2, Luosto (Sodankylä), about 1 km from Luosto: sleeps 6, 2 bedrooms, 52 m², 3 stars.",
+      "Luostonseita 3, Luosto (Sodankylä), under 1 km from Luosto: sleeps 8, 2 bedrooms, 61 m², 3 stars."
     ]
   },
   "rovaniemi": {
@@ -389,8 +389,8 @@ export const cabinAreas = {
     "intro": "Cabins in Enontekiö: 58 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), about 5 km from Raattama: sleeps 10, 3 bedrooms, 200 m², 4 stars.",
-      "Loimu, Enontekiö, about 6 km from Kilpisjärvi: sleeps 8, 3 bedrooms, 88 m², 4 stars.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), about 5 km from Kilpisjärvi: sleeps 6, 2 bedrooms, 101 m², 4 stars.",
+      "Loimu, Enontekiö, about 6 km from Kilpisjärvi: sleeps 6, 3 bedrooms, 88 m², 4 stars.",
       "Saanan helmi, Enontekiö, about 6 km from Kilpisjärvi: sleeps 6, 3 bedrooms, 88 m², 4 stars.",
       "Saanan taika, Enontekiö, about 6 km from Kilpisjärvi: sleeps 6, 3 bedrooms, 88 m², 4 stars.",
       "Villa anna, Raattama (Enontekiö), about 5 km from Raattama: sleeps 6, 2 bedrooms, 114 m², 4 stars.",
@@ -535,7 +535,7 @@ export const cabinAreas = {
   },
   "salla": {
     "title": "Cabins in Salla",
-    "intro": "Cabins in Salla: 56 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Salla: 57 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), about 2 km from Sallatunturi: sleeps 10, 3 bedrooms, 164 m², 4 stars.",
       "Rantahovi, Sallatunturi (Salla), about 1 km from Sallatunturi: sleeps 10, 3 bedrooms, 150 m², 4 stars.",
@@ -577,9 +577,10 @@ export const cabinAreas = {
       "Kelokota, Sallatunturi (Salla), about 1 km from Sallatunturi: sleeps 4, 1 bedroom, 62 m², 3 stars.",
       "Keselmäkangas, Sallatunturi (Salla), about 2 km from Sallatunturi: sleeps 4, 55 m², 3 stars.",
       "Kymppi, Sallatunturi (Salla), about 1 km from Sallatunturi: sleeps 4, 1 bedroom, 55 m², 3 stars.",
+      "Little reindeer&apos;s cottage, Sallatunturi (Salla), under 1 km from Sallatunturi: sleeps 4, 1 bedroom, 60 m², 3 stars.",
       "Lomaväinö 13, Salla, about 4 km from Salla village: sleeps 4, 36 m², 3 stars.",
-      "Samruam b aurora cabin, Sallatunturi (Salla), under 1 km from Sallatunturi: sleeps 4, 32 m², 3 stars.",
       "Susitupa 6, Sallatunturi (Salla), under 1 km from Sallatunturi: sleeps 6, 1 bedroom, 47 m², 3 stars.",
+      "Samruam b aurora cabin, Sallatunturi (Salla), under 1 km from Sallatunturi: sleeps 4, 32 m², 3 stars.",
       "The cozy loggers suite, Salla, under 1 km from Salla village: sleeps 4, 1 bedroom, 68 m², 3 stars.",
       "Luppokero, Sallatunturi (Salla), about 2 km from Sallatunturi: sleeps 2, 1 bedroom, 75 m², 3 stars.",
       "Kelloselkä a, Salla, about 15 km from Salla village: sleeps 6, 2 bedrooms, 65 m², 3 stars.",
@@ -721,7 +722,7 @@ export const cabinAreas = {
     "intro": "Cabins in Sodankylä: 13 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, about 11 km from Sodankylä village: sleeps 5, 2 bedrooms, 80 m², 3 stars.",
-      "Luonnonrauha a, Sodankylä, about 33 km from Sodankylä village: sleeps 6, 1 bedroom, 60 m², 3 stars.",
+      "Luonnonrauha a, Sodankylä, about 33 km from Sodankylä village: sleeps 6, 1 bedroom, 80 m², 3 stars.",
       "Lysthilä 4a, Sodankylä, about 33 km from Sodankylä village: sleeps 7, 2 bedrooms, 81 m², 3 stars.",
       "Misskiss, Sodankylä, about 47 km from Sodankylä village: sleeps 5, 25 m², 1 star.",
       "Mokko-mökki, Sodankylä, about 48 km from Sodankylä village: sleeps 5, 2 bedrooms, 75 m², 3 stars.",

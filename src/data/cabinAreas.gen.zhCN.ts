@@ -31,6 +31,7 @@ export const cabinAreas = {
       "Levin hiihtäjä，Levi（Kittilä），距萊維不到1公里：可住10人，5間臥室，170 m²，4星。",
       "Levin kunkku c11，Levi（Kittilä），距萊維不到1公里：可住10人，3間臥室，97 m²，4星。",
       "Lumilinna，Levi（Kittilä），距萊維約4公里：可住10人，3間臥室，90 m²，4星。",
+      "Kiehislevi a，Levi（Kittilä），距萊維約1公里：可住9人，2間臥室，77 m²，4星。",
       "Levin hetki b，Levi（Kittilä），距萊維約3公里：可住9人，3間臥室，90 m²，4星。",
       "Aspilevi，Levi（Kittilä），距萊維約2公里：可住8人，2間臥室，117 m²，4星。",
       "Atrin suvanto a，Levi（Kittilä），距萊維約1公里：可住8人，3間臥室，130 m²，4星。",
@@ -65,13 +66,12 @@ export const cabinAreas = {
       "Villa valoki，Levi（Kittilä），距萊維不到1公里：可住7人，2間臥室，61 m²，4星。",
       "Cranberry c23，Levi（Kittilä），距萊維不到1公里：可住6人，2間臥室，54 m²，4星。",
       "Halla，Levi（Kittilä），距萊維約2公里：可住6人，2間臥室，76 m²，4星。",
-      "Kolorakka 1，Levi（Kittilä），距萊維約2公里：可住6人，2間臥室，50 m²，4星。",
-      "Kotkanpesä，Levi（Kittilä），距萊維約2公里：可住6人，2間臥室，83 m²，4星。"
+      "Kolorakka 1，Levi（Kittilä），距萊維約2公里：可住6人，2間臥室，50 m²，4星。"
     ]
   },
   "yllas": {
     "title": "於拉斯木屋",
-    "intro": "於拉斯木屋：Lomarengas收錄272棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "於拉斯木屋：Lomarengas收錄253棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Tuppuvaara，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住8人，2間臥室，127 m²，5星。",
       "Vanamoinen，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，3間臥室，120 m²，5星。",
@@ -95,7 +95,6 @@ export const cabinAreas = {
       "Nordic chalet 9506，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住8人，2間臥室，77 m²，4星。",
       "Onnela，Äkäslompolo（Kolari），距阿卡斯隆波洛約1公里：可住8人，4間臥室，150 m²，4星。",
       "Rölli 2，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住8人，3間臥室，127 m²，4星。",
-      "Ski chalets 6405，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住8人，3間臥室，73 m²，4星。",
       "Ski chalets 7305，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住8人，3間臥室，91 m²，4星。",
       "Villa aava，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住8人，2間臥室，90 m²，4星。",
       "Villa jussi，Äkäslompolo（Kolari），距阿卡斯隆波洛約1公里：可住8人，3間臥室，124 m²，4星。",
@@ -132,12 +131,13 @@ export const cabinAreas = {
       "Ylläs mustikka b，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，1間臥室，70 m²，4星。",
       "Ylläs villa 1 a 5，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住6人，3間臥室，108 m²，4星。",
       "Ylläskumpu 3 / sivakka，Ylläsjärvi（Kolari），距於拉斯耶爾維約2公里：可住6人，1間臥室，66 m²，4星。",
-      "Villa hytönen 2，Äkäslompolo（Kolari），距阿卡斯隆波洛約1公里：可住6人，1間臥室，70 m²，4星。"
+      "Villa hytönen 2，Äkäslompolo（Kolari），距阿卡斯隆波洛約1公里：可住6人，1間臥室，70 m²，4星。",
+      "Ylälänsi 3 as 10，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，2間臥室，51 m²，4星。"
     ]
   },
   "ruka": {
     "title": "魯卡木屋",
-    "intro": "魯卡木屋：Lomarengas在魯卡及距魯卡村10公里以內收錄246棟出租木屋，另有65棟位於更遠的庫薩莫湖區。每棟木屋都列出到魯卡的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "魯卡木屋：Lomarengas在魯卡及距魯卡村10公里以內收錄251棟出租木屋，另有65棟位於更遠的庫薩莫湖區。每棟木屋都列出到魯卡的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Ruka panorama，Ruka（Kuusamo），距魯卡約2公里：可住14人，4間臥室，300 m²，5星。",
       "Holy lake chalet b，Kuusamo，距魯卡約5公里：可住10人，4間臥室，320 m²，5星。",
@@ -167,6 +167,7 @@ export const cabinAreas = {
       "Rukan tunturituuli，Ruka（Kuusamo），距魯卡約2公里：可住9人，3間臥室，120 m²，4星。",
       "Villa lumimarja，Ruka（Kuusamo），距魯卡約2公里：可住9人，4間臥室，99 m²，4星。",
       "Harmaja，Ruka（Kuusamo），距魯卡約2公里：可住8人，2間臥室，107 m²，4星。",
+      "Jussintupa，Ruka（Kuusamo），距魯卡約2公里：可住8人，2間臥室，80 m²，4星。",
       "Kelotorppa b，Ruka（Kuusamo），距魯卡約1公里：可住8人，2間臥室，95 m²，4星。",
       "Kelovarila，Kuusamo，距魯卡約7公里：可住8人，2間臥室，74 m²，4星。",
       "Lana-tupa，Ruka（Kuusamo），距魯卡不到1公里：可住8人，3間臥室，89 m²，4星。",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Villa rytilampi b，Ruka（Kuusamo），距魯卡約2公里：可住8人，3間臥室，105 m²，4星。",
       "Karhunvartijan tupa a4，Ruka（Kuusamo），距魯卡不到1公里：可住7人，3間臥室，64 m²，4星。",
       "Kesäjärventie 41 as.3，Ruka（Kuusamo），距魯卡約2公里：可住7人，3間臥室，74 m²，4星。",
-      "Ritula，Ruka（Kuusamo），距魯卡約2公里：可住7人，2間臥室，70 m²，4星。",
-      "Rukan rusti，Ruka（Kuusamo），距魯卡約2公里：可住7人，2間臥室，90 m²，4星。"
+      "Ritula，Ruka（Kuusamo），距魯卡約2公里：可住7人，2間臥室，70 m²，4星。"
     ]
   },
   "saariselka": {
     "title": "薩利色爾卡木屋",
-    "intro": "薩利色爾卡木屋：Lomarengas收錄278棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "薩利色爾卡木屋：Lomarengas收錄287棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Saajomaja，Saariselkä（Inari），距薩利色爾卡不到1公里：可住12人，6間臥室，254 m²，5星。",
       "Kairapolanne b，Saariselkä（Inari），距薩利色爾卡不到1公里：可住10人，5間臥室，205 m²，5星。",
@@ -242,13 +242,14 @@ export const cabinAreas = {
       "Kelowaskooli，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，3間臥室，110 m²，4星。",
       "Kiehinen 2，Saariselkä（Inari），距薩利色爾卡約1公里：可住8人，2間臥室，85 m²，4星。",
       "Kotka a，Saariselkä（Inari），距薩利色爾卡約1公里：可住8人，3間臥室，103 m²，4星。",
+      "Lomarati 8，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，4間臥室，155 m²，4星。",
       "Moitakuru a23，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，4間臥室，85 m²，4星。",
       "Nilikuru e 12，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，3間臥室，100 m²，4星。",
       "Sokosti，Saariselkä（Inari），距薩利色爾卡約3公里：可住8人，2間臥室，86 m²，4星。",
       "Teerenpesue a 5，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，3間臥室，100 m²，4星。",
       "Villa kajo，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，4間臥室，174 m²，4星。",
-      "Vuolkuma a，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，4間臥室，150 m²，4星。",
       "Kotka b，Saariselkä（Inari），距薩利色爾卡約1公里：可住8人，3間臥室，103 m²，4星。",
+      "Vuolkuma a，Saariselkä（Inari），距薩利色爾卡不到1公里：可住8人，4間臥室，150 m²，4星。",
       "Karhu a，Saariselkä（Inari），距薩利色爾卡約1公里：可住7人，3間臥室，109 m²，4星。",
       "Kelotähti 1 a8，Saariselkä（Inari），距薩利色爾卡不到1公里：可住7人，2間臥室，75 m²，4星。",
       "Vahtamantie 8 b，Saariselkä（Inari），距薩利色爾卡不到1公里：可住7人，4間臥室，90 m²，4星。",
@@ -259,17 +260,16 @@ export const cabinAreas = {
       "Karhu b，Saariselkä（Inari），距薩利色爾卡約1公里：可住7人，3間臥室，109 m²，4星。",
       "Kirakka-huoneisto，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，68 m²，4星。",
       "Laanitovi，Saariselkä（Inari），距薩利色爾卡約3公里：可住6人，2間臥室，67 m²，4星。",
-      "Lomarati 4，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，54 m²，4星。",
+      "Lomarati 1，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，60 m²，4星。",
       "Nilikuru f15，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，63 m²，4星。",
       "Kauniskelo b，Saariselkä（Inari），距薩利色爾卡約1公里：可住6人，2間臥室，80 m²，4星。",
       "Nilikuru f16，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，76 m²，4星。",
-      "Nilikuru g18，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，74 m²，4星。",
-      "Pikku-tieva，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，3間臥室，80 m²，4星。"
+      "Nilikuru g18，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，74 m²，4星。"
     ]
   },
   "pyha-luosto": {
     "title": "皮哈與盧奧斯托木屋",
-    "intro": "皮哈與盧奧斯托木屋：Lomarengas收錄99棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "皮哈與盧奧斯托木屋：Lomarengas收錄98棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Pyhän kivi，Pyhä（Pelkosenniemi），距皮哈約2公里：可住14人，6間臥室，300 m²，5星。",
       "Satukero，Pyhä（Pelkosenniemi），距皮哈約2公里：可住14人，5間臥室，190 m²，5星。",
@@ -285,7 +285,6 @@ export const cabinAreas = {
       "Lumi b 10，Pyhä（Pelkosenniemi），距皮哈不到1公里：可住3人，1間臥室，42 m²，5星。",
       "Pikkuhippu，Pyhä（Pelkosenniemi），距皮哈不到1公里：可住2人，1間臥室，42 m²，5星。",
       "Holy rock，Pyhä（Pelkosenniemi），距皮哈約1公里：可住19人，5間臥室，225 m²，4星。",
-      "Luoston väärtin kammi，Luosto（Sodankylä），距盧奧斯托不到1公里：可住14人，1間臥室，126 m²，4星。",
       "Tervakko，Sodankylä，距盧奧斯托約9公里：可住14人，6間臥室，201 m²，4星。",
       "Pyhän huave，Pyhä（Pelkosenniemi），距皮哈約1公里：可住11人，4間臥室，165 m²，4星。",
       "Villa heksa，Pyhä（Pelkosenniemi），距皮哈約2公里：可住11人，5間臥室，172 m²，4星。",
@@ -330,7 +329,8 @@ export const cabinAreas = {
       "Pyhä-kohu，Pyhä（Pelkosenniemi），距皮哈約1公里：可住7人，1間臥室，64 m²，3星。",
       "Ummelo，Pyhä（Pelkosenniemi），距皮哈約4公里：可住7人，3間臥室，84 m²，3星。",
       "Aslakin helmi a，Pyhä（Pelkosenniemi），距皮哈約3公里：可住6人，60 m²，3星。",
-      "Hopukka a2，Luosto（Sodankylä），距盧奧斯托約1公里：可住6人，2間臥室，52 m²，3星。"
+      "Hopukka a2，Luosto（Sodankylä），距盧奧斯托約1公里：可住6人，2間臥室，52 m²，3星。",
+      "Luostonseita 3，Luosto（Sodankylä），距盧奧斯托不到1公里：可住8人，2間臥室，61 m²，3星。"
     ]
   },
   "rovaniemi": {
@@ -389,8 +389,8 @@ export const cabinAreas = {
     "intro": "埃農泰基厄木屋：Lomarengas收錄58棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Villa northern lights，Raattama（Enontekiö），距拉塔馬約5公里：可住10人，3間臥室，200 m²，4星。",
-      "Loimu，Enontekiö，距基爾皮斯耶爾維約6公里：可住8人，3間臥室，88 m²，4星。",
       "Haltinmalla，Kilpisjärvi（Enontekiö），距基爾皮斯耶爾維約5公里：可住6人，2間臥室，101 m²，4星。",
+      "Loimu，Enontekiö，距基爾皮斯耶爾維約6公里：可住6人，3間臥室，88 m²，4星。",
       "Saanan helmi，Enontekiö，距基爾皮斯耶爾維約6公里：可住6人，3間臥室，88 m²，4星。",
       "Saanan taika，Enontekiö，距基爾皮斯耶爾維約6公里：可住6人，3間臥室，88 m²，4星。",
       "Villa anna，Raattama（Enontekiö），距拉塔馬約5公里：可住6人，2間臥室，114 m²，4星。",
@@ -535,7 +535,7 @@ export const cabinAreas = {
   },
   "salla": {
     "title": "薩拉木屋",
-    "intro": "薩拉木屋：Lomarengas收錄56棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "薩拉木屋：Lomarengas收錄57棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Lux iii，Sallatunturi（Salla），距薩拉通圖里約2公里：可住10人，3間臥室，164 m²，4星。",
       "Rantahovi，Sallatunturi（Salla），距薩拉通圖里約1公里：可住10人，3間臥室，150 m²，4星。",
@@ -577,9 +577,10 @@ export const cabinAreas = {
       "Kelokota，Sallatunturi（Salla），距薩拉通圖里約1公里：可住4人，1間臥室，62 m²，3星。",
       "Keselmäkangas，Sallatunturi（Salla），距薩拉通圖里約2公里：可住4人，55 m²，3星。",
       "Kymppi，Sallatunturi（Salla），距薩拉通圖里約1公里：可住4人，1間臥室，55 m²，3星。",
+      "Little reindeer&apos;s cottage，Sallatunturi（Salla），距薩拉通圖里不到1公里：可住4人，1間臥室，60 m²，3星。",
       "Lomaväinö 13，Salla，距薩拉村約4公里：可住4人，36 m²，3星。",
-      "Samruam b aurora cabin，Sallatunturi（Salla），距薩拉通圖里不到1公里：可住4人，32 m²，3星。",
       "Susitupa 6，Sallatunturi（Salla），距薩拉通圖里不到1公里：可住6人，1間臥室，47 m²，3星。",
+      "Samruam b aurora cabin，Sallatunturi（Salla），距薩拉通圖里不到1公里：可住4人，32 m²，3星。",
       "The cozy loggers suite，Salla，距薩拉村不到1公里：可住4人，1間臥室，68 m²，3星。",
       "Luppokero，Sallatunturi（Salla），距薩拉通圖里約2公里：可住2人，1間臥室，75 m²，3星。",
       "Kelloselkä a，Salla，距薩拉村約15公里：可住6人，2間臥室，65 m²，3星。",
@@ -721,7 +722,7 @@ export const cabinAreas = {
     "intro": "索丹屈萊木屋：Lomarengas收錄13棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Puljunharju，Sodankylä，距索丹屈萊村約11公里：可住5人，2間臥室，80 m²，3星。",
-      "Luonnonrauha a，Sodankylä，距索丹屈萊村約33公里：可住6人，1間臥室，60 m²，3星。",
+      "Luonnonrauha a，Sodankylä，距索丹屈萊村約33公里：可住6人，1間臥室，80 m²，3星。",
       "Lysthilä 4a，Sodankylä，距索丹屈萊村約33公里：可住7人，2間臥室，81 m²，3星。",
       "Misskiss，Sodankylä，距索丹屈萊村約47公里：可住5人，25 m²，1星。",
       "Mokko-mökki，Sodankylä，距索丹屈萊村約48公里：可住5人，2間臥室，75 m²，3星。",
