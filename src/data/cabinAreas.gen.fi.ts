@@ -5,7 +5,7 @@
 export const cabinAreas = {
   "levi": {
     "title": "Levin mökit",
-    "intro": "Levin mökit: 229 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Levin mökit: 228 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Levi star west a, Levi (Kittilä), noin 3 km Leviltä: 12 vierasta, 5 makuuhuonetta, 120 m², 5 tähteä.",
       "Levi secret chalet, Levi (Kittilä), noin 4 km Leviltä: 10 vierasta, 5 makuuhuonetta, 150 m², 5 tähteä.",
@@ -17,14 +17,13 @@ export const cabinAreas = {
       "Levi star west b, Levi (Kittilä), noin 3 km Leviltä: 12 vierasta, 5 makuuhuonetta, 120 m², 5 tähteä.",
       "Porukka 2, Levi (Kittilä), alle 1 km Leviltä: 21 vierasta, 7 makuuhuonetta, 230 m², 4 tähteä.",
       "Willa levi west a, Levi (Kittilä), noin 3 km Leviltä: 14 vierasta, 4 makuuhuonetta, 137 m², 4 tähteä.",
-      "Levin lepola b cabin, Levi (Kittilä), noin 2 km Leviltä: 12 vierasta, 3 makuuhuonetta, 127 m², 4 tähteä.",
       "Villa kätkänkierros, Levi (Kittilä), noin 1 km Leviltä: 12 vierasta, 4 makuuhuonetta, 150 m², 4 tähteä.",
       "Kuksankrunni, Levi (Kittilä), noin 2 km Leviltä: 11 vierasta, 3 makuuhuonetta, 114 m², 4 tähteä.",
       "Levin alppi 3 b 7, Levi (Kittilä), alle 1 km Leviltä: 11 vierasta, 5 makuuhuonetta, 120 m², 4 tähteä.",
       "Villa lumo, Levi (Kittilä), noin 2 km Leviltä: 11 vierasta, 4 makuuhuonetta, 118 m², 4 tähteä.",
+      "Jutapirtti, Levi (Kittilä), noin 3 km Leviltä: 10 vierasta, 4 makuuhuonetta, 140 m², 4 tähteä.",
       "Porukka 1, Levi (Kittilä), alle 1 km Leviltä: 16 vierasta, 7 makuuhuonetta, 230 m², 4 tähteä.",
       "Willa levi west b, Levi (Kittilä), noin 3 km Leviltä: 14 vierasta, 4 makuuhuonetta, 137 m², 4 tähteä.",
-      "Jutapirtti, Levi (Kittilä), noin 3 km Leviltä: 10 vierasta, 4 makuuhuonetta, 140 m², 4 tähteä.",
       "Levi kahnu, Levi (Kittilä), alle 1 km Leviltä: 10 vierasta, 3 makuuhuonetta, 79 m², 4 tähteä.",
       "Levi kartano, Levi (Kittilä), noin 4 km Leviltä: 10 vierasta, 4 makuuhuonetta, 106 m², 4 tähteä.",
       "Levihonka 27, Levi (Kittilä), noin 3 km Leviltä: 10 vierasta, 3 makuuhuonetta, 125 m², 4 tähteä.",
@@ -66,12 +65,13 @@ export const cabinAreas = {
       "Villa valoki, Levi (Kittilä), alle 1 km Leviltä: 7 vierasta, 2 makuuhuonetta, 61 m², 4 tähteä.",
       "Cranberry c23, Levi (Kittilä), alle 1 km Leviltä: 6 vierasta, 2 makuuhuonetta, 54 m², 4 tähteä.",
       "Halla, Levi (Kittilä), noin 2 km Leviltä: 6 vierasta, 2 makuuhuonetta, 76 m², 4 tähteä.",
-      "Kolorakka 1, Levi (Kittilä), noin 2 km Leviltä: 6 vierasta, 2 makuuhuonetta, 50 m², 4 tähteä."
+      "Kolorakka 1, Levi (Kittilä), noin 2 km Leviltä: 6 vierasta, 2 makuuhuonetta, 50 m², 4 tähteä.",
+      "Kotkanpesä, Levi (Kittilä), noin 2 km Leviltä: 6 vierasta, 2 makuuhuonetta, 83 m², 4 tähteä."
     ]
   },
   "yllas": {
     "title": "Ylläksen mökit",
-    "intro": "Ylläksen mökit: 253 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Ylläksen mökit: 240 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 8 vierasta, 2 makuuhuonetta, 127 m², 5 tähteä.",
       "Vanamoinen, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 120 m², 5 tähteä.",
@@ -99,12 +99,10 @@ export const cabinAreas = {
       "Villa aava, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 8 vierasta, 2 makuuhuonetta, 90 m², 4 tähteä.",
       "Villa jussi, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 8 vierasta, 3 makuuhuonetta, 124 m², 4 tähteä.",
       "Villa velho, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 8 vierasta, 4 makuuhuonetta, 110 m², 4 tähteä.",
-      "Villa ylläs 203, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 8 vierasta, 3 makuuhuonetta, 100 m², 4 tähteä.",
       "Ylläksen aihki, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 8 vierasta, 3 makuuhuonetta, 111 m², 4 tähteä.",
       "Ylläskumpu 1, Ylläsjärvi (Kolari), noin 2 km Ylläsjärveltä: 8 vierasta, 2 makuuhuonetta, 75 m², 4 tähteä.",
       "Helmi, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 7 vierasta, 2 makuuhuonetta, 82 m², 4 tähteä.",
       "Kukasrakka 3 b 8, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 7 vierasta, 2 makuuhuonetta, 72 m², 4 tähteä.",
-      "Lumikumpu, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 7 vierasta, 2 makuuhuonetta, 76 m², 4 tähteä.",
       "Aihki c/o villa armas 50, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 59 m², 4 tähteä.",
       "Eki-ylläs b, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 3 makuuhuonetta, 85 m², 4 tähteä.",
       "Hil-lak-ka ii as 5, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 55 m², 4 tähteä.",
@@ -122,7 +120,6 @@ export const cabinAreas = {
       "Sinikiiruna, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 72 m², 4 tähteä.",
       "Ski chalets 6205, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 73 m², 4 tähteä.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 91 m², 4 tähteä.",
-      "Teerentie / 7huippua  l35, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 76 m², 4 tähteä.",
       "Villa elina, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 90 m², 4 tähteä.",
       "Villa hytönen 1, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 6 vierasta, 1 makuuhuone, 70 m², 4 tähteä.",
       "Villa tyynelä, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 3 makuuhuonetta, 65 m², 4 tähteä.",
@@ -132,7 +129,10 @@ export const cabinAreas = {
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 108 m², 4 tähteä.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), noin 2 km Ylläsjärveltä: 6 vierasta, 1 makuuhuone, 66 m², 4 tähteä.",
       "Villa hytönen 2, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 6 vierasta, 1 makuuhuone, 70 m², 4 tähteä.",
-      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 2 makuuhuonetta, 51 m², 4 tähteä."
+      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 2 makuuhuonetta, 51 m², 4 tähteä.",
+      "Äkäsmartti a, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 67 m², 4 tähteä.",
+      "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 5 vierasta, 1 makuuhuone, 57 m², 4 tähteä.",
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 5 vierasta, 1 makuuhuone, 45 m², 4 tähteä."
     ]
   },
   "ruka": {
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Saariselän mökit",
-    "intro": "Saariselän mökit: 287 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Saariselän mökit: 288 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), alle 1 km Saariselältä: 12 vierasta, 6 makuuhuonetta, 254 m², 5 tähteä.",
       "Kairapolanne b, Saariselkä (Inari), alle 1 km Saariselältä: 10 vierasta, 5 makuuhuonetta, 205 m², 5 tähteä.",
@@ -252,24 +252,24 @@ export const cabinAreas = {
       "Vuolkuma a, Saariselkä (Inari), alle 1 km Saariselältä: 8 vierasta, 4 makuuhuonetta, 150 m², 4 tähteä.",
       "Karhu a, Saariselkä (Inari), noin 1 km Saariselältä: 7 vierasta, 3 makuuhuonetta, 109 m², 4 tähteä.",
       "Kelotähti 1 a8, Saariselkä (Inari), alle 1 km Saariselältä: 7 vierasta, 2 makuuhuonetta, 75 m², 4 tähteä.",
-      "Vahtamantie 8 b, Saariselkä (Inari), alle 1 km Saariselältä: 7 vierasta, 4 makuuhuonetta, 90 m², 4 tähteä.",
+      "Polkutie 1 a, Saariselkä (Inari), noin 1 km Saariselältä: 7 vierasta, 3 makuuhuonetta, 94 m², 4 tähteä.",
       "Teerenpesue d 27, Saariselkä (Inari), alle 1 km Saariselältä: 8 vierasta, 3 makuuhuonetta, 100 m², 4 tähteä.",
+      "Vahtamantie 8 b, Saariselkä (Inari), alle 1 km Saariselältä: 7 vierasta, 4 makuuhuonetta, 90 m², 4 tähteä.",
       "Velho 2, Saariselkä (Inari), noin 3 km Saariselältä: 7 vierasta, 2 makuuhuonetta, 52 m², 4 tähteä.",
       "Kauniskelo a, Saariselkä (Inari), noin 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
-      "Kiehinen 1, Saariselkä (Inari), noin 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 100 m², 4 tähteä.",
       "Karhu b, Saariselkä (Inari), noin 1 km Saariselältä: 7 vierasta, 3 makuuhuonetta, 109 m², 4 tähteä.",
+      "Kiehinen 1, Saariselkä (Inari), noin 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 100 m², 4 tähteä.",
       "Kirakka-huoneisto, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 68 m², 4 tähteä.",
       "Laanitovi, Saariselkä (Inari), noin 3 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 67 m², 4 tähteä.",
       "Lomarati 1, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 60 m², 4 tähteä.",
       "Nilikuru f15, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 63 m², 4 tähteä.",
       "Kauniskelo b, Saariselkä (Inari), noin 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
-      "Nilikuru f16, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 76 m², 4 tähteä.",
-      "Nilikuru g18, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 74 m², 4 tähteä."
+      "Nilikuru f16, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 76 m², 4 tähteä."
     ]
   },
   "pyha-luosto": {
     "title": "Pyhän ja Luoston mökit",
-    "intro": "Pyhän ja Luoston mökit: 98 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Pyhän ja Luoston mökit: 99 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Pyhän kivi, Pyhä (Pelkosenniemi), noin 2 km Pyhältä: 14 vierasta, 6 makuuhuonetta, 300 m², 5 tähteä.",
       "Satukero, Pyhä (Pelkosenniemi), noin 2 km Pyhältä: 14 vierasta, 5 makuuhuonetta, 190 m², 5 tähteä.",
@@ -318,18 +318,18 @@ export const cabinAreas = {
       "Metsä-luosto, Luosto (Sodankylä), noin 2 km Luostolta: 19 vierasta, 8 makuuhuonetta, 290 m², 3 tähteä.",
       "Luostonseita 1, Luosto (Sodankylä), alle 1 km Luostolta: 9 vierasta, 2 makuuhuonetta, 61 m², 3 tähteä.",
       "Lustola a, Luosto (Sodankylä), alle 1 km Luostolta: 8 vierasta, 3 makuuhuonetta, 80 m², 3 tähteä.",
+      "Pailakka, Luosto (Sodankylä), noin 1 km Luostolta: 8 vierasta, 3 makuuhuonetta, 94 m², 3 tähteä.",
       "Pyhä-rasti, Pyhä (Kemijärvi), noin 2 km Pyhältä: 8 vierasta, 2 makuuhuonetta, 75 m², 3 tähteä.",
       "Pyhäkolo, Pyhä (Pelkosenniemi), noin 2 km Pyhältä: 8 vierasta, 3 makuuhuonetta, 85 m², 3 tähteä.",
       "Riekkoluosto, Luosto (Sodankylä), alle 1 km Luostolta: 8 vierasta, 4 makuuhuonetta, 101 m², 3 tähteä.",
       "Antura b, Pyhä (Pelkosenniemi), alle 1 km Pyhältä: 7 vierasta, 3 makuuhuonetta, 63 m², 3 tähteä.",
-      "Isokurunpuisto a 2, Pyhä (Kemijärvi), noin 1 km Pyhältä: 7 vierasta, 1 makuuhuone, 46 m², 3 tähteä.",
       "Luostonseita 2, Luosto (Sodankylä), alle 1 km Luostolta: 9 vierasta, 2 makuuhuonetta, 61 m², 3 tähteä.",
       "Lustola b, Luosto (Sodankylä), alle 1 km Luostolta: 8 vierasta, 3 makuuhuonetta, 80 m², 3 tähteä.",
+      "Isokurunpuisto a 2, Pyhä (Kemijärvi), noin 1 km Pyhältä: 7 vierasta, 1 makuuhuone, 46 m², 3 tähteä.",
       "Joikupirtti a, Pyhä (Pelkosenniemi), alle 1 km Pyhältä: 7 vierasta, 2 makuuhuonetta, 75 m², 3 tähteä.",
       "Pyhä-kohu, Pyhä (Pelkosenniemi), noin 1 km Pyhältä: 7 vierasta, 1 makuuhuone, 64 m², 3 tähteä.",
       "Ummelo, Pyhä (Pelkosenniemi), noin 4 km Pyhältä: 7 vierasta, 3 makuuhuonetta, 84 m², 3 tähteä.",
       "Aslakin helmi a, Pyhä (Pelkosenniemi), noin 3 km Pyhältä: 6 vierasta, 60 m², 3 tähteä.",
-      "Hopukka a2, Luosto (Sodankylä), noin 1 km Luostolta: 6 vierasta, 2 makuuhuonetta, 52 m², 3 tähteä.",
       "Luostonseita 3, Luosto (Sodankylä), alle 1 km Luostolta: 8 vierasta, 2 makuuhuonetta, 61 m², 3 tähteä."
     ]
   },
@@ -511,15 +511,13 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Utsjoen mökit",
-    "intro": "Utsjoen mökit: 18 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Utsjoen mökit: 16 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Mökki tenolla, Utsjoki, noin 5 km Utsjoen kylästä: 7 vierasta, 2 makuuhuonetta, 110 m², 4 tähteä.",
       "Torvokoski, Karigasniemi (Utsjoki), alle 1 km Karigasniemeltä: 6 vierasta, 3 makuuhuonetta, 150 m², 4 tähteä.",
       "Karetörmä, Nuorgam (Utsjoki), noin 3 km Nuorgamista: 6 vierasta, 2 makuuhuonetta, 56 m², 3 tähteä.",
       "Kieppi, Utsjoki, noin 7 km Nuorgamista: 6 vierasta, 2 makuuhuonetta, 49 m², 3 tähteä.",
       "Lomahuoneisto b, Utsjoki, alle 1 km Utsjoen kylästä: 6 vierasta, 2 makuuhuonetta, 75 m², 3 tähteä.",
-      "Villa arktika, Nuorgam (Utsjoki), noin 1 km Nuorgamista: 6 vierasta, 2 makuuhuonetta, 86 m², 3 tähteä.",
-      "Aurora-mökki, Nuorgam (Utsjoki), noin 1 km Nuorgamista: 4 vierasta, 35 m², 3 tähteä.",
       "Nilla 3, Utsjoki, noin 8 km Utsjoen kylästä: 2 vierasta, 25 m², 3 tähteä.",
       "Kelo 2, Utsjoki, noin 8 km Utsjoen kylästä: 4 vierasta, 1 makuuhuone, 30 m², 2 tähteä.",
       "Tunturikelo, Utsjoki, noin 6 km Nuorgamista: 4 vierasta, 35 m², 2 tähteä.",

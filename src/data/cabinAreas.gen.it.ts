@@ -5,7 +5,7 @@
 export const cabinAreas = {
   "levi": {
     "title": "Chalet a Levi",
-    "intro": "Chalet a Levi: 229 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Levi: 228 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Levi star west a, Levi (Kittilä), a circa 3 km da Levi: per 12 persone, 5 camere da letto, 120 m², 5 stelle.",
       "Levi secret chalet, Levi (Kittilä), a circa 4 km da Levi: per 10 persone, 5 camere da letto, 150 m², 5 stelle.",
@@ -17,14 +17,13 @@ export const cabinAreas = {
       "Levi star west b, Levi (Kittilä), a circa 3 km da Levi: per 12 persone, 5 camere da letto, 120 m², 5 stelle.",
       "Porukka 2, Levi (Kittilä), a meno di 1 km da Levi: per 21 persone, 7 camere da letto, 230 m², 4 stelle.",
       "Willa levi west a, Levi (Kittilä), a circa 3 km da Levi: per 14 persone, 4 camere da letto, 137 m², 4 stelle.",
-      "Levin lepola b cabin, Levi (Kittilä), a circa 2 km da Levi: per 12 persone, 3 camere da letto, 127 m², 4 stelle.",
       "Villa kätkänkierros, Levi (Kittilä), a circa 1 km da Levi: per 12 persone, 4 camere da letto, 150 m², 4 stelle.",
       "Kuksankrunni, Levi (Kittilä), a circa 2 km da Levi: per 11 persone, 3 camere da letto, 114 m², 4 stelle.",
       "Levin alppi 3 b 7, Levi (Kittilä), a meno di 1 km da Levi: per 11 persone, 5 camere da letto, 120 m², 4 stelle.",
       "Villa lumo, Levi (Kittilä), a circa 2 km da Levi: per 11 persone, 4 camere da letto, 118 m², 4 stelle.",
+      "Jutapirtti, Levi (Kittilä), a circa 3 km da Levi: per 10 persone, 4 camere da letto, 140 m², 4 stelle.",
       "Porukka 1, Levi (Kittilä), a meno di 1 km da Levi: per 16 persone, 7 camere da letto, 230 m², 4 stelle.",
       "Willa levi west b, Levi (Kittilä), a circa 3 km da Levi: per 14 persone, 4 camere da letto, 137 m², 4 stelle.",
-      "Jutapirtti, Levi (Kittilä), a circa 3 km da Levi: per 10 persone, 4 camere da letto, 140 m², 4 stelle.",
       "Levi kahnu, Levi (Kittilä), a meno di 1 km da Levi: per 10 persone, 3 camere da letto, 79 m², 4 stelle.",
       "Levi kartano, Levi (Kittilä), a circa 4 km da Levi: per 10 persone, 4 camere da letto, 106 m², 4 stelle.",
       "Levihonka 27, Levi (Kittilä), a circa 3 km da Levi: per 10 persone, 3 camere da letto, 125 m², 4 stelle.",
@@ -66,12 +65,13 @@ export const cabinAreas = {
       "Villa valoki, Levi (Kittilä), a meno di 1 km da Levi: per 7 persone, 2 camere da letto, 61 m², 4 stelle.",
       "Cranberry c23, Levi (Kittilä), a meno di 1 km da Levi: per 6 persone, 2 camere da letto, 54 m², 4 stelle.",
       "Halla, Levi (Kittilä), a circa 2 km da Levi: per 6 persone, 2 camere da letto, 76 m², 4 stelle.",
-      "Kolorakka 1, Levi (Kittilä), a circa 2 km da Levi: per 6 persone, 2 camere da letto, 50 m², 4 stelle."
+      "Kolorakka 1, Levi (Kittilä), a circa 2 km da Levi: per 6 persone, 2 camere da letto, 50 m², 4 stelle.",
+      "Kotkanpesä, Levi (Kittilä), a circa 2 km da Levi: per 6 persone, 2 camere da letto, 83 m², 4 stelle."
     ]
   },
   "yllas": {
     "title": "Chalet a Ylläs",
-    "intro": "Chalet a Ylläs: 253 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Ylläs: 240 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 8 persone, 2 camere da letto, 127 m², 5 stelle.",
       "Vanamoinen, Ylläsjärvi (Kolari), a circa 3 km da Ylläsjärvi: per 6 persone, 3 camere da letto, 120 m², 5 stelle.",
@@ -99,12 +99,10 @@ export const cabinAreas = {
       "Villa aava, Ylläsjärvi (Kolari), a circa 3 km da Ylläsjärvi: per 8 persone, 2 camere da letto, 90 m², 4 stelle.",
       "Villa jussi, Äkäslompolo (Kolari), a circa 1 km da Äkäslompolo: per 8 persone, 3 camere da letto, 124 m², 4 stelle.",
       "Villa velho, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 8 persone, 4 camere da letto, 110 m², 4 stelle.",
-      "Villa ylläs 203, Ylläsjärvi (Kolari), a circa 4 km da Ylläsjärvi: per 8 persone, 3 camere da letto, 100 m², 4 stelle.",
       "Ylläksen aihki, Ylläsjärvi (Kolari), a circa 3 km da Ylläsjärvi: per 8 persone, 3 camere da letto, 111 m², 4 stelle.",
       "Ylläskumpu 1, Ylläsjärvi (Kolari), a circa 2 km da Ylläsjärvi: per 8 persone, 2 camere da letto, 75 m², 4 stelle.",
       "Helmi, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 7 persone, 2 camere da letto, 82 m², 4 stelle.",
       "Kukasrakka 3 b 8, Äkäslompolo (Kolari), a meno di 1 km da Äkäslompolo: per 7 persone, 2 camere da letto, 72 m², 4 stelle.",
-      "Lumikumpu, Äkäslompolo (Kolari), a meno di 1 km da Äkäslompolo: per 7 persone, 2 camere da letto, 76 m², 4 stelle.",
       "Aihki c/o villa armas 50, Äkäslompolo (Kolari), a meno di 1 km da Äkäslompolo: per 6 persone, 2 camere da letto, 59 m², 4 stelle.",
       "Eki-ylläs b, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 6 persone, 3 camere da letto, 85 m², 4 stelle.",
       "Hil-lak-ka ii as 5, Äkäslompolo (Kolari), a meno di 1 km da Äkäslompolo: per 6 persone, 2 camere da letto, 55 m², 4 stelle.",
@@ -122,7 +120,6 @@ export const cabinAreas = {
       "Sinikiiruna, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 6 persone, 2 camere da letto, 72 m², 4 stelle.",
       "Ski chalets 6205, Ylläsjärvi (Kolari), a circa 4 km da Ylläsjärvi: per 6 persone, 3 camere da letto, 73 m², 4 stelle.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), a circa 4 km da Ylläsjärvi: per 6 persone, 3 camere da letto, 91 m², 4 stelle.",
-      "Teerentie / 7huippua  l35, Äkäslompolo (Kolari), a circa 1 km da Äkäslompolo: per 6 persone, 2 camere da letto, 76 m², 4 stelle.",
       "Villa elina, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 6 persone, 2 camere da letto, 90 m², 4 stelle.",
       "Villa hytönen 1, Äkäslompolo (Kolari), a circa 1 km da Äkäslompolo: per 6 persone, 1 camera da letto, 70 m², 4 stelle.",
       "Villa tyynelä, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 6 persone, 3 camere da letto, 65 m², 4 stelle.",
@@ -132,7 +129,10 @@ export const cabinAreas = {
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), a circa 4 km da Ylläsjärvi: per 6 persone, 3 camere da letto, 108 m², 4 stelle.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), a circa 2 km da Ylläsjärvi: per 6 persone, 1 camera da letto, 66 m², 4 stelle.",
       "Villa hytönen 2, Äkäslompolo (Kolari), a circa 1 km da Äkäslompolo: per 6 persone, 1 camera da letto, 70 m², 4 stelle.",
-      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), a circa 3 km da Ylläsjärvi: per 6 persone, 2 camere da letto, 51 m², 4 stelle."
+      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), a circa 3 km da Ylläsjärvi: per 6 persone, 2 camere da letto, 51 m², 4 stelle.",
+      "Äkäsmartti a, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 6 persone, 2 camere da letto, 67 m², 4 stelle.",
+      "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), a circa 1 km da Äkäslompolo: per 5 persone, 1 camera da letto, 57 m², 4 stelle.",
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), a circa 4 km da Ylläsjärvi: per 5 persone, 1 camera da letto, 45 m², 4 stelle."
     ]
   },
   "ruka": {
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Chalet a Saariselkä",
-    "intro": "Chalet a Saariselkä: 287 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Saariselkä: 288 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 12 persone, 6 camere da letto, 254 m², 5 stelle.",
       "Kairapolanne b, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 10 persone, 5 camere da letto, 205 m², 5 stelle.",
@@ -252,24 +252,24 @@ export const cabinAreas = {
       "Vuolkuma a, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 8 persone, 4 camere da letto, 150 m², 4 stelle.",
       "Karhu a, Saariselkä (Inari), a circa 1 km da Saariselkä: per 7 persone, 3 camere da letto, 109 m², 4 stelle.",
       "Kelotähti 1 a8, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 7 persone, 2 camere da letto, 75 m², 4 stelle.",
-      "Vahtamantie 8 b, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 7 persone, 4 camere da letto, 90 m², 4 stelle.",
+      "Polkutie 1 a, Saariselkä (Inari), a circa 1 km da Saariselkä: per 7 persone, 3 camere da letto, 94 m², 4 stelle.",
       "Teerenpesue d 27, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 8 persone, 3 camere da letto, 100 m², 4 stelle.",
+      "Vahtamantie 8 b, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 7 persone, 4 camere da letto, 90 m², 4 stelle.",
       "Velho 2, Saariselkä (Inari), a circa 3 km da Saariselkä: per 7 persone, 2 camere da letto, 52 m², 4 stelle.",
       "Kauniskelo a, Saariselkä (Inari), a circa 1 km da Saariselkä: per 6 persone, 2 camere da letto, 80 m², 4 stelle.",
-      "Kiehinen 1, Saariselkä (Inari), a circa 1 km da Saariselkä: per 6 persone, 2 camere da letto, 100 m², 4 stelle.",
       "Karhu b, Saariselkä (Inari), a circa 1 km da Saariselkä: per 7 persone, 3 camere da letto, 109 m², 4 stelle.",
+      "Kiehinen 1, Saariselkä (Inari), a circa 1 km da Saariselkä: per 6 persone, 2 camere da letto, 100 m², 4 stelle.",
       "Kirakka-huoneisto, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 6 persone, 2 camere da letto, 68 m², 4 stelle.",
       "Laanitovi, Saariselkä (Inari), a circa 3 km da Saariselkä: per 6 persone, 2 camere da letto, 67 m², 4 stelle.",
       "Lomarati 1, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 6 persone, 2 camere da letto, 60 m², 4 stelle.",
       "Nilikuru f15, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 6 persone, 2 camere da letto, 63 m², 4 stelle.",
       "Kauniskelo b, Saariselkä (Inari), a circa 1 km da Saariselkä: per 6 persone, 2 camere da letto, 80 m², 4 stelle.",
-      "Nilikuru f16, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 6 persone, 2 camere da letto, 76 m², 4 stelle.",
-      "Nilikuru g18, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 6 persone, 2 camere da letto, 74 m², 4 stelle."
+      "Nilikuru f16, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 6 persone, 2 camere da letto, 76 m², 4 stelle."
     ]
   },
   "pyha-luosto": {
     "title": "Chalet a Pyhä e Luosto",
-    "intro": "Chalet a Pyhä e Luosto: 98 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Pyhä e Luosto: 99 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Pyhän kivi, Pyhä (Pelkosenniemi), a circa 2 km da Pyhä: per 14 persone, 6 camere da letto, 300 m², 5 stelle.",
       "Satukero, Pyhä (Pelkosenniemi), a circa 2 km da Pyhä: per 14 persone, 5 camere da letto, 190 m², 5 stelle.",
@@ -318,18 +318,18 @@ export const cabinAreas = {
       "Metsä-luosto, Luosto (Sodankylä), a circa 2 km da Luosto: per 19 persone, 8 camere da letto, 290 m², 3 stelle.",
       "Luostonseita 1, Luosto (Sodankylä), a meno di 1 km da Luosto: per 9 persone, 2 camere da letto, 61 m², 3 stelle.",
       "Lustola a, Luosto (Sodankylä), a meno di 1 km da Luosto: per 8 persone, 3 camere da letto, 80 m², 3 stelle.",
+      "Pailakka, Luosto (Sodankylä), a circa 1 km da Luosto: per 8 persone, 3 camere da letto, 94 m², 3 stelle.",
       "Pyhä-rasti, Pyhä (Kemijärvi), a circa 2 km da Pyhä: per 8 persone, 2 camere da letto, 75 m², 3 stelle.",
       "Pyhäkolo, Pyhä (Pelkosenniemi), a circa 2 km da Pyhä: per 8 persone, 3 camere da letto, 85 m², 3 stelle.",
       "Riekkoluosto, Luosto (Sodankylä), a meno di 1 km da Luosto: per 8 persone, 4 camere da letto, 101 m², 3 stelle.",
       "Antura b, Pyhä (Pelkosenniemi), a meno di 1 km da Pyhä: per 7 persone, 3 camere da letto, 63 m², 3 stelle.",
-      "Isokurunpuisto a 2, Pyhä (Kemijärvi), a circa 1 km da Pyhä: per 7 persone, 1 camera da letto, 46 m², 3 stelle.",
       "Luostonseita 2, Luosto (Sodankylä), a meno di 1 km da Luosto: per 9 persone, 2 camere da letto, 61 m², 3 stelle.",
       "Lustola b, Luosto (Sodankylä), a meno di 1 km da Luosto: per 8 persone, 3 camere da letto, 80 m², 3 stelle.",
+      "Isokurunpuisto a 2, Pyhä (Kemijärvi), a circa 1 km da Pyhä: per 7 persone, 1 camera da letto, 46 m², 3 stelle.",
       "Joikupirtti a, Pyhä (Pelkosenniemi), a meno di 1 km da Pyhä: per 7 persone, 2 camere da letto, 75 m², 3 stelle.",
       "Pyhä-kohu, Pyhä (Pelkosenniemi), a circa 1 km da Pyhä: per 7 persone, 1 camera da letto, 64 m², 3 stelle.",
       "Ummelo, Pyhä (Pelkosenniemi), a circa 4 km da Pyhä: per 7 persone, 3 camere da letto, 84 m², 3 stelle.",
       "Aslakin helmi a, Pyhä (Pelkosenniemi), a circa 3 km da Pyhä: per 6 persone, 60 m², 3 stelle.",
-      "Hopukka a2, Luosto (Sodankylä), a circa 1 km da Luosto: per 6 persone, 2 camere da letto, 52 m², 3 stelle.",
       "Luostonseita 3, Luosto (Sodankylä), a meno di 1 km da Luosto: per 8 persone, 2 camere da letto, 61 m², 3 stelle."
     ]
   },
@@ -511,15 +511,13 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Chalet a Utsjoki",
-    "intro": "Chalet a Utsjoki: 18 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Utsjoki: 16 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Mökki tenolla, Utsjoki, a circa 5 km dal paese di Utsjoki: per 7 persone, 2 camere da letto, 110 m², 4 stelle.",
       "Torvokoski, Karigasniemi (Utsjoki), a meno di 1 km da Karigasniemi: per 6 persone, 3 camere da letto, 150 m², 4 stelle.",
       "Karetörmä, Nuorgam (Utsjoki), a circa 3 km da Nuorgam: per 6 persone, 2 camere da letto, 56 m², 3 stelle.",
       "Kieppi, Utsjoki, a circa 7 km da Nuorgam: per 6 persone, 2 camere da letto, 49 m², 3 stelle.",
       "Lomahuoneisto b, Utsjoki, a meno di 1 km dal paese di Utsjoki: per 6 persone, 2 camere da letto, 75 m², 3 stelle.",
-      "Villa arktika, Nuorgam (Utsjoki), a circa 1 km da Nuorgam: per 6 persone, 2 camere da letto, 86 m², 3 stelle.",
-      "Aurora-mökki, Nuorgam (Utsjoki), a circa 1 km da Nuorgam: per 4 persone, 35 m², 3 stelle.",
       "Nilla 3, Utsjoki, a circa 8 km dal paese di Utsjoki: per 2 persone, 25 m², 3 stelle.",
       "Kelo 2, Utsjoki, a circa 8 km dal paese di Utsjoki: per 4 persone, 1 camera da letto, 30 m², 2 stelle.",
       "Tunturikelo, Utsjoki, a circa 6 km da Nuorgam: per 4 persone, 35 m², 2 stelle.",

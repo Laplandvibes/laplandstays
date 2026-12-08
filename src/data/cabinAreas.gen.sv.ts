@@ -5,7 +5,7 @@
 export const cabinAreas = {
   "levi": {
     "title": "Stugor i Levi",
-    "intro": "Stugor i Levi: 229 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Levi: 228 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Levi star west a, Levi (Kittilä), cirka 3 km från Levi: plats för 12 personer, 5 sovrum, 120 m², 5 stjärnor.",
       "Levi secret chalet, Levi (Kittilä), cirka 4 km från Levi: plats för 10 personer, 5 sovrum, 150 m², 5 stjärnor.",
@@ -17,14 +17,13 @@ export const cabinAreas = {
       "Levi star west b, Levi (Kittilä), cirka 3 km från Levi: plats för 12 personer, 5 sovrum, 120 m², 5 stjärnor.",
       "Porukka 2, Levi (Kittilä), under 1 km från Levi: plats för 21 personer, 7 sovrum, 230 m², 4 stjärnor.",
       "Willa levi west a, Levi (Kittilä), cirka 3 km från Levi: plats för 14 personer, 4 sovrum, 137 m², 4 stjärnor.",
-      "Levin lepola b cabin, Levi (Kittilä), cirka 2 km från Levi: plats för 12 personer, 3 sovrum, 127 m², 4 stjärnor.",
       "Villa kätkänkierros, Levi (Kittilä), cirka 1 km från Levi: plats för 12 personer, 4 sovrum, 150 m², 4 stjärnor.",
       "Kuksankrunni, Levi (Kittilä), cirka 2 km från Levi: plats för 11 personer, 3 sovrum, 114 m², 4 stjärnor.",
       "Levin alppi 3 b 7, Levi (Kittilä), under 1 km från Levi: plats för 11 personer, 5 sovrum, 120 m², 4 stjärnor.",
       "Villa lumo, Levi (Kittilä), cirka 2 km från Levi: plats för 11 personer, 4 sovrum, 118 m², 4 stjärnor.",
+      "Jutapirtti, Levi (Kittilä), cirka 3 km från Levi: plats för 10 personer, 4 sovrum, 140 m², 4 stjärnor.",
       "Porukka 1, Levi (Kittilä), under 1 km från Levi: plats för 16 personer, 7 sovrum, 230 m², 4 stjärnor.",
       "Willa levi west b, Levi (Kittilä), cirka 3 km från Levi: plats för 14 personer, 4 sovrum, 137 m², 4 stjärnor.",
-      "Jutapirtti, Levi (Kittilä), cirka 3 km från Levi: plats för 10 personer, 4 sovrum, 140 m², 4 stjärnor.",
       "Levi kahnu, Levi (Kittilä), under 1 km från Levi: plats för 10 personer, 3 sovrum, 79 m², 4 stjärnor.",
       "Levi kartano, Levi (Kittilä), cirka 4 km från Levi: plats för 10 personer, 4 sovrum, 106 m², 4 stjärnor.",
       "Levihonka 27, Levi (Kittilä), cirka 3 km från Levi: plats för 10 personer, 3 sovrum, 125 m², 4 stjärnor.",
@@ -66,12 +65,13 @@ export const cabinAreas = {
       "Villa valoki, Levi (Kittilä), under 1 km från Levi: plats för 7 personer, 2 sovrum, 61 m², 4 stjärnor.",
       "Cranberry c23, Levi (Kittilä), under 1 km från Levi: plats för 6 personer, 2 sovrum, 54 m², 4 stjärnor.",
       "Halla, Levi (Kittilä), cirka 2 km från Levi: plats för 6 personer, 2 sovrum, 76 m², 4 stjärnor.",
-      "Kolorakka 1, Levi (Kittilä), cirka 2 km från Levi: plats för 6 personer, 2 sovrum, 50 m², 4 stjärnor."
+      "Kolorakka 1, Levi (Kittilä), cirka 2 km från Levi: plats för 6 personer, 2 sovrum, 50 m², 4 stjärnor.",
+      "Kotkanpesä, Levi (Kittilä), cirka 2 km från Levi: plats för 6 personer, 2 sovrum, 83 m², 4 stjärnor."
     ]
   },
   "yllas": {
     "title": "Stugor i Ylläs",
-    "intro": "Stugor i Ylläs: 253 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Ylläs: 240 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 8 personer, 2 sovrum, 127 m², 5 stjärnor.",
       "Vanamoinen, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 120 m², 5 stjärnor.",
@@ -99,12 +99,10 @@ export const cabinAreas = {
       "Villa aava, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 8 personer, 2 sovrum, 90 m², 4 stjärnor.",
       "Villa jussi, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 8 personer, 3 sovrum, 124 m², 4 stjärnor.",
       "Villa velho, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 8 personer, 4 sovrum, 110 m², 4 stjärnor.",
-      "Villa ylläs 203, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 8 personer, 3 sovrum, 100 m², 4 stjärnor.",
       "Ylläksen aihki, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 8 personer, 3 sovrum, 111 m², 4 stjärnor.",
       "Ylläskumpu 1, Ylläsjärvi (Kolari), cirka 2 km från Ylläsjärvi: plats för 8 personer, 2 sovrum, 75 m², 4 stjärnor.",
       "Helmi, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 7 personer, 2 sovrum, 82 m², 4 stjärnor.",
       "Kukasrakka 3 b 8, Äkäslompolo (Kolari), under 1 km från Äkäslompolo: plats för 7 personer, 2 sovrum, 72 m², 4 stjärnor.",
-      "Lumikumpu, Äkäslompolo (Kolari), under 1 km från Äkäslompolo: plats för 7 personer, 2 sovrum, 76 m², 4 stjärnor.",
       "Aihki c/o villa armas 50, Äkäslompolo (Kolari), under 1 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 59 m², 4 stjärnor.",
       "Eki-ylläs b, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 3 sovrum, 85 m², 4 stjärnor.",
       "Hil-lak-ka ii as 5, Äkäslompolo (Kolari), under 1 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 55 m², 4 stjärnor.",
@@ -122,7 +120,6 @@ export const cabinAreas = {
       "Sinikiiruna, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 72 m², 4 stjärnor.",
       "Ski chalets 6205, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 73 m², 4 stjärnor.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 91 m², 4 stjärnor.",
-      "Teerentie / 7huippua  l35, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 76 m², 4 stjärnor.",
       "Villa elina, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 90 m², 4 stjärnor.",
       "Villa hytönen 1, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 6 personer, 1 sovrum, 70 m², 4 stjärnor.",
       "Villa tyynelä, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 3 sovrum, 65 m², 4 stjärnor.",
@@ -132,7 +129,10 @@ export const cabinAreas = {
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 108 m², 4 stjärnor.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), cirka 2 km från Ylläsjärvi: plats för 6 personer, 1 sovrum, 66 m², 4 stjärnor.",
       "Villa hytönen 2, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 6 personer, 1 sovrum, 70 m², 4 stjärnor.",
-      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 2 sovrum, 51 m², 4 stjärnor."
+      "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 2 sovrum, 51 m², 4 stjärnor.",
+      "Äkäsmartti a, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 67 m², 4 stjärnor.",
+      "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 5 personer, 1 sovrum, 57 m², 4 stjärnor.",
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 5 personer, 1 sovrum, 45 m², 4 stjärnor."
     ]
   },
   "ruka": {
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Stugor i Saariselkä",
-    "intro": "Stugor i Saariselkä: 287 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Saariselkä: 288 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), under 1 km från Saariselkä: plats för 12 personer, 6 sovrum, 254 m², 5 stjärnor.",
       "Kairapolanne b, Saariselkä (Inari), under 1 km från Saariselkä: plats för 10 personer, 5 sovrum, 205 m², 5 stjärnor.",
@@ -252,24 +252,24 @@ export const cabinAreas = {
       "Vuolkuma a, Saariselkä (Inari), under 1 km från Saariselkä: plats för 8 personer, 4 sovrum, 150 m², 4 stjärnor.",
       "Karhu a, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 7 personer, 3 sovrum, 109 m², 4 stjärnor.",
       "Kelotähti 1 a8, Saariselkä (Inari), under 1 km från Saariselkä: plats för 7 personer, 2 sovrum, 75 m², 4 stjärnor.",
-      "Vahtamantie 8 b, Saariselkä (Inari), under 1 km från Saariselkä: plats för 7 personer, 4 sovrum, 90 m², 4 stjärnor.",
+      "Polkutie 1 a, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 7 personer, 3 sovrum, 94 m², 4 stjärnor.",
       "Teerenpesue d 27, Saariselkä (Inari), under 1 km från Saariselkä: plats för 8 personer, 3 sovrum, 100 m², 4 stjärnor.",
+      "Vahtamantie 8 b, Saariselkä (Inari), under 1 km från Saariselkä: plats för 7 personer, 4 sovrum, 90 m², 4 stjärnor.",
       "Velho 2, Saariselkä (Inari), cirka 3 km från Saariselkä: plats för 7 personer, 2 sovrum, 52 m², 4 stjärnor.",
       "Kauniskelo a, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 80 m², 4 stjärnor.",
-      "Kiehinen 1, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 100 m², 4 stjärnor.",
       "Karhu b, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 7 personer, 3 sovrum, 109 m², 4 stjärnor.",
+      "Kiehinen 1, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 100 m², 4 stjärnor.",
       "Kirakka-huoneisto, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 68 m², 4 stjärnor.",
       "Laanitovi, Saariselkä (Inari), cirka 3 km från Saariselkä: plats för 6 personer, 2 sovrum, 67 m², 4 stjärnor.",
       "Lomarati 1, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 60 m², 4 stjärnor.",
       "Nilikuru f15, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 63 m², 4 stjärnor.",
       "Kauniskelo b, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 80 m², 4 stjärnor.",
-      "Nilikuru f16, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 76 m², 4 stjärnor.",
-      "Nilikuru g18, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 74 m², 4 stjärnor."
+      "Nilikuru f16, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 76 m², 4 stjärnor."
     ]
   },
   "pyha-luosto": {
     "title": "Stugor i Pyhä och Luosto",
-    "intro": "Stugor i Pyhä och Luosto: 98 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Pyhä och Luosto: 99 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Pyhän kivi, Pyhä (Pelkosenniemi), cirka 2 km från Pyhä: plats för 14 personer, 6 sovrum, 300 m², 5 stjärnor.",
       "Satukero, Pyhä (Pelkosenniemi), cirka 2 km från Pyhä: plats för 14 personer, 5 sovrum, 190 m², 5 stjärnor.",
@@ -318,18 +318,18 @@ export const cabinAreas = {
       "Metsä-luosto, Luosto (Sodankylä), cirka 2 km från Luosto: plats för 19 personer, 8 sovrum, 290 m², 3 stjärnor.",
       "Luostonseita 1, Luosto (Sodankylä), under 1 km från Luosto: plats för 9 personer, 2 sovrum, 61 m², 3 stjärnor.",
       "Lustola a, Luosto (Sodankylä), under 1 km från Luosto: plats för 8 personer, 3 sovrum, 80 m², 3 stjärnor.",
+      "Pailakka, Luosto (Sodankylä), cirka 1 km från Luosto: plats för 8 personer, 3 sovrum, 94 m², 3 stjärnor.",
       "Pyhä-rasti, Pyhä (Kemijärvi), cirka 2 km från Pyhä: plats för 8 personer, 2 sovrum, 75 m², 3 stjärnor.",
       "Pyhäkolo, Pyhä (Pelkosenniemi), cirka 2 km från Pyhä: plats för 8 personer, 3 sovrum, 85 m², 3 stjärnor.",
       "Riekkoluosto, Luosto (Sodankylä), under 1 km från Luosto: plats för 8 personer, 4 sovrum, 101 m², 3 stjärnor.",
       "Antura b, Pyhä (Pelkosenniemi), under 1 km från Pyhä: plats för 7 personer, 3 sovrum, 63 m², 3 stjärnor.",
-      "Isokurunpuisto a 2, Pyhä (Kemijärvi), cirka 1 km från Pyhä: plats för 7 personer, 1 sovrum, 46 m², 3 stjärnor.",
       "Luostonseita 2, Luosto (Sodankylä), under 1 km från Luosto: plats för 9 personer, 2 sovrum, 61 m², 3 stjärnor.",
       "Lustola b, Luosto (Sodankylä), under 1 km från Luosto: plats för 8 personer, 3 sovrum, 80 m², 3 stjärnor.",
+      "Isokurunpuisto a 2, Pyhä (Kemijärvi), cirka 1 km från Pyhä: plats för 7 personer, 1 sovrum, 46 m², 3 stjärnor.",
       "Joikupirtti a, Pyhä (Pelkosenniemi), under 1 km från Pyhä: plats för 7 personer, 2 sovrum, 75 m², 3 stjärnor.",
       "Pyhä-kohu, Pyhä (Pelkosenniemi), cirka 1 km från Pyhä: plats för 7 personer, 1 sovrum, 64 m², 3 stjärnor.",
       "Ummelo, Pyhä (Pelkosenniemi), cirka 4 km från Pyhä: plats för 7 personer, 3 sovrum, 84 m², 3 stjärnor.",
       "Aslakin helmi a, Pyhä (Pelkosenniemi), cirka 3 km från Pyhä: plats för 6 personer, 60 m², 3 stjärnor.",
-      "Hopukka a2, Luosto (Sodankylä), cirka 1 km från Luosto: plats för 6 personer, 2 sovrum, 52 m², 3 stjärnor.",
       "Luostonseita 3, Luosto (Sodankylä), under 1 km från Luosto: plats för 8 personer, 2 sovrum, 61 m², 3 stjärnor."
     ]
   },
@@ -511,15 +511,13 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Stugor i Utsjoki",
-    "intro": "Stugor i Utsjoki: 18 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Utsjoki: 16 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Mökki tenolla, Utsjoki, cirka 5 km från Utsjoki by: plats för 7 personer, 2 sovrum, 110 m², 4 stjärnor.",
       "Torvokoski, Karigasniemi (Utsjoki), under 1 km från Karigasniemi: plats för 6 personer, 3 sovrum, 150 m², 4 stjärnor.",
       "Karetörmä, Nuorgam (Utsjoki), cirka 3 km från Nuorgam: plats för 6 personer, 2 sovrum, 56 m², 3 stjärnor.",
       "Kieppi, Utsjoki, cirka 7 km från Nuorgam: plats för 6 personer, 2 sovrum, 49 m², 3 stjärnor.",
       "Lomahuoneisto b, Utsjoki, under 1 km från Utsjoki by: plats för 6 personer, 2 sovrum, 75 m², 3 stjärnor.",
-      "Villa arktika, Nuorgam (Utsjoki), cirka 1 km från Nuorgam: plats för 6 personer, 2 sovrum, 86 m², 3 stjärnor.",
-      "Aurora-mökki, Nuorgam (Utsjoki), cirka 1 km från Nuorgam: plats för 4 personer, 35 m², 3 stjärnor.",
       "Nilla 3, Utsjoki, cirka 8 km från Utsjoki by: plats för 2 personer, 25 m², 3 stjärnor.",
       "Kelo 2, Utsjoki, cirka 8 km från Utsjoki by: plats för 4 personer, 1 sovrum, 30 m², 2 stjärnor.",
       "Tunturikelo, Utsjoki, cirka 6 km från Nuorgam: plats för 4 personer, 35 m², 2 stjärnor.",
