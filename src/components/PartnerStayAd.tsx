@@ -4,6 +4,8 @@ import { useLang, type Lang } from '../i18n/useLang'
 import { trackAffiliateClick } from '../lib/analytics'
 import { buildAffiliateUrl, buildLomarengasUrl, type LomarengasArea } from '../lib/affiliate'
 import AffiliateDisclosure from './AffiliateDisclosure'
+import { BrandBand, type AdBand } from '../shared/ads/AdUnit'
+import carsAd, { DISCOVERCARS_BAND } from '../shared/ads/advertisers/cars'
 import { BY, PICTURED, SUPPLIED } from './PhotoMark'
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -11,7 +13,7 @@ import { BY, PICTURED, SUPPLIED } from './PhotoMark'
 // partners. Two advertisers, each in their OWN brand skin:
 //   • Lomarengas (Home / yellow + navy), Finland's biggest holiday-cottage agency,
 //     direct Adtraction deep-link (channel as=2086870803; no client SID slot).
-//   • Car rental (Car / teal), DiscoverCars via go.laplandvibes.com/go/discovercars.
+//   • Car rental (DiscoverCarsin oma kaista ja sininen), DiscoverCars via go.laplandvibes.com/go/discovercars.
 // Direct links come from _affiliate/affiliate-links.json.
 //
 // Retired units — restore from git history if a slot ever calls for them:
@@ -49,6 +51,8 @@ interface PartnerConfig {
   accentInk: string
   icon: LucideIcon
   trackKey: string
+  /** Mainostajan oma kaista (BrandBand): kun se on, kortti ei piirrä ikonia, logoriviä, yläviivaa eikä väripilveä. */
+  band?: AdBand
 }
 
 const CONFIG: Record<PartnerKey, PartnerConfig> = {
@@ -67,13 +71,14 @@ const CONFIG: Record<PartnerKey, PartnerConfig> = {
   // Car rental: DiscoverCars via the go.laplandvibes.com/go/discovercars Worker
   // (Vesa 29.11.2026: every car-rental button to DiscoverCars; EconomyBookings
   // stays only on social posts). Replaced the Kiwitaxi transfer ad 2026-07-09:
-  // Kiwitaxi doesn't serve Lapland airports (Vesa tested it). No logo: the
-  // DiscoverCars programme forbids combining its logo with our graphics, so the
-  // card shows the name as a wordmark. Teal (category colour, not a brand colour).
+  // Kiwitaxi doesn't serve Lapland airports (Vesa tested it). DiscoverCarsin oma kaista, logo ja värit verkoston
+  // yhteisestä automainoksesta (Vesa 10.12.2026: "eikö tämä pitänyt olla yhtenäinen komponentti?"); logo on sallittu
+  // sivuston sisällössä, ohjelma kieltää sen vain maksetuissa hakusanamainoksissa (ehdot luettu 3.12.2026).
   cars: {
     brand: 'DiscoverCars',
-    accent: '#0F766E',
-    accentDark: '#0B5E57',
+    band: DISCOVERCARS_BAND,
+    accent: carsAd.accent,
+    accentDark: carsAd.accentDark,
     accentInk: '#FFFFFF',
     icon: Car,
     trackKey: 'discovercars',
@@ -359,15 +364,16 @@ export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomare
   return (
     <section
       className={`lvs-card relative overflow-hidden ${className}`}
-      style={{ borderTop: `3px solid ${cfg.accent}` }}
+      style={cfg.band ? undefined : { borderTop: `3px solid ${cfg.accent}` }}
       aria-label={c.headline}
     >
+      {cfg.band ? <BrandBand band={cfg.band} brand={cfg.brand} eyebrow={c.eyebrow} headline={c.headline} adLabel={c.adLabel} /> : null}
       {/* Soft advertiser-accent wash, top-right, ties the card to their brand. */}
-      <div
+      {!cfg.band && <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full"
         style={{ background: `radial-gradient(closest-side, ${cfg.accent}1F, transparent)` }}
-      />
+      />}
 
       <div className={photo ? 'relative md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]' : 'relative'}>
       {photo && (
@@ -404,6 +410,7 @@ export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomare
             ~300px at 375px and overflow-hidden clipped it (Vesa 2026-08-09). */}
         {/* With a photo the text column is narrow: logo on its own row (the 24.10. layout put the logo over the eyebrow at
             1024–1280 px), and no header logo at all when the feed photo already carries the Lomarengas mark. */}
+        {!cfg.band && <>
         <div className={photo ? 'mb-4 flex flex-col-reverse gap-3' : 'mb-4 flex flex-col-reverse gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4'}>
           <div className="flex items-center gap-3 min-w-0">
             <span
@@ -438,6 +445,7 @@ export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomare
         <h3 className="font-heading text-2xl sm:text-3xl text-night tracking-wide leading-tight mb-3 max-w-2xl text-balance">
           {c.headline}
         </h3>
+        </>}
         <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed max-w-2xl">{c.sub}</p>
 
         {/* Trust points, advertiser-accent dots. */}
@@ -470,13 +478,13 @@ export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomare
       </div>
       </div>
 
-      {/* Ad label — bottom-right corner (Vesa 2026-07-06). */}
-      <span
+      {/* Ad label — bottom-right corner (Vesa 2026-07-06). Kaistallisessa kortissa merkintä on kaistassa. */}
+      {!cfg.band && <span
         className="absolute bottom-3.5 right-4 z-10 inline-flex items-center rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em]"
         style={{ background: `${cfg.accent}14`, color: cfg.accentDark }}
       >
         {c.adLabel}
-      </span>
+      </span>}
     </section>
   )
 }

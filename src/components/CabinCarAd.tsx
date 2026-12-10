@@ -1,8 +1,10 @@
-import { ArrowRight, Car } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
 import { buildAffiliateUrl } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
 import AffiliateDisclosure from './AffiliateDisclosure'
+import { BrandBand } from '../shared/ads/AdUnit'
+import carsAd, { DISCOVERCARS_BAND } from '../shared/ads/advertisers/cars'
 import { BY, PICTURED } from './PhotoMark'
 
 /**
@@ -19,8 +21,9 @@ import { BY, PICTURED } from './PhotoMark'
  * lib/discoverCars.ts), each with its own sid (home_cars_ktt …), so the click log tells which
  * resort's readers rent cars. ENF (Enontekiö) is not offered: DiscoverCars has no page for it
  * (the Worker sends it to KTT). No prices in copy: they are on DiscoverCars before booking.
- * No partner logo: the DiscoverCars programme forbids combining its logo with our graphics, so
- * the name is plain text.
+ * DiscoverCarsin oma kaista ja virallinen logo (BrandBand + DISCOVERCARS_BAND, sama kuin verkoston yhteisessä
+ * automainoksessa, Vesa 10.12.2026). Logo on sallittu sivuston sisällössä; ohjelma kieltää sen vain maksetuissa
+ * hakusanamainoksissa (ehdot luettu Travelpayoutsista 3.12.2026).
  */
 
 type Copy = {
@@ -146,8 +149,8 @@ const COPY: Record<Lang, Copy> = {
   },
 }
 
-const ACCENT = '#0F766E'
-const ACCENT_DARK = '#0B5E57'
+// DiscoverCarsin omat värit verkoston yhteisestä automainoksesta (Vesa 10.12.2026: "eikö tämä pitänyt olla yhtenäinen komponentti?").
+const ACCENT = carsAd.accent
 
 export default function CabinCarAd({ className = '' }: { className?: string }) {
   const lang = useLang()
@@ -155,14 +158,9 @@ export default function CabinCarAd({ className = '' }: { className?: string }) {
   return (
     <section
       className={`lvs-card relative overflow-hidden ${className}`}
-      style={{ borderTop: `3px solid ${ACCENT}` }}
       aria-label={c.h2}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full"
-        style={{ background: `radial-gradient(closest-side, ${ACCENT}1F, transparent)` }}
-      />
+      <BrandBand band={DISCOVERCARS_BAND} brand="DiscoverCars" eyebrow={c.eyebrow} headline={c.h2} adLabel={c.adLabel} />
       {/* Photo column (Vesa 24.10.2026: "etusivulla on myös economy booking ilman kuvaa"): own photo from the
           October trip, road between Saariselkä and Ivalo with the fells behind; no people, no plates. */}
       <div className="relative md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
@@ -187,27 +185,9 @@ export default function CabinCarAd({ className = '' }: { className?: string }) {
         <span className="block">{BY[lang]}LaplandVibes</span>
       </p>
       <div className="relative p-6 sm:p-8">
-        <div className="mb-4 flex flex-col-reverse gap-3">
-          <div className="flex items-center gap-3 min-w-0">
-            <span
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl"
-              style={{ background: `${ACCENT}14`, boxShadow: `inset 0 0 0 1px ${ACCENT}33` }}
-            >
-              <Car className="h-5 w-5" style={{ color: ACCENT }} aria-hidden="true" />
-            </span>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: ACCENT_DARK }}>
-              {c.eyebrow}
-            </p>
-          </div>
-          <span className="font-heading text-2xl sm:text-3xl text-night tracking-wide shrink-0 self-start">DiscoverCars</span>
-        </div>
-
-        <h3 className="font-heading text-2xl sm:text-3xl text-night tracking-wide leading-tight mb-3 max-w-2xl text-balance">
-          {c.h2}
-        </h3>
         <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed max-w-2xl">{c.body}</p>
 
-        <p className="mt-6 mb-2.5 text-xs font-semibold uppercase tracking-[0.16em]" style={{ color: ACCENT_DARK }}>
+        <p className="mt-6 mb-2.5 text-xs font-semibold uppercase tracking-[0.16em]" style={{ color: carsAd.accentDark }}>
           {c.pick}
         </p>
         {/* One measurable click per airport: the resort is the context the Worker link carries. */}
@@ -240,12 +220,6 @@ export default function CabinCarAd({ className = '' }: { className?: string }) {
       </div>
       </div>
 
-      <span
-        className="absolute bottom-3.5 right-4 z-10 inline-flex items-center rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em]"
-        style={{ background: `${ACCENT}14`, color: ACCENT_DARK }}
-      >
-        {c.adLabel}
-      </span>
     </section>
   )
 }
