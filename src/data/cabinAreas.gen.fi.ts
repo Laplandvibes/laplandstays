@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b, Levi (Kittilä), noin 3 km Leviltä: 8 vierasta, 3 makuuhuonetta, 90 m², 4 tähteä.",
       "Ettoporo cabins, Levi (Kittilä), noin 2 km Leviltä: 7 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
       "Karhunkieppi 9 a, Levi (Kittilä), noin 3 km Leviltä: 7 vierasta, 3 makuuhuonetta, 117 m², 4 tähteä.",
+      "Levin yö, Levi (Kittilä), alle 1 km Leviltä: 7 vierasta, 2 makuuhuonetta, 62 m², 4 tähteä.",
       "Lumiankelo, Levi (Kittilä), noin 1 km Leviltä: 7 vierasta, 2 makuuhuonetta, 70 m², 4 tähteä.",
-      "Puolikuu a7, Levi (Kittilä), noin 4 km Leviltä: 7 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
       "Rapsakka a, Levi (Kittilä), noin 2 km Leviltä: 7 vierasta, 3 makuuhuonetta, 84 m², 4 tähteä.",
       "Utsunusko a, Levi (Kittilä), noin 4 km Leviltä: 7 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
       "Valolevi cabins, Levi (Kittilä), noin 2 km Leviltä: 7 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Ylläksen mökit",
-    "intro": "Ylläksen mökit: 240 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Ylläksen mökit: 238 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 8 vierasta, 2 makuuhuonetta, 127 m², 5 tähteä.",
       "Vanamoinen, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 120 m², 5 tähteä.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Saariselän mökit",
-    "intro": "Saariselän mökit: 288 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Saariselän mökit: 290 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), alle 1 km Saariselältä: 12 vierasta, 6 makuuhuonetta, 254 m², 5 tähteä.",
       "Kairapolanne b, Saariselkä (Inari), alle 1 km Saariselältä: 10 vierasta, 5 makuuhuonetta, 205 m², 5 tähteä.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Kilpisjärven ja Enontekiön mökit",
-    "intro": "Kilpisjärven ja Enontekiön mökit: 58 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Kilpisjärven ja Enontekiön mökit: 57 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), noin 5 km Raattamasta: 10 vierasta, 3 makuuhuonetta, 200 m², 4 tähteä.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), noin 5 km Kilpisjärveltä: 6 vierasta, 2 makuuhuonetta, 101 m², 4 tähteä.",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki, Enontekiö, noin 5 km Kilpisjärveltä: 11 vierasta, 4 makuuhuonetta, 120 m², 3 tähteä.",
       "Antin mökki, Raattama (Enontekiö), noin 4 km Raattamasta: 8 vierasta, 3 makuuhuonetta, 85 m², 3 tähteä.",
       "Haltinsaana, Kilpisjärvi (Enontekiö), noin 5 km Kilpisjärveltä: 8 vierasta, 2 makuuhuonetta, 80 m², 3 tähteä.",
-      "Rohtuluppo, Kilpisjärvi (Enontekiö), noin 5 km Kilpisjärveltä: 8 vierasta, 1 makuuhuone, 50 m², 3 tähteä.",
-      "Saana 4, Enontekiö, noin 5 km Kilpisjärveltä: 4 vierasta, 2 makuuhuonetta, 72 m², 4 tähteä.",
       "Saanaloma, Kilpisjärvi (Enontekiö), noin 4 km Kilpisjärveltä: 8 vierasta, 3 makuuhuonetta, 92 m², 3 tähteä.",
+      "Saana 4, Enontekiö, noin 5 km Kilpisjärveltä: 4 vierasta, 2 makuuhuonetta, 72 m², 4 tähteä.",
       "Jäkälätieva, Raattama (Enontekiö), noin 4 km Raattamasta: 6 vierasta, 2 makuuhuonetta, 100 m², 3 tähteä.",
       "Pallaskieppi, Raattama (Enontekiö), noin 5 km Raattamasta: 6 vierasta, 1 makuuhuone, 60 m², 3 tähteä.",
       "Riekkotupa, Hetta (Enontekiö), alle 1 km Hetasta: 6 vierasta, 1 makuuhuone, 76 m², 3 tähteä.",
       "Tunturitupa kuolpuna, Enontekiö, noin 6 km Raattamasta: 6 vierasta, 2 makuuhuonetta, 52 m², 3 tähteä.",
       "Villa tsahkal, Kilpisjärvi (Enontekiö), noin 5 km Kilpisjärveltä: 6 vierasta, 3 makuuhuonetta, 70 m², 3 tähteä.",
-      "Saana 1, Enontekiö, noin 5 km Kilpisjärveltä: 6 vierasta, 1 makuuhuone, 55 m², 3 tähteä.",
       "Villa kunteus, Raattama (Enontekiö), noin 5 km Raattamasta: 5 vierasta, 1 makuuhuone, 75 m², 3 tähteä.",
+      "Saana 1, Enontekiö, noin 5 km Kilpisjärveltä: 6 vierasta, 1 makuuhuone, 55 m², 3 tähteä.",
       "Kuukkeli, Raattama (Enontekiö), noin 5 km Raattamasta: 4 vierasta, 2 makuuhuonetta, 52 m², 3 tähteä.",
       "Ruska, Raattama (Enontekiö), noin 4 km Raattamasta: 4 vierasta, 2 makuuhuonetta, 59 m², 3 tähteä.",
       "Hehku, Enontekiö, noin 6 km Kilpisjärveltä: 2 vierasta, 25 m², 3 tähteä.",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Utsjoen mökit",
-    "intro": "Utsjoen mökit: 16 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Utsjoen mökit: 22 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Mökki tenolla, Utsjoki, noin 5 km Utsjoen kylästä: 7 vierasta, 2 makuuhuonetta, 110 m², 4 tähteä.",
       "Torvokoski, Karigasniemi (Utsjoki), alle 1 km Karigasniemeltä: 6 vierasta, 3 makuuhuonetta, 150 m², 4 tähteä.",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto, Utsjoki, noin 14 km Nuorgamista: 8 vierasta, 2 makuuhuonetta, 90 m², 3 tähteä.",
       "Mäntylä, Utsjoki, noin 17 km Karigasniemeltä: 4 vierasta, 22 m², 1 tähti.",
       "Riekkojärvi, eräkämppä, Utsjoki, noin 21 km Utsjoen kylästä: 5 vierasta, 30 m², 1 tähti.",
+      "Aurora camping 1, Utsjoki, noin 24 km Karigasniemeltä: 4 vierasta, 30 m², 2 tähteä.",
       "Sparasuolkoski, Utsjoki, noin 26 km Utsjoen kylästä: 4 vierasta, 40 m², 2 tähteä.",
       "Penttilä, Utsjoki, noin 27 km Utsjoen kylästä: 5 vierasta, 1 makuuhuone, 50 m², 2 tähteä.",
-      "Sparasuoljavri, Utsjoki, noin 27 km Utsjoen kylästä: 6 vierasta, 1 makuuhuone, 55 m², 2 tähteä."
+      "Sparasuoljavri, Utsjoki, noin 27 km Utsjoen kylästä: 6 vierasta, 1 makuuhuone, 55 m², 2 tähteä.",
+      "Aurora camping 2, Utsjoki, noin 24 km Karigasniemeltä: 4 vierasta, 30 m², 2 tähteä.",
+      "Aurora camping 3, Utsjoki, noin 24 km Karigasniemeltä: 3 vierasta, 18 m², 2 tähteä.",
+      "Aurora camping 4, Utsjoki, noin 24 km Karigasniemeltä: 3 vierasta, 18 m², 2 tähteä.",
+      "Aurora camping 5, Utsjoki, noin 24 km Karigasniemeltä: 3 vierasta, 23 m², 2 tähteä.",
+      "Aurora camping 6, Utsjoki, noin 24 km Karigasniemeltä: 4 vierasta, 1 makuuhuone, 40 m², 2 tähteä."
     ]
   },
   "salla": {
     "title": "Sallan mökit",
-    "intro": "Sallan mökit: 57 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Sallan mökit: 56 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), noin 2 km Sallatunturilta: 10 vierasta, 3 makuuhuonetta, 164 m², 4 tähteä.",
       "Rantahovi, Sallatunturi (Salla), noin 1 km Sallatunturilta: 10 vierasta, 3 makuuhuonetta, 150 m², 4 tähteä.",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari, Salla, noin 25 km Sallan keskustasta: 5 vierasta, 1 makuuhuone, 80 m², 3 tähteä.",
       "Lomapihlaja, Salla, noin 29 km Sallan keskustasta: 5 vierasta, 35 m², 2 tähteä.",
       "Suomujärvi  eräkämppä, Salla, noin 29 km Sallatunturilta: 8 vierasta, 2 makuuhuonetta, 40 m², 1 tähti.",
-      "Kokkolampi, eräkämppä, Salla, noin 37 km Sallatunturilta: 4 vierasta, 20 m², 1 tähti.",
-      "Kelloselkä b, Salla, noin 15 km Sallan keskustasta: 2 vierasta, 1 makuuhuone, 40 m², 3 tähteä.",
       "Vaivihka, Salla, noin 37 km Sallan keskustasta: 4 vierasta, 1 makuuhuone, 40 m², 2 tähteä.",
+      "Kelloselkä b, Salla, noin 15 km Sallan keskustasta: 2 vierasta, 1 makuuhuone, 40 m², 3 tähteä.",
       "Kinttaanpirtti, Salla, noin 43 km Sallatunturilta: 20 vierasta, 6 makuuhuonetta, 200 m², 3 tähteä.",
       "Tarpomoiva, Salla, noin 47 km Sallan keskustasta: 3 vierasta, 25 m², 1 tähti."
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Sodankylän mökit",
-    "intro": "Sodankylän mökit: 13 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Sodankylän mökit: 14 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Puljunharju, Sodankylä, noin 11 km Sodankylän keskustasta: 5 vierasta, 2 makuuhuonetta, 80 m², 3 tähteä.",
       "Luonnonrauha a, Sodankylä, noin 33 km Sodankylän keskustasta: 6 vierasta, 1 makuuhuone, 80 m², 3 tähteä.",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari, Sodankylä, noin 48 km Sodankylän keskustasta: 8 vierasta, 2 makuuhuonetta, 85 m², 3 tähteä.",
       "Unarin kettu, Sodankylä, noin 50 km Sodankylän keskustasta: 6 vierasta, 3 makuuhuonetta, 85 m², 3 tähteä.",
       "Pihlajanmarja, Sodankylä, noin 53 km Sodankylän keskustasta: 5 vierasta, 1 makuuhuone, 49 m², 2 tähteä.",
+      "Las logas, Sodankylä, noin 65 km Sodankylän keskustasta: 6 vierasta, 34 m², 2 tähteä.",
       "Pahtakivi 3 - porttipahta villas, Sodankylä, noin 65 km Sodankylän keskustasta: 6 vierasta, 1 makuuhuone, 89 m², 4 tähteä.",
       "Hallanvaara, Sodankylä, noin 66 km Sodankylän keskustasta: 7 vierasta, 3 makuuhuonetta, 100 m², 3 tähteä.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, noin 66 km Sodankylän keskustasta: 4 vierasta, 38 m², 2 tähteä.",

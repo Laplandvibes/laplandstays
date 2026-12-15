@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b, Levi (Kittilä), ongeveer 3 km van Levi: 8 personen, 3 slaapkamers, 90 m², 4 sterren.",
       "Ettoporo cabins, Levi (Kittilä), ongeveer 2 km van Levi: 7 personen, 2 slaapkamers, 80 m², 4 sterren.",
       "Karhunkieppi 9 a, Levi (Kittilä), ongeveer 3 km van Levi: 7 personen, 3 slaapkamers, 117 m², 4 sterren.",
+      "Levin yö, Levi (Kittilä), minder dan 1 km van Levi: 7 personen, 2 slaapkamers, 62 m², 4 sterren.",
       "Lumiankelo, Levi (Kittilä), ongeveer 1 km van Levi: 7 personen, 2 slaapkamers, 70 m², 4 sterren.",
-      "Puolikuu a7, Levi (Kittilä), ongeveer 4 km van Levi: 7 personen, 2 slaapkamers, 80 m², 4 sterren.",
       "Rapsakka a, Levi (Kittilä), ongeveer 2 km van Levi: 7 personen, 3 slaapkamers, 84 m², 4 sterren.",
       "Utsunusko a, Levi (Kittilä), ongeveer 4 km van Levi: 7 personen, 2 slaapkamers, 80 m², 4 sterren.",
       "Valolevi cabins, Levi (Kittilä), ongeveer 2 km van Levi: 7 personen, 2 slaapkamers, 80 m², 4 sterren.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Vakantiehuisjes in Ylläs",
-    "intro": "Vakantiehuisjes in Ylläs: 240 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Ylläs: 238 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 8 personen, 2 slaapkamers, 127 m², 5 sterren.",
       "Vanamoinen, Ylläsjärvi (Kolari), ongeveer 3 km van Ylläsjärvi: 6 personen, 3 slaapkamers, 120 m², 5 sterren.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Vakantiehuisjes in Saariselkä",
-    "intro": "Vakantiehuisjes in Saariselkä: 288 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Saariselkä: 290 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), minder dan 1 km van Saariselkä: 12 personen, 6 slaapkamers, 254 m², 5 sterren.",
       "Kairapolanne b, Saariselkä (Inari), minder dan 1 km van Saariselkä: 10 personen, 5 slaapkamers, 205 m², 5 sterren.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Vakantiehuisjes in Enontekiö",
-    "intro": "Vakantiehuisjes in Enontekiö: 58 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Enontekiö: 57 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), ongeveer 5 km van Raattama: 10 personen, 3 slaapkamers, 200 m², 4 sterren.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), ongeveer 5 km van Kilpisjärvi: 6 personen, 2 slaapkamers, 101 m², 4 sterren.",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki, Enontekiö, ongeveer 5 km van Kilpisjärvi: 11 personen, 4 slaapkamers, 120 m², 3 sterren.",
       "Antin mökki, Raattama (Enontekiö), ongeveer 4 km van Raattama: 8 personen, 3 slaapkamers, 85 m², 3 sterren.",
       "Haltinsaana, Kilpisjärvi (Enontekiö), ongeveer 5 km van Kilpisjärvi: 8 personen, 2 slaapkamers, 80 m², 3 sterren.",
-      "Rohtuluppo, Kilpisjärvi (Enontekiö), ongeveer 5 km van Kilpisjärvi: 8 personen, 1 slaapkamer, 50 m², 3 sterren.",
-      "Saana 4, Enontekiö, ongeveer 5 km van Kilpisjärvi: 4 personen, 2 slaapkamers, 72 m², 4 sterren.",
       "Saanaloma, Kilpisjärvi (Enontekiö), ongeveer 4 km van Kilpisjärvi: 8 personen, 3 slaapkamers, 92 m², 3 sterren.",
+      "Saana 4, Enontekiö, ongeveer 5 km van Kilpisjärvi: 4 personen, 2 slaapkamers, 72 m², 4 sterren.",
       "Jäkälätieva, Raattama (Enontekiö), ongeveer 4 km van Raattama: 6 personen, 2 slaapkamers, 100 m², 3 sterren.",
       "Pallaskieppi, Raattama (Enontekiö), ongeveer 5 km van Raattama: 6 personen, 1 slaapkamer, 60 m², 3 sterren.",
       "Riekkotupa, Hetta (Enontekiö), minder dan 1 km van Hetta: 6 personen, 1 slaapkamer, 76 m², 3 sterren.",
       "Tunturitupa kuolpuna, Enontekiö, ongeveer 6 km van Raattama: 6 personen, 2 slaapkamers, 52 m², 3 sterren.",
       "Villa tsahkal, Kilpisjärvi (Enontekiö), ongeveer 5 km van Kilpisjärvi: 6 personen, 3 slaapkamers, 70 m², 3 sterren.",
-      "Saana 1, Enontekiö, ongeveer 5 km van Kilpisjärvi: 6 personen, 1 slaapkamer, 55 m², 3 sterren.",
       "Villa kunteus, Raattama (Enontekiö), ongeveer 5 km van Raattama: 5 personen, 1 slaapkamer, 75 m², 3 sterren.",
+      "Saana 1, Enontekiö, ongeveer 5 km van Kilpisjärvi: 6 personen, 1 slaapkamer, 55 m², 3 sterren.",
       "Kuukkeli, Raattama (Enontekiö), ongeveer 5 km van Raattama: 4 personen, 2 slaapkamers, 52 m², 3 sterren.",
       "Ruska, Raattama (Enontekiö), ongeveer 4 km van Raattama: 4 personen, 2 slaapkamers, 59 m², 3 sterren.",
       "Hehku, Enontekiö, ongeveer 6 km van Kilpisjärvi: 2 personen, 25 m², 3 sterren.",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Vakantiehuisjes in Utsjoki",
-    "intro": "Vakantiehuisjes in Utsjoki: 16 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Utsjoki: 22 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Mökki tenolla, Utsjoki, ongeveer 5 km van het dorp Utsjoki: 7 personen, 2 slaapkamers, 110 m², 4 sterren.",
       "Torvokoski, Karigasniemi (Utsjoki), minder dan 1 km van Karigasniemi: 6 personen, 3 slaapkamers, 150 m², 4 sterren.",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto, Utsjoki, ongeveer 14 km van Nuorgam: 8 personen, 2 slaapkamers, 90 m², 3 sterren.",
       "Mäntylä, Utsjoki, ongeveer 17 km van Karigasniemi: 4 personen, 22 m², 1 ster.",
       "Riekkojärvi, eräkämppä, Utsjoki, ongeveer 21 km van het dorp Utsjoki: 5 personen, 30 m², 1 ster.",
+      "Aurora camping 1, Utsjoki, ongeveer 24 km van Karigasniemi: 4 personen, 30 m², 2 sterren.",
       "Sparasuolkoski, Utsjoki, ongeveer 26 km van het dorp Utsjoki: 4 personen, 40 m², 2 sterren.",
       "Penttilä, Utsjoki, ongeveer 27 km van het dorp Utsjoki: 5 personen, 1 slaapkamer, 50 m², 2 sterren.",
-      "Sparasuoljavri, Utsjoki, ongeveer 27 km van het dorp Utsjoki: 6 personen, 1 slaapkamer, 55 m², 2 sterren."
+      "Sparasuoljavri, Utsjoki, ongeveer 27 km van het dorp Utsjoki: 6 personen, 1 slaapkamer, 55 m², 2 sterren.",
+      "Aurora camping 2, Utsjoki, ongeveer 24 km van Karigasniemi: 4 personen, 30 m², 2 sterren.",
+      "Aurora camping 3, Utsjoki, ongeveer 24 km van Karigasniemi: 3 personen, 18 m², 2 sterren.",
+      "Aurora camping 4, Utsjoki, ongeveer 24 km van Karigasniemi: 3 personen, 18 m², 2 sterren.",
+      "Aurora camping 5, Utsjoki, ongeveer 24 km van Karigasniemi: 3 personen, 23 m², 2 sterren.",
+      "Aurora camping 6, Utsjoki, ongeveer 24 km van Karigasniemi: 4 personen, 1 slaapkamer, 40 m², 2 sterren."
     ]
   },
   "salla": {
     "title": "Vakantiehuisjes in Salla",
-    "intro": "Vakantiehuisjes in Salla: 57 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Salla: 56 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), ongeveer 2 km van Sallatunturi: 10 personen, 3 slaapkamers, 164 m², 4 sterren.",
       "Rantahovi, Sallatunturi (Salla), ongeveer 1 km van Sallatunturi: 10 personen, 3 slaapkamers, 150 m², 4 sterren.",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari, Salla, ongeveer 25 km van het dorp Salla: 5 personen, 1 slaapkamer, 80 m², 3 sterren.",
       "Lomapihlaja, Salla, ongeveer 29 km van het dorp Salla: 5 personen, 35 m², 2 sterren.",
       "Suomujärvi  eräkämppä, Salla, ongeveer 29 km van Sallatunturi: 8 personen, 2 slaapkamers, 40 m², 1 ster.",
-      "Kokkolampi, eräkämppä, Salla, ongeveer 37 km van Sallatunturi: 4 personen, 20 m², 1 ster.",
-      "Kelloselkä b, Salla, ongeveer 15 km van het dorp Salla: 2 personen, 1 slaapkamer, 40 m², 3 sterren.",
       "Vaivihka, Salla, ongeveer 37 km van het dorp Salla: 4 personen, 1 slaapkamer, 40 m², 2 sterren.",
+      "Kelloselkä b, Salla, ongeveer 15 km van het dorp Salla: 2 personen, 1 slaapkamer, 40 m², 3 sterren.",
       "Kinttaanpirtti, Salla, ongeveer 43 km van Sallatunturi: 20 personen, 6 slaapkamers, 200 m², 3 sterren.",
       "Tarpomoiva, Salla, ongeveer 47 km van het dorp Salla: 3 personen, 25 m², 1 ster."
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Vakantiehuisjes in Sodankylä",
-    "intro": "Vakantiehuisjes in Sodankylä: 13 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Sodankylä: 14 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, ongeveer 11 km van het dorp Sodankylä: 5 personen, 2 slaapkamers, 80 m², 3 sterren.",
       "Luonnonrauha a, Sodankylä, ongeveer 33 km van het dorp Sodankylä: 6 personen, 1 slaapkamer, 80 m², 3 sterren.",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari, Sodankylä, ongeveer 48 km van het dorp Sodankylä: 8 personen, 2 slaapkamers, 85 m², 3 sterren.",
       "Unarin kettu, Sodankylä, ongeveer 50 km van het dorp Sodankylä: 6 personen, 3 slaapkamers, 85 m², 3 sterren.",
       "Pihlajanmarja, Sodankylä, ongeveer 53 km van het dorp Sodankylä: 5 personen, 1 slaapkamer, 49 m², 2 sterren.",
+      "Las logas, Sodankylä, ongeveer 65 km van het dorp Sodankylä: 6 personen, 34 m², 2 sterren.",
       "Pahtakivi 3 - porttipahta villas, Sodankylä, ongeveer 65 km van het dorp Sodankylä: 6 personen, 1 slaapkamer, 89 m², 4 sterren.",
       "Hallanvaara, Sodankylä, ongeveer 66 km van het dorp Sodankylä: 7 personen, 3 slaapkamers, 100 m², 3 sterren.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, ongeveer 66 km van het dorp Sodankylä: 4 personen, 38 m², 2 sterren.",

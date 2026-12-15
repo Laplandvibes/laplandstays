@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b，Levi（Kittilä），距萊維約3公里：可住8人，3間臥室，90 m²，4星。",
       "Ettoporo cabins，Levi（Kittilä），距萊維約2公里：可住7人，2間臥室，80 m²，4星。",
       "Karhunkieppi 9 a，Levi（Kittilä），距萊維約3公里：可住7人，3間臥室，117 m²，4星。",
+      "Levin yö，Levi（Kittilä），距萊維不到1公里：可住7人，2間臥室，62 m²，4星。",
       "Lumiankelo，Levi（Kittilä），距萊維約1公里：可住7人，2間臥室，70 m²，4星。",
-      "Puolikuu a7，Levi（Kittilä），距萊維約4公里：可住7人，2間臥室，80 m²，4星。",
       "Rapsakka a，Levi（Kittilä），距萊維約2公里：可住7人，3間臥室，84 m²，4星。",
       "Utsunusko a，Levi（Kittilä），距萊維約4公里：可住7人，2間臥室，80 m²，4星。",
       "Valolevi cabins，Levi（Kittilä），距萊維約2公里：可住7人，2間臥室，80 m²，4星。",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "於拉斯木屋",
-    "intro": "於拉斯木屋：Lomarengas收錄240棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "於拉斯木屋：Lomarengas收錄238棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Tuppuvaara，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住8人，2間臥室，127 m²，5星。",
       "Vanamoinen，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，3間臥室，120 m²，5星。",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "薩利色爾卡木屋",
-    "intro": "薩利色爾卡木屋：Lomarengas收錄288棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "薩利色爾卡木屋：Lomarengas收錄290棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Saajomaja，Saariselkä（Inari），距薩利色爾卡不到1公里：可住12人，6間臥室，254 m²，5星。",
       "Kairapolanne b，Saariselkä（Inari），距薩利色爾卡不到1公里：可住10人，5間臥室，205 m²，5星。",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "埃農泰基厄木屋",
-    "intro": "埃農泰基厄木屋：Lomarengas收錄58棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "埃農泰基厄木屋：Lomarengas收錄57棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Villa northern lights，Raattama（Enontekiö），距拉塔馬約5公里：可住10人，3間臥室，200 m²，4星。",
       "Haltinmalla，Kilpisjärvi（Enontekiö），距基爾皮斯耶爾維約5公里：可住6人，2間臥室，101 m²，4星。",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki，Enontekiö，距基爾皮斯耶爾維約5公里：可住11人，4間臥室，120 m²，3星。",
       "Antin mökki，Raattama（Enontekiö），距拉塔馬約4公里：可住8人，3間臥室，85 m²，3星。",
       "Haltinsaana，Kilpisjärvi（Enontekiö），距基爾皮斯耶爾維約5公里：可住8人，2間臥室，80 m²，3星。",
-      "Rohtuluppo，Kilpisjärvi（Enontekiö），距基爾皮斯耶爾維約5公里：可住8人，1間臥室，50 m²，3星。",
-      "Saana 4，Enontekiö，距基爾皮斯耶爾維約5公里：可住4人，2間臥室，72 m²，4星。",
       "Saanaloma，Kilpisjärvi（Enontekiö），距基爾皮斯耶爾維約4公里：可住8人，3間臥室，92 m²，3星。",
+      "Saana 4，Enontekiö，距基爾皮斯耶爾維約5公里：可住4人，2間臥室，72 m²，4星。",
       "Jäkälätieva，Raattama（Enontekiö），距拉塔馬約4公里：可住6人，2間臥室，100 m²，3星。",
       "Pallaskieppi，Raattama（Enontekiö），距拉塔馬約5公里：可住6人，1間臥室，60 m²，3星。",
       "Riekkotupa，Hetta（Enontekiö），距赫塔不到1公里：可住6人，1間臥室，76 m²，3星。",
       "Tunturitupa kuolpuna，Enontekiö，距拉塔馬約6公里：可住6人，2間臥室，52 m²，3星。",
       "Villa tsahkal，Kilpisjärvi（Enontekiö），距基爾皮斯耶爾維約5公里：可住6人，3間臥室，70 m²，3星。",
-      "Saana 1，Enontekiö，距基爾皮斯耶爾維約5公里：可住6人，1間臥室，55 m²，3星。",
       "Villa kunteus，Raattama（Enontekiö），距拉塔馬約5公里：可住5人，1間臥室，75 m²，3星。",
+      "Saana 1，Enontekiö，距基爾皮斯耶爾維約5公里：可住6人，1間臥室，55 m²，3星。",
       "Kuukkeli，Raattama（Enontekiö），距拉塔馬約5公里：可住4人，2間臥室，52 m²，3星。",
       "Ruska，Raattama（Enontekiö），距拉塔馬約4公里：可住4人，2間臥室，59 m²，3星。",
       "Hehku，Enontekiö，距基爾皮斯耶爾維約6公里：可住2人，25 m²，3星。",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "烏茨約基木屋",
-    "intro": "烏茨約基木屋：Lomarengas收錄16棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "烏茨約基木屋：Lomarengas收錄22棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Mökki tenolla，Utsjoki，距烏茨約基村約5公里：可住7人，2間臥室，110 m²，4星。",
       "Torvokoski，Karigasniemi（Utsjoki），距Karigasniemi不到1公里：可住6人，3間臥室，150 m²，4星。",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto，Utsjoki，距努奧爾加姆約14公里：可住8人，2間臥室，90 m²，3星。",
       "Mäntylä，Utsjoki，距Karigasniemi約17公里：可住4人，22 m²，1星。",
       "Riekkojärvi, eräkämppä，Utsjoki，距烏茨約基村約21公里：可住5人，30 m²，1星。",
+      "Aurora camping 1，Utsjoki，距Karigasniemi約24公里：可住4人，30 m²，2星。",
       "Sparasuolkoski，Utsjoki，距烏茨約基村約26公里：可住4人，40 m²，2星。",
       "Penttilä，Utsjoki，距烏茨約基村約27公里：可住5人，1間臥室，50 m²，2星。",
-      "Sparasuoljavri，Utsjoki，距烏茨約基村約27公里：可住6人，1間臥室，55 m²，2星。"
+      "Sparasuoljavri，Utsjoki，距烏茨約基村約27公里：可住6人，1間臥室，55 m²，2星。",
+      "Aurora camping 2，Utsjoki，距Karigasniemi約24公里：可住4人，30 m²，2星。",
+      "Aurora camping 3，Utsjoki，距Karigasniemi約24公里：可住3人，18 m²，2星。",
+      "Aurora camping 4，Utsjoki，距Karigasniemi約24公里：可住3人，18 m²，2星。",
+      "Aurora camping 5，Utsjoki，距Karigasniemi約24公里：可住3人，23 m²，2星。",
+      "Aurora camping 6，Utsjoki，距Karigasniemi約24公里：可住4人，1間臥室，40 m²，2星。"
     ]
   },
   "salla": {
     "title": "薩拉木屋",
-    "intro": "薩拉木屋：Lomarengas收錄57棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "薩拉木屋：Lomarengas收錄56棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Lux iii，Sallatunturi（Salla），距薩拉通圖里約2公里：可住10人，3間臥室，164 m²，4星。",
       "Rantahovi，Sallatunturi（Salla），距薩拉通圖里約1公里：可住10人，3間臥室，150 m²，4星。",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari，Salla，距薩拉村約25公里：可住5人，1間臥室，80 m²，3星。",
       "Lomapihlaja，Salla，距薩拉村約29公里：可住5人，35 m²，2星。",
       "Suomujärvi  eräkämppä，Salla，距薩拉通圖里約29公里：可住8人，2間臥室，40 m²，1星。",
-      "Kokkolampi, eräkämppä，Salla，距薩拉通圖里約37公里：可住4人，20 m²，1星。",
-      "Kelloselkä b，Salla，距薩拉村約15公里：可住2人，1間臥室，40 m²，3星。",
       "Vaivihka，Salla，距薩拉村約37公里：可住4人，1間臥室，40 m²，2星。",
+      "Kelloselkä b，Salla，距薩拉村約15公里：可住2人，1間臥室，40 m²，3星。",
       "Kinttaanpirtti，Salla，距薩拉通圖里約43公里：可住20人，6間臥室，200 m²，3星。",
       "Tarpomoiva，Salla，距薩拉村約47公里：可住3人，25 m²，1星。"
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "索丹屈萊木屋",
-    "intro": "索丹屈萊木屋：Lomarengas收錄13棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "索丹屈萊木屋：Lomarengas收錄14棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Puljunharju，Sodankylä，距索丹屈萊村約11公里：可住5人，2間臥室，80 m²，3星。",
       "Luonnonrauha a，Sodankylä，距索丹屈萊村約33公里：可住6人，1間臥室，80 m²，3星。",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari，Sodankylä，距索丹屈萊村約48公里：可住8人，2間臥室，85 m²，3星。",
       "Unarin kettu，Sodankylä，距索丹屈萊村約50公里：可住6人，3間臥室，85 m²，3星。",
       "Pihlajanmarja，Sodankylä，距索丹屈萊村約53公里：可住5人，1間臥室，49 m²，2星。",
+      "Las logas，Sodankylä，距索丹屈萊村約65公里：可住6人，34 m²，2星。",
       "Pahtakivi 3 - porttipahta villas，Sodankylä，距索丹屈萊村約65公里：可住6人，1間臥室，89 m²，4星。",
       "Hallanvaara，Sodankylä，距索丹屈萊村約66公里：可住7人，3間臥室，100 m²，3星。",
       "Pahtakivi 1 - porttipahta villas，Sodankylä，距索丹屈萊村約66公里：可住4人，38 m²，2星。",

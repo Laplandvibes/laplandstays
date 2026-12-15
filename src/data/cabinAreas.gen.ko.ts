@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b, Levi (Kittilä), 레비에서 약 3km: 최대 8명, 침실 3개, 90 m², 별 4개.",
       "Ettoporo cabins, Levi (Kittilä), 레비에서 약 2km: 최대 7명, 침실 2개, 80 m², 별 4개.",
       "Karhunkieppi 9 a, Levi (Kittilä), 레비에서 약 3km: 최대 7명, 침실 3개, 117 m², 별 4개.",
+      "Levin yö, Levi (Kittilä), 레비에서 1km 이내: 최대 7명, 침실 2개, 62 m², 별 4개.",
       "Lumiankelo, Levi (Kittilä), 레비에서 약 1km: 최대 7명, 침실 2개, 70 m², 별 4개.",
-      "Puolikuu a7, Levi (Kittilä), 레비에서 약 4km: 최대 7명, 침실 2개, 80 m², 별 4개.",
       "Rapsakka a, Levi (Kittilä), 레비에서 약 2km: 최대 7명, 침실 3개, 84 m², 별 4개.",
       "Utsunusko a, Levi (Kittilä), 레비에서 약 4km: 최대 7명, 침실 2개, 80 m², 별 4개.",
       "Valolevi cabins, Levi (Kittilä), 레비에서 약 2km: 최대 7명, 침실 2개, 80 m², 별 4개.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "윌래스 코티지",
-    "intro": "윌래스 코티지: Lomarengas에 등록된 임대 코티지 240곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "윌래스 코티지: Lomarengas에 등록된 임대 코티지 238곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 8명, 침실 2개, 127 m², 별 5개.",
       "Vanamoinen, Ylläsjärvi (Kolari), 윌래스야르비에서 약 3km: 최대 6명, 침실 3개, 120 m², 별 5개.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "사리셀카 코티지",
-    "intro": "사리셀카 코티지: Lomarengas에 등록된 임대 코티지 288곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "사리셀카 코티지: Lomarengas에 등록된 임대 코티지 290곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 12명, 침실 6개, 254 m², 별 5개.",
       "Kairapolanne b, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 10명, 침실 5개, 205 m², 별 5개.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "에논테키외 코티지",
-    "intro": "에논테키외 코티지: Lomarengas에 등록된 임대 코티지 58곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "에논테키외 코티지: Lomarengas에 등록된 임대 코티지 57곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), 라타마에서 약 5km: 최대 10명, 침실 3개, 200 m², 별 4개.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), 킬피스야르비에서 약 5km: 최대 6명, 침실 2개, 101 m², 별 4개.",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki, Enontekiö, 킬피스야르비에서 약 5km: 최대 11명, 침실 4개, 120 m², 별 3개.",
       "Antin mökki, Raattama (Enontekiö), 라타마에서 약 4km: 최대 8명, 침실 3개, 85 m², 별 3개.",
       "Haltinsaana, Kilpisjärvi (Enontekiö), 킬피스야르비에서 약 5km: 최대 8명, 침실 2개, 80 m², 별 3개.",
-      "Rohtuluppo, Kilpisjärvi (Enontekiö), 킬피스야르비에서 약 5km: 최대 8명, 침실 1개, 50 m², 별 3개.",
-      "Saana 4, Enontekiö, 킬피스야르비에서 약 5km: 최대 4명, 침실 2개, 72 m², 별 4개.",
       "Saanaloma, Kilpisjärvi (Enontekiö), 킬피스야르비에서 약 4km: 최대 8명, 침실 3개, 92 m², 별 3개.",
+      "Saana 4, Enontekiö, 킬피스야르비에서 약 5km: 최대 4명, 침실 2개, 72 m², 별 4개.",
       "Jäkälätieva, Raattama (Enontekiö), 라타마에서 약 4km: 최대 6명, 침실 2개, 100 m², 별 3개.",
       "Pallaskieppi, Raattama (Enontekiö), 라타마에서 약 5km: 최대 6명, 침실 1개, 60 m², 별 3개.",
       "Riekkotupa, Hetta (Enontekiö), 헤타에서 1km 이내: 최대 6명, 침실 1개, 76 m², 별 3개.",
       "Tunturitupa kuolpuna, Enontekiö, 라타마에서 약 6km: 최대 6명, 침실 2개, 52 m², 별 3개.",
       "Villa tsahkal, Kilpisjärvi (Enontekiö), 킬피스야르비에서 약 5km: 최대 6명, 침실 3개, 70 m², 별 3개.",
-      "Saana 1, Enontekiö, 킬피스야르비에서 약 5km: 최대 6명, 침실 1개, 55 m², 별 3개.",
       "Villa kunteus, Raattama (Enontekiö), 라타마에서 약 5km: 최대 5명, 침실 1개, 75 m², 별 3개.",
+      "Saana 1, Enontekiö, 킬피스야르비에서 약 5km: 최대 6명, 침실 1개, 55 m², 별 3개.",
       "Kuukkeli, Raattama (Enontekiö), 라타마에서 약 5km: 최대 4명, 침실 2개, 52 m², 별 3개.",
       "Ruska, Raattama (Enontekiö), 라타마에서 약 4km: 최대 4명, 침실 2개, 59 m², 별 3개.",
       "Hehku, Enontekiö, 킬피스야르비에서 약 6km: 최대 2명, 25 m², 별 3개.",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "우츠요키 코티지",
-    "intro": "우츠요키 코티지: Lomarengas에 등록된 임대 코티지 16곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "우츠요키 코티지: Lomarengas에 등록된 임대 코티지 22곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Mökki tenolla, Utsjoki, 우츠요키 마을에서 약 5km: 최대 7명, 침실 2개, 110 m², 별 4개.",
       "Torvokoski, Karigasniemi (Utsjoki), 카리가스니에미에서 1km 이내: 최대 6명, 침실 3개, 150 m², 별 4개.",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto, Utsjoki, 누오르감에서 약 14km: 최대 8명, 침실 2개, 90 m², 별 3개.",
       "Mäntylä, Utsjoki, 카리가스니에미에서 약 17km: 최대 4명, 22 m², 별 1개.",
       "Riekkojärvi, eräkämppä, Utsjoki, 우츠요키 마을에서 약 21km: 최대 5명, 30 m², 별 1개.",
+      "Aurora camping 1, Utsjoki, 카리가스니에미에서 약 24km: 최대 4명, 30 m², 별 2개.",
       "Sparasuolkoski, Utsjoki, 우츠요키 마을에서 약 26km: 최대 4명, 40 m², 별 2개.",
       "Penttilä, Utsjoki, 우츠요키 마을에서 약 27km: 최대 5명, 침실 1개, 50 m², 별 2개.",
-      "Sparasuoljavri, Utsjoki, 우츠요키 마을에서 약 27km: 최대 6명, 침실 1개, 55 m², 별 2개."
+      "Sparasuoljavri, Utsjoki, 우츠요키 마을에서 약 27km: 최대 6명, 침실 1개, 55 m², 별 2개.",
+      "Aurora camping 2, Utsjoki, 카리가스니에미에서 약 24km: 최대 4명, 30 m², 별 2개.",
+      "Aurora camping 3, Utsjoki, 카리가스니에미에서 약 24km: 최대 3명, 18 m², 별 2개.",
+      "Aurora camping 4, Utsjoki, 카리가스니에미에서 약 24km: 최대 3명, 18 m², 별 2개.",
+      "Aurora camping 5, Utsjoki, 카리가스니에미에서 약 24km: 최대 3명, 23 m², 별 2개.",
+      "Aurora camping 6, Utsjoki, 카리가스니에미에서 약 24km: 최대 4명, 침실 1개, 40 m², 별 2개."
     ]
   },
   "salla": {
     "title": "살라 코티지",
-    "intro": "살라 코티지: Lomarengas에 등록된 임대 코티지 57곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "살라 코티지: Lomarengas에 등록된 임대 코티지 56곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), 살라툰투리에서 약 2km: 최대 10명, 침실 3개, 164 m², 별 4개.",
       "Rantahovi, Sallatunturi (Salla), 살라툰투리에서 약 1km: 최대 10명, 침실 3개, 150 m², 별 4개.",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari, Salla, 살라 마을에서 약 25km: 최대 5명, 침실 1개, 80 m², 별 3개.",
       "Lomapihlaja, Salla, 살라 마을에서 약 29km: 최대 5명, 35 m², 별 2개.",
       "Suomujärvi  eräkämppä, Salla, 살라툰투리에서 약 29km: 최대 8명, 침실 2개, 40 m², 별 1개.",
-      "Kokkolampi, eräkämppä, Salla, 살라툰투리에서 약 37km: 최대 4명, 20 m², 별 1개.",
-      "Kelloselkä b, Salla, 살라 마을에서 약 15km: 최대 2명, 침실 1개, 40 m², 별 3개.",
       "Vaivihka, Salla, 살라 마을에서 약 37km: 최대 4명, 침실 1개, 40 m², 별 2개.",
+      "Kelloselkä b, Salla, 살라 마을에서 약 15km: 최대 2명, 침실 1개, 40 m², 별 3개.",
       "Kinttaanpirtti, Salla, 살라툰투리에서 약 43km: 최대 20명, 침실 6개, 200 m², 별 3개.",
       "Tarpomoiva, Salla, 살라 마을에서 약 47km: 최대 3명, 25 m², 별 1개."
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "소단퀼래 코티지",
-    "intro": "소단퀼래 코티지: Lomarengas에 등록된 임대 코티지 13곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "소단퀼래 코티지: Lomarengas에 등록된 임대 코티지 14곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Puljunharju, Sodankylä, 소단퀼래 마을에서 약 11km: 최대 5명, 침실 2개, 80 m², 별 3개.",
       "Luonnonrauha a, Sodankylä, 소단퀼래 마을에서 약 33km: 최대 6명, 침실 1개, 80 m², 별 3개.",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari, Sodankylä, 소단퀼래 마을에서 약 48km: 최대 8명, 침실 2개, 85 m², 별 3개.",
       "Unarin kettu, Sodankylä, 소단퀼래 마을에서 약 50km: 최대 6명, 침실 3개, 85 m², 별 3개.",
       "Pihlajanmarja, Sodankylä, 소단퀼래 마을에서 약 53km: 최대 5명, 침실 1개, 49 m², 별 2개.",
+      "Las logas, Sodankylä, 소단퀼래 마을에서 약 65km: 최대 6명, 34 m², 별 2개.",
       "Pahtakivi 3 - porttipahta villas, Sodankylä, 소단퀼래 마을에서 약 65km: 최대 6명, 침실 1개, 89 m², 별 4개.",
       "Hallanvaara, Sodankylä, 소단퀼래 마을에서 약 66km: 최대 7명, 침실 3개, 100 m², 별 3개.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, 소단퀼래 마을에서 약 66km: 최대 4명, 38 m², 별 2개.",

@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b, Levi (Kittilä), cirka 3 km från Levi: plats för 8 personer, 3 sovrum, 90 m², 4 stjärnor.",
       "Ettoporo cabins, Levi (Kittilä), cirka 2 km från Levi: plats för 7 personer, 2 sovrum, 80 m², 4 stjärnor.",
       "Karhunkieppi 9 a, Levi (Kittilä), cirka 3 km från Levi: plats för 7 personer, 3 sovrum, 117 m², 4 stjärnor.",
+      "Levin yö, Levi (Kittilä), under 1 km från Levi: plats för 7 personer, 2 sovrum, 62 m², 4 stjärnor.",
       "Lumiankelo, Levi (Kittilä), cirka 1 km från Levi: plats för 7 personer, 2 sovrum, 70 m², 4 stjärnor.",
-      "Puolikuu a7, Levi (Kittilä), cirka 4 km från Levi: plats för 7 personer, 2 sovrum, 80 m², 4 stjärnor.",
       "Rapsakka a, Levi (Kittilä), cirka 2 km från Levi: plats för 7 personer, 3 sovrum, 84 m², 4 stjärnor.",
       "Utsunusko a, Levi (Kittilä), cirka 4 km från Levi: plats för 7 personer, 2 sovrum, 80 m², 4 stjärnor.",
       "Valolevi cabins, Levi (Kittilä), cirka 2 km från Levi: plats för 7 personer, 2 sovrum, 80 m², 4 stjärnor.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Stugor i Ylläs",
-    "intro": "Stugor i Ylläs: 240 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Ylläs: 238 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 8 personer, 2 sovrum, 127 m², 5 stjärnor.",
       "Vanamoinen, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 120 m², 5 stjärnor.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Stugor i Saariselkä",
-    "intro": "Stugor i Saariselkä: 288 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Saariselkä: 290 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), under 1 km från Saariselkä: plats för 12 personer, 6 sovrum, 254 m², 5 stjärnor.",
       "Kairapolanne b, Saariselkä (Inari), under 1 km från Saariselkä: plats för 10 personer, 5 sovrum, 205 m², 5 stjärnor.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Stugor i Enontekiö",
-    "intro": "Stugor i Enontekiö: 58 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Enontekiö: 57 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), cirka 5 km från Raattama: plats för 10 personer, 3 sovrum, 200 m², 4 stjärnor.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), cirka 5 km från Kilpisjärvi: plats för 6 personer, 2 sovrum, 101 m², 4 stjärnor.",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki, Enontekiö, cirka 5 km från Kilpisjärvi: plats för 11 personer, 4 sovrum, 120 m², 3 stjärnor.",
       "Antin mökki, Raattama (Enontekiö), cirka 4 km från Raattama: plats för 8 personer, 3 sovrum, 85 m², 3 stjärnor.",
       "Haltinsaana, Kilpisjärvi (Enontekiö), cirka 5 km från Kilpisjärvi: plats för 8 personer, 2 sovrum, 80 m², 3 stjärnor.",
-      "Rohtuluppo, Kilpisjärvi (Enontekiö), cirka 5 km från Kilpisjärvi: plats för 8 personer, 1 sovrum, 50 m², 3 stjärnor.",
-      "Saana 4, Enontekiö, cirka 5 km från Kilpisjärvi: plats för 4 personer, 2 sovrum, 72 m², 4 stjärnor.",
       "Saanaloma, Kilpisjärvi (Enontekiö), cirka 4 km från Kilpisjärvi: plats för 8 personer, 3 sovrum, 92 m², 3 stjärnor.",
+      "Saana 4, Enontekiö, cirka 5 km från Kilpisjärvi: plats för 4 personer, 2 sovrum, 72 m², 4 stjärnor.",
       "Jäkälätieva, Raattama (Enontekiö), cirka 4 km från Raattama: plats för 6 personer, 2 sovrum, 100 m², 3 stjärnor.",
       "Pallaskieppi, Raattama (Enontekiö), cirka 5 km från Raattama: plats för 6 personer, 1 sovrum, 60 m², 3 stjärnor.",
       "Riekkotupa, Hetta (Enontekiö), under 1 km från Hetta: plats för 6 personer, 1 sovrum, 76 m², 3 stjärnor.",
       "Tunturitupa kuolpuna, Enontekiö, cirka 6 km från Raattama: plats för 6 personer, 2 sovrum, 52 m², 3 stjärnor.",
       "Villa tsahkal, Kilpisjärvi (Enontekiö), cirka 5 km från Kilpisjärvi: plats för 6 personer, 3 sovrum, 70 m², 3 stjärnor.",
-      "Saana 1, Enontekiö, cirka 5 km från Kilpisjärvi: plats för 6 personer, 1 sovrum, 55 m², 3 stjärnor.",
       "Villa kunteus, Raattama (Enontekiö), cirka 5 km från Raattama: plats för 5 personer, 1 sovrum, 75 m², 3 stjärnor.",
+      "Saana 1, Enontekiö, cirka 5 km från Kilpisjärvi: plats för 6 personer, 1 sovrum, 55 m², 3 stjärnor.",
       "Kuukkeli, Raattama (Enontekiö), cirka 5 km från Raattama: plats för 4 personer, 2 sovrum, 52 m², 3 stjärnor.",
       "Ruska, Raattama (Enontekiö), cirka 4 km från Raattama: plats för 4 personer, 2 sovrum, 59 m², 3 stjärnor.",
       "Hehku, Enontekiö, cirka 6 km från Kilpisjärvi: plats för 2 personer, 25 m², 3 stjärnor.",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Stugor i Utsjoki",
-    "intro": "Stugor i Utsjoki: 16 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Utsjoki: 22 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Mökki tenolla, Utsjoki, cirka 5 km från Utsjoki by: plats för 7 personer, 2 sovrum, 110 m², 4 stjärnor.",
       "Torvokoski, Karigasniemi (Utsjoki), under 1 km från Karigasniemi: plats för 6 personer, 3 sovrum, 150 m², 4 stjärnor.",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto, Utsjoki, cirka 14 km från Nuorgam: plats för 8 personer, 2 sovrum, 90 m², 3 stjärnor.",
       "Mäntylä, Utsjoki, cirka 17 km från Karigasniemi: plats för 4 personer, 22 m², 1 stjärna.",
       "Riekkojärvi, eräkämppä, Utsjoki, cirka 21 km från Utsjoki by: plats för 5 personer, 30 m², 1 stjärna.",
+      "Aurora camping 1, Utsjoki, cirka 24 km från Karigasniemi: plats för 4 personer, 30 m², 2 stjärnor.",
       "Sparasuolkoski, Utsjoki, cirka 26 km från Utsjoki by: plats för 4 personer, 40 m², 2 stjärnor.",
       "Penttilä, Utsjoki, cirka 27 km från Utsjoki by: plats för 5 personer, 1 sovrum, 50 m², 2 stjärnor.",
-      "Sparasuoljavri, Utsjoki, cirka 27 km från Utsjoki by: plats för 6 personer, 1 sovrum, 55 m², 2 stjärnor."
+      "Sparasuoljavri, Utsjoki, cirka 27 km från Utsjoki by: plats för 6 personer, 1 sovrum, 55 m², 2 stjärnor.",
+      "Aurora camping 2, Utsjoki, cirka 24 km från Karigasniemi: plats för 4 personer, 30 m², 2 stjärnor.",
+      "Aurora camping 3, Utsjoki, cirka 24 km från Karigasniemi: plats för 3 personer, 18 m², 2 stjärnor.",
+      "Aurora camping 4, Utsjoki, cirka 24 km från Karigasniemi: plats för 3 personer, 18 m², 2 stjärnor.",
+      "Aurora camping 5, Utsjoki, cirka 24 km från Karigasniemi: plats för 3 personer, 23 m², 2 stjärnor.",
+      "Aurora camping 6, Utsjoki, cirka 24 km från Karigasniemi: plats för 4 personer, 1 sovrum, 40 m², 2 stjärnor."
     ]
   },
   "salla": {
     "title": "Stugor i Salla",
-    "intro": "Stugor i Salla: 57 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Salla: 56 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), cirka 2 km från Sallatunturi: plats för 10 personer, 3 sovrum, 164 m², 4 stjärnor.",
       "Rantahovi, Sallatunturi (Salla), cirka 1 km från Sallatunturi: plats för 10 personer, 3 sovrum, 150 m², 4 stjärnor.",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari, Salla, cirka 25 km från Salla centrum: plats för 5 personer, 1 sovrum, 80 m², 3 stjärnor.",
       "Lomapihlaja, Salla, cirka 29 km från Salla centrum: plats för 5 personer, 35 m², 2 stjärnor.",
       "Suomujärvi  eräkämppä, Salla, cirka 29 km från Sallatunturi: plats för 8 personer, 2 sovrum, 40 m², 1 stjärna.",
-      "Kokkolampi, eräkämppä, Salla, cirka 37 km från Sallatunturi: plats för 4 personer, 20 m², 1 stjärna.",
-      "Kelloselkä b, Salla, cirka 15 km från Salla centrum: plats för 2 personer, 1 sovrum, 40 m², 3 stjärnor.",
       "Vaivihka, Salla, cirka 37 km från Salla centrum: plats för 4 personer, 1 sovrum, 40 m², 2 stjärnor.",
+      "Kelloselkä b, Salla, cirka 15 km från Salla centrum: plats för 2 personer, 1 sovrum, 40 m², 3 stjärnor.",
       "Kinttaanpirtti, Salla, cirka 43 km från Sallatunturi: plats för 20 personer, 6 sovrum, 200 m², 3 stjärnor.",
       "Tarpomoiva, Salla, cirka 47 km från Salla centrum: plats för 3 personer, 25 m², 1 stjärna."
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Stugor i Sodankylä",
-    "intro": "Stugor i Sodankylä: 13 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Sodankylä: 14 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, cirka 11 km från Sodankylä centrum: plats för 5 personer, 2 sovrum, 80 m², 3 stjärnor.",
       "Luonnonrauha a, Sodankylä, cirka 33 km från Sodankylä centrum: plats för 6 personer, 1 sovrum, 80 m², 3 stjärnor.",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari, Sodankylä, cirka 48 km från Sodankylä centrum: plats för 8 personer, 2 sovrum, 85 m², 3 stjärnor.",
       "Unarin kettu, Sodankylä, cirka 50 km från Sodankylä centrum: plats för 6 personer, 3 sovrum, 85 m², 3 stjärnor.",
       "Pihlajanmarja, Sodankylä, cirka 53 km från Sodankylä centrum: plats för 5 personer, 1 sovrum, 49 m², 2 stjärnor.",
+      "Las logas, Sodankylä, cirka 65 km från Sodankylä centrum: plats för 6 personer, 34 m², 2 stjärnor.",
       "Pahtakivi 3 - porttipahta villas, Sodankylä, cirka 65 km från Sodankylä centrum: plats för 6 personer, 1 sovrum, 89 m², 4 stjärnor.",
       "Hallanvaara, Sodankylä, cirka 66 km från Sodankylä centrum: plats för 7 personer, 3 sovrum, 100 m², 3 stjärnor.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, cirka 66 km från Sodankylä centrum: plats för 4 personer, 38 m², 2 stjärnor.",

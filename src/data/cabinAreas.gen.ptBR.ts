@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b, Levi (Kittilä), a cerca de 3 km de Levi: para 8 pessoas, 3 quartos, 90 m², 4 estrelas.",
       "Ettoporo cabins, Levi (Kittilä), a cerca de 2 km de Levi: para 7 pessoas, 2 quartos, 80 m², 4 estrelas.",
       "Karhunkieppi 9 a, Levi (Kittilä), a cerca de 3 km de Levi: para 7 pessoas, 3 quartos, 117 m², 4 estrelas.",
+      "Levin yö, Levi (Kittilä), a menos de 1 km de Levi: para 7 pessoas, 2 quartos, 62 m², 4 estrelas.",
       "Lumiankelo, Levi (Kittilä), a cerca de 1 km de Levi: para 7 pessoas, 2 quartos, 70 m², 4 estrelas.",
-      "Puolikuu a7, Levi (Kittilä), a cerca de 4 km de Levi: para 7 pessoas, 2 quartos, 80 m², 4 estrelas.",
       "Rapsakka a, Levi (Kittilä), a cerca de 2 km de Levi: para 7 pessoas, 3 quartos, 84 m², 4 estrelas.",
       "Utsunusko a, Levi (Kittilä), a cerca de 4 km de Levi: para 7 pessoas, 2 quartos, 80 m², 4 estrelas.",
       "Valolevi cabins, Levi (Kittilä), a cerca de 2 km de Levi: para 7 pessoas, 2 quartos, 80 m², 4 estrelas.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Cabanas em Ylläs",
-    "intro": "Cabanas em Ylläs: 240 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Ylläs: 238 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), a cerca de 2 km de Äkäslompolo: para 8 pessoas, 2 quartos, 127 m², 5 estrelas.",
       "Vanamoinen, Ylläsjärvi (Kolari), a cerca de 3 km de Ylläsjärvi: para 6 pessoas, 3 quartos, 120 m², 5 estrelas.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Cabanas em Saariselkä",
-    "intro": "Cabanas em Saariselkä: 288 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Saariselkä: 290 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 12 pessoas, 6 quartos, 254 m², 5 estrelas.",
       "Kairapolanne b, Saariselkä (Inari), a menos de 1 km de Saariselkä: para 10 pessoas, 5 quartos, 205 m², 5 estrelas.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Cabanas em Enontekiö",
-    "intro": "Cabanas em Enontekiö: 58 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Enontekiö: 57 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), a cerca de 5 km de Raattama: para 10 pessoas, 3 quartos, 200 m², 4 estrelas.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), a cerca de 5 km de Kilpisjärvi: para 6 pessoas, 2 quartos, 101 m², 4 estrelas.",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki, Enontekiö, a cerca de 5 km de Kilpisjärvi: para 11 pessoas, 4 quartos, 120 m², 3 estrelas.",
       "Antin mökki, Raattama (Enontekiö), a cerca de 4 km de Raattama: para 8 pessoas, 3 quartos, 85 m², 3 estrelas.",
       "Haltinsaana, Kilpisjärvi (Enontekiö), a cerca de 5 km de Kilpisjärvi: para 8 pessoas, 2 quartos, 80 m², 3 estrelas.",
-      "Rohtuluppo, Kilpisjärvi (Enontekiö), a cerca de 5 km de Kilpisjärvi: para 8 pessoas, 1 quarto, 50 m², 3 estrelas.",
-      "Saana 4, Enontekiö, a cerca de 5 km de Kilpisjärvi: para 4 pessoas, 2 quartos, 72 m², 4 estrelas.",
       "Saanaloma, Kilpisjärvi (Enontekiö), a cerca de 4 km de Kilpisjärvi: para 8 pessoas, 3 quartos, 92 m², 3 estrelas.",
+      "Saana 4, Enontekiö, a cerca de 5 km de Kilpisjärvi: para 4 pessoas, 2 quartos, 72 m², 4 estrelas.",
       "Jäkälätieva, Raattama (Enontekiö), a cerca de 4 km de Raattama: para 6 pessoas, 2 quartos, 100 m², 3 estrelas.",
       "Pallaskieppi, Raattama (Enontekiö), a cerca de 5 km de Raattama: para 6 pessoas, 1 quarto, 60 m², 3 estrelas.",
       "Riekkotupa, Hetta (Enontekiö), a menos de 1 km de Hetta: para 6 pessoas, 1 quarto, 76 m², 3 estrelas.",
       "Tunturitupa kuolpuna, Enontekiö, a cerca de 6 km de Raattama: para 6 pessoas, 2 quartos, 52 m², 3 estrelas.",
       "Villa tsahkal, Kilpisjärvi (Enontekiö), a cerca de 5 km de Kilpisjärvi: para 6 pessoas, 3 quartos, 70 m², 3 estrelas.",
-      "Saana 1, Enontekiö, a cerca de 5 km de Kilpisjärvi: para 6 pessoas, 1 quarto, 55 m², 3 estrelas.",
       "Villa kunteus, Raattama (Enontekiö), a cerca de 5 km de Raattama: para 5 pessoas, 1 quarto, 75 m², 3 estrelas.",
+      "Saana 1, Enontekiö, a cerca de 5 km de Kilpisjärvi: para 6 pessoas, 1 quarto, 55 m², 3 estrelas.",
       "Kuukkeli, Raattama (Enontekiö), a cerca de 5 km de Raattama: para 4 pessoas, 2 quartos, 52 m², 3 estrelas.",
       "Ruska, Raattama (Enontekiö), a cerca de 4 km de Raattama: para 4 pessoas, 2 quartos, 59 m², 3 estrelas.",
       "Hehku, Enontekiö, a cerca de 6 km de Kilpisjärvi: para 2 pessoas, 25 m², 3 estrelas.",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Cabanas em Utsjoki",
-    "intro": "Cabanas em Utsjoki: 16 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Utsjoki: 22 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Mökki tenolla, Utsjoki, a cerca de 5 km do vilarejo de Utsjoki: para 7 pessoas, 2 quartos, 110 m², 4 estrelas.",
       "Torvokoski, Karigasniemi (Utsjoki), a menos de 1 km de Karigasniemi: para 6 pessoas, 3 quartos, 150 m², 4 estrelas.",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto, Utsjoki, a cerca de 14 km de Nuorgam: para 8 pessoas, 2 quartos, 90 m², 3 estrelas.",
       "Mäntylä, Utsjoki, a cerca de 17 km de Karigasniemi: para 4 pessoas, 22 m², 1 estrela.",
       "Riekkojärvi, eräkämppä, Utsjoki, a cerca de 21 km do vilarejo de Utsjoki: para 5 pessoas, 30 m², 1 estrela.",
+      "Aurora camping 1, Utsjoki, a cerca de 24 km de Karigasniemi: para 4 pessoas, 30 m², 2 estrelas.",
       "Sparasuolkoski, Utsjoki, a cerca de 26 km do vilarejo de Utsjoki: para 4 pessoas, 40 m², 2 estrelas.",
       "Penttilä, Utsjoki, a cerca de 27 km do vilarejo de Utsjoki: para 5 pessoas, 1 quarto, 50 m², 2 estrelas.",
-      "Sparasuoljavri, Utsjoki, a cerca de 27 km do vilarejo de Utsjoki: para 6 pessoas, 1 quarto, 55 m², 2 estrelas."
+      "Sparasuoljavri, Utsjoki, a cerca de 27 km do vilarejo de Utsjoki: para 6 pessoas, 1 quarto, 55 m², 2 estrelas.",
+      "Aurora camping 2, Utsjoki, a cerca de 24 km de Karigasniemi: para 4 pessoas, 30 m², 2 estrelas.",
+      "Aurora camping 3, Utsjoki, a cerca de 24 km de Karigasniemi: para 3 pessoas, 18 m², 2 estrelas.",
+      "Aurora camping 4, Utsjoki, a cerca de 24 km de Karigasniemi: para 3 pessoas, 18 m², 2 estrelas.",
+      "Aurora camping 5, Utsjoki, a cerca de 24 km de Karigasniemi: para 3 pessoas, 23 m², 2 estrelas.",
+      "Aurora camping 6, Utsjoki, a cerca de 24 km de Karigasniemi: para 4 pessoas, 1 quarto, 40 m², 2 estrelas."
     ]
   },
   "salla": {
     "title": "Cabanas em Salla",
-    "intro": "Cabanas em Salla: 57 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Salla: 56 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), a cerca de 2 km do Sallatunturi: para 10 pessoas, 3 quartos, 164 m², 4 estrelas.",
       "Rantahovi, Sallatunturi (Salla), a cerca de 1 km do Sallatunturi: para 10 pessoas, 3 quartos, 150 m², 4 estrelas.",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari, Salla, a cerca de 25 km do vilarejo de Salla: para 5 pessoas, 1 quarto, 80 m², 3 estrelas.",
       "Lomapihlaja, Salla, a cerca de 29 km do vilarejo de Salla: para 5 pessoas, 35 m², 2 estrelas.",
       "Suomujärvi  eräkämppä, Salla, a cerca de 29 km do Sallatunturi: para 8 pessoas, 2 quartos, 40 m², 1 estrela.",
-      "Kokkolampi, eräkämppä, Salla, a cerca de 37 km do Sallatunturi: para 4 pessoas, 20 m², 1 estrela.",
-      "Kelloselkä b, Salla, a cerca de 15 km do vilarejo de Salla: para 2 pessoas, 1 quarto, 40 m², 3 estrelas.",
       "Vaivihka, Salla, a cerca de 37 km do vilarejo de Salla: para 4 pessoas, 1 quarto, 40 m², 2 estrelas.",
+      "Kelloselkä b, Salla, a cerca de 15 km do vilarejo de Salla: para 2 pessoas, 1 quarto, 40 m², 3 estrelas.",
       "Kinttaanpirtti, Salla, a cerca de 43 km do Sallatunturi: para 20 pessoas, 6 quartos, 200 m², 3 estrelas.",
       "Tarpomoiva, Salla, a cerca de 47 km do vilarejo de Salla: para 3 pessoas, 25 m², 1 estrela."
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Cabanas em Sodankylä",
-    "intro": "Cabanas em Sodankylä: 13 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Sodankylä: 14 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, a cerca de 11 km do vilarejo de Sodankylä: para 5 pessoas, 2 quartos, 80 m², 3 estrelas.",
       "Luonnonrauha a, Sodankylä, a cerca de 33 km do vilarejo de Sodankylä: para 6 pessoas, 1 quarto, 80 m², 3 estrelas.",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari, Sodankylä, a cerca de 48 km do vilarejo de Sodankylä: para 8 pessoas, 2 quartos, 85 m², 3 estrelas.",
       "Unarin kettu, Sodankylä, a cerca de 50 km do vilarejo de Sodankylä: para 6 pessoas, 3 quartos, 85 m², 3 estrelas.",
       "Pihlajanmarja, Sodankylä, a cerca de 53 km do vilarejo de Sodankylä: para 5 pessoas, 1 quarto, 49 m², 2 estrelas.",
+      "Las logas, Sodankylä, a cerca de 65 km do vilarejo de Sodankylä: para 6 pessoas, 34 m², 2 estrelas.",
       "Pahtakivi 3 - porttipahta villas, Sodankylä, a cerca de 65 km do vilarejo de Sodankylä: para 6 pessoas, 1 quarto, 89 m², 4 estrelas.",
       "Hallanvaara, Sodankylä, a cerca de 66 km do vilarejo de Sodankylä: para 7 pessoas, 3 quartos, 100 m², 3 estrelas.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, a cerca de 66 km do vilarejo de Sodankylä: para 4 pessoas, 38 m², 2 estrelas.",

@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b, Levi (Kittilä), about 3 km from Levi: sleeps 8, 3 bedrooms, 90 m², 4 stars.",
       "Ettoporo cabins, Levi (Kittilä), about 2 km from Levi: sleeps 7, 2 bedrooms, 80 m², 4 stars.",
       "Karhunkieppi 9 a, Levi (Kittilä), about 3 km from Levi: sleeps 7, 3 bedrooms, 117 m², 4 stars.",
+      "Levin yö, Levi (Kittilä), under 1 km from Levi: sleeps 7, 2 bedrooms, 62 m², 4 stars.",
       "Lumiankelo, Levi (Kittilä), about 1 km from Levi: sleeps 7, 2 bedrooms, 70 m², 4 stars.",
-      "Puolikuu a7, Levi (Kittilä), about 4 km from Levi: sleeps 7, 2 bedrooms, 80 m², 4 stars.",
       "Rapsakka a, Levi (Kittilä), about 2 km from Levi: sleeps 7, 3 bedrooms, 84 m², 4 stars.",
       "Utsunusko a, Levi (Kittilä), about 4 km from Levi: sleeps 7, 2 bedrooms, 80 m², 4 stars.",
       "Valolevi cabins, Levi (Kittilä), about 2 km from Levi: sleeps 7, 2 bedrooms, 80 m², 4 stars.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Cabins in Ylläs",
-    "intro": "Cabins in Ylläs: 240 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Ylläs: 238 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), about 2 km from Äkäslompolo: sleeps 8, 2 bedrooms, 127 m², 5 stars.",
       "Vanamoinen, Ylläsjärvi (Kolari), about 3 km from Ylläsjärvi: sleeps 6, 3 bedrooms, 120 m², 5 stars.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Cabins in Saariselkä",
-    "intro": "Cabins in Saariselkä: 288 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Saariselkä: 290 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 12, 6 bedrooms, 254 m², 5 stars.",
       "Kairapolanne b, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 10, 5 bedrooms, 205 m², 5 stars.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Cabins in Enontekiö",
-    "intro": "Cabins in Enontekiö: 58 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Enontekiö: 57 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), about 5 km from Raattama: sleeps 10, 3 bedrooms, 200 m², 4 stars.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), about 5 km from Kilpisjärvi: sleeps 6, 2 bedrooms, 101 m², 4 stars.",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki, Enontekiö, about 5 km from Kilpisjärvi: sleeps 11, 4 bedrooms, 120 m², 3 stars.",
       "Antin mökki, Raattama (Enontekiö), about 4 km from Raattama: sleeps 8, 3 bedrooms, 85 m², 3 stars.",
       "Haltinsaana, Kilpisjärvi (Enontekiö), about 5 km from Kilpisjärvi: sleeps 8, 2 bedrooms, 80 m², 3 stars.",
-      "Rohtuluppo, Kilpisjärvi (Enontekiö), about 5 km from Kilpisjärvi: sleeps 8, 1 bedroom, 50 m², 3 stars.",
-      "Saana 4, Enontekiö, about 5 km from Kilpisjärvi: sleeps 4, 2 bedrooms, 72 m², 4 stars.",
       "Saanaloma, Kilpisjärvi (Enontekiö), about 4 km from Kilpisjärvi: sleeps 8, 3 bedrooms, 92 m², 3 stars.",
+      "Saana 4, Enontekiö, about 5 km from Kilpisjärvi: sleeps 4, 2 bedrooms, 72 m², 4 stars.",
       "Jäkälätieva, Raattama (Enontekiö), about 4 km from Raattama: sleeps 6, 2 bedrooms, 100 m², 3 stars.",
       "Pallaskieppi, Raattama (Enontekiö), about 5 km from Raattama: sleeps 6, 1 bedroom, 60 m², 3 stars.",
       "Riekkotupa, Hetta (Enontekiö), under 1 km from Hetta: sleeps 6, 1 bedroom, 76 m², 3 stars.",
       "Tunturitupa kuolpuna, Enontekiö, about 6 km from Raattama: sleeps 6, 2 bedrooms, 52 m², 3 stars.",
       "Villa tsahkal, Kilpisjärvi (Enontekiö), about 5 km from Kilpisjärvi: sleeps 6, 3 bedrooms, 70 m², 3 stars.",
-      "Saana 1, Enontekiö, about 5 km from Kilpisjärvi: sleeps 6, 1 bedroom, 55 m², 3 stars.",
       "Villa kunteus, Raattama (Enontekiö), about 5 km from Raattama: sleeps 5, 1 bedroom, 75 m², 3 stars.",
+      "Saana 1, Enontekiö, about 5 km from Kilpisjärvi: sleeps 6, 1 bedroom, 55 m², 3 stars.",
       "Kuukkeli, Raattama (Enontekiö), about 5 km from Raattama: sleeps 4, 2 bedrooms, 52 m², 3 stars.",
       "Ruska, Raattama (Enontekiö), about 4 km from Raattama: sleeps 4, 2 bedrooms, 59 m², 3 stars.",
       "Hehku, Enontekiö, about 6 km from Kilpisjärvi: sleeps 2, 25 m², 3 stars.",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Cabins in Utsjoki",
-    "intro": "Cabins in Utsjoki: 16 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Utsjoki: 22 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Mökki tenolla, Utsjoki, about 5 km from Utsjoki village: sleeps 7, 2 bedrooms, 110 m², 4 stars.",
       "Torvokoski, Karigasniemi (Utsjoki), under 1 km from Karigasniemi: sleeps 6, 3 bedrooms, 150 m², 4 stars.",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto, Utsjoki, about 14 km from Nuorgam: sleeps 8, 2 bedrooms, 90 m², 3 stars.",
       "Mäntylä, Utsjoki, about 17 km from Karigasniemi: sleeps 4, 22 m², 1 star.",
       "Riekkojärvi, eräkämppä, Utsjoki, about 21 km from Utsjoki village: sleeps 5, 30 m², 1 star.",
+      "Aurora camping 1, Utsjoki, about 24 km from Karigasniemi: sleeps 4, 30 m², 2 stars.",
       "Sparasuolkoski, Utsjoki, about 26 km from Utsjoki village: sleeps 4, 40 m², 2 stars.",
       "Penttilä, Utsjoki, about 27 km from Utsjoki village: sleeps 5, 1 bedroom, 50 m², 2 stars.",
-      "Sparasuoljavri, Utsjoki, about 27 km from Utsjoki village: sleeps 6, 1 bedroom, 55 m², 2 stars."
+      "Sparasuoljavri, Utsjoki, about 27 km from Utsjoki village: sleeps 6, 1 bedroom, 55 m², 2 stars.",
+      "Aurora camping 2, Utsjoki, about 24 km from Karigasniemi: sleeps 4, 30 m², 2 stars.",
+      "Aurora camping 3, Utsjoki, about 24 km from Karigasniemi: sleeps 3, 18 m², 2 stars.",
+      "Aurora camping 4, Utsjoki, about 24 km from Karigasniemi: sleeps 3, 18 m², 2 stars.",
+      "Aurora camping 5, Utsjoki, about 24 km from Karigasniemi: sleeps 3, 23 m², 2 stars.",
+      "Aurora camping 6, Utsjoki, about 24 km from Karigasniemi: sleeps 4, 1 bedroom, 40 m², 2 stars."
     ]
   },
   "salla": {
     "title": "Cabins in Salla",
-    "intro": "Cabins in Salla: 57 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Salla: 56 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), about 2 km from Sallatunturi: sleeps 10, 3 bedrooms, 164 m², 4 stars.",
       "Rantahovi, Sallatunturi (Salla), about 1 km from Sallatunturi: sleeps 10, 3 bedrooms, 150 m², 4 stars.",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari, Salla, about 25 km from Salla village: sleeps 5, 1 bedroom, 80 m², 3 stars.",
       "Lomapihlaja, Salla, about 29 km from Salla village: sleeps 5, 35 m², 2 stars.",
       "Suomujärvi  eräkämppä, Salla, about 29 km from Sallatunturi: sleeps 8, 2 bedrooms, 40 m², 1 star.",
-      "Kokkolampi, eräkämppä, Salla, about 37 km from Sallatunturi: sleeps 4, 20 m², 1 star.",
-      "Kelloselkä b, Salla, about 15 km from Salla village: sleeps 2, 1 bedroom, 40 m², 3 stars.",
       "Vaivihka, Salla, about 37 km from Salla village: sleeps 4, 1 bedroom, 40 m², 2 stars.",
+      "Kelloselkä b, Salla, about 15 km from Salla village: sleeps 2, 1 bedroom, 40 m², 3 stars.",
       "Kinttaanpirtti, Salla, about 43 km from Sallatunturi: sleeps 20, 6 bedrooms, 200 m², 3 stars.",
       "Tarpomoiva, Salla, about 47 km from Salla village: sleeps 3, 25 m², 1 star."
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Cabins in Sodankylä",
-    "intro": "Cabins in Sodankylä: 13 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Sodankylä: 14 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, about 11 km from Sodankylä village: sleeps 5, 2 bedrooms, 80 m², 3 stars.",
       "Luonnonrauha a, Sodankylä, about 33 km from Sodankylä village: sleeps 6, 1 bedroom, 80 m², 3 stars.",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari, Sodankylä, about 48 km from Sodankylä village: sleeps 8, 2 bedrooms, 85 m², 3 stars.",
       "Unarin kettu, Sodankylä, about 50 km from Sodankylä village: sleeps 6, 3 bedrooms, 85 m², 3 stars.",
       "Pihlajanmarja, Sodankylä, about 53 km from Sodankylä village: sleeps 5, 1 bedroom, 49 m², 2 stars.",
+      "Las logas, Sodankylä, about 65 km from Sodankylä village: sleeps 6, 34 m², 2 stars.",
       "Pahtakivi 3 - porttipahta villas, Sodankylä, about 65 km from Sodankylä village: sleeps 6, 1 bedroom, 89 m², 4 stars.",
       "Hallanvaara, Sodankylä, about 66 km from Sodankylä village: sleeps 7, 3 bedrooms, 100 m², 3 stars.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, about 66 km from Sodankylä village: sleeps 4, 38 m², 2 stars.",

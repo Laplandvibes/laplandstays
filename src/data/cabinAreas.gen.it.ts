@@ -57,8 +57,8 @@ export const cabinAreas = {
       "Westlevi b, Levi (Kittilä), a circa 3 km da Levi: per 8 persone, 3 camere da letto, 90 m², 4 stelle.",
       "Ettoporo cabins, Levi (Kittilä), a circa 2 km da Levi: per 7 persone, 2 camere da letto, 80 m², 4 stelle.",
       "Karhunkieppi 9 a, Levi (Kittilä), a circa 3 km da Levi: per 7 persone, 3 camere da letto, 117 m², 4 stelle.",
+      "Levin yö, Levi (Kittilä), a meno di 1 km da Levi: per 7 persone, 2 camere da letto, 62 m², 4 stelle.",
       "Lumiankelo, Levi (Kittilä), a circa 1 km da Levi: per 7 persone, 2 camere da letto, 70 m², 4 stelle.",
-      "Puolikuu a7, Levi (Kittilä), a circa 4 km da Levi: per 7 persone, 2 camere da letto, 80 m², 4 stelle.",
       "Rapsakka a, Levi (Kittilä), a circa 2 km da Levi: per 7 persone, 3 camere da letto, 84 m², 4 stelle.",
       "Utsunusko a, Levi (Kittilä), a circa 4 km da Levi: per 7 persone, 2 camere da letto, 80 m², 4 stelle.",
       "Valolevi cabins, Levi (Kittilä), a circa 2 km da Levi: per 7 persone, 2 camere da letto, 80 m², 4 stelle.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Chalet a Ylläs",
-    "intro": "Chalet a Ylläs: 240 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Ylläs: 238 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 8 persone, 2 camere da letto, 127 m², 5 stelle.",
       "Vanamoinen, Ylläsjärvi (Kolari), a circa 3 km da Ylläsjärvi: per 6 persone, 3 camere da letto, 120 m², 5 stelle.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Chalet a Saariselkä",
-    "intro": "Chalet a Saariselkä: 288 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Saariselkä: 290 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 12 persone, 6 camere da letto, 254 m², 5 stelle.",
       "Kairapolanne b, Saariselkä (Inari), a meno di 1 km da Saariselkä: per 10 persone, 5 camere da letto, 205 m², 5 stelle.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Chalet a Enontekiö",
-    "intro": "Chalet a Enontekiö: 58 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Enontekiö: 57 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), a circa 5 km da Raattama: per 10 persone, 3 camere da letto, 200 m², 4 stelle.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), a circa 5 km da Kilpisjärvi: per 6 persone, 2 camere da letto, 101 m², 4 stelle.",
@@ -407,16 +407,15 @@ export const cabinAreas = {
       "Kilpis-arkki, Enontekiö, a circa 5 km da Kilpisjärvi: per 11 persone, 4 camere da letto, 120 m², 3 stelle.",
       "Antin mökki, Raattama (Enontekiö), a circa 4 km da Raattama: per 8 persone, 3 camere da letto, 85 m², 3 stelle.",
       "Haltinsaana, Kilpisjärvi (Enontekiö), a circa 5 km da Kilpisjärvi: per 8 persone, 2 camere da letto, 80 m², 3 stelle.",
-      "Rohtuluppo, Kilpisjärvi (Enontekiö), a circa 5 km da Kilpisjärvi: per 8 persone, 1 camera da letto, 50 m², 3 stelle.",
-      "Saana 4, Enontekiö, a circa 5 km da Kilpisjärvi: per 4 persone, 2 camere da letto, 72 m², 4 stelle.",
       "Saanaloma, Kilpisjärvi (Enontekiö), a circa 4 km da Kilpisjärvi: per 8 persone, 3 camere da letto, 92 m², 3 stelle.",
+      "Saana 4, Enontekiö, a circa 5 km da Kilpisjärvi: per 4 persone, 2 camere da letto, 72 m², 4 stelle.",
       "Jäkälätieva, Raattama (Enontekiö), a circa 4 km da Raattama: per 6 persone, 2 camere da letto, 100 m², 3 stelle.",
       "Pallaskieppi, Raattama (Enontekiö), a circa 5 km da Raattama: per 6 persone, 1 camera da letto, 60 m², 3 stelle.",
       "Riekkotupa, Hetta (Enontekiö), a meno di 1 km da Hetta: per 6 persone, 1 camera da letto, 76 m², 3 stelle.",
       "Tunturitupa kuolpuna, Enontekiö, a circa 6 km da Raattama: per 6 persone, 2 camere da letto, 52 m², 3 stelle.",
       "Villa tsahkal, Kilpisjärvi (Enontekiö), a circa 5 km da Kilpisjärvi: per 6 persone, 3 camere da letto, 70 m², 3 stelle.",
-      "Saana 1, Enontekiö, a circa 5 km da Kilpisjärvi: per 6 persone, 1 camera da letto, 55 m², 3 stelle.",
       "Villa kunteus, Raattama (Enontekiö), a circa 5 km da Raattama: per 5 persone, 1 camera da letto, 75 m², 3 stelle.",
+      "Saana 1, Enontekiö, a circa 5 km da Kilpisjärvi: per 6 persone, 1 camera da letto, 55 m², 3 stelle.",
       "Kuukkeli, Raattama (Enontekiö), a circa 5 km da Raattama: per 4 persone, 2 camere da letto, 52 m², 3 stelle.",
       "Ruska, Raattama (Enontekiö), a circa 4 km da Raattama: per 4 persone, 2 camere da letto, 59 m², 3 stelle.",
       "Hehku, Enontekiö, a circa 6 km da Kilpisjärvi: per 2 persone, 25 m², 3 stelle.",
@@ -511,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Chalet a Utsjoki",
-    "intro": "Chalet a Utsjoki: 16 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Utsjoki: 22 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Mökki tenolla, Utsjoki, a circa 5 km dal paese di Utsjoki: per 7 persone, 2 camere da letto, 110 m², 4 stelle.",
       "Torvokoski, Karigasniemi (Utsjoki), a meno di 1 km da Karigasniemi: per 6 persone, 3 camere da letto, 150 m², 4 stelle.",
@@ -526,14 +525,20 @@ export const cabinAreas = {
       "Suvanto, Utsjoki, a circa 14 km da Nuorgam: per 8 persone, 2 camere da letto, 90 m², 3 stelle.",
       "Mäntylä, Utsjoki, a circa 17 km da Karigasniemi: per 4 persone, 22 m², 1 stella.",
       "Riekkojärvi, eräkämppä, Utsjoki, a circa 21 km dal paese di Utsjoki: per 5 persone, 30 m², 1 stella.",
+      "Aurora camping 1, Utsjoki, a circa 24 km da Karigasniemi: per 4 persone, 30 m², 2 stelle.",
       "Sparasuolkoski, Utsjoki, a circa 26 km dal paese di Utsjoki: per 4 persone, 40 m², 2 stelle.",
       "Penttilä, Utsjoki, a circa 27 km dal paese di Utsjoki: per 5 persone, 1 camera da letto, 50 m², 2 stelle.",
-      "Sparasuoljavri, Utsjoki, a circa 27 km dal paese di Utsjoki: per 6 persone, 1 camera da letto, 55 m², 2 stelle."
+      "Sparasuoljavri, Utsjoki, a circa 27 km dal paese di Utsjoki: per 6 persone, 1 camera da letto, 55 m², 2 stelle.",
+      "Aurora camping 2, Utsjoki, a circa 24 km da Karigasniemi: per 4 persone, 30 m², 2 stelle.",
+      "Aurora camping 3, Utsjoki, a circa 24 km da Karigasniemi: per 3 persone, 18 m², 2 stelle.",
+      "Aurora camping 4, Utsjoki, a circa 24 km da Karigasniemi: per 3 persone, 18 m², 2 stelle.",
+      "Aurora camping 5, Utsjoki, a circa 24 km da Karigasniemi: per 3 persone, 23 m², 2 stelle.",
+      "Aurora camping 6, Utsjoki, a circa 24 km da Karigasniemi: per 4 persone, 1 camera da letto, 40 m², 2 stelle."
     ]
   },
   "salla": {
     "title": "Chalet a Salla",
-    "intro": "Chalet a Salla: 57 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Salla: 56 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), a circa 2 km da Sallatunturi: per 10 persone, 3 camere da letto, 164 m², 4 stelle.",
       "Rantahovi, Sallatunturi (Salla), a circa 1 km da Sallatunturi: per 10 persone, 3 camere da letto, 150 m², 4 stelle.",
@@ -587,9 +592,8 @@ export const cabinAreas = {
       "Kunnari, Salla, a circa 25 km dal paese di Salla: per 5 persone, 1 camera da letto, 80 m², 3 stelle.",
       "Lomapihlaja, Salla, a circa 29 km dal paese di Salla: per 5 persone, 35 m², 2 stelle.",
       "Suomujärvi  eräkämppä, Salla, a circa 29 km da Sallatunturi: per 8 persone, 2 camere da letto, 40 m², 1 stella.",
-      "Kokkolampi, eräkämppä, Salla, a circa 37 km da Sallatunturi: per 4 persone, 20 m², 1 stella.",
-      "Kelloselkä b, Salla, a circa 15 km dal paese di Salla: per 2 persone, 1 camera da letto, 40 m², 3 stelle.",
       "Vaivihka, Salla, a circa 37 km dal paese di Salla: per 4 persone, 1 camera da letto, 40 m², 2 stelle.",
+      "Kelloselkä b, Salla, a circa 15 km dal paese di Salla: per 2 persone, 1 camera da letto, 40 m², 3 stelle.",
       "Kinttaanpirtti, Salla, a circa 43 km da Sallatunturi: per 20 persone, 6 camere da letto, 200 m², 3 stelle.",
       "Tarpomoiva, Salla, a circa 47 km dal paese di Salla: per 3 persone, 25 m², 1 stella."
     ]
@@ -717,7 +721,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Chalet a Sodankylä",
-    "intro": "Chalet a Sodankylä: 13 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Sodankylä: 14 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, a circa 11 km dal paese di Sodankylä: per 5 persone, 2 camere da letto, 80 m², 3 stelle.",
       "Luonnonrauha a, Sodankylä, a circa 33 km dal paese di Sodankylä: per 6 persone, 1 camera da letto, 80 m², 3 stelle.",
@@ -728,6 +732,7 @@ export const cabinAreas = {
       "Villa unari, Sodankylä, a circa 48 km dal paese di Sodankylä: per 8 persone, 2 camere da letto, 85 m², 3 stelle.",
       "Unarin kettu, Sodankylä, a circa 50 km dal paese di Sodankylä: per 6 persone, 3 camere da letto, 85 m², 3 stelle.",
       "Pihlajanmarja, Sodankylä, a circa 53 km dal paese di Sodankylä: per 5 persone, 1 camera da letto, 49 m², 2 stelle.",
+      "Las logas, Sodankylä, a circa 65 km dal paese di Sodankylä: per 6 persone, 34 m², 2 stelle.",
       "Pahtakivi 3 - porttipahta villas, Sodankylä, a circa 65 km dal paese di Sodankylä: per 6 persone, 1 camera da letto, 89 m², 4 stelle.",
       "Hallanvaara, Sodankylä, a circa 66 km dal paese di Sodankylä: per 7 persone, 3 camere da letto, 100 m², 3 stelle.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, a circa 66 km dal paese di Sodankylä: per 4 persone, 38 m², 2 stelle.",
