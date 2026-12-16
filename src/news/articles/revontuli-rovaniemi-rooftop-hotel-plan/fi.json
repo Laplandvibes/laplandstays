@@ -31,7 +31,7 @@
     },
     {
       "t": "p",
-      "text": "Hotellin ylläpitäjää, huonemäärää tai avauspäivää ei ole kerrottu. Tämän tai ensi talven majoitukseen kaava ei vielä vaikuta: huoneita ei ole myynnissä eikä rakentamisen aloituspäivää ole."
+      "text": "Hotellin ylläpitäjää, huonemäärää tai avauspäivää ei ole kerrottu. Tämän tai ensi talven majoitukseen kaava ei vielä vaikuta, huoneita ei ole myynnissä eikä rakentamisen aloituspäivää ole."
     },
     {
       "t": "embed",
@@ -48,7 +48,7 @@
     },
     {
       "t": "link",
-      "text": "Missä Rovaniemellä voi yöpyä nyt: keskustan huoneistoista jokirannan mökkeihin ja napapiirin lasihuviloihin.",
+      "text": "Missä Rovaniemellä voi yöpyä nyt, keskustan huoneistoista jokirannan mökkeihin ja napapiirin lasihuviloihin.",
       "label": "Majoitus Rovaniemellä",
       "href": "/destinations/rovaniemi"
     }

@@ -1,14 +1,14 @@
 {
-  "title": "Hiihtoloma 2027: päivät kaupungeittain ja Lapin majoitus",
-  "seoTitle": "Hiihtoloma 2027: hiihtolomaviikot 8, 9 ja 10 päivämäärineen",
-  "description": "Hiihtoloma 2027: Helsinki ja Turku lomailevat 22.–26.2., Tampere 1.–5.3. sekä Oulu ja Rovaniemi 8.–12.3. Näin viikot näkyvät Lapin majoituksessa.",
+  "title": "Hiihtoloma 2027. Päivät kaupungeittain ja Lapin majoitus",
+  "seoTitle": "Hiihtoloma 2027. Hiihtolomaviikot 8, 9 ja 10 päivämäärineen",
+  "description": "Hiihtoloma 2027. Helsinki ja Turku lomailevat 22.–26.2., Tampere 1.–5.3. sekä Oulu ja Rovaniemi 8.–12.3. Näin viikot näkyvät Lapin majoituksessa.",
   "dek": "Koulujen talviloma on kolmessa osassa helmikuun lopusta maaliskuun puoliväliin. Hiihtokeskuksessa viikko alkaa jo edeltävänä lauantaina.",
-  "heroAlt": "Tummia puuverhoiltuja huoneistotaloja Levin keskustan kadun varrella hämärässä: katoilla ja jalkakäytävällä ohut ensilumi, ikkunoissa ja ulko-ovilla valot, taustalla Marian kappelin jyrkkä katto ja sumuinen kuusikko.",
+  "heroAlt": "Tummia puuverhoiltuja huoneistotaloja Levin keskustan kadun varrella hämärässä. Katoilla ja jalkakäytävällä ohut ensilumi, ikkunoissa ja ulko-ovilla valot, taustalla Marian kappelin jyrkkä katto ja sumuinen kuusikko.",
   "heroCaption": "Huoneistotaloja Levin keskustassa Marian kappelin vieressä ensilumen aikaan lokakuussa 2026.",
   "body": [
     {
       "t": "p",
-      "text": "Hiihtoloma 2027 on kolmessa osassa: viikoilla 8, 9 ja 10. Opetushallituksen mukaan talvilomaa vietetään porrastetusti näiden kolmen viikon aikana, ja jokainen kunta päättää oman viikkonsa itse. Lapin majoituksen varaajalle se tarkoittaa kolmea peräkkäistä kotimaan sesonkiviikkoa."
+      "text": "Hiihtoloma 2027 on kolmessa osassa, viikoilla 8, 9 ja 10. Opetushallituksen mukaan talvilomaa vietetään porrastetusti näiden kolmen viikon aikana, ja jokainen kunta päättää oman viikkonsa itse. Lapin majoituksen varaajalle se tarkoittaa kolmea peräkkäistä kotimaan sesonkiviikkoa."
     },
     {
       "t": "h2",
@@ -47,7 +47,7 @@
     },
     {
       "t": "p",
-      "text": "Peräkkäiset viikot menevät siis viikonloppuina päällekkäin: lauantaina 27.2. ja lauantaina 6.3. keskuksessa ovat sekä lähtevät että saapuvat lomalaiset. Hae majoitusta oman viikkosi koko jaksolle, älä pelkille koulun lomapäiville."
+      "text": "Peräkkäiset viikot menevät siis viikonloppuina päällekkäin, lauantaina 27.2. ja lauantaina 6.3. keskuksessa ovat sekä lähtevät että saapuvat lomalaiset. Hae majoitusta oman viikkosi koko jaksolle, älä pelkille koulun lomapäiville."
     },
     {
       "t": "embed",
@@ -60,7 +60,7 @@
     },
     {
       "t": "h2",
-      "text": "Hiihtoloma Lapissa: mitä viikot tarkoittavat"
+      "text": "Hiihtoloma Lapissa. Mitä viikot tarkoittavat"
     },
     {
       "t": "p",
@@ -75,11 +75,11 @@
       "id": "prices",
       "title": "Lapin majoitus maaliskuussa 2026",
       "items": [
-        "231 euroa: hotellihuoneen keskihinta Lapissa",
-        "133 euroa: hotellihuoneen keskihinta koko maassa",
-        "0,44 miljoonaa: yöpymistä Lapin majoitusliikkeissä"
+        "231 euroa, hotellihuoneen keskihinta Lapissa",
+        "133 euroa, hotellihuoneen keskihinta koko maassa",
+        "0,44 miljoonaa, yöpymistä Lapin majoitusliikkeissä"
       ],
-      "text": "Lähde: Tilastokeskus, ennakkotiedot."
+      "text": "Lähde. Tilastokeskus, ennakkotiedot."
     },
     {
       "t": "h2",
@@ -89,7 +89,7 @@
       "t": "ul",
       "items": [
         "Varmista ensin oman kuntasi viikko kunnan tai koulun sivuilta.",
-        "Jos perheessä on lukiolainen tai ammattiin opiskeleva, tarkista hänen oppilaitoksensa loma erikseen: se voi olla eri viikolla kuin peruskoulun loma.",
+        "Jos perheessä on lukiolainen tai ammattiin opiskeleva, tarkista hänen oppilaitoksensa loma erikseen, se voi olla eri viikolla kuin peruskoulun loma.",
         "Hae majoitusta lauantaista sunnuntaihin ulottuvalle jaksolle, jos haluat matkustaa viikonloppuna.",
         "Jos päivät joustavat, katso aikaa ennen 20. helmikuuta tai maaliskuun puolivälin jälkeen. Koulujen talvilomat päättyvät 14.3., ja pääsiäinen on 26.–29.3.2027.",
         "Vertaa Levin, Rukan ja Ylläksen rinnalla myös muita keskuksia, kuten Pyhä-Luostoa, Saariselkää ja Sallaa."
@@ -101,7 +101,7 @@
     },
     {
       "t": "p",
-      "text": "Suomalaiset viettävät talvilomansa perinteisesti viikoilla 8–10, ja silloin hiihtokeskusten mökeistä ja hotelleista kilpailevat kotimaiset perheet. Keskukset rakentavat viikoille myös omaa ohjelmaa: Rukan mukaan lapsiperheille on hiihtolomaviikoilla tapahtumia sekä hiihtokeskuksessa että muualla Kuusamossa. Jos tulet Lappiin ulkomailta eivätkä päiväsi ole sidottuja, ajoita matka jakson 20.2.–14.3.2027 ulkopuolelle, niin et varaa samoja viikkoja suomalaisten koululaisperheiden kanssa."
+      "text": "Suomalaiset viettävät talvilomansa perinteisesti viikoilla 8–10, ja silloin hiihtokeskusten mökeistä ja hotelleista kilpailevat kotimaiset perheet. Keskukset rakentavat viikoille myös omaa ohjelmaa. Rukan mukaan lapsiperheille on hiihtolomaviikoilla tapahtumia sekä hiihtokeskuksessa että muualla Kuusamossa. Jos tulet Lappiin ulkomailta eivätkä päiväsi ole sidottuja, ajoita matka jakson 20.2.–14.3.2027 ulkopuolelle, niin et varaa samoja viikkoja suomalaisten koululaisperheiden kanssa."
     },
     {
       "t": "link",

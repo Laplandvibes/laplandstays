@@ -1,9 +1,9 @@
 {
-  "title": "Rovaniemi : spa de toit et restaurant ouverts à tous au resort d’igloos",
-  "seoTitle": "SkyView Rovaniemi : spa de toit et restaurant ouverts",
+  "title": "Rovaniemi. Spa de toit et restaurant ouverts à tous au resort d’igloos",
+  "seoTitle": "SkyView Rovaniemi. Spa de toit et restaurant ouverts",
   "description": "Le spa de toit du SkyView Igloo Resort d’Olleronvaara et le restaurant Aura, créé avec le chef Tomi Björck, accueillent aussi les clients d’autres hôtels.",
   "dek": "Arctic Spa Culta a ouvert en octobre. Une séance de deux heures coûte 129 euros, et 16 clients au maximum sont admis à la fois.",
-  "heroAlt": "Vue depuis la piste de ski d’Ounasvaara à Rovaniemi en été : au premier plan, un télésiège et des pins ; au milieu, la rivière Kemijoki et ses ponts en acier ; sur l’autre rive, des maisons au milieu de la forêt.",
+  "heroAlt": "Vue depuis la piste de ski d’Ounasvaara à Rovaniemi en été. Au premier plan, un télésiège et des pins ; au milieu, la rivière Kemijoki et ses ponts en acier ; sur l’autre rive, des maisons au milieu de la forêt.",
   "heroCaption": "Rovaniemi et les ponts sur le Kemijoki, vus en été depuis la piste de ski d’Ounasvaara. Le SkyView Igloo Resort se trouve sur une autre colline, Olleronvaara, à environ 10 kilomètres du centre-ville.",
   "body": [
     {
@@ -62,7 +62,7 @@
     },
     {
       "t": "p",
-      "text": "Selon Björck, l’Aura sert des produits du Nord avec une palette de saveurs internationale. « Un peu comme si le Nord froid créait autour de lui l’umami japonais et un petit feu d’Asie du Sud-Est », a-t-il dit à Yle. Le restaurant ne vise pas une étoile Michelin : selon Björck, l’Aura n’a même pas de nappes."
+      "text": "Selon Björck, l’Aura sert des produits du Nord avec une palette de saveurs internationale. « Un peu comme si le Nord froid créait autour de lui l’umami japonais et un petit feu d’Asie du Sud-Est », a-t-il dit à Yle. Le restaurant ne vise pas une étoile Michelin, selon Björck, l’Aura n’a même pas de nappes."
     },
     {
       "t": "p",
@@ -82,7 +82,7 @@
     },
     {
       "t": "link",
-      "text": "Olleronvaara est en bordure de ville : mieux vaut donc associer un dîner ou une séance de spa à autre chose. Vous trouverez les hôtels de Rovaniemi quartier par quartier, du centre au cercle polaire arctique, sur notre page Rovaniemi.",
+      "text": "Olleronvaara est en bordure de ville, mieux vaut donc associer un dîner ou une séance de spa à autre chose. Vous trouverez les hôtels de Rovaniemi quartier par quartier, du centre au cercle polaire arctique, sur notre page Rovaniemi.",
       "label": "Hébergement à Rovaniemi",
       "href": "/destinations/rovaniemi"
     }

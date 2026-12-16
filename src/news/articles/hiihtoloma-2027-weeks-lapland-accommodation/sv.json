@@ -1,14 +1,14 @@
 {
-  "title": "Sportlov i Finland 2027: veckor per stad och boende i Lappland",
-  "seoTitle": "Finska sportlovet 2027: veckor och Lappland",
-  "description": "Finska sportlovet 2027: Helsingfors och Åbo 22–26 februari, Tammerfors 1–5 mars, Uleåborg och Rovaniemi 8–12 mars. Vad det betyder för boende i Lappland.",
+  "title": "Sportlov i Finland 2027. Veckor per stad och boende i Lappland",
+  "seoTitle": "Finska sportlovet 2027. Veckor och Lappland",
+  "description": "Finska sportlovet 2027. Helsingfors och Åbo 22–26 februari, Tammerfors 1–5 mars, Uleåborg och Rovaniemi 8–12 mars. Vad det betyder för boende i Lappland.",
   "dek": "Skolornas vinterlov i Finland kommer i tre omgångar från slutet av februari till mitten av mars. I en skidort börjar veckan lördagen före.",
-  "heroAlt": "Mörka trähus med panel längs en gata i centrala Levi i skymningen: tunt första snötäcke på taken och trottoaren, lysande fönster och dörrlampor, S:t Marias kapells branta tak och en dimmig granskog bakom.",
+  "heroAlt": "Mörka trähus med panel längs en gata i centrala Levi i skymningen. Tunt första snötäcke på taken och trottoaren, lysande fönster och dörrlampor, S:t Marias kapells branta tak och en dimmig granskog bakom.",
   "heroCaption": "Lägenhetshus i centrala Levi intill S:t Marias kapell under första snön i oktober 2026.",
   "body": [
     {
       "t": "p",
-      "text": "Finlands skolors vinterlov, på finska hiihtoloma, alltså skidlovet, delas 2027 upp i tre delar: veckorna 8, 9 och 10. Enligt Utbildningsstyrelsen är lovet förskjutet över dessa tre veckor, och varje kommun bestämmer sin egen vecka. För den som bokar boende i Lappland betyder det tre veckor i följd med inhemsk högsäsong."
+      "text": "Finlands skolors vinterlov, på finska hiihtoloma, alltså skidlovet, delas 2027 upp i tre delar, veckorna 8, 9 och 10. Enligt Utbildningsstyrelsen är lovet förskjutet över dessa tre veckor, och varje kommun bestämmer sin egen vecka. För den som bokar boende i Lappland betyder det tre veckor i följd med inhemsk högsäsong."
     },
     {
       "t": "h2",
@@ -21,15 +21,15 @@
         "Vecka 8",
         "22–26 februari 2027",
         "Helsingfors, Esbo, Vanda, Åbo och Björneborg",
-        "På skidorten: 20–28 februari 2027",
+        "På skidorten, 20–28 februari 2027",
         "Vecka 9",
         "1–5 mars 2027",
         "Tammerfors, Jyväskylä, Lahtis, Tavastehus, Kouvola, Kotka, Villmanstrand, S:t Michel, Seinäjoki, Vasa och Karleby",
-        "På skidorten: 27 februari–7 mars 2027",
+        "På skidorten, 27 februari–7 mars 2027",
         "Vecka 10",
         "8–12 mars 2027",
         "Uleåborg, Rovaniemi, Kuopio, Joensuu och Kajana",
-        "På skidorten: 6–14 mars 2027"
+        "På skidorten, 6–14 mars 2027"
       ],
       "text": "Den mörka stapeln är skollovet från måndag till fredag. Den ljusa stapeln är sportlovsveckan i Rukas kalender, från en lördag till söndagen veckan därpå."
     },
@@ -47,7 +47,7 @@
     },
     {
       "t": "p",
-      "text": "Veckor i följd överlappar därför på helgerna: lördagen 27 februari och lördagen 6 mars har orten både avresande och ankommande semesterfirare. Sök boende för hela din veckas längd, inte bara för skolloven."
+      "text": "Veckor i följd överlappar därför på helgerna, lördagen 27 februari och lördagen 6 mars har orten både avresande och ankommande semesterfirare. Sök boende för hela din veckas längd, inte bara för skolloven."
     },
     {
       "t": "embed",
@@ -60,7 +60,7 @@
     },
     {
       "t": "h2",
-      "text": "Sportlov i Lappland: vad veckorna betyder"
+      "text": "Sportlov i Lappland. Vad veckorna betyder"
     },
     {
       "t": "p",
@@ -75,11 +75,11 @@
       "id": "prices",
       "title": "Boende i Lappland i mars 2026",
       "items": [
-        "231 euro: genomsnittspris för ett hotellrum i Lappland",
-        "133 euro: genomsnittspris för ett hotellrum i hela landet",
-        "0,44 miljoner: övernattningar på inkvarteringsrörelser i Lappland"
+        "231 euro, genomsnittspris för ett hotellrum i Lappland",
+        "133 euro, genomsnittspris för ett hotellrum i hela landet",
+        "0,44 miljoner, övernattningar på inkvarteringsrörelser i Lappland"
       ],
-      "text": "Källa: Statistikcentralen, preliminära uppgifter."
+      "text": "Källa. Statistikcentralen, preliminära uppgifter."
     },
     {
       "t": "h2",
@@ -89,7 +89,7 @@
       "t": "ul",
       "items": [
         "Bekräfta först din egen kommuns vecka på kommunens eller skolans webbplats.",
-        "Om någon i familjen går i gymnasiet eller yrkesskolan, kontrollera den skolans lov separat: det kan infalla en annan vecka än grundskolans lov.",
+        "Om någon i familjen går i gymnasiet eller yrkesskolan, kontrollera den skolans lov separat, det kan infalla en annan vecka än grundskolans lov.",
         "Sök boende som löper från lördag till söndag om du vill resa på helgen.",
         "Om dina datum är flexibla, titta på tiden före 20 februari eller efter mitten av mars. Skolornas vinterlov slutar 14 mars, och påsken är 26–29 mars 2027.",
         "Jämför gärna andra orter vid sidan av Levi, Ruka och Ylläs, till exempel Pyhä-Luosto, Saariselkä och Salla."
@@ -101,7 +101,7 @@
     },
     {
       "t": "p",
-      "text": "Finländare tar traditionellt sitt vinterlov i veckorna 8–10, och då konkurrerar finska familjer om stugorna och hotellen i skidorterna. Orterna bygger också sitt eget program kring de här veckorna: enligt Ruka ordnas det evenemang för barnfamiljer under sportlovsveckorna både i skidorten och på andra håll i Kuusamo. Om du kommer till Lappland från utlandet och dina datum inte är fasta, planera resan utanför 20 februari–14 mars 2027, så bokar du inte samma veckor som finska familjer med skolbarn."
+      "text": "Finländare tar traditionellt sitt vinterlov i veckorna 8–10, och då konkurrerar finska familjer om stugorna och hotellen i skidorterna. Orterna bygger också sitt eget program kring de här veckorna, enligt Ruka ordnas det evenemang för barnfamiljer under sportlovsveckorna både i skidorten och på andra håll i Kuusamo. Om du kommer till Lappland från utlandet och dina datum inte är fasta, planera resan utanför 20 februari–14 mars 2027, så bokar du inte samma veckor som finska familjer med skolbarn."
     },
     {
       "t": "link",
