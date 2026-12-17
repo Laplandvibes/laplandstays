@@ -126,6 +126,8 @@ export interface NewsUi {
     updated: string;
     byline: string;
     sources: string;
+    allSources: string;
+    fewerSources: string;
     source: string;
     read: string;
     photo: string;
