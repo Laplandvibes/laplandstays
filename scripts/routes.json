@@ -285,12 +285,27 @@
     "fallbackDescription": "News that changes how you choose a place to stay in Finnish Lapland. Every story is written from the original source, which is named and linked.",
     "ogImage": "/og/news.jpg",
     "ogCard": {
-      "hero": "/images/news/kuusamo-kaylankoski-winter-1600.webp",
-      "line": "Ruka's new 217-room hotel tops out"
+      "hero": "/images/news/tornio-old-town-hall-nov-1600.webp",
+      "line": "Tornio gains 23 rooms and a Santa home"
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/_index/{lang}.json",
       "key": "news",
+      "mode": "jsonFile"
+    }
+  },
+  {
+    "path": "/news/tornio-mustaparta-hotel-rooms-christmas-town-hall",
+    "fallbackTitle": "Tornio gets 23 hotel rooms and a Christmas Town Hall",
+    "fallbackDescription": "Mustaparta Hotels now has 59 rooms in Tornio instead of 36, and the Christmas Town Hall opened in the old town hall next door in December.",
+    "ogImage": "/og/news-tornio-mustaparta-hotel-rooms-christmas-town-hall.jpg",
+    "ogCard": {
+      "hero": "/images/news/tornio-old-town-hall-nov-1600.webp",
+      "line": "Tornio gains 23 rooms and a Santa home"
+    },
+    "harvestRecord": {
+      "file": "node_modules/.cache/lv-news/tornio-mustaparta-hotel-rooms-christmas-town-hall/{lang}.json",
+      "key": "tornio-mustaparta-hotel-rooms-christmas-town-hall",
       "mode": "jsonFile"
     }
   },
@@ -326,7 +341,7 @@
   },
   {
     "path": "/news/lapland-hotels-whatsapp-scam-messages-warning",
-    "fallbackTitle": "Lapland Hotels WhatsApp scam messages: what to do",
+    "fallbackTitle": "Lapland Hotels WhatsApp scam messages. What to do",
     "fallbackDescription": "Lapland Hotels says WhatsApp messages about bookings sent in its name are not from the chain. Bookings stay valid, and the links should not be opened.",
     "ogImage": "/og/news-lapland-hotels-whatsapp-scam-messages-warning.jpg",
     "ogCard": {
@@ -341,8 +356,8 @@
   },
   {
     "path": "/news/hiihtoloma-2027-weeks-lapland-accommodation",
-    "fallbackTitle": "Finland ski holiday weeks 2027: school winter break dates",
-    "fallbackDescription": "Finland ski holiday weeks 2027: Helsinki and Turku are off 22–26 February, Tampere 1–5 March, Oulu and Rovaniemi 8–12 March. What that means for Lapland stays.",
+    "fallbackTitle": "Finland ski holiday weeks 2027. School winter break dates",
+    "fallbackDescription": "Finland ski holiday weeks 2027. Helsinki and Turku are off 22–26 February, Tampere 1–5 March, Oulu and Rovaniemi 8–12 March. What that means for Lapland stays.",
     "ogImage": "/og/news-hiihtoloma-2027-weeks-lapland-accommodation.jpg",
     "ogCard": {
       "hero": "/images/news/levi-apartments-first-snow-1600.webp",
@@ -386,7 +401,7 @@
   },
   {
     "path": "/news/rovaniemi-skyview-rooftop-spa-restaurant-open",
-    "fallbackTitle": "SkyView Rovaniemi: rooftop spa and restaurant open",
+    "fallbackTitle": "SkyView Rovaniemi. Rooftop spa and restaurant open",
     "fallbackDescription": "The rooftop spa at SkyView Igloo Resort in Olleronvaara and Restaurant Aura, created with chef Tomi Björck, also serve guests who stay elsewhere.",
     "ogImage": "/og/news-rovaniemi-skyview-rooftop-spa-restaurant-open.jpg",
     "ogCard": {
@@ -401,7 +416,7 @@
   },
   {
     "path": "/news/saarua-ruka-hotel-restaurant-plan",
-    "fallbackTitle": "Saarua, Ruka: new hotel and restaurant planned",
+    "fallbackTitle": "Saarua, Ruka. New hotel and restaurant planned",
     "fallbackDescription": "A small hotel and a restaurant are planned next to the RukaValley hotel in Saarua. The couple behind the project own restaurants in Helsinki and Savonlinna.",
     "ogImage": "/og/news-saarua-ruka-hotel-restaurant-plan.jpg",
     "ogCard": {
@@ -446,7 +461,7 @@
   },
   {
     "path": "/news/revontuli-rovaniemi-rooftop-hotel-plan",
-    "fallbackTitle": "Rovaniemi: hotel planned on top of Revontuli shopping centre",
+    "fallbackTitle": "Rovaniemi. Hotel planned on top of Revontuli shopping centre",
     "fallbackDescription": "Rovaniemi’s city board decided on 28 September to put the plan on display. The new section would rise to 9 floors on the Koskikatu side and house a hotel.",
     "ogImage": "/og/news-revontuli-rovaniemi-rooftop-hotel-plan.jpg",
     "ogCard": {
@@ -461,7 +476,7 @@
   },
   {
     "path": "/news/aurora-alert-cameras-lapland-hotels",
-    "fallbackTitle": "Northern lights alert: the cameras Lapland hotels buy",
+    "fallbackTitle": "Northern lights alert. The cameras Lapland hotels buy",
     "fallbackDescription": "Dozens of Lapland hotels now run cameras that recognise the aurora and push an alert with a photo to guests. What that means when you book a room.",
     "ogImage": "/og/news-aurora-alert-cameras-lapland-hotels.jpg",
     "ogCard": {
