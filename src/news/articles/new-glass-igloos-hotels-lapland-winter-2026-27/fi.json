@@ -2,13 +2,13 @@
   "title": "Lapin uudet lasi-iglut ja hotellit talvella 2026–27",
   "seoTitle": "Uudet lasi-iglut ja hotellit Lapissa talvella 2026–27",
   "description": "Rovaniemellä kaksi uutta lasi-iglukohdetta ottaa jo vieraita. Muonioon, Kittilään, Pelloon ja Rovaniemen keskustaan avautuu uutta majoitusta talven aikana.",
-  "dek": "Halo Riverside ja Aava Glass Igloos ovat jo auki. Arcora avaa Muoniossa 14. joulukuuta, mutta kolmen muun kohteen tarkkaa avauspäivää ei ole vielä vahvistettu.",
+  "dek": "Halo Riverside ja Aava Glass Igloos ovat jo auki. Arcoran oli määrä avautua Muoniossa 14. joulukuuta. Kolmen muun kohteen avautuminen kannattaa varmistaa kohteelta ennen varaamista.",
   "heroAlt": "Valaistuja kaksikerroksisia puisia majoitusrakennuksia parvekkeineen Levillä iltahämärässä. Maassa on ohut ensilumi, ja pihalla kasvaa mäntyjä.",
   "heroCaption": "Majoitusrakennuksia Levillä ensilumessa lokakuussa 2026. Kuvassa ei ole yhtään uusista kohteista.",
   "body": [
     {
       "t": "p",
-      "text": "Talven uusista majoituksista kaksi lasi-iglukohdetta on jo auki Rovaniemellä. Neljä muuta avautuu talven mittaan Muoniossa, Kittilässä, Pellossa ja Rovaniemen keskustassa."
+      "text": "Talven uusista majoituksista kaksi lasi-iglukohdetta on jo auki Rovaniemellä. Neljä muuta on aikataulutettu tälle talvelle Muoniossa, Kittilässä, Pellossa ja Rovaniemen keskustassa."
     },
     {
       "t": "embed",
@@ -17,7 +17,7 @@
       "items": [
         "Halo Riverside, Rovaniemi: auki",
         "Aava Glass Igloos, Rovaniemi: auki 13. marraskuuta alkaen",
-        "Arcora, Muonio: avautuu 14. joulukuuta 2026",
+        "Arcora, Muonio: avauspäiväksi ilmoitettiin 14. joulukuuta 2026",
         "Kelo Sky Villas, Kittilä: joulukuussa 2026, päivää ei ole vahvistettu",
         "North Resort, Pello: avauspäivää ei ole vahvistettu",
         "Santa’s Hotel Noelle, Rovaniemi: talvikaudella 2026–27, päivää ei ole vahvistettu"
@@ -65,7 +65,7 @@
     },
     {
       "t": "p",
-      "text": "Arcora Boutique Hotel & Villas avaa ovensa 14. joulukuuta Muonion Torassiepissä. Siinä on yhteensä 59 huonetta ja huvilaa, sviittejä, kaksikerroksisia sky villa -huviloita sekä deluxe-huviloita, joissa on oma sauna ja ulkoporeallas. Talossa on ravintola Restaurant 8, leipomo ja samppanjabaari."
+      "text": "Arcora Boutique Hotel & Villas oli määrä avata ovensa 14. joulukuuta Muonion Torassiepissä. Siinä on yhteensä 59 huonetta ja huvilaa, sviittejä, kaksikerroksisia sky villa -huviloita sekä deluxe-huviloita, joissa on oma sauna ja ulkoporeallas. Talossa on ravintola Restaurant 8, leipomo ja samppanjabaari."
     },
     {
       "t": "p",
@@ -81,7 +81,7 @@
     },
     {
       "t": "p",
-      "text": "Euronewsin mukaan resort avautuu 1. joulukuuta, mutta resortin omilla sivuilla päivää ei ole. Varmista päivä resortilta ennen kuin varaat lennot. Matkan voi varata matkatoimiston kautta tai suoraan resortilta."
+      "text": "Euronewsin mukaan resortin oli määrä avautua 1. joulukuuta, mutta resortin omilla sivuilla päivää ei ole. Varmista päivä resortilta ennen kuin varaat lennot. Matkan voi varata matkatoimiston kautta tai suoraan resortilta."
     },
     {
       "t": "h2",
