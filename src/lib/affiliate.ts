@@ -171,10 +171,17 @@ export function buildHotelSearch(destination: string, sid: string, lang: Lang): 
  * is information `p_<slug>` does not have. `scripts/check-sids.mjs` asserts the
  * whole set stays distinct after the Worker's 50-char cut.
  */
+export interface StayDates {
+  checkin?: string
+  checkout?: string
+  adults?: number
+}
+
 export function propertyLodgingLink(
   b: { slug: string; town: string; semboHotel?: string; semboPoly?: string; tripHotel?: string; tripCity?: string },
   sid: string | undefined,
   lang: Lang,
+  dates?: StayDates,
 ): string {
   const params = new URLSearchParams()
   params.set('sid', sid ?? `p_${b.slug}`)
@@ -188,6 +195,11 @@ export function propertyLodgingLink(
     params.set('trip_hotel', b.tripHotel)
     if (b.tripCity) params.set('trip_city', b.tripCity)
   }
+  // 21.12.2026: kysy päivät ennen kumppanille siirtymistä, jottei kohde avaudu
+  // valmiiksi väärillä päivillä. Worker välittää nämä eteenpäin (PASSTHROUGH).
+  if (dates?.checkin) params.set('checkin', dates.checkin)
+  if (dates?.checkout) params.set('checkout', dates.checkout)
+  if (dates?.adults) params.set('adults', String(dates.adults))
   return `${REDIRECT_BASE}/go/hotels?${params.toString()}`
 }
 

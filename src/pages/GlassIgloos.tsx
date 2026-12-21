@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import { ArrowRight, ExternalLink, Snowflake, Sparkles, Building2, Megaphone } from 'lucide-react'
 import SEO from '../components/SEO'
@@ -6,7 +7,8 @@ import AffiliateDisclosure from '../components/AffiliateDisclosure'
 import Newsletter from '../components/Newsletter'
 import PageBreadcrumb from '../components/PageBreadcrumb'
 import PhotoMark from '../components/PhotoMark'
-import { buildAffiliateUrl, propertyLodgingLink } from '../lib/affiliate'
+import { buildAffiliateUrl, propertyLodgingLink, type StayDates } from '../lib/affiliate'
+import StayDateBar, { defaultStayDates } from '../components/StayDateBar'
 import { PROPERTY_BOOKING } from '../data/propertyBooking'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
@@ -121,6 +123,7 @@ export default function GlassIgloos() {
   const to = useLocalePath()
   const c = useLazyCopy(lang, cache, loaders)
   const sidPrefix = SID_PREFIX[lang]
+  const [dates, setDates] = useState<StayDates>(() => defaultStayDates())
 
   // A language without its own version here (fi): its own page if it has one, else the fallback.
   if (!sidPrefix) {
@@ -258,6 +261,9 @@ export default function GlassIgloos() {
         <div className="max-w-6xl mx-auto">
           <h2 className="font-heading text-3xl sm:text-4xl text-night tracking-wide mb-4 max-lg:text-center text-balance">{c.tableH2}</h2>
           <p className="text-charcoal/70 text-[15px] leading-relaxed mb-6 max-w-3xl">{c.tableIntro}</p>
+          <div className="mb-6 max-w-3xl">
+            <StayDateBar value={dates} onChange={setDates} />
+          </div>
           {/* Under lg the same rows as cards. 🔴 A 760–880 px table, even inside overflow-x-auto, made
               mobile Chrome widen the layout viewport (measured 18.10.2026: 320 px phone → innerWidth 626,
               the nav and the logo cut off); this was the /ja/glass-igloos horizontal scroll known since 27.9. */}
@@ -266,7 +272,7 @@ export default function GlassIgloos() {
               const r = c.rows[key]!
               const b = PROPERTY_BOOKING[key]!
               const sid = `${sidPrefix}_${b.slug}`
-              const href = propertyLodgingLink(b, sid, lang)
+              const href = propertyLodgingLink(b, sid, lang, dates)
               return (
                 <li key={key} className="bg-white border border-pink/10 rounded-2xl p-4">
                   <h3 className="font-heading text-xl text-night tracking-wide leading-tight mb-2" translate="no">{r.name}</h3>
@@ -318,7 +324,7 @@ export default function GlassIgloos() {
                   const r = c.rows[key]!
                   const b = PROPERTY_BOOKING[key]!
                   const sid = `${sidPrefix}_${b.slug}`
-                  const href = propertyLodgingLink(b, sid, lang)
+                  const href = propertyLodgingLink(b, sid, lang, dates)
                   return (
                     <tr key={key} className="border-b border-gray-100 last:border-b-0 align-top">
                       <th scope="row" className="p-4 text-night font-semibold text-[14px]" translate="no">{r.name}</th>
@@ -353,7 +359,13 @@ export default function GlassIgloos() {
       {(Object.keys(AREA_SEARCH) as (keyof typeof AREA_SEARCH)[]).map((id) => {
         const area = c.areas[id]
         const ctaSid = `${sidPrefix}_${AREA_SEARCH[id].slug}`
-        const ctaHref = buildAffiliateUrl({ partner: 'hotels', sid: ctaSid, destination: AREA_SEARCH[id].destination, lang })
+        const ctaHref = buildAffiliateUrl({
+          partner: 'hotels',
+          sid: ctaSid,
+          destination: AREA_SEARCH[id].destination,
+          lang,
+          query: { checkin: dates.checkin, checkout: dates.checkout, adults: dates.adults },
+        })
         return (
           <section key={id} className="py-16 sm:py-20 px-4 sm:px-6 odd:bg-white even:bg-gradient-to-b even:from-white even:to-pink/5">
             <div className="max-w-4xl mx-auto">

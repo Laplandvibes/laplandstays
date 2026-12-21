@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Fragment, type ComponentType, type SVGProps } from 'react'
+import { Fragment, useState, type ComponentType, type SVGProps } from 'react'
 import { ArrowRight, Sparkles, TreePine, Mountain, Gem, Check, X, MapPin } from 'lucide-react'
 import PropertyTypes from '../components/PropertyTypes'
 import AmenitiesShowcase from '../components/AmenitiesShowcase'
@@ -14,7 +14,8 @@ import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
 import GoogleRatingRow from '../components/GoogleRatingRow'
 import { propertyForQuery } from '../data/properties'
 import { bookingForQuery } from '../data/propertyBooking'
-import { HOTEL_SEARCH_FOR, buildAffiliateUrl, propertyLodgingLink } from '../lib/affiliate'
+import { HOTEL_SEARCH_FOR, buildAffiliateUrl, propertyLodgingLink, type StayDates } from '../lib/affiliate'
+import StayDateBar, { defaultStayDates } from '../components/StayDateBar'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { PAGE_CLUSTERS } from '../i18n/pageClusters'
@@ -93,14 +94,14 @@ interface CategoryProps {
  * ratings still render here, because transparency about the numbers costs
  * nothing and is what makes the chip credible elsewhere.
  */
-function AnchorPill({ name, propertyQuery, sid }: Anchor) {
+function AnchorPill({ name, propertyQuery, sid, dates }: Anchor & { dates: StayDates }) {
   const lang = useLang()
   // Deep-link to the property's own page when the registry knows it; a query
   // that resolves to nothing keeps the old city search rather than an invented id.
   const booking = bookingForQuery(propertyQuery)
   const href = booking
-    ? propertyLodgingLink(booking, sid, lang)
-    : buildAffiliateUrl({ partner: 'hotels', sid, destination: propertyQuery, lang })
+    ? propertyLodgingLink(booking, sid, lang, dates)
+    : buildAffiliateUrl({ partner: 'hotels', sid, destination: propertyQuery, lang, query: { checkin: dates.checkin, checkout: dates.checkout, adults: dates.adults } })
   const prop = propertyForQuery(propertyQuery)
   return (
     <span className="inline-flex items-center gap-1.5">
@@ -118,7 +119,7 @@ function AnchorPill({ name, propertyQuery, sid }: Anchor) {
   )
 }
 
-function CategorySection(p: CategoryProps) {
+function CategorySection(p: CategoryProps & { dates: StayDates }) {
   const imageBlock = (
     <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-lg">
       <img src={p.image} alt={p.imageAlt} loading="lazy" className="w-full h-full object-cover"  decoding="async" width="800" height="600"/>
@@ -166,7 +167,7 @@ function CategorySection(p: CategoryProps) {
       <p className="text-[11px] font-bold uppercase tracking-widest text-charcoal/70 mb-3">{p.anchorLabel}</p>
       <div className="flex flex-wrap gap-2 mb-7">
         {p.anchors.map((a) => (
-          <AnchorPill key={a.name} {...a} />
+          <AnchorPill key={a.name} {...a} dates={p.dates} />
         ))}
       </div>
 
@@ -365,6 +366,7 @@ export default function PropertyTypesPage() {
   const to = useLocalePath()
   const copy = usePageCopy()
   const { seo, ui, categories: cats } = copy
+  const [stayDates, setStayDates] = useState<StayDates>(() => defaultStayDates())
 
   return (
     <>
@@ -454,11 +456,18 @@ export default function PropertyTypesPage() {
         </div>
       </div>
 
+      <div className="bg-white px-4 sm:px-6 pt-10">
+        <div className="max-w-xl mx-auto">
+          <StayDateBar value={stayDates} onChange={setStayDates} />
+        </div>
+      </div>
+
       {cats.map((cat, i) => {
         const meta = categoryMetaFor(lang)[i]
         return (
           <Fragment key={meta.id}>
           <CategorySection
+            dates={stayDates}
             id={meta.id}
             eyebrow={cat.eyebrow}
             title={cat.title}

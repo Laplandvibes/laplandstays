@@ -1,7 +1,9 @@
 import { Sparkles, TreePine, Mountain, Gem, ArrowRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { HOTEL_SEARCH_FOR } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
-import { useLang, type Lang } from '../i18n/useLang'
+import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
+import { PAGE_CLUSTERS } from '../i18n/pageClusters'
 import { useCopy } from '../i18n/useCopy'
 import { preloadLazyCopy } from '../i18n/lazyCopy'
 import enCopy from './PropertyTypes.copy.en'
@@ -9,11 +11,14 @@ import type { Copy } from './PropertyTypes.copy.types'
 
 
 // Per language, not per module load: `locale` decides Sembo (fi) vs Trip.com.
-const metaFor = (lang: Lang) => [
-  { icon: Sparkles, image: '/images/aurora-villas.webp', href: HOTEL_SEARCH_FOR(lang).auroraGlass, campaign: 'aurora-glass' },
-  { icon: TreePine, image: '/images/lakeside-cabins.webp', href: HOTEL_SEARCH_FOR(lang).lakesideCabin, campaign: 'lakeside-cabin' },
-  { icon: Mountain, image: '/images/mountain-chalets.webp', href: HOTEL_SEARCH_FOR(lang).mountainChalet, campaign: 'mountain-chalet' },
-  { icon: Gem, image: '/images/designer-lodges.webp', href: HOTEL_SEARCH_FOR(lang).designerLodge, campaign: 'designer-lodge' },
+// Lasi-iglut-kortti vie 21.12.2026 alkaen omalle iglumajoitussivulle, jossa jokainen
+// kortti on oikea nimetty lasi-iglukohde. Ennen kortti avasi 13 tavallisen hotellin
+// listan Saariselältä valmiiksi valitulla päivällä.
+const metaFor = (lang: Lang, iglooPath: string) => [
+  { icon: Sparkles, image: '/images/aurora-villas.webp', href: iglooPath, internal: true, campaign: 'aurora-glass' },
+  { icon: TreePine, image: '/images/lakeside-cabins.webp', href: HOTEL_SEARCH_FOR(lang).lakesideCabin, internal: false, campaign: 'lakeside-cabin' },
+  { icon: Mountain, image: '/images/mountain-chalets.webp', href: HOTEL_SEARCH_FOR(lang).mountainChalet, internal: false, campaign: 'mountain-chalet' },
+  { icon: Gem, image: '/images/designer-lodges.webp', href: HOTEL_SEARCH_FOR(lang).designerLodge, internal: false, campaign: 'designer-lodge' },
 ]
 
 
@@ -37,8 +42,10 @@ preloadLazyCopy(cache, loaders)
 
 export default function PropertyTypes() {
   const lang = useLang()
+  const to = useLocalePath()
   const c = useCopy<Copy>(enCopy, loaders, cache)
-  const META = metaFor(lang)
+  const iglooPath = to(PAGE_CLUSTERS['glass-igloos'].paths[lang] ?? PAGE_CLUSTERS['glass-igloos'].fallback)
+  const META = metaFor(lang, iglooPath)
   const types = c.types.map((t, i) => ({ ...t, ...META[i] }))
 
   const onClick = (campaign: string, href: string) => () => {
@@ -64,15 +71,9 @@ export default function PropertyTypes() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {types.map((type) => {
             const Icon = type.icon
-            return (
-              <a
-                key={type.title}
-                href={type.href}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                onClick={onClick(type.campaign, type.href)}
-                className="group relative rounded-2xl overflow-hidden cursor-pointer flex flex-col bg-night"
-              >
+            const className = "group relative rounded-2xl overflow-hidden cursor-pointer flex flex-col bg-night"
+            const content = (
+              <>
                 {/* Image */}
                 <div className="relative h-56 sm:h-64 overflow-hidden">
                   <img
@@ -101,6 +102,25 @@ export default function PropertyTypes() {
                     <ArrowRight className="w-4 h-4" />
                   </span>
                 </div>
+              </>
+            )
+            if (type.internal) {
+              return (
+                <Link key={type.title} to={type.href} className={className}>
+                  {content}
+                </Link>
+              )
+            }
+            return (
+              <a
+                key={type.title}
+                href={type.href}
+                target="_blank"
+                rel="sponsored nofollow noopener"
+                onClick={onClick(type.campaign, type.href)}
+                className={className}
+              >
+                {content}
               </a>
             )
           })}

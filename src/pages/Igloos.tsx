@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ExternalLink, Snowflake, Sparkles, Building2, Megaphone } from 'lucide-react'
 import SEO from '../components/SEO'
@@ -5,7 +6,8 @@ import { localizeArticle } from '../lib/jsonLd'
 import AffiliateDisclosure from '../components/AffiliateDisclosure'
 import Newsletter from '../components/Newsletter'
 import PageBreadcrumb from '../components/PageBreadcrumb'
-import { buildLomarengasUrl, buildAffiliateUrl, propertyLodgingLink } from '../lib/affiliate'
+import { buildLomarengasUrl, buildAffiliateUrl, propertyLodgingLink, type StayDates } from '../lib/affiliate'
+import StayDateBar, { defaultStayDates } from '../components/StayDateBar'
 import { PROPERTY_BOOKING } from '../data/propertyBooking'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath } from '../i18n/useLang'
@@ -216,6 +218,7 @@ const BOOKING_ROWS = [
 export default function Igloos() {
   const lang = useLang()
   const to = useLocalePath()
+  const [dates, setDates] = useState<StayDates>(() => defaultStayDates())
 
   const mokkiHref = buildLomarengasUrl('lapland', 'iglu_mokki_lappi', lang)
   const ctaMokkiHref = buildLomarengasUrl('lapland', 'iglu_cta_mokki', lang)
@@ -224,7 +227,7 @@ export default function Igloos() {
   const operatorHref = (op: OperatorLink): string | null => {
     if (!op.bookingKey) return null
     const b = PROPERTY_BOOKING[op.bookingKey]
-    return b ? propertyLodgingLink(b, op.sid, lang) : null
+    return b ? propertyLodgingLink(b, op.sid, lang, dates) : null
   }
 
   return (
@@ -332,9 +335,12 @@ export default function Igloos() {
         <div className="max-w-6xl mx-auto">
           <p className="text-pink uppercase tracking-[0.3em] text-xs font-semibold mb-3 max-lg:text-center">Missä iglut ovat</p>
           <h2 className="font-heading text-4xl sm:text-5xl text-night tracking-wide mb-6 max-lg:text-center text-balance">Levi, Saariselkä, Rovaniemi ja Kilpisjärvi</h2>
-          <p className="text-charcoal/70 text-lg leading-relaxed mb-10 max-w-3xl">
+          <p className="text-charcoal/70 text-lg leading-relaxed mb-6 max-w-3xl">
             Iglut eivät ole hiihtokeskusten keskustoissa vaan niiden laidoilla, jossa taivas on pimeä. Nämä neljä suuntaa kattavat valtaosan Lapin iglumajoituksesta.
           </p>
+          <div className="mb-8 max-w-3xl">
+            <StayDateBar value={dates} onChange={setDates} />
+          </div>
           <div className="space-y-5">
             {LOCATIONS.map((loc) => (
               <div key={loc.name} className="bg-gradient-to-r from-pink/5 to-white border border-pink/10 rounded-2xl p-6 sm:p-7">

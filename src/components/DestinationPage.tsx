@@ -13,7 +13,8 @@ import { DESTINATION_PLACEMENT, FEATURED_PARTNERS } from '../data/adSlots'
 import { propertyForQuery, bestGoogleRated, editorialPickNote } from '../data/properties'
 import { bookingForQuery } from '../data/propertyBooking'
 import { useCopy as useChrome } from '../locales/copy'
-import { buildHotelSearch, buildAffiliateUrl, propertyLodgingLink, CABINS_API, type LomarengasArea } from '../lib/affiliate'
+import { buildHotelSearchWithDates, buildAffiliateUrl, propertyLodgingLink, CABINS_API, type LomarengasArea, type StayDates } from '../lib/affiliate'
+import StayDateBar, { defaultStayDates } from './StayDateBar'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, pick, type Lang } from '../i18n/useLang'
 import { useCopy } from '../i18n/useCopy'
@@ -283,6 +284,7 @@ export default function DestinationPage(p: DestinationPageProps) {
   // templated image, and on 1.11.2026 the stored 17.10. URLs answered 404 on all 7 destination pages (broken image in
   // the ad). Same source as /cabins/<area> (CabinArea.tsx). No fresh photo ⇒ the card renders without the photo column.
   const [cabinPhoto, setCabinPhoto] = useState<{ src: string; place: string; by: string; supplied: boolean } | null>(null)
+  const [stayDates, setStayDates] = useState<StayDates>(() => defaultStayDates())
   useEffect(() => {
     const area = CABIN_PAGE_AREA[p.slug]
     if (!area) return
@@ -319,7 +321,14 @@ export default function DestinationPage(p: DestinationPageProps) {
     p.body.nl ?? p.body.en,
     p.body.sv ?? p.body.en,
   )
-  const searchUrl = buildHotelSearch(`${p.searchName ?? p.name}, Finland`, `destination_${sidSlug}`, lang)
+  const searchUrl = buildHotelSearchWithDates(
+    `${p.searchName ?? p.name}, Finland`,
+    `destination_${sidSlug}`,
+    lang,
+    stayDates.checkin,
+    stayDates.checkout,
+    stayDates.adults,
+  )
   const pfx = ecoPrefix[lang]
   const chrome = useChrome()
 
@@ -416,12 +425,13 @@ export default function DestinationPage(p: DestinationPageProps) {
                     // rather than guessing an id.
                     const booking = a.href ? null : bookingForQuery(a.propertyQuery ?? a.name)
                     const finalHref = a.href ?? (booking
-                      ? propertyLodgingLink(booking, a.sid, lang)
+                      ? propertyLodgingLink(booking, a.sid, lang, stayDates)
                       : buildAffiliateUrl({
                         partner: 'hotels',
                         sid: a.sid,
                         destination: a.propertyQuery ?? a.name,
                         lang,
+                        query: { checkin: stayDates.checkin, checkout: stayDates.checkout, adults: stayDates.adults },
                       }))
                     // Registry lookup by the affiliate search string the card
                     // already carries. `null` for city-search rows ("All Levi
@@ -838,6 +848,9 @@ export default function DestinationPage(p: DestinationPageProps) {
                 <p className="text-white/70 text-base leading-relaxed mb-6">
                   {b.anchorIntro ?? ui.anchorLead}
                 </p>
+                <div className="mb-6 max-w-xl">
+                  <StayDateBar value={stayDates} onChange={setStayDates} />
+                </div>
 
                 {/* Hotellit alueittain (Rovaniemi 22.10.2026, tehtävä D): ryhmän otsikko + samat rivit. */}
                 {b.anchorGroups?.map((g) => (
