@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "於拉斯木屋",
-    "intro": "於拉斯木屋：Lomarengas收錄238棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "於拉斯木屋：Lomarengas收錄231棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Tuppuvaara，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住8人，2間臥室，127 m²，5星。",
       "Vanamoinen，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，3間臥室，120 m²，5星。",
@@ -121,23 +121,23 @@ export const cabinAreas = {
       "Ski chalets 6205，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住6人，3間臥室，73 m²，4星。",
       "Ski chalets 7405，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住6人，3間臥室，91 m²，4星。",
       "Villa elina，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住6人，2間臥室，90 m²，4星。",
-      "Villa hytönen 1，Äkäslompolo（Kolari），距阿卡斯隆波洛約1公里：可住6人，1間臥室，70 m²，4星。",
       "Villa tyynelä，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住6人，3間臥室，65 m²，4星。",
       "Ylläs iisakki as. 10 b，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，1間臥室，65 m²，4星。",
       "Ylläs iisakki as. 10a，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，1間臥室，65 m²，4星。",
       "Ylläs mustikka b，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，1間臥室，70 m²，4星。",
       "Ylläs villa 1 a 5，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住6人，3間臥室，108 m²，4星。",
       "Ylläskumpu 3 / sivakka，Ylläsjärvi（Kolari），距於拉斯耶爾維約2公里：可住6人，1間臥室，66 m²，4星。",
-      "Villa hytönen 2，Äkäslompolo（Kolari），距阿卡斯隆波洛約1公里：可住6人，1間臥室，70 m²，4星。",
       "Ylälänsi 3 as 10，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，2間臥室，51 m²，4星。",
       "Äkäsmartti a，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住6人，2間臥室，67 m²，4星。",
       "Maahisenrinne 3 e 19，Äkäslompolo（Kolari），距阿卡斯隆波洛約1公里：可住5人，1間臥室，57 m²，4星。",
-      "Nordic chalet 8106，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住5人，1間臥室，45 m²，4星。"
+      "Nordic chalet 8106，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住5人，1間臥室，45 m²，4星。",
+      "Riekonmarja，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住5人，1間臥室，56 m²，4星。",
+      "Ski chalets vii 7202，Ylläsjärvi（Kolari），距於拉斯耶爾維約4公里：可住5人，1間臥室，42 m²，4星。"
     ]
   },
   "ruka": {
     "title": "魯卡木屋",
-    "intro": "魯卡木屋：Lomarengas在魯卡及距魯卡村10公里以內收錄251棟出租木屋，另有65棟位於更遠的庫薩莫湖區。每棟木屋都列出到魯卡的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "魯卡木屋：Lomarengas在魯卡及距魯卡村10公里以內收錄252棟出租木屋，另有64棟位於更遠的庫薩莫湖區。每棟木屋都列出到魯卡的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Ruka panorama，Ruka（Kuusamo），距魯卡約2公里：可住14人，4間臥室，300 m²，5星。",
       "Holy lake chalet b，Kuusamo，距魯卡約5公里：可住10人，4間臥室，320 m²，5星。",
@@ -171,6 +171,7 @@ export const cabinAreas = {
       "Kelotorppa b，Ruka（Kuusamo），距魯卡約1公里：可住8人，2間臥室，95 m²，4星。",
       "Kelovarila，Kuusamo，距魯卡約7公里：可住8人，2間臥室，74 m²，4星。",
       "Lana-tupa，Ruka（Kuusamo），距魯卡不到1公里：可住8人，3間臥室，89 m²，4星。",
+      "Lumomaa，Ruka（Kuusamo），距魯卡約1公里：可住8人，2間臥室，55 m²，4星。",
       "Nelikko a，Ruka（Kuusamo），距魯卡約2公里：可住8人，2間臥室，76 m²，4星。",
       "Rukakämmekkä，Ruka（Kuusamo），距魯卡約2公里：可住8人，2間臥室，81 m²，4星。",
       "Rukan kelohuvila，Ruka（Kuusamo），距魯卡約2公里：可住8人，4間臥室，120 m²，4星。",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Honka 1a，Ruka（Kuusamo），距魯卡約2公里：可住7人，2間臥室，130 m²，4星。",
       "Villa rytilampi b，Ruka（Kuusamo），距魯卡約2公里：可住8人，3間臥室，105 m²，4星。",
       "Karhunvartijan tupa a4，Ruka（Kuusamo），距魯卡不到1公里：可住7人，3間臥室，64 m²，4星。",
-      "Kesäjärventie 41 as.3，Ruka（Kuusamo），距魯卡約2公里：可住7人，3間臥室，74 m²，4星。",
-      "Ritula，Ruka（Kuusamo），距魯卡約2公里：可住7人，2間臥室，70 m²，4星。"
+      "Kesäjärventie 41 as.3，Ruka（Kuusamo），距魯卡約2公里：可住7人，3間臥室，74 m²，4星。"
     ]
   },
   "saariselka": {
     "title": "薩利色爾卡木屋",
-    "intro": "薩利色爾卡木屋：Lomarengas收錄290棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "薩利色爾卡木屋：Lomarengas收錄293棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Saajomaja，Saariselkä（Inari），距薩利色爾卡不到1公里：可住12人，6間臥室，254 m²，5星。",
       "Kairapolanne b，Saariselkä（Inari），距薩利色爾卡不到1公里：可住10人，5間臥室，205 m²，5星。",
@@ -260,11 +260,11 @@ export const cabinAreas = {
       "Karhu b，Saariselkä（Inari），距薩利色爾卡約1公里：可住7人，3間臥室，109 m²，4星。",
       "Kiehinen 1，Saariselkä（Inari），距薩利色爾卡約1公里：可住6人，2間臥室，100 m²，4星。",
       "Kirakka-huoneisto，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，68 m²，4星。",
+      "Kuksatie 17 b，Saariselkä（Inari），距薩利色爾卡約2公里：可住6人，2間臥室，100 m²，4星。",
       "Laanitovi，Saariselkä（Inari），距薩利色爾卡約3公里：可住6人，2間臥室，67 m²，4星。",
       "Lomarati 1，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，60 m²，4星。",
-      "Nilikuru f15，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，63 m²，4星。",
       "Kauniskelo b，Saariselkä（Inari），距薩利色爾卡約1公里：可住6人，2間臥室，80 m²，4星。",
-      "Nilikuru f16，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，76 m²，4星。"
+      "Nilikuru f15，Saariselkä（Inari），距薩利色爾卡不到1公里：可住6人，2間臥室，63 m²，4星。"
     ]
   },
   "pyha-luosto": {
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä a，Rovaniemi，距羅瓦涅米市中心約7公里：可住8人，2間臥室，84 m²，4星。",
       "Aihki a，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
+      "Hako b，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Taimi a，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，1間臥室，34 m²，4星。",
       "Lomakoti oiva，Rovaniemi，距羅瓦涅米市中心約4公里：可住9人，4間臥室，180 m²，3星。",
       "Rovahonka 13，Rovaniemi，距羅瓦涅米市中心不到1公里：可住6人，2間臥室，65 m²，3星。",
       "Villa metso，Rovaniemi，距羅瓦涅米市中心約2公里：可住6人，2間臥室，68 m²，3星。",
       "Renkitupa，Rovaniemi，距羅瓦涅米市中心約3公里：可住4人，32 m²，3星。",
-      "Villa seven，Rovaniemi，距羅瓦涅米市中心約2公里：可住4人，1間臥室，65 m²，3星。",
       "Aihki b，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Hako a，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
-      "Hako b，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
+      "Villa seven，Rovaniemi，距羅瓦涅米市中心約2公里：可住4人，1間臥室，65 m²，3星。",
       "Honka a，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Honka b，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Norvajärven sointula，Rovaniemi，距羅瓦涅米市中心約15公里：可住5人，1間臥室，170 m²，4星。",
@@ -644,14 +644,13 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "波西奧木屋",
-    "intro": "波西奧木屋：Lomarengas收錄27棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "波西奧木屋：Lomarengas收錄26棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Posion marski，Posio，距波西奧村約6公里：可住8人，2間臥室，102 m²，4星。",
       "Tykkytie cottage，Posio，距波西奧村約5公里：可住4人，1間臥室，46 m²，4星。",
       "Kuukkelin kehto，Posio，距波西奧村約6公里：可住6人，2間臥室，74 m²，3星。",
-      "Yläkiri，Posio，距波西奧村約6公里：可住3人，2間臥室，64 m²，3星。",
+      "Yläkiri，Posio，距波西奧村約6公里：可住4人，2間臥室，64 m²，3星。",
       "Kitkala eräkämppä，Posio，距波西奧村約11公里：可住4人，30 m²，2星。",
-      "Tervatupa，Posio，距波西奧村約11公里：可住4人，55 m²，1星。",
       "Villa kallas，Posio，距波西奧村約13公里：可住10人，4間臥室，147 m²，4星。",
       "Takaharju，Posio，距波西奧村約15公里：可住4人，1間臥室，32 m²，3星。",
       "Villa livo，Posio，距波西奧村約15公里：可住6人，2間臥室，83 m²，4星。",
@@ -677,8 +676,10 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "基蒂萊木屋",
-    "intro": "基蒂萊木屋：Lomarengas收錄20棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "基蒂萊木屋：Lomarengas收錄22棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
+      "Huvila vielmansavu，Levi（Kittilä），距萊維約2公里：可住11人，3間臥室，128 m²，4星。",
+      "Tunturi velho，Kittilä，距萊維約5公里：可住6人，2間臥室，86 m²，4星。",
       "Tunturituuli，Raattama（Kittilä），距拉塔馬約4公里：可住6人，3間臥室，130 m²，4星。",
       "Kelosaajo，Raattama（Kittilä），距拉塔馬約4公里：可住6人，2間臥室，70 m²，3星。",
       "Lomamaja 1，Raattama（Kittilä），距拉塔馬約1公里：可住6人，3間臥室，112 m²，3星。",
@@ -703,10 +704,11 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "佩洛木屋",
-    "intro": "佩洛木屋：Lomarengas收錄12棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "佩洛木屋：Lomarengas收錄13棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Huvila tornionjoen rannalla，Pello，距佩洛村約9公里：可住6人，2間臥室，100 m²，4星。",
       "Savutaival，Pello，距佩洛村約14公里：可住5人，91 m²，3星。",
+      "Vietosen loma，Pello，距佩洛村約26公里：可住8人，2間臥室，4星。",
       "Koppelo，Pello，距佩洛村約30公里：可住4人，42 m²，2星。",
       "Metso，Pello，距佩洛村約30公里：可住4人，42 m²，2星。",
       "Teeri，Pello，距佩洛村約30公里：可住4人，36 m²，1星。",
@@ -733,7 +735,7 @@ export const cabinAreas = {
       "Unarin kettu，Sodankylä，距索丹屈萊村約50公里：可住6人，3間臥室，85 m²，3星。",
       "Pihlajanmarja，Sodankylä，距索丹屈萊村約53公里：可住5人，1間臥室，49 m²，2星。",
       "Las logas，Sodankylä，距索丹屈萊村約65公里：可住6人，34 m²，2星。",
-      "Pahtakivi 3 - porttipahta villas，Sodankylä，距索丹屈萊村約65公里：可住6人，1間臥室，89 m²，4星。",
+      "Pahtakivi 3 - porttipahta villas，Sodankylä，距索丹屈萊村約65公里：可住7人，1間臥室，89 m²，4星。",
       "Hallanvaara，Sodankylä，距索丹屈萊村約66公里：可住7人，3間臥室，100 m²，3星。",
       "Pahtakivi 1 - porttipahta villas，Sodankylä，距索丹屈萊村約66公里：可住4人，38 m²，2星。",
       "Pahtakivi 2 - porttipahta villas，Sodankylä，距索丹屈萊村約66公里：可住8人，2間臥室，68 m²，3星。"

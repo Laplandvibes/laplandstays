@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "윌래스 코티지",
-    "intro": "윌래스 코티지: Lomarengas에 등록된 임대 코티지 238곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "윌래스 코티지: Lomarengas에 등록된 임대 코티지 231곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 8명, 침실 2개, 127 m², 별 5개.",
       "Vanamoinen, Ylläsjärvi (Kolari), 윌래스야르비에서 약 3km: 최대 6명, 침실 3개, 120 m², 별 5개.",
@@ -121,23 +121,23 @@ export const cabinAreas = {
       "Ski chalets 6205, Ylläsjärvi (Kolari), 윌래스야르비에서 약 4km: 최대 6명, 침실 3개, 73 m², 별 4개.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), 윌래스야르비에서 약 4km: 최대 6명, 침실 3개, 91 m², 별 4개.",
       "Villa elina, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 6명, 침실 2개, 90 m², 별 4개.",
-      "Villa hytönen 1, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 1km: 최대 6명, 침실 1개, 70 m², 별 4개.",
       "Villa tyynelä, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 6명, 침실 3개, 65 m², 별 4개.",
       "Ylläs iisakki as. 10 b, Ylläsjärvi (Kolari), 윌래스야르비에서 약 3km: 최대 6명, 침실 1개, 65 m², 별 4개.",
       "Ylläs iisakki as. 10a, Ylläsjärvi (Kolari), 윌래스야르비에서 약 3km: 최대 6명, 침실 1개, 65 m², 별 4개.",
       "Ylläs mustikka b, Ylläsjärvi (Kolari), 윌래스야르비에서 약 3km: 최대 6명, 침실 1개, 70 m², 별 4개.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), 윌래스야르비에서 약 4km: 최대 6명, 침실 3개, 108 m², 별 4개.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), 윌래스야르비에서 약 2km: 최대 6명, 침실 1개, 66 m², 별 4개.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 1km: 최대 6명, 침실 1개, 70 m², 별 4개.",
       "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), 윌래스야르비에서 약 3km: 최대 6명, 침실 2개, 51 m², 별 4개.",
       "Äkäsmartti a, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 6명, 침실 2개, 67 m², 별 4개.",
       "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 1km: 최대 5명, 침실 1개, 57 m², 별 4개.",
-      "Nordic chalet 8106, Ylläsjärvi (Kolari), 윌래스야르비에서 약 4km: 최대 5명, 침실 1개, 45 m², 별 4개."
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), 윌래스야르비에서 약 4km: 최대 5명, 침실 1개, 45 m², 별 4개.",
+      "Riekonmarja, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 5명, 침실 1개, 56 m², 별 4개.",
+      "Ski chalets vii 7202, Ylläsjärvi (Kolari), 윌래스야르비에서 약 4km: 최대 5명, 침실 1개, 42 m², 별 4개."
     ]
   },
   "ruka": {
     "title": "루카 코티지",
-    "intro": "루카 코티지: 루카 마을과 그 반경 10km 이내에 있는 Lomarengas 임대 코티지 251곳, 그리고 그보다 먼 쿠사모 호수 지대의 코티지 65곳입니다. 코티지마다 루카까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "루카 코티지: 루카 마을과 그 반경 10km 이내에 있는 Lomarengas 임대 코티지 252곳, 그리고 그보다 먼 쿠사모 호수 지대의 코티지 64곳입니다. 코티지마다 루카까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), 루카에서 약 2km: 최대 14명, 침실 4개, 300 m², 별 5개.",
       "Holy lake chalet b, Kuusamo, 루카에서 약 5km: 최대 10명, 침실 4개, 320 m², 별 5개.",
@@ -171,6 +171,7 @@ export const cabinAreas = {
       "Kelotorppa b, Ruka (Kuusamo), 루카에서 약 1km: 최대 8명, 침실 2개, 95 m², 별 4개.",
       "Kelovarila, Kuusamo, 루카에서 약 7km: 최대 8명, 침실 2개, 74 m², 별 4개.",
       "Lana-tupa, Ruka (Kuusamo), 루카에서 1km 이내: 최대 8명, 침실 3개, 89 m², 별 4개.",
+      "Lumomaa, Ruka (Kuusamo), 루카에서 약 1km: 최대 8명, 침실 2개, 55 m², 별 4개.",
       "Nelikko a, Ruka (Kuusamo), 루카에서 약 2km: 최대 8명, 침실 2개, 76 m², 별 4개.",
       "Rukakämmekkä, Ruka (Kuusamo), 루카에서 약 2km: 최대 8명, 침실 2개, 81 m², 별 4개.",
       "Rukan kelohuvila, Ruka (Kuusamo), 루카에서 약 2km: 최대 8명, 침실 4개, 120 m², 별 4개.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Honka 1a, Ruka (Kuusamo), 루카에서 약 2km: 최대 7명, 침실 2개, 130 m², 별 4개.",
       "Villa rytilampi b, Ruka (Kuusamo), 루카에서 약 2km: 최대 8명, 침실 3개, 105 m², 별 4개.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), 루카에서 1km 이내: 최대 7명, 침실 3개, 64 m², 별 4개.",
-      "Kesäjärventie 41 as.3, Ruka (Kuusamo), 루카에서 약 2km: 최대 7명, 침실 3개, 74 m², 별 4개.",
-      "Ritula, Ruka (Kuusamo), 루카에서 약 2km: 최대 7명, 침실 2개, 70 m², 별 4개."
+      "Kesäjärventie 41 as.3, Ruka (Kuusamo), 루카에서 약 2km: 최대 7명, 침실 3개, 74 m², 별 4개."
     ]
   },
   "saariselka": {
     "title": "사리셀카 코티지",
-    "intro": "사리셀카 코티지: Lomarengas에 등록된 임대 코티지 290곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "사리셀카 코티지: Lomarengas에 등록된 임대 코티지 293곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 12명, 침실 6개, 254 m², 별 5개.",
       "Kairapolanne b, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 10명, 침실 5개, 205 m², 별 5개.",
@@ -260,11 +260,11 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), 사리셀카에서 약 1km: 최대 7명, 침실 3개, 109 m², 별 4개.",
       "Kiehinen 1, Saariselkä (Inari), 사리셀카에서 약 1km: 최대 6명, 침실 2개, 100 m², 별 4개.",
       "Kirakka-huoneisto, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 6명, 침실 2개, 68 m², 별 4개.",
+      "Kuksatie 17 b, Saariselkä (Inari), 사리셀카에서 약 2km: 최대 6명, 침실 2개, 100 m², 별 4개.",
       "Laanitovi, Saariselkä (Inari), 사리셀카에서 약 3km: 최대 6명, 침실 2개, 67 m², 별 4개.",
       "Lomarati 1, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 6명, 침실 2개, 60 m², 별 4개.",
-      "Nilikuru f15, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 6명, 침실 2개, 63 m², 별 4개.",
       "Kauniskelo b, Saariselkä (Inari), 사리셀카에서 약 1km: 최대 6명, 침실 2개, 80 m², 별 4개.",
-      "Nilikuru f16, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 6명, 침실 2개, 76 m², 별 4개."
+      "Nilikuru f15, Saariselkä (Inari), 사리셀카에서 1km 이내: 최대 6명, 침실 2개, 63 m², 별 4개."
     ]
   },
   "pyha-luosto": {
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä a, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 8명, 침실 2개, 84 m², 별 4개.",
       "Aihki a, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
+      "Hako b, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Taimi a, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 침실 1개, 34 m², 별 4개.",
       "Lomakoti oiva, Rovaniemi, 로바니에미 시내에서 약 4km: 최대 9명, 침실 4개, 180 m², 별 3개.",
       "Rovahonka 13, Rovaniemi, 로바니에미 시내에서 1km 이내: 최대 6명, 침실 2개, 65 m², 별 3개.",
       "Villa metso, Rovaniemi, 로바니에미 시내에서 약 2km: 최대 6명, 침실 2개, 68 m², 별 3개.",
       "Renkitupa, Rovaniemi, 로바니에미 시내에서 약 3km: 최대 4명, 32 m², 별 3개.",
-      "Villa seven, Rovaniemi, 로바니에미 시내에서 약 2km: 최대 4명, 침실 1개, 65 m², 별 3개.",
       "Aihki b, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Hako a, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
-      "Hako b, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
+      "Villa seven, Rovaniemi, 로바니에미 시내에서 약 2km: 최대 4명, 침실 1개, 65 m², 별 3개.",
       "Honka a, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Honka b, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Norvajärven sointula, Rovaniemi, 로바니에미 시내에서 약 15km: 최대 5명, 침실 1개, 170 m², 별 4개.",
@@ -644,14 +644,13 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "포시오 코티지",
-    "intro": "포시오 코티지: Lomarengas에 등록된 임대 코티지 27곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "포시오 코티지: Lomarengas에 등록된 임대 코티지 26곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Posion marski, Posio, 포시오 마을에서 약 6km: 최대 8명, 침실 2개, 102 m², 별 4개.",
       "Tykkytie cottage, Posio, 포시오 마을에서 약 5km: 최대 4명, 침실 1개, 46 m², 별 4개.",
       "Kuukkelin kehto, Posio, 포시오 마을에서 약 6km: 최대 6명, 침실 2개, 74 m², 별 3개.",
-      "Yläkiri, Posio, 포시오 마을에서 약 6km: 최대 3명, 침실 2개, 64 m², 별 3개.",
+      "Yläkiri, Posio, 포시오 마을에서 약 6km: 최대 4명, 침실 2개, 64 m², 별 3개.",
       "Kitkala eräkämppä, Posio, 포시오 마을에서 약 11km: 최대 4명, 30 m², 별 2개.",
-      "Tervatupa, Posio, 포시오 마을에서 약 11km: 최대 4명, 55 m², 별 1개.",
       "Villa kallas, Posio, 포시오 마을에서 약 13km: 최대 10명, 침실 4개, 147 m², 별 4개.",
       "Takaharju, Posio, 포시오 마을에서 약 15km: 최대 4명, 침실 1개, 32 m², 별 3개.",
       "Villa livo, Posio, 포시오 마을에서 약 15km: 최대 6명, 침실 2개, 83 m², 별 4개.",
@@ -677,8 +676,10 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "키틸래 코티지",
-    "intro": "키틸래 코티지: Lomarengas에 등록된 임대 코티지 20곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "키틸래 코티지: Lomarengas에 등록된 임대 코티지 22곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
+      "Huvila vielmansavu, Levi (Kittilä), 레비에서 약 2km: 최대 11명, 침실 3개, 128 m², 별 4개.",
+      "Tunturi velho, Kittilä, 레비에서 약 5km: 최대 6명, 침실 2개, 86 m², 별 4개.",
       "Tunturituuli, Raattama (Kittilä), 라타마에서 약 4km: 최대 6명, 침실 3개, 130 m², 별 4개.",
       "Kelosaajo, Raattama (Kittilä), 라타마에서 약 4km: 최대 6명, 침실 2개, 70 m², 별 3개.",
       "Lomamaja 1, Raattama (Kittilä), 라타마에서 약 1km: 최대 6명, 침실 3개, 112 m², 별 3개.",
@@ -703,10 +704,11 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "펠로 코티지",
-    "intro": "펠로 코티지: Lomarengas에 등록된 임대 코티지 12곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "펠로 코티지: Lomarengas에 등록된 임대 코티지 13곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Huvila tornionjoen rannalla, Pello, 펠로 마을에서 약 9km: 최대 6명, 침실 2개, 100 m², 별 4개.",
       "Savutaival, Pello, 펠로 마을에서 약 14km: 최대 5명, 91 m², 별 3개.",
+      "Vietosen loma, Pello, 펠로 마을에서 약 26km: 최대 8명, 침실 2개, 별 4개.",
       "Koppelo, Pello, 펠로 마을에서 약 30km: 최대 4명, 42 m², 별 2개.",
       "Metso, Pello, 펠로 마을에서 약 30km: 최대 4명, 42 m², 별 2개.",
       "Teeri, Pello, 펠로 마을에서 약 30km: 최대 4명, 36 m², 별 1개.",
@@ -733,7 +735,7 @@ export const cabinAreas = {
       "Unarin kettu, Sodankylä, 소단퀼래 마을에서 약 50km: 최대 6명, 침실 3개, 85 m², 별 3개.",
       "Pihlajanmarja, Sodankylä, 소단퀼래 마을에서 약 53km: 최대 5명, 침실 1개, 49 m², 별 2개.",
       "Las logas, Sodankylä, 소단퀼래 마을에서 약 65km: 최대 6명, 34 m², 별 2개.",
-      "Pahtakivi 3 - porttipahta villas, Sodankylä, 소단퀼래 마을에서 약 65km: 최대 6명, 침실 1개, 89 m², 별 4개.",
+      "Pahtakivi 3 - porttipahta villas, Sodankylä, 소단퀼래 마을에서 약 65km: 최대 7명, 침실 1개, 89 m², 별 4개.",
       "Hallanvaara, Sodankylä, 소단퀼래 마을에서 약 66km: 최대 7명, 침실 3개, 100 m², 별 3개.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, 소단퀼래 마을에서 약 66km: 최대 4명, 38 m², 별 2개.",
       "Pahtakivi 2 - porttipahta villas, Sodankylä, 소단퀼래 마을에서 약 66km: 최대 8명, 침실 2개, 68 m², 별 3개."

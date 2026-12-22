@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Stugor i Ylläs",
-    "intro": "Stugor i Ylläs: 238 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Ylläs: 231 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 8 personer, 2 sovrum, 127 m², 5 stjärnor.",
       "Vanamoinen, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 120 m², 5 stjärnor.",
@@ -121,23 +121,23 @@ export const cabinAreas = {
       "Ski chalets 6205, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 73 m², 4 stjärnor.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 91 m², 4 stjärnor.",
       "Villa elina, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 90 m², 4 stjärnor.",
-      "Villa hytönen 1, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 6 personer, 1 sovrum, 70 m², 4 stjärnor.",
       "Villa tyynelä, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 3 sovrum, 65 m², 4 stjärnor.",
       "Ylläs iisakki as. 10 b, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 1 sovrum, 65 m², 4 stjärnor.",
       "Ylläs iisakki as. 10a, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 1 sovrum, 65 m², 4 stjärnor.",
       "Ylläs mustikka b, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 1 sovrum, 70 m², 4 stjärnor.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 108 m², 4 stjärnor.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), cirka 2 km från Ylläsjärvi: plats för 6 personer, 1 sovrum, 66 m², 4 stjärnor.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 6 personer, 1 sovrum, 70 m², 4 stjärnor.",
       "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 2 sovrum, 51 m², 4 stjärnor.",
       "Äkäsmartti a, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 6 personer, 2 sovrum, 67 m², 4 stjärnor.",
       "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), cirka 1 km från Äkäslompolo: plats för 5 personer, 1 sovrum, 57 m², 4 stjärnor.",
-      "Nordic chalet 8106, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 5 personer, 1 sovrum, 45 m², 4 stjärnor."
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 5 personer, 1 sovrum, 45 m², 4 stjärnor.",
+      "Riekonmarja, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 5 personer, 1 sovrum, 56 m², 4 stjärnor.",
+      "Ski chalets vii 7202, Ylläsjärvi (Kolari), cirka 4 km från Ylläsjärvi: plats för 5 personer, 1 sovrum, 42 m², 4 stjärnor."
     ]
   },
   "ruka": {
     "title": "Stugor i Ruka",
-    "intro": "Stugor i Ruka: 251 hyrstugor från Lomarengas i Ruka och upp till 10 km från byn Ruka, och ytterligare 65 längre ut i Kuusamos sjölandskap. Avstånd till Ruka, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Ruka: 252 hyrstugor från Lomarengas i Ruka och upp till 10 km från byn Ruka, och ytterligare 64 längre ut i Kuusamos sjölandskap. Avstånd till Ruka, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 14 personer, 4 sovrum, 300 m², 5 stjärnor.",
       "Holy lake chalet b, Kuusamo, cirka 5 km från Ruka: plats för 10 personer, 4 sovrum, 320 m², 5 stjärnor.",
@@ -171,6 +171,7 @@ export const cabinAreas = {
       "Kelotorppa b, Ruka (Kuusamo), cirka 1 km från Ruka: plats för 8 personer, 2 sovrum, 95 m², 4 stjärnor.",
       "Kelovarila, Kuusamo, cirka 7 km från Ruka: plats för 8 personer, 2 sovrum, 74 m², 4 stjärnor.",
       "Lana-tupa, Ruka (Kuusamo), under 1 km från Ruka: plats för 8 personer, 3 sovrum, 89 m², 4 stjärnor.",
+      "Lumomaa, Ruka (Kuusamo), cirka 1 km från Ruka: plats för 8 personer, 2 sovrum, 55 m², 4 stjärnor.",
       "Nelikko a, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 8 personer, 2 sovrum, 76 m², 4 stjärnor.",
       "Rukakämmekkä, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 8 personer, 2 sovrum, 81 m², 4 stjärnor.",
       "Rukan kelohuvila, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 8 personer, 4 sovrum, 120 m², 4 stjärnor.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Honka 1a, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 7 personer, 2 sovrum, 130 m², 4 stjärnor.",
       "Villa rytilampi b, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 8 personer, 3 sovrum, 105 m², 4 stjärnor.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), under 1 km från Ruka: plats för 7 personer, 3 sovrum, 64 m², 4 stjärnor.",
-      "Kesäjärventie 41 as.3, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 7 personer, 3 sovrum, 74 m², 4 stjärnor.",
-      "Ritula, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 7 personer, 2 sovrum, 70 m², 4 stjärnor."
+      "Kesäjärventie 41 as.3, Ruka (Kuusamo), cirka 2 km från Ruka: plats för 7 personer, 3 sovrum, 74 m², 4 stjärnor."
     ]
   },
   "saariselka": {
     "title": "Stugor i Saariselkä",
-    "intro": "Stugor i Saariselkä: 290 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Saariselkä: 293 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), under 1 km från Saariselkä: plats för 12 personer, 6 sovrum, 254 m², 5 stjärnor.",
       "Kairapolanne b, Saariselkä (Inari), under 1 km från Saariselkä: plats för 10 personer, 5 sovrum, 205 m², 5 stjärnor.",
@@ -260,11 +260,11 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 7 personer, 3 sovrum, 109 m², 4 stjärnor.",
       "Kiehinen 1, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 100 m², 4 stjärnor.",
       "Kirakka-huoneisto, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 68 m², 4 stjärnor.",
+      "Kuksatie 17 b, Saariselkä (Inari), cirka 2 km från Saariselkä: plats för 6 personer, 2 sovrum, 100 m², 4 stjärnor.",
       "Laanitovi, Saariselkä (Inari), cirka 3 km från Saariselkä: plats för 6 personer, 2 sovrum, 67 m², 4 stjärnor.",
       "Lomarati 1, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 60 m², 4 stjärnor.",
-      "Nilikuru f15, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 63 m², 4 stjärnor.",
       "Kauniskelo b, Saariselkä (Inari), cirka 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 80 m², 4 stjärnor.",
-      "Nilikuru f16, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 76 m², 4 stjärnor."
+      "Nilikuru f15, Saariselkä (Inari), under 1 km från Saariselkä: plats för 6 personer, 2 sovrum, 63 m², 4 stjärnor."
     ]
   },
   "pyha-luosto": {
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä a, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 8 personer, 2 sovrum, 84 m², 4 stjärnor.",
       "Aihki a, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
+      "Hako b, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Taimi a, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 1 sovrum, 34 m², 4 stjärnor.",
       "Lomakoti oiva, Rovaniemi, cirka 4 km från Rovaniemi centrum: plats för 9 personer, 4 sovrum, 180 m², 3 stjärnor.",
       "Rovahonka 13, Rovaniemi, under 1 km från Rovaniemi centrum: plats för 6 personer, 2 sovrum, 65 m², 3 stjärnor.",
       "Villa metso, Rovaniemi, cirka 2 km från Rovaniemi centrum: plats för 6 personer, 2 sovrum, 68 m², 3 stjärnor.",
       "Renkitupa, Rovaniemi, cirka 3 km från Rovaniemi centrum: plats för 4 personer, 32 m², 3 stjärnor.",
-      "Villa seven, Rovaniemi, cirka 2 km från Rovaniemi centrum: plats för 4 personer, 1 sovrum, 65 m², 3 stjärnor.",
       "Aihki b, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Hako a, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
-      "Hako b, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
+      "Villa seven, Rovaniemi, cirka 2 km från Rovaniemi centrum: plats för 4 personer, 1 sovrum, 65 m², 3 stjärnor.",
       "Honka a, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Honka b, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Norvajärven sointula, Rovaniemi, cirka 15 km från Rovaniemi centrum: plats för 5 personer, 1 sovrum, 170 m², 4 stjärnor.",
@@ -644,14 +644,13 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Stugor i Posio",
-    "intro": "Stugor i Posio: 27 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Posio: 26 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Posion marski, Posio, cirka 6 km från Posio centrum: plats för 8 personer, 2 sovrum, 102 m², 4 stjärnor.",
       "Tykkytie cottage, Posio, cirka 5 km från Posio centrum: plats för 4 personer, 1 sovrum, 46 m², 4 stjärnor.",
       "Kuukkelin kehto, Posio, cirka 6 km från Posio centrum: plats för 6 personer, 2 sovrum, 74 m², 3 stjärnor.",
-      "Yläkiri, Posio, cirka 6 km från Posio centrum: plats för 3 personer, 2 sovrum, 64 m², 3 stjärnor.",
+      "Yläkiri, Posio, cirka 6 km från Posio centrum: plats för 4 personer, 2 sovrum, 64 m², 3 stjärnor.",
       "Kitkala eräkämppä, Posio, cirka 11 km från Posio centrum: plats för 4 personer, 30 m², 2 stjärnor.",
-      "Tervatupa, Posio, cirka 11 km från Posio centrum: plats för 4 personer, 55 m², 1 stjärna.",
       "Villa kallas, Posio, cirka 13 km från Posio centrum: plats för 10 personer, 4 sovrum, 147 m², 4 stjärnor.",
       "Takaharju, Posio, cirka 15 km från Posio centrum: plats för 4 personer, 1 sovrum, 32 m², 3 stjärnor.",
       "Villa livo, Posio, cirka 15 km från Posio centrum: plats för 6 personer, 2 sovrum, 83 m², 4 stjärnor.",
@@ -677,8 +676,10 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "Stugor i Kittilä",
-    "intro": "Stugor i Kittilä: 20 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Kittilä: 22 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
+      "Huvila vielmansavu, Levi (Kittilä), cirka 2 km från Levi: plats för 11 personer, 3 sovrum, 128 m², 4 stjärnor.",
+      "Tunturi velho, Kittilä, cirka 5 km från Levi: plats för 6 personer, 2 sovrum, 86 m², 4 stjärnor.",
       "Tunturituuli, Raattama (Kittilä), cirka 4 km från Raattama: plats för 6 personer, 3 sovrum, 130 m², 4 stjärnor.",
       "Kelosaajo, Raattama (Kittilä), cirka 4 km från Raattama: plats för 6 personer, 2 sovrum, 70 m², 3 stjärnor.",
       "Lomamaja 1, Raattama (Kittilä), cirka 1 km från Raattama: plats för 6 personer, 3 sovrum, 112 m², 3 stjärnor.",
@@ -703,10 +704,11 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "Stugor i Pello",
-    "intro": "Stugor i Pello: 12 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Pello: 13 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Huvila tornionjoen rannalla, Pello, cirka 9 km från Pello centrum: plats för 6 personer, 2 sovrum, 100 m², 4 stjärnor.",
       "Savutaival, Pello, cirka 14 km från Pello centrum: plats för 5 personer, 91 m², 3 stjärnor.",
+      "Vietosen loma, Pello, cirka 26 km från Pello centrum: plats för 8 personer, 2 sovrum, 4 stjärnor.",
       "Koppelo, Pello, cirka 30 km från Pello centrum: plats för 4 personer, 42 m², 2 stjärnor.",
       "Metso, Pello, cirka 30 km från Pello centrum: plats för 4 personer, 42 m², 2 stjärnor.",
       "Teeri, Pello, cirka 30 km från Pello centrum: plats för 4 personer, 36 m², 1 stjärna.",
@@ -733,7 +735,7 @@ export const cabinAreas = {
       "Unarin kettu, Sodankylä, cirka 50 km från Sodankylä centrum: plats för 6 personer, 3 sovrum, 85 m², 3 stjärnor.",
       "Pihlajanmarja, Sodankylä, cirka 53 km från Sodankylä centrum: plats för 5 personer, 1 sovrum, 49 m², 2 stjärnor.",
       "Las logas, Sodankylä, cirka 65 km från Sodankylä centrum: plats för 6 personer, 34 m², 2 stjärnor.",
-      "Pahtakivi 3 - porttipahta villas, Sodankylä, cirka 65 km från Sodankylä centrum: plats för 6 personer, 1 sovrum, 89 m², 4 stjärnor.",
+      "Pahtakivi 3 - porttipahta villas, Sodankylä, cirka 65 km från Sodankylä centrum: plats för 7 personer, 1 sovrum, 89 m², 4 stjärnor.",
       "Hallanvaara, Sodankylä, cirka 66 km från Sodankylä centrum: plats för 7 personer, 3 sovrum, 100 m², 3 stjärnor.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, cirka 66 km från Sodankylä centrum: plats för 4 personer, 38 m², 2 stjärnor.",
       "Pahtakivi 2 - porttipahta villas, Sodankylä, cirka 66 km från Sodankylä centrum: plats för 8 personer, 2 sovrum, 68 m², 3 stjärnor."

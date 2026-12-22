@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Ylläksen mökit",
-    "intro": "Ylläksen mökit: 238 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Ylläksen mökit: 231 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 8 vierasta, 2 makuuhuonetta, 127 m², 5 tähteä.",
       "Vanamoinen, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 120 m², 5 tähteä.",
@@ -121,23 +121,23 @@ export const cabinAreas = {
       "Ski chalets 6205, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 73 m², 4 tähteä.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 91 m², 4 tähteä.",
       "Villa elina, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 90 m², 4 tähteä.",
-      "Villa hytönen 1, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 6 vierasta, 1 makuuhuone, 70 m², 4 tähteä.",
       "Villa tyynelä, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 3 makuuhuonetta, 65 m², 4 tähteä.",
       "Ylläs iisakki as. 10 b, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 1 makuuhuone, 65 m², 4 tähteä.",
       "Ylläs iisakki as. 10a, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 1 makuuhuone, 65 m², 4 tähteä.",
       "Ylläs mustikka b, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 1 makuuhuone, 70 m², 4 tähteä.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 108 m², 4 tähteä.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), noin 2 km Ylläsjärveltä: 6 vierasta, 1 makuuhuone, 66 m², 4 tähteä.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 6 vierasta, 1 makuuhuone, 70 m², 4 tähteä.",
       "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 2 makuuhuonetta, 51 m², 4 tähteä.",
       "Äkäsmartti a, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 67 m², 4 tähteä.",
       "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), noin 1 km Äkäslompolosta: 5 vierasta, 1 makuuhuone, 57 m², 4 tähteä.",
-      "Nordic chalet 8106, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 5 vierasta, 1 makuuhuone, 45 m², 4 tähteä."
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 5 vierasta, 1 makuuhuone, 45 m², 4 tähteä.",
+      "Riekonmarja, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 5 vierasta, 1 makuuhuone, 56 m², 4 tähteä.",
+      "Ski chalets vii 7202, Ylläsjärvi (Kolari), noin 4 km Ylläsjärveltä: 5 vierasta, 1 makuuhuone, 42 m², 4 tähteä."
     ]
   },
   "ruka": {
     "title": "Rukan ja Kuusamon mökit",
-    "intro": "Rukan ja Kuusamon mökit: Lomarenkaan valikoimassa 251 vuokramökkiä Rukalla ja enintään 10 km:n päässä Rukan kylästä sekä 65 mökkiä kauempana Kuusamon järviseudulla. Jokaisesta mökistä etäisyys Rukalle, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Rukan ja Kuusamon mökit: Lomarenkaan valikoimassa 252 vuokramökkiä Rukalla ja enintään 10 km:n päässä Rukan kylästä sekä 64 mökkiä kauempana Kuusamon järviseudulla. Jokaisesta mökistä etäisyys Rukalle, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), noin 2 km Rukalta: 14 vierasta, 4 makuuhuonetta, 300 m², 5 tähteä.",
       "Holy lake chalet b, Kuusamo, noin 5 km Rukalta: 10 vierasta, 4 makuuhuonetta, 320 m², 5 tähteä.",
@@ -171,6 +171,7 @@ export const cabinAreas = {
       "Kelotorppa b, Ruka (Kuusamo), noin 1 km Rukalta: 8 vierasta, 2 makuuhuonetta, 95 m², 4 tähteä.",
       "Kelovarila, Kuusamo, noin 7 km Rukalta: 8 vierasta, 2 makuuhuonetta, 74 m², 4 tähteä.",
       "Lana-tupa, Ruka (Kuusamo), alle 1 km Rukalta: 8 vierasta, 3 makuuhuonetta, 89 m², 4 tähteä.",
+      "Lumomaa, Ruka (Kuusamo), noin 1 km Rukalta: 8 vierasta, 2 makuuhuonetta, 55 m², 4 tähteä.",
       "Nelikko a, Ruka (Kuusamo), noin 2 km Rukalta: 8 vierasta, 2 makuuhuonetta, 76 m², 4 tähteä.",
       "Rukakämmekkä, Ruka (Kuusamo), noin 2 km Rukalta: 8 vierasta, 2 makuuhuonetta, 81 m², 4 tähteä.",
       "Rukan kelohuvila, Ruka (Kuusamo), noin 2 km Rukalta: 8 vierasta, 4 makuuhuonetta, 120 m², 4 tähteä.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Honka 1a, Ruka (Kuusamo), noin 2 km Rukalta: 7 vierasta, 2 makuuhuonetta, 130 m², 4 tähteä.",
       "Villa rytilampi b, Ruka (Kuusamo), noin 2 km Rukalta: 8 vierasta, 3 makuuhuonetta, 105 m², 4 tähteä.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), alle 1 km Rukalta: 7 vierasta, 3 makuuhuonetta, 64 m², 4 tähteä.",
-      "Kesäjärventie 41 as.3, Ruka (Kuusamo), noin 2 km Rukalta: 7 vierasta, 3 makuuhuonetta, 74 m², 4 tähteä.",
-      "Ritula, Ruka (Kuusamo), noin 2 km Rukalta: 7 vierasta, 2 makuuhuonetta, 70 m², 4 tähteä."
+      "Kesäjärventie 41 as.3, Ruka (Kuusamo), noin 2 km Rukalta: 7 vierasta, 3 makuuhuonetta, 74 m², 4 tähteä."
     ]
   },
   "saariselka": {
     "title": "Saariselän mökit",
-    "intro": "Saariselän mökit: 290 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Saariselän mökit: 293 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), alle 1 km Saariselältä: 12 vierasta, 6 makuuhuonetta, 254 m², 5 tähteä.",
       "Kairapolanne b, Saariselkä (Inari), alle 1 km Saariselältä: 10 vierasta, 5 makuuhuonetta, 205 m², 5 tähteä.",
@@ -260,11 +260,11 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), noin 1 km Saariselältä: 7 vierasta, 3 makuuhuonetta, 109 m², 4 tähteä.",
       "Kiehinen 1, Saariselkä (Inari), noin 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 100 m², 4 tähteä.",
       "Kirakka-huoneisto, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 68 m², 4 tähteä.",
+      "Kuksatie 17 b, Saariselkä (Inari), noin 2 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 100 m², 4 tähteä.",
       "Laanitovi, Saariselkä (Inari), noin 3 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 67 m², 4 tähteä.",
       "Lomarati 1, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 60 m², 4 tähteä.",
-      "Nilikuru f15, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 63 m², 4 tähteä.",
       "Kauniskelo b, Saariselkä (Inari), noin 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
-      "Nilikuru f16, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 76 m², 4 tähteä."
+      "Nilikuru f15, Saariselkä (Inari), alle 1 km Saariselältä: 6 vierasta, 2 makuuhuonetta, 63 m², 4 tähteä."
     ]
   },
   "pyha-luosto": {
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä a, Rovaniemi, noin 7 km Rovaniemen keskustasta: 8 vierasta, 2 makuuhuonetta, 84 m², 4 tähteä.",
       "Aihki a, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
+      "Hako b, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Taimi a, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 1 makuuhuone, 34 m², 4 tähteä.",
       "Lomakoti oiva, Rovaniemi, noin 4 km Rovaniemen keskustasta: 9 vierasta, 4 makuuhuonetta, 180 m², 3 tähteä.",
       "Rovahonka 13, Rovaniemi, alle 1 km Rovaniemen keskustasta: 6 vierasta, 2 makuuhuonetta, 65 m², 3 tähteä.",
       "Villa metso, Rovaniemi, noin 2 km Rovaniemen keskustasta: 6 vierasta, 2 makuuhuonetta, 68 m², 3 tähteä.",
       "Renkitupa, Rovaniemi, noin 3 km Rovaniemen keskustasta: 4 vierasta, 32 m², 3 tähteä.",
-      "Villa seven, Rovaniemi, noin 2 km Rovaniemen keskustasta: 4 vierasta, 1 makuuhuone, 65 m², 3 tähteä.",
       "Aihki b, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Hako a, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
-      "Hako b, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
+      "Villa seven, Rovaniemi, noin 2 km Rovaniemen keskustasta: 4 vierasta, 1 makuuhuone, 65 m², 3 tähteä.",
       "Honka a, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Honka b, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Norvajärven sointula, Rovaniemi, noin 15 km Rovaniemen keskustasta: 5 vierasta, 1 makuuhuone, 170 m², 4 tähteä.",
@@ -644,14 +644,13 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Posion mökit",
-    "intro": "Posion mökit: 27 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Posion mökit: 26 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Posion marski, Posio, noin 6 km Posion keskustasta: 8 vierasta, 2 makuuhuonetta, 102 m², 4 tähteä.",
       "Tykkytie cottage, Posio, noin 5 km Posion keskustasta: 4 vierasta, 1 makuuhuone, 46 m², 4 tähteä.",
       "Kuukkelin kehto, Posio, noin 6 km Posion keskustasta: 6 vierasta, 2 makuuhuonetta, 74 m², 3 tähteä.",
-      "Yläkiri, Posio, noin 6 km Posion keskustasta: 3 vierasta, 2 makuuhuonetta, 64 m², 3 tähteä.",
+      "Yläkiri, Posio, noin 6 km Posion keskustasta: 4 vierasta, 2 makuuhuonetta, 64 m², 3 tähteä.",
       "Kitkala eräkämppä, Posio, noin 11 km Posion keskustasta: 4 vierasta, 30 m², 2 tähteä.",
-      "Tervatupa, Posio, noin 11 km Posion keskustasta: 4 vierasta, 55 m², 1 tähti.",
       "Villa kallas, Posio, noin 13 km Posion keskustasta: 10 vierasta, 4 makuuhuonetta, 147 m², 4 tähteä.",
       "Takaharju, Posio, noin 15 km Posion keskustasta: 4 vierasta, 1 makuuhuone, 32 m², 3 tähteä.",
       "Villa livo, Posio, noin 15 km Posion keskustasta: 6 vierasta, 2 makuuhuonetta, 83 m², 4 tähteä.",
@@ -677,8 +676,10 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "Kittilän mökit",
-    "intro": "Kittilän mökit: 20 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Kittilän mökit: 22 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
+      "Huvila vielmansavu, Levi (Kittilä), noin 2 km Leviltä: 11 vierasta, 3 makuuhuonetta, 128 m², 4 tähteä.",
+      "Tunturi velho, Kittilä, noin 5 km Leviltä: 6 vierasta, 2 makuuhuonetta, 86 m², 4 tähteä.",
       "Tunturituuli, Raattama (Kittilä), noin 4 km Raattamasta: 6 vierasta, 3 makuuhuonetta, 130 m², 4 tähteä.",
       "Kelosaajo, Raattama (Kittilä), noin 4 km Raattamasta: 6 vierasta, 2 makuuhuonetta, 70 m², 3 tähteä.",
       "Lomamaja 1, Raattama (Kittilä), noin 1 km Raattamasta: 6 vierasta, 3 makuuhuonetta, 112 m², 3 tähteä.",
@@ -703,10 +704,11 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "Pellon mökit",
-    "intro": "Pellon mökit: 12 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Pellon mökit: 13 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Huvila tornionjoen rannalla, Pello, noin 9 km Pellon keskustasta: 6 vierasta, 2 makuuhuonetta, 100 m², 4 tähteä.",
       "Savutaival, Pello, noin 14 km Pellon keskustasta: 5 vierasta, 91 m², 3 tähteä.",
+      "Vietosen loma, Pello, noin 26 km Pellon keskustasta: 8 vierasta, 2 makuuhuonetta, 4 tähteä.",
       "Koppelo, Pello, noin 30 km Pellon keskustasta: 4 vierasta, 42 m², 2 tähteä.",
       "Metso, Pello, noin 30 km Pellon keskustasta: 4 vierasta, 42 m², 2 tähteä.",
       "Teeri, Pello, noin 30 km Pellon keskustasta: 4 vierasta, 36 m², 1 tähti.",
@@ -733,7 +735,7 @@ export const cabinAreas = {
       "Unarin kettu, Sodankylä, noin 50 km Sodankylän keskustasta: 6 vierasta, 3 makuuhuonetta, 85 m², 3 tähteä.",
       "Pihlajanmarja, Sodankylä, noin 53 km Sodankylän keskustasta: 5 vierasta, 1 makuuhuone, 49 m², 2 tähteä.",
       "Las logas, Sodankylä, noin 65 km Sodankylän keskustasta: 6 vierasta, 34 m², 2 tähteä.",
-      "Pahtakivi 3 - porttipahta villas, Sodankylä, noin 65 km Sodankylän keskustasta: 6 vierasta, 1 makuuhuone, 89 m², 4 tähteä.",
+      "Pahtakivi 3 - porttipahta villas, Sodankylä, noin 65 km Sodankylän keskustasta: 7 vierasta, 1 makuuhuone, 89 m², 4 tähteä.",
       "Hallanvaara, Sodankylä, noin 66 km Sodankylän keskustasta: 7 vierasta, 3 makuuhuonetta, 100 m², 3 tähteä.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, noin 66 km Sodankylän keskustasta: 4 vierasta, 38 m², 2 tähteä.",
       "Pahtakivi 2 - porttipahta villas, Sodankylä, noin 66 km Sodankylän keskustasta: 8 vierasta, 2 makuuhuonetta, 68 m², 3 tähteä."

@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Vakantiehuisjes in Ylläs",
-    "intro": "Vakantiehuisjes in Ylläs: 238 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Ylläs: 231 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 8 personen, 2 slaapkamers, 127 m², 5 sterren.",
       "Vanamoinen, Ylläsjärvi (Kolari), ongeveer 3 km van Ylläsjärvi: 6 personen, 3 slaapkamers, 120 m², 5 sterren.",
@@ -121,23 +121,23 @@ export const cabinAreas = {
       "Ski chalets 6205, Ylläsjärvi (Kolari), ongeveer 4 km van Ylläsjärvi: 6 personen, 3 slaapkamers, 73 m², 4 sterren.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), ongeveer 4 km van Ylläsjärvi: 6 personen, 3 slaapkamers, 91 m², 4 sterren.",
       "Villa elina, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 6 personen, 2 slaapkamers, 90 m², 4 sterren.",
-      "Villa hytönen 1, Äkäslompolo (Kolari), ongeveer 1 km van Äkäslompolo: 6 personen, 1 slaapkamer, 70 m², 4 sterren.",
       "Villa tyynelä, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 6 personen, 3 slaapkamers, 65 m², 4 sterren.",
       "Ylläs iisakki as. 10 b, Ylläsjärvi (Kolari), ongeveer 3 km van Ylläsjärvi: 6 personen, 1 slaapkamer, 65 m², 4 sterren.",
       "Ylläs iisakki as. 10a, Ylläsjärvi (Kolari), ongeveer 3 km van Ylläsjärvi: 6 personen, 1 slaapkamer, 65 m², 4 sterren.",
       "Ylläs mustikka b, Ylläsjärvi (Kolari), ongeveer 3 km van Ylläsjärvi: 6 personen, 1 slaapkamer, 70 m², 4 sterren.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), ongeveer 4 km van Ylläsjärvi: 6 personen, 3 slaapkamers, 108 m², 4 sterren.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), ongeveer 2 km van Ylläsjärvi: 6 personen, 1 slaapkamer, 66 m², 4 sterren.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), ongeveer 1 km van Äkäslompolo: 6 personen, 1 slaapkamer, 70 m², 4 sterren.",
       "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), ongeveer 3 km van Ylläsjärvi: 6 personen, 2 slaapkamers, 51 m², 4 sterren.",
       "Äkäsmartti a, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 6 personen, 2 slaapkamers, 67 m², 4 sterren.",
       "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), ongeveer 1 km van Äkäslompolo: 5 personen, 1 slaapkamer, 57 m², 4 sterren.",
-      "Nordic chalet 8106, Ylläsjärvi (Kolari), ongeveer 4 km van Ylläsjärvi: 5 personen, 1 slaapkamer, 45 m², 4 sterren."
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), ongeveer 4 km van Ylläsjärvi: 5 personen, 1 slaapkamer, 45 m², 4 sterren.",
+      "Riekonmarja, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 5 personen, 1 slaapkamer, 56 m², 4 sterren.",
+      "Ski chalets vii 7202, Ylläsjärvi (Kolari), ongeveer 4 km van Ylläsjärvi: 5 personen, 1 slaapkamer, 42 m², 4 sterren."
     ]
   },
   "ruka": {
     "title": "Vakantiehuisjes in Ruka",
-    "intro": "Vakantiehuisjes in Ruka: 251 huurhuisjes van Lomarengas in Ruka en tot 10 km van het dorp Ruka, en nog 65 verder weg in het merengebied van Kuusamo. Per huisje de afstand tot Ruka, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Ruka: 252 huurhuisjes van Lomarengas in Ruka en tot 10 km van het dorp Ruka, en nog 64 verder weg in het merengebied van Kuusamo. Per huisje de afstand tot Ruka, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), ongeveer 2 km van Ruka: 14 personen, 4 slaapkamers, 300 m², 5 sterren.",
       "Holy lake chalet b, Kuusamo, ongeveer 5 km van Ruka: 10 personen, 4 slaapkamers, 320 m², 5 sterren.",
@@ -171,6 +171,7 @@ export const cabinAreas = {
       "Kelotorppa b, Ruka (Kuusamo), ongeveer 1 km van Ruka: 8 personen, 2 slaapkamers, 95 m², 4 sterren.",
       "Kelovarila, Kuusamo, ongeveer 7 km van Ruka: 8 personen, 2 slaapkamers, 74 m², 4 sterren.",
       "Lana-tupa, Ruka (Kuusamo), minder dan 1 km van Ruka: 8 personen, 3 slaapkamers, 89 m², 4 sterren.",
+      "Lumomaa, Ruka (Kuusamo), ongeveer 1 km van Ruka: 8 personen, 2 slaapkamers, 55 m², 4 sterren.",
       "Nelikko a, Ruka (Kuusamo), ongeveer 2 km van Ruka: 8 personen, 2 slaapkamers, 76 m², 4 sterren.",
       "Rukakämmekkä, Ruka (Kuusamo), ongeveer 2 km van Ruka: 8 personen, 2 slaapkamers, 81 m², 4 sterren.",
       "Rukan kelohuvila, Ruka (Kuusamo), ongeveer 2 km van Ruka: 8 personen, 4 slaapkamers, 120 m², 4 sterren.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Honka 1a, Ruka (Kuusamo), ongeveer 2 km van Ruka: 7 personen, 2 slaapkamers, 130 m², 4 sterren.",
       "Villa rytilampi b, Ruka (Kuusamo), ongeveer 2 km van Ruka: 8 personen, 3 slaapkamers, 105 m², 4 sterren.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), minder dan 1 km van Ruka: 7 personen, 3 slaapkamers, 64 m², 4 sterren.",
-      "Kesäjärventie 41 as.3, Ruka (Kuusamo), ongeveer 2 km van Ruka: 7 personen, 3 slaapkamers, 74 m², 4 sterren.",
-      "Ritula, Ruka (Kuusamo), ongeveer 2 km van Ruka: 7 personen, 2 slaapkamers, 70 m², 4 sterren."
+      "Kesäjärventie 41 as.3, Ruka (Kuusamo), ongeveer 2 km van Ruka: 7 personen, 3 slaapkamers, 74 m², 4 sterren."
     ]
   },
   "saariselka": {
     "title": "Vakantiehuisjes in Saariselkä",
-    "intro": "Vakantiehuisjes in Saariselkä: 290 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Saariselkä: 293 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), minder dan 1 km van Saariselkä: 12 personen, 6 slaapkamers, 254 m², 5 sterren.",
       "Kairapolanne b, Saariselkä (Inari), minder dan 1 km van Saariselkä: 10 personen, 5 slaapkamers, 205 m², 5 sterren.",
@@ -260,11 +260,11 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), ongeveer 1 km van Saariselkä: 7 personen, 3 slaapkamers, 109 m², 4 sterren.",
       "Kiehinen 1, Saariselkä (Inari), ongeveer 1 km van Saariselkä: 6 personen, 2 slaapkamers, 100 m², 4 sterren.",
       "Kirakka-huoneisto, Saariselkä (Inari), minder dan 1 km van Saariselkä: 6 personen, 2 slaapkamers, 68 m², 4 sterren.",
+      "Kuksatie 17 b, Saariselkä (Inari), ongeveer 2 km van Saariselkä: 6 personen, 2 slaapkamers, 100 m², 4 sterren.",
       "Laanitovi, Saariselkä (Inari), ongeveer 3 km van Saariselkä: 6 personen, 2 slaapkamers, 67 m², 4 sterren.",
       "Lomarati 1, Saariselkä (Inari), minder dan 1 km van Saariselkä: 6 personen, 2 slaapkamers, 60 m², 4 sterren.",
-      "Nilikuru f15, Saariselkä (Inari), minder dan 1 km van Saariselkä: 6 personen, 2 slaapkamers, 63 m², 4 sterren.",
       "Kauniskelo b, Saariselkä (Inari), ongeveer 1 km van Saariselkä: 6 personen, 2 slaapkamers, 80 m², 4 sterren.",
-      "Nilikuru f16, Saariselkä (Inari), minder dan 1 km van Saariselkä: 6 personen, 2 slaapkamers, 76 m², 4 sterren."
+      "Nilikuru f15, Saariselkä (Inari), minder dan 1 km van Saariselkä: 6 personen, 2 slaapkamers, 63 m², 4 sterren."
     ]
   },
   "pyha-luosto": {
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä a, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 8 personen, 2 slaapkamers, 84 m², 4 sterren.",
       "Aihki a, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
+      "Hako b, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Taimi a, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 1 slaapkamer, 34 m², 4 sterren.",
       "Lomakoti oiva, Rovaniemi, ongeveer 4 km van het centrum van Rovaniemi: 9 personen, 4 slaapkamers, 180 m², 3 sterren.",
       "Rovahonka 13, Rovaniemi, minder dan 1 km van het centrum van Rovaniemi: 6 personen, 2 slaapkamers, 65 m², 3 sterren.",
       "Villa metso, Rovaniemi, ongeveer 2 km van het centrum van Rovaniemi: 6 personen, 2 slaapkamers, 68 m², 3 sterren.",
       "Renkitupa, Rovaniemi, ongeveer 3 km van het centrum van Rovaniemi: 4 personen, 32 m², 3 sterren.",
-      "Villa seven, Rovaniemi, ongeveer 2 km van het centrum van Rovaniemi: 4 personen, 1 slaapkamer, 65 m², 3 sterren.",
       "Aihki b, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Hako a, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
-      "Hako b, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
+      "Villa seven, Rovaniemi, ongeveer 2 km van het centrum van Rovaniemi: 4 personen, 1 slaapkamer, 65 m², 3 sterren.",
       "Honka a, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Honka b, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Norvajärven sointula, Rovaniemi, ongeveer 15 km van het centrum van Rovaniemi: 5 personen, 1 slaapkamer, 170 m², 4 sterren.",
@@ -644,14 +644,13 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Vakantiehuisjes in Posio",
-    "intro": "Vakantiehuisjes in Posio: 27 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Posio: 26 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Posion marski, Posio, ongeveer 6 km van het dorp Posio: 8 personen, 2 slaapkamers, 102 m², 4 sterren.",
       "Tykkytie cottage, Posio, ongeveer 5 km van het dorp Posio: 4 personen, 1 slaapkamer, 46 m², 4 sterren.",
       "Kuukkelin kehto, Posio, ongeveer 6 km van het dorp Posio: 6 personen, 2 slaapkamers, 74 m², 3 sterren.",
-      "Yläkiri, Posio, ongeveer 6 km van het dorp Posio: 3 personen, 2 slaapkamers, 64 m², 3 sterren.",
+      "Yläkiri, Posio, ongeveer 6 km van het dorp Posio: 4 personen, 2 slaapkamers, 64 m², 3 sterren.",
       "Kitkala eräkämppä, Posio, ongeveer 11 km van het dorp Posio: 4 personen, 30 m², 2 sterren.",
-      "Tervatupa, Posio, ongeveer 11 km van het dorp Posio: 4 personen, 55 m², 1 ster.",
       "Villa kallas, Posio, ongeveer 13 km van het dorp Posio: 10 personen, 4 slaapkamers, 147 m², 4 sterren.",
       "Takaharju, Posio, ongeveer 15 km van het dorp Posio: 4 personen, 1 slaapkamer, 32 m², 3 sterren.",
       "Villa livo, Posio, ongeveer 15 km van het dorp Posio: 6 personen, 2 slaapkamers, 83 m², 4 sterren.",
@@ -677,8 +676,10 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "Vakantiehuisjes in Kittilä",
-    "intro": "Vakantiehuisjes in Kittilä: 20 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Kittilä: 22 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
+      "Huvila vielmansavu, Levi (Kittilä), ongeveer 2 km van Levi: 11 personen, 3 slaapkamers, 128 m², 4 sterren.",
+      "Tunturi velho, Kittilä, ongeveer 5 km van Levi: 6 personen, 2 slaapkamers, 86 m², 4 sterren.",
       "Tunturituuli, Raattama (Kittilä), ongeveer 4 km van Raattama: 6 personen, 3 slaapkamers, 130 m², 4 sterren.",
       "Kelosaajo, Raattama (Kittilä), ongeveer 4 km van Raattama: 6 personen, 2 slaapkamers, 70 m², 3 sterren.",
       "Lomamaja 1, Raattama (Kittilä), ongeveer 1 km van Raattama: 6 personen, 3 slaapkamers, 112 m², 3 sterren.",
@@ -703,10 +704,11 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "Vakantiehuisjes in Pello",
-    "intro": "Vakantiehuisjes in Pello: 12 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Pello: 13 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Huvila tornionjoen rannalla, Pello, ongeveer 9 km van het dorp Pello: 6 personen, 2 slaapkamers, 100 m², 4 sterren.",
       "Savutaival, Pello, ongeveer 14 km van het dorp Pello: 5 personen, 91 m², 3 sterren.",
+      "Vietosen loma, Pello, ongeveer 26 km van het dorp Pello: 8 personen, 2 slaapkamers, 4 sterren.",
       "Koppelo, Pello, ongeveer 30 km van het dorp Pello: 4 personen, 42 m², 2 sterren.",
       "Metso, Pello, ongeveer 30 km van het dorp Pello: 4 personen, 42 m², 2 sterren.",
       "Teeri, Pello, ongeveer 30 km van het dorp Pello: 4 personen, 36 m², 1 ster.",
@@ -733,7 +735,7 @@ export const cabinAreas = {
       "Unarin kettu, Sodankylä, ongeveer 50 km van het dorp Sodankylä: 6 personen, 3 slaapkamers, 85 m², 3 sterren.",
       "Pihlajanmarja, Sodankylä, ongeveer 53 km van het dorp Sodankylä: 5 personen, 1 slaapkamer, 49 m², 2 sterren.",
       "Las logas, Sodankylä, ongeveer 65 km van het dorp Sodankylä: 6 personen, 34 m², 2 sterren.",
-      "Pahtakivi 3 - porttipahta villas, Sodankylä, ongeveer 65 km van het dorp Sodankylä: 6 personen, 1 slaapkamer, 89 m², 4 sterren.",
+      "Pahtakivi 3 - porttipahta villas, Sodankylä, ongeveer 65 km van het dorp Sodankylä: 7 personen, 1 slaapkamer, 89 m², 4 sterren.",
       "Hallanvaara, Sodankylä, ongeveer 66 km van het dorp Sodankylä: 7 personen, 3 slaapkamers, 100 m², 3 sterren.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, ongeveer 66 km van het dorp Sodankylä: 4 personen, 38 m², 2 sterren.",
       "Pahtakivi 2 - porttipahta villas, Sodankylä, ongeveer 66 km van het dorp Sodankylä: 8 personen, 2 slaapkamers, 68 m², 3 sterren."
