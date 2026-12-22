@@ -31,7 +31,7 @@ const COPY: Record<Lang, { aria: string; checkin: string; checkout: string; adul
   ja: { aria: '日程を選択', checkin: 'チェックイン', checkout: 'チェックアウト', adults: '人数', guest: '名', guests: '名' },
   es: { aria: 'Elija sus fechas', checkin: 'Entrada', checkout: 'Salida', adults: 'Huéspedes', guest: 'huésped', guests: 'huéspedes' },
   'pt-BR': { aria: 'Escolha as datas', checkin: 'Check-in', checkout: 'Check-out', adults: 'Hóspedes', guest: 'hóspede', guests: 'hóspedes' },
-  'zh-CN': { aria: '选择日期', checkin: '入住', checkout: '退房', adults: '人数', guest: '位', guests: '位' },
+  'zh-CN': { aria: '選擇日期', checkin: '入住', checkout: '退房', adults: '人數', guest: '位', guests: '位' },
   ko: { aria: '날짜 선택', checkin: '체크인', checkout: '체크아웃', adults: '인원', guest: '명', guests: '명' },
   fr: { aria: 'Choisissez vos dates', checkin: 'Arrivée', checkout: 'Départ', adults: 'Voyageurs', guest: 'voyageur', guests: 'voyageurs' },
   it: { aria: 'Scegli le date', checkin: 'Check-in', checkout: 'Check-out', adults: 'Ospiti', guest: 'ospite', guests: 'ospiti' },
