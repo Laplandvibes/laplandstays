@@ -66,7 +66,7 @@ Onward car hire is easy; the city is the logistical base for inland Lapland road
   anchorIntro: hotelsEn.intro,
   anchorGroups: hotelGroups(hotelsEn),
   anchorProperties: [
-    { name: 'All Rovaniemi accommodation', href: HOTEL_SEARCH_FOR('en').rovaniemi, sid: 'destination_rovaniemi_all_search', note: 'Browse Rovaniemi hotels and cabins on Sembo.' },
+    { name: 'All Rovaniemi accommodation', href: HOTEL_SEARCH_FOR('en').rovaniemi, sid: 'destination_rovaniemi_all_search', note: 'Browse Rovaniemi hotels and cabins on Sembo or Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'From Rovaniemi Airport (RVN)', detail: 'Year-round flights from HEL plus winter routes from LHR · CDG · BCN · MAD. 10 km / 15 min to city centre.' },

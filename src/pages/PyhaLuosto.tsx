@@ -64,8 +64,8 @@ By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from
     },
   ],
   anchorProperties: [
-    { name: 'All Pyhä accommodation', href: HOTEL_SEARCH_FOR('en').pyha, sid: 'destination_pyha_all_search', note: 'Browse hotels and apartments in Pyhä on Sembo.' },
-    { name: 'All Luosto accommodation', href: HOTEL_SEARCH_FOR('en').luosto, sid: 'destination_luosto_all_search', note: 'Browse hotels and cabins in Luosto on Sembo.' },
+    { name: 'All Pyhä accommodation', href: HOTEL_SEARCH_FOR('en').pyha, sid: 'destination_pyha_all_search', note: 'Browse hotels and apartments in Pyhä on Sembo or Trip.com.' },
+    { name: 'All Luosto accommodation', href: HOTEL_SEARCH_FOR('en').luosto, sid: 'destination_luosto_all_search', note: 'Browse hotels and cabins in Luosto on Sembo or Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'From Rovaniemi Airport (RVN)', detail: 'Rovaniemi is about 115 km from Luosto and, via Kemijärvi, about 130 km from Pyhä.' },
