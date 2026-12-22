@@ -6,6 +6,7 @@ import Newsletter from './Newsletter'
 import PageBreadcrumb from './PageBreadcrumb'
 import AffiliateDisclosure from './AffiliateDisclosure'
 import PartnerStayAd from './PartnerStayAd'
+import OtsoMainos from './HahmoMainos'
 import FeaturedPartnerSlot from './FeaturedPartnerSlot'
 import EditorsPickChip from './EditorsPickChip'
 import GoogleRatingRow from './GoogleRatingRow'
@@ -745,12 +746,16 @@ export default function DestinationPage(p: DestinationPageProps) {
           vertaa hotelleja näkee, että saman paikan saa koko mökkinä; kuva on oikea mökki tämän kohteen syötteestä. */}
       <section className="py-10 sm:py-12 px-4 sm:px-6 bg-gradient-to-b from-pink/5 to-white">
         <div className="max-w-6xl mx-auto">
-          <PartnerStayAd
-            partner="lomarengas"
-            sid={`destination_${sidSlug}_lomarengas`}
-            lomarengasArea={LOMARENGAS_AREA_FOR[p.slug] ?? 'lapland'}
-            photo={cabinPhoto ?? undefined}
-          />
+          {p.slug === 'levi' ? (
+            <OtsoMainos sid={`destination_${sidSlug}_lomarengas`} area="levi" />
+          ) : (
+            <PartnerStayAd
+              partner="lomarengas"
+              sid={`destination_${sidSlug}_lomarengas`}
+              lomarengasArea={LOMARENGAS_AREA_FOR[p.slug] ?? 'lapland'}
+              photo={cabinPhoto ?? undefined}
+            />
+          )}
         </div>
       </section>
 
