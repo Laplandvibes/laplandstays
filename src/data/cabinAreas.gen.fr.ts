@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Chalets à Ylläs",
-    "intro": "Chalets à Ylläs : 238 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
+    "intro": "Chalets à Ylläs : 231 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), à environ 2 km d’Äkäslompolo : 8 personnes, 2 chambres, 127 m², 5 étoiles.",
       "Vanamoinen, Ylläsjärvi (Kolari), à environ 3 km d’Ylläsjärvi : 6 personnes, 3 chambres, 120 m², 5 étoiles.",
@@ -121,23 +121,23 @@ export const cabinAreas = {
       "Ski chalets 6205, Ylläsjärvi (Kolari), à environ 4 km d’Ylläsjärvi : 6 personnes, 3 chambres, 73 m², 4 étoiles.",
       "Ski chalets 7405, Ylläsjärvi (Kolari), à environ 4 km d’Ylläsjärvi : 6 personnes, 3 chambres, 91 m², 4 étoiles.",
       "Villa elina, Äkäslompolo (Kolari), à environ 2 km d’Äkäslompolo : 6 personnes, 2 chambres, 90 m², 4 étoiles.",
-      "Villa hytönen 1, Äkäslompolo (Kolari), à environ 1 km d’Äkäslompolo : 6 personnes, 1 chambre, 70 m², 4 étoiles.",
       "Villa tyynelä, Äkäslompolo (Kolari), à environ 2 km d’Äkäslompolo : 6 personnes, 3 chambres, 65 m², 4 étoiles.",
       "Ylläs iisakki as. 10 b, Ylläsjärvi (Kolari), à environ 3 km d’Ylläsjärvi : 6 personnes, 1 chambre, 65 m², 4 étoiles.",
       "Ylläs iisakki as. 10a, Ylläsjärvi (Kolari), à environ 3 km d’Ylläsjärvi : 6 personnes, 1 chambre, 65 m², 4 étoiles.",
       "Ylläs mustikka b, Ylläsjärvi (Kolari), à environ 3 km d’Ylläsjärvi : 6 personnes, 1 chambre, 70 m², 4 étoiles.",
       "Ylläs villa 1 a 5, Ylläsjärvi (Kolari), à environ 4 km d’Ylläsjärvi : 6 personnes, 3 chambres, 108 m², 4 étoiles.",
       "Ylläskumpu 3 / sivakka, Ylläsjärvi (Kolari), à environ 2 km d’Ylläsjärvi : 6 personnes, 1 chambre, 66 m², 4 étoiles.",
-      "Villa hytönen 2, Äkäslompolo (Kolari), à environ 1 km d’Äkäslompolo : 6 personnes, 1 chambre, 70 m², 4 étoiles.",
       "Ylälänsi 3 as 10, Ylläsjärvi (Kolari), à environ 3 km d’Ylläsjärvi : 6 personnes, 2 chambres, 51 m², 4 étoiles.",
       "Äkäsmartti a, Äkäslompolo (Kolari), à environ 2 km d’Äkäslompolo : 6 personnes, 2 chambres, 67 m², 4 étoiles.",
       "Maahisenrinne 3 e 19, Äkäslompolo (Kolari), à environ 1 km d’Äkäslompolo : 5 personnes, 1 chambre, 57 m², 4 étoiles.",
-      "Nordic chalet 8106, Ylläsjärvi (Kolari), à environ 4 km d’Ylläsjärvi : 5 personnes, 1 chambre, 45 m², 4 étoiles."
+      "Nordic chalet 8106, Ylläsjärvi (Kolari), à environ 4 km d’Ylläsjärvi : 5 personnes, 1 chambre, 45 m², 4 étoiles.",
+      "Riekonmarja, Äkäslompolo (Kolari), à environ 2 km d’Äkäslompolo : 5 personnes, 1 chambre, 56 m², 4 étoiles.",
+      "Ski chalets vii 7202, Ylläsjärvi (Kolari), à environ 4 km d’Ylläsjärvi : 5 personnes, 1 chambre, 42 m², 4 étoiles."
     ]
   },
   "ruka": {
     "title": "Chalets à Ruka",
-    "intro": "Chalets à Ruka : 251 chalets Lomarengas à louer à Ruka et dans un rayon de 10 km autour du village de Ruka, et 65 autres plus loin, dans le pays des lacs de Kuusamo. Pour chaque chalet, la distance jusqu’à Ruka, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
+    "intro": "Chalets à Ruka : 252 chalets Lomarengas à louer à Ruka et dans un rayon de 10 km autour du village de Ruka, et 64 autres plus loin, dans le pays des lacs de Kuusamo. Pour chaque chalet, la distance jusqu’à Ruka, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), à environ 2 km de Ruka : 14 personnes, 4 chambres, 300 m², 5 étoiles.",
       "Holy lake chalet b, Kuusamo, à environ 5 km de Ruka : 10 personnes, 4 chambres, 320 m², 5 étoiles.",
@@ -171,6 +171,7 @@ export const cabinAreas = {
       "Kelotorppa b, Ruka (Kuusamo), à environ 1 km de Ruka : 8 personnes, 2 chambres, 95 m², 4 étoiles.",
       "Kelovarila, Kuusamo, à environ 7 km de Ruka : 8 personnes, 2 chambres, 74 m², 4 étoiles.",
       "Lana-tupa, Ruka (Kuusamo), à moins de 1 km de Ruka : 8 personnes, 3 chambres, 89 m², 4 étoiles.",
+      "Lumomaa, Ruka (Kuusamo), à environ 1 km de Ruka : 8 personnes, 2 chambres, 55 m², 4 étoiles.",
       "Nelikko a, Ruka (Kuusamo), à environ 2 km de Ruka : 8 personnes, 2 chambres, 76 m², 4 étoiles.",
       "Rukakämmekkä, Ruka (Kuusamo), à environ 2 km de Ruka : 8 personnes, 2 chambres, 81 m², 4 étoiles.",
       "Rukan kelohuvila, Ruka (Kuusamo), à environ 2 km de Ruka : 8 personnes, 4 chambres, 120 m², 4 étoiles.",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Honka 1a, Ruka (Kuusamo), à environ 2 km de Ruka : 7 personnes, 2 chambres, 130 m², 4 étoiles.",
       "Villa rytilampi b, Ruka (Kuusamo), à environ 2 km de Ruka : 8 personnes, 3 chambres, 105 m², 4 étoiles.",
       "Karhunvartijan tupa a4, Ruka (Kuusamo), à moins de 1 km de Ruka : 7 personnes, 3 chambres, 64 m², 4 étoiles.",
-      "Kesäjärventie 41 as.3, Ruka (Kuusamo), à environ 2 km de Ruka : 7 personnes, 3 chambres, 74 m², 4 étoiles.",
-      "Ritula, Ruka (Kuusamo), à environ 2 km de Ruka : 7 personnes, 2 chambres, 70 m², 4 étoiles."
+      "Kesäjärventie 41 as.3, Ruka (Kuusamo), à environ 2 km de Ruka : 7 personnes, 3 chambres, 74 m², 4 étoiles."
     ]
   },
   "saariselka": {
     "title": "Chalets à Saariselkä",
-    "intro": "Chalets à Saariselkä : 290 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
+    "intro": "Chalets à Saariselkä : 293 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), à moins de 1 km de Saariselkä : 12 personnes, 6 chambres, 254 m², 5 étoiles.",
       "Kairapolanne b, Saariselkä (Inari), à moins de 1 km de Saariselkä : 10 personnes, 5 chambres, 205 m², 5 étoiles.",
@@ -260,11 +260,11 @@ export const cabinAreas = {
       "Karhu b, Saariselkä (Inari), à environ 1 km de Saariselkä : 7 personnes, 3 chambres, 109 m², 4 étoiles.",
       "Kiehinen 1, Saariselkä (Inari), à environ 1 km de Saariselkä : 6 personnes, 2 chambres, 100 m², 4 étoiles.",
       "Kirakka-huoneisto, Saariselkä (Inari), à moins de 1 km de Saariselkä : 6 personnes, 2 chambres, 68 m², 4 étoiles.",
+      "Kuksatie 17 b, Saariselkä (Inari), à environ 2 km de Saariselkä : 6 personnes, 2 chambres, 100 m², 4 étoiles.",
       "Laanitovi, Saariselkä (Inari), à environ 3 km de Saariselkä : 6 personnes, 2 chambres, 67 m², 4 étoiles.",
       "Lomarati 1, Saariselkä (Inari), à moins de 1 km de Saariselkä : 6 personnes, 2 chambres, 60 m², 4 étoiles.",
-      "Nilikuru f15, Saariselkä (Inari), à moins de 1 km de Saariselkä : 6 personnes, 2 chambres, 63 m², 4 étoiles.",
       "Kauniskelo b, Saariselkä (Inari), à environ 1 km de Saariselkä : 6 personnes, 2 chambres, 80 m², 4 étoiles.",
-      "Nilikuru f16, Saariselkä (Inari), à moins de 1 km de Saariselkä : 6 personnes, 2 chambres, 76 m², 4 étoiles."
+      "Nilikuru f15, Saariselkä (Inari), à moins de 1 km de Saariselkä : 6 personnes, 2 chambres, 63 m², 4 étoiles."
     ]
   },
   "pyha-luosto": {
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä a, Rovaniemi, à environ 7 km du centre de Rovaniemi : 8 personnes, 2 chambres, 84 m², 4 étoiles.",
       "Aihki a, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 56 m², 4 étoiles.",
+      "Hako b, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 56 m², 4 étoiles.",
       "Taimi a, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 1 chambre, 34 m², 4 étoiles.",
       "Lomakoti oiva, Rovaniemi, à environ 4 km du centre de Rovaniemi : 9 personnes, 4 chambres, 180 m², 3 étoiles.",
       "Rovahonka 13, Rovaniemi, à moins de 1 km du centre de Rovaniemi : 6 personnes, 2 chambres, 65 m², 3 étoiles.",
       "Villa metso, Rovaniemi, à environ 2 km du centre de Rovaniemi : 6 personnes, 2 chambres, 68 m², 3 étoiles.",
       "Renkitupa, Rovaniemi, à environ 3 km du centre de Rovaniemi : 4 personnes, 32 m², 3 étoiles.",
-      "Villa seven, Rovaniemi, à environ 2 km du centre de Rovaniemi : 4 personnes, 1 chambre, 65 m², 3 étoiles.",
       "Aihki b, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 56 m², 4 étoiles.",
       "Hako a, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 56 m², 4 étoiles.",
-      "Hako b, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 56 m², 4 étoiles.",
+      "Villa seven, Rovaniemi, à environ 2 km du centre de Rovaniemi : 4 personnes, 1 chambre, 65 m², 3 étoiles.",
       "Honka a, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 56 m², 4 étoiles.",
       "Honka b, Rovaniemi, à environ 7 km du centre de Rovaniemi : 4 personnes, 56 m², 4 étoiles.",
       "Norvajärven sointula, Rovaniemi, à environ 15 km du centre de Rovaniemi : 5 personnes, 1 chambre, 170 m², 4 étoiles.",
@@ -644,14 +644,13 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Chalets à Posio",
-    "intro": "Chalets à Posio : 27 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
+    "intro": "Chalets à Posio : 26 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
     "lines": [
       "Posion marski, Posio, à environ 6 km du village de Posio : 8 personnes, 2 chambres, 102 m², 4 étoiles.",
       "Tykkytie cottage, Posio, à environ 5 km du village de Posio : 4 personnes, 1 chambre, 46 m², 4 étoiles.",
       "Kuukkelin kehto, Posio, à environ 6 km du village de Posio : 6 personnes, 2 chambres, 74 m², 3 étoiles.",
-      "Yläkiri, Posio, à environ 6 km du village de Posio : 3 personnes, 2 chambres, 64 m², 3 étoiles.",
+      "Yläkiri, Posio, à environ 6 km du village de Posio : 4 personnes, 2 chambres, 64 m², 3 étoiles.",
       "Kitkala eräkämppä, Posio, à environ 11 km du village de Posio : 4 personnes, 30 m², 2 étoiles.",
-      "Tervatupa, Posio, à environ 11 km du village de Posio : 4 personnes, 55 m², 1 étoile.",
       "Villa kallas, Posio, à environ 13 km du village de Posio : 10 personnes, 4 chambres, 147 m², 4 étoiles.",
       "Takaharju, Posio, à environ 15 km du village de Posio : 4 personnes, 1 chambre, 32 m², 3 étoiles.",
       "Villa livo, Posio, à environ 15 km du village de Posio : 6 personnes, 2 chambres, 83 m², 4 étoiles.",
@@ -677,8 +676,10 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "Chalets à Kittilä",
-    "intro": "Chalets à Kittilä : 20 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
+    "intro": "Chalets à Kittilä : 22 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
     "lines": [
+      "Huvila vielmansavu, Levi (Kittilä), à environ 2 km de Levi : 11 personnes, 3 chambres, 128 m², 4 étoiles.",
+      "Tunturi velho, Kittilä, à environ 5 km de Levi : 6 personnes, 2 chambres, 86 m², 4 étoiles.",
       "Tunturituuli, Raattama (Kittilä), à environ 4 km de Raattama : 6 personnes, 3 chambres, 130 m², 4 étoiles.",
       "Kelosaajo, Raattama (Kittilä), à environ 4 km de Raattama : 6 personnes, 2 chambres, 70 m², 3 étoiles.",
       "Lomamaja 1, Raattama (Kittilä), à environ 1 km de Raattama : 6 personnes, 3 chambres, 112 m², 3 étoiles.",
@@ -703,10 +704,11 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "Chalets à Pello",
-    "intro": "Chalets à Pello : 12 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
+    "intro": "Chalets à Pello : 13 chalets à louer dans les annonces Lomarengas. Pour chaque chalet, la distance jusqu’au village ou à la station la plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; prix à la semaine et semaines libres sur Lomarengas.",
     "lines": [
       "Huvila tornionjoen rannalla, Pello, à environ 9 km du village de Pello : 6 personnes, 2 chambres, 100 m², 4 étoiles.",
       "Savutaival, Pello, à environ 14 km du village de Pello : 5 personnes, 91 m², 3 étoiles.",
+      "Vietosen loma, Pello, à environ 26 km du village de Pello : 8 personnes, 2 chambres, 4 étoiles.",
       "Koppelo, Pello, à environ 30 km du village de Pello : 4 personnes, 42 m², 2 étoiles.",
       "Metso, Pello, à environ 30 km du village de Pello : 4 personnes, 42 m², 2 étoiles.",
       "Teeri, Pello, à environ 30 km du village de Pello : 4 personnes, 36 m², 1 étoile.",
@@ -733,7 +735,7 @@ export const cabinAreas = {
       "Unarin kettu, Sodankylä, à environ 50 km du village de Sodankylä : 6 personnes, 3 chambres, 85 m², 3 étoiles.",
       "Pihlajanmarja, Sodankylä, à environ 53 km du village de Sodankylä : 5 personnes, 1 chambre, 49 m², 2 étoiles.",
       "Las logas, Sodankylä, à environ 65 km du village de Sodankylä : 6 personnes, 34 m², 2 étoiles.",
-      "Pahtakivi 3 - porttipahta villas, Sodankylä, à environ 65 km du village de Sodankylä : 6 personnes, 1 chambre, 89 m², 4 étoiles.",
+      "Pahtakivi 3 - porttipahta villas, Sodankylä, à environ 65 km du village de Sodankylä : 7 personnes, 1 chambre, 89 m², 4 étoiles.",
       "Hallanvaara, Sodankylä, à environ 66 km du village de Sodankylä : 7 personnes, 3 chambres, 100 m², 3 étoiles.",
       "Pahtakivi 1 - porttipahta villas, Sodankylä, à environ 66 km du village de Sodankylä : 4 personnes, 38 m², 2 étoiles.",
       "Pahtakivi 2 - porttipahta villas, Sodankylä, à environ 66 km du village de Sodankylä : 8 personnes, 2 chambres, 68 m², 3 étoiles."

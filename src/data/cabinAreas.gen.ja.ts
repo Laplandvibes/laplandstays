@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "ユッラスのコテージ",
-    "intro": "ユッラスのコテージ：Lomarengasに掲載されている貸コテージ238軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "ユッラスのコテージ：Lomarengasに掲載されている貸コテージ231軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
       "Tuppuvaara、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員8名、寝室2室、127 m²、5つ星。",
       "Vanamoinen、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約3 km：定員6名、寝室3室、120 m²、5つ星。",
@@ -121,23 +121,23 @@ export const cabinAreas = {
       "Ski chalets 6205、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約4 km：定員6名、寝室3室、73 m²、4つ星。",
       "Ski chalets 7405、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約4 km：定員6名、寝室3室、91 m²、4つ星。",
       "Villa elina、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員6名、寝室2室、90 m²、4つ星。",
-      "Villa hytönen 1、Äkäslompolo（Kolari）、アカスロンポロから約1 km：定員6名、寝室1室、70 m²、4つ星。",
       "Villa tyynelä、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員6名、寝室3室、65 m²、4つ星。",
       "Ylläs iisakki as. 10 b、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約3 km：定員6名、寝室1室、65 m²、4つ星。",
       "Ylläs iisakki as. 10a、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約3 km：定員6名、寝室1室、65 m²、4つ星。",
       "Ylläs mustikka b、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約3 km：定員6名、寝室1室、70 m²、4つ星。",
       "Ylläs villa 1 a 5、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約4 km：定員6名、寝室3室、108 m²、4つ星。",
       "Ylläskumpu 3 / sivakka、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約2 km：定員6名、寝室1室、66 m²、4つ星。",
-      "Villa hytönen 2、Äkäslompolo（Kolari）、アカスロンポロから約1 km：定員6名、寝室1室、70 m²、4つ星。",
       "Ylälänsi 3 as 10、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約3 km：定員6名、寝室2室、51 m²、4つ星。",
       "Äkäsmartti a、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員6名、寝室2室、67 m²、4つ星。",
       "Maahisenrinne 3 e 19、Äkäslompolo（Kolari）、アカスロンポロから約1 km：定員5名、寝室1室、57 m²、4つ星。",
-      "Nordic chalet 8106、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約4 km：定員5名、寝室1室、45 m²、4つ星。"
+      "Nordic chalet 8106、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約4 km：定員5名、寝室1室、45 m²、4つ星。",
+      "Riekonmarja、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員5名、寝室1室、56 m²、4つ星。",
+      "Ski chalets vii 7202、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約4 km：定員5名、寝室1室、42 m²、4つ星。"
     ]
   },
   "ruka": {
     "title": "ルカのコテージ",
-    "intro": "ルカのコテージ：Lomarengasに掲載されている貸コテージのうち、ルカ村とそこから10 km以内に251軒、さらに離れたクーサモの湖水地方に65軒。各コテージについて、ルカまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "ルカのコテージ：Lomarengasに掲載されている貸コテージのうち、ルカ村とそこから10 km以内に252軒、さらに離れたクーサモの湖水地方に64軒。各コテージについて、ルカまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
       "Ruka panorama、Ruka（Kuusamo）、ルカから約2 km：定員14名、寝室4室、300 m²、5つ星。",
       "Holy lake chalet b、Kuusamo、ルカから約5 km：定員10名、寝室4室、320 m²、5つ星。",
@@ -171,6 +171,7 @@ export const cabinAreas = {
       "Kelotorppa b、Ruka（Kuusamo）、ルカから約1 km：定員8名、寝室2室、95 m²、4つ星。",
       "Kelovarila、Kuusamo、ルカから約7 km：定員8名、寝室2室、74 m²、4つ星。",
       "Lana-tupa、Ruka（Kuusamo）、ルカから1 km未満：定員8名、寝室3室、89 m²、4つ星。",
+      "Lumomaa、Ruka（Kuusamo）、ルカから約1 km：定員8名、寝室2室、55 m²、4つ星。",
       "Nelikko a、Ruka（Kuusamo）、ルカから約2 km：定員8名、寝室2室、76 m²、4つ星。",
       "Rukakämmekkä、Ruka（Kuusamo）、ルカから約2 km：定員8名、寝室2室、81 m²、4つ星。",
       "Rukan kelohuvila、Ruka（Kuusamo）、ルカから約2 km：定員8名、寝室4室、120 m²、4つ星。",
@@ -197,13 +198,12 @@ export const cabinAreas = {
       "Honka 1a、Ruka（Kuusamo）、ルカから約2 km：定員7名、寝室2室、130 m²、4つ星。",
       "Villa rytilampi b、Ruka（Kuusamo）、ルカから約2 km：定員8名、寝室3室、105 m²、4つ星。",
       "Karhunvartijan tupa a4、Ruka（Kuusamo）、ルカから1 km未満：定員7名、寝室3室、64 m²、4つ星。",
-      "Kesäjärventie 41 as.3、Ruka（Kuusamo）、ルカから約2 km：定員7名、寝室3室、74 m²、4つ星。",
-      "Ritula、Ruka（Kuusamo）、ルカから約2 km：定員7名、寝室2室、70 m²、4つ星。"
+      "Kesäjärventie 41 as.3、Ruka（Kuusamo）、ルカから約2 km：定員7名、寝室3室、74 m²、4つ星。"
     ]
   },
   "saariselka": {
     "title": "サーリセルカのコテージ",
-    "intro": "サーリセルカのコテージ：Lomarengasに掲載されている貸コテージ290軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "サーリセルカのコテージ：Lomarengasに掲載されている貸コテージ293軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
       "Saajomaja、Saariselkä（Inari）、サーリセルカから1 km未満：定員12名、寝室6室、254 m²、5つ星。",
       "Kairapolanne b、Saariselkä（Inari）、サーリセルカから1 km未満：定員10名、寝室5室、205 m²、5つ星。",
@@ -260,11 +260,11 @@ export const cabinAreas = {
       "Karhu b、Saariselkä（Inari）、サーリセルカから約1 km：定員7名、寝室3室、109 m²、4つ星。",
       "Kiehinen 1、Saariselkä（Inari）、サーリセルカから約1 km：定員6名、寝室2室、100 m²、4つ星。",
       "Kirakka-huoneisto、Saariselkä（Inari）、サーリセルカから1 km未満：定員6名、寝室2室、68 m²、4つ星。",
+      "Kuksatie 17 b、Saariselkä（Inari）、サーリセルカから約2 km：定員6名、寝室2室、100 m²、4つ星。",
       "Laanitovi、Saariselkä（Inari）、サーリセルカから約3 km：定員6名、寝室2室、67 m²、4つ星。",
       "Lomarati 1、Saariselkä（Inari）、サーリセルカから1 km未満：定員6名、寝室2室、60 m²、4つ星。",
-      "Nilikuru f15、Saariselkä（Inari）、サーリセルカから1 km未満：定員6名、寝室2室、63 m²、4つ星。",
       "Kauniskelo b、Saariselkä（Inari）、サーリセルカから約1 km：定員6名、寝室2室、80 m²、4つ星。",
-      "Nilikuru f16、Saariselkä（Inari）、サーリセルカから1 km未満：定員6名、寝室2室、76 m²、4つ星。"
+      "Nilikuru f15、Saariselkä（Inari）、サーリセルカから1 km未満：定員6名、寝室2室、63 m²、4つ星。"
     ]
   },
   "pyha-luosto": {
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä a、Rovaniemi、ロヴァニエミ中心部から約7 km：定員8名、寝室2室、84 m²、4つ星。",
       "Aihki a、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
+      "Hako b、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Taimi a、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、寝室1室、34 m²、4つ星。",
       "Lomakoti oiva、Rovaniemi、ロヴァニエミ中心部から約4 km：定員9名、寝室4室、180 m²、3つ星。",
       "Rovahonka 13、Rovaniemi、ロヴァニエミ中心部から1 km未満：定員6名、寝室2室、65 m²、3つ星。",
       "Villa metso、Rovaniemi、ロヴァニエミ中心部から約2 km：定員6名、寝室2室、68 m²、3つ星。",
       "Renkitupa、Rovaniemi、ロヴァニエミ中心部から約3 km：定員4名、32 m²、3つ星。",
-      "Villa seven、Rovaniemi、ロヴァニエミ中心部から約2 km：定員4名、寝室1室、65 m²、3つ星。",
       "Aihki b、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Hako a、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
-      "Hako b、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
+      "Villa seven、Rovaniemi、ロヴァニエミ中心部から約2 km：定員4名、寝室1室、65 m²、3つ星。",
       "Honka a、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Honka b、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Norvajärven sointula、Rovaniemi、ロヴァニエミ中心部から約15 km：定員5名、寝室1室、170 m²、4つ星。",
@@ -644,14 +644,13 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "ポシオのコテージ",
-    "intro": "ポシオのコテージ：Lomarengasに掲載されている貸コテージ27軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "ポシオのコテージ：Lomarengasに掲載されている貸コテージ26軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
       "Posion marski、Posio、ポシオ村から約6 km：定員8名、寝室2室、102 m²、4つ星。",
       "Tykkytie cottage、Posio、ポシオ村から約5 km：定員4名、寝室1室、46 m²、4つ星。",
       "Kuukkelin kehto、Posio、ポシオ村から約6 km：定員6名、寝室2室、74 m²、3つ星。",
-      "Yläkiri、Posio、ポシオ村から約6 km：定員3名、寝室2室、64 m²、3つ星。",
+      "Yläkiri、Posio、ポシオ村から約6 km：定員4名、寝室2室、64 m²、3つ星。",
       "Kitkala eräkämppä、Posio、ポシオ村から約11 km：定員4名、30 m²、2つ星。",
-      "Tervatupa、Posio、ポシオ村から約11 km：定員4名、55 m²、1つ星。",
       "Villa kallas、Posio、ポシオ村から約13 km：定員10名、寝室4室、147 m²、4つ星。",
       "Takaharju、Posio、ポシオ村から約15 km：定員4名、寝室1室、32 m²、3つ星。",
       "Villa livo、Posio、ポシオ村から約15 km：定員6名、寝室2室、83 m²、4つ星。",
@@ -677,8 +676,10 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "キッティラのコテージ",
-    "intro": "キッティラのコテージ：Lomarengasに掲載されている貸コテージ20軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "キッティラのコテージ：Lomarengasに掲載されている貸コテージ22軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
+      "Huvila vielmansavu、Levi（Kittilä）、レヴィから約2 km：定員11名、寝室3室、128 m²、4つ星。",
+      "Tunturi velho、Kittilä、レヴィから約5 km：定員6名、寝室2室、86 m²、4つ星。",
       "Tunturituuli、Raattama（Kittilä）、ラーッタマから約4 km：定員6名、寝室3室、130 m²、4つ星。",
       "Kelosaajo、Raattama（Kittilä）、ラーッタマから約4 km：定員6名、寝室2室、70 m²、3つ星。",
       "Lomamaja 1、Raattama（Kittilä）、ラーッタマから約1 km：定員6名、寝室3室、112 m²、3つ星。",
@@ -703,10 +704,11 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "ペッロのコテージ",
-    "intro": "ペッロのコテージ：Lomarengasに掲載されている貸コテージ12軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "ペッロのコテージ：Lomarengasに掲載されている貸コテージ13軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
       "Huvila tornionjoen rannalla、Pello、ペッロ村から約9 km：定員6名、寝室2室、100 m²、4つ星。",
       "Savutaival、Pello、ペッロ村から約14 km：定員5名、91 m²、3つ星。",
+      "Vietosen loma、Pello、ペッロ村から約26 km：定員8名、寝室2室、4つ星。",
       "Koppelo、Pello、ペッロ村から約30 km：定員4名、42 m²、2つ星。",
       "Metso、Pello、ペッロ村から約30 km：定員4名、42 m²、2つ星。",
       "Teeri、Pello、ペッロ村から約30 km：定員4名、36 m²、1つ星。",
@@ -733,7 +735,7 @@ export const cabinAreas = {
       "Unarin kettu、Sodankylä、ソダンキュラ村から約50 km：定員6名、寝室3室、85 m²、3つ星。",
       "Pihlajanmarja、Sodankylä、ソダンキュラ村から約53 km：定員5名、寝室1室、49 m²、2つ星。",
       "Las logas、Sodankylä、ソダンキュラ村から約65 km：定員6名、34 m²、2つ星。",
-      "Pahtakivi 3 - porttipahta villas、Sodankylä、ソダンキュラ村から約65 km：定員6名、寝室1室、89 m²、4つ星。",
+      "Pahtakivi 3 - porttipahta villas、Sodankylä、ソダンキュラ村から約65 km：定員7名、寝室1室、89 m²、4つ星。",
       "Hallanvaara、Sodankylä、ソダンキュラ村から約66 km：定員7名、寝室3室、100 m²、3つ星。",
       "Pahtakivi 1 - porttipahta villas、Sodankylä、ソダンキュラ村から約66 km：定員4名、38 m²、2つ星。",
       "Pahtakivi 2 - porttipahta villas、Sodankylä、ソダンキュラ村から約66 km：定員8名、寝室2室、68 m²、3つ星。"
