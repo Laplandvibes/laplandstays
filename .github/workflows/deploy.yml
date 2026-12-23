@@ -1,9 +1,8 @@
-name: Deploy to Cloudflare Pages
+name: Esikatselu (ei julkaise)
 
 on:
   push:
-    branches:
-      - main
+    branches: [esikatselu-hiihtoloma]
 
 # One deploy at a time per branch. A push that arrives while a deploy is
 # running waits for it; if a newer push arrives meanwhile, the older waiting
@@ -89,4 +88,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplandstays --branch=main
+          command: pages deploy dist --project-name=laplandstays --branch=hiihtoloma
