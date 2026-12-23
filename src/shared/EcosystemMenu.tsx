@@ -95,7 +95,6 @@ import { LayoutGrid, ChevronDown, ArrowUpRight, MapPin, Search, X, BedDouble, Co
  * JSON line.
  */
 
-const PINK = '#EC4899';
 /**
  * 🔴 FILLED pink surfaces use PINK_FILL, not PINK.
  *
@@ -107,8 +106,8 @@ const PINK = '#EC4899';
  *   white on #EC4899 (brand pink) = 3.53:1  ✗
  *   white on #DB2777 (pink-600)   = 4.63:1  ✓
  *
- * 🔴 Rauhallinen värilinja (Vesa 16.11.2026, "neon … vähentää radikaalisti"): PINK kuuluu vain
- * sanamerkkiin (.lv-eco-mark i) ja PINK_FILL appin asennusnappiin. Reunat, hehkut, vinkkikupla,
+ * 🔴 Rauhallinen värilinja (Vesa 16.11.2026, "neon … vähentää radikaalisti"): PINK_FILL kuuluu vain
+ * vihjekuplaan ja appin asennusnappiin, sanamerkin pinkki tulee logotiedostosta. Reunat, hehkut,
  * "olet täällä" -merkki ja ryhmäotsikot ovat neutraaleja; kuvakkeet ja nuolet jäänsinisiä (#BAE6FD).
  */
 const PINK_FILL = '#DB2777';
@@ -134,8 +133,11 @@ const appShot = (L: string) => `/images/app-promo/now-${APP_SHOT_LANGS.has(L) ? 
  * safely: if Bebas Neue is not loaded on a given site the mark falls back to
  * that site's own heading font (`--font-heading`), then to a condensed sans.
  */
+/* Verkoston merkki on virallinen piirros, ei kirjoitettu fontilla: public/lv-logo-tumma.svg (brandi/logo-tummalle.svg) tummalle
+   paneelille. Sivusto, jonka paneeli on vaalea, antaa oman kuvan muuttujalla --lv-eco-logo. Teksti jää lukulaitteille. */
 const WORDMARK_FONT = "'Bebas Neue', var(--font-heading, 'Arial Narrow'), sans-serif";
-const BODY_FONT = "'DM Sans', var(--font-body, system-ui), sans-serif";
+// Sivuston oma leipäfontti ensin (22.12.2026): ennen DM Sans oli ensimmäisenä, joten vihje ja valikko jäivät vanhaan fonttiin.
+const BODY_FONT = "var(--font-body, 'Schibsted Grotesk'), system-ui, sans-serif";
 
 export type Cat = 'stay' | 'activity' | 'food' | 'transport' | 'season' | 'shopping' | 'guide' | 'hub';
 
@@ -187,7 +189,7 @@ export const SITES: Site[] = [
   { domain: 'lapland.blog',           cat: 'guide',     fi: 'Matkablogi',                 en: 'Travel blog' },
 ];
 
-const NAME_I18N: Record<string, Record<string, string>> = {"laplandvibes.com":{"de":"Zentrale (Netzwerk-Startseite)","ja":"ハブ（ネットワークの拠点）","es":"Inicio (centro de la red)","pt-BR":"Início (centro da rede)","zh-CN":"主站（網路主頁）","ko":"메인 사이트(네트워크 홈)","fr":"Accueil (centre du réseau)","it":"Hub (centro della rete)","nl":"Hub (netwerkcentrum)","sv":"Nav (nätverkets startsida)"},"stayinlapland.com":{"de":"Übernachten in Lappland","ja":"ラップランドで泊まる","es":"Alojamiento en Laponia","pt-BR":"Hospedagem na Lapônia","zh-CN":"拉普蘭住宿","ko":"라플란드 숙박","fr":"Séjour en Laponie","it":"Soggiorno in Lapponia","nl":"Verblijf in Lapland","sv":"Bo i Lappland"},"laplandstays.com":{"de":"Hütten & Unterkünfte","ja":"コテージと宿泊","es":"Cabañas y alojamiento","pt-BR":"Chalés e hospedagem","zh-CN":"小木屋與住宿","ko":"오두막과 숙소","fr":"Chalets et hébergements","it":"Chalet e alloggi","nl":"Vakantiehuisjes & verblijven","sv":"Stugor & boenden"},"laplandhoteldeals.com":{"de":"Hotelangebote","ja":"ホテルのお得情報","es":"Ofertas de hoteles","pt-BR":"Ofertas de hotéis","zh-CN":"飯店優惠","ko":"호텔 특가","fr":"Offres d'hôtels","it":"Offerte hotel","nl":"Hotelaanbiedingen","sv":"Hotellerbjudanden"},"laplandluxuryvillas.com":{"de":"Luxusvillen","ja":"ラグジュアリーヴィラ","es":"Villas de lujo","pt-BR":"Vilas de luxo","zh-CN":"豪華別墅","ko":"럭셔리 빌라","fr":"Villas de luxe","it":"Ville di lusso","nl":"Luxe villa's","sv":"Lyxvillor"},"laplandhuskysafaris.com":{"de":"Husky-Safaris","ja":"ハスキーサファリ","es":"Safaris con huskies","pt-BR":"Safáris de huskies","zh-CN":"哈士奇雪橇之旅","ko":"허스키 사파리","fr":"Safaris en traîneau de huskies","it":"Safari con husky","nl":"Husky-safari's","sv":"Huskysafarier"},"laplandsnowmobile.com":{"de":"Schneemobilfahren","ja":"スノーモービル","es":"Motos de nieve","pt-BR":"Passeios de moto de neve","zh-CN":"雪上摩托車","ko":"스노우모빌","fr":"Motoneige","it":"Motoslitta","nl":"Sneeuwscooteren","sv":"Snöskoteråkning"},"laplandskiresorts.com":{"de":"Skigebiete","ja":"スキーリゾート","es":"Estaciones de esquí","pt-BR":"Estações de esqui","zh-CN":"滑雪度假村","ko":"스키 리조트","fr":"Stations de ski","it":"Stazioni sciistiche","nl":"Skigebieden","sv":"Skidorter"},"laplandactivities.fi":{"de":"Aktivitäten & Touren","ja":"アクティビティとツアー","es":"Actividades y excursiones","pt-BR":"Atividades e passeios","zh-CN":"活動與遊覽","ko":"액티비티와 투어","fr":"Activités et excursions","it":"Attività ed escursioni","nl":"Activiteiten & tours","sv":"Aktiviteter & turer"},"laplandtours.online":{"de":"Geführte Touren","ja":"ガイドツアー","es":"Tours guiados","pt-BR":"Passeios guiados","zh-CN":"導覽行程","ko":"가이드 투어","fr":"Visites guidées","it":"Tour guidati","nl":"Begeleide tours","sv":"Guidade turer"},"laplanddining.com":{"de":"Essen gehen","ja":"レストラン","es":"Restaurantes","pt-BR":"Restaurantes","zh-CN":"餐飲","ko":"다이닝","fr":"Restaurants","it":"Ristoranti","nl":"Uit eten","sv":"Äta ute"},"laplandfood.com":{"de":"Essen & regionale Produkte","ja":"食と地元の食材","es":"Gastronomía y productos locales","pt-BR":"Comida e produtos locais","zh-CN":"美食與當地特產","ko":"음식과 로컬 식재료","fr":"Cuisine et produits locaux","it":"Cibo e prodotti locali","nl":"Eten & streekproducten","sv":"Mat & lokala produkter"},"laplandbars.com":{"de":"Bars & Brauereien","ja":"バーとブルワリー","es":"Bares y cervecerías","pt-BR":"Bares e cervejarias","zh-CN":"酒吧與啤酒廠","ko":"바와 브루어리","fr":"Bars et brasseries","it":"Bar e birrifici","nl":"Bars & brouwerijen","sv":"Barer & bryggerier"},"laplandtransport.com":{"de":"Transport","ja":"交通","es":"Transporte","pt-BR":"Transporte","zh-CN":"交通","ko":"교통","fr":"Transport","it":"Trasporti","nl":"Vervoer","sv":"Transport"},"laplandcarrental.com":{"de":"Autovermietung","ja":"レンタカー","es":"Alquiler de autos","pt-BR":"Aluguel de carros","zh-CN":"租車","ko":"렌터카","fr":"Location de voiture","it":"Autonoleggio","nl":"Autoverhuur","sv":"Biluthyrning"},"laplandchristmas.com":{"de":"Weihnachten","ja":"クリスマス","es":"Navidad","pt-BR":"Natal","zh-CN":"聖誕","ko":"크리스마스","fr":"Noël","it":"Natale","nl":"Kerstmis","sv":"Jul"},"laplandwellness.com":{"de":"Wellness & Spa","ja":"ウェルネスとスパ","es":"Bienestar y spa","pt-BR":"Bem-estar e spa","zh-CN":"養生與水療","ko":"웰니스와 스파","fr":"Bien-être et spa","it":"Benessere e spa","nl":"Wellness & spa","sv":"Wellness & spa"},"laplandnightlife.com":{"de":"Nachtleben","ja":"ナイトライフ","es":"Vida nocturna","pt-BR":"Vida noturna","zh-CN":"夜生活","ko":"나이트라이프","fr":"Vie nocturne","it":"Vita notturna","nl":"Uitgaansleven","sv":"Nattliv"},"laplandweddings.fi":{"de":"Hochzeiten","ja":"ウェディング","es":"Bodas","pt-BR":"Casamentos","zh-CN":"婚禮","ko":"웨딩","fr":"Mariages","it":"Matrimoni","nl":"Bruiloften","sv":"Bröllop"},"laplandgifts.com":{"de":"Geschenke & Souvenirs","ja":"ギフトとお土産","es":"Regalos y recuerdos","pt-BR":"Presentes e lembranças","zh-CN":"禮品與紀念品","ko":"선물과 기념품","fr":"Cadeaux et souvenirs","it":"Regali e souvenir","nl":"Cadeaus & souvenirs","sv":"Presenter & souvenirer"},"laplanddeals.com":{"de":"Angebote & Deals","ja":"セールとお得情報","es":"Ofertas y promociones","pt-BR":"Ofertas e promoções","zh-CN":"優惠與特價","ko":"할인과 특가","fr":"Bons plans et offres","it":"Offerte e promozioni","nl":"Deals & aanbiedingen","sv":"Erbjudanden & deals"},"laplandstore.fi":{"de":"Onlineshop","ja":"オンラインストア","es":"Tienda online","pt-BR":"Loja online","zh-CN":"線上商店","ko":"온라인 스토어","fr":"Boutique en ligne","it":"Negozio online","nl":"Webshop","sv":"Webbutik"},"laplandvisit.com":{"de":"Reiseführer","ja":"旅行ガイド","es":"Guía de viaje","pt-BR":"Guia de viagem","zh-CN":"旅行指南","ko":"여행 가이드","fr":"Guide de voyage","it":"Guida di viaggio","nl":"Reisgids","sv":"Reseguide"},"laplandnature.com":{"de":"Natur & Nationalparks","ja":"自然と国立公園","es":"Naturaleza y parques","pt-BR":"Natureza e parques","zh-CN":"自然與國家公園","ko":"자연과 국립공원","fr":"Nature et parcs","it":"Natura e parchi","nl":"Natuur & parken","sv":"Natur & nationalparker"},"laplandkids.com":{"de":"Familienreisen","ja":"家族旅行","es":"Viajes en familia","pt-BR":"Viagens em família","zh-CN":"親子旅行","ko":"가족 여행","fr":"Voyages en famille","it":"Viaggi in famiglia","nl":"Gezinsreizen","sv":"Familjeresor"},"laplandflights.fi":{"de":"Flüge nach Lappland","ja":"ラップランドへの航空券","es":"Vuelos a Laponia","pt-BR":"Voos para a Lapônia","zh-CN":"飛往拉普蘭的航班","ko":"라플란드행 항공편","fr":"Vols vers la Laponie","it":"Voli per la Lapponia","nl":"Vluchten naar Lapland","sv":"Flyg till Lappland"},"laplandwork.com":{"de":"Arbeiten in Lappland","ja":"ラップランドで働く","es":"Trabajar en Laponia","pt-BR":"Trabalhar na Lapônia","zh-CN":"在拉普蘭工作","ko":"라플란드에서 일하기","fr":"Travailler en Laponie","it":"Lavorare in Lapponia","nl":"Werken in Lapland","sv":"Jobba i Lappland"},"lapland.blog":{"de":"Reiseblog","ja":"旅行ブログ","es":"Blog de viajes","pt-BR":"Blog de viagem","zh-CN":"旅行部落格","ko":"여행 블로그","fr":"Blog voyage","it":"Blog di viaggio","nl":"Reisblog","sv":"Reseblogg"}};
+const NAME_I18N: Record<string, Record<string, string>> = {"laplandvibes.com":{"de":"Zentrale (Netzwerk-Startseite)","ja":"ハブ（ネットワークの拠点）","es":"Inicio (centro de la red)","pt-BR":"Início (centro da rede)","zh-CN":"主站（网络主页）","ko":"메인 사이트(네트워크 홈)","fr":"Accueil (centre du réseau)","it":"Hub (centro della rete)","nl":"Hub (netwerkcentrum)","sv":"Nav (nätverkets startsida)"},"stayinlapland.com":{"de":"Übernachten in Lappland","ja":"ラップランドで泊まる","es":"Alojamiento en Laponia","pt-BR":"Hospedagem na Lapônia","zh-CN":"拉普兰住宿","ko":"라플란드 숙박","fr":"Séjour en Laponie","it":"Soggiorno in Lapponia","nl":"Verblijf in Lapland","sv":"Bo i Lappland"},"laplandstays.com":{"de":"Hütten & Unterkünfte","ja":"コテージと宿泊","es":"Cabañas y alojamiento","pt-BR":"Chalés e hospedagem","zh-CN":"小木屋与住宿","ko":"오두막과 숙소","fr":"Chalets et hébergements","it":"Chalet e alloggi","nl":"Vakantiehuisjes & verblijven","sv":"Stugor & boenden"},"laplandhoteldeals.com":{"de":"Hotelangebote","ja":"ホテルのお得情報","es":"Ofertas de hoteles","pt-BR":"Ofertas de hotéis","zh-CN":"酒店优惠","ko":"호텔 특가","fr":"Offres d'hôtels","it":"Offerte hotel","nl":"Hotelaanbiedingen","sv":"Hotellerbjudanden"},"laplandluxuryvillas.com":{"de":"Luxusvillen","ja":"ラグジュアリーヴィラ","es":"Villas de lujo","pt-BR":"Vilas de luxo","zh-CN":"豪华别墅","ko":"럭셔리 빌라","fr":"Villas de luxe","it":"Ville di lusso","nl":"Luxe villa's","sv":"Lyxvillor"},"laplandhuskysafaris.com":{"de":"Husky-Safaris","ja":"ハスキーサファリ","es":"Safaris con huskies","pt-BR":"Safáris de huskies","zh-CN":"哈士奇雪橇之旅","ko":"허스키 사파리","fr":"Safaris en traîneau de huskies","it":"Safari con husky","nl":"Husky-safari's","sv":"Huskysafarier"},"laplandsnowmobile.com":{"de":"Schneemobilfahren","ja":"スノーモービル","es":"Motos de nieve","pt-BR":"Passeios de moto de neve","zh-CN":"雪地摩托","ko":"스노우모빌","fr":"Motoneige","it":"Motoslitta","nl":"Sneeuwscooteren","sv":"Snöskoteråkning"},"laplandskiresorts.com":{"de":"Skigebiete","ja":"スキーリゾート","es":"Estaciones de esquí","pt-BR":"Estações de esqui","zh-CN":"滑雪度假村","ko":"스키 리조트","fr":"Stations de ski","it":"Stazioni sciistiche","nl":"Skigebieden","sv":"Skidorter"},"laplandactivities.fi":{"de":"Aktivitäten & Touren","ja":"アクティビティとツアー","es":"Actividades y excursiones","pt-BR":"Atividades e passeios","zh-CN":"活动与游览","ko":"액티비티와 투어","fr":"Activités et excursions","it":"Attività ed escursioni","nl":"Activiteiten & tours","sv":"Aktiviteter & turer"},"laplandtours.online":{"de":"Geführte Touren","ja":"ガイドツアー","es":"Tours guiados","pt-BR":"Passeios guiados","zh-CN":"导览行程","ko":"가이드 투어","fr":"Visites guidées","it":"Tour guidati","nl":"Begeleide tours","sv":"Guidade turer"},"laplanddining.com":{"de":"Essen gehen","ja":"レストラン","es":"Restaurantes","pt-BR":"Restaurantes","zh-CN":"餐饮","ko":"다이닝","fr":"Restaurants","it":"Ristoranti","nl":"Uit eten","sv":"Äta ute"},"laplandfood.com":{"de":"Essen & regionale Produkte","ja":"食と地元の食材","es":"Gastronomía y productos locales","pt-BR":"Comida e produtos locais","zh-CN":"美食与当地特产","ko":"음식과 로컬 식재료","fr":"Cuisine et produits locaux","it":"Cibo e prodotti locali","nl":"Eten & streekproducten","sv":"Mat & lokala produkter"},"laplandbars.com":{"de":"Bars & Brauereien","ja":"バーとブルワリー","es":"Bares y cervecerías","pt-BR":"Bares e cervejarias","zh-CN":"酒吧与啤酒厂","ko":"바와 브루어리","fr":"Bars et brasseries","it":"Bar e birrifici","nl":"Bars & brouwerijen","sv":"Barer & bryggerier"},"laplandtransport.com":{"de":"Transport","ja":"交通","es":"Transporte","pt-BR":"Transporte","zh-CN":"交通","ko":"교통","fr":"Transport","it":"Trasporti","nl":"Vervoer","sv":"Transport"},"laplandcarrental.com":{"de":"Autovermietung","ja":"レンタカー","es":"Alquiler de autos","pt-BR":"Aluguel de carros","zh-CN":"租车","ko":"렌터카","fr":"Location de voiture","it":"Autonoleggio","nl":"Autoverhuur","sv":"Biluthyrning"},"laplandchristmas.com":{"de":"Weihnachten","ja":"クリスマス","es":"Navidad","pt-BR":"Natal","zh-CN":"圣诞","ko":"크리스마스","fr":"Noël","it":"Natale","nl":"Kerstmis","sv":"Jul"},"laplandwellness.com":{"de":"Wellness & Spa","ja":"ウェルネスとスパ","es":"Bienestar y spa","pt-BR":"Bem-estar e spa","zh-CN":"养生与水疗","ko":"웰니스와 스파","fr":"Bien-être et spa","it":"Benessere e spa","nl":"Wellness & spa","sv":"Wellness & spa"},"laplandnightlife.com":{"de":"Nachtleben","ja":"ナイトライフ","es":"Vida nocturna","pt-BR":"Vida noturna","zh-CN":"夜生活","ko":"나이트라이프","fr":"Vie nocturne","it":"Vita notturna","nl":"Uitgaansleven","sv":"Nattliv"},"laplandweddings.fi":{"de":"Hochzeiten","ja":"ウェディング","es":"Bodas","pt-BR":"Casamentos","zh-CN":"婚礼","ko":"웨딩","fr":"Mariages","it":"Matrimoni","nl":"Bruiloften","sv":"Bröllop"},"laplandgifts.com":{"de":"Geschenke & Souvenirs","ja":"ギフトとお土産","es":"Regalos y recuerdos","pt-BR":"Presentes e lembranças","zh-CN":"礼品与纪念品","ko":"선물과 기념품","fr":"Cadeaux et souvenirs","it":"Regali e souvenir","nl":"Cadeaus & souvenirs","sv":"Presenter & souvenirer"},"laplanddeals.com":{"de":"Angebote & Deals","ja":"セールとお得情報","es":"Ofertas y promociones","pt-BR":"Ofertas e promoções","zh-CN":"优惠与特价","ko":"할인과 특가","fr":"Bons plans et offres","it":"Offerte e promozioni","nl":"Deals & aanbiedingen","sv":"Erbjudanden & deals"},"laplandstore.fi":{"de":"Onlineshop","ja":"オンラインストア","es":"Tienda online","pt-BR":"Loja online","zh-CN":"在线商店","ko":"온라인 스토어","fr":"Boutique en ligne","it":"Negozio online","nl":"Webshop","sv":"Webbutik"},"laplandvisit.com":{"de":"Reiseführer","ja":"旅行ガイド","es":"Guía de viaje","pt-BR":"Guia de viagem","zh-CN":"旅行指南","ko":"여행 가이드","fr":"Guide de voyage","it":"Guida di viaggio","nl":"Reisgids","sv":"Reseguide"},"laplandnature.com":{"de":"Natur & Nationalparks","ja":"自然と国立公園","es":"Naturaleza y parques","pt-BR":"Natureza e parques","zh-CN":"自然与国家公园","ko":"자연과 국립공원","fr":"Nature et parcs","it":"Natura e parchi","nl":"Natuur & parken","sv":"Natur & nationalparker"},"laplandkids.com":{"de":"Familienreisen","ja":"家族旅行","es":"Viajes en familia","pt-BR":"Viagens em família","zh-CN":"亲子旅行","ko":"가족 여행","fr":"Voyages en famille","it":"Viaggi in famiglia","nl":"Gezinsreizen","sv":"Familjeresor"},"laplandflights.fi":{"de":"Flüge nach Lappland","ja":"ラップランドへの航空券","es":"Vuelos a Laponia","pt-BR":"Voos para a Lapônia","zh-CN":"飞往拉普兰的航班","ko":"라플란드행 항공편","fr":"Vols vers la Laponie","it":"Voli per la Lapponia","nl":"Vluchten naar Lapland","sv":"Flyg till Lappland"},"laplandwork.com":{"de":"Arbeiten in Lappland","ja":"ラップランドで働く","es":"Trabajar en Laponia","pt-BR":"Trabalhar na Lapônia","zh-CN":"在拉普兰工作","ko":"라플란드에서 일하기","fr":"Travailler en Laponie","it":"Lavorare in Lapponia","nl":"Werken in Lapland","sv":"Jobba i Lappland"},"lapland.blog":{"de":"Reiseblog","ja":"旅行ブログ","es":"Blog de viajes","pt-BR":"Blog de viagem","zh-CN":"旅行博客","ko":"여행 블로그","fr":"Blog voyage","it":"Blog di viaggio","nl":"Reisblog","sv":"Reseblogg"}};
 /**
  * Separator class for a `.lv-eco-sep` row, in the reader's script (natiivikäännös rule 19: code never puts a
  * Western dot into ja/zh). 'list' = like items (the app figures): ja/zh 、. 'pair' = a name and its domain:
@@ -216,7 +218,7 @@ function splitAppTitle(title: string): [string, string] {
  */
 const APP_PHRASES: Record<string, Record<string, string[]>> = {
   ja: { 'ひとつのアプリに。': ['ひとつの', 'アプリに。'], '無料アプリを入手': ['無料', 'アプリを', '入手'] },
-  'zh-CN': { '一個應用。': ['一個', '應用。'], '免費下載應用': ['免費', '下載', '應用'] },
+  'zh-CN': { '一个应用。': ['一个', '应用。'], '免费下载应用': ['免费', '下载', '应用'] },
 };
 const isCjkPhrased = (L: string): boolean => L in APP_PHRASES;
 function phrased(text: string, L: string): ReactNode {
@@ -231,8 +233,8 @@ function phrased(text: string, L: string): ReactNode {
 }
 
 /** App tile copy, verbatim from laplandvibes/src/components/AppPromo.tsx COPY (title, stats[0..2], cta). Numbers come from ./appStats, never typed here. */
-const APP_I18N: Record<string, { title: string; stats: string[]; cta: string }> = {"en":{"title":"Everything Lapland. One app.","stats":["destinations","slopes","lifts"],"cta":"Get the free app"},"fi":{"title":"Everything Lapland. Yksi sovellus.","stats":["kohdetta","rinnettä","hissiä"],"cta":"Lataa ilmainen sovellus"},"sv":{"title":"Everything Lapland. En app.","stats":["resmål","backar","liftar"],"cta":"Hämta appen gratis"},"de":{"title":"Everything Lapland. Eine App.","stats":["Ziele","Pisten","Lifte"],"cta":"Kostenlose App holen"},"fr":{"title":"Everything Lapland. Une appli.","stats":["destinations","pistes","remontées"],"cta":"Obtenir l’appli gratuite"},"es":{"title":"Everything Lapland. Una app.","stats":["destinos","pistas","remontes"],"cta":"Consiga la app gratis"},"it":{"title":"Everything Lapland. Un’app.","stats":["destinazioni","piste","impianti"],"cta":"Scarica l’app gratis"},"nl":{"title":"Everything Lapland. Eén app.","stats":["bestemmingen","pistes","liften"],"cta":"Haal de gratis app"},"pt-BR":{"title":"Everything Lapland. Um app.","stats":["destinos","pistas","teleféricos"],"cta":"Baixar o app grátis"},"ja":{"title":"Everything Lapland. ひとつのアプリに。","stats":["目的地","ゲレンデ","リフト"],"cta":"無料アプリを入手"},"ko":{"title":"Everything Lapland. 하나의 앱에.","stats":["목적지","슬로프","리프트"],"cta":"무료 앱 받기"},"zh-CN":{"title":"Everything Lapland. 一個應用。","stats":["目的地","雪道","纜車"],"cta":"免費下載應用"}};
-const CHROME_I18N: Record<string, Record<string, string>> = {"label":{"de":"Netzwerk","ja":"ネットワーク","es":"Red","pt-BR":"Rede","zh-CN":"站點網路","ko":"네트워크","fr":"Réseau","it":"Rete","nl":"Netwerk","sv":"Nätverk"},"heading":{"de":"Das gesamte Lappland-Netzwerk","ja":"ラップランド・ネットワーク全体","es":"Toda la red de Laponia","pt-BR":"Toda a rede da Lapônia","zh-CN":"整個拉普蘭站點網路","ko":"라플란드 네트워크 전체","fr":"Tout le réseau Laponie","it":"Tutta la rete Lapponia","nl":"Het hele Lapland-netwerk","sv":"Hela Lappland-nätverket"},"here":{"de":"Sie sind hier","ja":"現在のページ","es":"Está aquí","pt-BR":"Você está aqui","zh-CN":"當前位置","ko":"현재 위치","fr":"Vous êtes ici","it":"Si trova qui","nl":"U bent hier","sv":"Du är här"},"hint":{"de":"Alle Seiten des Netzwerks: hier!","ja":"ネットワークの全サイトはここから！","es":"¡Todos los sitios de la red, aquí!","pt-BR":"Todos os sites da rede: aqui!","zh-CN":"整個站點網路都在這裡！","ko":"네트워크의 모든 사이트가 여기에!","fr":"Tous les sites du réseau: ici !","it":"Tutti i siti della rete: qui!","nl":"Alle sites van het netwerk: hier!","sv":"Alla sajter i nätverket: här!"},"jump":{"de":"Zu einer Seite wechseln","ja":"サイトへ移動","es":"Ir a un sitio","pt-BR":"Ir para um site","zh-CN":"前往站點","ko":"사이트로 이동","fr":"Aller sur un site","it":"Vai a un sito","nl":"Ga naar een site","sv":"Gå till en sajt"},"search":{"de":"Website suchen…","ja":"サイトを検索…","es":"Buscar sitio…","pt-BR":"Buscar site…","zh-CN":"搜尋站點…","ko":"사이트 검색…","fr":"Rechercher un site…","it":"Cerca un sito…","nl":"Site zoeken…","sv":"Sök sajt…"},"noResults":{"de":"Keine Treffer.","ja":"該当なし","es":"Sin resultados.","pt-BR":"Sem resultados.","zh-CN":"無匹配結果","ko":"검색 결과 없음","fr":"Aucun résultat.","it":"Nessun risultato.","nl":"Geen resultaten.","sv":"Inga träffar."},"close":{"de":"Schließen","ja":"閉じる","es":"Cerrar","pt-BR":"Fechar","zh-CN":"關閉","ko":"닫기","fr":"Fermer","it":"Chiudi","nl":"Sluiten","sv":"Stäng"},"getApp":{"de":"App holen","ja":"アプリを入手","es":"Descargar la app","pt-BR":"Baixar o app","zh-CN":"獲取應用","ko":"앱 받기","fr":"Obtenir l'app","it":"Scarica l'app","nl":"Download de app","sv":"Hämta appen"},"dismiss":{"de":"Hinweis schließen","ja":"ヒントを閉じる","es":"Cerrar el aviso","pt-BR":"Fechar a dica","zh-CN":"關閉提示","ko":"안내 닫기","fr":"Fermer l’astuce","it":"Chiudi il suggerimento","nl":"Tip sluiten","sv":"Stäng tipset"}};
+const APP_I18N: Record<string, { title: string; stats: string[]; cta: string }> = {"en":{"title":"Everything Lapland. One app.","stats":["destinations","slopes","lifts"],"cta":"Get the free app"},"fi":{"title":"Kaikki Lapista. Yksi sovellus.","stats":["kohdetta","rinnettä","hissiä"],"cta":"Lataa ilmainen sovellus"},"sv":{"title":"Everything Lapland. En app.","stats":["resmål","backar","liftar"],"cta":"Hämta appen gratis"},"de":{"title":"Everything Lapland. Eine App.","stats":["Ziele","Pisten","Lifte"],"cta":"Kostenlose App holen"},"fr":{"title":"Everything Lapland. Une appli.","stats":["destinations","pistes","remontées"],"cta":"Obtenir l’appli gratuite"},"es":{"title":"Everything Lapland. Una app.","stats":["destinos","pistas","remontes"],"cta":"Consiga la app gratis"},"it":{"title":"Everything Lapland. Un’app.","stats":["destinazioni","piste","impianti"],"cta":"Scarica l’app gratis"},"nl":{"title":"Everything Lapland. Eén app.","stats":["bestemmingen","pistes","liften"],"cta":"Haal de gratis app"},"pt-BR":{"title":"Everything Lapland. Um app.","stats":["destinos","pistas","teleféricos"],"cta":"Baixar o app grátis"},"ja":{"title":"Everything Lapland. ひとつのアプリに。","stats":["目的地","ゲレンデ","リフト"],"cta":"無料アプリを入手"},"ko":{"title":"Everything Lapland. 하나의 앱에.","stats":["목적지","슬로프","리프트"],"cta":"무료 앱 받기"},"zh-CN":{"title":"Everything Lapland. 一个应用。","stats":["目的地","雪道","缆车"],"cta":"免费下载应用"}};
+const CHROME_I18N: Record<string, Record<string, string>> = {"label":{"de":"Netzwerk","ja":"ネットワーク","es":"Red","pt-BR":"Rede","zh-CN":"站点网络","ko":"네트워크","fr":"Réseau","it":"Rete","nl":"Netwerk","sv":"Nätverk"},"heading":{"de":"Das gesamte Lappland-Netzwerk","ja":"ラップランド・ネットワーク全体","es":"Toda la red de Laponia","pt-BR":"Toda a rede da Lapônia","zh-CN":"整个拉普兰站点网络","ko":"라플란드 네트워크 전체","fr":"Tout le réseau Laponie","it":"Tutta la rete Lapponia","nl":"Het hele Lapland-netwerk","sv":"Hela Lappland-nätverket"},"here":{"de":"Sie sind hier","ja":"現在のページ","es":"Está aquí","pt-BR":"Você está aqui","zh-CN":"当前位置","ko":"현재 위치","fr":"Vous êtes ici","it":"Si trova qui","nl":"U bent hier","sv":"Du är här"},"hint":{"de":"Hier finden Sie Unterkünfte, Touren und Flüge","ja":"宿泊、ツアー、航空券はこちら","es":"Aquí tiene alojamiento, excursiones y vuelos","pt-BR":"Encontre aqui hospedagem, passeios e voos","zh-CN":"住宿、游览和机票都在这里","ko":"숙소, 투어, 항공권은 여기서 찾아보세요","fr":"Hébergements, excursions et vols, c’est ici","it":"Qui trova alloggi, escursioni e voli","nl":"Hier vindt u accommodaties, tours en vluchten","sv":"Här hittar du boende, turer och flyg"},"jump":{"de":"Zu einer Seite wechseln","ja":"サイトへ移動","es":"Ir a un sitio","pt-BR":"Ir para um site","zh-CN":"前往站点","ko":"사이트로 이동","fr":"Aller sur un site","it":"Vai a un sito","nl":"Ga naar een site","sv":"Gå till en sajt"},"search":{"de":"Website suchen…","ja":"サイトを検索…","es":"Buscar sitio…","pt-BR":"Buscar site…","zh-CN":"搜索站点…","ko":"사이트 검색…","fr":"Rechercher un site…","it":"Cerca un sito…","nl":"Site zoeken…","sv":"Sök sajt…"},"noResults":{"de":"Keine Treffer.","ja":"該当なし","es":"Sin resultados.","pt-BR":"Sem resultados.","zh-CN":"无匹配结果","ko":"검색 결과 없음","fr":"Aucun résultat.","it":"Nessun risultato.","nl":"Geen resultaten.","sv":"Inga träffar."},"close":{"de":"Schließen","ja":"閉じる","es":"Cerrar","pt-BR":"Fechar","zh-CN":"关闭","ko":"닫기","fr":"Fermer","it":"Chiudi","nl":"Sluiten","sv":"Stäng"},"getApp":{"de":"App holen","ja":"アプリを入手","es":"Descargar la app","pt-BR":"Baixar o app","zh-CN":"获取应用","ko":"앱 받기","fr":"Obtenir l'app","it":"Scarica l'app","nl":"Download de app","sv":"Hämta appen"},"dismiss":{"de":"Hinweis schließen","ja":"ヒントを閉じる","es":"Cerrar el aviso","pt-BR":"Fechar a dica","zh-CN":"关闭提示","ko":"안내 닫기","fr":"Fermer l’astuce","it":"Chiudi il suggerimento","nl":"Tip sluiten","sv":"Stäng tipset"}};
 
 /**
  * Category order for presenting the whole network: the reader's own trip
@@ -245,13 +247,13 @@ export const CAT_ORDER: Cat[] = ['hub', 'stay', 'activity', 'food', 'transport',
  * Swedish place-name trap (Åbo vs Turku) does not apply here.
  */
 const CAT_I18N: Record<Cat, Record<string, string>> = {
-  hub:       { en: 'Network hub', fi: 'Verkoston keskus', de: 'Netzwerk-Zentrale', ja: 'ネットワークの拠点', es: 'Centro de la red', 'pt-BR': 'Central da rede', 'zh-CN': '網路主頁', ko: '네트워크 허브', fr: 'Centre du réseau', it: 'Centro della rete', nl: 'Netwerkcentrum', sv: 'Nätverkets nav' },
+  hub:       { en: 'Network hub', fi: 'Verkoston keskus', de: 'Netzwerk-Zentrale', ja: 'ネットワークの拠点', es: 'Centro de la red', 'pt-BR': 'Central da rede', 'zh-CN': '网络主页', ko: '네트워크 허브', fr: 'Centre du réseau', it: 'Centro della rete', nl: 'Netwerkcentrum', sv: 'Nätverkets nav' },
   stay:      { en: 'Stay', fi: 'Majoitus', de: 'Übernachten', ja: '泊まる', es: 'Alojamiento', 'pt-BR': 'Hospedagem', 'zh-CN': '住宿', ko: '숙박', fr: 'Hébergement', it: 'Alloggi', nl: 'Verblijven', sv: 'Bo' },
-  activity:  { en: 'Activities', fi: 'Tekeminen', de: 'Aktivitäten', ja: 'アクティビティ', es: 'Actividades', 'pt-BR': 'Atividades', 'zh-CN': '活動', ko: '액티비티', fr: 'Activités', it: 'Attività', nl: 'Activiteiten', sv: 'Aktiviteter' },
-  food:      { en: 'Eat & drink', fi: 'Ruoka ja juoma', de: 'Essen & Trinken', ja: '食べる・飲む', es: 'Comer y beber', 'pt-BR': 'Comer e beber', 'zh-CN': '餐飲', ko: '먹고 마시기', fr: 'Manger et boire', it: 'Mangiare e bere', nl: 'Eten & drinken', sv: 'Äta & dricka' },
+  activity:  { en: 'Activities', fi: 'Tekeminen', de: 'Aktivitäten', ja: 'アクティビティ', es: 'Actividades', 'pt-BR': 'Atividades', 'zh-CN': '活动', ko: '액티비티', fr: 'Activités', it: 'Attività', nl: 'Activiteiten', sv: 'Aktiviteter' },
+  food:      { en: 'Eat & drink', fi: 'Ruoka ja juoma', de: 'Essen & Trinken', ja: '食べる・飲む', es: 'Comer y beber', 'pt-BR': 'Comer e beber', 'zh-CN': '餐饮', ko: '먹고 마시기', fr: 'Manger et boire', it: 'Mangiare e bere', nl: 'Eten & drinken', sv: 'Äta & dricka' },
   transport: { en: 'Getting around', fi: 'Liikkuminen', de: 'Mobilität', ja: '移動', es: 'Cómo moverse', 'pt-BR': 'Como se locomover', 'zh-CN': '交通出行', ko: '이동', fr: 'Se déplacer', it: 'Spostarsi', nl: 'Vervoer', sv: 'Ta sig fram' },
-  season:    { en: 'Seasons & occasions', fi: 'Kaudet ja teemat', de: 'Saison & Anlässe', ja: '季節とイベント', es: 'Temporadas y ocasiones', 'pt-BR': 'Temporadas e ocasiões', 'zh-CN': '季節與場合', ko: '시즌과 이벤트', fr: 'Saisons et occasions', it: 'Stagioni e occasioni', nl: 'Seizoenen & gelegenheden', sv: 'Säsonger & tillfällen' },
-  shopping:  { en: 'Shopping', fi: 'Ostokset', de: 'Einkaufen', ja: 'ショッピング', es: 'Compras', 'pt-BR': 'Compras', 'zh-CN': '購物', ko: '쇼핑', fr: 'Achats', it: 'Acquisti', nl: 'Shoppen', sv: 'Shopping' },
+  season:    { en: 'Seasons & occasions', fi: 'Kaudet ja teemat', de: 'Saison & Anlässe', ja: '季節とイベント', es: 'Temporadas y ocasiones', 'pt-BR': 'Temporadas e ocasiões', 'zh-CN': '季节与场合', ko: '시즌과 이벤트', fr: 'Saisons et occasions', it: 'Stagioni e occasioni', nl: 'Seizoenen & gelegenheden', sv: 'Säsonger & tillfällen' },
+  shopping:  { en: 'Shopping', fi: 'Ostokset', de: 'Einkaufen', ja: 'ショッピング', es: 'Compras', 'pt-BR': 'Compras', 'zh-CN': '购物', ko: '쇼핑', fr: 'Achats', it: 'Acquisti', nl: 'Shoppen', sv: 'Shopping' },
   guide:     { en: 'Guides', fi: 'Oppaat', de: 'Ratgeber', ja: 'ガイド', es: 'Guías', 'pt-BR': 'Guias', 'zh-CN': '指南', ko: '가이드', fr: 'Guides', it: 'Guide', nl: 'Gidsen', sv: 'Guider' },
 };
 
@@ -311,9 +313,15 @@ const MOBILE_QUERY = '(max-width: 767px)';
 // Discovery hint timing. The bubble hangs under a fixed header, so it floats
 // over whatever the reader scrolls beneath it: it is shown only at the top of
 // a page and retires on its own.
-const HINT_KEY = 'lv_eco_hint_seen';
-const HINT_WIDE_QUERY = '(min-width: 768px)'; // same breakpoint as .lv-eco-hint in CSS
-const HINT_DELAY_MS = 1400;  // after mount, before the hint appears
+const HINT_KEY = 'lv_eco_hint_seen_2'; // 2 = the pink bubble of 2026-12-23: shown once also to those who saw the old one
+// The bubble is brand pink with bold white text and points at the button, which stays white (Vesa 2026-12-23).
+// White on #DB2777 is 4.6:1. The close mark is 28 px wide and its touch area 44 x 44.
+const HINT_DELAY_MS = 2000;  // after mount, or after the cookie choice, before the hint appears
+const HINT_POLL_MS = 500;    // how often to look whether the cookie prompt has gone
+const COOKIE_PROMPT = '[data-lv-cookie-prompt]'; // shared CookieBanner, still waiting for an answer
+// The bubble must never lie on these (Vesa 2026-12-23). If it would, only the ring is shown.
+const HINT_CLEAR_OF = 'main h1, main nav, h1';
+const HINT_CLEAR_PX = 16;    // free space the bubble leaves above a heading: the heading's own card starts above its text
 const HINT_LIFE_MS = 8000;   // the bubble closes itself after this
 const HINT_READ_MS = 1500;   // on screen at least this long = counted as seen
 const HINT_HOLD_MS = 2000;   // re-check interval while hovered, focused or tab hidden
@@ -348,17 +356,14 @@ const CSS = `
 @media(max-width:639px){.lv-eco-btn{padding:0;width:44px;justify-content:center}.lv-eco-btn .lv-eco-lbl,.lv-eco-btn .lv-eco-chev{display:none}}
 /* Vinkki tulee nakyviin yhdella lyhyella sisaantulolla ja pysyy sitten paikallaan:
    jatkuva ylos-alas-liike nayttaa kellunnalta. Kiinnitys 8 px napin alle. */
-.lv-eco-hint{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:40;width:max-content;max-width:78vw;animation:lvEcoIn .26s ease-out both}
-@media(min-width:768px){.lv-eco-hint{display:block}}
+.lv-eco-hint{position:absolute;left:0;top:calc(100% + 12px);z-index:40;width:max-content;max-width:min(78vw,430px);animation:lvEcoIn .32s ease-out both}
 /* Vinkki poistuu itse: lyhyt haivytys ylos, eika sita voi enaa napauttaa kesken poistumisen. */
 .lv-eco-hint--out{animation:lvEcoOut .18s ease-in both;pointer-events:none}
-/* Nuoli on samaa tummaa laattaa kuin pilleri, jotta se luetaan pillerin osaksi eika erilliseksi palaksi.
-   Vinkki on opaste, ei varausnappi: neutraali laatta, ei pinkkia. */
-.lv-eco-hint-arrow{position:absolute;top:-5px;left:18px;width:11px;height:11px;transform:rotate(45deg);border-radius:2px;background:#1E293B;box-shadow:inset 1px 1px 0 rgba(255,255,255,.18)}
-.lv-eco-hint-pill{position:relative;display:flex;align-items:center;gap:8px;border-radius:999px;padding:6px 6px 6px 14px;font-size:12px;font-weight:600;background:#1E293B;color:#fff;box-shadow:0 3px 10px -3px rgba(15,23,42,.55),inset 0 0 0 1px rgba(255,255,255,.18)}
-.lv-eco-hint-x{display:flex;position:relative;width:20px;height:20px;align-items:center;justify-content:center;border-radius:999px;border:0;padding:0;cursor:pointer;color:rgba(255,255,255,.85);background:rgba(255,255,255,.12);font:inherit;line-height:1}
-.lv-eco-hint-x:hover{color:#fff}
-/* Nakyva merkki pysyy 20 px:na (pillerin mitta); sormelle annetaan 44x44. */
+.lv-eco-hint-arrow{position:absolute;top:-6px;left:16px;width:15px;height:15px;transform:rotate(45deg);border-radius:3px;background:#DB2777}
+.lv-eco-hint-pill{position:relative;display:flex;align-items:center;gap:10px;border-radius:14px;padding:9px 8px 9px 16px;font-size:15px;line-height:1.3;font-weight:700;letter-spacing:0;text-transform:none;text-align:left;text-wrap:balance;background:#DB2777;color:#fff;box-shadow:0 14px 28px -12px rgba(131,24,67,.6),0 2px 6px rgba(15,23,42,.18)}
+.lv-eco-hint-x{display:flex;flex:none;position:relative;width:28px;height:28px;align-items:center;justify-content:center;border-radius:999px;border:0;padding:0;cursor:pointer;color:#fff;background:rgba(131,24,67,.45);font:inherit;font-size:19px;line-height:1}
+.lv-eco-hint-x:hover{background:rgba(131,24,67,.8)}
+.lv-eco-hint-x:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .lv-eco-hint-x::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;transform:translate(-50%,-50%)}
 .lv-eco-panel{position:fixed;z-index:9990;top:var(--lv-eco-t,72px);left:var(--lv-eco-l,16px);width:var(--lv-eco-w,min(1160px,calc(100vw - 32px)));max-height:calc(100vh - var(--lv-eco-t,72px) - 16px);overflow:auto;overscroll-behavior:contain;box-sizing:border-box;background:rgba(15,23,42,.97);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 30px 70px -24px rgba(0,0,0,.85);color:${SNOW};padding:16px 22px 18px;font-family:${BODY_FONT};animation:lvEcoPop .16s ease-out;transform-origin:top left;text-align:left;line-height:1.4}
 .lv-eco-panel:focus{outline:0}
@@ -371,9 +376,8 @@ const CSS = `
 .lv-eco-brand .lv-eco-arrow{width:16px;height:16px;color:rgba(249,250,251,.55)}
 .lv-eco-brand:hover .lv-eco-arrow,.lv-eco-brand:focus-visible .lv-eco-arrow{color:#BAE6FD}
 .lv-eco-brand.is-current{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4)}
-.lv-eco-mark{font-family:${WORDMARK_FONT};font-size:24px;letter-spacing:.04em;line-height:1;white-space:nowrap;font-weight:400}
-.lv-eco-mark i{font-style:normal;color:${PINK}}
-.lv-eco-brand:hover .lv-eco-mark{color:#fff}
+.lv-eco-mark{display:block;width:176px;max-width:100%;height:22px;font-size:0;line-height:0;background:var(--lv-eco-logo,url(/lv-logo-tumma.svg)) left center/contain no-repeat}
+.lv-eco-mark i{font-style:normal}
 /* Content, not a label: tracked uppercase would read as the panel title. */
 .lv-eco-sub{font-size:11.5px;color:rgba(249,250,251,.72);font-weight:500;white-space:nowrap;line-height:1.25}
 .lv-eco-search{flex:1 1 240px;max-width:420px;display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:rgba(249,250,251,.55);cursor:text;margin:0}
@@ -522,6 +526,7 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
   // sivulle, mutta se on kyllä tässä todella epäselvä."
   const hubName = siteName(SITES.find((s) => s.domain === HUB) as Site);
 
+  const waitForCookies = useRef<() => void>(() => {});
   // Arm the hint once per browser, and only while the tab is on screen: a page
   // opened in a background tab would otherwise show and retire it unseen.
   useEffect(() => {
@@ -531,13 +536,20 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
     let id = 0;
     function show() {
       if (document.visibilityState === 'hidden') { document.addEventListener('visibilitychange', onVisible); return; }
+      // One question at a time: the cookie choice first, then the hint (Vesa 2026-12-23).
+      if (document.querySelector(COOKIE_PROMPT)) { id = window.setTimeout(afterCookies, HINT_POLL_MS); return; }
       // The reader already has the menu open: found without the hint.
       if (btnRef.current?.getAttribute('aria-expanded') === 'true') { storeHintSeen(); return; }
       setHint(true);
-      // Narrow screens keep the pulse ring only (CSS hides the bubble there).
       // A reader who has already scrolled gets the ring now and the bubble at
       // the top of a later page: it must not pop up over what they are reading.
-      if (window.matchMedia?.(HINT_WIDE_QUERY).matches && window.scrollY <= HINT_TOP_PX) setBubble('in');
+      if (window.scrollY <= HINT_TOP_PX) setBubble('in');
+    }
+    // The cookie prompt opens only after the page has settled, on a slow connection after the hint. The bubble then steps
+    // aside uncounted and comes back when the reader has answered.
+    waitForCookies.current = () => { window.clearTimeout(id); setHint(false); setBubble('off'); afterCookies(); };
+    function afterCookies() {
+      id = document.querySelector(COOKIE_PROMPT) ? window.setTimeout(afterCookies, HINT_POLL_MS) : window.setTimeout(show, HINT_DELAY_MS);
     }
     function onVisible() {
       if (document.visibilityState === 'hidden') return;
@@ -565,6 +577,30 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
     setBubble('out');
     if (seen) { setHint(false); storeHintSeen(); }
   }, [keepFocus]);
+  // Before the first paint: a bubble that would cover the page heading or the breadcrumb is not shown at all.
+  useIsoLayoutEffect(() => {
+    const el = bubble === 'in' ? hintRef.current : null;
+    if (!el) return;
+    // Two lines: the browser keeps the box at full width, which leaves a gap before the close button. Fit it to the text.
+    const txt = el.querySelector<HTMLElement>('.lv-eco-hint-txt');
+    if (txt) {
+      const range = document.createRange();
+      range.selectNodeContents(txt);
+      txt.style.width = `${Math.ceil(range.getBoundingClientRect().width) + 1}px`;
+    }
+    const b = el.getBoundingClientRect();
+    const covers = Array.from(document.querySelectorAll(HINT_CLEAR_OF)).some((n) => {
+      if (n.closest('.lv-eco-wrap')) return false;
+      const r = n.getBoundingClientRect();
+      return r.width > 0 && r.height > 0 && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom + HINT_CLEAR_PX && r.bottom > b.top - 4;
+    });
+    if (covers) setBubble('off');
+  }, [bubble]);
+  useEffect(() => {
+    if (bubble !== 'in') return;
+    const id = window.setInterval(() => { if (document.querySelector(COOKIE_PROMPT)) waitForCookies.current(); }, HINT_POLL_MS / 2);
+    return () => window.clearInterval(id);
+  }, [bubble]);
   useEffect(() => {
     if (bubble !== 'in') return;
     // Not actually drawn (a site may hide the bubble in its own CSS): nothing
@@ -855,7 +891,7 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
         >
           <span aria-hidden="true" className="lv-eco-hint-arrow" />
           <span className="lv-eco-hint-pill">
-            {chrome('hint', 'Kaikki verkoston sivut täältä!', 'Every site in the network: in here!')}
+            <span className="lv-eco-hint-txt">{chrome('hint', 'Täältä löydät majoitukset, retket ja lennot', 'Find stays, tours and flights here')}</span>
             <button type="button" onClick={dismissHint} aria-label={chrome('dismiss', 'Sulje vinkki', 'Dismiss')} className="lv-eco-hint-x">×</button>
           </span>
         </div>
