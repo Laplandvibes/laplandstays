@@ -25,7 +25,8 @@ const stickyHrefFor = (lang: Lang) => buildAffiliateUrl({
  * - Hidden on desktop (≥ lg breakpoint) since the nav "Book Now" pill is
  *   always visible there.
  * - Hidden on policy / utility routes, those are read-only legal pages.
- * - Sits above the cookie banner (which has its own z-index 9999).
+ * - While the cookie question is open the bar sits right above it: src/shared/evasteet/lippu.ts sets
+ *   --lv-lippu-korkeus on <html> (the question is full width at the bottom of a phone screen).
  */
 
 // Matches /privacy, /terms, /cookie-policy under any locale prefix
@@ -56,8 +57,8 @@ export default function MobileStickyCta() {
 
   return (
     <div
-      className="lg:hidden fixed bottom-0 left-0 right-0 z-[9000] pointer-events-none"
-      style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+      className="lg:hidden fixed left-0 right-0 z-[9000] pointer-events-none transition-[bottom] duration-300"
+      style={{ bottom: 'var(--lv-lippu-korkeus, 0px)', paddingBottom: 'max(0px, env(safe-area-inset-bottom) - var(--lv-lippu-korkeus, 0px))' }}
     >
       <div className="pointer-events-auto bg-night/95 backdrop-blur-md border-t border-pink/30 shadow-[0_-8px_24px_rgba(0,0,0,0.4)]">
         <div className="px-4 py-3 flex items-center justify-between gap-3">

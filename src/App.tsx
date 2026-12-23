@@ -4,7 +4,8 @@ import { AppPromoNudge } from './components/AppPromo'
 import { useEffect, lazy, Suspense } from 'react'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
-import CookieBanner from './shared/CookieBanner'
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import MobileStickyCta from './components/MobileStickyCta'
 import NewsletterPopup from './components/NewsletterPopup'
 import { useLang, useLocalePath, useHtmlLang } from './i18n/useLang'
@@ -26,11 +27,6 @@ function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
   return <Tag className="flex-1">{children}</Tag>;
-}
-
-function LocalisedCookieBanner() {
-  const lang = useLang()
-  return <CookieBanner consentKey="laplandstays_cookie_consent" lang={lang} />
 }
 
 function FooterWrapper() {
@@ -442,7 +438,7 @@ export default function App() {
         <FooterWrapper />
       </div>
       <MobileStickyCta />
-      <LocalisedCookieBanner />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     <AppPromoNudge />
     </BrowserRouter>
