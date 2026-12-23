@@ -74,6 +74,27 @@
       "lang": "fi",
       "url": "https://yle.fi/a/74-20210098",
       "date": "2026-02-14"
+    },
+    {
+      "publisher": "Levi Ski Resort",
+      "title": "Tapahtumat (Ski & Board Demo ja Tazza Rinnerieha)",
+      "lang": "fi",
+      "url": "https://www.levi.fi/tapahtumat/",
+      "read": "2026-12-23"
+    },
+    {
+      "publisher": "Ylläs",
+      "title": "Tapahtumat (Ylläs 70v Fun Race, Minisessarit, SkiPatrol-esittely, Salibandy x Ylläs)",
+      "lang": "fi",
+      "url": "https://yllas.fi/tapahtumat/",
+      "read": "2026-12-23"
+    },
+    {
+      "publisher": "Ruka",
+      "title": "Talven rinnehuvit",
+      "lang": "fi",
+      "url": "https://www.ruka.fi/fi/tapahtumat/talven-rinnehuvit",
+      "read": "2026-12-23"
     }
   ],
   "ogCard": {
@@ -128,5 +149,6 @@
       "kind": "stay",
       "href": "https://go.laplandvibes.com/go/hotels?sid=news_hiihtoloma_2027_stay&ss=Lapland"
     }
-  }
+  },
+  "updated": "2026-12-23"
 }
