@@ -144,7 +144,7 @@ const en: GlassIgloosCopy = {
     },
   },
   tableNote:
-    'Each row opens that resort’s own page at our booking partner Sembo, with prices and availability for your dates. Igloo prices change a lot from one week to the next, so we do not print them here. Resort distances, times and room details are from each resort’s own website, and airport distances are from Finavia, checked 18 October 2026.',
+    'Each row opens that resort’s own page at our booking partner, Sembo or Trip.com, with prices and availability for your dates. Igloo prices change a lot from one week to the next, so we do not print them here. Resort distances, times and room details are from each resort’s own website, and airport distances are from Finavia, checked 18 October 2026.',
 
   areas: {
     rovaniemi: {

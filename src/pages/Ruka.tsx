@@ -65,7 +65,7 @@ By train, take the night train from Helsinki to Kemijärvi and the connecting bu
     },
   ],
   anchorProperties: [
-    { name: 'All Ruka accommodation', href: HOTEL_SEARCH_FOR('en').ruka, sid: 'destination_ruka_all_search', note: 'Browse Ruka hotels and apartments on Sembo.' },
+    { name: 'All Ruka accommodation', href: HOTEL_SEARCH_FOR('en').ruka, sid: 'destination_ruka_all_search', note: 'Browse Ruka hotels and apartments on Sembo or Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'From Kuusamo Airport (KAO)', detail: 'Finnair from Helsinki all year, about 1 h; in winter 2026–27 also 9 direct flights from 8 European cities. 30 min by car to Ruka.' },

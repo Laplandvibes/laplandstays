@@ -46,7 +46,7 @@ const en: IceHotelsCopy = {
       '.',
     ],
     ctaLabel: 'See prices and availability',
-    ctaNote: 'Takes you to Arctic SnowHotel’s page on Sembo, our booking partner, with prices and available rooms for your dates.',
+    ctaNote: 'Takes you to Arctic SnowHotel’s page at our booking partner, Sembo or Trip.com, with prices and available rooms for your dates.',
   },
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
