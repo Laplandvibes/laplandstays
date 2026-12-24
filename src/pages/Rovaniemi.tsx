@@ -95,7 +95,7 @@ const fi: DestinationBody = {
   tagline: 'Lapin pääkaupunki, Joulupukin Pajakylä ja kaksi jokea. Palvelut ovat lähellä, ja revontulia varten riittää lyhyt ajomatka.',
   description: `Rovaniemi on Lapin pääkaupunki ja useimpien ensimmäinen pysähdys pohjoisessa. Kaupunki on lähellä napapiiriä Kemijoen ja Ounasjoen yhtymäkohdassa, ja asukkaita on yli 66 000.
 
-Täältä löydät ravintolat, Arktikumin ja Alvar Aallon suunnitteleman kirjaston ja kaupungintalon. Joulupukin Pajakylä on napapiirillä noin 8 km keskustasta, ja mökkejä on lyhyen ajomatkan päässä. Jos haluat samalle matkalle revontulia, erämaata ja helpot lentoyhteydet, Rovaniemi on hyvä tukikohta.`,
+Täältä löydät ravintolat, Arktikumin sekä Alvar Aallon suunnitteleman kirjaston ja kaupungintalon. Joulupukin Pajakylä on napapiirillä noin 8 km keskustasta, ja mökkejä on lyhyen ajomatkan päässä. Jos haluat samalle matkalle revontulia, erämaata ja helpot lentoyhteydet, Rovaniemi on hyvä tukikohta.`,
   facts: [
     { label: 'Lähin lentokenttä', value: 'RVN 10 min' },
     { label: 'Väkiluku', value: '~66 000' },
@@ -106,7 +106,7 @@ Täältä löydät ravintolat, Arktikumin ja Alvar Aallon suunnitteleman kirjast
     { title: 'Joulupukin Pajakylä napapiirillä', body: 'Valkoinen viiva näyttää, missä napapiiri kulkee aukion poikki. Joulupukki ottaa vieraita vastaan vuoden jokaisena päivänä.' },
     { title: 'Arktikum', body: 'Tiedekeskus ja Lapin maakuntamuseo samassa talossa Ounasjoen rannalla. Rakennuksen tunnistaa 172 metrin lasikäytävästä, joka osoittaa pohjoiseen.' },
     { title: 'Ranuan eläinpuisto', body: '80 km etelään. Puistossa on noin 50 pohjoista ja arktista eläinlajia, myös jääkarhuja, ahmoja ja ilveksiä.' },
-    { title: 'Ounasvaara kaupungin vieressä', body: 'Laskettelurinteet, ladut ja kesällä pyöräpuisto noin 10 minuutin ajomatkan päässä keskustasta. Näköalapaikalta katsotaan myös revontulia.' },
+    { title: 'Ounasvaara kaupungin vieressä', body: 'Laskettelurinteet, ladut ja kesällä pyöräpuisto noin 10 minuutin ajomatkan päässä keskustasta. Näköalapaikalta voi katsella myös revontulia.' },
     { title: 'Suorat lennot', body: 'Rovaniemen lentokentällä on Lapin laajin talviverkosto. Talvella suoria reittilentoja tulee jopa 36 ulkomaan kentältä, muun muassa Lontoosta, Pariisista, Frankfurtista ja Wienistä.' },
     { title: 'Mökit jokivarressa', body: 'Kemijoen varressa ja Ounasvaaralla pääset ravintoloihin ja kauppaan 15 minuutissa. Pimein taivas on kauempana kaupungin valoista.' },
   ],
@@ -137,14 +137,14 @@ Vuokra-autolla pääsee jatkamaan Leville, Ylläkselle, Pyhälle ja Saariseläll
   transport: [
     { mode: 'plane', label: 'Rovaniemen lentokentältä (RVN)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös Lontoosta, Pariisista, Barcelonasta ja Madridista. Keskustaan on 10 km eli noin 15 minuuttia.' },
     { mode: 'bus', label: 'Lentokenttäbussi', detail: '8 € suuntaansa, keskustaan noin 15 minuuttia. Bussi on lentoja vastassa kello 9–21, muina aikoina tarvitset taksin.' },
-    { mode: 'car', label: 'Taksi keskustaan', detail: 'Noin 35–42 € yhdestä neljään hengelle. Osa hotelleista järjestää kuljetuksen, joten kysy sitä varatessasi.' },
-    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Helsingistä, oma hytti alkaen 59 €. Hinta koskee koko hyttiä, ja autopaikan saa alkaen 49 eurolla.' },
+    { mode: 'car', label: 'Taksi keskustaan', detail: 'Noin 35–42 € 1–4 hengelle. Osa hotelleista järjestää kuljetuksen, joten kysy sitä varatessasi.' },
+    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Helsingistä, oma hytti alkaen 59 €. Hinta koskee koko hyttiä, ja autopaikka maksaa alkaen 49 €.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromRovaniemi,
     sid: 'destination_rovaniemi_cars_rvn',
     airport: 'Nouto Rovaniemen lentokentältä (RVN)',
-    blurb: '10 km kaupunkiin · autoja ympäri vuoden.',
+    blurb: '10 km kaupunkiin · autoja saa ympäri vuoden',
   },
   dayPlan: [
     { day: '01', title: 'Saapuminen ja Joulupukin Pajakylä', body: 'Kentältä on 10 km kaupunkiin. Jätä laukut ja lähde suoraan Pajakylään. Astu napapiirin yli, lähetä kortti ja syö illalla keskustassa.' },
@@ -172,7 +172,7 @@ Hier finden Sie Restaurants, das Wissenschaftszentrum und Museum Arktikum sowie 
     { title: 'Weihnachtsmanndorf am Polarkreis', body: 'Eine weiße Linie zeigt, wo der Polarkreis über den Platz verläuft. Der Weihnachtsmann empfängt an jedem Tag des Jahres Besucher.' },
     { title: 'Arktikum-Museum', body: 'Ein Wissenschaftszentrum und das Provinzmuseum von Lappland in einem Gebäude am Ufer des Ounasjoki. Sie erkennen es am 172 Meter langen Glasgang, der nach Norden zeigt.' },
     { title: 'Ranua Wildpark', body: '80 km weiter südlich. Im Park leben rund 50 nordische und arktische Tierarten, darunter Eisbären, Vielfraße und Luchse.' },
-    { title: 'Ounasvaara, direkt neben der Stadt', body: 'Skipisten, Loipen und im Sommer ein Bikepark, etwa 10 Autominuten vom Zentrum. Vom Aussichtspunkt lassen sich auch Polarlichter beobachten.' },
+    { title: 'Ounasvaara, direkt neben der Stadt', body: 'Skipisten, Loipen und im Sommer ein Bikepark, etwa 10 Autominuten vom Zentrum entfernt. Vom Aussichtspunkt lassen sich auch Polarlichter beobachten.' },
     { title: 'Flugverbindungen', body: 'Der Flughafen Rovaniemi hat das größte Winterflugnetz in Lappland. Im Winter gibt es direkte Linienflüge von bis zu 36 Flughäfen im Ausland, darunter London, Paris, Frankfurt und Wien.' },
     { title: 'Flussufer-Hüttenzonen', body: 'Am Kemijoki und auf dem Ounasvaara sind Restaurants und Geschäfte 15 Minuten entfernt. Am dunkelsten ist der Himmel weiter weg von den Lichtern der Stadt.' },
   ],
@@ -489,7 +489,7 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
 
 const ja: DestinationBody = {
   tagline: 'フィンランド領ラップランドの首府、サンタクロース村、そして2本の川。お店やレストランが近く、少し車を走らせればオーロラも狙えます。',
-  description: `ロヴァニエミはフィンランド領ラップランドの首府で、大半の旅行者が北で最初に立ち寄る街です。北極圏の境界線に近く、ケミ川とオウナス川が合流する場所にあり、人口は66,000人を超えます。
+  description: `ロヴァニエミはフィンランド・ラップランドの中心都市で、大半の旅行者が北で最初に立ち寄る街です。北極圏の境界線に近く、ケミ川とオウナス川が合流する場所にあり、人口は66,000人を超えます。
 
 街にはレストランのほか、科学センターと博物館を兼ねたArktikum、アルヴァ・アアルトが設計した図書館と市庁舎があります。サンタクロース村は中心部から約8km、北極圏の境界線上にあり、キャビンへも車ですぐです。オーロラと原野、便利なフライトを一つの旅に求めるなら、ロヴァニエミは良い拠点です。`,
   facts: [
@@ -523,7 +523,7 @@ const ja: DestinationBody = {
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'より静かなフェルのリゾート。北西へ車で2時間半。' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '原野への入り口、さらに北へ3時間。' },
     // ja-only: /ja/glass-igloos on olemassa vain ja-lokaalissa (GlassIgloos.tsx)
-    { name: 'グラスイグルー比較', href: '/glass-igloos', blurb: 'ロヴァニエミ周辺と北のイグルー11施設を料金と場所で比較。' },
+    { name: 'ガラスイグルー比較', href: '/glass-igloos', blurb: 'ロヴァニエミ周辺と北のイグルー11施設を料金と場所で比較。' },
     { name: 'アイスホテル・雪のホテル', href: '/ice-hotels', blurb: 'ロヴァニエミ近郊のArctic SnowHotelと、この冬に雪の中で眠れるほかの二か所。' },
   ],
   anchorIntro: hotelsJa.intro,
@@ -868,10 +868,10 @@ const zhCN: DestinationBody = {
 }
 
 const sv: DestinationBody = {
-  tagline: 'Finska Lapplands huvudstad, Santa Claus Village och två älvar. Allt finns nära, och för norrskenet räcker det med en kort bilresa.',
+  tagline: 'Finska Lapplands huvudstad, Jultomtens by och två älvar. Allt finns nära, och för norrskenet räcker det med en kort bilresa.',
   description: `Rovaniemi är finska Lapplands huvudstad och det första stoppet i norr för de flesta besökare. Staden ligger nära polcirkeln, där älvarna Kemijoki och Ounasjoki möts, och har över 66 000 invånare.
 
-Här finns restauranger, vetenskapscentret och museet Arktikum samt ett bibliotek och ett stadshus ritade av Alvar Aalto. Santa Claus Village ligger på polcirkeln, omkring 8 km från centrum, och till stugorna är det en kort bilresa. Vill du ha norrsken, vildmark och smidiga flygförbindelser på samma resa är Rovaniemi en bra bas.`,
+Här finns restauranger, vetenskapscentret och museet Arktikum samt ett bibliotek och ett stadshus ritade av Alvar Aalto. Jultomtens by ligger på polcirkeln, omkring 8 km från centrum, och till stugorna är det en kort bilresa. Vill du ha norrsken, vildmark och smidiga flygförbindelser på samma resa är Rovaniemi en bra bas.`,
   facts: [
     { label: 'Närmaste flygplats', value: 'RVN 10 min' },
     { label: 'Invånare', value: 'ca 66 000' },
@@ -923,7 +923,7 @@ Hyrbil för vidare färd är enkelt; staden är den logistiska basen för bilres
     blurb: '10 km till staden · hyrbilar året runt',
   },
   dayPlan: [
-    { day: '01', title: 'Ankomst · Santa Claus Village', body: 'RVN ligger 10 km från staden. Lämna väskorna och åk direkt till Santa Claus Village (öppet året runt). Kliv över polcirkellinjen och posta ett kort. Middag i stan på Nili.' },
+    { day: '01', title: 'Ankomst · Jultomtens by', body: 'RVN ligger 10 km från staden. Lämna väskorna och åk direkt till Jultomtens by (öppet året runt). Kliv över polcirkellinjen och posta ett kort. Middag i stan på Nili.' },
     { day: '02', title: 'Hundspann + isflytning', body: 'Apukka eller en gård i närheten för en hundspannssafari (boka i förväg). På eftermiddagen isflytning i torrdräkt på Ounasjoki, förvånansvärt varmt och helt tyst. Norrskensfönster från Ounasvaara.' },
     { day: '03', title: 'Arktikum + stadens kultur', body: 'En halvdag på Arktikum och lunch i stan. Eftermiddagen är fri, och på vintern hinner du med ett dagsbesök på snöhotellet i Lehtojärvi, 26 km bort.' },
     { day: '04', title: 'Långsam morgon · vidare', body: 'Sista bastun, frukost i stan. Antingen flyger du hem från RVN eller hyr bil och kör 2 timmar norrut till Levi för en andra etapp.' },

@@ -17,7 +17,7 @@ const copy: Copy = {
       {
         title: 'オーロラ通知',
         body: '客室にアラームがある宿もあれば、スマートフォンのアプリで知らせる宿もあります。どのように知らせてもらえるかは、予約時に確認してください。',
-        lookForIn: 'Arctic SnowHotelのグラスイグルー、Santa’s Igloos Arctic Circle、Aurora Village Ivalo。',
+        lookForIn: 'Arctic SnowHotelのガラスイグルー、Santa’s Igloos Arctic Circle、Aurora Village Ivalo。',
         exampleNames: ['Arctic SnowHotel & Glass Igloos', 'オーロラ・ヴィレッジ・イヴァロ'],
       },
       {
@@ -29,7 +29,7 @@ const copy: Copy = {
       {
         title: '自炊用キッチン',
         body: 'オーブン、コンロ、冷蔵庫があり、多くの場合は食洗機も付いています。コーヒーや基本の食材は持参し、残りは村の店で買いましょう。',
-        lookForIn: 'ロッジとシャレーの貸し出し物件。ホテルやグラスイグルーには通常キッチンがありません。レストランの朝食を楽しみたい方はホテルをお選びください。',
+        lookForIn: 'ロッジとシャレーの貸し出し物件。ホテルやガラスイグルーには通常キッチンがありません。レストランの朝食を楽しみたい方はホテルをお選びください。',
         exampleNames: ['湖畔のロッジ', 'ゲレンデ直結アパートメント'],
       },
       {

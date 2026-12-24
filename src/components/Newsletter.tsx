@@ -12,7 +12,7 @@ const JOHDANTO = {
   en: 'Glass igloos, log cabins and hotels at the foot of the fells. I tell you where to look for a place to stay, when to book and where you wake up to the best view.',
   fi: 'Lasi-iglut, hirsimökit ja hotellit tuntureiden juurella. Kerron, mistä majoitus kannattaa etsiä, milloin varata ja missä herää parhaaseen maisemaan.',
   de: 'Glas-Iglus, Blockhütten und Hotels am Fuß der Fjälls. Ich zeige Ihnen, wo sich die Suche nach einer Unterkunft lohnt, wann Sie buchen sollten und wo Sie mit der besten Aussicht aufwachen.',
-  ja: 'グラスイグルー、ログキャビン、フェルのふもとのホテル。宿をどこで探すとよいか、予約のタイミング、いちばんの景色で目覚められるのはどこかをご案内します。',
+  ja: 'ガラスイグルー、ログキャビン、フェルのふもとのホテル。宿をどこで探すとよいか、予約のタイミング、いちばんの景色で目覚められるのはどこかをご案内します。',
   es: 'Iglús de cristal, cabañas de troncos y hoteles al pie de los fjäll. Le cuento dónde buscar alojamiento, cuándo reservar y dónde despertarse con la mejor vista.',
   'pt-BR': 'Iglus de vidro, cabanas de madeira e hotéis ao pé dos montes. Mostro onde procurar hospedagem, quando reservar e onde você acorda com a melhor vista.',
   'zh-CN': '玻璃屋、原木小屋，還有山腳下的飯店。我會告訴你去哪裡找住處、何時預訂，以及在哪裡一覺醒來就能看到最好的風景。',

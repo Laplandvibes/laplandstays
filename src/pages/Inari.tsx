@@ -70,7 +70,7 @@ const fi: DestinationBody = {
   tagline: 'Saamelaiskulttuurin keskus, yksi Suomen suurimmista järvistä ja mökkejä, joista ei näy naapuria.',
   description: `Inari on saamelaiskulttuurin keskus ja pinta-alaltaan Suomen suurin kunta. Inarijärvi on yksi Suomen suurimmista järvistä. Sen pinta-ala on 1 083 neliökilometriä, ja siinä on yli 3 300 saarta.
 
-Mökit ovat oikeasti syrjässä. Kymmenen minuutin ajon päässä kylästä voi olla ranta, jolta ei näy yhtään valoa. Kylässä on saamelaismuseo Siida, ja pohjoisessa maisema vaihtuu avotunturiksi Utsjoen suuntaan.`,
+Mökit ovat oikeasti syrjässä. Kymmenen minuutin ajon päässä kylästä voi olla ranta, jolta ei näy yhtään valoa. Kylässä on saamelaismuseo Siida, ja pohjoiseen Utsjoen suuntaan maisema vaihtuu avotunturiksi.`,
   facts: [
     { label: 'Järven koko', value: '1 083 km²' },
     { label: 'Saaria Inari\u00ADjärvessä', value: '3 318' },
@@ -78,12 +78,12 @@ Mökit ovat oikeasti syrjässä. Kymmenen minuutin ajon päässä kylästä voi 
     { label: 'Lähin lentokenttä', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Oma ranta Inarijärvellä', body: 'Rannan mökit ja hotellit ovat kaukana toisistaan. Talvella kalastetaan avannosta, kesällä järvelle lähdetään veneellä pyhän Ukonkiven ohi. Saarelle ei enää nousta maihin.' },
+    { title: 'Oma ranta Inarijärvellä', body: 'Rannan mökit ja hotellit ovat kaukana toisistaan. Talvella pilkitään, kesällä veneretket kulkevat pyhän Ukonkiven ohi. Saarelle ei enää saa nousta maihin.' },
     { title: 'Saamelaismuseo ja luontokeskus Siida', body: 'Euroopan vuoden museo 2024. Samassa talossa kerrotaan saamelaisten historiasta, kielistä ja pohjoisen luonnosta.' },
     { title: 'Revontulet järven yllä', body: 'Järven rannalta näkee taivaan laidasta laitaan. Syksyllä revontulet heijastuvat vedestä, talvella ne valaisevat jään.' },
     { title: 'Saamelaista ruokaa', body: 'Poronkäristystä, savustettua nieriää ja hillaa jälkiruoaksi. Raaka-aineet tulevat läheltä.' },
     { title: 'Vaellusta avotunturissa', body: 'Inarista pohjoiseen metsä harvenee ja muuttuu avotunturiksi. Kevon ja Utsjoen reiteillä saa olla kesälläkin omissa oloissaan.' },
-    { title: 'Huskyt ja moottorikelkat järven jäällä', body: 'Talvella järjestetään valjakko- ja kelkkaretkiä Inarijärven jäälle. Aukealla näkee kauas.' },
+    { title: 'Huskyt ja moottorikelkat järven jäällä', body: 'Talvella järjestetään husky- ja moottorikelkkaretkiä Inarijärven jäälle. Aukealla näkee kauas.' },
   ],
   whenToGo: `Revontulia näkee elokuun lopusta huhtikuun alkuun. Selkeänä yönä ne ovat usein suoraan pään yläpuolella.
 Toukokuun lopusta heinäkuun loppupuolelle aurinko ei laske lainkaan.
@@ -95,7 +95,7 @@ Samaa tietä pääsee pohjoiseen Utsjoelle ja Norjan rajalle.`,
     'Rantamökit Inarijärvellä 4–6 hengelle. Oma ranta, puusauna ja talvella pilkkipaikka.',
     'Erämaahuvilat kaukana kylistä. Metsää joka suuntaan, mukavuuksista tinkimättä.',
     'Saamelaisperheiden mökit. Pieniä paikkoja, joissa isäntäväki kertoo mielellään poronhoidosta.',
-    'Lasikattoiset huoneet ja mökit Inarin ja Ivalon ympärillä. Taivasta katsotaan sängystä.',
+    'Lasikattoiset huoneet ja mökit Inarin ja Ivalon ympärillä. Taivasta voi katsella sängystä.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Urho Kekkosen kansallispuiston reunalla, 50 minuuttia etelään.' },
@@ -111,7 +111,7 @@ Samaa tietä pääsee pohjoiseen Utsjoelle ja Norjan rajalle.`,
   transport: [
     { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Inarin kylään on 50 km pohjoiseen eli 40 minuuttia.' },
     { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Varaa kuljetus tai taksi etukäteen, matka kestää noin 40 minuuttia. Kenttäbussi ajaa vain Saariselälle.' },
-    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 130–140 € Ivalon kentältä Inarin kylään. Yhteiskuljetus on yhdelle halvempi, mutta se pitää varata etukäteen.' },
+    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 130–140 € Ivalon kentältä Inarin kylään. Yksin matkustavalle yhteiskuljetus on halvempi, mutta se pitää varata etukäteen.' },
     { mode: 'car', label: 'Ajo Saariselältä', detail: 'Noin 50 minuuttia E75-tietä. Inariin voi tehdä päiväretken Saariselältä, tai yöt voi jakaa kahteen paikkaan.' },
   ],
   carRental: {

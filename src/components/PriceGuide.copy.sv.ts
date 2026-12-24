@@ -37,7 +37,7 @@ const copy: PriceGuideCopy = {
     label: 'Bokningstips.',
     pre: 'De populäraste veckorna på Kakslauttanen och Levin Iglut ',
     strong: 'blir fullbokade först',
-    post: '. Vill du ha en igloo på vintern, boka den före resten av resan.',
+    post: '. Vill du ha en igloo på vintern bör du boka den före resten av resan.',
   },
 }
 

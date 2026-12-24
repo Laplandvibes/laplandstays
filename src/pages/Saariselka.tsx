@@ -79,14 +79,14 @@ Kylä on pieni, ja hotellit, ravintolat ja rinne ovat lähellä toisiaan. Mökke
     { label: 'Lähin lentokenttä', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'Kansallispuisto alkaa kylästä', body: 'Urho Kekkosen kansallispuisto on Suomen toiseksi suurin. Saariselän ja Kiilopään ympärillä on noin 200 kilometriä merkittyjä reittejä. Kauempana erämaassa reittejä ei ole merkitty, ja siellä tarvitaan karttaa ja kompassia.' },
+    { title: 'Kansallispuisto alkaa kylästä', body: 'Urho Kekkosen kansallispuisto on Suomen toiseksi suurin. Saariselän ja Kiilopään ympärillä on noin 200 kilometriä merkittyjä reittejä. Kauempana erämaassa reittejä ei ole merkitty, ja siellä tarvitset kartan ja kompassin.' },
     { title: 'Näköala Kaunispäältä', body: 'Kylän yläpuolella olevan tunturin laelle pääsee autolla ja hissillä. Sieltä näkee revontulet talvella ja keskiyön auringon kesällä.' },
     { title: 'Husky- ja porotilat', body: 'Parinkymmenen minuutin päässä kylästä on tiloja, joilta lähdetään parin tunnin tai puolen päivän ajeluille.' },
     { title: 'Revontulia useammin kuin etelämpänä', body: 'Näin pohjoisessa revontulet ovat usein suoraan pään yläpuolella, ja niitä näkee selvästi useammin kuin etelämpänä.' },
     { title: 'Tankavaaran Kultakylä', body: '30 minuuttia etelään. Siellä on Kultamuseo, ja kesällä saa huuhtoa itse kultaa.' },
     { title: 'Latuja 200 kilometriä', body: 'Saariselän, Kiilopään ja Kakslauttasen alueella on 200 kilometriä huollettuja latuja, joten tilaa riittää.' },
   ],
-  whenToGo: `Revontulia näkee elokuun lopusta huhtikuun alkuun, kun taivas on selkeä. Maaliskuussa se on selkeä useimmin.
+  whenToGo: `Revontulia näkee elokuun lopusta huhtikuun alkuun, kun taivas on selkeä. Useimmin taivas on selkeä maaliskuussa.
 Joulukuusta maaliskuuhun on täysi talvi. Joulukuussa päivä on lyhyt ja sininen, maaliskuussa aurinko paistaa jo pitkään.
 Yötön yö kestää toukokuun lopusta noin heinäkuun 20. päivään. Heinä- ja elokuu ovat vaelluksen ja melonnan aikaa, ja syyskuussa hyttyset ovat poissa.`,
   howToGet: `Lennä Ivaloon (IVL). Kentältä Saariselälle on noin 25 minuuttia. Helsingistä lennetään joka päivä, talvella myös suoraan Britanniasta ja Keski-Euroopasta.
@@ -113,7 +113,7 @@ Vuokra-auto on kätevä, koska pimeimmät mökkipaikat ovat lyhyen ajomatkan pä
   transport: [
     { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Saariselän kylään on 28 km etelään, autolla noin 25 minuuttia.' },
     { mode: 'bus', label: 'Lentokenttäbussi Ivalosta', detail: 'Saariselälle 15 €, Kakslauttaseen 19 € ja Kiilopäälle 20 € suuntaansa. Matka Saariselälle kestää noin 30 minuuttia. Bussi kulkee lentojen mukaan, eikä paikkaa tarvitse varata.' },
-    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 80–90 € Saariselälle. Kakslauttasella kuljetus sisältyy vain kalleimpaan iglutyyppiin ja Muotkassa osaan paketeista, joten tarkista asia varatessasi.' },
+    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 80–90 € Saariselälle. Kakslauttasessa kuljetus sisältyy vain kalleimpaan iglutyyppiin ja Muotkassa osaan paketeista, joten tarkista asia varatessasi.' },
     { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Rovaniemelle, oma hytti alkaen 59 €. Sieltä on bussilla 3–4 tuntia ja vuokra-autolla kolme. Hitaampi kuin lento Ivaloon.' },
   ],
   carRental: {
@@ -389,7 +389,7 @@ Auto a noleggio consigliata, gli chalet con cielo più scuro distano una breve g
   dayPlan: [
     { day: '01', title: 'Arrivo · igloo di vetro', body: 'IVL nel pomeriggio, transfer 30 min verso sud, check-in a Kakslauttanen / Star Arctic / Muotka. Sauna, cena, allerta aurora attivata.' },
     { day: '02', title: 'Ciaspolata nel parco UKK', body: 'Mezza giornata guidata in racchette da neve nel parco Urho Kekkonen, fiumi auriferi, crinali di betulle nane. Pranzo al rientro in struttura, pomeriggio libero.' },
-    { day: '03', title: 'Giornata husky + renne', body: 'Safari con gli husky al mattino e giro in slitta con le renne in un allevamento nel pomeriggio. La sera, sauna e tuffo nel ghiaccio, poi fuori a cercare l\'aurora se il cielo è sereno.' },
+    { day: '03', title: 'Giornata husky + renne', body: 'Safari con gli husky al mattino e giro in slitta con le renne in un allevamento nel pomeriggio. La sera, sauna e tuffo nell\'acqua gelata, poi fuori a cercare l\'aurora se il cielo è sereno.' },
     { day: '04', title: 'Mattina lenta · trasferimento a Inari', body: 'Ultima mattina in igloo, 50 min a nord fino al lago Inari per una giornata sámi al museo Siida. Volo serale da IVL o prolungare con una notte a Inari.' },
   ],
   heroH1: 'Igloo di vetro e alloggi a Saariselkä',
@@ -464,10 +464,10 @@ Huurauto aanbevolen, de beste donkere-hemel hutten liggen op een korte rit van d
 }
 
 const ja: DestinationBody = {
-  tagline: 'グラスイグルー、キャビン、クロスカントリーコース。北極圏の境界線から200km以上北、ウルホ・ケッコネン国立公園のすぐそばです。',
+  tagline: 'ガラスイグルー、キャビン、クロスカントリーコース。北極圏の境界線から200km以上北、ウルホ・ケッコネン国立公園のすぐそばです。',
   description: `サーリセルカはイナリ自治体にある村です。北極圏の境界線から200km以上北、森が開けたフェルに変わるあたりに位置します。村の東側からはウルホ・ケッコネン国立公園が始まり、2,550平方kmにわたってフェル、川、古い森が広がります。
 
-村は小さく、ホテル、レストラン、ゲレンデが近くに集まっています。イヴァロへ向かう道沿いと国立公園の縁にも、キャビンやグラスイグルーがあります。昼は村からハスキーぞりに出かけ、夜は専用サウナのあとでオーロラを眺められます。`,
+村は小さく、ホテル、レストラン、ゲレンデが近くに集まっています。イヴァロへ向かう道沿いと国立公園の縁にも、キャビンやガラスイグルーがあります。昼は村からハスキーぞりに出かけ、夜は専用サウナのあとでオーロラを眺められます。`,
   facts: [
     { label: 'UKK国立公園', value: '2,550平方km' },
     { label: '展望スポット', value: 'カウニスパー山' },
@@ -499,10 +499,10 @@ const ja: DestinationBody = {
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'ラップランドの首府、サンタクロース村、より整った設備。' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'ラップランドの大きなスキー村で、アクセスも便利です。' },
     // ja-only: /ja/glass-igloos on olemassa vain ja-lokaalissa (GlassIgloos.tsx)
-    { name: 'グラスイグルー比較', href: '/glass-igloos', blurb: 'カクスラウッタネンからレヴィまで、11施設を料金と場所で比較。' },
+    { name: 'ガラスイグルー比較', href: '/glass-igloos', blurb: 'カクスラウッタネンからレヴィまで、11施設を料金と場所で比較。' },
   ],
   anchorProperties: [
-    { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'グラスイグルーの歴史はここから始まりました。冬の宿泊は早めに予約しましょう。' },
+    { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'ガラスイグルーの歴史はここから始まりました。冬の宿泊は早めに予約しましょう。' },
     { name: 'Star Arctic Hotel', propertyQuery: 'Star Arctic Hotel', sid: 'destination_saariselka_star_arctic', note: 'カウニスパー山にあります。ガラス屋根の客室があり、サーリセルカ村を見渡せます。' },
     { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_saariselka_muotka', note: '川沿いの森の中に、客室、ログキャビン、ガラス屋根のAurora Cabinsがあります。ホテルが催行するサファリもあります。' },
     { name: 'サーリセルカのすべての宿泊施設', href: HOTEL_SEARCH_FOR('ja').saariselka, sid: 'destination_saariselka_all_search', note: 'Trip.comでサーリセルカの全宿を閲覧できます。' },
@@ -748,7 +748,7 @@ Byn är liten, och hotellen, restaurangerna och skidbacken ligger nära varandra
     { title: '200 km längdspår', body: 'Runt Saariselkä, Kiilopää och Kakslauttanen finns 200 km preparerade längdspår, så det är gott om plats.' },
   ],
   whenToGo: `Från slutet av augusti till början av april kan du se norrsken när himlen är klar. I mars är den oftare klar än under andra månader.
-December till mars är full vinter. I december är dagarna korta och blå, och i mars skiner solen redan många timmar om dagen.
+Från december till mars är det full vinter. I december är dagarna korta och blå, och i mars skiner solen redan många timmar om dagen.
 Midnattssolen varar från slutet av maj till omkring den 20 juli. Juli och augusti är tiden för vandring och kanotpaddling, och i september är myggen borta.`,
   howToGet: `Flyg till Ivalo (IVL), 25 min transfer. Daglig trafik från Helsingfors och säsongsvisa direktlinjer från Storbritannien och Centraleuropa.
 Från Helsingfors med nattåg till Rovaniemi plus 3 timmars bilresa, eller direkta charterflyg på vintern.

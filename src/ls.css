@@ -544,7 +544,7 @@ html:lang(ja) :is(small, dt, dd, .st-kausi, .st-pieni, .ev-ots-johdanto) { word-
    oikealta puolelta ja häivytetään tummansiniseen, jotta otsikko ei ole mökin päällä. Puhelimella kuva on otsikon yllä kuten muilla sivuilla. */
 @media (min-width: 1024px) {
   .st-hero--oikealle .st-hero-kuva { background: #14305A; }
-  .st-hero--oikealle .st-hero-kuva img { inset: 64px 0 auto auto; width: 66%; height: calc(100% - 64px); object-position: 0 0; -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .55) 9%, #000 20%); mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .55) 9%, #000 20%); }
+  .st-hero--oikealle .st-hero-kuva img { inset: 64px 0 auto auto; width: 66%; height: calc(100% - 64px); object-position: var(--oikealle, 0 0) !important; -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .55) 9%, #000 20%); mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .55) 9%, #000 20%); }
   .st-hero--oikealle .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .62) 0%, rgb(4 20 48 / .55) 38%, rgb(4 20 48 / .28) 50%, transparent 62%); }
 }
 @media (min-width: 1680px) { .st-hero--oikealle .st-hero-kuva img { width: 60%; } .st-hero--oikealle .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .62) 0%, rgb(4 20 48 / .55) 44%, rgb(4 20 48 / .2) 55%, transparent 66%); } }

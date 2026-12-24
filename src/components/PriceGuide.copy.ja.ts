@@ -8,9 +8,9 @@ const copy: PriceGuideCopy = {
   scale: { low: '手ごろ', high: '高め' },
   tiers: [
     {
-      name: 'グラスイグルー',
+      name: 'ガラスイグルー',
       examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
-      ctaLabel: 'グラスイグルーを探す',
+      ctaLabel: 'ガラスイグルーを探す',
     },
     {
       name: 'オーロラキャビン',

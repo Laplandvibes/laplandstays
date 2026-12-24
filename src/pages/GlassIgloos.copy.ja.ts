@@ -2,7 +2,7 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
 
 /**
  * ガラスイグルー比較 /ja/glass-igloos: moved here from GlassIgloos.tsx on 18.10.2026, when the
- * page got en + de versions. Brief: SISALTOBRIEFIT-20260813.md rivi 713 (`グラスイグルー`,
+ * page got en + de versions. Brief: SISALTOBRIEFIT-20260813.md rivi 713 (`ガラスイグルー`,
  * 480 hakua/kk). SERPin voittajilta puuttuu vertailutaulukko ja hinnat; tämä sivu tuo molemmat.
  *
  * Faktat: kohteiden omat sivut 15.8.2026, ja 18.10.2026 uudelleen (iglu-faktat-20261018.md).
@@ -22,8 +22,8 @@ const ja: GlassIgloosCopy = {
       'ラップランドのガラスイグルーを比較。ロヴァニエミ、サーリセルカ、イヴァロ・イナリ、レヴィの11施設の場所・最寄空港・1泊の目安を一覧にし、料金に含まれるもの、予約時期、曇った夜の過ごし方まで解説します。',
   },
   breadcrumbHome: 'ホーム',
-  breadcrumbPage: 'グラスイグルー比較',
-  keywords: ['グラスイグルー', 'グラスイグルー フィンランド', 'グラスイグルー ラップランド', 'オーロラ ホテル', 'カクスラウッタネン', 'レヴィ イグルー', 'サーリセルカ イグルー', 'ロヴァニエミ イグルー'],
+  breadcrumbPage: 'ガラスイグルー比較',
+  keywords: ['ガラスイグルー', 'ガラスイグルー フィンランド', 'ガラスイグルー ラップランド', 'オーロラ ホテル', 'カクスラウッタネン', 'レヴィ イグルー', 'サーリセルカ イグルー', 'ロヴァニエミ イグルー'],
   adBadge: '広告リンクを含みます',
   h1: 'ガラスイグルー比較',
   lead:
@@ -36,7 +36,7 @@ const ja: GlassIgloosCopy = {
     'ひとことで「ガラスイグルー」と呼ばれるものは、実際には三つに分かれます。1泊250〜1,500ユーロという大きな幅は、この型の違いと、キャビンの規模（2人用の小さなイグルーか、スイート級か）でほぼ説明できます。',
   typeCards: [
     {
-      title: '独立型のグラスイグルー',
+      title: '独立型のガラスイグルー',
       tagline: '一棟ずつ、屋根全体がガラス',
       body: '雪原に一棟ずつ建つ小さなキャビンで、ベッドの上の屋根全体、あるいは壁までがガラスです。サーリセルカのカクスラウッタネンが元祖として知られ、レヴィ近郊のLevin Iglutもこの型。横になったまま頭上の空をそのまま見上げられるのが利点で、価格帯はこの型が最上位に来ます。',
       forWho: '向いている方：オーロラを主目的にするカップル、写真を撮りたい方。',
@@ -50,7 +50,7 @@ const ja: GlassIgloosCopy = {
     {
       title: '雪のイグルー（スノーホテル）',
       tagline: '名前は似ていても、別の商品',
-      body: '雪と氷で毎冬造り直される客室で、室温は0〜−5 °C。ロヴァニエミ近郊のArctic SnowHotelの雪のホテルは毎年12月15日に開き、極寒対応の寝袋が用意され、5歳未満の宿泊は推奨されていません。グラスイグルーが「暖かい部屋から空を見る」体験なのに対し、こちらは「寒さの中で眠る」体験そのものが商品です。',
+      body: '雪と氷で毎冬造り直される客室で、室温は0〜−5 °C。ロヴァニエミ近郊のArctic SnowHotelの雪のホテルは毎年12月15日に開き、極寒対応の寝袋が用意され、5歳未満の宿泊は推奨されていません。ガラスイグルーが「暖かい部屋から空を見る」体験なのに対し、こちらは「寒さの中で眠る」体験そのものが商品です。',
       forWho: '向いている方：一晩の冒険がほしい方。多くの人は1泊で十分です。',
     },
   ],
@@ -82,7 +82,7 @@ const ja: GlassIgloosCopy = {
       name: 'Kakslauttanen Arctic Resort',
       area: 'サーリセルカ',
       airport: 'イヴァロ（IVL）約30分',
-      feature: '独立型グラスイグルーの元祖。イグルーとログシャレーの村',
+      feature: '独立型ガラスイグルーの元祖。イグルーとログシャレーの村',
       price: '冬501ユーロから（朝・夕食込み）、秋278ユーロから',
     },
     starArctic: {
@@ -124,7 +124,7 @@ const ja: GlassIgloosCopy = {
       name: 'Arctic SnowHotel & Glass Igloos',
       area: 'レヒトヤルヴィ（ロヴァニエミ市中心部から30分）',
       airport: 'ロヴァニエミ（RVN）約40分',
-      feature: 'グラスイグルー＋毎冬造り直す雪のホテル（12/15開始・室温0〜−5 °C）',
+      feature: 'ガラスイグルー＋毎冬造り直す雪のホテル（12/15開始・室温0〜−5 °C）',
       price: '要確認',
     },
     apukka: {
@@ -138,14 +138,14 @@ const ja: GlassIgloosCopy = {
       name: 'Santa’s Igloos Arctic Circle',
       area: 'サンタクロース村（ロヴァニエミ）',
       airport: 'RVN（5 km）',
-      feature: '加温ガラス天井のグラスイグルー71棟',
+      feature: '加温ガラス天井のガラスイグルー71棟',
       price: '要確認',
     },
     levinIglut: {
       name: 'Levin Iglut (Golden Crown)',
       area: 'レヴィ村から10 km・標高340 m',
       airport: 'キッティラ（KTT）',
-      feature: '独立型グラスイグルー。Superior / Prime Superior / Suiteの3クラス',
+      feature: '独立型ガラスイグルー。Superior / Prime Superior / Suiteの3クラス',
       price: '350ユーロから（地区の目安）',
     },
     northernLightsRanch: {
@@ -168,7 +168,7 @@ const ja: GlassIgloosCopy = {
       properties: [
         {
           name: 'Arctic SnowHotel & Glass Igloos（レヒトヤルヴィ）',
-          body: 'グラスイグルーは9月1日から、雪のホテルは12月15日から。市中心部から30分、空港から40分です。泊まらずに見たい場合は日中見学もあります（大人35ユーロ・2〜12歳17ユーロ、2026年8月確認）。',
+          body: 'ガラスイグルーは9月1日から、雪のホテルは12月15日から。市中心部から30分、空港から40分です。泊まらずに見たい場合は日中見学もあります（大人35ユーロ・2〜12歳17ユーロ、2026年8月確認）。',
         },
         {
           name: 'Apukka Resort',
@@ -176,7 +176,7 @@ const ja: GlassIgloosCopy = {
         },
         {
           name: 'Santa’s Igloos Arctic Circle',
-          body: 'サンタクロース村にあるグラスイグルーのホテルで、加温ガラス天井のイグルーが71棟あります。空港から5 kmです。',
+          body: 'サンタクロース村にあるガラスイグルーのホテルで、加温ガラス天井のイグルーが71棟あります。空港から5 kmです。',
         },
       ],
       outro:
@@ -192,7 +192,7 @@ const ja: GlassIgloosCopy = {
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
-          body: '独立型グラスイグルーの元祖。公式サイトの掲載では、冬の宿泊は朝食・夕食込みで1泊501ユーロから、秋の柔軟レートは278ユーロから（2026年8月確認）。オーロラのピーク期は8〜12カ月前に予約が埋まります。',
+          body: '独立型ガラスイグルーの元祖。公式サイトの掲載では、冬の宿泊は朝食・夕食込みで1泊501ユーロから、秋の柔軟レートは278ユーロから（2026年8月確認）。オーロラのピーク期は8〜12カ月前に予約が埋まります。',
         },
         {
           name: 'Star Arctic Hotel',
@@ -211,7 +211,7 @@ const ja: GlassIgloosCopy = {
           body: 'どちらもイナリ湖畔で、イヴァロ空港から約45分。どちらにも加温ガラス屋根のオーロラキャビンがあります。',
         },
       ],
-      outro: 'サーリセルカのグラスイグルーの目安は1泊400ユーロから、イナリ地区のオーロラキャビンは300ユーロからです。',
+      outro: 'サーリセルカのガラスイグルーの目安は1泊400ユーロから、イナリ地区のオーロラキャビンは300ユーロからです。',
       ctaLabel: 'サーリセルカの空室を検索',
       guideLinks: [
         { to: '/destinations/saariselka', label: 'サーリセルカのガイド' },
@@ -226,7 +226,7 @@ const ja: GlassIgloosCopy = {
       properties: [
         {
           name: 'Levin Iglut (Golden Crown)',
-          body: 'レヴィ村から10 km、標高340 mにある独立型グラスイグルー。客室はSuperior / Prime Superior / Suiteの3クラスで、リゾートは2026年9月1日にシーズンを再開します（公式サイト、2026年8月確認）。ピーク週は10〜12カ月前に満室になります。',
+          body: 'レヴィ村から10 km、標高340 mにある独立型ガラスイグルー。客室はSuperior / Prime Superior / Suiteの3クラスで、リゾートは2026年9月1日にシーズンを再開します（公式サイト、2026年8月確認）。ピーク週は10〜12カ月前に満室になります。',
         },
         {
           name: 'Northern Lights Ranch',
@@ -234,7 +234,7 @@ const ja: GlassIgloosCopy = {
         },
       ],
       outro:
-        'レヴィのグラスイグルーの目安は1泊350ユーロからです。イグルーは「体験」として値付けされているので、全泊をイグルーにするより、村のホテルやシャレーを拠点にイグルーを1〜2泊だけ組み込む構成が現実的です。昼はゲレンデ、最後の夜だけガラス屋根の下、という順番です。',
+        'レヴィのガラスイグルーの目安は1泊350ユーロからです。イグルーは「体験」として値付けされているので、全泊をイグルーにするより、村のホテルやシャレーを拠点にイグルーを1〜2泊だけ組み込む構成が現実的です。昼はゲレンデ、最後の夜だけガラス屋根の下、という順番です。',
       ctaLabel: 'レヴィの空室を検索',
       guideLinks: [{ to: '/destinations/levi', label: 'レヴィのガイド' }],
     },
@@ -281,7 +281,7 @@ const ja: GlassIgloosCopy = {
   itineraries: [
     {
       title: '3泊・ロヴァニエミ',
-      body: '1〜2泊目は市内またはサンタクロース村周辺で、Arktikum博物館とサファリ。3泊目に郊外のグラスイグルーへ移動して、最後の夜をオーロラ待ちに充てます。',
+      body: '1〜2泊目は市内またはサンタクロース村周辺で、Arktikum博物館とサファリ。3泊目に郊外のガラスイグルーへ移動して、最後の夜をオーロラ待ちに充てます。',
     },
     {
       title: '4泊・サーリセルカ',
@@ -344,7 +344,7 @@ const ja: GlassIgloosCopy = {
     },
     {
       title: '知らせてもらう仕組みを使う',
-      body: 'Aurora Village Ivaloのアプリ通知や、Arctic SnowHotelのグラスイグルーのオーロラアラームのように、オーロラが出たら知らせる仕組みを持つ施設があります。就寝後も知らせてもらえるかは仕組みによって違うため、予約前に確認する価値があります。日程を選べるなら、オーロラ・オーバルが春分の頃に最も活発になることを利用する手もあります。3月は統計上、出現率の高い月のひとつです。',
+      body: 'Aurora Village Ivaloのアプリ通知や、Arctic SnowHotelのガラスイグルーのオーロラアラームのように、オーロラが出たら知らせる仕組みを持つ施設があります。就寝後も知らせてもらえるかは仕組みによって違うため、予約前に確認する価値があります。日程を選べるなら、オーロラ・オーバルが春分の頃に最も活発になることを利用する手もあります。3月は統計上、出現率の高い月のひとつです。',
     },
     {
       title: '曇った夜の予定を先に決めておく',

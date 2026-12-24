@@ -52,7 +52,7 @@ const copy: PageCopy = {
         bullets: [
           'Sopii parhaiten ensikertalaisille ja porukoille, jotka haluavat ravintolat ja menoa mökin lähelle',
           'Kylän palvelut kävelymatkan päässä lähimmiltä mökkialueilta',
-          'Kittilän kenttä on noin 15 minuutin päässä, lyhin siirtymä näistä neljästä',
+          'Kittilän kenttä on noin 15 minuutin päässä, lyhin matka näistä neljästä',
         ],
         note: '',
         cta: 'Levin mökit · Lomarengas',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Milloin kannattaa pitää mökkiviikko',
     seasonLead: 'Mökille sopii jokainen vuodenaika, mutta loma on joka kerta erilainen.',
     seasons: [
-      { period: 'Joulukuu–maaliskuu', body: 'Täysi talvi. Joulukuussa rinteitä ja latuja avataan vielä lumitilanteen mukaan, ja yöt ovat pimeitä revontulille. Mökeillä on kova kysyntä, joten varaa ajoissa, jos haluat valita.' },
+      { period: 'Joulukuu–maaliskuu', body: 'Täysi talvi. Joulukuussa rinteitä ja latuja avataan vielä lumitilanteen mukaan, ja yöllä on tarpeeksi pimeää revontulille. Mökeillä on kova kysyntä, joten varaa ajoissa, jos haluat valita.' },
       { period: 'Huhtikuu', body: 'Kevätlaskettelua, pitkiä päiviä, kantavaa hankea ja aurinkolasikelejä terassilla. Monen mielestä hiihtovuoden paras aika.' },
       { period: 'Kesäkuu–elokuu', body: 'Valoisa kesä tuo vaellusta, kalastusta ja uintia mökkilaiturilta. Yötön yö kestää heinäkuun puoliväliin, ja illat ovat valoisia pitkälle elokuuhun. Rantamökit ovat parhaimmillaan.' },
       { period: 'Syyskuu–lokakuu', body: 'Ruskan aikaan tunturit hehkuvat punaisina ja kultaisina, ilma on raikas ja ensimmäiset revontulet palaavat, kun yöt pimenevät.' },

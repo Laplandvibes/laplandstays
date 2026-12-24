@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Wanneer u uw huisjesweek plant',
     seasonLead: 'Er is geen verkeerd seizoen voor een mökki, alleen verschillende:',
     seasons: [
-      { period: 'December tot maart', body: 'Volop winter. In december gaan pistes en loipes nog open, afhankelijk van de sneeuw, en de nachten zijn donker voor het noorderlicht. Huisjes zijn erg gewild, dus boek vroeg als u keuze wilt hebben.' },
+      { period: 'December tot maart', body: 'Volop winter. In december gaan pistes en loipes nog open, afhankelijk van de sneeuw, en de nachten zijn donker genoeg voor het noorderlicht. Huisjes zijn erg gewild, dus boek vroeg als u keuze wilt hebben.' },
       { period: 'April', body: 'Voorjaarsskiën: lange dagen, stevige sneeuw en zonnebrilweer op het terras. De lokale bevolking noemt het het best bewaarde geheim van het skijaar.' },
       { period: 'Juni tot augustus', body: 'Zomerlicht: wandelen, vissen en zwemmen vanaf de steiger van het huisje. De middernachtzon duurt tot half juli en de avonden blijven tot ver in augustus licht. Huisjes aan het meer zijn op hun best.' },
       { period: 'September tot oktober', body: 'Ruska, het herfstkleurenseizoen: de fjälls kleuren rood en goud, de lucht is scherp en het eerste noorderlicht keert terug aan de donkere hemel.' },

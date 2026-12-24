@@ -49,7 +49,7 @@ const copy: PageCopy = {
     seasonCards: [
       { title: 'Pic aurores, de novembre à mars', body: 'La période la plus sombre et la plus froide. À la latitude de Levi, d\'Ylläs et de Saariselkä, les aurores apparaissent environ une nuit claire sur deux. Réservez tôt un igloo de verre, surtout pour Noël et le Nouvel An.' },
       { title: 'Saison de ski, de décembre à avril', body: 'En novembre, Levi accueille le slalom de la Coupe du monde. De décembre à mars, les pistes de ski et de fond sont enneigées, et à Pâques la saison n\'est pas encore finie. En avril, la neige fond en commençant par le sud, mais elle tient sur les fjälls du nord.' },
-      { title: 'Soleil de minuit, de fin mai à mi-juillet', body: 'À Rovaniemi, le soleil ne se couche pas du 7 juin au 5 juillet environ, et à Levi du 28 mai au 15 juillet environ. Vous ne verrez pas d\'aurores à cette période, mais les chalets ont de la place et les prix sont plus bas qu\'en hiver.' },
+      { title: 'Soleil de minuit, de fin mai à mi-juillet', body: 'À Rovaniemi, le soleil ne se couche pas du 7 juin au 5 juillet environ, et à Levi du 28 mai au 15 juillet environ. Vous ne verrez pas d\'aurores à cette période, mais il reste de la place dans les chalets et les prix sont plus bas qu\'en hiver.' },
       { title: 'Ruska, de fin août à début octobre', body: 'Les bouleaux et les sorbiers virent au jaune et au rouge. En septembre, les nuits s\'assombrissent et les aurores reviennent. Les prix sont encore modérés.' },
     ],
   },

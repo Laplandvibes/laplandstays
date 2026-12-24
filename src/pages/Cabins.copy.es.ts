@@ -84,7 +84,7 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'La base de auroras del extremo norte',
-        body: 'La más septentrional de las cuatro, a unos 68° de latitud norte. Las auroras aparecen más o menos en una de cada dos noches despejadas, con la misma frecuencia que en Levi y en Ylläs y cerca del doble que en Kuusamo. El pueblo es compacto, y el parque nacional Urho Kekkonen empieza justo detrás. Hacia el este los fjäll continúan decenas de kilómetros sin una sola carretera.',
+        body: 'La más septentrional de las cuatro, a unos 68° de latitud norte. Las auroras aparecen más o menos en una de cada dos noches despejadas, con la misma frecuencia que en Levi y en Ylläs y cerca del doble que en Kuusamo. El pueblo es compacto, y el Parque Nacional Urho Kekkonen empieza justo detrás. Hacia el este los fjäll continúan decenas de kilómetros sin una sola carretera.',
         bullets: [
           'Ideal para: cazadores de auroras, aficionados a las raquetas y la naturaleza salvaje, y segundas visitas',
           'El aeropuerto de Ivalo queda a unos 25 minutos',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Cuándo hacer su semana de cabaña',
     seasonLead: 'No hay estación mala para un mökki, solo estaciones distintas:',
     seasons: [
-      { period: 'Diciembre a marzo', body: 'Pleno invierno. En diciembre las pistas de descenso y de fondo aún se van abriendo según la nieve, y las noches son oscuras para ver auroras. Hay mucha demanda de cabañas, así que reserve pronto si quiere elegir.' },
+      { period: 'Diciembre a marzo', body: 'Pleno invierno. En diciembre las pistas de descenso y de fondo aún se van abriendo según la nieve, y las noches son lo bastante oscuras para ver auroras. Hay mucha demanda de cabañas, así que reserve pronto si quiere elegir.' },
       { period: 'Abril', body: 'Esquí de primavera: días largos, nieve compacta y tiempo de gafas de sol en la terraza. Los locales lo llaman el secreto mejor guardado del año de esquí.' },
       { period: 'Junio a agosto', body: 'Luz de verano: senderismo, pesca y baños desde el muelle de la cabaña. El sol de medianoche dura hasta mediados de julio y los atardeceres se alargan hasta bien entrado agosto. Las cabañas junto al lago están en su mejor momento.' },
       { period: 'Septiembre a octubre', body: 'La ruska, la temporada del color otoñal: los fjäll se tiñen de rojo y oro, el aire es nítido y las primeras auroras vuelven a cielos oscuros.' },

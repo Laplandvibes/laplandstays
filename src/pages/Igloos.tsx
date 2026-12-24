@@ -136,7 +136,7 @@ const TABLE_ROWS: { label: string; glass: string; snow: string; village: string 
   },
   {
     label: 'Hintataso',
-    glass: 'Korkein, katso Kakslauttasen esimerkit alta',
+    glass: 'Kallein, katso Kakslauttasen esimerkit yltä',
     snow: 'Yleensä lasi-iglua edullisempi',
     village: 'Laaja haitari huonetyypin mukaan',
   },
@@ -312,7 +312,7 @@ export default function Igloos() {
         <Osio otsikko="Erot yhdellä silmäyksellä">
           <Vertailu otsikot={['', 'Lasi-iglu', 'Lumi-iglu', 'Igluhotelli']} palstat="1fr 1.1fr 1.1fr 1.1fr" rivit={TABLE_ROWS.map((r) => ({ nimi: r.label, solut: [r.glass, r.snow, r.village] }))} />
           <p className="st-pieni mt-3">
-            Lämpötila-, kausi- ja hintatiedot on tarkistettu kohteiden omilta sivuilta elokuussa 2026. Iglukohteet eivät pääsääntöisesti julkaise kiinteitä hinnastoja, vaan yökohtainen hinta näkyy varauskalenterista.
+            Lämpötila-, kausi- ja hintatiedot on tarkistettu kohteiden omilta sivuilta joulukuussa 2026. Iglukohteet eivät pääsääntöisesti julkaise kiinteitä hinnastoja, vaan yökohtainen hinta näkyy varauskalenterista.
           </p>
         </Osio>
 

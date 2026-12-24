@@ -11,7 +11,7 @@ const copy = {
     lead: 'Airports, the night train from Helsinki, bus and taxi prices, and when it pays to rent a car.',
     airportsEyebrow: 'By airport',
     airportsH2: 'Pick the airport, not the country',
-    airportsLead: 'Many people fly to Helsinki and then travel for another half a day. You can often avoid that, because in winter there are direct flights to Lapland from London, Paris, Amsterdam and Frankfurt.',
+    airportsLead: 'Many people fly to Helsinki and then travel for another half day. You can often avoid that, because in winter there are direct flights to Lapland from London, Paris, Amsterdam and Frankfurt.',
     servesLabel: 'Serves',
     routesLabel: 'Direct routes',
     busLabel: 'Bus',

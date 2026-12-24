@@ -84,7 +84,7 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'A base de auroras do extremo norte',
-        body: 'O mais setentrional dos quatro, a cerca de 68°N. A aurora aparece em cerca de uma a cada duas noites de céu limpo, com a mesma frequência que em Levi e Ylläs e cerca do dobro da de Kuusamo. O vilarejo é compacto, e o parque nacional Urho Kekkonen começa logo atrás. A leste, os fjäll seguem por dezenas de quilômetros sem uma única estrada.',
+        body: 'O mais setentrional dos quatro, a cerca de 68°N. A aurora aparece em cerca de uma a cada duas noites de céu limpo, com a mesma frequência que em Levi e Ylläs e cerca do dobro da de Kuusamo. O vilarejo é compacto, e o Parque Nacional Urho Kekkonen começa logo atrás. A leste, os fjäll seguem por dezenas de quilômetros sem uma única estrada.',
         bullets: [
           'Ideal para: caçadores de aurora, fãs de caminhada com raquetes e natureza selvagem, segundas visitas',
           'O aeroporto de Ivalo fica a uns 25 minutos',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Quando fazer sua semana de cabana',
     seasonLead: 'Não existe estação errada para um mökki, só estações diferentes:',
     seasons: [
-      { period: 'Dezembro a março', body: 'Inverno pleno. Em dezembro, as pistas e as trilhas ainda vão abrindo conforme a neve permite, e as noites são escuras, boas para a aurora. A procura por cabanas é grande, então reserve cedo se quiser escolher.' },
+      { period: 'Dezembro a março', body: 'Inverno pleno. Em dezembro, as pistas de descida e de cross-country ainda vão abrindo conforme a neve permite, e as noites são escuras o bastante para a aurora. A procura por cabanas é grande, então reserve cedo se quiser escolher.' },
       { period: 'Abril', body: 'Esqui de primavera: dias longos, neve firme e clima de óculos de sol no terraço. Os locais chamam de segredo mais bem guardado do ano de esqui.' },
       { period: 'Junho a agosto', body: 'Luz de verão: caminhadas, pesca e mergulhos do deque da cabana. O sol da meia-noite vai até meados de julho e os fins de tarde seguem claros por boa parte de agosto. As cabanas à beira de lago estão no melhor momento.' },
       { period: 'Setembro a outubro', body: 'A ruska, a estação das cores de outono: os fjäll ficam vermelhos e dourados, o ar é cortante e as primeiras auroras voltam aos céus escuros.' },

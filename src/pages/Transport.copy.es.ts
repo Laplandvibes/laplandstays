@@ -73,7 +73,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Helsinki todo el año, en invierno también Londres, París, Barcelona y Madrid', busPrice: '8 € · 15 min', taxiPrice: 'Unos 35–42 €' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Helsinki todo el año, en invierno también Londres, París, Ámsterdam, Frankfurt y Zúrich', busPrice: '13 € a Levi · 22–26 € a Ylläs', taxiPrice: 'Unos 55–90 € a Levi · 100–120 € a Ylläsjärvi · 140–150 € a Äkäslompolo' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsinki todo el año, en invierno también Londres, París, Frankfurt, Múnich, Viena y Zúrich', busPrice: '15 € a Saariselkä · 19 € a Kakslauttanen · a Inari solo traslado reservado', taxiPrice: 'Unos 80–90 € a Saariselkä · 130–140 € a Inari' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsinki todo el año, en invierno también Londres, París, Frankfurt, Múnich, Viena y Zúrich', busPrice: '15 € a Saariselkä · 19 € a Kakslauttanen · a Inari solo con traslado reservado', taxiPrice: 'Unos 80–90 € a Saariselkä · 130–140 € a Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) y los fjäll del extremo noroeste', routes: 'Vuelos chárter en invierno, sin vuelos regulares', busPrice: 'Solo traslado prereservado', taxiPrice: 'Pregunte el precio al reservar' },
     ],
   },

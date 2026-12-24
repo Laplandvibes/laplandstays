@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Quando fare la settimana in chalet',
     seasonLead: 'Non esiste una stagione sbagliata per un mökki, solo stagioni diverse:',
     seasons: [
-      { period: 'Da dicembre a marzo', body: "Pieno inverno. A dicembre le piste da discesa e da fondo aprono man mano che la neve lo permette, e le notti sono buie per l'aurora. Gli chalet sono molto richiesti, quindi prenoti presto se vuole poter scegliere." },
+      { period: 'Da dicembre a marzo', body: "Pieno inverno. A dicembre le piste da discesa e da fondo aprono man mano che la neve lo permette, e le notti sono abbastanza buie per vedere l'aurora. Gli chalet sono molto richiesti, quindi prenoti presto se vuole poter scegliere." },
       { period: 'Aprile', body: 'Sci primaverile: giornate lunghe, neve compatta e clima da occhiali da sole in terrazza. I locali lo chiamano il segreto meglio custodito dell\'anno sciistico.' },
       { period: 'Da giugno ad agosto', body: 'Luce estiva: escursioni, pesca e nuotate dal pontile dello chalet. Il sole di mezzanotte dura fino a metà luglio e le serate restano chiare fino ad agosto inoltrato. Gli chalet in riva al lago danno il meglio di sé.' },
       { period: 'Da settembre a ottobre', body: "La ruska, la stagione dei colori autunnali: i fjäll si tingono di rosso e oro, l'aria è tersa e le prime aurore tornano nei cieli bui." },

@@ -81,17 +81,17 @@ Levillä on helppo aloittaa Lapin-loma. Kittilän lentokentälle on 15 minuuttia
   ],
   highlights: [
     { title: 'Rinneasunnot Levitunturilla', body: 'Asunnosta pääsee suoraan gondoliin ja pitkille sinisille ja punaisille rinteille, jotka kiertävät tunturia.' },
-    { title: 'Kylä, jossa autoa ei tarvitse', body: 'Ravintolat, kahvilat ja kaupat ovat keskustassa kävelymatkan päässä toisistaan. Levillä on yli 60 ravintolaa.' },
+    { title: 'Kylä, jossa pärjää ilman autoa', body: 'Ravintolat, kahvilat ja kaupat ovat keskustassa kävelymatkan päässä toisistaan. Levillä on yli 60 ravintolaa.' },
     { title: 'Safarit lähtevät kylästä', body: 'Huskyt, moottorikelkat, porot, revontuliretket ja avantouinti lähtevät noutopisteistä kylän sisältä.' },
     { title: 'Pimeää taivasta vartin päässä', body: 'Aja 15 minuuttia pois kylästä, niin valot jäävät taakse. Esimerkiksi Levin Iglut on tunturin rinteessä noin 10 kilometrin päässä keskustan valoista.' },
     { title: 'Kesällä pyöräillään yöttömässä yössä', body: 'Toukokuun lopusta heinäkuun puoliväliin aurinko ei laske. Gondoli kulkee, ja alamäki- ja maastopyöräreitit ovat auki.' },
     { title: 'Maailmancup joka marraskuu', body: 'Alppihiihdon maailmancupin pujottelukausi alkaa Levi Black -rinteessä. Kisaviikolla majoituksella on kysyntää, joten varaa ajoissa.' },
   ],
-  whenToGo: `Joulukuusta maaliskuuhun on huippukausi, ja yöt ovat pimeitä revontulille. Rinteitä avataan lokakuusta alkaen säilölumella, ja huskysafarit alkavat, kun luonnonlunta on tarpeeksi.
+  whenToGo: `Joulukuusta maaliskuuhun on huippukausi, ja yöllä on tarpeeksi pimeää revontulille. Rinteitä avataan lokakuusta alkaen säilölumella, ja huskysafarit alkavat, kun luonnonlunta on tarpeeksi.
 Elokuun lopusta lokakuuhun näet ruskan ja syksyn ensimmäiset revontulet ilman ruuhkaa.
 Toukokuun lopusta heinäkuun puoliväliin aurinko ei laske, ja mökkiloma on ihan toisenlainen.`,
   howToGet: `Lennä Kittilään (KTT). Helsingistä lennetään ympäri vuoden, talvella suoraan myös Lontoosta, Pariisista, Amsterdamista, Frankfurtista ja Zürichistä.
-Kentältä Levin kylään on 15 km, ja matkan pääsee bussilla, taksilla tai vuokra-autolla.
+Kentältä Levin kylään on 15 km, ja perille pääsee bussilla, taksilla tai vuokra-autolla.
 Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.`,
   stayTypes: [
     'Lasikattoiset iglut ja villat, joissa näet revontulet sängystä. Yleensä 2–4 hengelle.',
@@ -115,19 +115,19 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
     { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Helsingistä lennetään ympäri vuoden, talvella suoraan myös Lontoosta, Pariisista, Amsterdamista, Frankfurtista ja Zürichistä. Kentältä Levin kylään on 15 km eli noin 15 minuuttia.' },
     { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € suuntaansa, noin 25 minuuttia. Bussi lähtee jokaisen saapuvan reittilennon jälkeen.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 55–90 € kylälle yhtiöstä riippuen. Kysy majoituksestasi, kuuluuko kuljetus hintaan.' },
-    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR myy yöjunaan kokonaisia hyttejä, hinta alkaen 59 €. Kolarista on noin tunnin kuljetus Leville. Kaunis tapa matkustaa talvella.' },
+    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR myy yöjunaan kokonaisia hyttejä, hinta alkaen 59 €. Kolarista on noin tunnin matka Leville. Kaunis tapa matkustaa talvella.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Nouto Kittilän lentokentältä (KTT)',
-    blurb: '15 min Levin kylään · talvirenkaat valmiina.',
+    blurb: '15 min Levin kylään · talvirenkaat valmiina',
   },
   dayPlan: [
     { day: '01', title: 'Saapuminen ja ensimmäinen lasku', body: 'Lento laskeutuu Kittilään iltapäivällä, ja kylään pääsee bussilla. Vuokraa varusteet Zero Pointista ja laske yksi helppo rinne ennen iltaa.' },
     { day: '02', title: 'Laskettelupäivä ja iltasauna', body: 'Hissit aukeavat klo 9.30. Lounas Tuikussa Levin huipulla, alas klo 15 ja sauna mökillä. Laita revontulihälytys päälle ennen nukkumaanmenoa.' },
     { day: '03', title: 'Huskysafari ja illallinen kylässä', body: 'Aamulla huskysafari, joka kannattaa varata hyvissä ajoin. Iltapäivä kylällä ja illalliseksi poroa Ravintola Ämmilässä. Selkeänä iltana revontulia voi katsella Levin huipulta.' },
-    { day: '04', title: 'Viimeinen yö lasi-iglussa', body: 'Aja vartti Utsuvaaraan ja yövy viimeinen yö lasi-iglussa. Päivällä sauna ja lepoa, kotiin aikaisella lennolla seuraavana aamuna.' },
+    { day: '04', title: 'Viimeinen yö lasi-iglussa', body: 'Aja vartti Utsuvaaraan ja vietä viimeinen yö lasi-iglussa. Päivällä saunaa ja lepoa, seuraavana aamuna aikaisella lennolla kotiin.' },
   ],
   heroH1: 'Levin majoitus',
   seoTitle: 'Levin majoitus. Hotellit, mökit ja iglut',
@@ -285,7 +285,7 @@ C'est une porte d'entrée facile vers la Laponie haut de gamme. L'aéroport de K
     { title: 'VTT de fjäll et soleil de minuit', body: 'De fin mai à la mi-juillet, le soleil ne se couche pas. La télécabine fonctionne, et il y a des parcours de VTT pour la descente et le cross-country.' },
     { title: 'Ouverture du slalom de Coupe du monde', body: 'C\'est sur la piste Levi Black que commence la saison de slalom de la Coupe du monde FIS de ski alpin. Pendant la semaine de course, les chambres sont très demandées, alors réservez tôt.' },
   ],
-  whenToGo: `La haute saison va de décembre à mars, avec des nuits sombres pour les aurores. Dès octobre, des pistes ouvrent sur de la neige stockée. Les safaris en traîneau de huskies commencent quand il y a assez de neige naturelle.
+  whenToGo: `La haute saison va de décembre à mars, avec des nuits assez sombres pour voir les aurores. Dès octobre, des pistes ouvrent sur de la neige stockée. Les safaris en traîneau de huskies commencent quand il y a assez de neige naturelle.
 De fin août à octobre, vous voyez les couleurs d'automne et les premières aurores, sans la foule.
 Entre fin mai et mi-juillet, le soleil ne se couche pas et les vacances en chalet prennent une tout autre allure.`,
   howToGet: `Prenez l'avion pour Kittilä (KTT). Il y a des vols depuis Helsinki toute l'année et, en hiver, aussi des vols directs depuis Londres, Paris, Amsterdam, Francfort et Zurich.
@@ -351,7 +351,7 @@ const it: DestinationBody = {
     { title: 'Mountain bike sul fjäll e sole di mezzanotte', body: 'Da fine maggio a metà luglio il sole non tramonta. La cabinovia è in funzione e ci sono percorsi per mountain bike, sia downhill sia cross-country.' },
     { title: 'Inaugurazione dello slalom di Coppa del Mondo', body: 'La stagione di slalom della Coppa del Mondo FIS di sci alpino comincia sulla pista Levi Black. Nella settimana delle gare le camere sono molto richieste, quindi prenoti presto.' },
   ],
-  whenToGo: `Da dicembre a marzo è alta stagione, con notti buie per vedere l'aurora. Le piste aprono da ottobre con la neve conservata dall'inverno precedente, e i safari con gli husky cominciano quando c'è abbastanza neve naturale.
+  whenToGo: `Da dicembre a marzo è alta stagione, con notti abbastanza buie per vedere l'aurora. Le piste aprono da ottobre con la neve conservata dall'inverno precedente, e i safari con gli husky cominciano quando c'è abbastanza neve naturale.
 Tra fine agosto e ottobre si vedono i colori dell'autunno e le prime aurore, senza folla.
 Da fine maggio a metà luglio il sole non tramonta, e una vacanza in chalet è tutta un'altra cosa.`,
   howToGet: `Si vola su Kittilä (KTT). Da Helsinki ci sono voli tutto l'anno, e in inverno ce ne sono di diretti anche da Londra, Parigi, Amsterdam, Francoforte e Zurigo.
@@ -417,7 +417,7 @@ Levi is een makkelijk startpunt voor een luxe reis door Lapland. De luchthaven v
     { title: 'Zomer-mountainbike en middernachtzon', body: 'Van eind mei tot half juli gaat de zon niet onder. De gondel draait en er zijn mountainbikeroutes voor downhill en crosscountry.' },
     { title: 'Wereldbeker slalom-opening', body: 'Op Levi Black begint het slalomseizoen van de FIS-wereldbeker alpineskiën. In de wedstrijdweek is er veel vraag naar kamers, dus boek op tijd.' },
   ],
-  whenToGo: `Het hoogseizoen loopt van december tot en met maart, met donkere nachten voor het noorderlicht. Vanaf oktober gaan de eerste pistes open met opgeslagen sneeuw, en de huskysafari's beginnen zodra er genoeg natuursneeuw ligt.
+  whenToGo: `Het hoogseizoen loopt van december tot en met maart, met nachten die donker genoeg zijn voor het noorderlicht. Vanaf oktober gaan de eerste pistes open met opgeslagen sneeuw, en de huskysafari's beginnen zodra er genoeg natuursneeuw ligt.
 Van eind augustus tot in oktober ziet u de herfstkleuren en het eerste noorderlicht, zonder de drukte.
 Tussen eind mei en half juli gaat de zon niet onder. Een vakantie in een huisje voelt dan heel anders.`,
   howToGet: `Vlieg naar Kittilä (KTT). Vanuit Helsinki zijn er het hele jaar vluchten, en in de winter vliegt u ook rechtstreeks vanuit Londen, Parijs, Amsterdam, Frankfurt en Zürich.
@@ -501,7 +501,7 @@ const ja: DestinationBody = {
     { name: 'Inari', href: '/destinations/inari', blurb: '人里離れた湖、サーミの伝統、深い北方の空。' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'フェルに建つグラスイグルー。クリスマスと年末年始は、数か月前、ときには1年前に予約する人も多くいます。' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'フェルに建つガラスイグルー。クリスマスと年末年始は、数か月前、ときには1年前に予約する人も多くいます。' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'レヴィ・フェルの斜面に立地。ゴンドラが玄関前に停まり、スキーは中庭から始まります。' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'レヴィの客室とさまざまな広さのアパートメント。全室に専用サウナ、ゲレンデまで約500m。' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'レヴィのタアロヴァーラに建つデザインヴィラ。24時間対応のコンシェルジュがいて、希望すればプライベートシェフも頼めます。' },
@@ -523,7 +523,7 @@ const ja: DestinationBody = {
     { day: '01', title: '到着・くつろぎ・軽く一本', body: '午後にKTT着、村へ送迎、Zero Pointでレンタル受け取り。日没前にやさしいコースを一本滑り、装備と脚を確かめます。' },
     { day: '02', title: '一日スキー・夜のサウナ', body: 'リフトは9:30に動き始めます。昼食はレヴィ山頂のTuikkuでとり、15:00までに下りてキャビンでサウナ。寝る前にオーロラアラートを設定しておきましょう。' },
     { day: '03', title: 'ハスキーサファリと村のディナー', body: '午前はハスキーサファリへ。早めに予約しておきましょう。午後は村で過ごし、夕食はレストランÄmmiläでトナカイ料理を。晴れた夜は、レヴィの山頂でオーロラを待ちます。' },
-    { day: '04', title: 'オーロラキャビンの夜・ゆったりした一日', body: '車で15分のUtsuvaaraへ移動し、最後の夜はグラスイグルーに泊まります。日中はサウナと休息にあて、翌朝の早い便で帰路につきます。' },
+    { day: '04', title: 'オーロラキャビンの夜・ゆったりした一日', body: '車で15分のUtsuvaaraへ移動し、最後の夜はガラスイグルーに泊まります。日中はサウナと休息にあて、翌朝の早い便で帰路につきます。' },
   ],
   heroH1: 'レヴィの宿泊',
   seoTitle: 'レヴィの宿泊｜ホテル、キャビン、イグルー',
@@ -549,7 +549,7 @@ Es una puerta de entrada sencilla al turismo de lujo en Laponia. El aeropuerto d
     { title: 'Bicicleta de montaña y sol de medianoche', body: 'De finales de mayo a mediados de julio el sol no se pone. La telecabina funciona y hay senderos para bicicleta de montaña, tanto de descenso como a campo través.' },
     { title: 'Apertura del eslalon de Copa del Mundo', body: 'La temporada de eslalon de la Copa del Mundo FIS de esquí alpino empieza en la pista Levi Black. Durante la semana de competición hay mucha demanda de habitaciones, así que reserve pronto.' },
   ],
-  whenToGo: `De diciembre a marzo es temporada alta, con noches oscuras para ver auroras. Las pistas abren desde octubre con nieve guardada del invierno anterior, y los safaris de huskys empiezan cuando hay suficiente nieve natural.
+  whenToGo: `De diciembre a marzo es temporada alta, con noches lo bastante oscuras para ver auroras. Las pistas abren desde octubre con nieve guardada del invierno anterior, y los safaris de huskys empiezan cuando hay suficiente nieve natural.
 Entre finales de agosto y octubre se ven los colores del otoño y las primeras auroras, sin aglomeraciones.
 Desde finales de mayo hasta mediados de julio el sol no se pone, y unas vacaciones en cabaña son algo completamente distinto.`,
   howToGet: `Vuele a Kittilä (KTT). Hay vuelos desde Helsinki todo el año y, en invierno, también directos desde Londres, París, Ámsterdam, Frankfurt y Zúrich.
@@ -615,7 +615,7 @@ const ptBR: DestinationBody = {
     { title: 'Mountain bike de fjäll e sol da meia-noite', body: 'Do fim de maio a meados de julho, o sol não se põe. A gôndola funciona, e há trilhas de mountain bike para downhill e cross-country.' },
     { title: 'Abertura do slalom da Copa do Mundo', body: 'A temporada de slalom da Copa do Mundo FIS de Esqui Alpino começa na pista Levi Black. Na semana das provas os quartos são muito procurados, então reserve cedo.' },
   ],
-  whenToGo: `A alta temporada vai de dezembro a março, com noites escuras para a aurora. As pistas abrem a partir de outubro com neve armazenada, e os safáris de huskies começam assim que há neve natural suficiente.
+  whenToGo: `A alta temporada vai de dezembro a março, com noites escuras o bastante para a aurora. As pistas abrem a partir de outubro com neve armazenada, e os safáris de huskies começam assim que há neve natural suficiente.
 Do fim de agosto a outubro, você vê as cores do outono e as primeiras auroras, sem multidão.
 O sol não se põe do fim de maio a meados de julho, e as férias numa cabana ganham um clima completamente diferente.`,
   howToGet: `Voe até Kittilä (KTT). Há voos de Helsinque o ano todo e, no inverno, também voos diretos de Londres, Paris, Amsterdã, Frankfurt e Zurique.
@@ -686,7 +686,7 @@ const zhCN: DestinationBody = {
 到了5月下旬至7月中旬，太陽整天不落，小屋假期的感覺完全不同。`,
   howToGet: `搭機前往基蒂萊（KTT）。赫爾辛基全年都有航班，冬季還有倫敦、巴黎、阿姆斯特丹、法蘭克福和蘇黎世的直飛航班。
 萊維村距機場15公里，可搭巴士、計程車或租車前往。
-也可以從赫爾辛基搭夜車到Kolari，從那裡到萊維約1小時。`,
+也可以從赫爾辛基搭夜車到科拉里，從那裡到萊維約1小時。`,
   stayTypes: [
     '極光玻璃別墅。玻璃屋頂臥室，提供地平線到地平線的天空視野，通常入住2–4人。',
     '山間滑入式木屋。入住6–10人，配私人桑拿，常有戶外熱水浴缸和裝備烘乾室。',
@@ -709,7 +709,7 @@ const zhCN: DestinationBody = {
     { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '全年都有航班從赫爾辛基飛來，冬季還可從倫敦、巴黎、阿姆斯特丹、法蘭克福和蘇黎世直飛。距萊維村15公里，約15分鐘。' },
     { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元，約25分鐘。每班定期航班抵達後都有巴士發車。' },
     { mode: 'car', label: '計程車或預訂接送', detail: '到村裡約55–90歐元，各家公司價格不同。請向住宿業者確認是否包含接送。' },
-    { mode: 'train', label: '至Kolari的夜班列車', detail: '芬蘭國鐵（VR）夜車的臥鋪包廂以整間出售，59歐元起。從Kolari到萊維約1小時。冬季搭火車前往，是很美的旅行方式。' },
+    { mode: 'train', label: '至Kolari的夜班列車', detail: '芬蘭國鐵（VR）夜車的臥鋪包廂以整間出售，59歐元起。從科拉里到萊維約1小時。冬季搭火車前往，是很美的旅行方式。' },
   ],
   carRental: {
     href: CARS_FOR('zh-CN').fromKittila,

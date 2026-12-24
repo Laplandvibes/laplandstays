@@ -3,7 +3,7 @@ import type { Copy } from './Locations.copy.types'
 const copy: Copy = {
     eyebrow: 'ラップランドでの宿泊先',
     h2: '4つの目的地、4つの異なる旅',
-    lead: '簡単なアクセスと村の生活ならレヴィ。静けさならユッラス。オーロラ下のグラスイグルーならサーリセルカ。多くの旅行者が到達できない極北の静けさならイナリ。',
+    lead: '簡単なアクセスと村の生活ならレヴィ。静けさならユッラス。オーロラ下のガラスイグルーならサーリセルカ。多くの旅行者が到達できない極北の静けさならイナリ。',
     checkAvailability: '空室を確認',
     guideTo: (name: string) => `${name}のガイド`,
     locations: [
@@ -23,7 +23,7 @@ const copy: Copy = {
         name: 'サーリセルカ',
         tagline: '北極への入り口',
         description: 'ウルホ・ケッコネン国立公園に隣接し、北極圏の境界線から200km以上北にあります。Kakslauttanen、Star Arctic、Muotkaがここにあるので、ガラス屋根の下で眠りたいなら、サーリセルカは自然な選択です。',
-        highlights: ['グラスイグルー地帯', '国立公園へのアクセス', '深いオーロラゾーン'],
+        highlights: ['ガラスイグルー地帯', '国立公園へのアクセス', '深いオーロラゾーン'],
       },
       {
         name: 'イナリ',

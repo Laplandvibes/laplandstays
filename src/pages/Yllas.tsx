@@ -5,7 +5,7 @@ const en: DestinationBody = {
   tagline: "Finland’s longest ski runs, two small villages and cabins in a quiet forest. Ylläs suits those who come to Lapland for peace.",
   description: `Ylläs has the biggest vertical drop of any ski resort in Finland, 464 metres, and the longest downhill slopes in the country. It is in the municipality of Kolari, about 115 km north of the Arctic Circle, on the edge of Pallas-Yllästunturi National Park.
 
-Two small villages, Ylläsjärvi on the south side and Äkäslompolo on the north, book-end the fell. There is no single resort core: premium cabins are spread through the forest and along the lakes, giving Ylläs its reputation as the calmer, more nature-forward alternative to Levi.`,
+Ylläsjärvi is on the south side of the fell and Äkäslompolo on the north. There is no shared centre, and the cabins are spread through the forest and along the lakes. That makes Ylläs calmer than Levi.`,
   facts: [
     { label: 'Longest run', value: '3 km' },
     { label: 'Cross-country tracks', value: '330 km' },
@@ -91,7 +91,7 @@ Huhtikuun alku on kevättalvea. Päivät ovat pitkiä, hanget kirkkaita ja rinte
 Syyskuussa näet ruskan. Alkukesästä heinäkuun puoliväliin aurinko ei laske, ja tuntureilla voi vaeltaa läpi yön.`,
   howToGet: `Lennä Kittilään (KTT). Kentältä on Ylläsjärvelle noin 35 minuuttia ja Äkäslompoloon noin 50 minuuttia.
 Myös Rovaniemen kenttä (RVN) käy, ajomatka on noin 175 km eli kaksi ja puoli tuntia.
-Kolarin juna-asemalta on 40 minuuttia. Yöjuna Helsingistä ottaa mukaan myös auton.`,
+Kolarin juna-asemalta on 40 minuutin matka. Helsingistä tulevaan yöjunaan voi ottaa mukaan myös auton.`,
   stayTypes: [
     'Hirsimökit tunturin juurella 4–8 hengelle. Puusauna, takka ja usein palju.',
     'Huvilat Äkäslompolon ja Kesänkijärven rannalla. Oma ranta ja talvella avanto.',
@@ -113,7 +113,7 @@ Kolarin juna-asemalta on 40 minuuttia. Yöjuna Helsingistä ottaa mukaan myös a
   transport: [
     { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Sama kenttä kuin Levillä. Äkäslompoloon on 50 km eli noin 50 minuuttia ja Ylläsjärvelle 35 km eli noin 35 minuuttia.' },
     { mode: 'bus', label: 'Lentokenttäbussi Ylläkselle', detail: '22–26 € suuntaansa, noin 50 minuuttia. Talvella bussi lähtee lentojen mukaan.' },
-    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR myy yöjunaan kokonaisia hyttejä, hinta alkaen 59 €. Kolarista Ylläkselle on 35 km, ja matkan pääsee bussilla tai taksilla.' },
+    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR myy yöjunaan kokonaisia hyttejä, hinta alkaen 59 €. Kolarista Ylläkselle on 35 km, ja perille pääsee bussilla tai taksilla.' },
     { mode: 'car', label: 'Taksi Kittilän kentältä', detail: 'Noin 100–120 € Ylläsjärvelle ja 140–150 € Äkäslompoloon. Hinta on sama 1–4 hengelle.' },
   ],
   carRental: {
@@ -137,7 +137,7 @@ const de: DestinationBody = {
   tagline: 'Finnlands längste Skipisten, zwei kleine Dörfer und Hütten im stillen Wald. Ylläs passt zu allen, die in Lappland Ruhe suchen.',
   description: `Ylläs hat mit 464 Metern den größten Höhenunterschied aller finnischen Skigebiete und die längsten Abfahrten des Landes. Es liegt in der Gemeinde Kolari, rund 115 km nördlich des Polarkreises, am Rand des Pallas-Yllästunturi-Nationalparks.
 
-Zwei kleine Dörfer, Ylläsjärvi im Süden und Äkäslompolo im Norden, flankieren das Fjäll. Es gibt keinen zentralen Resort-Kern: Premium-Hütten verteilen sich durch den Wald und entlang der Seen, was Ylläs den Ruf als ruhigere, naturnähere Alternative zu Levi einbringt.`,
+Ylläsjärvi liegt auf der Südseite des Fjälls, Äkäslompolo auf der Nordseite. Ein gemeinsames Zentrum gibt es nicht, die Hütten liegen verteilt im Wald und an den Seen. Deshalb ist es in Ylläs ruhiger als in Levi.`,
   facts: [
     { label: 'Längste Abfahrt', value: '3 km' },
     { label: 'Loipennetz', value: '330 km' },
@@ -203,7 +203,7 @@ const ko: DestinationBody = {
   tagline: '핀란드에서 가장 긴 슬로프, 작은 마을 두 곳, 조용한 숲속 캐빈. 윌래스는 고요함을 찾아 라플란드에 오는 분께 어울립니다.',
   description: `윌래스는 표고차가 464m로 핀란드 스키 리조트 가운데 가장 크고, 핀란드에서 가장 긴 다운힐 슬로프가 있습니다. 콜라리 자치체에 속하며, 북극권에서 북쪽으로 약 115km 떨어진 Pallas-Yllästunturi 국립공원 가장자리에 있습니다.
 
-남쪽의 윌래스야르비(Ylläsjärvi), 북쪽의 애캐슬롬폴로(Äkäslompolo). 두 개의 작은 마을이 봉우리를 사이에 두고 마주봅니다. 단일 리조트 단지는 없으며, 프리미엄 캐빈은 숲과 호숫가에 흩어져 있어 윌래스에 '레비보다 조용하고 자연 중심적인 대안'이라는 평판을 안깁니다.`,
+산 남쪽에는 윌래스야르비(Ylläsjärvi), 북쪽에는 애캐슬롬폴로(Äkäslompolo) 마을이 있습니다. 두 마을이 함께 쓰는 중심가는 없고, 캐빈은 숲과 호숫가에 흩어져 있습니다. 그래서 윌래스는 레비보다 조용합니다.`,
   facts: [
     { label: '가장 긴 슬로프', value: '3km' },
     { label: '크로스컨트리 코스', value: '330km' },
@@ -269,7 +269,7 @@ const fr: DestinationBody = {
   tagline: "Les plus longues pistes de Finlande, deux petits villages et des chalets dans une forêt silencieuse. Ylläs convient à ceux qui viennent chercher le calme en Laponie.",
   description: `Ylläs a le plus grand dénivelé de toutes les stations de ski de Finlande, 464 mètres, et les plus longues pistes de descente du pays. La station se trouve dans la commune de Kolari, à environ 115 km au nord du cercle polaire arctique, en lisière du parc national Pallas-Yllästunturi.
 
-Deux petits villages, Ylläsjärvi côté sud et Äkäslompolo côté nord, encadrent le fjäll. Pas de noyau-station unique : les chalets premium s'éparpillent dans la forêt et le long des lacs, ce qui vaut à Ylläs sa réputation d'alternative plus calme et plus proche de la nature que Levi.`,
+Ylläsjärvi se trouve au sud du fjäll et Äkäslompolo au nord. Il n'y a pas de centre commun, et les chalets sont dispersés dans la forêt et le long des lacs. C'est pourquoi Ylläs est plus calme que Levi.`,
   facts: [
     { label: 'Plus longue piste', value: '3 km' },
     { label: 'Réseau de ski de fond', value: '330 km' },
@@ -335,7 +335,7 @@ const it: DestinationBody = {
   tagline: 'Le piste più lunghe della Finlandia, due piccoli paesi e chalet in un bosco silenzioso. Ylläs è per chi viene in Lapponia in cerca di tranquillità.',
   description: `Ylläs ha il dislivello più grande di tutte le stazioni sciistiche finlandesi, 464 metri, e le piste da discesa più lunghe del Paese. Si trova nel comune di Kolari, circa 115 km a nord del Circolo Polare, ai margini del parco nazionale Pallas-Yllästunturi.
 
-Due piccoli paesi, Ylläsjärvi a sud e Äkäslompolo a nord, fanno da quinte al fjäll. Non c'è un unico cuore-resort: gli chalet premium si distribuiscono nel bosco e lungo i laghi, conferendo a Ylläs la fama di alternativa più tranquilla e più vicina alla natura rispetto a Levi.`,
+Ylläsjärvi si trova a sud del fjäll e Äkäslompolo a nord. Non c'è un centro comune, e gli chalet sono sparsi nel bosco e lungo i laghi. Per questo Ylläs è più tranquilla di Levi.`,
   facts: [
     { label: 'Pista più lunga', value: '3 km' },
     { label: 'Piste da fondo', value: '330 km' },
@@ -401,7 +401,7 @@ const nl: DestinationBody = {
   tagline: "De langste pistes van Finland, twee kleine dorpen en huisjes in een stil bos. Ylläs past bij wie voor de rust naar Lapland komt.",
   description: `Ylläs heeft met 464 meter het grootste hoogteverschil van alle skigebieden in Finland, en ook de langste afdalingen van het land. Het ligt in de gemeente Kolari, ongeveer 115 km ten noorden van de Poolcirkel, aan de rand van het nationaal park Pallas-Yllästunturi.
 
-Twee kleine dorpen, Ylläsjärvi aan de zuidkant en Äkäslompolo aan de noordkant, flankeren het fjäll. Er is geen centrale resortkern: premium hutten liggen verspreid in het bos en langs de meren, wat Ylläs zijn reputatie geeft van rustiger, natuurgerichter alternatief voor Levi.`,
+Ylläsjärvi ligt aan de zuidkant van de fjäll en Äkäslompolo aan de noordkant. Een gezamenlijk centrum is er niet, en de huisjes liggen verspreid in het bos en langs de meren. Daarom is Ylläs rustiger dan Levi.`,
   facts: [
     { label: 'Langste afdaling', value: '3 km' },
     { label: 'Loipes', value: '330 km' },
@@ -467,7 +467,7 @@ const ja: DestinationBody = {
   tagline: 'フィンランド最長のコース、二つの小さな村、静かな森のキャビン。ユッラスは、安らぎを求めてラップランドを訪れる人に向いています。',
   description: `ユッラスの標高差は464mで、フィンランドのスキー場のなかで最大です。国内で最も長いダウンヒルコースもここにあります。所在地はコラリ自治体で、北極圏の境界線から約115km北、パッラス・ユッラストゥントゥリ国立公園のすぐそばです。
 
-南側のユッラスヤルヴィと北側のアカスロンポロという2つの小さな村が山を挟むように立ち、明確なリゾート中心部はありません。プレミアムキャビンは森の中や湖畔に点在し、レヴィよりも静かで自然志向だという評価をユッラスにもたらしています。`,
+フェルの南側にユッラスヤルヴィ、北側にアカスロンポロがあります。共通の中心街はなく、キャビンは森の中や湖畔に点在しています。そのため、ユッラスはレヴィより静かです。`,
   facts: [
     { label: '最長ゲレンデ', value: '3km' },
     { label: 'クロスカントリーコース', value: '330km' },
@@ -533,7 +533,7 @@ const es: DestinationBody = {
   tagline: 'Las pistas más largas de Finlandia, dos pueblos pequeños y cabañas en un bosque silencioso. Ylläs es para quien viene a Laponia en busca de tranquilidad.',
   description: `Ylläs tiene el mayor desnivel de todas las estaciones de esquí de Finlandia, 464 metros, y las pistas de descenso más largas del país. Está en el municipio de Kolari, a unos 115 km al norte del Círculo Polar Ártico, al borde del Parque Nacional Pallas-Yllästunturi.
 
-Dos pequeños pueblos, Ylläsjärvi al sur y Äkäslompolo al norte, flanquean el fjäll. No hay un núcleo único de estación: las cabañas premium se reparten por el bosque y junto a los lagos, lo que ha dado a Ylläs su fama de alternativa más tranquila y naturalista frente a Levi.`,
+Ylläsjärvi está al sur del fjäll y Äkäslompolo, al norte. No hay un centro común, y las cabañas se reparten por el bosque y junto a los lagos. Por eso Ylläs es más tranquilo que Levi.`,
   facts: [
     { label: 'Pista más larga', value: '3 km' },
     { label: 'Pistas de fondo', value: '330 km' },
@@ -599,7 +599,7 @@ const ptBR: DestinationBody = {
   tagline: 'As pistas de esqui mais longas da Finlândia, duas pequenas vilas e cabanas numa floresta silenciosa. Ylläs combina com quem vai à Lapônia em busca de sossego.',
   description: `Ylläs tem o maior desnível entre as estações de esqui da Finlândia, 464 metros, e as pistas de descida mais longas do país. Fica no município de Kolari, cerca de 115 km ao norte do Círculo Polar Ártico, na borda do Parque Nacional Pallas-Yllästunturi.
 
-Duas pequenas vilas, Ylläsjärvi ao sul e Äkäslompolo ao norte, emolduram o fjäll. Não há um núcleo único de estação: as cabanas premium se espalham pela floresta e à beira dos lagos, dando a Ylläs sua fama de alternativa mais tranquila e voltada à natureza em relação a Levi.`,
+Ylläsjärvi fica ao sul do fjäll e Äkäslompolo, ao norte. Não há um centro em comum, e as cabanas se espalham pela floresta e à beira dos lagos. Por isso Ylläs é mais tranquila do que Levi.`,
   facts: [
     { label: 'Pista mais longa', value: '3 km' },
     { label: 'Pistas de esqui cross-country', value: '330 km' },
@@ -623,7 +623,7 @@ A estação ferroviária de Kolari fica a 40 minutos. O trem noturno de Helsinqu
   stayTypes: [
     'Cabanas de tronco nas encostas florestadas do fjäll, 4–8 hóspedes, sauna a lenha, lareira, frequentemente com hot tub.',
     'Vilas à beira dos lagos Äkäslompolo e Kesänkijärvi, costa privativa e buraco para banho no gelo no inverno.',
-    'Cabanas e apartamentos ao lado da estação de esqui, no lado de Ylläsjärvi, com menos gente que em Levi. Dos dois vilarejos são cerca de 4 km até as pistas.',
+    'Cabanas e apartamentos ao lado da estação de esqui, no lado de Ylläsjärvi, com menos gente que em Levi. Das duas vilas são cerca de 4 km até as pistas.',
     'Lodges em meio à natureza selvagem, projetados por arquitetos, na borda do parque nacional. Silêncio sem abrir mão do conforto.',
   ],
   siblings: [
@@ -665,7 +665,7 @@ const zhCN: DestinationBody = {
   tagline: '芬蘭最長的雪道、兩座小村莊，還有靜謐森林中的小屋。如果您來拉普蘭是為了尋求寧靜，於拉斯很適合您。',
   description: `於拉斯的垂直落差為464公尺，是芬蘭所有滑雪度假區中最大的，全國最長的下山雪道也在這裡。它位於科拉里境內，在北極圈以北約115公里，緊鄰帕拉斯-於拉斯通圖里國家公園。
 
-兩座小村莊。南面的於拉斯耶爾維和北面的阿卡斯隆波洛。分別坐落在山的兩端。這裡沒有單一的度假村中心：高檔小屋散佈於森林與湖畔之間，使於拉斯贏得了比萊維更安靜、更親近自然的口碑。`,
+於拉斯耶爾維在山的南側，阿卡斯隆波洛在北側。兩村之間沒有共同的中心，小屋散佈在森林裡和湖畔。因此於拉斯比萊維更安靜。`,
   facts: [
     { label: '最長雪道', value: '3公里' },
     { label: '越野雪道', value: '330公里' },
@@ -731,7 +731,7 @@ const sv: DestinationBody = {
   tagline: 'Finlands längsta nedfarter, två små byar och stugor i en tyst skog. Ylläs passar dig som åker till Lappland för lugnet.',
   description: `Ylläs har den största fallhöjden av alla skidorter i Finland, 464 meter, och landets längsta nedfarter. Orten ligger i Kolari kommun, omkring 115 km norr om polcirkeln, i kanten av Pallas-Yllästunturi nationalpark.
 
-Två små byar ramar in fjället: Ylläsjärvi på södra sidan och Äkäslompolo på den norra. Någon samlad ortskärna finns inte: premiumstugorna ligger utspridda i skogen och längs sjöarna, vilket har gett Ylläs ryktet som det lugnare, mer naturnära alternativet till Levi.`,
+På fjällets södra sida ligger Ylläsjärvi och på den norra Äkäslompolo. Något gemensamt centrum finns inte, utan stugorna ligger utspridda i skogen och längs sjöarna. Därför är Ylläs lugnare än Levi.`,
   facts: [
     { label: 'Längsta nedfarten', value: '3 km' },
     { label: 'Längdspår', value: '330 km' },
@@ -746,7 +746,7 @@ Två små byar ramar in fjället: Ylläsjärvi på södra sidan och Äkäslompol
     { title: 'Norrskensstranden i Äkäslompolo', body: 'Sjön öppnar sig mot norr, och byns ljus har du bakom dig, så norrskenet syns bra från isen.' },
     { title: 'Fjällvandring på sommaren', body: 'Vandringsleden mellan Ylläs och Pallas är omkring 70 km lång. Den går upp på tre fjäll och genom vidsträckta skogar däremellan. I juli är det ljust hela natten, och i september ser du höstfärger och norrsken.' },
   ],
-  whenToGo: `December till mars är full vinter. Det finns gott om snö, och norrskenet syns under klara nätter.
+  whenToGo: `Från december till mars är det full vinter. Det finns gott om snö, och norrskenet syns under klara nätter.
 I början av april är det vårvinter. Dagarna är långa, snön lyser vit och backarna är fortfarande i bra skick.
 I september kommer höstfärgerna. Från försommaren till mitten av juli går solen inte ner, och du kan vandra på fjället hela natten.`,
   howToGet: `Flyg till Kittilä (KTT). Från flygplatsen är det ungefär 35 minuter till Ylläsjärvi och ungefär 50 minuter till Äkäslompolo.

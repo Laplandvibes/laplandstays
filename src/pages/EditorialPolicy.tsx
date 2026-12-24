@@ -86,7 +86,7 @@ export default function EditorialPolicy() {
         <Paneeli otsikko={ui.reviewerH2} pikku={ui.reviewerEyebrow}>
           <h3 className="st-valiotsikko mt-0">Vesa Pesola</h3>
           <p className="st-kausi mb-3">{pilkuin(ui.reviewerRole, lang)}</p>
-          <div className="st-teksti"><p>{ui.reviewerBody1} <a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a>, {ui.reviewerBody2}</p></div>
+          <div className="st-teksti"><p>{ui.reviewerBody1} <a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a>{lang === 'ja' || lang === 'zh-CN' ? '。' : '. '}{ui.reviewerBody2.charAt(0).toUpperCase() + ui.reviewerBody2.slice(1)}</p></div>
         </Paneeli>
 
         <Paneeli otsikko={ui.corrH2} pikku={ui.corrEyebrow}>

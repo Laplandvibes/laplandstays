@@ -6,7 +6,7 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  * ICEHOTEL and Hokkaido), アークティックスノーホテル 210, スノービレッジ 210, スノーホテル 50. The title (28 chars:
  * Japanese titles are cut at about 30) leads with アイスホテル・氷のホテル and names フィンランド, because アイスホテル
  * alone means Sweden; フィンランド・ラップランド is in the h1, the description and the breadcrumb.
- * Prose uses the glass-igloo page's words: 雪のホテル, グラスイグルー, 送迎, サンタクロース村. Property and brand
+ * Prose uses the glass-igloo page's words: 雪のホテル, ガラスイグルー, 送迎, サンタクロース村. Property and brand
  * names stay in Latin script; their katakana search forms appear only in `keywords`.
  * Number gate: EN number words are kanji where idiomatic (三か所, 二人用, 一室); months are written as N月 (locale
  * date format), every other digit is the EN source's. Partner in arctic.ctaNote: Trip.com.
@@ -41,8 +41,8 @@ const ja: IceHotelsCopy = {
       '5歳未満の子どもの宿泊は推奨されていません。',
     ],
     glassNote: [
-      '同じ施設には暖房付きのグラスイグルーもあり、こちらは9月1日から営業しています。当サイトの',
-      { to: '/glass-igloos', label: 'グラスイグルー比較ページ' },
+      '同じ施設には暖房付きのガラスイグルーもあり、こちらは9月1日から営業しています。当サイトの',
+      { to: '/glass-igloos', label: 'ガラスイグルー比較ページ' },
       'で、ほかの10施設と比較しています。',
     ],
     ctaLabel: '料金と空室を見る',
@@ -72,7 +72,7 @@ const ja: IceHotelsCopy = {
   nightEyebrow: '予約の前に',
   nightH2: '雪の中で過ごす一夜とは',
   night: [
-    { title: '室温は氷点下のまま', body: 'Arctic SnowHotelの客室は一晩中0〜−5 °C、Lucky Ranchでは常に0 °Cを下回ります。この寒さこそが体験の中身です。暖房の効いた部屋なら、それは雪のホテルではなくグラスイグルーです。' },
+    { title: '室温は氷点下のまま', body: 'Arctic SnowHotelの客室は一晩中0〜−5 °C、Lucky Ranchでは常に0 °Cを下回ります。この寒さこそが体験の中身です。暖房の効いた部屋なら、それは雪のホテルではなくガラスイグルーです。' },
     { title: '暖かさは寝袋が頼り', body: 'Arctic SnowHotelでは極寒対応の寝袋が、Lucky Ranchでは暖かい寝袋と湯たんぽが用意されています。自分で持っていく必要はありません。' },
     { title: 'すぐ隣に暖かい部屋がある', body: 'Arctic SnowHotelには暖かいSnowhotel Loungeとサウナが、Lucky Ranchにはイグルーの隣に暖かいベースキャンプがあります。夜中に寒さがつらくなっても、移れる場所があります。' },
     { title: '子ども連れの場合', body: 'Arctic SnowHotelは、5歳未満の子どもが雪の客室に泊まることを推奨していません。Lucky Ranchは、健康な大人と子どもにイグルーを勧めています。SnowVillageは年齢に関する規定を案内していないので、予約の前に問い合わせてください。' },
@@ -121,9 +121,9 @@ const ja: IceHotelsCopy = {
   nextH2: '寒い夜は一晩で十分という方へ',
   next: [
     [
-      'グラスイグルーは、ベッドの上に空が広がる暖房付きの客室です。当サイトの',
-      { to: '/glass-igloos', label: 'グラスイグルー比較ページ' },
-      'では、グラスイグルーの11施設を比べています。',
+      'ガラスイグルーは、ベッドの上に空が広がる暖房付きの客室です。当サイトの',
+      { to: '/glass-igloos', label: 'ガラスイグルー比較ページ' },
+      'では、ガラスイグルーの11施設を比べています。',
     ],
     [
       '残りの日程の宿は、',

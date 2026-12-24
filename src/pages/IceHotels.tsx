@@ -12,7 +12,7 @@ import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import type { IceHotelsCopy, IceStayCopy } from './IceHotels.copy.types'
 import enCopy from './IceHotels.copy.en'
 import { Nuoli, Osio, OsionOtsikko, Paneeli, RikasTeksti, Vertailu, Ylaosa } from '../components/osat/osat'
-import { pilkuin, sido } from '../components/osat/apu'
+import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
 
 /**
  * Ice and snow hotels in Finnish Lapland, /ice-hotels in all 12 languages (tehtävä C, 22.10.2026).
@@ -159,7 +159,7 @@ export default function IceHotels() {
           <Vertailu
             otsikot={[c.visitHeaders.name, c.visitHeaders.place, c.visitHeaders.season, c.visitHeaders.what]}
             palstat="1.1fr 1fr 1.1fr 2fr"
-            rivit={c.visits.map((v) => ({ nimi: v.name, solut: [v.place, v.season, v.what] }))}
+            rivit={c.visits.map((v) => ({ nimi: v.name, solut: [v.place, sidoLuvut(v.season), v.what] }))}
           />
         </Osio>
 

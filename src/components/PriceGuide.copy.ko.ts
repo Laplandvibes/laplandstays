@@ -35,7 +35,7 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: '예약 팁.',
-    pre: '칵슬라우타넨과 레빈 이글루트는 인기 있는 주간부터 ',
+    pre: 'Kakslauttanen과 Levin Iglut은 인기 있는 주간부터 ',
     strong: '먼저 찹니다',
     post: '. 겨울에 이글루에 묵고 싶다면 나머지 일정보다 먼저 예약하세요.',
   },

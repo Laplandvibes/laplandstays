@@ -27,8 +27,8 @@ Neither village is a large resort. Pyhä has 15 slopes and Luosto 10, each villa
     { title: 'The highest summits', body: 'Noitatunturi (540 m) and Ukko-Luosto (514 m) are the highest summits in the chain.' },
   ],
   whenToGo: `Both resorts open their slopes in late November. Pyhä’s season runs to early May and Luosto’s to early April.
-Statistically, the northern lights are most likely from mid-August to mid-April; Luosto's aurora alert and fell-top camera tell you when to look up.
-The Amethyst Mine's winter tours run from 1 November 2026 to 18 April 2027, daily from 1 December to 28 March (closed on 24 December).`,
+Statistically, the northern lights are most likely from mid-August to mid-April; Luosto’s aurora alert and fell-top camera tell you when to look up.
+The Amethyst Mine’s winter tours run from 1 November 2026 to 18 April 2027, daily from 1 December to 28 March (closed on 24 December).`,
   howToGet: `Fly to Rovaniemi (RVN). Buses run from the airport to Luosto and on to Pyhä four times a day in winter and twice a day in summer.
 By train, take the night train from Helsinki to Kemijärvi; buses run from Kemijärvi station to Pyhä, about 47 km away.
 By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from Torvinen), and Rovaniemi to Pyhä via Kemijärvi about 130 km. A bus also runs between the two villages.`,
@@ -105,7 +105,7 @@ Kumpikaan kylä ei ole suuri matkailukeskus. Pyhällä on 15 rinnettä ja Luosto
   ],
   whenToGo: `Rinteet avataan kummassakin marraskuun lopussa. Pyhän kausi jatkuu toukokuun alkuun ja Luoston huhtikuun alkupuolelle.
 Tilastollisesti revontulia näkee todennäköisimmin elokuun puolivälistä huhtikuun puoliväliin. Luoston revontulihälytys ja tunturikamera kertovat, milloin kannattaa katsoa taivaalle.
-Ametistikaivoksen talvikierroksia on 1.11.2026–18.4.2027, ja 1.12.–28.3. joka päivä (paitsi 24.12.).`,
+Ametistikaivoksen talvikierroksia järjestetään 1.11.2026–18.4.2027, ja 1.12.–28.3. niitä on joka päivä (paitsi 24.12.).`,
   howToGet: `Lennä Rovaniemelle (RVN). Lentoasemalta kulkee bussi Luostolle ja edelleen Pyhälle talvella neljästi ja kesällä kahdesti päivässä.
 Yöjuna kulkee Helsingistä Kemijärvelle, josta on bussiyhteys Pyhälle (noin 47 km).
 Autolla Rovaniemeltä Luostolle on noin 115 km (valtatietä 4 pohjoiseen ja Torvisesta tietä 962) ja Rovaniemeltä Kemijärven kautta Pyhälle noin 130 km. Kylien välillä kulkee myös bussi.`,
@@ -252,7 +252,7 @@ const ja: DestinationBody = {
   highlights: [
     { title: 'Isokuru渓谷と滝', body: '公園で最大の渓谷Isokuruは、深さ220 m。高さ17 mの滝が、深さ12 mの澄んだPyhänkasteenlampi池に落ちています。池での遊泳と滝への接近は禁止されています。' },
     { title: 'Lampivaaraアメジスト鉱山', body: '一般の人が見学できる、世界でも数少ない宝石鉱山の一つで、ルオストから約5 km。見学者は一人ひとり自分のアメジストを掘ります。冬のツアーは2026年11月1日から2027年4月18日まで。Ukko-Luostoの駐車場から出るツアーは大人78ユーロで、自家用車の乗り入れは認められていないため、鉱山の送迎で移動します。' },
-    { title: '一つの山並みに二つのスキー場', body: 'ピュハはコース15本、リフト9基、標高差280 m。ルオストはコース10本、リフト4基です。シーズンは11月下旬に始まり、ピュハは5月上旬、ルオストは4月上旬まで続きます。' },
+    { title: '一つの山並みに二つのスキー場', body: 'ピュハはコース15本、リフト9基、標高差280m。ルオストはコース10本、リフト4基です。シーズンは11月下旬に始まり、ピュハは5月上旬、ルオストは4月上旬まで続きます。' },
     { title: 'ルオストのオーロラアラート', body: 'ルオストには独自のオーロラセンサーがあり、無料のリアルタイムアラートを受け取れます。ルオストの山頂に設置されたカメラは、空の様子を昼夜を問わずライブ配信しています。' },
     { title: 'Ukko-Luostoの古い森', body: 'Ukko-LuostoとLampivaaraの南西側の森は一度も伐採されたことがなく、樹齢は最大400年に達します。' },
     { title: '最も高い頂', body: 'Noitatunturiは標高540 m、Ukko-Luostoは514 mで、この山並みで最も高い頂です。' },
@@ -566,7 +566,7 @@ const ko: DestinationBody = {
     { title: '가장 높은 봉우리', body: '능선에서 가장 높은 봉우리는 해발 540m의 Noitatunturi와 514m의 Ukko-Luosto입니다.' },
   ],
   whenToGo: `두 곳 모두 11월 말에 슬로프를 엽니다. 퓌해의 시즌은 5월 초까지, 루오스토의 시즌은 4월 초까지입니다.
-통계적으로 오로라를 볼 가능성이 가장 높은 시기는 8월 중순부터 4월 중순까지입니다. 루오스토의 오로라 알림과 펠 정상 카메라가 언제 하늘을 올려다볼지 알려 줍니다.
+통계적으로 오로라를 볼 가능성이 가장 높은 시기는 8월 중순부터 4월 중순까지입니다. 루오스토의 오로라 알림과 산 정상 카메라가 언제 하늘을 올려다볼지 알려 줍니다.
 자수정 광산의 겨울 투어는 2026년 11월 1일부터 2027년 4월 18일까지이며, 12월 1일부터 3월 28일까지는 매일 운영합니다(12월 24일 휴무).`,
   howToGet: `비행기로는 로바니에미 공항(RVN)으로 갑니다. 공항에서 루오스토를 거쳐 퓌해까지 가는 버스가 겨울에는 하루 네 번, 여름에는 하루 두 번 다닙니다.
 기차로는 헬싱키에서 케미야르비까지 야간열차를 탑니다. 케미야르비역에서 약 47km 떨어진 퓌해까지 버스가 다닙니다.

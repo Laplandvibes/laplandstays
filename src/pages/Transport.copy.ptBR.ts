@@ -51,7 +51,7 @@ const copy: PageCopy = {
     noTitle: 'Não, pule o carro se',
     noList: [
       'Está hospedado na vila de Levi (tudo a pé, transporte de safári te buscando na porta)',
-      'O hotel cuida do transfer do aeroporto, então pergunte ao reservar',
+      'O hotel cuida do traslado do aeroporto, então pergunte ao reservar',
       'É um casal em uma única hospedagem, ônibus + táxi sai mais barato',
       'Não tem experiência de direção no inverno e as estradas podem estar a –30 °C de gelo',
     ],
@@ -73,7 +73,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Barcelona e Madri', busPrice: '€ 8 · 15 min', taxiPrice: 'Cerca de € 35–42' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Amsterdã, Frankfurt e Zurique', busPrice: '€ 13 para Levi · € 22–26 para Ylläs', taxiPrice: 'Cerca de € 55–90 para Levi · € 100–120 para Ylläsjärvi · € 140–150 para Äkäslompolo' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Frankfurt, Munique, Viena e Zurique', busPrice: '€ 15 para Saariselkä · € 19 para Kakslauttanen · para Inari, só transfer reservado com antecedência', taxiPrice: 'Cerca de € 80–90 para Saariselkä · € 130–140 para Inari' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Frankfurt, Munique, Viena e Zurique', busPrice: '€ 15 para Saariselkä · € 19 para Kakslauttanen · para Inari, só com traslado reservado antes', taxiPrice: 'Cerca de € 80–90 para Saariselkä · € 130–140 para Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) e os fjäll do extremo noroeste', routes: 'Voos charter no inverno, sem voos regulares', busPrice: 'Apenas transfer reservado com antecedência', taxiPrice: 'Pergunte o preço ao reservar' },
     ],
   },

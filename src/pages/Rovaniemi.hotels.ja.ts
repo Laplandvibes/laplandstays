@@ -34,8 +34,8 @@ const ja: RovaniemiHotelsCopy = {
     {
       title: 'サンタクロース村と北極圏線',
       items: [
-        { key: 'santaClausHolidayVillage', note: 'サンタクロース村の中、北極圏線上。コテージ、スイート、グラスイグルーのコテージがあり、すべて専用サウナ付き。' },
-        { key: 'santasIgloosArcticCircle', note: 'サンタクロース村にある北向きのグラスイグルー。各棟にオーロラアラームがあり、空港まで5 km。' },
+        { key: 'santaClausHolidayVillage', note: 'サンタクロース村の中、北極圏線上。コテージ、スイート、ガラスイグルーのコテージがあり、すべて専用サウナ付き。' },
+        { key: 'santasIgloosArcticCircle', note: 'サンタクロース村にある北向きのガラスイグルー。各棟にオーロラアラームがあり、空港まで5 km。' },
         { key: 'arcticTreeHouse', note: '森の斜面に建つ、壁一面がガラスのスイート。サンタパークから100 m、サンタクロース村から2.2 km。' },
         { key: 'novaSkyland', note: 'すべての客室とキャビンに専用サウナがあります。サンタクロース村まで約300 m、空港から車で5分。' },
         { key: 'glassResort', note: 'サンタクロース村内の森に建つ、専用サウナと屋外ホットタブ付きのガラス張りアパートメント。' },
@@ -44,8 +44,8 @@ const ja: RovaniemiHotelsCopy = {
     {
       title: '郊外',
       items: [
-        { key: 'apukka', note: '二つの湖に挟まれた原野に建つグラスイグルー。市街から18 kmで、リゾートが運行するシャトルバスで中心部と結ばれています。' },
-        { key: 'arcticSnowHotel', note: '12月15日から営業する雪と氷のホテルと、360度のガラス屋根を備えた暖房付きグラスイグルー。中心部から26 km。' },
+        { key: 'apukka', note: '二つの湖に挟まれた原野に建つガラスイグルー。市街から18 kmで、リゾートが運行するシャトルバスで中心部と結ばれています。' },
+        { key: 'arcticSnowHotel', note: '12月15日から営業する雪と氷のホテルと、360度のガラス屋根を備えた暖房付きガラスイグルー。中心部から26 km。' },
         { key: 'invisibleForest', note: 'オウナス川沿いに建つ、専用サウナ、屋外ホットタブ、キッチン付きのミラーガラス張りのスイート。中心部から車で10分足らず。' },
         { key: 'silverBirch', note: 'Oikarainen近くの湖畔に、地上3 mの高さのガラスキャビンがわずか5棟。宿泊は連泊プランで販売されています。' },
       ],

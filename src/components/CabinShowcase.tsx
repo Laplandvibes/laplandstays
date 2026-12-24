@@ -54,6 +54,20 @@ export type ShowcaseCopy = {
   dataNote: string
 }
 
+/** Linkki kumppanin sivulle, kun oma mökkilista on jo vieressä. Ei lukumäärää: päivittäisen syötteen ja oman listan luvut eroavat muutamalla. */
+const LOMARENKAALLA: Record<Lang, string> = {
+  fi: 'Alueen mökit Lomarenkaalla', en: 'The area on Lomarengas', de: 'Die Region bei Lomarengas', sv: 'Området hos Lomarengas', nl: 'Het gebied bij Lomarengas',
+  fr: 'La région chez Lomarengas', it: 'La zona su Lomarengas', es: 'La zona en Lomarengas', 'pt-BR': 'A região na Lomarengas',
+  ja: 'Lomarengasでこのエリアを見る', ko: 'Lomarengas에서 이 지역 보기', 'zh-CN': '在Lomarengas查看此地區',
+}
+/** Saman talon asunnot (Levi Star West A ja B) ovat samalla kuvalla: nostoihin niistä vain yksi. */
+const talo = (nimi: string) => nimi.replace(/(\s+(?:[A-ZÅÄÖ]{1,2}\s?\d*|\d+[a-zA-Z]?))+$/, '')
+const eriTalot = (mokit: Mokki[], n: number) => {
+  const nahty = new Set<string>()
+  const eri = mokit.filter((m) => { const t = talo(m.name); if (nahty.has(t)) return false; nahty.add(t); return true })
+  return [...eri, ...mokit.filter((m) => !eri.includes(m))].slice(0, n)
+}
+
 const TABS: ApiKey[] = ['levi', 'yllas', 'ruka', 'saariselka']
 const CARDS_SHOWN = 6
 
@@ -120,8 +134,8 @@ export default function CabinShowcase({ copy, areaNames, lang, areaHrefs, areaLi
   const sidTab = tab.replace(/-/g, '_')
   const group = isStatic(tab) ? staticGroups[tab] : undefined
   const cabins = isStatic(tab)
-    ? (group?.cabins ?? []).slice(0, CARDS_SHOWN)
-    : data ? (data.groups[tab] ?? []).slice(0, CARDS_SHOWN) : []
+    ? eriTalot(group?.cabins ?? [], CARDS_SHOWN)
+    : data ? eriTalot(data.groups[tab] ?? [], CARDS_SHOWN) : []
   const total = isStatic(tab) ? group?.total ?? 0 : data?.totals[tab] ?? 0
   const ready = isStatic(tab) ? !!group : !!data
   const moreHref = buildLomarengasUrl(MORE_AREA[tab], `cabin_more_${sidTab}`, lang)
@@ -155,7 +169,7 @@ export default function CabinShowcase({ copy, areaNames, lang, areaHrefs, areaLi
           <div className="st-mokit-ala">
             {areaHrefs?.[tab] && areaLinkLabel && <Link to={areaHrefs[tab]!} className="ev-nappi">{areaLinkLabel}<Nuoli /></Link>}
             <a href={moreHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', `cabin_more_${sidTab}`, moreHref)} className={areaHrefs?.[tab] && areaLinkLabel ? 'ev-linkki' : 'ev-nappi ev-nappi--toinen'}>
-              {copy.browseAll.replace('{count}', nf.format(total))}<Nuoli suunta="ulos" />
+              {areaHrefs?.[tab] && areaLinkLabel ? LOMARENKAALLA[lang] : copy.browseAll.replace('{count}', nf.format(total))}<Nuoli suunta="ulos" />
             </a>
             <p className="st-pieni">
               {group && staticNote

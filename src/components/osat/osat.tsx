@@ -77,7 +77,7 @@ export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, 
   const pitka = typeof johdanto === 'string' && johdanto.length + (johdanto.match(/[\u3000-\u9fff\uac00-\ud7af]/g)?.length ?? 0) > 150;
   const pitkaOtsikko = typeof otsikko === 'string' && otsikko.length > 36;
   return (
-    <section className={`st-hero st-hero--iso${etusivu ? '' : ' st-hero--sivu'}${pitka ? ' st-hero--pitka' : ''}${pitkaOtsikko ? ' st-hero--pitkaotsikko' : ''}${k.oikealle ? ' st-hero--oikealle' : ''}`}>
+    <section className={`st-hero st-hero--iso${etusivu ? '' : ' st-hero--sivu'}${pitka ? ' st-hero--pitka' : ''}${pitkaOtsikko ? ' st-hero--pitkaotsikko' : ''}${k.oikealle ? ' st-hero--oikealle' : ''}`} style={k.oikealle ? ({ '--oikealle': k.oikealle } as CSSProperties) : undefined}>
       <div className="st-hero-kuva">
         <picture>
           {k.puhelin && <source media="(max-width: 639.98px)" srcSet={k.puhelin} type="image/webp" />}

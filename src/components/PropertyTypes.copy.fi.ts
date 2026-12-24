@@ -24,7 +24,7 @@ const copy: Copy = {
       {
         title: 'Puumajat ja design-erämaakohteet',
         short: 'Kaunis huone keskellä metsää.',
-        body: 'Arctic TreeHouse Hotel, Muotka ja Nellim on suunniteltu maisemaa varten. Paljon puuta, isot ikkunat ja metsä ympärillä.',
+        body: 'Arctic TreeHouse Hotel, Muotka ja Nellim on suunniteltu maiseman ehdoilla. Paljon puuta, isot ikkunat ja metsä ympärillä.',
       },
     ],
   }
