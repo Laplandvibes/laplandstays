@@ -523,7 +523,10 @@ html:lang(ja) :is(small, dt, dd, .st-kausi, .st-pieni, .ev-ots-johdanto) { word-
 .st-lista-loppu > p { max-width: 86ch; font-size: 17px; line-height: 1.6; }
 .st-lista-loppu > .ev-linkki { min-height: 44px; }
 .st-sivu[data-lataa] .st-hero :is(.st-levy-johdanto, .ev-nappi--teko) { visibility: hidden; }
-@media (max-width: 639.98px) { .st-hero--pitkaotsikko .st-levy h1 { font-size: clamp(27px, 7.7vw, 31px); line-height: 1.1; } }
+@media (max-width: 639.98px) {
+  .st-hero .st-levy h1 { font-size: min(clamp(31px, 9.2vw, 40px), calc((100vw - 38px) / var(--pisin, 8))); }
+  .st-hero--pitkaotsikko .st-levy h1 { font-size: min(clamp(27px, 7.7vw, 31px), calc((100vw - 38px) / var(--pisin, 8))); line-height: 1.1; }
+}
 /* Pitkä pääotsikko (yli 36 merkkiä) pienempänä ja leveämmässä palstassa: enintään kaksi tai kolme riviä myös 2560 px:n näytöllä. */
 @media (min-width: 1024px) { .st-hero--pitkaotsikko .st-levy h1 { font-size: clamp(42px, 3.5vw, 56px); } }
 @media (min-width: 1280px) { .st-hero--pitkaotsikko .st-levy { max-width: 760px; } }

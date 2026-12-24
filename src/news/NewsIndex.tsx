@@ -1,4 +1,4 @@
-import { use } from 'react';
+import { use, type CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { ARTICLES, loadAllTexts, loadUi } from './registry';
@@ -6,6 +6,7 @@ import type { Lang } from '../i18n/useLang';
 import NewsCard from './NewsCard';
 import { NewsChrome, SITE, useNewsHead } from './site';
 import { sido } from './sido';
+import { pisinPala } from '../components/osat/apu';
 import type { NewsMeta } from './types';
 
 const KUVIEN_TEKIJAT: Partial<Record<Lang, string>> & { en: string } = {
@@ -34,6 +35,7 @@ export default function NewsIndex() {
   const lang = useLang();
   const to = useLocalePath();
   const ui = use(loadUi(lang));
+  const otsikko = sido(ui.index.h1).replace(/ (?=\S{1,6}$)/, '\u00a0');
   const texts = use(loadAllTexts(lang));
   const { featured, cols } = layoutFor(ARTICLES.length);
   const [first, ...rest] = ARTICLES;
@@ -76,7 +78,7 @@ export default function NewsIndex() {
             <nav className="nwa-aihe" aria-label="Breadcrumb">
               <Link to={to('/')}>{ui.ui.home}</Link> <span className="nwl-erotin" aria-hidden="true">›</span> <span aria-current="page">{ui.section}</span>
             </nav>
-            <h1 className="nwa-otsikko">{sido(ui.index.h1).replace(/ (?=\S{1,6}$)/, '\u00a0')}</h1>
+            <h1 className="nwa-otsikko" style={{ '--pisin': pisinPala(otsikko) } as CSSProperties}>{otsikko}</h1>
             <p className="nwa-johdanto">{sido(ui.index.lead)}</p>
           </header>
 

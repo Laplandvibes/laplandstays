@@ -27,3 +27,9 @@
 .nw.nw.nw :is(h1, h2, h3) { text-wrap: balance; }
 /* Romaanisten kielten ja hollannin pitkät otsikot mahtuvat puhelimella enintään neljälle riville (sama koko kuin saksassa). */
 @media (max-width: 639.98px) { .nwa.nwa h1.nwa-otsikko:is(:lang(es), :lang(pt), :lang(fr), :lang(it), :lang(nl)) { font-size: 32px; } }
+/* Otsikon pisin sana mahtuu aina riville (--pisin, components/osat/apu.ts). */
+@media (max-width: 639.98px) {
+  .nwa.nwa h1.nwa-otsikko[style*='--pisin'] { font-size: min(var(--nwa-koko, 36px), calc((100vw - 38px) / var(--pisin, 8))); }
+  .nwa.nwa h1.nwa-otsikko:is(:lang(de), :lang(es), :lang(pt), :lang(fr), :lang(it), :lang(nl)) { --nwa-koko: 32px; }
+  .nwa.nwa h1.nwa-otsikko:is(:lang(ja), :lang(zh), :lang(ko)) { --nwa-koko: 30px; }
+}

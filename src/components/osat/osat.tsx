@@ -3,7 +3,7 @@ import type { CSSProperties, ReactNode } from 'react';
 import { johdantoPitka } from '../../shared/uusiIlme/johdanto';
 import { YLAKUVAT, type Korttikuva, type Ylakuva, type YlakuvaTunnus } from '../../data/kuvat';
 import { KuvanTekija } from '../KuvienTekijat';
-import { sido, sidoLuvut, taustat, toistaa, type Vari } from './apu';
+import { pisinPala, sido, sidoLuvut, taustat, toistaa, type Vari } from './apu';
 
 /**
  * Sivujen yhteiset osat hubin järjestelmästä (shared/uusiIlme/osat.css, luokat ev-*). Majoitussivustojen omat tyylit ovat
@@ -91,7 +91,7 @@ export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, 
           {murut && <div className="st-murut">{murut}</div>}
           <div>
             {ylarivi && <p className="st-ylarivi">{ylarivi}</p>}
-            <h1>{typeof otsikko === 'string' ? sido(otsikko, 18) : otsikko}</h1>
+            <h1 style={typeof otsikko === 'string' ? ({ '--pisin': pisinPala(sido(otsikko, 18)) } as CSSProperties) : undefined}>{typeof otsikko === 'string' ? sido(otsikko, 18) : otsikko}</h1>
           </div>
           {children && <div className="st-teko">{children}</div>}
           {johdanto && <p className="st-levy-johdanto">{typeof johdanto === 'string' ? sido(johdanto, 28) : johdanto}</p>}

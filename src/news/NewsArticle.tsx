@@ -1,10 +1,11 @@
-import { use } from 'react';
+import { use, type CSSProperties } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { ARTICLE_BY_SLUG, ARTICLES, loadAllTexts, loadText, loadUi } from './registry';
 import { formatDate, readingTime, shortDate } from './format';
 import Prose from './Prose';
 import { sido } from './sido';
+import { pisinPala } from '../components/osat/apu';
 import { KuvanTekija } from './kuvaEmbed';
 import { JakoLoppu, TekijaRivi } from './TekijaRivi';
 import { NewsAds, NewsChrome, NotFoundPage, SITE, useNewsHead } from './site';
@@ -74,7 +75,7 @@ function ArticleView({ meta }: { meta: NewsMeta }) {
         <div className="nwa-sailio">
           <header className="nwa-alku">
             <p className="nwa-aihe"><Link to={uutiset}>{ui.section}</Link></p>
-            <h1 className="nwa-otsikko">{sido(text.title)}</h1>
+            <h1 className="nwa-otsikko" style={{ '--pisin': pisinPala(sido(text.title)) } as CSSProperties}>{sido(text.title)}</h1>
             <p className="nwa-johdanto">{sido(text.dek)}</p>
             <TekijaRivi
               lang={lang}

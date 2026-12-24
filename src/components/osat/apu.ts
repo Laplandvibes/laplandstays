@@ -27,6 +27,15 @@ export const sidoLuvut = (t: string): string => t
 export const sido = (t: string, raja = 15): string => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? sidoLuvut(t) : sidoLuvut(t)
   .replace(/(\S+) (\S+)$/, (koko, a: string, b: string) => (a.length + b.length <= raja ? `${a}\u00a0${b}` : koko)));
 
+/** Merkin leveys em-yksiköissä, Schibsted Grotesk 760 (mitattu puhelimen kuvista, ei alle todellisen). */
+const merkinLeveys = (c: string): number => (/[mwMW@]/.test(c) ? 0.87 : /[ijlI.,:;'’!|]/.test(c) ? 0.28 : /[tfr()\-–]/.test(c) ? 0.38 : c === '\u00a0' ? 0.24 : /\p{Lu}/u.test(c) ? 0.68 : 0.57);
+/**
+ * Otsikon pisin katkeamaton pala em-yksiköissä. Puhelimella otsikon koko sovitetaan sen mukaan (ls.css --pisin), jotta sana ei katkea
+ * keskeltä ("Accommodation Type / s"). Kiina, japani ja korea rivittyvät merkkien välistä, joten niille riittää perusarvo.
+ */
+export const pisinPala = (t: string): number => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? 8
+  : Math.max(1, ...t.split(/[ \u00ad\u200b]|(?<=[-–/])(?!\u2060)/).map((p) => [...p.replace(/\u2060/g, '')].reduce((w, c) => w + merkinLeveys(c), 0))));
+
 /** Onko jokin nimi liian pitkä puolikkaaseen puhelimen riviin? Kiinan, japanin ja korean merkki on leveämpi. */
 const LEVEA = /[\u3000-\u9fff\uac00-\ud7af]/g;
 const pitka = (nimet: readonly string[], raja: number) => nimet.some((n) => n.length + (n.match(LEVEA)?.length ?? 0) * 0.8 > raja);
