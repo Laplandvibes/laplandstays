@@ -1,3 +1,4 @@
+import { eriKuvatEnsin } from '../lib/eriKuvat'
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { buildLomarengasUrl, CABINS_API, type LomarengasArea } from '../lib/affiliate'
@@ -61,11 +62,11 @@ const LOMARENKAALLA: Record<Lang, string> = {
   ja: 'Lomarengasでこのエリアを見る', ko: 'Lomarengas에서 이 지역 보기', 'zh-CN': '在Lomarengas查看此地區',
 }
 /** Saman talon asunnot (Levi Star West A ja B) ovat samalla kuvalla: nostoihin niistä vain yksi. */
-const talo = (nimi: string) => nimi.replace(/(\s+(?:[A-ZÅÄÖ]{1,2}\s?\d*|\d+[a-zA-Z]?))+$/, '')
+const talo = (nimi: string) => nimi.replace(/(\s+(?:[a-zåäö]{1,2}\s?\d*|\d+[a-z]?))+$/i, '').toLowerCase()
 const eriTalot = (mokit: Mokki[], n: number) => {
   const nahty = new Set<string>()
   const eri = mokit.filter((m) => { const t = talo(m.name); if (nahty.has(t)) return false; nahty.add(t); return true })
-  return [...eri, ...mokit.filter((m) => !eri.includes(m))].slice(0, n)
+  return eriKuvatEnsin([...eri, ...mokit.filter((m) => !eri.includes(m))]).slice(0, n)
 }
 
 const TABS: ApiKey[] = ['levi', 'yllas', 'ruka', 'saariselka']

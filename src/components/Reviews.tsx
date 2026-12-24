@@ -177,7 +177,7 @@ const COPY = {
 
 // Kuva jokaiselle muistolle, järjestys kuten items: hiljaisuus, lämpö ja taivas. 24.12.2026 alkaen aitoja valokuvia Lapista
 // (tekijä ja lisenssi photoCredits.ts:ssä). Kuva kertoo aiheesta (alt on kortin otsikko), se ei nimeä eikä lupaa mitään kohdetta.
-const KUVAT = (['muisto-hiljaisuus', 'muisto-sauna', 'muisto-taivas'] as const).map(korttikuva)
+const KUVAT = (['muisto-hiljaisuus', 'mukavuus-sauna', 'muisto-taivas'] as const).map(korttikuva)
 
 export default function Reviews() {
   const lang = useLang()

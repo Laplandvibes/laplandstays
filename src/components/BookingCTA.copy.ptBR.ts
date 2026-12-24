@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Pergunte antes de reservar', body: 'Não sabe qual hospedagem combina com você? Escreva para info@laplandvibes.com. Costumamos responder no mesmo dia.' },
     ],
     seasonAnchors: [
-      { label: 'Iglus de vidro', value: 'Reserve cedo', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Iglus de vidro', value: 'Reserve cedo', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Cabanas de aurora', value: '4 destinos', sub: '' },
       { label: 'Hotéis da Lapônia', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

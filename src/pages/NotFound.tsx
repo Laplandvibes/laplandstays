@@ -17,7 +17,7 @@ export default function NotFound() {
   return (
     <div className="st-eksynyt">
       <div className="st-osakuva">
-        <img src={kuva.src} srcSet={kuva.webp} sizes="100vw" alt="" decoding="async" />
+        <img src={kuva.src} srcSet={kuva.webp} sizes="100vw" alt="" style={{ objectPosition: kuva.kohta }} decoding="async" />
         <KuvanTekija src={kuva.src} />
       </div>
     <SharedNotFound

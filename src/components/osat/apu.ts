@@ -17,7 +17,8 @@ export const sidoLuvut = (t: string): string => t
   .replace(/ (?=\(\d{1,3}[ \u00a0]km\))/g, '\u00a0')
   .replace(/(\p{L}{2,12})–(\p{L}{2,12})(?!\p{L})/gu, (koko, a: string, b: string) => (a.length + b.length <= 14 ? `${a}–\u2060${b}` : koko))
   .replace(/(\p{L}(?:tie|katu|raitti)) (\d+)(?: ([A-Z])(?!\p{L}))?/gu, (_, tie: string, nro: string, rappu?: string) => `${tie}\u00a0${nro}${rappu ? `\u00a0${rappu}` : ''}`)
-  .replace(/(\d) (?=(?:€|Std|Min|km|cm|mm|min|h|m²|%|§|°C|kWh)(?![\p{L}\d])|l\/)/gu, '$1\u00a0');
+  .replace(/(\d) (?=(?:€|Std|Min|km|cm|mm|min|h|m²|%|§|°C|kWh)(?![\p{L}\d])|l\/)/gu, '$1\u00a0')
+  .replace(/<[^>]*>|(\d) (?=\p{Script=Latin}{2,14}(?!\p{L}))/gu, (koko, luku?: string) => (luku ? `${luku}\u00a0` : koko)); // "5 mökkiä": luku ja sen sana samalla rivillä, HTML-tagit ennallaan
 
 /**
  * Sama kuin sidoLuvut, ja lisäksi viimeinen sana tulee samalle riville edellisen kanssa, kun pari on lyhyt.

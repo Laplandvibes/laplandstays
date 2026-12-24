@@ -359,7 +359,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
   'alue-sodankyla-talvi': {
     place: { latin: "Sodankylä" },
     receipt: {
-      source: "Unsplash", id: "5cBwhll98Nk", url: "https://unsplash.com/photos/green-trees-covered-with-snow-under-blue-sky-during-night-time-5cBwhll98Nk", license: "Unsplash License", author: "Stas Haas", date: "julkaistu 2020-02-12",
+      source: "Pexels", id: "pexels:830851", url: "https://www.pexels.com/photo/monochrome-photography-of-snow-capped-house-830851/", license: "Pexels License", author: "Frans van Heerden", date: "2012-02-26",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -415,10 +415,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'mokit-inari': {
-    partnerCredit: 'LaplandVibes',
+    credit: { author: "Ninara from Helsinki, Finland", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Y1A9684_Lapland_(15620709279).jpg" },
     place: { latin: "Inari" },
     receipt: {
-      source: "LaplandVibes (oma kuva)", id: "own:20261013_081932", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-13",
+      source: "Wikimedia Commons", id: "Y1A9684 Lapland (15620709279).jpg", url: "https://commons.wikimedia.org/wiki/File:Y1A9684_Lapland_(15620709279).jpg", license: "CC BY 2.0", author: "Ninara from Helsinki, Finland", date: "2014-11-12",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },

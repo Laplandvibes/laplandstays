@@ -159,7 +159,7 @@ const categoryMetaFor = (lang: Lang) => [
     concentratedSlugs: ['levi', 'yllas'],
     ctaHref: HOTEL_SEARCH_FOR(lang).mountainChalet,
     ctaSid: 'property_mountain_chalet_section_cta',
-    kuva: ylakuvaKortissa('ruka'),
+    kuva: korttikuva('kohde-ruka-talvi'),
   },
   {
     id: 'designer-lodges',

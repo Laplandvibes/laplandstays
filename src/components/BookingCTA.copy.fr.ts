@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Posez vos questions avant', body: 'Vous hésitez entre plusieurs hébergements ? Écrivez à info@laplandvibes.com. Nous répondons généralement le jour même.' },
     ],
     seasonAnchors: [
-      { label: 'Igloos de verre', value: 'Réservez tôt', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Igloos de verre', value: 'Réservez tôt', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Chalets aurores', value: '4 destinations', sub: '' },
       { label: 'Hôtels de Laponie', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

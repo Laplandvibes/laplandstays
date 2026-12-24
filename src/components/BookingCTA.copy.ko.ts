@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: '예약 전에 물어보세요', body: '어떤 숙소가 맞을지 고민되시면 info@laplandvibes.com으로 메일을 보내 주세요. 보통 당일에 답변드립니다.' },
     ],
     seasonAnchors: [
-      { label: '글래스 이글루', value: '일찍 예약', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: '글래스 이글루', value: '일찍 예약', sub: 'Kakslauttanen, Levin Iglut' },
       { label: '오로라 캐빈', value: '목적지 4곳', sub: '' },
       { label: '라플란드 호텔', value: '레비 · 윌래스 · 사리셀카', sub: '' },
     ],

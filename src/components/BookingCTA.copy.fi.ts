@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Kysy ennen varausta', body: 'Etkö ole varma, mikä paikka sopii sinulle? Kirjoita osoitteeseen info@laplandvibes.com. Vastaamme yleensä samana päivänä.' },
     ],
     seasonAnchors: [
-      { label: 'Lasi-iglut', value: 'Varaa ajoissa', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Lasi-iglut', value: 'Varaa ajoissa', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Revontulimökit', value: '4 kohdetta', sub: '' },
       { label: 'Lapin hotellit', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

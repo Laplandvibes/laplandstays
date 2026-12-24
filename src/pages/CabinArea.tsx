@@ -1,3 +1,4 @@
+import { eriKuvatEnsin } from '../lib/eriKuvat'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import SEO from '../components/SEO'
@@ -248,8 +249,8 @@ export default function CabinArea() {
   // A split area (Ruka) shows two lists, each with its own "show more".
   const groups = useMemo(() => {
     if (!data) return null
-    if (!data.split) return { near: data.cabins, far: [] as Cabin[] }
-    return { near: data.cabins.filter((x) => x.section !== 'far'), far: data.cabins.filter((x) => x.section === 'far') }
+    if (!data.split) return { near: eriKuvatEnsin(data.cabins), far: [] as Cabin[] }
+    return { near: eriKuvatEnsin(data.cabins.filter((x) => x.section !== 'far')), far: eriKuvatEnsin(data.cabins.filter((x) => x.section === 'far')) }
   }, [data])
 
   useEffect(() => {

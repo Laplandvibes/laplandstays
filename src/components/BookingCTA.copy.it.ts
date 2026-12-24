@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Chieda prima di prenotare', body: 'Non sa quale alloggio fa per lei? Scriva a info@laplandvibes.com. Di norma rispondiamo in giornata.' },
     ],
     seasonAnchors: [
-      { label: 'Igloo di vetro', value: 'Prenoti presto', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Igloo di vetro', value: 'Prenoti presto', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Chalet aurora', value: '4 mete', sub: '' },
       { label: 'Hotel di Lapponia', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Vraag het voor u boekt', body: 'Twijfelt u welke accommodatie bij u past? Mail naar info@laplandvibes.com. We antwoorden meestal dezelfde dag.' },
     ],
     seasonAnchors: [
-      { label: 'Glazen iglo\'s', value: 'Boek op tijd', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Glazen iglo\'s', value: 'Boek op tijd', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Noorderlichthuisjes', value: '4 bestemmingen', sub: '' },
       { label: 'Lapland-hotels', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

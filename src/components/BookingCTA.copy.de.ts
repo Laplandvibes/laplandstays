@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Fragen Sie vor der Buchung', body: 'Nicht sicher, welche Unterkunft zu Ihnen passt? Schreiben Sie an info@laplandvibes.com. Wir antworten meist am selben Tag.' },
     ],
     seasonAnchors: [
-      { label: 'Glasiglus', value: 'Früh buchen', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Glasiglus', value: 'Früh buchen', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Nordlicht-Hütten', value: '4 Reiseziele', sub: '' },
       { label: 'Lappland-Hotels', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

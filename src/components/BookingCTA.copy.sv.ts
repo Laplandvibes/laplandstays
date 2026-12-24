@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Fråga innan du bokar', body: 'Osäker på vilket boende som passar dig? Mejla info@laplandvibes.com. Vi svarar oftast samma dag.' },
     ],
     seasonAnchors: [
-      { label: 'Glasigloor', value: 'Boka tidigt', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Glasigloor', value: 'Boka tidigt', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Norrskensstugor', value: '4 destinationer', sub: '' },
       { label: 'Lapplandshotell', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

@@ -26,7 +26,7 @@ export const en = {
       { title: 'Ask before you book', body: 'Not sure which place suits you? Write to info@laplandvibes.com. We usually reply the same day.' },
     ],
     seasonAnchors: [
-      { label: 'Glass igloos', value: 'Book early', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Glass igloos', value: 'Book early', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Aurora cabins', value: '4 destinations', sub: '' },
       { label: 'Lapland hotels', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

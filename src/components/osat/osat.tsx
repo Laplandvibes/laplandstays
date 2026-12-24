@@ -28,7 +28,7 @@ export function OsionOtsikko({ otsikko, johdanto, children }: { otsikko: ReactNo
     <header className={johdantoPitka(johdanto) ? 'ev-ots ev-ots--vasen' : 'ev-ots'}>
       <div>
         <h2>{typeof otsikko === 'string' ? sido(otsikko) : otsikko}</h2>
-        {johdanto && <p className="ev-ots-johdanto">{sidoLuvut(johdanto)}</p>}
+        {johdanto && <p className="ev-ots-johdanto">{sido(johdanto, 28)}</p>}
       </div>
       {children && <div className="ev-ots-oikea">{children}</div>}
     </header>
@@ -94,7 +94,7 @@ export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, 
             <h1>{typeof otsikko === 'string' ? sido(otsikko, 18) : otsikko}</h1>
           </div>
           {children && <div className="st-teko">{children}</div>}
-          {johdanto && <p className="st-levy-johdanto">{typeof johdanto === 'string' ? sidoLuvut(johdanto) : johdanto}</p>}
+          {johdanto && <p className="st-levy-johdanto">{typeof johdanto === 'string' ? sido(johdanto, 28) : johdanto}</p>}
         </div>
       </div>
     </section>
@@ -163,7 +163,7 @@ export function Paneeli({ id, otsikko, pikku, johdanto, luokka = '', children }:
       <div className={`st-paneeli ${luokka}`.trim()}>
         <div className="st-paneeli-otsake">
           <h2>{pikku && !toistaa(otsikko, pikku) ? <Pari aihe={otsikko} lause={pikku} /> : sido(otsikko)}</h2>
-          {johdanto && <p className="st-teksti">{sidoLuvut(johdanto)}</p>}
+          {johdanto && <p className="st-teksti">{sido(johdanto, 28)}</p>}
         </div>
         {children}
       </div>

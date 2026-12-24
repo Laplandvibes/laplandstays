@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Pregunte antes de reservar', body: '¿No sabe qué alojamiento le conviene? Escriba a info@laplandvibes.com. Solemos responder el mismo día.' },
     ],
     seasonAnchors: [
-      { label: 'Iglús de cristal', value: 'Reserve pronto', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Iglús de cristal', value: 'Reserve pronto', sub: 'Kakslauttanen, Levin Iglut' },
       { label: 'Cabañas de aurora', value: '4 destinos', sub: '' },
       { label: 'Hoteles de Laponia', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],
