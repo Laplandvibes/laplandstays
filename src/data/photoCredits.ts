@@ -12,6 +12,8 @@
  * 🔴 BY-SA-kuvaa ei saa viedä jakokorttiin (lv_permanent_rules §34.2): destination-sivujen og-*.jpg
  *    (scripts/generate-og.mjs) ja sivustokortti (og-summer/-winter.jpg) EIVÄT saa käyttää näitä tiedostoja.
  */
+import { UUDET_KUVAT } from './photoCredits.uudet'
+
 export type PhotoCreditData = { author: string; license: string; licenseUrl: string; sourceUrl: string }
 export type PlaceNames = { latin: string } & Partial<Record<'ja' | 'ko' | 'zh-CN', string>>
 
@@ -23,7 +25,7 @@ export type PhotoEntry = {
   partnerCredit?: string
   place?: PlaceNames
   receipt: {
-    source: 'Wikimedia Commons' | 'Pexels' | 'Sembo' | 'Snowhotel Family -mediapankki' | 'LaplandVibes (oma kuva)'
+    source: 'Wikimedia Commons' | 'Pexels' | 'Unsplash' | 'Sembo' | 'Snowhotel Family -mediapankki' | 'LaplandVibes (oma kuva)'
     id: string
     url: string
     license: string
@@ -47,6 +49,7 @@ const BYSA2 = { license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.or
 const BY2 = { license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/' }
 
 export const PHOTO_CREDITS: Record<string, PhotoEntry> = {
+  ...UUDET_KUVAT,
   // ---------------------------------------------------------------- HEROT
   // 24.10.2026 (Vesa: "aivan hirveä tämä hero kuva"): hämärä Käsivarren autiotupa vaihtui majoitukseen revontulten alla.
   // Commonsin ehdokkaat hylätty: Kilpisjärven mökki (Brotto) on jo hubin majoitussivulla ja dealsilla, Lapland View

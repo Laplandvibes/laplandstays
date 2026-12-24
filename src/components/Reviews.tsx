@@ -180,7 +180,7 @@ const COPY = {
 // card art); warmth is a purpose-generated sauna interior (Picsart gemini-2K,
 // 2026-08-09). All AI-generated, unique to this site. They illustrate the THEME
 // (alt = the card headline), they do not name or promise any property.
-const KUVAT = ['muisto-hiljaisuus', 'muisto-sauna', 'muisto-taivas'].map(korttikuva)
+const KUVAT = (['muisto-hiljaisuus', 'muisto-sauna', 'muisto-taivas'] as const).map(korttikuva)
 
 export default function Reviews() {
   const lang = useLang()

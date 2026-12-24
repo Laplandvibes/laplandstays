@@ -1,63 +1,82 @@
+import { isSummerSeason } from '../lib/seasonal';
+
 /**
- * Sivuston kuvat yhdessä paikassa: osoite, leveydet ja puhelimen oma rajaus. Kuvan tunnus on tiedoston nimi ilman kokoa, ja samalla
- * tunnuksella löytyvät tekijä, lisenssi ja kuitti (photoCredits.ts). Yläkuvat ovat 1920 ja 2560 px leveitä ja puhelimelle 768–800 px.
- * Korttikuvasta on 1200 px:n kuva ja 400 px:n kopio puhelimen riveille. Vain pienennyksiä, ei rajauksia (CC BY-SA), paitsi `puhelin`.
+ * Sivuston kuvat yhdessä paikassa: osoite, leveydet ja puhelimen oma rajaus. Kuvan tiedostonimi ilman kokoa on sama tunnus, jolla
+ * tekijä, lisenssi ja kuitti löytyvät (photoCredits.ts). Osoitteet on kirjoitettu auki, jotta scripts/version-images.mjs leimaa ne
+ * (mallipohjaiseen polkuun se ei yllä). Yläkuva 768–2560 px, kortti 1200 px ja 400 px:n kopio puhelimen riveille.
  */
 export type Ylakuva = { src: string; webp: string; avif?: string; /** Puhelimen oma rajaus, jossa kuvan aihe näkyy kokonaan. */ puhelin?: string };
 export type Korttikuva = { src: string; srcSet: string };
 
-const sarja = (polku: string, paate: 'webp' | 'avif', leveydet: number[], nimeton?: number) =>
-  leveydet.map((w) => `${polku}${w === nimeton ? '' : `-${w}`}.${paate} ${w}w`).join(', ');
-
-/** Uudet kuvat (24.12.2026): `<tunnus>.webp` on 1920 px, lisäksi -768 ja -2560. */
-const uusi = (tunnus: string, puhelin = true): Ylakuva => ({
-  src: `/images/uusi/${tunnus}.webp`,
-  webp: sarja(`/images/uusi/${tunnus}`, 'webp', [768, 1920, 2560], 1920),
-  ...(puhelin ? { puhelin: `/images/uusi/${tunnus}-puhelin.webp` } : {}),
-});
-/** Aiemmat yläkuvat (lokakuu 2026). `nimeton` on se leveys, jonka tiedostonimessä ei ole kokoa. */
-const vanha = (tunnus: string, webp: number[], avif: number[] | null, nimeton?: number, avifNimeton = nimeton): Ylakuva => ({
-  src: `/images/${tunnus}${nimeton ? '' : '-1920'}.webp`,
-  webp: sarja(`/images/${tunnus}`, 'webp', webp, nimeton),
-  ...(avif ? { avif: sarja(`/images/${tunnus}`, 'avif', avif, avifNimeton) } : {}),
-});
-
 export const YLAKUVAT = {
-  etusivu: vanha('hero', [800, 1200, 1920, 2560], [800, 1200, 1920, 2560], 1920),
-  'etusivu-kesa': uusi('etusivu-kesa'),
-  'levi-talvi': uusi('levi-talvi'),
-  'levi-kesa': uusi('levi-kesa'),
-  yllas: vanha('yllas-hero', [800, 1200, 1920, 2560], null, 1920),
-  ruka: vanha('ruka-hero', [800, 1200, 1920, 2560], null, 1920),
-  'pyha-luosto': vanha('pyha-luosto-hero', [800, 1200, 1920, 2560], null, 1920),
-  rovaniemi: vanha('extra-2', [800, 1200, 1920, 2560], null, 1920),
-  saariselka: vanha('saariselka-hero', [800, 1200, 1920], null, 1920),
-  inari: vanha('inari-hero', [800, 1200, 1920, 2560], [800, 1200, 1920], 1920),
-  mokit: vanha('hero-cabins', [800, 1200, 1920, 2560], [800, 1200, 1920, 2560]),
-  milloin: vanha('hero-whentogo', [800, 1200, 1920, 2560], [800, 1200, 1920, 2560]),
-  liikenne: vanha('hero-transport', [800, 1200, 1920, 2560], [800, 1200, 1920, 2560]),
-  tietoa: vanha('hero-about', [800, 1200, 1920, 2560], [800, 1200, 1920, 2560]),
-  'lasi-iglut': vanha('hero-glass-igloos', [800, 1200, 1920], [800, 1200, 1920]),
-  jaahotellit: vanha('hero-ice-hotels', [800, 1200, 1920], [800, 1200, 1920]),
-  majoitustyypit: vanha('hero-alt', [800, 1200, 1920, 2560], [800, 1200, 1920, 2560], 1920),
-  'iglut-hero': uusi('iglut-hero'),
-  'toimitus-hero': uusi('toimitus-hero'),
-  'alue-enontekio': uusi('alue-enontekio'),
-  'alue-utsjoki': uusi('alue-utsjoki'),
-  'alue-muonio': uusi('alue-muonio'),
-  'alue-kittila': uusi('alue-kittila'),
-  'alue-sodankyla': uusi('alue-sodankyla'),
-  'alue-salla': uusi('alue-salla'),
-  'alue-kemijarvi': uusi('alue-kemijarvi'),
-  'alue-posio': uusi('alue-posio'),
-  'alue-pello': uusi('alue-pello'),
+  etusivu: { src: '/images/hero.webp', webp: '/images/hero-800.webp 800w, /images/hero-1200.webp 1200w, /images/hero.webp 1920w, /images/hero-2560.webp 2560w', avif: '/images/hero-800.avif 800w, /images/hero-1200.avif 1200w, /images/hero.avif 1920w, /images/hero-2560.avif 2560w' },
+  'etusivu-kesa': { src: '/images/hero-whentogo-1920.webp', webp: '/images/hero-whentogo-800.webp 800w, /images/hero-whentogo-1200.webp 1200w, /images/hero-whentogo-1920.webp 1920w, /images/hero-whentogo-2560.webp 2560w', avif: '/images/hero-whentogo-800.avif 800w, /images/hero-whentogo-1200.avif 1200w, /images/hero-whentogo-1920.avif 1920w, /images/hero-whentogo-2560.avif 2560w' },
+  'levi-talvi': { src: '/images/uusi/levi-talvi.webp', webp: '/images/uusi/levi-talvi-768.webp 768w, /images/uusi/levi-talvi.webp 1920w, /images/uusi/levi-talvi-2560.webp 2560w', puhelin: '/images/uusi/levi-talvi-puhelin.webp' },
+  'levi-kesa': { src: '/images/uusi/levi-talvi.webp', webp: '/images/uusi/levi-talvi-768.webp 768w, /images/uusi/levi-talvi.webp 1920w, /images/uusi/levi-talvi-2560.webp 2560w', puhelin: '/images/uusi/levi-talvi-puhelin.webp' },
+  yllas: { src: '/images/yllas-hero.webp', webp: '/images/yllas-hero-800.webp 800w, /images/yllas-hero-1200.webp 1200w, /images/yllas-hero.webp 1920w, /images/yllas-hero-2560.webp 2560w' },
+  ruka: { src: '/images/ruka-hero.webp', webp: '/images/ruka-hero-800.webp 800w, /images/ruka-hero-1200.webp 1200w, /images/ruka-hero.webp 1920w, /images/ruka-hero-2560.webp 2560w' },
+  'pyha-luosto': { src: '/images/pyha-luosto-hero.webp', webp: '/images/pyha-luosto-hero-800.webp 800w, /images/pyha-luosto-hero-1200.webp 1200w, /images/pyha-luosto-hero.webp 1920w, /images/pyha-luosto-hero-2560.webp 2560w' },
+  rovaniemi: { src: '/images/extra-2.webp', webp: '/images/extra-2-800.webp 800w, /images/extra-2-1200.webp 1200w, /images/extra-2.webp 1920w, /images/extra-2-2560.webp 2560w' },
+  saariselka: { src: '/images/saariselka-hero.webp', webp: '/images/saariselka-hero-800.webp 800w, /images/saariselka-hero-1200.webp 1200w, /images/saariselka-hero.webp 1920w' },
+  inari: { src: '/images/inari-hero.webp', webp: '/images/inari-hero-800.webp 800w, /images/inari-hero-1200.webp 1200w, /images/inari-hero.webp 1920w, /images/inari-hero-2560.webp 2560w', avif: '/images/inari-hero-800.avif 800w, /images/inari-hero-1200.avif 1200w, /images/inari-hero.avif 1920w' },
+  mokit: { src: '/images/hero-cabins-1920.webp', webp: '/images/hero-cabins-800.webp 800w, /images/hero-cabins-1200.webp 1200w, /images/hero-cabins-1920.webp 1920w, /images/hero-cabins-2560.webp 2560w', avif: '/images/hero-cabins-800.avif 800w, /images/hero-cabins-1200.avif 1200w, /images/hero-cabins-1920.avif 1920w, /images/hero-cabins-2560.avif 2560w' },
+  milloin: { src: '/images/hero-whentogo-1920.webp', webp: '/images/hero-whentogo-800.webp 800w, /images/hero-whentogo-1200.webp 1200w, /images/hero-whentogo-1920.webp 1920w, /images/hero-whentogo-2560.webp 2560w', avif: '/images/hero-whentogo-800.avif 800w, /images/hero-whentogo-1200.avif 1200w, /images/hero-whentogo-1920.avif 1920w, /images/hero-whentogo-2560.avif 2560w' },
+  liikenne: { src: '/images/hero-transport-1920.webp', webp: '/images/hero-transport-800.webp 800w, /images/hero-transport-1200.webp 1200w, /images/hero-transport-1920.webp 1920w, /images/hero-transport-2560.webp 2560w', avif: '/images/hero-transport-800.avif 800w, /images/hero-transport-1200.avif 1200w, /images/hero-transport-1920.avif 1920w, /images/hero-transport-2560.avif 2560w' },
+  tietoa: { src: '/images/hero-about-1920.webp', webp: '/images/hero-about-800.webp 800w, /images/hero-about-1200.webp 1200w, /images/hero-about-1920.webp 1920w, /images/hero-about-2560.webp 2560w', avif: '/images/hero-about-800.avif 800w, /images/hero-about-1200.avif 1200w, /images/hero-about-1920.avif 1920w, /images/hero-about-2560.avif 2560w' },
+  'lasi-iglut': { src: '/images/hero-glass-igloos-1920.webp', webp: '/images/hero-glass-igloos-800.webp 800w, /images/hero-glass-igloos-1200.webp 1200w, /images/hero-glass-igloos-1920.webp 1920w', avif: '/images/hero-glass-igloos-800.avif 800w, /images/hero-glass-igloos-1200.avif 1200w, /images/hero-glass-igloos-1920.avif 1920w' },
+  jaahotellit: { src: '/images/hero-ice-hotels-1920.webp', webp: '/images/hero-ice-hotels-800.webp 800w, /images/hero-ice-hotels-1200.webp 1200w, /images/hero-ice-hotels-1920.webp 1920w', avif: '/images/hero-ice-hotels-800.avif 800w, /images/hero-ice-hotels-1200.avif 1200w, /images/hero-ice-hotels-1920.avif 1920w' },
+  majoitustyypit: { src: '/images/hero-alt.webp', webp: '/images/hero-alt-800.webp 800w, /images/hero-alt-1200.webp 1200w, /images/hero-alt.webp 1920w, /images/hero-alt-2560.webp 2560w', avif: '/images/hero-alt-800.avif 800w, /images/hero-alt-1200.avif 1200w, /images/hero-alt.avif 1920w, /images/hero-alt-2560.avif 2560w' },
+  iglut: { src: '/images/uusi/iglut-hero.webp', webp: '/images/uusi/iglut-hero-768.webp 768w, /images/uusi/iglut-hero.webp 1920w, /images/uusi/iglut-hero-2560.webp 2560w', puhelin: '/images/uusi/iglut-hero-puhelin.webp' },
+  toimitus: { src: '/images/hero-about-1920.webp', webp: '/images/hero-about-800.webp 800w, /images/hero-about-1200.webp 1200w, /images/hero-about-1920.webp 1920w, /images/hero-about-2560.webp 2560w', avif: '/images/hero-about-800.avif 800w, /images/hero-about-1200.avif 1200w, /images/hero-about-1920.avif 1920w, /images/hero-about-2560.avif 2560w' },
+  'alue-enontekio': { src: '/images/hero-whentogo-1920.webp', webp: '/images/hero-whentogo-800.webp 800w, /images/hero-whentogo-1200.webp 1200w, /images/hero-whentogo-1920.webp 1920w, /images/hero-whentogo-2560.webp 2560w', avif: '/images/hero-whentogo-800.avif 800w, /images/hero-whentogo-1200.avif 1200w, /images/hero-whentogo-1920.avif 1920w, /images/hero-whentogo-2560.avif 2560w' },
+  'alue-utsjoki': { src: '/images/uusi/alue-utsjoki.webp', webp: '/images/uusi/alue-utsjoki-768.webp 768w, /images/uusi/alue-utsjoki.webp 1920w, /images/uusi/alue-utsjoki-2560.webp 2560w', puhelin: '/images/uusi/alue-utsjoki-puhelin.webp' },
+  'alue-muonio': { src: '/images/yllas-hero.webp', webp: '/images/yllas-hero-800.webp 800w, /images/yllas-hero-1200.webp 1200w, /images/yllas-hero.webp 1920w, /images/yllas-hero-2560.webp 2560w' },
+  'alue-kittila': { src: '/images/uusi/levi-talvi.webp', webp: '/images/uusi/levi-talvi-768.webp 768w, /images/uusi/levi-talvi.webp 1920w, /images/uusi/levi-talvi-2560.webp 2560w', puhelin: '/images/uusi/levi-talvi-puhelin.webp' },
+  'alue-sodankyla': { src: '/images/pyha-luosto-hero.webp', webp: '/images/pyha-luosto-hero-800.webp 800w, /images/pyha-luosto-hero-1200.webp 1200w, /images/pyha-luosto-hero.webp 1920w, /images/pyha-luosto-hero-2560.webp 2560w' },
+  'alue-salla': { src: '/images/ruka-hero.webp', webp: '/images/ruka-hero-800.webp 800w, /images/ruka-hero-1200.webp 1200w, /images/ruka-hero.webp 1920w, /images/ruka-hero-2560.webp 2560w' },
+  'alue-kemijarvi': { src: '/images/pyha-luosto-hero.webp', webp: '/images/pyha-luosto-hero-800.webp 800w, /images/pyha-luosto-hero-1200.webp 1200w, /images/pyha-luosto-hero.webp 1920w, /images/pyha-luosto-hero-2560.webp 2560w' },
+  'alue-posio': { src: '/images/uusi/alue-posio.webp', webp: '/images/uusi/alue-posio-768.webp 768w, /images/uusi/alue-posio.webp 1920w, /images/uusi/alue-posio-2560.webp 2560w', puhelin: '/images/uusi/alue-posio-puhelin.webp' },
+  'alue-pello': { src: '/images/extra-2.webp', webp: '/images/extra-2-800.webp 800w, /images/extra-2-1200.webp 1200w, /images/extra-2.webp 1920w, /images/extra-2-2560.webp 2560w' },
 } satisfies Record<string, Ylakuva>;
 export type YlakuvaTunnus = keyof typeof YLAKUVAT;
 
-/** Korttikuva: puhelimen rivissä 400 px:n kopio, muualla 1200 px. */
-export const korttikuva = (tunnus: string): Korttikuva => ({
-  src: `/images/uusi/${tunnus}.webp`,
-  srcSet: `/images/uusi/${tunnus}-400.webp 400w, /images/uusi/${tunnus}.webp 1200w`,
-});
+export const KORTTIKUVAT = {
+  'tyyppi-iglu': { src: '/images/uusi/tyyppi-iglu.webp', srcSet: '/images/uusi/tyyppi-iglu-400.webp 400w, /images/uusi/tyyppi-iglu.webp 1200w' },
+  'tyyppi-rantamokki': { src: '/images/uusi/tyyppi-rantamokki.webp', srcSet: '/images/uusi/tyyppi-rantamokki-400.webp 400w, /images/uusi/tyyppi-rantamokki.webp 1200w' },
+  'tyyppi-rinne': { src: '/images/uusi/tyyppi-rinne.webp', srcSet: '/images/uusi/tyyppi-rinne-400.webp 400w, /images/uusi/tyyppi-rinne.webp 1200w' },
+  'tyyppi-puumaja': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'varaus-tupa': { src: '/images/uusi/varaus-tupa.webp', srcSet: '/images/uusi/varaus-tupa-400.webp 400w, /images/uusi/varaus-tupa.webp 1200w' },
+  'muisto-hiljaisuus': { src: '/images/uusi/muisto-hiljaisuus.webp', srcSet: '/images/uusi/muisto-hiljaisuus-400.webp 400w, /images/uusi/muisto-hiljaisuus.webp 1200w' },
+  'muisto-sauna': { src: '/images/uusi/muisto-sauna.webp', srcSet: '/images/uusi/muisto-sauna-400.webp 400w, /images/uusi/muisto-sauna.webp 1200w' },
+  'muisto-taivas': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'mukavuus-revontuli': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'mukavuus-rinne': { src: '/images/uusi/mukavuus-rinne.webp', srcSet: '/images/uusi/mukavuus-rinne-400.webp 400w, /images/uusi/mukavuus-rinne.webp 1200w' },
+  'kausi-revontuli': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kausi-hiihto': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kausi-keskiyo': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kausi-ruska': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'mukavuus-sauna': { src: '/images/amenities/amenity-sauna.webp', srcSet: '/images/amenities/amenity-sauna.webp 900w' },
+  'mukavuus-takka': { src: '/images/amenities/amenity-fireplace.webp', srcSet: '/images/amenities/amenity-fireplace.webp 900w' },
+  'mukavuus-keittio': { src: '/images/amenities/amenity-kitchen.webp', srcSet: '/images/amenities/amenity-kitchen.webp 900w' },
+  'mukavuus-palju': { src: '/images/amenities/amenity-hot-tub.webp', srcSet: '/images/amenities/amenity-hot-tub.webp 900w' },
+  'kohde-levi': { src: '/images/uusi/kohde-levi.webp', srcSet: '/images/uusi/kohde-levi-400.webp 400w, /images/uusi/kohde-levi.webp 1200w' },
+  'kohde-levi-talvi': { src: '/images/uusi/kohde-levi.webp', srcSet: '/images/uusi/kohde-levi-400.webp 400w, /images/uusi/kohde-levi.webp 1200w' },
+  'kohde-yllas': { src: '/images/uusi/kohde-yllas.webp', srcSet: '/images/uusi/kohde-yllas-400.webp 400w, /images/uusi/kohde-yllas.webp 1200w' },
+  'kohde-yllas-talvi': { src: '/images/uusi/kohde-yllas.webp', srcSet: '/images/uusi/kohde-yllas-400.webp 400w, /images/uusi/kohde-yllas.webp 1200w' },
+  'kohde-ruka': { src: '/images/uusi/kohde-ruka.webp', srcSet: '/images/uusi/kohde-ruka-400.webp 400w, /images/uusi/kohde-ruka.webp 1200w' },
+  'kohde-ruka-talvi': { src: '/images/uusi/kohde-ruka.webp', srcSet: '/images/uusi/kohde-ruka-400.webp 400w, /images/uusi/kohde-ruka.webp 1200w' },
+  'kohde-pyha-luosto': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kohde-pyha-luosto-talvi': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kohde-rovaniemi': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kohde-rovaniemi-talvi': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kohde-saariselka': { src: '/images/saariselka-card.webp', srcSet: '/images/saariselka-card.webp 1200w' },
+  'kohde-inari': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+} satisfies Record<string, Korttikuva>;
+export type KorttiTunnus = keyof typeof KORTTIKUVAT;
+
+export const korttikuva = (tunnus: KorttiTunnus): Korttikuva => KORTTIKUVAT[tunnus];
 /** Kortti, joka käyttää yläkuvan pieniä kopioita. */
 export const ylakuvaKortissa = (tunnus: YlakuvaTunnus): Korttikuva => ({ src: YLAKUVAT[tunnus].src, srcSet: YLAKUVAT[tunnus].webp });
+/** Kohteen kortti kauden mukaan: kesällä oma kesäkuva, muuten talvikuva. Saariselästä ja Inarista on yksi kuva. */
+export const kohdekuva = (kohde: 'levi' | 'yllas' | 'ruka' | 'pyha-luosto' | 'rovaniemi' | 'saariselka' | 'inari'): Korttikuva =>
+  kohde === 'saariselka' || kohde === 'inari' ? KORTTIKUVAT[`kohde-${kohde}`] : KORTTIKUVAT[isSummerSeason() ? `kohde-${kohde}` : `kohde-${kohde}-talvi`];

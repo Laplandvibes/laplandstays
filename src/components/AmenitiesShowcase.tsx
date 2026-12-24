@@ -9,14 +9,11 @@ import FeaturedPartnerSlot from './FeaturedPartnerSlot'
 import type { FeaturedPlacement } from '../data/adSlots'
 import enCopy from './AmenitiesShowcase.copy.en'
 import type { Copy } from './AmenitiesShowcase.copy.types'
-import { korttikuva, type Korttikuva } from '../data/kuvat'
+import { korttikuva } from '../data/kuvat'
 import { KuvanTekija } from './KuvienTekijat'
 import { Nuoli, Osio, Pari } from './osat/osat'
 import { NAYTA_KAIKKI, sido } from './osat/apu'
 
-
-/** Lokakuun aidot mukavuuskuvat ovat yhtenä 900 px:n kokona. */
-const vanhaKuva = (id: string): Korttikuva => ({ src: `/images/amenities/${id}.webp`, srcSet: `/images/amenities/${id}.webp 900w` })
 
 // Built per language: the plain HOTEL_SEARCH / PROPERTY_SEARCH exports are the
 // EN-locale maps, so every link from this section sent locale=en_US and a
@@ -25,11 +22,11 @@ function buildMeta(lang: Lang) {
   const H = HOTEL_SEARCH_FOR(lang)
   const P = PROPERTY_SEARCH_FOR(lang)
   return [
-    { kuva: vanhaKuva('amenity-sauna'), hrefs: [{ href: H.lakesideCabin, sid: 'amenity_sauna_lakeside_cabin' }, { href: P.nellim, sid: 'amenity_sauna_nellim' }] },
+    { kuva: korttikuva('mukavuus-sauna'), hrefs: [{ href: H.lakesideCabin, sid: 'amenity_sauna_lakeside_cabin' }, { href: P.nellim, sid: 'amenity_sauna_nellim' }] },
     { kuva: korttikuva('mukavuus-revontuli'), hrefs: [{ href: P.kakslauttanen, sid: 'amenity_aurora_kakslauttanen' }, { href: P.auroraVillage, sid: 'amenity_aurora_aurora_village' }] },
-    { kuva: vanhaKuva('amenity-fireplace'), hrefs: [{ href: H.designerLodge, sid: 'amenity_fireplace_designer' }, { href: P.muotka, sid: 'amenity_fireplace_muotka' }] },
-    { kuva: vanhaKuva('amenity-kitchen'), hrefs: [{ href: H.lakesideCabin, sid: 'amenity_kitchen_lakeside' }, { href: H.mountainChalet, sid: 'amenity_kitchen_chalet' }] },
-    { kuva: vanhaKuva('amenity-hot-tub'), hrefs: [{ href: H.levi, sid: 'amenity_hottub_levi' }, { href: P.apukka, sid: 'amenity_hottub_apukka' }] },
+    { kuva: korttikuva('mukavuus-takka'), hrefs: [{ href: H.designerLodge, sid: 'amenity_fireplace_designer' }, { href: P.muotka, sid: 'amenity_fireplace_muotka' }] },
+    { kuva: korttikuva('mukavuus-keittio'), hrefs: [{ href: H.lakesideCabin, sid: 'amenity_kitchen_lakeside' }, { href: H.mountainChalet, sid: 'amenity_kitchen_chalet' }] },
+    { kuva: korttikuva('mukavuus-palju'), hrefs: [{ href: H.levi, sid: 'amenity_hottub_levi' }, { href: P.apukka, sid: 'amenity_hottub_apukka' }] },
     { kuva: korttikuva('mukavuus-rinne'), hrefs: [{ href: H.levi, sid: 'amenity_ski_levi' }, { href: H.yllas, sid: 'amenity_ski_yllas' }] },
   ]
 }

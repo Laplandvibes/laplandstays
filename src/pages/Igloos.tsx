@@ -241,7 +241,7 @@ export default function Igloos() {
 
       <div className="st-sivu">
         <Ylaosa
-          kuva="iglut-hero"
+          kuva="iglut"
           alt="Lasi-igluja lumisessa metsässä Lapissa"
           murut={<PageBreadcrumb nimi="Iglumajoitus" />}
           ylarivi="Sisältää mainoslinkkejä"

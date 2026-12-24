@@ -13,7 +13,7 @@ import { KuvanTekija } from './KuvienTekijat'
 import { DESTINATION_PLACEMENT, FEATURED_PARTNERS } from '../data/adSlots'
 import { propertyForQuery, bestGoogleRated, editorialPickNote } from '../data/properties'
 import { bookingForQuery } from '../data/propertyBooking'
-import { korttikuva, YLAKUVAT, ylakuvaKortissa, type Korttikuva, type YlakuvaTunnus } from '../data/kuvat'
+import { kohdekuva, YLAKUVAT, ylakuvaKortissa, type Korttikuva, type YlakuvaTunnus } from '../data/kuvat'
 import { useCopy as useChrome } from '../locales/copy'
 import { buildHotelSearchWithDates, buildAffiliateUrl, propertyLodgingLink, CABINS_API, type LomarengasArea, type StayDates } from '../lib/affiliate'
 import StayDateBar, { defaultStayDates } from './StayDateBar'
@@ -206,17 +206,16 @@ const NB_UNIT = /(\d) (?=(?:km²|km|m²|m|cm|min|h|kg|°C|°|%|€)(?![A-Za-zÀ-
 const nb = (t: string) => t.replace(NB_GROUP, '$1\u00A0').replace(NB_UNIT, '$1\u00A0')
 
 /** Kohteen oma korttikuva: johdannon vieressä ja muiden sivujen "Muut kohteet" -korteissa. */
-const vanhaKuva = (id: string): Korttikuva => ({ src: `/images/${id}.webp`, srcSet: `/images/${id}.webp 1920w` })
 const KORTTIKUVA: Record<string, Korttikuva> = {
-  '/destinations/levi': korttikuva('kohde-levi'),
-  '/destinations/yllas': korttikuva('kohde-yllas'),
-  '/destinations/ruka': korttikuva('kohde-ruka'),
-  '/destinations/pyha-luosto': korttikuva('kohde-pyha-luosto'),
-  '/destinations/rovaniemi': korttikuva('kohde-rovaniemi'),
-  '/destinations/saariselka': vanhaKuva('saariselka-card'),
-  '/destinations/inari': vanhaKuva('inari-card'),
+  '/destinations/levi': kohdekuva('levi'),
+  '/destinations/yllas': kohdekuva('yllas'),
+  '/destinations/ruka': kohdekuva('ruka'),
+  '/destinations/pyha-luosto': kohdekuva('pyha-luosto'),
+  '/destinations/rovaniemi': kohdekuva('rovaniemi'),
+  '/destinations/saariselka': kohdekuva('saariselka'),
+  '/destinations/inari': kohdekuva('inari'),
   '/glass-igloos': ylakuvaKortissa('lasi-iglut'),
-  '/iglumajoitus': ylakuvaKortissa('iglut-hero'),
+  '/iglumajoitus': ylakuvaKortissa('iglut'),
   '/ice-hotels': ylakuvaKortissa('jaahotellit'),
 }
 

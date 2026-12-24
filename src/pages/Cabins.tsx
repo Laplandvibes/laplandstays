@@ -16,7 +16,7 @@ import { useLocalePath } from '../i18n/useLang'
 import type { PageCopy } from './Cabins.copy.types'
 import enCopy from './Cabins.copy.en'
 import AREA_INDEX from '../data/cabins/areas.json'
-import { korttikuva, type Korttikuva } from '../data/kuvat'
+import { kohdekuva, type Korttikuva } from '../data/kuvat'
 import { KuvanTekija } from '../components/KuvienTekijat'
 import { Nuoli, Osio, Pari, Ylaosa } from '../components/osat/osat'
 import { pilkuin, sido } from '../components/osat/apu'
@@ -67,10 +67,10 @@ function usePageCopy(): PageCopy {
 }
 
 const AREA_META: { area: LomarengasArea; sid: string; kuva: Korttikuva }[] = [
-  { area: 'levi', sid: 'article_cabin_levi', kuva: korttikuva('kohde-levi') },
-  { area: 'yllas', sid: 'article_cabin_yllas', kuva: korttikuva('kohde-yllas') },
-  { area: 'ruka', sid: 'article_cabin_ruka', kuva: korttikuva('kohde-ruka') },
-  { area: 'saariselka', sid: 'article_cabin_saariselka', kuva: { src: '/images/saariselka-card.webp', srcSet: '/images/saariselka-card.webp 1200w' } },
+  { area: 'levi', sid: 'article_cabin_levi', kuva: kohdekuva('levi') },
+  { area: 'yllas', sid: 'article_cabin_yllas', kuva: kohdekuva('yllas') },
+  { area: 'ruka', sid: 'article_cabin_ruka', kuva: kohdekuva('ruka') },
+  { area: 'saariselka', sid: 'article_cabin_saariselka', kuva: kohdekuva('saariselka') },
 ]
 
 export default function Cabins() {

@@ -56,6 +56,7 @@ const LISENSSISIVU: Record<string, string> = {
   'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
   'Public domain': 'https://creativecommons.org/publicdomain/mark/1.0/',
   'Pexels License': 'https://www.pexels.com/license/',
+  'Unsplash License': 'https://unsplash.com/license',
 };
 
 const paikka = (e: PhotoEntry, lang: Lang) => e.place && ((lang === 'ja' || lang === 'ko' || lang === 'zh-CN' ? e.place[lang] : undefined) ?? e.place.latin);

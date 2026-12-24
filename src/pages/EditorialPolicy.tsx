@@ -73,7 +73,7 @@ export default function EditorialPolicy() {
       />
 
       <div className="st-sivu">
-        <Ylaosa kuva="toimitus-hero" murut={<PageBreadcrumb nimi={ui.eyebrow} />} otsikko={sido(ui.h1)} johdanto={ui.intro}>
+        <Ylaosa kuva="toimitus" murut={<PageBreadcrumb nimi={ui.eyebrow} />} otsikko={sido(ui.h1)} johdanto={ui.intro}>
           <Link to={to('/property-types')} className="ev-nappi ev-nappi--teko">{ui.propertyLink}<Nuoli /></Link>
         </Ylaosa>
 

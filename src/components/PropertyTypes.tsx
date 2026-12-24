@@ -6,7 +6,7 @@ import { useCopy } from '../i18n/useCopy'
 import { preloadLazyCopy } from '../i18n/lazyCopy'
 import enCopy from './PropertyTypes.copy.en'
 import type { Copy } from './PropertyTypes.copy.types'
-import { korttikuva } from '../data/kuvat'
+import { korttikuva, type KorttiTunnus } from '../data/kuvat'
 import { KuvaLinkki, Osio } from './osat/osat'
 
 
@@ -14,7 +14,7 @@ import { KuvaLinkki, Osio } from './osat/osat'
 // Lasi-iglut-kortti vie 21.12.2026 alkaen omalle iglumajoitussivulle, jossa jokainen
 // kortti on oikea nimetty lasi-iglukohde. Ennen kortti avasi 13 tavallisen hotellin
 // listan Saariselältä valmiiksi valitulla päivällä.
-const metaFor = (lang: Lang, iglooPath: string) => [
+const metaFor = (lang: Lang, iglooPath: string): { kuva: KorttiTunnus; to?: string; href?: string; campaign?: string }[] => [
   { kuva: 'tyyppi-iglu', to: iglooPath },
   { kuva: 'tyyppi-rantamokki', href: HOTEL_SEARCH_FOR(lang).lakesideCabin, campaign: 'lakeside_cabin' },
   { kuva: 'tyyppi-rinne', href: HOTEL_SEARCH_FOR(lang).mountainChalet, campaign: 'mountain_chalet' },

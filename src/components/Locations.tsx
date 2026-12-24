@@ -8,15 +8,14 @@ import FeaturedPartnerSlot from './FeaturedPartnerSlot'
 import type { FeaturedPlacement } from '../data/adSlots'
 import enCopy from './Locations.copy.en'
 import type { Copy } from './Locations.copy.types'
-import { korttikuva, type Korttikuva } from '../data/kuvat'
+import { kohdekuva } from '../data/kuvat'
 import { KuvanTekija } from './KuvienTekijat'
 import { useCopy as useChrome } from '../locales/copy'
 import { Nuoli, Osio, Pari } from './osat/osat'
 
 
 const SLUGS = ['levi', 'yllas', 'saariselka', 'inari'] as const
-const vanhaKuva = (id: string): Korttikuva => ({ src: `/images/${id}.webp`, srcSet: `/images/${id}.webp 1920w` })
-const KUVAT = [korttikuva('kohde-levi'), korttikuva('kohde-yllas'), vanhaKuva('saariselka-card'), vanhaKuva('inari-card')]
+const KUVAT = SLUGS.map(kohdekuva)
 /** Kohteet, joista on oma sivu mutta ei korttia tässä osiossa. */
 const MUUT = [
   { slug: 'ruka', nimi: 'ruka' }, { slug: 'pyha-luosto', nimi: 'pyhaLuosto' }, { slug: 'rovaniemi', nimi: 'rovaniemi' },

@@ -65,7 +65,7 @@ function usePageCopy(): PageCopy {
 
 
 
-const KAUSIKUVAT = ['kausi-revontuli', 'kausi-hiihto', 'kausi-keskiyo', 'kausi-ruska'].map(korttikuva)
+const KAUSIKUVAT = (['kausi-revontuli', 'kausi-hiihto', 'kausi-keskiyo', 'kausi-ruska'] as const).map(korttikuva)
 
 export default function WhenToGo() {
   const to = useLocalePath()
