@@ -85,7 +85,7 @@ const fi: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, 26 km keskustasta',
       season: '15.12.–31.3., joka päivä kello 10–20',
-      what: 'Päivälipulla lumi- ja jäätaide, jääkappeli, Jääravintola ja Jääbaari; 45 minuutin opastetun kierroksen voi valita lisäksi.',
+      what: 'Päivälipulla lumi- ja jäätaide, jääkappeli, Jääravintola ja Jääbaari. 45 minuutin opastetun kierroksen voi valita lisäksi.',
     },
     {
       name: 'Lapland Hotels SnowVillage',

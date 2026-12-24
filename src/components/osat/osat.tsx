@@ -91,7 +91,7 @@ export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, 
           {murut && <div className="st-murut">{murut}</div>}
           <div>
             {ylarivi && <p className="st-ylarivi">{ylarivi}</p>}
-            <h1>{otsikko}</h1>
+            <h1>{typeof otsikko === 'string' ? sido(otsikko, 18) : otsikko}</h1>
           </div>
           {children && <div className="st-teko">{children}</div>}
           {johdanto && <p className="st-levy-johdanto">{typeof johdanto === 'string' ? sidoLuvut(johdanto) : johdanto}</p>}

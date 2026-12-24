@@ -219,7 +219,7 @@ const copy: CabinAreaPageCopy = {
   distanceUnder1: 'under 1 km {from}',
   distanceNote: 'Distances are measured in a straight line from the location of the cabin (as listed on its Lomarengas page) to the nearest village, town centre or resort and rounded to the nearest kilometre; the distance by road is longer.',
   otherAreasH2: 'Cabins in other areas',
-  destinationLink: 'Hotels, igloos and the guide for this destination',
+  destinationLink: 'Hotels, igloos and guide',
   breadcrumbHome: 'Home',
   breadcrumbCabins: 'Cabin holidays',
 }

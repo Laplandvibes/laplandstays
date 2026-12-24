@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Detalhe local",
-        "body": "Preços de ônibus a partir de KTT (8 €), IVL (15 €), RVN (7 €). Quais fjäll têm ski-in/ski-out, quais lagos voltam pro norte pra horizontes de aurora, quais meses esgotam com 12 meses de antecedência. Tipo de detalhe que um amigo de Rovaniemi mencionaria."
+        "body": "Preços de ônibus a partir de KTT (13 €), IVL (15 €), RVN (8 €). Quais fjäll têm ski-in/ski-out, quais lagos voltam pro norte pra horizontes de aurora, quais meses esgotam com 12 meses de antecedência. Tipo de detalhe que um amigo de Rovaniemi mencionaria."
       }
     ],
     "ctaH2": "Pronto quando você estiver",

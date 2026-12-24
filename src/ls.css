@@ -522,3 +522,19 @@ html:lang(ja) :is(small, dt, dd, .st-kausi, .st-pieni, .ev-ots-johdanto) { word-
 .st-lista-loppu > .ev-linkki { min-height: 44px; }
 .st-sivu[data-lataa] .st-hero :is(.st-levy-johdanto, .ev-nappi--teko) { visibility: hidden; }
 @media (max-width: 639.98px) { .st-hero--pitkaotsikko .st-levy h1 { font-size: clamp(27px, 7.7vw, 31px); line-height: 1.1; } }
+/* Pitkä pääotsikko (yli 36 merkkiä) pienempänä ja leveämmässä palstassa: enintään kaksi tai kolme riviä myös 2560 px:n näytöllä. */
+@media (min-width: 1024px) { .st-hero--pitkaotsikko .st-levy h1 { font-size: clamp(42px, 3.5vw, 56px); } }
+@media (min-width: 1280px) { .st-hero--pitkaotsikko .st-levy { max-width: 760px; } }
+@media (min-width: 1680px) { .st-hero--pitkaotsikko .st-levy { max-width: 900px; } }
+
+/* Kohdesivun hotellilista: puhelimella kaksi ensimmäistä jokaiselta alueelta (yhtenäisestä listasta kuusi) ja nappi, joka avaa loput. */
+.st-nayta-kaikki { display: none; }
+@media (max-width: 639.98px) {
+  .st-hotellikortti--lyhyt > div > .st-hotellit > :nth-child(n+3), .st-hotellikortti--lyhyt > .st-hotellit > :nth-child(n+7):not(.st-hotelli--kaikki) { display: none; }
+  .st-nayta-kaikki { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; min-height: 54px; padding: 10px 16px; border-top: 1px solid #DBE6F2; border-bottom: 1px solid #DBE6F2; background: #fff; font: 700 16.5px/1.25 var(--font-body); color: #002F6C; cursor: pointer; }
+}
+/* Pienellä kannettavalla teksti ulottuu pidemmälle kuvan päälle, joten tummennuskin (mitattu 24.12.2026: valkoinen teksti vähintään 4,5). */
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  .st-hero--sivu .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .87) 0%, rgb(4 20 48 / .82) 36%, rgb(4 20 48 / .75) 54%, rgb(4 20 48 / .64) 66%, rgb(4 20 48 / .36) 78%, rgb(4 20 48 / .12) 90%, transparent 100%); }
+  .st-hero--pitka .st-levy { max-width: 640px; }
+}

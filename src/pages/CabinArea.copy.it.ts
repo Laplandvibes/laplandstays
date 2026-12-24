@@ -219,7 +219,7 @@ const copy: CabinAreaPageCopy = {
   distanceUnder1: 'a meno di 1 km {from}',
   distanceNote: "Le distanze sono misurate in linea d'aria dalla posizione dello chalet (indicata sulla sua pagina Lomarengas) al paese, al centro o alla stazione sciistica più vicini e arrotondate al chilometro; su strada il percorso è più lungo.",
   otherAreasH2: 'Chalet in altre zone',
-  destinationLink: 'Hotel, igloo e la guida di questa meta',
+  destinationLink: 'Hotel, igloo e guida',
   breadcrumbHome: 'Home',
   breadcrumbCabins: 'Vacanze in chalet',
 }

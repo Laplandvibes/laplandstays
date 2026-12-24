@@ -21,8 +21,8 @@ export const sidoLuvut = (t: string): string => t
  * Sama kuin sidoLuvut, ja lisäksi viimeinen sana tulee samalle riville edellisen kanssa, kun pari on lyhyt.
  * Kiinan, japanin ja korean otsikot rivittää shared/cjk fraaseittain, joten niihin ei lisätä sitovaa väliä.
  */
-export const sido = (t: string): string => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? sidoLuvut(t) : sidoLuvut(t)
-  .replace(/(\S+) (\S+)$/, (koko, a: string, b: string) => (a.length + b.length <= 15 ? `${a}\u00a0${b}` : koko)));
+export const sido = (t: string, raja = 15): string => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? sidoLuvut(t) : sidoLuvut(t)
+  .replace(/(\S+) (\S+)$/, (koko, a: string, b: string) => (a.length + b.length <= raja ? `${a}\u00a0${b}` : koko)));
 
 /** Onko jokin nimi liian pitkä puolikkaaseen puhelimen riviin? Kiinan, japanin ja korean merkki on leveämpi. */
 const LEVEA = /[\u3000-\u9fff\uac00-\ud7af]/g;

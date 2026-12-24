@@ -219,7 +219,7 @@ const copy: CabinAreaPageCopy = {
   distanceUnder1: 'under 1 km {from}',
   distanceNote: 'Avstånden är mätta fågelvägen från stugans läge (enligt dess sida på Lomarengas) till närmaste by, centrum eller skidort och avrundade till närmaste kilometer; vägavståndet är längre.',
   otherAreasH2: 'Stugor på andra orter',
-  destinationLink: 'Hotell, igloor och guiden till resmålet',
+  destinationLink: 'Hotell, igloor och guide',
   breadcrumbHome: 'Hem',
   breadcrumbCabins: 'Stugsemester',
 }

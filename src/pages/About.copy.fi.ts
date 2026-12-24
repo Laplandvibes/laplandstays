@@ -23,7 +23,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Miten ottaa yhteyttä",
-        "bodyPre": "Toimitukselliset korjaukset, kumppanuuskysymykset, lehdistö:",
+        "bodyPre": "Toimitukselliset korjaukset, kumppanuudet ja lehdistö hoituvat osoitteessa",
         "emailNote": "yleensä vastaus samana päivänä."
       },
       {
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Paikallinen yksityiskohta",
-        "body": "Bussihinnat KTT:ltä (8 €), IVL:ltä (15 €), RVN:ltä (7 €). Mitkä tunturit tarjoavat rinneasumisen, mitkä järvet avautuvat pohjoiseen revontulihorisontille, mitkä kuukaudet menevät täyteen 12 kuukautta etukäteen. Sellaisia yksityiskohtia joita rovaniemeläinen ystävä mainitsisi."
+        "body": "Bussihinnat Kittilän (13 €), Ivalon (15 €) ja Rovaniemen (8 €) kentältä. Mitkä tunturit tarjoavat rinneasumisen, mitkä järvet avautuvat pohjoiseen revontulihorisontille, mitkä kuukaudet menevät täyteen 12 kuukautta etukäteen. Sellaisia yksityiskohtia joita rovaniemeläinen ystävä mainitsisi."
       }
     ],
     "ctaH2": "Valmis kun olet",

@@ -46,7 +46,7 @@ Kolari train station, 40 min away, receives overnight trains from Helsinki with 
   ],
   transport: [
     { mode: 'plane', label: 'From Kittilä Airport (KTT)', detail: 'Same airport as Levi. 50 km / 45 min to Äkäslompolo (north Ylläs), 35 km / 30 min to Ylläsjärvi (south Ylläs).' },
-    { mode: 'bus', label: 'KTT airport bus to Ylläs', detail: '€25–30 one-way · 50 min · meets winter flights.' },
+    { mode: 'bus', label: 'KTT airport bus to Ylläs', detail: '€22–26 one-way · 50 min · meets winter flights.' },
     { mode: 'train', label: 'Overnight train to Kolari', detail: 'VR sleeper berth from Helsinki ~€90 · 35 km / 35 min transfer to Ylläs by bus or taxi.' },
     { mode: 'car', label: 'Taxi from KTT', detail: '€100–120 to Ylläs village, usually only worth it for groups of 3+.' },
   ],
@@ -112,9 +112,9 @@ Kolarin juna-asema, 40 min päässä, vastaanottaa yöjunat Helsingistä autonku
   ],
   transport: [
     { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Sama lentokenttä kuin Levillä. 50 km / 45 min Äkäslompoloon (pohjois-Ylläs), 35 km / 30 min Ylläsjärvelle (etelä-Ylläs).' },
-    { mode: 'bus', label: 'KTT-lentokenttäbussi Ylläkselle', detail: '25–30 € yhteen suuntaan · 50 min · talvilennoilla.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Ylläkselle', detail: '22–26 € yhteen suuntaan · 50 min · talvilennoilla.' },
     { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n makuuvaunu Helsingistä ~90 € · 35 km / 35 min kuljetus Ylläkselle bussilla tai taksilla.' },
-    { mode: 'car', label: 'Taksi KTT:ltä', detail: '100–120 € Ylläksen kylälle, yleensä vain 3+ hengen ryhmille kannattavaa.' },
+    { mode: 'car', label: 'Taksi Kittilän kentältä', detail: '100–120 € Ylläksen kylälle, yleensä vain 3+ hengen ryhmille kannattavaa.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromKittila,
@@ -123,7 +123,7 @@ Kolarin juna-asema, 40 min päässä, vastaanottaa yöjunat Helsingistä autonku
     blurb: '50 min Ylläkselle · paljon halvempi kuin yli 100 € taksi 3+ ryhmille',
   },
   dayPlan: [
-    { day: '01', title: 'Lasku · mökki · sauna', body: 'KTT- tai Kolari-saapuminen, kuljetus Äkäslompoloon tai Ylläsjärvelle. Kevyt illallinen mökillä, sauna, venyttely lennon jälkeen. Ei aikataulua.' },
+    { day: '01', title: 'Lasku · mökki · sauna', body: 'Saapuminen Kittilään tai Kolariin, kuljetus Äkäslompoloon tai Ylläsjärvelle. Kevyt illallinen mökillä, sauna, venyttely lennon jälkeen. Ei aikataulua.' },
     { day: '02', title: 'Maastohiihtopäivä', body: 'Ylläksellä on Suomen pisin latuverkko (330 km). Hiihdä merkitty Aakenusjärven lenkki tai nouse gondolilla Yllästunturille laskettelemaan. Pakkaa termospullo.' },
     { day: '03', title: 'Kansallispuistopatikointi + porot', body: 'Lumikenkäile Pallas-Yllästunturin puistossa. Käy porotilalla, Lainion Lumikylän porot tai Aakenuksen tila. Revontulia mökin pohjoisrannalta.' },
     { day: '04', title: 'Rauhallinen aamu · lähtö', body: 'Viimeinen sauna, aamiainen, kuljetus takaisin. Pääsiäisviikolla kannattaa pidentää päivällä ja lasketella kevätauringossa.' },
@@ -178,7 +178,7 @@ Bahnhof Kolari, 40 min entfernt, empfängt die Nachtzüge aus Helsinki mit Autot
   ],
   transport: [
     { mode: 'plane', label: 'Ab Flughafen Kittilä (KTT)', detail: 'Derselbe Flughafen wie Levi. 50 km / 45 min nach Äkäslompolo (Nord-Ylläs), 35 km / 30 min nach Ylläsjärvi (Süd-Ylläs).' },
-    { mode: 'bus', label: 'KTT-Flughafenbus nach Ylläs', detail: '25–30 € einfach · 50 min · zu Winterflügen.' },
+    { mode: 'bus', label: 'KTT-Flughafenbus nach Ylläs', detail: '22–26 € einfach · 50 min · zu Winterflügen.' },
     { mode: 'train', label: 'Nachtzug nach Kolari', detail: 'VR-Schlafwagen ab Helsinki ~90 € · 35 km / 35 min Transfer per Bus oder Taxi nach Ylläs.' },
     { mode: 'car', label: 'Taxi ab KTT', detail: '100–120 € ins Ylläs-Dorf, meist nur für Gruppen ab 3 Personen sinnvoll.' },
   ],
@@ -244,7 +244,7 @@ const ko: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '키틸래 공항(KTT)에서', detail: '레비와 같은 공항입니다. 애캐슬롬폴로(북 윌래스)까지 50km / 45분, 윌래스야르비(남 윌래스)까지 35km / 30분.' },
-    { mode: 'bus', label: 'KTT 공항버스(윌래스행)', detail: '편도 25–30€ · 50분 · 겨울 항공편에 맞춰 운행.' },
+    { mode: 'bus', label: 'KTT 공항버스(윌래스행)', detail: '편도 22–26€ · 50분 · 겨울 항공편에 맞춰 운행.' },
     { mode: 'train', label: 'Kolari행 야간 열차', detail: '헬싱키발 VR 침대차 약 90€ · 윌래스까지 버스 또는 택시로 35km / 35분.' },
     { mode: 'car', label: 'KTT 택시', detail: '윌래스 마을까지 100–120€. 3인 이상 그룹일 때 합리적입니다.' },
   ],
@@ -310,7 +310,7 @@ La gare de Kolari, à 40 min, accueille les trains de nuit depuis Helsinki avec 
   ],
   transport: [
     { mode: 'plane', label: "Depuis l'aéroport de Kittilä (KTT)", detail: 'Même aéroport que Levi. 50 km / 45 min jusqu\'à Äkäslompolo (Ylläs nord), 35 km / 30 min jusqu\'à Ylläsjärvi (Ylläs sud).' },
-    { mode: 'bus', label: 'Bus aéroport KTT vers Ylläs', detail: '25 à 30 € l\'aller · 50 min · sur les vols hivernaux.' },
+    { mode: 'bus', label: 'Bus aéroport KTT vers Ylläs', detail: '22 à 26 € l\'aller · 50 min · sur les vols hivernaux.' },
     { mode: 'train', label: 'Train de nuit pour Kolari', detail: 'Wagon-lit VR depuis Helsinki ~90 € · 35 km / 35 min en bus ou taxi jusqu\'à Ylläs.' },
     { mode: 'car', label: 'Taxi depuis KTT', detail: '100 à 120 € jusqu\'au village d\'Ylläs, généralement rentable seulement à partir de trois voyageurs.' },
   ],
@@ -376,7 +376,7 @@ La stazione di Kolari, a 40 min, accoglie i treni notturni da Helsinki con servi
   ],
   transport: [
     { mode: 'plane', label: 'Dall\'aeroporto di Kittilä (KTT)', detail: 'Stesso aeroporto di Levi. 50 km / 45 min ad Äkäslompolo (Ylläs nord), 35 km / 30 min a Ylläsjärvi (Ylläs sud).' },
-    { mode: 'bus', label: 'Bus aeroporto KTT per Ylläs', detail: '25–30 € sola andata · 50 min · sui voli invernali.' },
+    { mode: 'bus', label: 'Bus aeroporto KTT per Ylläs', detail: '22–26 € sola andata · 50 min · sui voli invernali.' },
     { mode: 'train', label: 'Treno notturno per Kolari', detail: 'Vagone letto VR da Helsinki ~90 € · 35 km / 35 min in bus o taxi fino a Ylläs.' },
     { mode: 'car', label: 'Taxi da KTT', detail: '100–120 € fino al paese di Ylläs, di norma conviene da tre persone in su.' },
   ],
@@ -442,7 +442,7 @@ Station Kolari, op 40 min, ontvangt nachttreinen uit Helsinki met autorailservic
   ],
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Dezelfde luchthaven als Levi. 50 km / 45 min naar Äkäslompolo (Ylläs noord), 35 km / 30 min naar Ylläsjärvi (Ylläs zuid).' },
-    { mode: 'bus', label: 'KTT-luchthavenbus naar Ylläs', detail: '€25–30 enkele reis · 50 min · sluit aan op de wintervluchten.' },
+    { mode: 'bus', label: 'KTT-luchthavenbus naar Ylläs', detail: '€22–26 enkele reis · 50 min · sluit aan op de wintervluchten.' },
     { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'VR-slaaptrein vanuit Helsinki ~€90 · 35 km / 35 min met bus of taxi naar Ylläs.' },
     { mode: 'car', label: 'Taxi vanaf KTT', detail: '€100–120 naar het dorp Ylläs, gewoonlijk alleen rendabel vanaf drie personen.' },
   ],
@@ -508,7 +508,7 @@ const ja: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: 'キッティラ空港（KTT）から', detail: 'レヴィと同じ空港です。アカスロンポロ（北ユッラス）まで50km / 45分、ユッラスヤルヴィ（南ユッラス）まで35km / 30分。' },
-    { mode: 'bus', label: 'KTT空港バス（ユッラス行き）', detail: '片道25〜30ユーロ・50分・冬季便に接続します。' },
+    { mode: 'bus', label: 'KTT空港バス（ユッラス行き）', detail: '片道22〜26ユーロ・50分・冬季便に接続します。' },
     { mode: 'train', label: 'コラリ行き夜行列車', detail: 'ヘルシンキ発VR寝台車約90ユーロ・バスかタクシーでユッラスへ35km / 35分。' },
     { mode: 'car', label: 'KTTからタクシー', detail: 'ユッラス村まで100〜120ユーロ。通常は3名以上のグループ向けです。' },
   ],
@@ -574,7 +574,7 @@ La estación de Kolari, a 40 min, recibe trenes nocturnos desde Helsinki con ser
   ],
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Kittilä (KTT)', detail: 'Mismo aeropuerto que Levi. 50 km / 45 min a Äkäslompolo (norte), 35 km / 30 min a Ylläsjärvi (sur).' },
-    { mode: 'bus', label: 'Autobús de KTT a Ylläs', detail: '25–30 € ida · 50 min · enlaza con vuelos de invierno.' },
+    { mode: 'bus', label: 'Autobús de KTT a Ylläs', detail: '22–26 € ida · 50 min · enlaza con vuelos de invierno.' },
     { mode: 'train', label: 'Tren nocturno a Kolari', detail: 'Coche cama VR desde Helsinki ~90 € · 35 km / 35 min de traslado a Ylläs en autobús o taxi.' },
     { mode: 'car', label: 'Taxi desde KTT', detail: '100–120 € al pueblo de Ylläs, solo merece la pena para grupos de 3 o más.' },
   ],
@@ -640,7 +640,7 @@ A estação ferroviária de Kolari, a 40 min, recebe trens noturnos de Helsinque
   ],
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Kittilä (KTT)', detail: 'Mesmo aeroporto de Levi. 50 km / 45 min até Äkäslompolo (norte), 35 km / 30 min até Ylläsjärvi (sul).' },
-    { mode: 'bus', label: 'Ônibus do aeroporto KTT para Ylläs', detail: '€25–30 só ida · 50 min · liga aos voos de inverno.' },
+    { mode: 'bus', label: 'Ônibus do aeroporto KTT para Ylläs', detail: '€22–26 só ida · 50 min · liga aos voos de inverno.' },
     { mode: 'train', label: 'Trem noturno para Kolari', detail: 'Vagão-leito VR de Helsinque ~€90 · 35 km / 35 min de traslado a Ylläs por ônibus ou táxi.' },
     { mode: 'car', label: 'Táxi desde KTT', detail: '€100–120 até a vila de Ylläs, geralmente só vale a pena para grupos de 3 ou mais.' },
   ],
@@ -706,7 +706,7 @@ const zhCN: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '與萊維同一機場。距阿卡斯隆波洛（北於拉斯）50公里 / 45分鐘，距於拉斯耶爾維（南於拉斯）35公里 / 30分鐘。' },
-    { mode: 'bus', label: '至於拉斯的KTT機場巴士', detail: '單程25–30歐元 · 50分鐘 · 銜接冬季航班。' },
+    { mode: 'bus', label: '至於拉斯的KTT機場巴士', detail: '單程22–26歐元 · 50分鐘 · 銜接冬季航班。' },
     { mode: 'train', label: '至科拉里的夜班列車', detail: '赫爾辛基出發VR臥鋪車約90歐元 · 巴士或計程車35公里 / 35分鐘到於拉斯。' },
     { mode: 'car', label: 'KTT計程車', detail: '到於拉斯村100–120歐元。通常僅適合3人及以上團組。' },
   ],
@@ -772,7 +772,7 @@ Kolari järnvägsstation, 40 min bort, tar emot nattåg från Helsingfors med bi
   ],
   transport: [
     { mode: 'plane', label: 'Från Kittilä flygplats (KTT)', detail: 'Samma flygplats som för Levi. 50 km / 45 min till Äkäslompolo (norra Ylläs), 35 km / 30 min till Ylläsjärvi (södra Ylläs).' },
-    { mode: 'bus', label: 'Flygbussen från KTT till Ylläs', detail: '25–30 € enkel resa · 50 min · möter vinterflygen.' },
+    { mode: 'bus', label: 'Flygbussen från KTT till Ylläs', detail: '22–26 € enkel resa · 50 min · möter vinterflygen.' },
     { mode: 'train', label: 'Nattåg till Kolari', detail: 'VR:s sovvagn från Helsingfors ca 90 € · 35 km / 35 min transfer till Ylläs med buss eller taxi.' },
     { mode: 'car', label: 'Taxi från KTT', detail: '100–120 € till Ylläs by, oftast värt det bara för grupper på 3 personer eller fler.' },
   ],

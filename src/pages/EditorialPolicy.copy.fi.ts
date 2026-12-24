@@ -67,7 +67,7 @@ const copy: PageCopy = {
     "reviewerEyebrow": "Kuka ylläpitää",
     "reviewerH2": "LaplandStaysin takana",
     "reviewerRole": "Toimittaja · Ylläpitäjä · LaPeso Oy",
-    "reviewerBody1": "Vesa pyörittää LaPeso Oy:tä Suomen Lapista käsin ja toimittaa LaplandStaysin sekä laajempaa #LaplandVibes-ekosysteemiä. Jokainen tämän sivuston sivu on Vesan tarkistama ennen julkaisua ja joka neljännes hintojen muutosten varalta. Toimituskysymykset, kumppanuustiedustelut, korjaukset:",
+    "reviewerBody1": "Vesa pyörittää LaPeso Oy:tä Suomen Lapista käsin ja toimittaa LaplandStaysin sekä laajempaa #LaplandVibes-ekosysteemiä. Jokainen tämän sivuston sivu on Vesan tarkistama ennen julkaisua ja joka neljännes hintojen muutosten varalta. Toimituskysymykset, kumppanuustiedustelut ja korjaukset hoituvat osoitteessa",
     "reviewerBody2": "yleensä vastaus samana päivänä Lapista.",
     "corrEyebrow": "Jos jokin on väärin",
     "corrH2": "Korjausprosessi",

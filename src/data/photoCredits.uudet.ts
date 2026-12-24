@@ -165,6 +165,15 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'An aerial shot of aurora cabins at the shores of the frozen Lake Inari, Finland', paikka Inari, Finland, kamera DJI FC3682, 1/80 s, f/1,7, ISO 100. Julkaistu 2024, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6947 x 5210 katsottu isona ja 100 %: yhdeksän lasikattoista iglumökkiä ja viisi lasipäätyistä mökkiä, autojen kilvet eivät erotu, ei kasvoja. claim: VAPAA, varattu.",
     },
   },
+  'etusivu-kesa': {
+    credit: { author: "Tevfik Teker", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Inari,_Finland_-_panoramio_(9).jpg" },
+    place: { latin: "Inarin kirkonkylä" },
+    receipt: {
+      source: "Wikimedia Commons", id: "Inari, Finland - panoramio (9).jpg", url: "https://commons.wikimedia.org/wiki/File:Inari,_Finland_-_panoramio_(9).jpg", license: "CC BY 3.0", author: "Tevfik Teker", date: "2013-06-13",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Commonsin rajapinnasta luettu 24.12.2026: CC BY 3.0, tekijä Tevfik Teker, kuvattu 13.6.2013, kuvaus 'Inari, Finland', luokat Inari (village) ja Buildings in Inari, koordinaatit 68.9077, 27.0288, lisenssi tarkistettu Panoramiosta (Panoramio upload bot, 24.2.2017). Kamera Canon EOS 400D, 1/200 s, f/9, ISO 400, kameran kello 01.43. Tiedosto sama kuin Commonsissa (sha1 täsmää). Alkuperäinen 3888 x 2592 katsottu isona ja 100 %: ei ihmisiä, ei kylttejä eikä tunnuksia. Vaihdettu 24.12. klo 22: ensin valittu 'The Red Wooden House Near Lake of Inari - panoramio.jpg' (klo 00.48) on 64 sekunnin päässä apin /events/inariviikot-kuvasta 'Lake Inari - panoramio (10).jpg', sama talo ja sama ranta, eli sisarruutu. Tässä kuvassa on sama rakennus läheltä, eri suunnasta ja 54 minuuttia myöhemmin. Rakennus on yksityinen, sen käyttöä vuokramökkinä ei tiedetä. Jakokuvana tekijä ja lisenssi pitää näkyä sivuston kuvatiedoissa. claim: VAPAA, varattu.",
+    },
+  },
   'levi-talvi': {
     place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
     receipt: {
@@ -436,6 +445,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Unsplash", id: "GHFMGTA4K1g", url: "https://unsplash.com/photos/a-pole-with-many-signs-on-it-in-the-snow-GHFMGTA4K1g", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2022-02-03",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'Sign post along the Hetta-Pallas Trail.', paikka Hetta - Pallas Trail, Finland, kamera Sony ILCE-6500, 1/320 s, f/11, ISO 100. Alkuperäinen 6000 x 4000 katsottu isona: viitoissa reitin tupien nimiä ja kilometrejä, ei yrityskylttejä, ei ihmisiä. claim: VAPAA, varattu.",
+    },
+  },
+  'kausi-ruska': {
+    place: { latin: "Saana, Enontekiö" },
+    receipt: {
+      source: "Unsplash", id: "8hdJ32q-V5A", url: "https://unsplash.com/photos/red-flower-field-under-blue-sky-during-daytime-8hdJ32q-V5A", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2021-09-10",
+      retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu 10.9.2021, kuvaajan oma kuvaus 'Saana and blueberries in autumn.', paikka Enontekiö, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7RM4, 1/4000 s, f/1,8, ISO 100. Alkuperäinen 9504 x 6336 (valmiiksi 3:2) katsottu isona: ei ihmisiä eikä kylttejä. Korvaa oman kuvan own:20261012_162439, vanhat webp-tiedostot tallessa kansiossa haku/vanhat-omat/. claim: VAPAA, varattu.",
     },
   },
 }

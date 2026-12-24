@@ -38,7 +38,7 @@ const copy: ChromeCopy = {
   reviewedBy: {
     reviewedLabel: '審閱者',
     policyLabel: '編輯方針',
-    resolvedDate: '2026年4月',
+    resolvedDate: '2026年12月',
     ariaLabel: '編輯資訊',
   },
   networkHub: {
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: '夥伴精選', body: '當合作夥伴有季節優惠時，我們會為您精選呈現。' },
     ],
   },
-  footerEditorialNote: '由LaPeso Oy在芬蘭拉普蘭獨立營運 · 上次審閱於2026年4月 · 我們從部分預訂中獲得聯盟佣金，但絕不影響我們推薦的房源選擇。',
+  footerEditorialNote: '由LaPeso Oy在芬蘭拉普蘭獨立營運 · 上次審閱於2026年12月 · 我們從部分預訂中獲得聯盟佣金，但絕不影響我們推薦的房源選擇。',
   footerExtraLegal: { editorialPolicy: '編輯方針', about: '關於' },
 }
 

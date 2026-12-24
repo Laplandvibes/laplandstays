@@ -222,7 +222,7 @@ const copy: CabinAreaPageCopy = {
   distanceUnder1: 'minder dan 1 km {from}',
   distanceNote: 'Afstanden zijn hemelsbreed gemeten vanaf de locatie van het huisje (zoals vermeld op de Lomarengas-pagina) tot het dichtstbijzijnde dorp, stadscentrum of skigebied, en afgerond op hele kilometers; over de weg is de afstand groter.',
   otherAreasH2: 'Vakantiehuisjes in andere gebieden',
-  destinationLink: 'Hotels, iglo’s en de reisgids voor deze bestemming',
+  destinationLink: 'Hotels, iglo’s en reisgids',
   breadcrumbHome: 'Home',
   breadcrumbCabins: 'Huisjesvakantie',
 }

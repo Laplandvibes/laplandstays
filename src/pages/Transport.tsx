@@ -17,6 +17,7 @@ import type { PageCopy } from './Transport.copy.types'
 import enCopy from './Transport.copy.en'
 import { Jaksot, Nuoli, Osio, Pari, Paneeli, Vinkki, Ylaosa } from '../components/osat/osat'
 import { pilkuin, sido } from '../components/osat/apu'
+import { kentat } from '../lib/kentat'
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -120,13 +121,13 @@ export default function Transport() {
                   <h3 className="st-rivikortti-nauha">{a.name} ({a.code})</h3>
                   <dl>
                     <div><dt>{ui.servesLabel}</dt><dd>{pilkuin(a.serves, lang)}</dd></div>
-                    <div><dt>{ui.routesLabel}</dt><dd>{pilkuin(a.routes, lang)}</dd></div>
+                    <div><dt>{ui.routesLabel}</dt><dd>{pilkuin(kentat(a.routes, lang), lang)}</dd></div>
                     <div><dt>{ui.busLabel}</dt><dd>{pilkuin(a.busPrice, lang)}</dd></div>
                     <div><dt>{ui.taxiLabel}</dt><dd>{pilkuin(a.taxiPrice, lang)}</dd></div>
                   </dl>
                   <div className="st-rivi-pari">
-                    <TripCTA kind="flight" from="hel" to={meta.iata} sid={meta.flightSid}>{ui.compareFlights(a.code)}<Nuoli suunta="ulos" /></TripCTA>
-                    <a href={meta.carsHref} target="_blank" rel="sponsored nofollow noopener" onClick={onClick(meta.carsSid, meta.carsHref)}>{ui.rentCarAt(a.code)}<Nuoli suunta="ulos" /></a>
+                    <TripCTA kind="flight" from="hel" to={meta.iata} sid={meta.flightSid}>{kentat(ui.compareFlights(a.name), lang)}<Nuoli suunta="ulos" /></TripCTA>
+                    <a href={meta.carsHref} target="_blank" rel="sponsored nofollow noopener" onClick={onClick(meta.carsSid, meta.carsHref)}>{ui.rentCarAt(a.name)}<Nuoli suunta="ulos" /></a>
                   </div>
                 </article>
               )
@@ -155,8 +156,8 @@ export default function Transport() {
               </div>
             </div>
             <div className="st-rivikortti">
-              <TripCTA kind="train" fromCity="Helsinki" toCity="Rovaniemi" sid="transport_train_hel_rvn" className="st-rivi"><b>{ui.compareTrains}</b><Nuoli suunta="ulos" /></TripCTA>
-              <TripCTA kind="bus" fromCity="Helsinki" toCity="Rovaniemi" sid="transport_bus_hel_rvn" className="st-rivi"><b>{ui.orCoach}</b><Nuoli suunta="ulos" /></TripCTA>
+              <TripCTA kind="train" fromCity="Helsinki" toCity="Rovaniemi" sid="transport_train_hel_rvn" className="st-rivi"><b>{kentat(ui.compareTrains, lang)}</b><Nuoli suunta="ulos" /></TripCTA>
+              <TripCTA kind="bus" fromCity="Helsinki" toCity="Rovaniemi" sid="transport_bus_hel_rvn" className="st-rivi"><b>{kentat(ui.orCoach, lang)}</b><Nuoli suunta="ulos" /></TripCTA>
               <div className="st-rivi st-rivi--tieto st-yhdistelma">
                 <span><b>{ui.comboKicker}</b>{ui.comboBody}</span>
                 <a href={carsRovaniemiOneWay} target="_blank" rel="sponsored nofollow noopener" onClick={onClick('transport_cars_rvn_oneway', carsRovaniemiOneWay)} className="ev-nappi">{ui.carAtRvn}<Nuoli suunta="ulos" /></a>
@@ -184,7 +185,7 @@ export default function Transport() {
         </Osio>
 
         <Paneeli otsikko={ui.withinH2} pikku={ui.withinEyebrow}>
-          <Jaksot rivit={ui.distances.map((d) => ({ period: `${d.from} → ${d.to}`, body: pilkuin(d.dist, lang) }))} />
+          <Jaksot rivit={ui.distances.map((d) => ({ period: `${d.from} → ${d.to}`, body: pilkuin(kentat(d.dist, lang), lang) }))} />
         </Paneeli>
 
         {/* Sembo ad — FI-only spec (do.sembo.fi storefront): bundle stay + flight + car into one booking. Renders only on /fi. */}

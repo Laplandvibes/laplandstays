@@ -110,8 +110,8 @@ Pidemmille erämaamatkoille tie jatkuu Utsjoelle ja Norjan rajalle.`,
   ],
   transport: [
     { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden. Talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 50 km / 40 min pohjoiseen Inarin kylälle.' },
-    { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Esivarattava tilausajo tai taksi IVL:ltä (~40 min). Ilman varausta kenttäbussi kulkee vain Saariselän suuntaan.' },
-    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '60–80 € IVL:stä Inarin kylälle. Useimmat premium-kohteet tarjoavat yksityiskuljetuksen.' },
+    { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Esivarattava tilausajo tai taksi Ivalon kentältä (~40 min). Ilman varausta kenttäbussi kulkee vain Saariselän suuntaan.' },
+    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '60–80 € Ivalon kentältä Inarin kylälle. Useimmat premium-kohteet tarjoavat yksityiskuljetuksen.' },
     { mode: 'car', label: 'Ajo Saariselältä', detail: '50 min E75:llä. Helppo päiväretki jos tukikohtana on Saariselkä, moni matkailija jakaa yöt.' },
   ],
   carRental: {
@@ -121,10 +121,10 @@ Pidemmille erämaamatkoille tie jatkuu Utsjoelle ja Norjan rajalle.`,
     blurb: '40 min Inarin kylälle · välttämätön Nellimiin ja Inarijärven rantamökeille',
   },
   dayPlan: [
-    { day: '01', title: 'Lasku · rantamökki', body: 'IVL-keskipäivän lento, ajo pohjoiseen Inarin kylälle tai Nellimiin. Asettuminen, sauna, rannankäynti. Inarin hiljaisuus asettuu tunnin kahden kuluttua.' },
+    { day: '01', title: 'Lasku · rantamökki', body: 'Keskipäivän lento Ivaloon, ajo pohjoiseen Inarin kylälle tai Nellimiin. Asettuminen, sauna, rannankäynti. Inarin hiljaisuus asettuu tunnin kahden kuluttua.' },
     { day: '02', title: 'Saamelaiskulttuuri · Siida-museo', body: 'Aamu Siidassa (alkuperäinen saamelaismuseo, hiljainen huippuluokan kokoelma). Lounas Inarin kylällä. Iltapäivällä pilkki tai opastettu metsäkävely.' },
     { day: '03', title: 'Inarijärvi moottorikelkalla', body: 'Lähde oppaan kanssa moottorikelkkaretkelle Inarijärven jäälle, pyhä Ukonsaari siintää horisontissa (saarelle ei nousta maihin). Pimeää klo 14:30 talvella, takaisin mökille pitkään revontuli-ikkunaan.' },
-    { day: '04', title: 'Rauhallinen lähtö', body: 'Porotilakäynti, viimeinen sauna, ajo takaisin IVL:lle. Pidennä kahdella päivällä jos voit, Inari palkitsee hitaasti.' },
+    { day: '04', title: 'Rauhallinen lähtö', body: 'Porotilakäynti, viimeinen sauna, ajo takaisin Ivalon kentälle. Pidennä kahdella päivällä jos voit, Inari palkitsee hitaasti.' },
   ],
   heroH1: 'Inarin majoitus',
   seoTitle: 'Inarin majoitus. Rantamökit ja revontuli-villat',
@@ -230,7 +230,7 @@ const ko: DestinationBody = {
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'UKK 야생으로 향하는 관문, 남쪽으로 50분.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: '라플란드의 중심 도시이자 주요 입국 거점.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: '도보 거리의 마을 중심을 갖춘 라플란드 최대 스키 마을.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: '도보 거리의 마을 중심을 갖춘 큰 스키 마을.' },
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: '이나리 호수 동쪽 기슭, 마을 불빛에서 멀리. 낚시, 사우나, 호수 얼음 위 오로라 투어.' },

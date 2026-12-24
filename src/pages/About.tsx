@@ -10,6 +10,7 @@ import type { PageCopy } from './About.copy.types'
 import enCopy from './About.copy.en'
 import { Askeleet, Nuoli, Osio, Paneeli, Ylaosa } from '../components/osat/osat'
 import { sido } from '../components/osat/apu'
+import { kentat } from '../lib/kentat'
 
 const aboutPageJsonLd = {
   '@context': 'https://schema.org',
@@ -84,7 +85,7 @@ export default function About() {
               <li key={card.title}>
                 <strong>{card.title}</strong><br />
                 {'body' in card ? (
-                  card.body
+                  kentat(card.body, lang)
                 ) : 'emailNote' in card ? (
                   <>{card.bodyPre} <a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a>, {card.emailNote}</>
                 ) : (

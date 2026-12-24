@@ -71,8 +71,8 @@ const copy: PageCopy = {
     ctaPrimary: '檢視拉普蘭住宿',
     ctaSecondary: '何時出行',
     airports: [
-      { code: 'RVN', name: '羅瓦涅米', serves: '羅瓦涅米（8公里）', routes: '全年HEL · 冬季LHR · CDG · BCN · MAD', busPrice: '7歐元 · 15分鐘', taxiPrice: '15–25歐元' },
-      { code: 'KTT', name: '基蒂萊', serves: '萊維（15公里） · 於拉斯（50公里）', routes: '冬季LHR · CDG · AMS · FRA · ZRH · HEL', busPrice: '到萊維8歐元 · 到於拉斯25–30歐元', taxiPrice: '到萊維25–35歐元 · 到於拉斯100–120歐元' },
+      { code: 'RVN', name: '羅瓦涅米', serves: '羅瓦涅米（8公里）', routes: '全年HEL · 冬季LHR · CDG · BCN · MAD', busPrice: '8歐元 · 15分鐘', taxiPrice: '15–25歐元' },
+      { code: 'KTT', name: '基蒂萊', serves: '萊維（15公里） · 於拉斯（50公里）', routes: '冬季LHR · CDG · AMS · FRA · ZRH · HEL', busPrice: '到萊維13歐元 · 到於拉斯22–26歐元', taxiPrice: '到萊維25–35歐元 · 到於拉斯100–120歐元' },
       { code: 'IVL', name: '伊瓦洛', serves: '薩利色爾卡（30公里） · 伊納里（40公里）', routes: '冬季HEL · LHR · CDG · AMS', busPrice: '到薩利色爾卡15–20歐元 · 伊納里無定期巴士，僅限預約接送', taxiPrice: '到薩利色爾卡40–60歐元 · 到伊納里60–80歐元' },
       { code: 'ENF', name: '埃農泰基厄', serves: '極北山區（於拉斯 · 黑塔）', routes: '冬季僅HEL，班次有限', busPrice: '僅限預訂接送', taxiPrice: '80歐元以上' },
     ],

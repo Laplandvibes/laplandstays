@@ -71,8 +71,8 @@ const copy: PageCopy = {
     ctaPrimary: 'Bekijk accommodatie in Lapland',
     ctaSecondary: 'Wanneer gaan',
     airports: [
-      { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (8 km)', routes: 'Hele jaar HEL · winter LHR · CDG · BCN · MAD', busPrice: '€7 · 15 min', taxiPrice: '€15–25' },
-      { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Winter LHR · CDG · AMS · FRA · ZRH · HEL', busPrice: '€8 naar Levi · €25–30 naar Ylläs', taxiPrice: '€25–35 Levi · €100–120 Ylläs' },
+      { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (8 km)', routes: 'Hele jaar HEL · winter LHR · CDG · BCN · MAD', busPrice: '€8 · 15 min', taxiPrice: '€15–25' },
+      { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Winter LHR · CDG · AMS · FRA · ZRH · HEL', busPrice: '€13 naar Levi · €22–26 naar Ylläs', taxiPrice: '€25–35 Levi · €100–120 Ylläs' },
       { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (30 km) · Inari (40 km)', routes: 'Winter HEL · LHR · CDG · AMS', busPrice: '€15–20 naar Saariselkä · geen lijnbus naar Inari, alleen vooraf geboekte transfer', taxiPrice: '€40–60 Saariselkä · €60–80 Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Verre noordelijke fjälls (Ylläs · Hetta)', routes: 'Alleen beperkte winter HEL', busPrice: 'Alleen vooraf geboekte transfer', taxiPrice: '€80+' },
     ],

@@ -219,7 +219,7 @@ const copy: CabinAreaPageCopy = {
   distanceUnder1: 'a menos de 1 km {from}',
   distanceNote: 'Las distancias se miden en línea recta desde la ubicación de la cabaña (la que figura en su página de Lomarengas) hasta el pueblo, el centro urbano o la estación de esquí más cercanos, y se redondean al kilómetro; por carretera, la distancia es mayor.',
   otherAreasH2: 'Cabañas en otras zonas',
-  destinationLink: 'Hoteles, iglús y la guía de este destino',
+  destinationLink: 'Hoteles, iglús y guía',
   breadcrumbHome: 'Inicio',
   breadcrumbCabins: 'Vacaciones en cabaña',
 }

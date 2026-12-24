@@ -35,7 +35,7 @@ Car rental recommended, the best dark-sky cabin roads are a short drive from the
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Further north on the great lake, Sámi heartland.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: "Lapland's capital, Santa Claus Village, more amenities." },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'The biggest village and easiest arrival in Lapland.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'A big ski village and the easiest arrival in Lapland.' },
     { name: 'Glass igloos compared', href: '/glass-igloos', blurb: 'From Kakslauttanen to Levi: 11 glass-igloo resorts by area and airport.' },
   ],
   anchorProperties: [
@@ -101,7 +101,7 @@ Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan pä�
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Pohjoisempana suurella järvellä, saamelaisten sydänmaa.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki, Joulupukin pajakylä, enemmän palveluja.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Lapin suurin kylä ja helpoin saapuminen.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Iso hiihtokylä, jonne on helpoin saapua.' },
     { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Miten lasi-iglu, lumi-iglu ja igluhotelli eroavat ja missä iglut ovat.' },
   ],
   anchorProperties: [
@@ -112,9 +112,9 @@ Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan pä�
   ],
   transport: [
     { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden. Talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 30 km / 30 min etelään Saariselän kylälle.' },
-    { mode: 'bus', label: 'IVL-lentokenttäbussi', detail: '15–20 € yhteen suuntaan · 30 min · jokaisen lennon yhteydessä.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Ivalosta', detail: '15–20 € yhteen suuntaan · 30 min · jokaisen lennon yhteydessä.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '40–60 € Saariselälle. Kakslauttanen ja Muotka sisältävät yksityiskuljetuksen premium-tasolla.' },
-    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Rovaniemelle (~90 €), sitten 4 tunnin bussi tai vuokra-auto. Hidas vaihtoehto IVL-lennon sijaan.' },
+    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Rovaniemelle (~90 €), sitten 4 tunnin bussi tai vuokra-auto. Hidas vaihtoehto Ivalon lennon sijaan.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromIvalo,
@@ -123,7 +123,7 @@ Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan pä�
     blurb: '30 min Saariselälle · hyödyllinen Inarin/Inarijärven sivumatkalle',
   },
   dayPlan: [
-    { day: '01', title: 'Saavu · lasi-iglu', body: 'IVL iltapäivällä, kuljetus 30 min etelään, kirjautuminen Kakslauttaseen / Star Arcticiin / Muotkaan. Sauna, illallinen, revontulihälytys päällä.' },
+    { day: '01', title: 'Saavu · lasi-iglu', body: 'Lasku Ivaloon iltapäivällä, kuljetus 30 min etelään, kirjautuminen Kakslauttaseen / Star Arcticiin / Muotkaan. Sauna, illallinen, revontulihälytys päällä.' },
     { day: '02', title: 'UKK-kansallispuiston lumikenkä', body: 'Puolipäiväinen opastettu lumikenkäilyretki Urho Kekkosen kansallispuistoon, kullanhuuhdontajoet, kääpiökoivuharjut. Lounas takaisin kohteessa, toinen puoli vapaata.' },
     { day: '03', title: 'Husky- + porotila-päivä', body: 'Aamulla husky-safari Saariselän kylältä. Iltapäivällä poroajelu lähellä olevalla saamelaistilalla. Iltaisin pilkkimistä tai sauna ja järviuinti, ja revontulivahti, jos taivas on selkeä.' },
     { day: '04', title: 'Rauhallinen aamu · ajo Inariin', body: 'Viimeinen iglu-aamu, ajo 50 min pohjoiseen Inarijärvelle saamelaiskulttuuripäivään Siida-museossa. Iltalento IVL:stä tai pidennä Inarin yöllä.' },
@@ -167,7 +167,7 @@ Mietwagen empfohlen, die besten Dunkelhimmel-Hütten liegen eine kurze Fahrt vom
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Weiter nördlich am großen See, das Herzland der Sámi.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapplands Hauptstadt, Weihnachtsmanndorf, mehr Annehmlichkeiten.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Das größte Dorf und die einfachste Ankunft in Lappland.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Ein großes Skidorf und die einfachste Ankunft in Lappland.' },
     { name: 'Glasiglus im Vergleich', href: '/glass-igloos', blurb: 'Von Kakslauttanen bis Levi: 11 Glasiglu-Resorts nach Region und Flughafen.' },
   ],
   anchorProperties: [
@@ -233,7 +233,7 @@ const ko: DestinationBody = {
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: '더 북쪽 거대 호수 옆, 사미 문화의 중심지.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: '라플란드의 중심 도시이자 산타클로스 마을, 더 풍부한 인프라.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: '라플란드 최대 마을, 가장 쉬운 도착지.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: '라플란드의 큰 스키 마을, 가장 쉬운 도착지.' },
     { name: '글래스 이글루 비교', href: '/glass-igloos', blurb: 'Kakslauttanen부터 레비까지 글래스 이글루 숙소 11곳, 지역·공항별 비교.' },
   ],
   anchorProperties: [
@@ -299,7 +299,7 @@ Voiture de location recommandée, les meilleurs chalets à ciel noir sont à que
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Plus au nord sur le grand lac, cœur du peuple sámi.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale de la Laponie, le village du Père Noël et plus de services.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Le plus grand village et l\'arrivée la plus simple en Laponie.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Un grand village de ski et l\'arrivée la plus simple en Laponie.' },
     { name: 'Igloos de verre comparés', href: '/glass-igloos', blurb: 'De Kakslauttanen à Levi : 11 resorts à igloos de verre par région et aéroport.' },
   ],
   anchorProperties: [
@@ -365,7 +365,7 @@ Auto a noleggio consigliata, gli chalet con cielo più scuro distano una breve g
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Più a nord sul grande lago, cuore del popolo sámi.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale della Lapponia e il villaggio di Babbo Natale, con più servizi.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Il paese più grande e l\'arrivo più semplice in Lapponia.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Un grande paese sciistico e l\'arrivo più semplice in Lapponia.' },
     { name: 'Igloo di vetro a confronto', href: '/glass-igloos', blurb: 'Da Kakslauttanen a Levi: 11 resort con igloo di vetro, per zona e aeroporto.' },
   ],
   anchorProperties: [
@@ -431,7 +431,7 @@ Huurauto aanbevolen, de beste donkere-hemel hutten liggen op een korte rit van d
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Noordelijker aan het grote meer, hart van het Sámi-volk.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'De hoofdstad van Lapland, het Kerstmandorp, meer voorzieningen.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Het grootste dorp en de makkelijkste aankomst in Lapland.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Een groot skidorp en de makkelijkste aankomst in Lapland.' },
     { name: 'Glazen iglo’s vergeleken', href: '/glass-igloos', blurb: 'Van Kakslauttanen tot Levi: 11 resorts met glazen iglo’s, per gebied en luchthaven.' },
   ],
   anchorProperties: [
@@ -497,7 +497,7 @@ const ja: DestinationBody = {
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'さらに北、大湖のほとり、サーミ文化の中心。' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'ラップランドの首府、サンタクロース村、より整った設備。' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'ラップランドで最大の村、最も到着しやすい場所。' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'ラップランドの大きなスキー村で、最も到着しやすい場所。' },
     // ja-only: /ja/glass-igloos on olemassa vain ja-lokaalissa (GlassIgloos.tsx)
     { name: 'グラスイグルー比較', href: '/glass-igloos', blurb: 'カクスラウッタネンからレヴィまで、11施設を料金と場所で比較。' },
   ],
@@ -564,7 +564,7 @@ Coche de alquiler recomendado, los mejores caminos a cabañas con cielo oscuro e
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Más al norte sobre el gran lago, corazón sami.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capital de Laponia, Pueblo de Papá Noel, más servicios.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'El pueblo más grande y la llegada más fácil a Laponia.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Un gran pueblo de esquí y la llegada más fácil a Laponia.' },
     { name: 'Hoteles iglú comparados', href: '/glass-igloos', blurb: 'De Kakslauttanen a Levi: 11 complejos con iglús de cristal por zona y aeropuerto.' },
   ],
   anchorProperties: [
@@ -630,7 +630,7 @@ Aluguel de carro recomendado, as melhores estradas para cabanas em céu escuro f
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Mais ao norte no grande lago, coração sámi.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'A capital da Lapônia, Vila do Papai Noel, mais infraestrutura.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'A maior vila e a chegada mais fácil à Lapônia.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Uma grande vila de esqui e a chegada mais fácil à Lapônia.' },
     { name: 'Iglus de vidro comparados', href: '/glass-igloos', blurb: 'Do Kakslauttanen a Levi: 11 hotéis com iglus de vidro por região e aeroporto.' },
   ],
   anchorProperties: [
@@ -696,7 +696,7 @@ const zhCN: DestinationBody = {
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: '更靠北的大湖，薩米文化的核心。' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: '拉普蘭首府、聖誕老人村、設施更齊全。' },
-    { name: 'Levi', href: '/destinations/levi', blurb: '拉普蘭最大、最易抵達的村莊。' },
+    { name: 'Levi', href: '/destinations/levi', blurb: '拉普蘭的大型滑雪村，也最容易抵達。' },
     { name: '玻璃屋比較', href: '/glass-igloos', blurb: '從Kakslauttanen到萊維：11間玻璃屋度假村，依地區與機場比較。' },
   ],
   anchorProperties: [
@@ -762,7 +762,7 @@ Hyrbil rekommenderas: de bästa stugvägarna under mörk himmel ligger en kort b
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Längre norrut vid den stora sjön, samiskt kärnland.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapplands huvudstad, Santa Claus Village och mer service.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Lapplands största by och enklaste ankomst.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'En stor skidby med den enklaste ankomsten i Lappland.' },
     { name: 'Glasigloor jämförda', href: '/glass-igloos', blurb: 'Från Kakslauttanen till Levi: 11 anläggningar med glasigloor, efter område och flygplats.' },
   ],
   anchorProperties: [

@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Lokala detaljer",
-        "body": "Busspriser från KTT (8 €), IVL (15 €), RVN (7 €). Vilka fjäll som har ski-in/ski-out, vilka sjöar som vetter mot norr för norrskenshorisonter, vilka månader som är fullbokade 12 månader i förväg. Den sortens detaljer som en vän från Rovaniemi skulle nämna."
+        "body": "Busspriser från KTT (13 €), IVL (15 €), RVN (8 €). Vilka fjäll som har ski-in/ski-out, vilka sjöar som vetter mot norr för norrskenshorisonter, vilka månader som är fullbokade 12 månader i förväg. Den sortens detaljer som en vän från Rovaniemi skulle nämna."
       }
     ],
     "ctaH2": "Redo när du är",

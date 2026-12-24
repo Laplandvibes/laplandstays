@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Dettaglio locale",
-        "body": "Tariffe bus da KTT (8 €), IVL (15 €), RVN (7 €). Quali fjäll hanno ski-in/ski-out, quali laghi guardano a nord per l'orizzonte aurora, quali mesi esauriscono 12 mesi prima. Il tipo di dettaglio che Le racconterebbe un amico di Rovaniemi."
+        "body": "Tariffe bus da KTT (13 €), IVL (15 €), RVN (8 €). Quali fjäll hanno ski-in/ski-out, quali laghi guardano a nord per l'orizzonte aurora, quali mesi esauriscono 12 mesi prima. Il tipo di dettaglio che Le racconterebbe un amico di Rovaniemi."
       }
     ],
     "ctaH2": "Pronti quando vuole",

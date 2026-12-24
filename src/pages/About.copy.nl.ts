@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Lokaal detail",
-        "body": "Buskosten vanaf KTT (€8), IVL (€15), RVN (€7). Welke fjälls hebben ski-in/ski-out, welke meren kijken noord uit voor noorderlichthorizon, welke maanden zijn 12 maanden vooruit vol. Het soort detail dat een vriend uit Rovaniemi noemt."
+        "body": "Buskosten vanaf KTT (€13), IVL (€15), RVN (€8). Welke fjälls hebben ski-in/ski-out, welke meren kijken noord uit voor noorderlichthorizon, welke maanden zijn 12 maanden vooruit vol. Het soort detail dat een vriend uit Rovaniemi noemt."
       }
     ],
     "ctaH2": "Klaar wanneer u dat bent",

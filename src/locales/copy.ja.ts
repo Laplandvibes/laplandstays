@@ -38,7 +38,7 @@ const copy: ChromeCopy = {
   reviewedBy: {
     reviewedLabel: '確認者',
     policyLabel: '編集方針',
-    resolvedDate: '2026年4月',
+    resolvedDate: '2026年12月',
     ariaLabel: '編集情報',
   },
   networkHub: {
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'パートナーのおすすめ', body: 'パートナーのシーズンオファーがあるときに、選んでご紹介します。' },
     ],
   },
-  footerEditorialNote: 'フィンランド・ラップランドでLaPeso Oyが独立して運営 · 最終確認2026年4月 · 一部のご予約からアフィリエイト手数料を受け取りますが、推薦する宿泊施設の選定には影響しません。',
+  footerEditorialNote: 'フィンランド・ラップランドでLaPeso Oyが独立して運営 · 最終確認2026年12月 · 一部のご予約からアフィリエイト手数料を受け取りますが、推薦する宿泊施設の選定には影響しません。',
   footerExtraLegal: { editorialPolicy: '編集方針', about: '当サイトについて' },
 }
 

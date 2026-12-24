@@ -222,7 +222,7 @@ const copy: CabinAreaPageCopy = {
   distanceUnder1: 'à moins de 1 km {from}',
   distanceNote: 'Les distances sont mesurées à vol d’oiseau, de l’emplacement du chalet (tel qu’indiqué sur sa page Lomarengas) jusqu’au point de référence le plus proche (village, centre-ville ou station), puis arrondies au kilomètre ; par la route, le trajet est plus long.',
   otherAreasH2: 'Chalets dans d’autres destinations',
-  destinationLink: 'Hôtels, igloos et guide de cette destination',
+  destinationLink: 'Hôtels, igloos et guide',
   breadcrumbHome: 'Accueil',
   breadcrumbCabins: 'Séjours en chalet',
 }

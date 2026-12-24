@@ -18,6 +18,7 @@ import { useCopy as useChrome } from '../locales/copy'
 import { buildHotelSearchWithDates, buildAffiliateUrl, propertyLodgingLink, CABINS_API, type LomarengasArea } from '../lib/affiliate'
 import StayDateBar from './StayDateBar'
 import { useMatkapaivat } from '../lib/matkapaivat'
+import { kentanNimi, kentat } from '../lib/kentat'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, pick, type Lang } from '../i18n/useLang'
 import { useCopy } from '../i18n/useCopy'
@@ -265,33 +266,30 @@ const cache: Partial<Record<Lang, Copy>> = {}
 preloadLazyCopy(cache, loaders)
 
 const CABIN_PAGE_LABEL: Partial<Record<string, string>> = {
-  fi: 'Kaikki alueen vuokramökit tällä sivustolla',
-  en: 'All rental cabins in the area on this site',
-  de: 'Alle Ferienhäuser der Region auf dieser Website',
-  ja: 'このエリアの全コテージを当サイトで見る',
-  es: 'Todas las cabañas de la zona en este sitio',
-  'pt-BR': 'Todas as cabanas da região neste site',
-  'zh-CN': '本站該地區全部木屋',
-  ko: '이 사이트의 지역 코티지 전체 목록',
-  fr: 'Tous les chalets de la région sur ce site',
-  it: 'Tutti gli chalet della zona su questo sito',
-  nl: 'Alle huisjes in het gebied op deze website',
-  sv: 'Alla stugor i området här på sajten',
+  fi: 'Kaikki alueen vuokramökit',
+  en: 'All rental cabins in the area',
+  de: 'Alle Ferienhäuser der Region',
+  ja: 'このエリアの全コテージ',
+  es: 'Todas las cabañas de la zona',
+  'pt-BR': 'Todas as cabanas da região',
+  'zh-CN': '該地區全部木屋',
+  ko: '지역 코티지 전체 목록',
+  fr: 'Tous les chalets de la région',
+  it: 'Tutti gli chalet della zona',
+  nl: 'Alle huisjes in het gebied',
+  sv: 'Alla stugor i området',
 }
 const CABIN_PAGE_AREA: Partial<Record<string, string>> = { levi: 'levi', yllas: 'yllas', saariselka: 'saariselka', rovaniemi: 'rovaniemi', inari: 'inari', ruka: 'ruka', 'pyha-luosto': 'pyha-luosto' }
 
-/** Lentoaseman lyhenne luvun alussa ("KTT 15 min") kaupungin nimenä lukijan kielellä. */
-const ASEMAT: Record<string, { latin: string } & Partial<Record<Lang, string>>> = {
-  KTT: { latin: 'Kittilä', ja: 'キッティラ', ko: '키틸래', 'zh-CN': '基蒂萊' },
-  RVN: { latin: 'Rovaniemi', ja: 'ロヴァニエミ', ko: '로바니에미', 'zh-CN': '羅瓦涅米' },
-  IVL: { latin: 'Ivalo', ja: 'イヴァロ', ko: '이발로', 'zh-CN': '伊瓦洛' },
-  KAO: { latin: 'Kuusamo', ja: 'クーサモ', ko: '쿠사모', 'zh-CN': '庫薩莫' },
+const NAYTA_KAIKKI: Record<Lang, string> = {
+  en: 'Show all {n} places to stay', fi: 'Näytä kaikki {n} majoitusta', de: 'Alle {n} Unterkünfte anzeigen', ja: '全{n}軒を表示', es: 'Ver los {n} alojamientos', 'pt-BR': 'Ver as {n} hospedagens',
+  'zh-CN': '顯示全部{n}間住宿', ko: '숙소 {n}곳 모두 보기', fr: 'Voir les {n} hébergements', it: 'Mostra tutti i {n} alloggi', nl: 'Toon alle {n} accommodaties', sv: 'Visa alla {n} boenden',
 }
 /** Luvun näkyvä muoto: aseman nimi, ja "41 · 22" lukijan kielen ja-sanalla ("41 ja 22"), koska välipistettä ei käytetä teksteissä. */
 const luvunMuoto = (arvo: string, lang: Lang) => {
   const osat = arvo.split(' · ')
   const teksti = osat.length > 1 ? new Intl.ListFormat(lang === 'zh-CN' ? 'zh-Hant' : lang, { type: 'conjunction' }).format(osat) : arvo
-  return teksti.replace(/^(KTT|RVN|IVL|KAO)(?=[\s\u00a0,，\d])/, (k) => ASEMAT[k][lang] ?? ASEMAT[k].latin)
+  return teksti.replace(/^(KTT|RVN|IVL|KAO)(?=[\s\u00a0,，\d])/, (k) => kentanNimi(k, lang))
 }
 
 export default function DestinationPage(p: DestinationPageProps) {
@@ -306,6 +304,9 @@ export default function DestinationPage(p: DestinationPageProps) {
   // the ad). Same source as /cabins/<area> (CabinArea.tsx). No fresh photo ⇒ the card renders without the photo column.
   const [cabinPhoto, setCabinPhoto] = useState<{ src: string } | null>(null)
   const [valitutPaivat, setStayDates, stayDates] = useMatkapaivat()
+  const [kaikkiHotellit, setKaikkiHotellit] = useState(false)
+  /** Teksti, jossa lentoasema on nimellä eikä koodilla (SAANNOT 129). */
+  const kt = (t: string) => nb(kentat(t, lang))
   useEffect(() => {
     const area = CABIN_PAGE_AREA[p.slug]
     if (!area) return
@@ -477,6 +478,9 @@ export default function DestinationPage(p: DestinationPageProps) {
     return i > 0 ? [list[i], ...list.slice(0, i), ...list.slice(i + 1)] : list
   })()
   const hasAnchors = (b.anchorGroups?.length ?? 0) > 0 || anchors.length > 0
+  /** Pitkästä listasta näkyy puhelimella ensin alku, ja nappi avaa loput. Rivit ovat aina sivun koodissa (SAANNOT 53). */
+  const hotelleja = [...(b.anchorGroups?.flatMap((g) => g.items) ?? []), ...anchors].filter((a) => !a.href).length
+  const pitkaLista = hotelleja > 8 && !kaikkiHotellit
   const overviewPhoto = KORTTIKUVA[`/destinations/${p.slug}`]
 
   /** Sivun osiot etukortin linkeissä samassa järjestyksessä kuin sivulla. */
@@ -531,25 +535,15 @@ export default function DestinationPage(p: DestinationPageProps) {
           </div>
         </section>
 
-        <Osio>
-          <div className="st-paneeli st-paneeli--jako st-paneeli--kuva">
-            <div className="st-johdanto">
-              <h2>{sido(ui.overviewH2(p.name))}</h2>
-              <div className="st-teksti">{rivit(nb(b.description)).map((t) => <p key={t}>{t}</p>)}</div>
-              <SemboUkCodeStrip lang={lang} surface={`destination_${sidSlug}`} />
-            </div>
-            <OsaKuva kuva={overviewPhoto} alt={`${p.name}, ${regionLabel}`} />
-          </div>
-        </Osio>
-
         {/* MYYTY Esittelykumppani johdannon jälkeen (23.10.2026, Visit Inari). Maksettu mainos ei saa jäädä seitsemän näytöllisen
             syvyyteen (feedback_oma_mainos_nakyvaan_kohtaan 20.10.). Tyhjä paikka on majoituslistan alla (Vesa 2026-08-09). */}
         {soldFeatured && <Osio><FeaturedPartnerSlot placement={featuredPlacement} locale={lang} cardLayout /></Osio>}
 
-        {/* MISSÄ MAJOITTUA: sivuston aihe, joten heti johdannon jälkeen. */}
+        {/* MISSÄ MAJOITTUA: sivuston aihe, joten heti etukortin jälkeen (SAANNOT 137). */}
         {hasAnchors && (
           <Osio id="stay" otsikko={ui.whereToStayH2(p.name)} johdanto={b.anchorIntro ?? ui.anchorLead}>
-            <div className="st-hotellikortti">
+            <SemboUkCodeStrip lang={lang} surface={`destination_${sidSlug}`} className="mb-5" />
+            <div className={`st-hotellikortti${pitkaLista ? ' st-hotellikortti--lyhyt' : ''}`}>
               <StayDateBar value={valitutPaivat} onChange={setStayDates} />
               {/* Hotellit alueittain (Rovaniemi 22.10.2026, tehtävä D): ryhmän otsikko ja samat rivit. */}
               {b.anchorGroups?.map((g) => (
@@ -558,6 +552,9 @@ export default function DestinationPage(p: DestinationPageProps) {
                   <ul className="st-hotellit">{g.items.map(renderAnchor)}</ul>
                 </div>
               ))}
+              {pitkaLista && (
+                <button type="button" className="st-nayta-kaikki" onClick={() => setKaikkiHotellit(true)}>{NAYTA_KAIKKI[lang].replace('{n}', String(hotelleja))}<Nuoli suunta="alas" /></button>
+              )}
               {anchors.length > 0 && <ul className="st-hotellit">{anchors.map(renderAnchor)}</ul>}
             </div>
             <AffiliateDisclosure variant="compact" className="mt-3" />
@@ -624,7 +621,7 @@ export default function DestinationPage(p: DestinationPageProps) {
             <ul className="st-pallot st-palstat">{b.stayTypes.map((t) => <li key={t}>{nb(t)}</li>)}</ul>
             <div className="st-kehotus st-kehotus--paneeli">
               <div>
-                <h3>{ui.findCabinH3(p.name)}</h3>
+                <h3>{sido(ui.findCabinH3(p.name), 18)}</h3>
                 <p>{ui.findCabinLead}</p>
               </div>
               <div className="st-napit">
@@ -643,6 +640,17 @@ export default function DestinationPage(p: DestinationPageProps) {
           ) : (
             <PartnerStayAd partner="lomarengas" sid={`destination_${sidSlug}_lomarengas`} lomarengasArea={LOMARENGAS_AREA_FOR[p.slug] ?? 'lapland'} photo={cabinPhoto ?? undefined} />
           )}
+        </Osio>
+
+        {/* MIKSI TÄNNE: opas alkaa vasta majoituksen jälkeen (SAANNOT 137, ensin haku ja hinnat, sitten opas). */}
+        <Osio>
+          <div className="st-paneeli st-paneeli--jako st-paneeli--kuva">
+            <div className="st-johdanto">
+              <h2>{sido(ui.overviewH2(p.name))}</h2>
+              <div className="st-teksti">{rivit(nb(b.description)).map((t) => <p key={t}>{t}</p>)}</div>
+            </div>
+            <OsaKuva kuva={overviewPhoto} alt={`${p.name}, ${regionLabel}`} />
+          </div>
         </Osio>
 
         <Osio id="highlights">
@@ -674,13 +682,13 @@ export default function DestinationPage(p: DestinationPageProps) {
           <div className="st-paneeli st-paneeli--jako">
             <div>
               <h2>{sido(ui.gettingThereH2(p.name))}</h2>
-              <ul className="st-pallot st-pallot--sini mt-5">{rivit(nb(b.howToGet)).map((t) => <li key={t}>{t}</li>)}</ul>
+              <ul className="st-pallot st-pallot--sini mt-5">{rivit(kt(b.howToGet)).map((t) => <li key={t}>{t}</li>)}</ul>
               {(b.transport?.length ?? 0) > 0 && <p className="st-pieni mt-5">{ui.transportLead}</p>}
             </div>
             {((b.transport?.length ?? 0) > 0 || b.carRental) && (
               <div className="st-rivikortti">
                 {b.transport?.map((t) => (
-                  <div key={t.label} className="st-rivi st-rivi--tieto"><span><b>{t.label}</b>{pilkuin(nb(t.detail), lang)}</span></div>
+                  <div key={t.label} className="st-rivi st-rivi--tieto"><span><b>{kt(t.label)}</b>{pilkuin(kt(t.detail), lang)}</span></div>
                 ))}
                 {b.carRental && (
                   <a href={b.carRental.href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('discovercars', b.carRental!.sid, b.carRental!.href)} className="st-rivi st-rivi--tieto">
@@ -721,7 +729,7 @@ export default function DestinationPage(p: DestinationPageProps) {
                     <span className="st-numero" aria-hidden="true">{d.day.replace(/^0+/, '')}</span>
                     <div>
                       <h3>{pilkuin(d.title, lang)}</h3>
-                      <p>{nb(d.body)}</p>
+                      <p>{kt(d.body)}</p>
                     </div>
                   </li>
                 ))}

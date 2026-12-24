@@ -147,6 +147,9 @@ function jaaJohdanto(teksti: string, lang: Lang): [string, string] {
   return [virkkeet.slice(0, n).join('').trim(), virkkeet.slice(n).join('').trim()]
 }
 
+/** Muiden alueiden linkeissä pitkästä otsikosta vain alku: "Rukan mökit ja Kuusamon järviseudun vuokramökit" on "Rukan mökit". Pyhän ja Luoston nimessä on kaksi paikkaa. */
+const linkinNimi = (alue: CabinAreaSlug, h1: string) => (h1.length > 34 && alue !== 'pyha-luosto' ? h1.split(/ (?:ja|och|en bij|utanför) /)[0] : h1)
+
 const PAGE = 24
 /** Puhelimella ensin kahdeksan mökkiä: 24 korttia allekkain olisi yli kymmenen ruutua (SAANNOT 53). */
 const alkuun = () => (window.matchMedia('(max-width: 639.98px)').matches ? 8 : PAGE)
@@ -373,7 +376,7 @@ export default function CabinArea() {
 
         <Osio otsikko={copy.otherAreasH2}>
           <div className="st-valinnat st-valinnat--muut">
-            {AREAS.filter((a) => a !== slug).map((a) => <Link key={a} to={to(`/cabins/${a}`)}>{copy.areas[a].h1}<Nuoli /></Link>)}
+            {AREAS.filter((a) => a !== slug).map((a) => <Link key={a} to={to(`/cabins/${a}`)}>{linkinNimi(a, copy.areas[a].h1)}<Nuoli /></Link>)}
           </div>
         </Osio>
       </div>

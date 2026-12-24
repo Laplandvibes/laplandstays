@@ -57,7 +57,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Lokales Detail",
-        "body": "Buspreise ab KTT (8 €), IVL (15 €), RVN (7 €). Welche Fjälls Ski-in/Ski-out bieten, welche Seen nach Norden für Polarlicht-Horizonte zeigen, welche Monate 12 Monate im Voraus ausgebucht sind. Die Art von Detail, die ein Freund aus Rovaniemi erwähnen würde."
+        "body": "Buspreise ab KTT (13 €), IVL (15 €), RVN (8 €). Welche Fjälls Ski-in/Ski-out bieten, welche Seen nach Norden für Polarlicht-Horizonte zeigen, welche Monate 12 Monate im Voraus ausgebucht sind. Die Art von Detail, die ein Freund aus Rovaniemi erwähnen würde."
       }
     ],
     "ctaH2": "Bereit, wenn Sie es sind",

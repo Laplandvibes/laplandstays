@@ -47,7 +47,7 @@ From Helsinki, overnight trains to Kolari + 1-hour transfer is a scenic alternat
   ],
   transport: [
     { mode: 'plane', label: 'From Kittilä Airport (KTT)', detail: 'Direct winter flights LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min to Levi village.' },
-    { mode: 'bus', label: 'KTT airport bus', detail: '€8 one-way · 25 min · meets every flight.' },
+    { mode: 'bus', label: 'KTT airport bus', detail: '€13 one-way · 25 min · meets every flight.' },
     { mode: 'car', label: 'Taxi or pre-booked transfer', detail: '€25–35 to village. Most premium cabins include private transfer.' },
     { mode: 'train', label: 'Overnight train to Kolari', detail: 'VR sleeper berth from Helsinki ~€90, then 1 h transfer to Levi. Scenic alternative in winter.' },
   ],
@@ -112,8 +112,8 @@ Helsingistä yöjuna Kolariin + tunnin kuljetus on maisemallinen vaihtoehto.`,
     { name: 'Kaikki Levin majoitukset', href: HOTEL_SEARCH_FOR('fi').levi, sid: 'destination_levi_all_search', note: 'Vertaa kaikkia Levin hotelleja ja chalet-asuntoja Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Suorat talvilennot LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min Levin kylälle.' },
-    { mode: 'bus', label: 'KTT-lentokenttäbussi', detail: '8 € yhteen suuntaan · 25 min · jokaisen lennon yhteydessä.' },
+    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Suorat talvilennot Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä. 15 km / 15 min Levin kylälle.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € yhteen suuntaan · 25 min · jokaisen lennon yhteydessä.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '25–35 € kylälle. Useimmat premium-mökit sisältävät yksityiskuljetuksen.' },
     { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n makuuvaunu Helsingistä noin 90 €, sitten 1 h kuljetus Leville. Maisemallinen vaihtoehto talvella.' },
   ],
@@ -124,7 +124,7 @@ Helsingistä yöjuna Kolariin + tunnin kuljetus on maisemallinen vaihtoehto.`,
     blurb: '15 min Levin kylälle · nastarenkaat vakiona talvella',
   },
   dayPlan: [
-    { day: '01', title: 'Saavu · asetu · lyhyt lasku', body: 'Lasku KTT:lle iltapäivällä, kuljetus kylälle, vuokraa varusteet Zero Pointista. Yksi helppo rinne ennen auringonlaskua varusteiden ja jalkojen testaamiseen.' },
+    { day: '01', title: 'Saavu · asetu · lyhyt lasku', body: 'Lasku Kittilään iltapäivällä, kuljetus kylälle, vuokraa varusteet Zero Pointista. Yksi helppo rinne ennen auringonlaskua varusteiden ja jalkojen testaamiseen.' },
     { day: '02', title: 'Täysi lasketteluvuoro · iltasauna', body: 'Hissit aukeavat klo 09:30. Lounas Tuikulla gondolin huipulla. Alas klo 15:00, sauna mökillä. Revontulihälytys päälle ennen nukkumaanmenoa.' },
     { day: '03', title: 'Husky-safari + kyläillallinen', body: 'Aamulla husky-tilan safari (varaa 2 viikkoa etukäteen). Kävele kylällä iltapäivällä, Kammi-Bar poroon, Saamen Kammi perinteiseen. Selkeänä iltana revontulia voi kytätä Levin huipulta.' },
     { day: '04', title: 'Revontuli-mökki-ilta · rauhallinen päivä', body: 'Aja 15 min pohjoiseen lasi-igluun viimeiseksi yöksi. Rauhallinen aamu, sauna, katsele taivasta. Aikaisin lento kotiin seuraavana aamuna.' },
@@ -179,7 +179,7 @@ Aus Helsinki ist der Nachtzug nach Kolari + 1-stündiger Transfer eine landschaf
   ],
   transport: [
     { mode: 'plane', label: 'Ab Flughafen Kittilä (KTT)', detail: 'Direkte Winterflüge LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min ins Levi-Dorf.' },
-    { mode: 'bus', label: 'KTT-Flughafenbus', detail: '8 € einfach · 25 min · zu jedem Flug.' },
+    { mode: 'bus', label: 'KTT-Flughafenbus', detail: '13 € einfach · 25 min · zu jedem Flug.' },
     { mode: 'car', label: 'Taxi oder vorgebuchter Transfer', detail: '25–35 € ins Dorf. Die meisten Premium-Hütten beinhalten einen privaten Transfer.' },
     { mode: 'train', label: 'Nachtzug nach Kolari', detail: 'VR-Schlafwagen ab Helsinki ~90 €, dann 1 h Transfer nach Levi. Landschaftliche Winter-Alternative.' },
   ],
@@ -245,7 +245,7 @@ const ko: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '키틸래 공항(KTT)에서', detail: 'LHR · CDG · AMS · FRA · ZRH · HEL 겨울 직항편. 레비 마을까지 15km / 15분.' },
-    { mode: 'bus', label: 'KTT 공항버스', detail: '편도 8€ · 25분 · 모든 항공편에 맞춰 운행합니다.' },
+    { mode: 'bus', label: 'KTT 공항버스', detail: '편도 13€ · 25분 · 모든 항공편에 맞춰 운행합니다.' },
     { mode: 'car', label: '택시 또는 사전 예약 트랜스퍼', detail: '마을까지 25–35€. 대부분의 프리미엄 캐빈에는 프라이빗 트랜스퍼가 포함됩니다.' },
     { mode: 'train', label: 'Kolari행 야간 열차', detail: '헬싱키발 VR 침대차 약 90€, 이후 1시간 트랜스퍼로 레비. 겨울철 풍경 좋은 대안입니다.' },
   ],
@@ -311,7 +311,7 @@ Depuis Helsinki, le train de nuit jusqu'à Kolari + 1 h de transfert constitue u
   ],
   transport: [
     { mode: 'plane', label: "Depuis l'aéroport de Kittilä (KTT)", detail: 'Vols hivernaux directs LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min jusqu\'au village de Levi.' },
-    { mode: 'bus', label: 'Bus aéroport KTT', detail: '8 € l\'aller · 25 min · à chaque arrivée d\'avion.' },
+    { mode: 'bus', label: 'Bus aéroport KTT', detail: '13 € l\'aller · 25 min · à chaque arrivée d\'avion.' },
     { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: '25 à 35 € jusqu\'au village. La plupart des chalets premium incluent un transfert privé.' },
     { mode: 'train', label: 'Train de nuit vers Kolari', detail: 'Wagon-lit VR depuis Helsinki ~90 €, puis 1 h de transfert jusqu\'à Levi. Alternative panoramique en hiver.' },
   ],
@@ -377,7 +377,7 @@ Da Helsinki, il treno notturno per Kolari + 1 ora di trasferimento è un'alterna
   ],
   transport: [
     { mode: 'plane', label: 'Dall\'aeroporto di Kittilä (KTT)', detail: 'Voli invernali diretti LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min al paese di Levi.' },
-    { mode: 'bus', label: 'Bus aeroporto KTT', detail: '8 € sola andata · 25 min · in coincidenza con ogni volo.' },
+    { mode: 'bus', label: 'Bus aeroporto KTT', detail: '13 € sola andata · 25 min · in coincidenza con ogni volo.' },
     { mode: 'car', label: 'Taxi o transfer pre-prenotato', detail: '25–35 € fino al paese. La maggior parte degli chalet premium include il transfer privato.' },
     { mode: 'train', label: 'Treno notturno per Kolari', detail: 'Vagone letto VR da Helsinki ~90 €, poi 1 h di trasferimento a Levi. Alternativa panoramica in inverno.' },
   ],
@@ -443,7 +443,7 @@ Vanuit Helsinki is de nachttrein naar Kolari + 1 uur transfer een schilderachtig
   ],
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Directe wintervluchten LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min naar het dorp Levi.' },
-    { mode: 'bus', label: 'KTT-luchthavenbus', detail: '€8 enkele reis · 25 min · sluit aan op elke vlucht.' },
+    { mode: 'bus', label: 'KTT-luchthavenbus', detail: '€13 enkele reis · 25 min · sluit aan op elke vlucht.' },
     { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: '€25–35 naar het dorp. De meeste premium hutten inclusief privétransfer.' },
     { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'VR-slaaptrein vanuit Helsinki ~€90, daarna 1 uur transfer naar Levi. Schilderachtig winteralternatief.' },
   ],
@@ -509,7 +509,7 @@ const ja: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: 'キッティラ空港（KTT）から', detail: 'LHR · CDG · AMS · FRA · ZRH · HEL からの冬季直行便。レヴィ村まで15km / 15分。' },
-    { mode: 'bus', label: 'KTT空港バス', detail: '片道8ユーロ・25分・全便に接続します。' },
+    { mode: 'bus', label: 'KTT空港バス', detail: '片道13ユーロ・25分・全便に接続します。' },
     { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: '村まで25〜35ユーロ。多くのプレミアムキャビンにはプライベート送迎が含まれます。' },
     { mode: 'train', label: 'コラリ行き夜行列車', detail: 'ヘルシンキ発VR寝台車約90ユーロ、その後1時間の送迎でレヴィへ。冬季の景観を楽しむ代替ルートです。' },
   ],
@@ -575,7 +575,7 @@ Desde Helsinki, el tren nocturno a Kolari y 1 hora de traslado es una alternativ
   ],
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Kittilä (KTT)', detail: 'Vuelos directos invernales LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min al pueblo de Levi.' },
-    { mode: 'bus', label: 'Autobús del aeropuerto KTT', detail: '8 € ida · 25 min · enlaza con cada vuelo.' },
+    { mode: 'bus', label: 'Autobús del aeropuerto KTT', detail: '13 € ida · 25 min · enlaza con cada vuelo.' },
     { mode: 'car', label: 'Taxi o traslado reservado', detail: '25–35 € al pueblo. La mayoría de las cabañas premium incluyen traslado privado.' },
     { mode: 'train', label: 'Tren nocturno a Kolari', detail: 'Coche cama VR desde Helsinki ~90 €, después 1 h de traslado a Levi. Alternativa panorámica en invierno.' },
   ],
@@ -641,7 +641,7 @@ De Helsinque, o trem noturno até Kolari + 1 hora de traslado é uma alternativa
   ],
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Kittilä (KTT)', detail: 'Voos diretos de inverno LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min até a vila de Levi.' },
-    { mode: 'bus', label: 'Ônibus do aeroporto KTT', detail: '€8 só ida · 25 min · liga com todos os voos.' },
+    { mode: 'bus', label: 'Ônibus do aeroporto KTT', detail: '€13 só ida · 25 min · liga com todos os voos.' },
     { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: '€25–35 até a vila. A maioria das cabanas premium inclui traslado privativo.' },
     { mode: 'train', label: 'Trem noturno para Kolari', detail: 'Vagão-leito VR de Helsinque ~€90, depois 1 h de traslado até Levi. Alternativa panorâmica no inverno.' },
   ],
@@ -707,7 +707,7 @@ const zhCN: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '冬季直飛LHR · CDG · AMS · FRA · ZRH · HEL。距萊維村15公里 / 15分鐘。' },
-    { mode: 'bus', label: 'KTT機場巴士', detail: '單程8歐元 · 25分鐘 · 每趟航班均有銜接。' },
+    { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元 · 25分鐘 · 每趟航班均有銜接。' },
     { mode: 'car', label: '計程車或預訂接送', detail: '到村中心25–35歐元。大多數高檔小屋含私人接送。' },
     { mode: 'train', label: '至Kolari的夜班列車', detail: '從赫爾辛基出發的VR臥鋪車約90歐元，再換乘1小時抵達萊維。冬季風景優美的備選。' },
   ],
@@ -773,7 +773,7 @@ Från Helsingfors är nattåg till Kolari plus en timmes transfer ett vackert al
   ],
   transport: [
     { mode: 'plane', label: 'Från Kittilä flygplats (KTT)', detail: 'Direkta vinterflyg LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min till Levi by.' },
-    { mode: 'bus', label: 'Flygbussen från KTT', detail: '8 € enkel resa · 25 min · möter varje flyg.' },
+    { mode: 'bus', label: 'Flygbussen från KTT', detail: '13 € enkel resa · 25 min · möter varje flyg.' },
     { mode: 'car', label: 'Taxi eller förbokad transfer', detail: '25–35 € till byn. De flesta premiumstugor inkluderar privat transfer.' },
     { mode: 'train', label: 'Nattåg till Kolari', detail: 'VR:s sovvagn från Helsingfors ca 90 €, sedan 1 h transfer till Levi. Vackert alternativ på vintern.' },
   ],

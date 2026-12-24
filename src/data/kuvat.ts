@@ -10,7 +10,7 @@ export type Korttikuva = { src: string; srcSet: string; /** Kuvan kohta, kun kor
 
 export const YLAKUVAT = {
   etusivu: { src: '/images/hero.webp', webp: '/images/hero-800.webp 800w, /images/hero-1200.webp 1200w, /images/hero.webp 1920w, /images/hero-2560.webp 2560w', avif: '/images/hero-800.avif 800w, /images/hero-1200.avif 1200w, /images/hero.avif 1920w, /images/hero-2560.avif 2560w' },
-  'etusivu-kesa': { src: '/images/hero-whentogo-1920.webp', webp: '/images/hero-whentogo-800.webp 800w, /images/hero-whentogo-1200.webp 1200w, /images/hero-whentogo-1920.webp 1920w, /images/hero-whentogo-2560.webp 2560w', avif: '/images/hero-whentogo-800.avif 800w, /images/hero-whentogo-1200.avif 1200w, /images/hero-whentogo-1920.avif 1920w, /images/hero-whentogo-2560.avif 2560w' },
+  'etusivu-kesa': { src: '/images/uusi/etusivu-kesa.webp', webp: '/images/uusi/etusivu-kesa-768.webp 768w, /images/uusi/etusivu-kesa.webp 1920w, /images/uusi/etusivu-kesa-2560.webp 2560w', puhelin: '/images/uusi/etusivu-kesa-puhelin.webp' },
   'levi-talvi': { src: '/images/uusi/levi-talvi.webp', webp: '/images/uusi/levi-talvi-768.webp 768w, /images/uusi/levi-talvi.webp 1920w, /images/uusi/levi-talvi-2560.webp 2560w', puhelin: '/images/uusi/levi-talvi-puhelin.webp' },
   'levi-kesa': { src: '/images/uusi/levi-kesa.webp', webp: '/images/uusi/levi-kesa-768.webp 768w, /images/uusi/levi-kesa.webp 1920w, /images/uusi/levi-kesa-2560.webp 2560w', puhelin: '/images/uusi/levi-kesa-puhelin.webp' },
   yllas: { src: '/images/uusi/yllas-talvi.webp', webp: '/images/uusi/yllas-talvi-768.webp 768w, /images/uusi/yllas-talvi.webp 1920w, /images/uusi/yllas-talvi-2560.webp 2560w', puhelin: '/images/uusi/yllas-talvi-puhelin.webp' },
@@ -76,7 +76,7 @@ export const KORTTIKUVAT = {
   'kohde-pyha-luosto': { src: '/images/uusi/kohde-pyha-luosto.webp', srcSet: '/images/uusi/kohde-pyha-luosto-400.webp 400w, /images/uusi/kohde-pyha-luosto.webp 1200w' },
   'kohde-pyha-luosto-talvi': { src: '/images/uusi/kohde-pyha-luosto-talvi.webp', srcSet: '/images/uusi/kohde-pyha-luosto-talvi-400.webp 400w, /images/uusi/kohde-pyha-luosto-talvi.webp 1200w' },
   'kohde-rovaniemi': { src: '/images/uusi/kohde-rovaniemi.webp', srcSet: '/images/uusi/kohde-rovaniemi-400.webp 400w, /images/uusi/kohde-rovaniemi.webp 1200w' },
-  'kohde-rovaniemi-talvi': { src: '/images/uusi/kohde-rovaniemi.webp', srcSet: '/images/uusi/kohde-rovaniemi-400.webp 400w, /images/uusi/kohde-rovaniemi.webp 1200w' },
+  'kohde-rovaniemi-talvi': { src: '/images/uusi/kohde-rovaniemi-talvi.webp', srcSet: '/images/uusi/kohde-rovaniemi-talvi-400.webp 400w, /images/uusi/kohde-rovaniemi-talvi.webp 1200w' },
   'kohde-saariselka': { src: '/images/uusi/kohde-saariselka-talvi.webp', srcSet: '/images/uusi/kohde-saariselka-talvi-400.webp 400w, /images/uusi/kohde-saariselka-talvi.webp 1200w', kapea: '26% 50%' },
   'kohde-inari': { src: '/images/uusi/kohde-inari-talvi.webp', srcSet: '/images/uusi/kohde-inari-talvi-400.webp 400w, /images/uusi/kohde-inari-talvi.webp 1200w', kapea: '66% 50%' },
 } satisfies Record<string, Korttikuva>;

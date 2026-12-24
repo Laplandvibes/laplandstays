@@ -57,7 +57,7 @@ Onward car hire is easy; the city is the logistical base for inland Lapland road
     'Ounasvaara fell-side chalets, ski-in access in winter, bike trails in summer, aurora-ready horizon five minutes from downtown.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Finland’s biggest ski village, 2 hours north.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'One of the biggest ski villages in Finland, 2 hours north.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'A quieter fell resort, 2 hours north-west.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Gateway to the wilderness, 3 hours north.' },
     { name: 'Glass igloos compared', href: '/glass-igloos', blurb: '11 glass igloo resorts around Rovaniemi and further north, sorted by area and airport.' },
@@ -70,7 +70,7 @@ Onward car hire is easy; the city is the logistical base for inland Lapland road
   ],
   transport: [
     { mode: 'plane', label: 'From Rovaniemi Airport (RVN)', detail: 'Year-round flights from HEL plus winter routes from LHR · CDG · BCN · MAD. 10 km / 15 min to city centre.' },
-    { mode: 'bus', label: 'RVN airport bus', detail: '€7 one-way · 15 min to centre · meets every flight.' },
+    { mode: 'bus', label: 'RVN airport bus', detail: '€8 one-way · 15 min to centre · meets every flight.' },
     { mode: 'car', label: 'Taxi to centre', detail: '€15–25. Most central hotels include shuttle in winter packages.' },
     { mode: 'train', label: 'Helsinki–Rovaniemi sleeper', detail: 'VR overnight train with car-carriage option, ~€90 in a couchette. The most popular family arrival route.' },
   ],
@@ -123,7 +123,7 @@ Jatkokulku vuokra-autolla on helppo. Kaupunki on sisämaa-Lapin automatkan logis
     'Ounasvaaran tunturin rinneasunnot, rinneasuminen talvella, polut kesällä, revontulihorisontti viiden minuutin päässä keskustasta.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Suomen suurin hiihtokylä, 2 tunnin ajomatkan päässä pohjoisessa.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Yksi Suomen suurimmista hiihtokylistä, 2 tunnin ajomatka pohjoiseen.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rauhallisempi tunturikohde, 2 tunnin ajomatkan päässä luoteessa.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti erämaahan, 3 tunnin ajomatkan päässä pohjoisessa.' },
     { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Miten lasi-iglu, lumi-iglu ja igluhotelli eroavat ja missä iglut ovat.' },
@@ -135,8 +135,8 @@ Jatkokulku vuokra-autolla on helppo. Kaupunki on sisämaa-Lapin automatkan logis
     { name: 'Kaikki Rovaniemen majoitukset', href: HOTEL_SEARCH_FOR('fi').rovaniemi, sid: 'destination_rovaniemi_all_search', note: 'Selaa kaikkia Rovaniemen hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Rovaniemen lentokentältä (RVN)', detail: 'Ympärivuotiset lennot HEL:stä sekä talvireitit LHR · CDG · BCN · MAD. 10 km / 15 min kaupungin keskustaan.' },
-    { mode: 'bus', label: 'RVN-lentokenttäbussi', detail: '7 € yhteen suuntaan · 15 min keskustaan · jokaisen lennon yhteydessä.' },
+    { mode: 'plane', label: 'Rovaniemen lentokentältä (RVN)', detail: 'Lentoja Helsingistä ympäri vuoden ja talvella Lontoosta, Pariisista, Barcelonasta ja Madridista. 10 km / 15 min kaupungin keskustaan.' },
+    { mode: 'bus', label: 'Lentokenttäbussi', detail: '8 € yhteen suuntaan · 15 min keskustaan · jokaisen lennon yhteydessä.' },
     { mode: 'car', label: 'Taksi keskustaan', detail: '15–25 €. Useimmat keskustahotellit sisältävät kuljetuksen talvipaketteihin.' },
     { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna autonkuljetusvaihtoehdolla, noin 90 € makuupaikassa. Suosituin perhematkareitti.' },
   ],
@@ -147,10 +147,10 @@ Jatkokulku vuokra-autolla on helppo. Kaupunki on sisämaa-Lapin automatkan logis
     blurb: '10 km kaupunkiin · Lapin helpoin nouto · saatavuus ympäri vuoden',
   },
   dayPlan: [
-    { day: '01', title: 'Saavu · Joulupukin Pajakylä', body: 'RVN 10 km kaupungista. Jätä laukut, suuntaa suoraan Pajakylään (auki ympäri vuoden). Ylitä napapiirin viiva, lähetä kortti. Illallinen Niliissä keskustassa.' },
+    { day: '01', title: 'Saavu · Joulupukin Pajakylä', body: 'Lentokentältä on 10 km kaupunkiin. Jätä laukut, suuntaa suoraan Pajakylään (auki ympäri vuoden). Ylitä napapiirin viiva, lähetä kortti. Illallinen Niliissä keskustassa.' },
     { day: '02', title: 'Husky + avantokellunta', body: 'Apukassa tai lähitilalla husky-safari (varaa etukäteen). Iltapäivällä avantokellunta kuivapuvussa Ounasjoella, yllättävän lämmin, täysin hiljainen. Revontuli-ikkuna Ounasvaaralta.' },
     { day: '03', title: 'Arktikum + kaupunkikulttuuri', body: 'Puolipäivä Arktikumissa (saamelais- + Lapin-historian museo, kaunis lasikäytävä). Lounas kaupungissa. Iltapäivä vapaa, Lainion lumikylän päiväretki sesongissa.' },
-    { day: '04', title: 'Rauhallinen aamu · eteenpäin', body: 'Viimeinen sauna, aamiainen kaupungissa. Lennä kotiin RVN:stä tai vuokraa auto ja aja 2 h pohjoiseen Leville toiselle etapille.' },
+    { day: '04', title: 'Rauhallinen aamu · eteenpäin', body: 'Viimeinen sauna, aamiainen kaupungissa. Lennä kotiin Rovaniemeltä tai vuokraa auto ja aja 2 h pohjoiseen Leville toiselle etapille.' },
   ],
   heroH1: 'Rovaniemen hotellit ja majoitus alueittain',
   seoTitle: 'Rovaniemen hotellit ja majoitus alueittain',
@@ -189,7 +189,7 @@ Weiterfahrt mit Mietwagen ist einfach; die Stadt ist die logistische Basis für 
     'Chalets am Hang des Ounasvaara, Ski-in im Winter, Bike-Trails im Sommer, polarlicht-tauglicher Horizont fünf Minuten vom Zentrum.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Das größte Skidorf Finnlands, 2 h nördlich.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Eines der größten Skidörfer Finnlands, 2 h nördlich.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Ruhigeres Fjäll-Ziel, 2 h nordwestlich.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Wildnis-Tor, 3 h weiter nördlich.' },
     { name: 'Glasiglus im Vergleich', href: '/glass-igloos', blurb: '11 Glasiglu-Resorts rund um Rovaniemi und weiter im Norden, nach Region und Flughafen.' },
@@ -202,7 +202,7 @@ Weiterfahrt mit Mietwagen ist einfach; die Stadt ist die logistische Basis für 
   ],
   transport: [
     { mode: 'plane', label: 'Ab Flughafen Rovaniemi (RVN)', detail: 'Ganzjährige Flüge ab HEL plus Winterrouten ab LHR · CDG · BCN · MAD. 10 km / 15 min ins Stadtzentrum.' },
-    { mode: 'bus', label: 'RVN-Flughafenbus', detail: '7 € einfach · 15 min ins Zentrum · zu jedem Flug.' },
+    { mode: 'bus', label: 'RVN-Flughafenbus', detail: '8 € einfach · 15 min ins Zentrum · zu jedem Flug.' },
     { mode: 'car', label: 'Taxi ins Zentrum', detail: '15–25 €. Die meisten zentralen Hotels beinhalten Shuttle in Winterpaketen.' },
     { mode: 'train', label: 'Nachtzug Helsinki–Rovaniemi', detail: 'VR-Nachtzug mit Autotransport-Option, ~90 € im Liegewagen. Die beliebteste Anreise für Familien.' },
   ],
@@ -255,7 +255,7 @@ VR이 헬싱키에서 자동차 운송 서비스가 포함된 야간 열차를 �
     'Ounasvaara 봉우리 사면의 샬레. 겨울엔 스키 인, 여름엔 트레일, 도심에서 5분이면 오로라 지평선.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: '핀란드 최대 스키 마을, 북쪽으로 2시간.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: '핀란드에서 손꼽히는 스키 마을, 북쪽으로 2시간.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: '더 조용한 봉우리 목적지, 북서쪽으로 2시간.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '야생 관문, 더 북쪽으로 3시간.' },
     { name: '글래스 이글루 비교', href: '/glass-igloos', blurb: '로바니에미 주변과 더 북쪽의 글래스 이글루 숙소 11곳, 지역·공항별 비교.' },
@@ -268,7 +268,7 @@ VR이 헬싱키에서 자동차 운송 서비스가 포함된 야간 열차를 �
   ],
   transport: [
     { mode: 'plane', label: '로바니에미 공항(RVN)에서', detail: '연중 헬싱키발 노선과 LHR · CDG · BCN · MAD 겨울 직항편. 도심까지 10km / 15분.' },
-    { mode: 'bus', label: 'RVN 공항버스', detail: '편도 7€ · 도심까지 15분 · 모든 항공편에 맞춰 운행.' },
+    { mode: 'bus', label: 'RVN 공항버스', detail: '편도 8€ · 도심까지 15분 · 모든 항공편에 맞춰 운행.' },
     { mode: 'car', label: '도심까지 택시', detail: '15–25€. 대부분의 중심부 호텔은 겨울 패키지에 셔틀이 포함됩니다.' },
     { mode: 'train', label: '헬싱키–로바니에미 침대 열차', detail: '자동차 운송 옵션이 포함된 VR 야간 열차, 침대 1석 약 90€. 가족 단위 여행자가 가장 선호하는 도착 경로입니다.' },
   ],
@@ -321,7 +321,7 @@ La location de voiture est simple ; la ville est la base logistique des road tri
     'Chalets sur les flancs d\'Ounasvaara, ski aux pieds l\'hiver, sentiers VTT l\'été, horizon aurores à cinq minutes du centre.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Le plus grand village de ski de Finlande, à 2 h au nord.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'L’un des plus grands villages de ski de Finlande, à 2 h au nord.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Destination de fjäll plus calme, à 2 h au nord-ouest.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porte de la nature sauvage, 3 h plus au nord.' },
     { name: 'Igloos de verre comparés', href: '/glass-igloos', blurb: '11 resorts à igloos de verre autour de Rovaniemi et plus au nord, par région et aéroport.' },
@@ -334,7 +334,7 @@ La location de voiture est simple ; la ville est la base logistique des road tri
   ],
   transport: [
     { mode: 'plane', label: 'Depuis l\'aéroport de Rovaniemi (RVN)', detail: 'Vols toute l\'année depuis HEL, lignes hivernales depuis LHR · CDG · BCN · MAD. 10 km / 15 min au centre.' },
-    { mode: 'bus', label: 'Bus aéroport RVN', detail: '7 € l\'aller · 15 min jusqu\'au centre · à chaque vol.' },
+    { mode: 'bus', label: 'Bus aéroport RVN', detail: '8 € l\'aller · 15 min jusqu\'au centre · à chaque vol.' },
     { mode: 'car', label: 'Taxi vers le centre', detail: '15 à 25 €. La plupart des hôtels centraux incluent la navette dans les forfaits hivernaux.' },
     { mode: 'train', label: 'Couchette Helsinki–Rovaniemi', detail: 'Train de nuit VR avec option auto-train, ~90 € en couchette. La voie d\'arrivée préférée des familles.' },
   ],
@@ -387,7 +387,7 @@ Il noleggio auto è semplice; la città è la base logistica per road trip nell\
     'Chalet sui versanti di Ounasvaara, ski-in in inverno, sentieri in estate, orizzonte aurorale a cinque minuti dal centro.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Il paese sciistico più grande della Finlandia, a 2 ore verso nord.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Uno dei più grandi paesi sciistici della Finlandia, a 2 ore verso nord.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Destinazione di fjäll più tranquilla, a 2 ore verso nord-ovest.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porta della natura selvaggia, 3 ore più a nord.' },
     { name: 'Igloo di vetro a confronto', href: '/glass-igloos', blurb: '11 resort con igloo di vetro intorno a Rovaniemi e più a nord, per zona e aeroporto.' },
@@ -400,7 +400,7 @@ Il noleggio auto è semplice; la città è la base logistica per road trip nell\
   ],
   transport: [
     { mode: 'plane', label: 'Dall\'aeroporto di Rovaniemi (RVN)', detail: 'Voli tutto l\'anno da HEL e rotte invernali da LHR · CDG · BCN · MAD. 10 km / 15 min al centro.' },
-    { mode: 'bus', label: 'Bus aeroporto RVN', detail: '7 € sola andata · 15 min al centro · in coincidenza con ogni volo.' },
+    { mode: 'bus', label: 'Bus aeroporto RVN', detail: '8 € sola andata · 15 min al centro · in coincidenza con ogni volo.' },
     { mode: 'car', label: 'Taxi al centro', detail: '15–25 €. La maggior parte degli hotel del centro include la navetta nei pacchetti invernali.' },
     { mode: 'train', label: 'Vagone letto Helsinki–Rovaniemi', detail: 'Treno notturno VR con opzione auto al seguito, ~90 € in cuccetta. È la via d\'arrivo preferita dalle famiglie.' },
   ],
@@ -453,7 +453,7 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
     'Chalets op de hellingen van Ounasvaara, ski-in in de winter, paden in de zomer, noorderlichthorizon vijf minuten van het centrum.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Het grootste skidorp van Finland, 2 uur noordelijker.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Een van de grootste skidorpen van Finland, 2 uur noordelijker.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rustigere fjäll-bestemming, 2 uur naar het noordwesten.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Poort naar de wildernis, 3 uur verder noordwaarts.' },
     { name: 'Glazen iglo’s vergeleken', href: '/glass-igloos', blurb: '11 resorts met glazen iglo’s rond Rovaniemi en verder naar het noorden, per gebied en luchthaven.' },
@@ -466,7 +466,7 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
   ],
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Rovaniemi (RVN)', detail: 'Jaarrond vluchten vanaf HEL plus winterroutes vanaf LHR · CDG · BCN · MAD. 10 km / 15 min naar het centrum.' },
-    { mode: 'bus', label: 'RVN-luchthavenbus', detail: '€7 enkele reis · 15 min naar centrum · sluit aan op elke vlucht.' },
+    { mode: 'bus', label: 'RVN-luchthavenbus', detail: '€8 enkele reis · 15 min naar centrum · sluit aan op elke vlucht.' },
     { mode: 'car', label: 'Taxi naar centrum', detail: '€15–25. De meeste centrale hotels nemen de shuttle op in hun winterpakket.' },
     { mode: 'train', label: 'Slaaprijtuig Helsinki–Rovaniemi', detail: 'VR-nachttrein met autorail-optie, ~€90 in een couchette. De geliefdste aankomst voor gezinnen.' },
   ],
@@ -519,7 +519,7 @@ const ja: DestinationBody = {
     'オウナスヴァーラ山麓のシャレー。冬はスキーイン、夏はバイクトレイル、ダウンタウンから5分で開けた空。',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'フィンランド最大のスキー村、北へ2時間。' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'フィンランド有数のスキー村、北へ2時間。' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'より静かな山岳目的地、北西へ2時間。' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '原野への入り口、さらに北へ3時間。' },
     // ja-only: /ja/glass-igloos on olemassa vain ja-lokaalissa (GlassIgloos.tsx)
@@ -533,7 +533,7 @@ const ja: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: 'ロヴァニエミ空港（RVN）から', detail: '通年HEL便、加えて冬季はLHR · CDG · BCN · MADから。市中心まで10km / 15分。' },
-    { mode: 'bus', label: 'RVN空港バス', detail: '片道7ユーロ・15分で中心部・全便に接続。' },
+    { mode: 'bus', label: 'RVN空港バス', detail: '片道8ユーロ・15分で中心部・全便に接続。' },
     { mode: 'car', label: 'タクシーで中心部へ', detail: '15〜25ユーロ。中心部の主要ホテルは冬季パッケージにシャトルを含みます。' },
     { mode: 'train', label: 'ヘルシンキ〜ロヴァニエミ寝台', detail: 'VR夜行（車両運搬車オプションあり）、寝台で約90ユーロ。家族旅行で最も人気の到着ルート。' },
   ],
@@ -589,7 +589,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
     'Chalets a los pies del fjäll Ounasvaara, ski-in en invierno, sendas de bici en verano, horizonte apto para aurora a cinco minutos del centro.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'El mayor pueblo de esquí de Finlandia, 2 h al norte.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Uno de los mayores pueblos de esquí de Finlandia, 2 h al norte.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Destino de fjäll más tranquilo, 2 h al noroeste.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Puerta a la naturaleza, 3 h más al norte.' },
     { name: 'Hoteles iglú comparados', href: '/glass-igloos', blurb: '11 complejos con iglús de cristal en Rovaniemi y más al norte, por zona y aeropuerto.' },
@@ -602,7 +602,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
   ],
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Rovaniemi (RVN)', detail: 'Vuelos todo el año desde HEL y rutas invernales desde LHR · CDG · BCN · MAD. 10 km / 15 min al centro.' },
-    { mode: 'bus', label: 'Autobús del aeropuerto RVN', detail: '7 € ida · 15 min al centro · enlaza con cada vuelo.' },
+    { mode: 'bus', label: 'Autobús del aeropuerto RVN', detail: '8 € ida · 15 min al centro · enlaza con cada vuelo.' },
     { mode: 'car', label: 'Taxi al centro', detail: '15–25 €. La mayoría de hoteles céntricos incluye shuttle en los paquetes de invierno.' },
     { mode: 'train', label: 'Coche cama Helsinki–Rovaniemi', detail: 'Tren nocturno VR con opción de transporte de coches, ~90 € en litera. La ruta familiar más popular.' },
   ],
@@ -654,7 +654,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
       {
         h3: '¿Hace falta coche? Distancias y transporte zona por zona',
         paras: [
-          'Depende de la zona, y la tabla de arriba es la respuesta corta. La larga: el aeropuerto (RVN) está a 10 km del centro, con autobús de enlace (7 € por trayecto, 15 min) y taxis por 15–25 €. Al Pueblo de Papá Noel llega el autobús urbano 8 durante todo el año. Con base en el centro o junto al Pueblo, el día a día se resuelve sin volante.',
+          'Depende de la zona, y la tabla de arriba es la respuesta corta. La larga: el aeropuerto (RVN) está a 10 km del centro, con autobús de enlace (8 € por trayecto, 15 min) y taxis por 15–25 €. Al Pueblo de Papá Noel llega el autobús urbano 8 durante todo el año. Con base en el centro o junto al Pueblo, el día a día se resuelve sin volante.',
           'La cuenta cambia en los cinturones de río y bosque: allí la cabaña se elige precisamente por estar lejos de las luces, y eso significa conducir, al supermercado, a los safaris, a cualquier cena que no cocine usted. Si su cabaña está a más de un cuarto de hora del centro, alquile coche desde el aeropuerto y confirme con el propietario que el acceso se mantiene despejado de nieve.',
         ],
         links: [{ label: 'Transporte en Laponia: cómo moverse', href: '/transport' }],
@@ -767,7 +767,7 @@ Aluguel de carro é tranquilo; a cidade é a base logística para road trips pel
     'Chalés ao pé do fjäll Ounasvaara, ski-in no inverno, trilhas de bike no verão, horizonte de aurora a cinco minutos do centro.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'A maior vila de esqui da Finlândia, 2 h ao norte.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Uma das maiores vilas de esqui da Finlândia, 2 h ao norte.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Destino de fjäll mais tranquilo, 2 h a noroeste.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portal para a natureza, mais 3 h ao norte.' },
     { name: 'Iglus de vidro comparados', href: '/glass-igloos', blurb: '11 hotéis com iglus de vidro nos arredores de Rovaniemi e mais ao norte, por região e aeroporto.' },
@@ -780,7 +780,7 @@ Aluguel de carro é tranquilo; a cidade é a base logística para road trips pel
   ],
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Rovaniemi (RVN)', detail: 'Voos o ano todo de HEL e rotas de inverno de LHR · CDG · BCN · MAD. 10 km / 15 min até o centro.' },
-    { mode: 'bus', label: 'Ônibus do aeroporto RVN', detail: '€7 só ida · 15 min até o centro · liga aos voos.' },
+    { mode: 'bus', label: 'Ônibus do aeroporto RVN', detail: '€8 só ida · 15 min até o centro · liga aos voos.' },
     { mode: 'car', label: 'Táxi até o centro', detail: '€15–25. A maioria dos hotéis centrais inclui transfer nos pacotes de inverno.' },
     { mode: 'train', label: 'Vagão-leito Helsinque–Rovaniemi', detail: 'Trem noturno VR com opção de transporte de automóvel, ~€90 em cama. A rota de chegada mais popular para famílias.' },
   ],
@@ -833,7 +833,7 @@ const zhCN: DestinationBody = {
     'Ounasvaara山麓木屋。冬季滑入式、夏季有腳踏車道，距市中心五分鐘即享適合極光的地平線。',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: '芬蘭最大的滑雪村，北行2小時。' },
+    { name: 'Levi', href: '/destinations/levi', blurb: '芬蘭數一數二的滑雪村，北行2小時。' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: '更安靜的山地目的地，西北行2小時。' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '通往荒野的入口，再向北3小時。' },
     { name: '玻璃屋比較', href: '/glass-igloos', blurb: '羅瓦涅米周邊與更北方的11間玻璃屋度假村，依地區與機場比較。' },
@@ -846,7 +846,7 @@ const zhCN: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '從羅瓦涅米機場(RVN)出發', detail: '全年HEL航班，以及冬季來自LHR · CDG · BCN · MAD。距市中心10公里 / 15分鐘。' },
-    { mode: 'bus', label: 'RVN機場巴士', detail: '單程7歐元 · 15分鐘到中心 · 銜接每趟航班。' },
+    { mode: 'bus', label: 'RVN機場巴士', detail: '單程8歐元 · 15分鐘到中心 · 銜接每趟航班。' },
     { mode: 'car', label: '計程車至市中心', detail: '15–25歐元。大多數中心飯店在冬季方案中包含接駁。' },
     { mode: 'train', label: '赫爾辛基。羅瓦涅米臥鋪', detail: 'VR夜車含轎車託運選項，臥鋪約90歐元。家庭出行最受歡迎的抵達方式。' },
   ],
@@ -899,7 +899,7 @@ Hyrbil för vidare färd är enkelt; staden är den logistiska basen för bilres
     'Stugor på Ounasvaaras sidor, ski in på vintern, cykelleder på sommaren och en horisont för norrsken fem minuter från centrum.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Finlands största skidby, 2 timmar norrut.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'En av Finlands största skidbyar, 2 timmar norrut.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Lugnare fjälldestination, 2 timmar nordväst.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porten till vildmarken, 3 timmar längre norrut.' },
     { name: 'Glasigloor jämförda', href: '/glass-igloos', blurb: '11 anläggningar med glasigloor runt Rovaniemi och längre norrut, efter område och flygplats.' },
@@ -912,7 +912,7 @@ Hyrbil för vidare färd är enkelt; staden är den logistiska basen för bilres
   ],
   transport: [
     { mode: 'plane', label: 'Från Rovaniemi flygplats (RVN)', detail: 'Flyg året runt från HEL plus vinterlinjer från LHR · CDG · BCN · MAD. 10 km / 15 min till centrum.' },
-    { mode: 'bus', label: 'Flygbussen från RVN', detail: '7 € enkel resa · 15 min till centrum · möter varje flyg.' },
+    { mode: 'bus', label: 'Flygbussen från RVN', detail: '8 € enkel resa · 15 min till centrum · möter varje flyg.' },
     { mode: 'car', label: 'Taxi till centrum', detail: '15–25 €. De flesta centrala hotell har transfer i sina vinterpaket.' },
     { mode: 'train', label: 'Sovvagn Helsingfors–Rovaniemi', detail: 'VR:s nattåg med möjlighet till bilvagn, ca 90 € i liggvagn. Den populäraste ankomstvägen för familjer.' },
   ],

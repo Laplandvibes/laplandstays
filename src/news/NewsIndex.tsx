@@ -76,7 +76,7 @@ export default function NewsIndex() {
             <nav className="nwa-aihe" aria-label="Breadcrumb">
               <Link to={to('/')}>{ui.ui.home}</Link> <span className="nwl-erotin" aria-hidden="true">›</span> <span aria-current="page">{ui.section}</span>
             </nav>
-            <h1 className="nwa-otsikko">{sido(ui.index.h1)}</h1>
+            <h1 className="nwa-otsikko">{sido(ui.index.h1).replace(/ (?=\S{1,6}$)/, '\u00a0')}</h1>
             <p className="nwa-johdanto">{sido(ui.index.lead)}</p>
           </header>
 

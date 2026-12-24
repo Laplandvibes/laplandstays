@@ -219,7 +219,7 @@ const copy: CabinAreaPageCopy = {
   distanceUnder1: 'unter 1 km {from}',
   distanceNote: 'Die Entfernung wird als Luftlinie vom Standort des Hauses (laut Angabe auf der Lomarengas-Seite) bis zum nächsten Ort oder Skigebiet gemessen und auf ganze Kilometer gerundet; auf der Straße ist der Weg länger.',
   otherAreasH2: 'Ferienhäuser an anderen Orten',
-  destinationLink: 'Hotels, Iglus und der Reiseführer für dieses Ziel',
+  destinationLink: 'Hotels, Iglus und Reiseführer',
   breadcrumbHome: 'Startseite',
   breadcrumbCabins: 'Hüttenurlaub',
 }
