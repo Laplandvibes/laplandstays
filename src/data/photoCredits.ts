@@ -295,3 +295,9 @@ export const photoIdFromSrc = (src: string): string => {
   const f = src.split('?')[0].split('/').pop() ?? ''
   return f.replace(/\.(avif|webp|jpe?g|png)$/i, '').replace(/-(400|768|800|1200|1920|2560|puhelin)$/, '')
 }
+
+/** Kuvan paikka lukijan kielellä (kuvan vaihtoteksti ja tekijäluettelo). Tyhjä, kun paikkaa ei ole varmistettu. */
+export const kuvanPaikka = (src: string, lang: string): string | undefined => {
+  const p = PHOTO_CREDITS[photoIdFromSrc(src)]?.place
+  return p && ((lang === 'ja' || lang === 'ko' || lang === 'zh-CN' ? p[lang] : undefined) ?? p.latin)
+}

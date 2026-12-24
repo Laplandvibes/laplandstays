@@ -11,7 +11,8 @@ import enCopy from './CabinArea.copy.en'
 import REFS from '../data/cabins/refs.json'
 import MokkiKortti from '../components/MokkiKortti'
 import { isSummerSeason } from '../lib/seasonal'
-import type { YlakuvaTunnus } from '../data/kuvat'
+import { YLAKUVAT, type YlakuvaTunnus } from '../data/kuvat'
+import { kuvanPaikka } from '../data/photoCredits'
 import { Nuoli, Osio, OsionOtsikko, Ylaosa } from '../components/osat/osat'
 import { sido } from '../components/osat/apu'
 
@@ -307,7 +308,7 @@ export default function CabinArea() {
       <div className="st-sivu">
         <Ylaosa
           kuva={YLAKUVA[slug]}
-          alt={c.h1}
+          alt={kuvanPaikka(YLAKUVAT[YLAKUVA[slug]].src, lang) ?? c.h1}
           murut={(
             <nav aria-label={copy.breadcrumbCabins}>
               <ol className="flex flex-wrap items-center gap-x-2">

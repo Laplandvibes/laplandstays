@@ -90,12 +90,52 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Ruka, Finland, avainsanat hotel, lapland ja ruka, kamera Apple iPhone 13 Pro, 1/99 s, f/2,8, ISO 40. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 3024 x 4032 katsottu isona ja 100 %: ei ihmisiä, kilpiä eikä kylttejä. claim: VAPAA, varattu.",
     },
   },
+  'mukavuus-revontuli': {
+    place: { latin: "Hetta–Pallas-reitti, Lappi" },
+    receipt: {
+      source: "Unsplash", id: "InET0AwCX48", url: "https://unsplash.com/photos/a-cabin-in-the-snow-under-a-green-aurora-bore-InET0AwCX48", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2022-01-31",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'Watching the Northern Lights along the Hetta - Pallas Trail.', paikka Hetta - Pallas Trail, Finland, kamera Sony ILCE-6500, 13 s, f/1,4, ISO 100. Alkuperäinen 5888 x 3925 katsottu isona: ei ihmisiä eikä kylttejä. Rakennus on reitin tupa, ei vuokramökki. claim: VAPAA, varattu.",
+    },
+  },
+  'muisto-hiljaisuus': {
+    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
+    receipt: {
+      source: "Unsplash", id: "UgUPOVcMSXM", url: "https://unsplash.com/photos/an-aerial-view-of-a-parking-lot-at-night-UgUPOVcMSXM", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Levi, Kittilä, avainsanat levi ja drone, kamera Hasselblad L2D-20c, 1/15 s, f/2,8, ISO 400. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5272 x 3948 katsottu isona: pihoilla muutama auto ylhäältä, kilvet eivät näy, ei tunnistettavia ihmisiä. Sama kuvaaja kuin levi-talvi, eri kohde. claim: VAPAA, varattu.",
+    },
+  },
+  'muisto-sauna': {
+    place: { latin: "Muonio" },
+    receipt: {
+      source: "Unsplash", id: "j9H1arwi_ao", url: "https://unsplash.com/photos/cozy-cabin-with-wood-stove-overlooking-a-serene-lake-j9H1arwi_ao", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2025-09-26",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Inside a Sauna, watching the sunset over the lake.', paikka Muonio, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7CR, 1/125 s, f/2,8, ISO 160. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 8448 x 6336 katsottu isona ja 100 %: ei ihmisiä eikä heijastuksia, kiukaassa valmistajan pieni laatta. Lauteita ei näy, ja vuodenaika on loppukesä. claim: VAPAA, varattu.",
+    },
+  },
+  'muisto-taivas': {
+    place: { latin: "Kittilä" },
+    receipt: {
+      source: "Unsplash", id: "pNwf0vjFMRo", url: "https://unsplash.com/photos/a-green-and-red-aurora-bore-in-the-night-sky-pNwf0vjFMRo", license: "Unsplash License", author: "Christian Ruehmer", date: "julkaistu 2022-12-26",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, paikka Kittilä, Finland, avainsanat lapland ja aurora borealis, kamera Canon EOS R6, 15 s, f/2,8, ISO 800. Alkuperäinen 5472 x 2982 katsottu isona: metsän reuna, lumi ja kaksi venettä, ei ihmisiä. claim: VAPAA, varattu.",
+    },
+  },
   'varaus-tupa': {
     place: { latin: "Rovaniemi" },
     receipt: {
       source: "Unsplash", id: "_eBT8KCpOOg", url: "https://unsplash.com/photos/white-and-brown-window-curtain-_eBT8KCpOOg", license: "Unsplash License", author: "Robert Tjalondo", date: "julkaistu 2020-03-16",
       retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'view, snow. finland, rovaniemi', paikka Rovaniemi, Finland. Kameratietoja sivulla ei ole. Alkuperäinen 4500 x 3000 (valmiiksi 3:2) katsottu isona: hirsirakennuksen pää, huurteisia koivuja ja aita, ei ihmisiä eikä kylttejä. Takkaa ei näy. claim: VAPAA, varattu.",
+    },
+  },
+  'kausi-revontuli': {
+    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
+    receipt: {
+      source: "Unsplash", id: "kV7NcU7oiV4", url: "https://unsplash.com/photos/a-snowy-landscape-with-a-tree-covered-in-snow-and-an-aurora-light-in-the-background-kV7NcU7oiV4", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Levi, Kittilä, Finland, avainsanat northern lights, levi ja lappland, kamera Canon EOS R5, 30 s, f/2,5, ISO 400. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5464 x 8192 katsottu: ei ihmisiä eikä kylttejä, taivaanrannassa valonkajo. claim: VAPAA, varattu.",
     },
   },
 }

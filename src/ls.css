@@ -386,3 +386,6 @@
 .st-rivikortti > .st-rivi:is(a) > b { font-size: 16.5px; }
 
 @media (min-width: 1024px) { .st-jaksot--leveat > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); } }
+
+/* Uutiskirjekortti samassa leveydessä kuin muu sisältö myös 1920 px:n näytöllä: täällä ei ole hubin sivumainoksia (sama kuin .lvf, st.css). */
+@media (min-width: 1720px) and (max-width: 2079.98px) { .lvuk.lvuk.lvuk { --lvuk-max: 1472px; } }

@@ -44,16 +44,16 @@ export const KORTTIKUVAT = {
   'tyyppi-iglu': { src: '/images/uusi/tyyppi-iglu.webp', srcSet: '/images/uusi/tyyppi-iglu-400.webp 400w, /images/uusi/tyyppi-iglu.webp 1200w' },
   'tyyppi-rantamokki': { src: '/images/uusi/tyyppi-rantamokki.webp', srcSet: '/images/uusi/tyyppi-rantamokki-400.webp 400w, /images/uusi/tyyppi-rantamokki.webp 1200w' },
   'tyyppi-rinne': { src: '/images/uusi/tyyppi-rinne.webp', srcSet: '/images/uusi/tyyppi-rinne-400.webp 400w, /images/uusi/tyyppi-rinne.webp 1200w' },
-  'tyyppi-puumaja': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'tyyppi-puumaja': { src: '/images/uusi/tyyppi-puumaja.webp', srcSet: '/images/uusi/tyyppi-puumaja-400.webp 400w, /images/uusi/tyyppi-puumaja.webp 1200w' },
   'varaus-tupa': { src: '/images/uusi/varaus-tupa.webp', srcSet: '/images/uusi/varaus-tupa-400.webp 400w, /images/uusi/varaus-tupa.webp 1200w' },
   'muisto-hiljaisuus': { src: '/images/uusi/muisto-hiljaisuus.webp', srcSet: '/images/uusi/muisto-hiljaisuus-400.webp 400w, /images/uusi/muisto-hiljaisuus.webp 1200w' },
   'muisto-sauna': { src: '/images/uusi/muisto-sauna.webp', srcSet: '/images/uusi/muisto-sauna-400.webp 400w, /images/uusi/muisto-sauna.webp 1200w' },
-  'muisto-taivas': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
-  'mukavuus-revontuli': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'muisto-taivas': { src: '/images/uusi/muisto-taivas.webp', srcSet: '/images/uusi/muisto-taivas-400.webp 400w, /images/uusi/muisto-taivas.webp 1200w' },
+  'mukavuus-revontuli': { src: '/images/uusi/mukavuus-revontuli.webp', srcSet: '/images/uusi/mukavuus-revontuli-400.webp 400w, /images/uusi/mukavuus-revontuli.webp 1200w' },
   'mukavuus-rinne': { src: '/images/uusi/mukavuus-rinne.webp', srcSet: '/images/uusi/mukavuus-rinne-400.webp 400w, /images/uusi/mukavuus-rinne.webp 1200w' },
-  'kausi-revontuli': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kausi-revontuli': { src: '/images/uusi/kausi-revontuli.webp', srcSet: '/images/uusi/kausi-revontuli-400.webp 400w, /images/uusi/kausi-revontuli.webp 1200w' },
   'kausi-hiihto': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
-  'kausi-keskiyo': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kausi-keskiyo': { src: '/images/uusi/kausi-keskiyo.webp', srcSet: '/images/uusi/kausi-keskiyo-400.webp 400w, /images/uusi/kausi-keskiyo.webp 1200w' },
   'kausi-ruska': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
   'mukavuus-sauna': { src: '/images/amenities/amenity-sauna.webp', srcSet: '/images/amenities/amenity-sauna.webp 900w' },
   'mukavuus-takka': { src: '/images/amenities/amenity-fireplace.webp', srcSet: '/images/amenities/amenity-fireplace.webp 900w' },
@@ -65,8 +65,8 @@ export const KORTTIKUVAT = {
   'kohde-yllas-talvi': { src: '/images/uusi/kohde-yllas.webp', srcSet: '/images/uusi/kohde-yllas-400.webp 400w, /images/uusi/kohde-yllas.webp 1200w' },
   'kohde-ruka': { src: '/images/uusi/kohde-ruka.webp', srcSet: '/images/uusi/kohde-ruka-400.webp 400w, /images/uusi/kohde-ruka.webp 1200w' },
   'kohde-ruka-talvi': { src: '/images/uusi/kohde-ruka.webp', srcSet: '/images/uusi/kohde-ruka-400.webp 400w, /images/uusi/kohde-ruka.webp 1200w' },
-  'kohde-pyha-luosto': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
-  'kohde-pyha-luosto-talvi': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
+  'kohde-pyha-luosto': { src: '/images/uusi/kohde-pyha-luosto.webp', srcSet: '/images/uusi/kohde-pyha-luosto-400.webp 400w, /images/uusi/kohde-pyha-luosto.webp 1200w' },
+  'kohde-pyha-luosto-talvi': { src: '/images/uusi/kohde-pyha-luosto.webp', srcSet: '/images/uusi/kohde-pyha-luosto-400.webp 400w, /images/uusi/kohde-pyha-luosto.webp 1200w' },
   'kohde-rovaniemi': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
   'kohde-rovaniemi-talvi': { src: '/images/inari-card.webp', srcSet: '/images/inari-card.webp 1920w' },
   'kohde-saariselka': { src: '/images/saariselka-card.webp', srcSet: '/images/saariselka-card.webp 1200w' },
@@ -79,4 +79,4 @@ export const korttikuva = (tunnus: KorttiTunnus): Korttikuva => KORTTIKUVAT[tunn
 export const ylakuvaKortissa = (tunnus: YlakuvaTunnus): Korttikuva => ({ src: YLAKUVAT[tunnus].src, srcSet: YLAKUVAT[tunnus].webp });
 /** Kohteen kortti kauden mukaan: kesällä oma kesäkuva, muuten talvikuva. Saariselästä ja Inarista on yksi kuva. */
 export const kohdekuva = (kohde: 'levi' | 'yllas' | 'ruka' | 'pyha-luosto' | 'rovaniemi' | 'saariselka' | 'inari'): Korttikuva =>
-  kohde === 'saariselka' || kohde === 'inari' ? KORTTIKUVAT[`kohde-${kohde}`] : KORTTIKUVAT[isSummerSeason() ? `kohde-${kohde}` : `kohde-${kohde}-talvi`];
+  isSummerSeason() || kohde === 'saariselka' || kohde === 'inari' ? KORTTIKUVAT[`kohde-${kohde}`] : KORTTIKUVAT[`kohde-${kohde}-talvi`];
