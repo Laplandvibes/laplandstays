@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { useState } from 'react'
 import PropertyTypes from '../components/PropertyTypes'
 import AmenitiesShowcase from '../components/AmenitiesShowcase'
 import Newsletter from '../components/Newsletter'
@@ -14,7 +13,8 @@ import GoogleRatingRow from '../components/GoogleRatingRow'
 import { propertyForQuery } from '../data/properties'
 import { bookingForQuery } from '../data/propertyBooking'
 import { HOTEL_SEARCH_FOR, buildAffiliateUrl, propertyLodgingLink, type StayDates } from '../lib/affiliate'
-import StayDateBar, { defaultStayDates } from '../components/StayDateBar'
+import StayDateBar from '../components/StayDateBar'
+import { useMatkapaivat } from '../lib/matkapaivat'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { PAGE_CLUSTERS } from '../i18n/pageClusters'
@@ -223,7 +223,7 @@ export default function PropertyTypesPage() {
   const to = useLocalePath()
   const copy = usePageCopy()
   const { seo, ui, categories: cats } = copy
-  const [stayDates, setStayDates] = useState<StayDates>(() => defaultStayDates())
+  const [valitutPaivat, setStayDates, stayDates] = useMatkapaivat()
   const meta = categoryMetaFor(lang)
 
   return (
@@ -264,7 +264,7 @@ export default function PropertyTypesPage() {
         {/* Myytävä Esittelykumppani-paikka ennen nimettyjä kohteita (Vesa 2026-07-26). Tyhjänä vaalea oma mainos. */}
         <Osio><FeaturedPartnerSlot placement="property_types" locale={lang} /></Osio>
 
-        <Osio luokka="st-tiivis"><div className="st-hotellikortti"><StayDateBar value={stayDates} onChange={setStayDates} /></div></Osio>
+        <Osio luokka="st-tiivis"><div className="st-hotellikortti"><StayDateBar value={valitutPaivat} onChange={setStayDates} /></div></Osio>
 
         {cats.map((cat, i) => {
           const m = meta[i]

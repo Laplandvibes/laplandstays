@@ -1,12 +1,12 @@
-import { useState } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import SEO from '../components/SEO'
 import { localizeArticle } from '../lib/jsonLd'
 import AffiliateDisclosure from '../components/AffiliateDisclosure'
 import Newsletter from '../components/Newsletter'
 import PageBreadcrumb from '../components/PageBreadcrumb'
-import { buildAffiliateUrl, propertyLodgingLink, type StayDates } from '../lib/affiliate'
-import StayDateBar, { defaultStayDates } from '../components/StayDateBar'
+import { buildAffiliateUrl, propertyLodgingLink } from '../lib/affiliate'
+import StayDateBar from '../components/StayDateBar'
+import { useMatkapaivat } from '../lib/matkapaivat'
 import { PROPERTY_BOOKING } from '../data/propertyBooking'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
@@ -108,7 +108,7 @@ export default function GlassIgloos() {
   const to = useLocalePath()
   const c = useLazyCopy(lang, cache, loaders)
   const sidPrefix = SID_PREFIX[lang]
-  const [dates, setDates] = useState<StayDates>(() => defaultStayDates())
+  const [valitutPaivat, setDates, dates] = useMatkapaivat()
 
   // A language without its own version here (fi): its own page if it has one, else the fallback.
   if (!sidPrefix) {
@@ -171,7 +171,7 @@ export default function GlassIgloos() {
                 <h2>{sido(c.tableH2)}</h2>
                 <p>{c.tableIntro}</p>
               </div>
-              <StayDateBar value={dates} onChange={setDates} />
+              <StayDateBar value={valitutPaivat} onChange={setDates} />
               <Vertailu
                 otsikot={[c.tableHeaders.name, c.tableHeaders.area, c.tableHeaders.airport, c.tableHeaders.feature, ...(hasPrice ? [c.priceHeader!] : [])]}
                 palstat={hasPrice ? '1.15fr 1fr 1fr 1.4fr .8fr auto' : '1.15fr 1fr 1fr 1.6fr auto'}

@@ -1,7 +1,7 @@
-import { useState } from 'react'
 import { trackAffiliateClick } from '../lib/analytics'
 import { buildAffiliateUrl } from '../lib/affiliate'
 import { buildTripFlightUrl } from '../lib/tripcom'
+import { addDays, isoDay, kelvolliset, useMatkapaivat, useValinta, uusiTulo } from '../lib/matkapaivat'
 import { useLang, type Lang } from '../i18n/useLang'
 import { useCopy } from '../i18n/useCopy'
 import { preloadLazyCopy } from '../i18n/lazyCopy'
@@ -98,17 +98,6 @@ function buildHotelsUrl(dest: string, checkIn: string, checkOut: string, adults:
   })
 }
 
-function getDefaults() {
-  const start = new Date()
-  start.setDate(start.getDate() + 14)
-  const end = new Date(start)
-  end.setDate(end.getDate() + 4)
-  return {
-    checkIn: start.toISOString().split('T')[0],
-    checkOut: end.toISOString().split('T')[0],
-  }
-}
-
 type Tab = 'hotels' | 'flights' | 'cars'
 
 interface Props {
@@ -137,28 +126,25 @@ const cache: Partial<Record<Lang, Copy>> = {}
 preloadLazyCopy(cache, loaders)
 
 export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }: Props) {
-  const [activeTab, setActiveTab] = useState<Tab>(defaultTab)
-  const defaults = getDefaults()
+  // Valinnat säilyvät, kun kävijä käy kohdesivulla ja palaa. Päivät ovat samat hotelleille, lennoille ja kohdesivujen hotellilistoille.
+  const [activeTab, setActiveTab] = useValinta<Tab>('haku-valilehti', () => defaultTab)
+  const [paivat, setPaivat, hakupaivat] = useMatkapaivat()
   const lang = useLang()
   const wc = useCopy<Copy>(enCopy, loaders, cache)
 
-  const [hotelDest, setHotelDest] = useState(HOTEL_RESORTS[0].value)
-  const [hotelCheckIn, setHotelCheckIn] = useState(defaults.checkIn)
-  const [hotelCheckOut, setHotelCheckOut] = useState(defaults.checkOut)
-  const [hotelGuests, setHotelGuests] = useState(2)
-
-  const [flightDest, setFlightDest] = useState(FLIGHT_DESTINATIONS[0].iata)
-  const [flightDepart, setFlightDepart] = useState(defaults.checkIn)
-  const [flightReturn, setFlightReturn] = useState(defaults.checkOut)
-
-  const [carLocation, setCarLocation] = useState(CAR_AIRPORTS[0].id)
+  const [hotelDest, setHotelDest] = useValinta('haku-kohde', () => HOTEL_RESORTS[0].value)
+  const [flightDest, setFlightDest] = useValinta('haku-lento', () => FLIGHT_DESTINATIONS[0].iata)
+  const [carLocation, setCarLocation] = useValinta('haku-auto', () => CAR_AIRPORTS[0].id)
+  const tanaan = isoDay(new Date())
+  const lahtoAikaisintaan = /^\d{4}-\d{2}-\d{2}$/.test(paivat.checkin ?? '') ? addDays(paivat.checkin!, 1) : tanaan
+  const korjaa = () => setPaivat(kelvolliset(paivat))
 
   const handleSearch = () => {
     let url = ''
     let partner = ''
     let type = ''
     if (activeTab === 'hotels') {
-      url = buildHotelsUrl(hotelDest, hotelCheckIn, hotelCheckOut, hotelGuests, lang)
+      url = buildHotelsUrl(hotelDest, hakupaivat.checkin, hakupaivat.checkout, hakupaivat.adults, lang)
       partner = 'lodging'
       type = 'accommodation'
     } else if (activeTab === 'flights') {
@@ -167,8 +153,8 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
         from: 'hel',
         to: opt.iata,
         sid: opt.sid,
-        depart: flightDepart,
-        returnDate: flightReturn,
+        depart: hakupaivat.checkin,
+        returnDate: hakupaivat.checkout,
         triptype: 'rt',
         lang,
       })
@@ -224,13 +210,13 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
               </select>
             </Kentta>
             <Kentta nimi={wc.checkIn}>
-              <input type="date" value={hotelCheckIn} onChange={(e) => setHotelCheckIn(e.target.value)} />
+              <input type="date" value={paivat.checkin} min={tanaan} onChange={(e) => setPaivat(uusiTulo(paivat, e.target.value))} onBlur={korjaa} />
             </Kentta>
             <Kentta nimi={wc.checkOut}>
-              <input type="date" value={hotelCheckOut} onChange={(e) => setHotelCheckOut(e.target.value)} />
+              <input type="date" value={paivat.checkout} min={lahtoAikaisintaan} onChange={(e) => setPaivat({ ...paivat, checkout: e.target.value })} onBlur={korjaa} />
             </Kentta>
             <Kentta nimi={wc.guests} valitsin>
-              <select value={hotelGuests} onChange={(e) => setHotelGuests(Number(e.target.value))}>
+              <select value={paivat.adults} onChange={(e) => setPaivat({ ...paivat, adults: Number(e.target.value) })}>
                 {[1, 2, 3, 4, 5, 6].map((n) => <option key={n} value={n}>{n} {n === 1 ? wc.guestSingular : wc.guestPlural}</option>)}
               </select>
             </Kentta>
@@ -245,10 +231,10 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
               </select>
             </Kentta>
             <Kentta nimi={wc.depart}>
-              <input type="date" value={flightDepart} onChange={(e) => setFlightDepart(e.target.value)} />
+              <input type="date" value={paivat.checkin} min={tanaan} onChange={(e) => setPaivat(uusiTulo(paivat, e.target.value))} onBlur={korjaa} />
             </Kentta>
             <Kentta nimi={wc.return}>
-              <input type="date" value={flightReturn} onChange={(e) => setFlightReturn(e.target.value)} />
+              <input type="date" value={paivat.checkout} min={lahtoAikaisintaan} onChange={(e) => setPaivat({ ...paivat, checkout: e.target.value })} onBlur={korjaa} />
             </Kentta>
           </div>
         )}

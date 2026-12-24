@@ -15,8 +15,9 @@ import { propertyForQuery, bestGoogleRated, editorialPickNote } from '../data/pr
 import { bookingForQuery } from '../data/propertyBooking'
 import { kohdekuva, YLAKUVAT, ylakuvaKortissa, type Korttikuva, type YlakuvaTunnus } from '../data/kuvat'
 import { useCopy as useChrome } from '../locales/copy'
-import { buildHotelSearchWithDates, buildAffiliateUrl, propertyLodgingLink, CABINS_API, type LomarengasArea, type StayDates } from '../lib/affiliate'
-import StayDateBar, { defaultStayDates } from './StayDateBar'
+import { buildHotelSearchWithDates, buildAffiliateUrl, propertyLodgingLink, CABINS_API, type LomarengasArea } from '../lib/affiliate'
+import StayDateBar from './StayDateBar'
+import { useMatkapaivat } from '../lib/matkapaivat'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, pick, type Lang } from '../i18n/useLang'
 import { useCopy } from '../i18n/useCopy'
@@ -304,7 +305,7 @@ export default function DestinationPage(p: DestinationPageProps) {
   // templated image, and on 1.11.2026 the stored 17.10. URLs answered 404 on all 7 destination pages (broken image in
   // the ad). Same source as /cabins/<area> (CabinArea.tsx). No fresh photo ⇒ the card renders without the photo column.
   const [cabinPhoto, setCabinPhoto] = useState<{ src: string } | null>(null)
-  const [stayDates, setStayDates] = useState<StayDates>(() => defaultStayDates())
+  const [valitutPaivat, setStayDates, stayDates] = useMatkapaivat()
   useEffect(() => {
     const area = CABIN_PAGE_AREA[p.slug]
     if (!area) return
@@ -549,7 +550,7 @@ export default function DestinationPage(p: DestinationPageProps) {
         {hasAnchors && (
           <Osio id="stay" otsikko={ui.whereToStayH2(p.name)} johdanto={b.anchorIntro ?? ui.anchorLead}>
             <div className="st-hotellikortti">
-              <StayDateBar value={stayDates} onChange={setStayDates} />
+              <StayDateBar value={valitutPaivat} onChange={setStayDates} />
               {/* Hotellit alueittain (Rovaniemi 22.10.2026, tehtävä D): ryhmän otsikko ja samat rivit. */}
               {b.anchorGroups?.map((g) => (
                 <div key={g.title}>

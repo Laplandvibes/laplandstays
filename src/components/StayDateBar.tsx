@@ -1,5 +1,6 @@
 import { useLang, type Lang } from '../i18n/useLang'
 import type { StayDates } from '../lib/affiliate'
+import { addDays, isoDay, kelvolliset, uusiTulo } from '../lib/matkapaivat'
 import { Kentta } from './osat/osat'
 
 /**
@@ -9,21 +10,6 @@ import { Kentta } from './osat/osat'
  * query-parametreina (checkin, checkout, adults), eikä kohde avaudu valmiiksi
  * väärillä päivillä.
  */
-
-export function isoDay(d: Date): string {
-  const y = d.getFullYear()
-  const m = String(d.getMonth() + 1).padStart(2, '0')
-  const day = String(d.getDate()).padStart(2, '0')
-  return `${y}-${m}-${day}`
-}
-
-export function defaultStayDates(): StayDates {
-  const start = new Date()
-  start.setDate(start.getDate() + 14)
-  const end = new Date(start)
-  end.setDate(end.getDate() + 4)
-  return { checkin: isoDay(start), checkout: isoDay(end), adults: 2 }
-}
 
 const COPY: Record<Lang, { aria: string; checkin: string; checkout: string; adults: string; guest: string; guests: string }> = {
   en: { aria: 'Choose your dates', checkin: 'Check in', checkout: 'Check out', adults: 'Guests', guest: 'guest', guests: 'guests' },
@@ -38,13 +24,6 @@ const COPY: Record<Lang, { aria: string; checkin: string; checkout: string; adul
   it: { aria: 'Scegli le date', checkin: 'Check-in', checkout: 'Check-out', adults: 'Ospiti', guest: 'ospite', guests: 'ospiti' },
   nl: { aria: 'Kies uw datums', checkin: 'Inchecken', checkout: 'Uitchecken', adults: 'Gasten', guest: 'gast', guests: 'gasten' },
   sv: { aria: 'Välj datum', checkin: 'Incheckning', checkout: 'Utcheckning', adults: 'Gäster', guest: 'gäst', guests: 'gäster' },
-}
-
-function addDays(iso: string, days: number): string {
-  const [y, m, d] = iso.split('-').map(Number)
-  const date = new Date(y, (m ?? 1) - 1, d ?? 1)
-  date.setDate(date.getDate() + days)
-  return isoDay(date)
 }
 
 export default function StayDateBar({
@@ -65,19 +44,10 @@ export default function StayDateBar({
     <fieldset className="st-paivat" aria-label={c.aria}>
       <div className="st-kentat st-kentat--3">
         <Kentta nimi={c.checkin}>
-          <input
-            type="date"
-            value={checkin}
-            min={today}
-            onChange={(e) => {
-              const nextIn = e.target.value
-              const nextOut = checkout && checkout > nextIn ? checkout : addDays(nextIn, 2)
-              onChange({ ...value, checkin: nextIn, checkout: nextOut })
-            }}
-          />
+          <input type="date" value={checkin} min={today} onChange={(e) => onChange(uusiTulo(value, e.target.value))} onBlur={() => onChange(kelvolliset(value))} />
         </Kentta>
         <Kentta nimi={c.checkout}>
-          <input type="date" value={checkout} min={checkin ? addDays(checkin, 1) : today} onChange={(e) => onChange({ ...value, checkout: e.target.value })} />
+          <input type="date" value={checkout} min={/^\d{4}-\d{2}-\d{2}$/.test(checkin) ? addDays(checkin, 1) : today} onChange={(e) => onChange({ ...value, checkout: e.target.value })} onBlur={() => onChange(kelvolliset(value))} />
         </Kentta>
         <Kentta nimi={c.adults} valitsin>
           <select value={adults} onChange={(e) => onChange({ ...value, adults: Number(e.target.value) })}>

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { buildLomarengasUrl, CABINS_API, type LomarengasArea } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
 import type { Lang } from '../i18n/useLang'
+import { useValinta } from '../lib/matkapaivat'
 import MokkiKortti, { type Mokki } from './MokkiKortti'
 import { Nuoli } from './osat/osat'
 import { sido, taustat } from './osat/apu'
@@ -77,7 +78,7 @@ function loadCabins(): Promise<ApiData | null> {
 export default function CabinShowcase({ copy, areaNames, lang, areaHrefs, areaLinkLabel, extraTabs = [], staticNote }: { copy: ShowcaseCopy; areaNames: string[]; lang: Lang; areaHrefs?: Partial<Record<GroupKey, string>>; areaLinkLabel?: string; extraTabs?: { key: StaticKey; name: string }[]; /** Data note for snapshot tabs, `{date}` = list date. */ staticNote?: string }) {
   const [data, setData] = useState<ApiData | null>(cabinsCache)
   const [failed, setFailed] = useState(false)
-  const [tab, setTab] = useState<GroupKey>('levi')
+  const [tab, setTab] = useValinta<GroupKey>('mokkialue', () => 'levi')
   const [staticGroups, setStaticGroups] = useState<Partial<Record<StaticKey, { total: number; generated: string; cabins: Mokki[] }>>>({})
 
   useEffect(() => {

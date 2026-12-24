@@ -1,343 +1,343 @@
 {
   "/cabins/enontekio": {
     "en": {
-      "title": "Cabins in Enontekiö: Kilpisjärvi, Hetta and Raattama",
-      "description": "Enontekiö rental cabins from Lomarengas: cabins near Kilpisjärvi, Hetta and Raattama with distance, guests, bedrooms and size on one page."
+      "title": "Cabins in Enontekiö. Kilpisjärvi, Hetta and Raattama",
+      "description": "Enontekiö rental cabins from Lomarengas. Cabins near Kilpisjärvi, Hetta and Raattama with distance, guests, bedrooms and size on one page."
     },
     "fi": {
-      "title": "Kilpisjärven ja Hetan mökit: majoitus Enontekiöllä",
-      "description": "Kilpisjärven ja Hetan majoitus vuokramökeissä: Enontekiön mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen."
+      "title": "Kilpisjärven ja Hetan mökit. Majoitus Enontekiöllä",
+      "description": "Kilpisjärven ja Hetan majoitus vuokramökeissä. Enontekiön mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen."
     },
     "de": {
-      "title": "Ferienhäuser in Enontekiö: Kilpisjärvi, Hetta, Raattama",
-      "description": "Ferienhäuser in Enontekiö bei Lomarengas: Häuser bei Kilpisjärvi, Hetta und Raattama mit Entfernung, Personenzahl, Schlafzimmern und Größe."
+      "title": "Ferienhäuser in Enontekiö. Kilpisjärvi, Hetta, Raattama",
+      "description": "Ferienhäuser in Enontekiö bei Lomarengas. Häuser bei Kilpisjärvi, Hetta und Raattama mit Entfernung, Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "エノンテキオのコテージ：キルピスヤルヴィ・ヘッタ・ラーッタマ",
+      "title": "エノンテキオのコテージ｜キルピスヤルヴィ・ヘッタ・ラーッタマ",
       "description": "Lomarengasに掲載されたエノンテキオの貸コテージ。キルピスヤルヴィ、ヘッタ、ラーッタマ周辺の物件を、距離・定員・寝室数・広さとともにまとめて紹介します。"
     },
     "es": {
-      "title": "Cabañas en Enontekiö: Kilpisjärvi, Hetta y Raattama",
-      "description": "Cabañas de alquiler de Lomarengas en Enontekiö: cerca de Kilpisjärvi, Hetta y Raattama, con distancia, capacidad, dormitorios y superficie en una página."
+      "title": "Cabañas en Enontekiö. Kilpisjärvi, Hetta y Raattama",
+      "description": "Cabañas de alquiler de Lomarengas en Enontekiö. Cerca de Kilpisjärvi, Hetta y Raattama, con distancia, capacidad, dormitorios y superficie en una página."
     },
     "pt-BR": {
-      "title": "Cabanas em Enontekiö: Kilpisjärvi, Hetta e Raattama",
-      "description": "Cabanas para alugar em Enontekiö na Lomarengas: perto de Kilpisjärvi, Hetta e Raattama, com distância, capacidade, quartos e área numa só página."
+      "title": "Cabanas em Enontekiö. Kilpisjärvi, Hetta e Raattama",
+      "description": "Cabanas para alugar em Enontekiö na Lomarengas. Perto de Kilpisjärvi, Hetta e Raattama, com distância, capacidade, quartos e área numa só página."
     },
     "zh-CN": {
-      "title": "埃農泰基厄木屋住宿：基爾皮斯耶爾維、赫塔、拉塔馬",
-      "description": "Lomarengas的埃農泰基厄出租木屋：基爾皮斯耶爾維、赫塔與拉塔馬附近的木屋一頁看完，附距離、入住人數、臥室數與面積。"
+      "title": "埃農泰基厄木屋住宿，基爾皮斯耶爾維、赫塔、拉塔馬",
+      "description": "Lomarengas的埃農泰基厄出租木屋。基爾皮斯耶爾維、赫塔與拉塔馬附近的木屋一頁看完，附距離、入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "에논테키외 숙소: 킬피스야르비·헤타·라타마 코티지",
+      "title": "에논테키외 숙소, 킬피스야르비·헤타·라타마 코티지",
       "description": "Lomarengas의 에논테키외 임대 코티지를 소개합니다. 킬피스야르비, 헤타, 라타마 주변의 코티지를 거리, 인원, 침실 수, 면적과 함께 한 페이지에 모았습니다."
     },
     "fr": {
-      "title": "Chalets à Enontekiö : Kilpisjärvi, Hetta et Raattama",
-      "description": "Chalets à louer à Enontekiö chez Lomarengas : près de Kilpisjärvi, de Hetta et de Raattama, avec distance, capacité, chambres et surface sur une page."
+      "title": "Chalets à Enontekiö. Kilpisjärvi, Hetta et Raattama",
+      "description": "Chalets à louer à Enontekiö chez Lomarengas. Près de Kilpisjärvi, de Hetta et de Raattama, avec distance, capacité, chambres et surface sur une page."
     },
     "it": {
-      "title": "Chalet a Enontekiö: Kilpisjärvi, Hetta e Raattama",
-      "description": "Chalet in affitto a Enontekiö da Lomarengas: chalet vicino a Kilpisjärvi, Hetta e Raattama, con distanza, persone, camere da letto e superficie in una pagina."
+      "title": "Chalet a Enontekiö. Kilpisjärvi, Hetta e Raattama",
+      "description": "Chalet in affitto a Enontekiö da Lomarengas. Chalet vicino a Kilpisjärvi, Hetta e Raattama, con distanza, persone, camere da letto e superficie in una pagina."
     },
     "nl": {
-      "title": "Vakantiehuisjes in Enontekiö: Kilpisjärvi, Hetta, Raattama",
-      "description": "Huurhuisjes van Lomarengas in Enontekiö: huisjes bij Kilpisjärvi, Hetta en Raattama, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
+      "title": "Vakantiehuisjes in Enontekiö. Kilpisjärvi, Hetta, Raattama",
+      "description": "Huurhuisjes van Lomarengas in Enontekiö. Huisjes bij Kilpisjärvi, Hetta en Raattama, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
     },
     "sv": {
-      "title": "Stugor i Enontekiö: boende i Kilpisjärvi, Hetta, Raattama",
-      "description": "Hyrstugor i Enontekiö från Lomarengas: stugor nära Kilpisjärvi, Hetta och Raattama med avstånd, antal personer, sovrum och storlek på en sida."
+      "title": "Stugor i Enontekiö. Boende i Kilpisjärvi, Hetta, Raattama",
+      "description": "Hyrstugor i Enontekiö från Lomarengas. Stugor nära Kilpisjärvi, Hetta och Raattama med avstånd, antal personer, sovrum och storlek på en sida."
     }
   },
   "/cabins/inari": {
     "en": {
-      "title": "Cabins in Inari: Inari village, Ivalo and beyond",
-      "description": "Inari rental cabins from Lomarengas: Inari village, Ivalo and the rest of Inari, with distance, guests, bedrooms and size for every cabin."
+      "title": "Cabins in Inari. Inari village, Ivalo and beyond",
+      "description": "Inari rental cabins from Lomarengas. Inari village, Ivalo and the rest of Inari, with distance, guests, bedrooms and size for every cabin."
     },
     "fi": {
-      "title": "Inarin mökit: vuokramökit Inarista ja Ivalosta",
-      "description": "Inarin vuokramökit Lomarenkaan valikoimasta: Inarin kylä, Ivalo ja muu kunta. Jokaisesta mökistä etäisyys, henkilömäärä, makuuhuoneet ja koko."
+      "title": "Inarin mökit. Vuokramökit Inarista ja Ivalosta",
+      "description": "Inarin vuokramökit Lomarenkaan valikoimasta. Inarin kylä, Ivalo ja muu kunta. Jokaisesta mökistä etäisyys, henkilömäärä, makuuhuoneet ja koko."
     },
     "de": {
-      "title": "Ferienhäuser in Inari: Inari und Ivalo",
-      "description": "Ferienhäuser in Inari bei Lomarengas: der Ort Inari, Ivalo und das übrige Gemeindegebiet, mit Entfernung, Personenzahl, Schlafzimmern und Größe."
+      "title": "Ferienhäuser in Inari. Inari und Ivalo",
+      "description": "Ferienhäuser in Inari bei Lomarengas. Der Ort Inari, Ivalo und das übrige Gemeindegebiet, mit Entfernung, Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "フィンランド・イナリのコテージ：イナリ村・イヴァロほか",
+      "title": "フィンランド・イナリのコテージ｜イナリ村・イヴァロほか",
       "description": "Lomarengasに掲載されたイナリの貸コテージ。イナリ村、イヴァロ、そのほかのイナリ各地の物件を、距離・定員・寝室数・広さとともに紹介します。"
     },
     "es": {
-      "title": "Cabañas en Inari: pueblo de Inari, Ivalo y alrededores",
-      "description": "Cabañas de alquiler de Lomarengas en Inari: el pueblo de Inari, Ivalo y el resto del municipio, con distancia, capacidad, dormitorios y superficie."
+      "title": "Cabañas en Inari. Pueblo de Inari, Ivalo y alrededores",
+      "description": "Cabañas de alquiler de Lomarengas en Inari. El pueblo de Inari, Ivalo y el resto del municipio, con distancia, capacidad, dormitorios y superficie."
     },
     "pt-BR": {
-      "title": "Cabanas em Inari: vilarejo de Inari, Ivalo e arredores",
-      "description": "Cabanas para alugar em Inari na Lomarengas: o vilarejo de Inari, Ivalo e o resto do município, com distância, capacidade, quartos e área de cada cabana."
+      "title": "Cabanas em Inari. Vilarejo de Inari, Ivalo e arredores",
+      "description": "Cabanas para alugar em Inari na Lomarengas. O vilarejo de Inari, Ivalo e o resto do município, com distância, capacidade, quartos e área de cada cabana."
     },
     "zh-CN": {
-      "title": "伊納里木屋住宿：伊納里村、伊瓦洛及周邊",
-      "description": "Lomarengas的伊納里出租木屋：伊納里村、伊瓦洛及伊納里其他地區的房源一頁看完，每棟木屋都附距離、入住人數、臥室數與面積。"
+      "title": "伊納里木屋住宿，伊納里村、伊瓦洛及周邊",
+      "description": "Lomarengas的伊納里出租木屋。伊納里村、伊瓦洛及伊納里其他地區的房源一頁看完，每棟木屋都附距離、入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "이나리 숙소: 이나리 마을·이발로와 주변 코티지",
+      "title": "이나리 숙소, 이나리 마을·이발로와 주변 코티지",
       "description": "Lomarengas의 이나리 임대 코티지를 소개합니다. 이나리 마을과 이발로, 그 밖의 이나리 지역까지 코티지마다 거리, 인원, 침실 수, 면적을 표시합니다."
     },
     "fr": {
-      "title": "Chalets à Inari : village d’Inari, Ivalo et au-delà",
-      "description": "Chalets à louer à Inari chez Lomarengas : le village d’Inari, Ivalo et le reste de la commune, avec distance, capacité, chambres et surface de chaque chalet."
+      "title": "Chalets à Inari. Village d’Inari, Ivalo et au-delà",
+      "description": "Chalets à louer à Inari chez Lomarengas. Le village d’Inari, Ivalo et le reste de la commune, avec distance, capacité, chambres et surface de chaque chalet."
     },
     "it": {
-      "title": "Chalet a Inari: il paese di Inari, Ivalo e dintorni",
-      "description": "Chalet in affitto a Inari da Lomarengas: il paese di Inari, Ivalo e il resto del comune, con distanza, persone, camere da letto e superficie di ogni chalet."
+      "title": "Chalet a Inari. Il paese di Inari, Ivalo e dintorni",
+      "description": "Chalet in affitto a Inari da Lomarengas. Il paese di Inari, Ivalo e il resto del comune, con distanza, persone, camere da letto e superficie di ogni chalet."
     },
     "nl": {
-      "title": "Vakantiehuisjes in Inari: het dorp Inari, Ivalo en verder",
-      "description": "Huurhuisjes van Lomarengas in Inari: het dorp Inari, Ivalo en de rest van de gemeente, met afstand, aantal personen, slaapkamers en oppervlakte per huisje."
+      "title": "Vakantiehuisjes in Inari. Het dorp Inari, Ivalo en verder",
+      "description": "Huurhuisjes van Lomarengas in Inari. Het dorp Inari, Ivalo en de rest van de gemeente, met afstand, aantal personen, slaapkamers en oppervlakte per huisje."
     },
     "sv": {
-      "title": "Stugor i Inari: Inari by, Ivalo och resten av kommunen",
-      "description": "Hyrstugor i Inari från Lomarengas: Inari by, Ivalo och resten av kommunen, med avstånd, antal personer, sovrum och storlek för varje stuga."
+      "title": "Stugor i Inari. Inari by, Ivalo och resten av kommunen",
+      "description": "Hyrstugor i Inari från Lomarengas. Inari by, Ivalo och resten av kommunen, med avstånd, antal personer, sovrum och storlek för varje stuga."
     }
   },
   "/cabins/kemijarvi": {
     "en": {
-      "title": "Cabins in Kemijärvi: Suomu and Kemijärvi",
-      "description": "Kemijärvi rental cabins from Lomarengas: cabins at Suomu and near the town centre with distance, guests, bedrooms and size on one page."
+      "title": "Cabins in Kemijärvi. Suomu and Kemijärvi",
+      "description": "Kemijärvi rental cabins from Lomarengas. Cabins at Suomu and near the town centre with distance, guests, bedrooms and size on one page."
     },
     "fi": {
-      "title": "Kemijärven mökit: majoitus Suomulla ja Kemijärvellä",
-      "description": "Majoitus Kemijärvellä vuokramökeissä: Suomutunturin ja Kemijärven keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen."
+      "title": "Kemijärven mökit. Majoitus Suomulla ja Kemijärvellä",
+      "description": "Majoitus Kemijärvellä vuokramökeissä. Suomutunturin ja Kemijärven keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen."
     },
     "de": {
-      "title": "Ferienhäuser in Kemijärvi: Suomu und Kemijärvi",
-      "description": "Ferienhäuser in Kemijärvi bei Lomarengas: Häuser in Suomu und nahe dem Stadtzentrum mit Entfernung, Personenzahl, Schlafzimmern und Größe."
+      "title": "Ferienhäuser in Kemijärvi. Suomu und Kemijärvi",
+      "description": "Ferienhäuser in Kemijärvi bei Lomarengas. Häuser in Suomu und nahe dem Stadtzentrum mit Entfernung, Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "ケミヤルヴィのコテージ：スオムとケミヤルヴィ市街",
+      "title": "ケミヤルヴィのコテージ｜スオムとケミヤルヴィ市街",
       "description": "Lomarengasに掲載されたケミヤルヴィの貸コテージ。スオムと市の中心部周辺の物件を、距離・定員・寝室数・広さとともにまとめて紹介します。"
     },
     "es": {
-      "title": "Cabañas en Kemijärvi: Suomu y el centro de Kemijärvi",
-      "description": "Cabañas de alquiler de Lomarengas en Kemijärvi: en Suomu y cerca del centro de la ciudad, con distancia, capacidad, dormitorios y superficie en una página."
+      "title": "Cabañas en Kemijärvi. Suomu y el centro de Kemijärvi",
+      "description": "Cabañas de alquiler de Lomarengas en Kemijärvi. En Suomu y cerca del centro de la ciudad, con distancia, capacidad, dormitorios y superficie en una página."
     },
     "pt-BR": {
-      "title": "Cabanas em Kemijärvi: Suomu e Kemijärvi",
-      "description": "Cabanas para alugar em Kemijärvi na Lomarengas: em Suomu e perto do centro da cidade, com distância, capacidade, quartos e área numa só página."
+      "title": "Cabanas em Kemijärvi. Suomu e Kemijärvi",
+      "description": "Cabanas para alugar em Kemijärvi na Lomarengas. Em Suomu e perto do centro da cidade, com distância, capacidade, quartos e área numa só página."
     },
     "zh-CN": {
-      "title": "凱米耶爾維木屋住宿：Suomu與凱米耶爾維市區",
-      "description": "Lomarengas的凱米耶爾維出租木屋：Suomu滑雪場與凱米耶爾維市中心附近的木屋一頁看完，每棟都附距離、入住人數、臥室數與面積。"
+      "title": "凱米耶爾維木屋住宿，Suomu與凱米耶爾維市區",
+      "description": "Lomarengas的凱米耶爾維出租木屋。Suomu滑雪場與凱米耶爾維市中心附近的木屋一頁看完，每棟都附距離、入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "케미야르비 숙소: 수오무와 케미야르비 코티지",
+      "title": "케미야르비 숙소, 수오무와 케미야르비 코티지",
       "description": "Lomarengas의 케미야르비 임대 코티지를 소개합니다. 수오무와 시내 주변의 코티지를 거리, 인원, 침실 수, 면적과 함께 한 페이지에 모았습니다."
     },
     "fr": {
-      "title": "Chalets à Kemijärvi : Suomu et Kemijärvi",
-      "description": "Chalets à louer à Kemijärvi chez Lomarengas : à Suomu et près du centre-ville, avec distance, capacité, chambres et surface sur une page."
+      "title": "Chalets à Kemijärvi. Suomu et Kemijärvi",
+      "description": "Chalets à louer à Kemijärvi chez Lomarengas. À Suomu et près du centre-ville, avec distance, capacité, chambres et surface sur une page."
     },
     "it": {
-      "title": "Chalet a Kemijärvi: Suomu e Kemijärvi",
-      "description": "Chalet in affitto a Kemijärvi da Lomarengas: chalet a Suomu e vicino al centro città, con distanza, persone, camere da letto e superficie in una pagina."
+      "title": "Chalet a Kemijärvi. Suomu e Kemijärvi",
+      "description": "Chalet in affitto a Kemijärvi da Lomarengas. Chalet a Suomu e vicino al centro città, con distanza, persone, camere da letto e superficie in una pagina."
     },
     "nl": {
       "title": "Vakantiehuisjes in Kemijärvi en bij Suomu",
-      "description": "Huurhuisjes van Lomarengas in Kemijärvi: huisjes in Suomu en bij het stadscentrum, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
+      "description": "Huurhuisjes van Lomarengas in Kemijärvi. Huisjes in Suomu en bij het stadscentrum, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
     },
     "sv": {
-      "title": "Stugor i Kemijärvi: Suomu och Kemijärvi",
-      "description": "Hyrstugor i Kemijärvi från Lomarengas: stugor i Suomu och nära centrum med avstånd, antal personer, sovrum och storlek på en sida."
+      "title": "Stugor i Kemijärvi. Suomu och Kemijärvi",
+      "description": "Hyrstugor i Kemijärvi från Lomarengas. Stugor i Suomu och nära centrum med avstånd, antal personer, sovrum och storlek på en sida."
     }
   },
   "/cabins/kittila": {
     "en": {
-      "title": "Cabins in Kittilä: Raattama and the villages",
-      "description": "Kittilä rental cabins outside the Levi slope village from Lomarengas: Raattama and other villages, with distance, guests, bedrooms and size."
+      "title": "Cabins in Kittilä. Raattama and the villages",
+      "description": "Kittilä rental cabins outside the Levi slope village from Lomarengas. Raattama and other villages, with distance, guests, bedrooms and size."
     },
     "fi": {
-      "title": "Kittilän mökit: Raattama ja Kittilän kylät",
-      "description": "Kittilän vuokramökit Levin rinnekylän ulkopuolelta Lomarenkaan valikoimasta: Raattama ja muut kylät, etäisyys, henkilömäärä, makuuhuoneet ja koko."
+      "title": "Kittilän mökit. Raattama ja Kittilän kylät",
+      "description": "Kittilän vuokramökit Levin rinnekylän ulkopuolelta Lomarenkaan valikoimasta. Raattama ja muut kylät, etäisyys, henkilömäärä, makuuhuoneet ja koko."
     },
     "de": {
-      "title": "Ferienhäuser in Kittilä: Raattama und die Dörfer",
-      "description": "Ferienhäuser in Kittilä außerhalb des Skidorfs Levi bei Lomarengas: Raattama und weitere Dörfer mit Entfernung, Personenzahl und Größe."
+      "title": "Ferienhäuser in Kittilä. Raattama und die Dörfer",
+      "description": "Ferienhäuser in Kittilä außerhalb des Skidorfs Levi bei Lomarengas. Raattama und weitere Dörfer mit Entfernung, Personenzahl und Größe."
     },
     "ja": {
-      "title": "キッティラのコテージ：ラーッタマと周辺の村",
+      "title": "キッティラのコテージ｜ラーッタマと周辺の村",
       "description": "Lomarengasに掲載された、レヴィのゲレンデ村以外にあるキッティラの貸コテージ。ラーッタマやほかの村の物件を、距離・定員・寝室数・広さとともに紹介します。"
     },
     "es": {
-      "title": "Cabañas en Kittilä: Raattama y otros pueblos",
-      "description": "Cabañas de Lomarengas en Kittilä, fuera del pueblo de esquí de Levi: Raattama y otros pueblos, con distancia, capacidad, dormitorios y superficie."
+      "title": "Cabañas en Kittilä. Raattama y otros pueblos",
+      "description": "Cabañas de Lomarengas en Kittilä, fuera del pueblo de esquí de Levi. Raattama y otros pueblos, con distancia, capacidad, dormitorios y superficie."
     },
     "pt-BR": {
-      "title": "Cabanas em Kittilä: Raattama e os vilarejos",
-      "description": "Cabanas para alugar em Kittilä fora do vilarejo de esqui de Levi, na Lomarengas: Raattama e outros vilarejos, com distância, capacidade, quartos e área."
+      "title": "Cabanas em Kittilä. Raattama e os vilarejos",
+      "description": "Cabanas para alugar em Kittilä fora do vilarejo de esqui de Levi, na Lomarengas. Raattama e outros vilarejos, com distância, capacidade, quartos e área."
     },
     "zh-CN": {
-      "title": "基蒂萊木屋住宿：拉塔馬與周邊村莊",
-      "description": "Lomarengas的基蒂萊出租木屋，不含萊維雪道村：拉塔馬與其他村莊的房源一頁看完，每棟都附距離、入住人數、臥室數與面積。"
+      "title": "基蒂萊木屋住宿，拉塔馬與周邊村莊",
+      "description": "Lomarengas的基蒂萊出租木屋，不含萊維雪道村。拉塔馬與其他村莊的房源一頁看完，每棟都附距離、入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "키틸래 숙소: 라타마와 주변 마을 코티지",
+      "title": "키틸래 숙소, 라타마와 주변 마을 코티지",
       "description": "레비 슬로프 마을 밖에 있는 키틸래의 Lomarengas 임대 코티지를 소개합니다. 라타마와 여러 마을의 코티지를 거리, 인원, 침실 수, 면적과 함께 보여 드립니다."
     },
     "fr": {
-      "title": "Chalets à Kittilä : Raattama et les villages",
-      "description": "Chalets à louer à Kittilä hors de la station de Levi, chez Lomarengas : Raattama et d’autres villages, avec distance, capacité, chambres et surface."
+      "title": "Chalets à Kittilä. Raattama et les villages",
+      "description": "Chalets à louer à Kittilä hors de la station de Levi, chez Lomarengas. Raattama et d’autres villages, avec distance, capacité, chambres et surface."
     },
     "it": {
-      "title": "Chalet a Kittilä: Raattama e gli altri paesi",
-      "description": "Chalet in affitto a Kittilä fuori dal villaggio sciistico di Levi, da Lomarengas: Raattama e altri paesi, con distanza, persone, camere da letto e superficie."
+      "title": "Chalet a Kittilä. Raattama e gli altri paesi",
+      "description": "Chalet in affitto a Kittilä fuori dal villaggio sciistico di Levi, da Lomarengas. Raattama e altri paesi, con distanza, persone, camere da letto e superficie."
     },
     "nl": {
-      "title": "Vakantiehuisjes in Kittilä: Raattama en de dorpen",
-      "description": "Huurhuisjes van Lomarengas in Kittilä, buiten het skidorp Levi: Raattama en andere dorpen, met afstand, aantal personen, slaapkamers en oppervlakte."
+      "title": "Vakantiehuisjes in Kittilä. Raattama en de dorpen",
+      "description": "Huurhuisjes van Lomarengas in Kittilä, buiten het skidorp Levi. Raattama en andere dorpen, met afstand, aantal personen, slaapkamers en oppervlakte."
     },
     "sv": {
-      "title": "Stugor i Kittilä: Raattama och byarna utanför Levi",
-      "description": "Hyrstugor i Kittilä utanför skidbyn Levi från Lomarengas: Raattama och andra byar, med avstånd, antal personer, sovrum och storlek."
+      "title": "Stugor i Kittilä. Raattama och byarna utanför Levi",
+      "description": "Hyrstugor i Kittilä utanför skidbyn Levi från Lomarengas. Raattama och andra byar, med avstånd, antal personer, sovrum och storlek."
     }
   },
   "/cabins/levi": {
     "en": {
-      "title": "Levi cabins: log cabins and chalets to rent",
-      "description": "Levi cabins and holiday homes on one page: log cabins, ski-in apartments and villas in Sirkka and Kittilä with guests, bedrooms and size."
+      "title": "Levi cabins. Log cabins and chalets to rent",
+      "description": "Levi cabins and holiday homes on one page. Log cabins, ski-in apartments and villas in Sirkka and Kittilä with guests, bedrooms and size."
     },
     "fi": {
-      "title": "Levin mökit: vuokramökit Lomarenkaalta",
-      "description": "Levin mökit ja vuokramökit yhdellä sivulla: Sirkan ja Kittilän hirsimökit, rinneasunnot ja huvilat henkilömäärineen, makuuhuoneineen ja kokoineen."
+      "title": "Levin mökit. Vuokramökit Lomarenkaalta",
+      "description": "Levin mökit ja vuokramökit yhdellä sivulla. Sirkan ja Kittilän hirsimökit, rinneasunnot ja huvilat henkilömäärineen, makuuhuoneineen ja kokoineen."
     },
     "de": {
-      "title": "Levi Ferienhäuser: Hütten und Chalets mieten",
-      "description": "Ferienhäuser und Hütten in Levi auf einer Seite: Blockhütten, Ski-in-Apartments und Villen in Sirkka und Kittilä mit Personenzahl, Schlafzimmern und Größe."
+      "title": "Levi Ferienhäuser. Hütten und Chalets mieten",
+      "description": "Ferienhäuser und Hütten in Levi auf einer Seite. Blockhütten, Ski-in-Apartments und Villen in Sirkka und Kittilä mit Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "レヴィのコテージ・貸別荘：ログキャビンとシャレー",
+      "title": "レヴィのコテージ・貸別荘｜ログキャビンとシャレー",
       "description": "レヴィのコテージと貸別荘をまとめて掲載。シルッカとキッティラのログキャビン、ゲレンデ直結のアパートメント、ヴィラを、定員・寝室数・広さとともに紹介します。"
     },
     "es": {
-      "title": "Cabañas en Levi: casas de troncos y chalets en alquiler",
-      "description": "Cabañas y casas de vacaciones en Levi: cabañas de troncos, apartamentos a pie de pista y villas en Sirkka y Kittilä, con capacidad, dormitorios y superficie."
+      "title": "Cabañas en Levi. Casas de troncos y chalets en alquiler",
+      "description": "Cabañas y casas de vacaciones en Levi. Cabañas de troncos, apartamentos a pie de pista y villas en Sirkka y Kittilä, con capacidad, dormitorios y superficie."
     },
     "pt-BR": {
-      "title": "Cabanas em Levi: chalés e cabanas de troncos para alugar",
-      "description": "Cabanas e casas de temporada em Levi numa só página: cabanas de troncos, apartamentos ski-in e casas amplas em Sirkka e Kittilä, com capacidade, quartos e área."
+      "title": "Cabanas em Levi. Chalés e cabanas de troncos para alugar",
+      "description": "Cabanas e casas de temporada em Levi numa só página. Cabanas de troncos, apartamentos ski-in e casas amplas em Sirkka e Kittilä, com capacidade, quartos e área."
     },
     "zh-CN": {
-      "title": "萊維木屋住宿：原木木屋與度假屋出租",
-      "description": "萊維的出租木屋與度假屋一頁看完：從錫爾卡村到基蒂萊的原木木屋、纜車旁的滑入式公寓和整團可住的別墅，每棟都附入住人數、臥室數與面積。"
+      "title": "萊維木屋住宿，原木木屋與度假屋出租",
+      "description": "萊維的出租木屋與度假屋一頁看完。從錫爾卡村到基蒂萊的原木木屋、纜車旁的滑入式公寓和整團可住的別墅，每棟都附入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "레비 숙소: 통나무집과 샬레 임대",
+      "title": "레비 숙소, 통나무집과 샬레 임대",
       "description": "레비의 코티지와 휴가용 주택을 한 페이지에 모았습니다. 시르카와 키틸래의 통나무집, 스키인 아파트, 빌라를 인원, 침실 수, 면적과 함께 소개합니다."
     },
     "fr": {
-      "title": "Chalets à Levi : chalets en rondins et villas à louer",
-      "description": "Chalets et maisons de vacances à Levi sur une page : chalets en rondins, appartements ski-in et villas à Sirkka et Kittilä, avec capacité, chambres et surface."
+      "title": "Chalets à Levi. Chalets en rondins et villas à louer",
+      "description": "Chalets et maisons de vacances à Levi sur une page. Chalets en rondins, appartements ski-in et villas à Sirkka et Kittilä, avec capacité, chambres et surface."
     },
     "it": {
-      "title": "Chalet a Levi: baite di tronchi e ville in affitto",
-      "description": "Chalet e case vacanza a Levi in una pagina: baite di tronchi, appartamenti ski-in e ville a Sirkka e Kittilä, con persone, camere da letto e superficie."
+      "title": "Chalet a Levi. Baite di tronchi e ville in affitto",
+      "description": "Chalet e case vacanza a Levi in una pagina. Baite di tronchi, appartamenti ski-in e ville a Sirkka e Kittilä, con persone, camere da letto e superficie."
     },
     "nl": {
-      "title": "Vakantiehuisjes in Levi: blokhutten en chalets huren",
-      "description": "Vakantiehuisjes en vakantiehuizen in Levi: blokhutten, ski-in-appartementen en villa’s in Sirkka en Kittilä, met aantal personen, slaapkamers en oppervlakte."
+      "title": "Vakantiehuisjes in Levi. Blokhutten en chalets huren",
+      "description": "Vakantiehuisjes en vakantiehuizen in Levi. Blokhutten, ski-in-appartementen en villa’s in Sirkka en Kittilä, met aantal personen, slaapkamers en oppervlakte."
     },
     "sv": {
-      "title": "Stugor i Levi: timmerstugor, ski-in-boende och villor",
-      "description": "Stugor och semesterbostäder i Levi på en sida: timmerstugor, ski-in-lägenheter och villor i Sirkka och Kittilä med antal personer, sovrum och storlek."
+      "title": "Stugor i Levi. Timmerstugor, ski-in-boende och villor",
+      "description": "Stugor och semesterbostäder i Levi på en sida. Timmerstugor, ski-in-lägenheter och villor i Sirkka och Kittilä med antal personer, sovrum och storlek."
     }
   },
   "/cabins/muonio": {
     "en": {
-      "title": "Cabins in Muonio: Olos and Muonio",
-      "description": "Muonio rental cabins from Lomarengas: cabins at Olos and near Muonio village with distance, guests, bedrooms and size on one page."
+      "title": "Cabins in Muonio. Olos and Muonio",
+      "description": "Muonio rental cabins from Lomarengas. Cabins at Olos and near Muonio village with distance, guests, bedrooms and size on one page."
     },
     "fi": {
-      "title": "Muonion mökit: majoitus Oloksella ja Muoniossa",
-      "description": "Majoitus Muoniossa vuokramökeissä: Oloksen ja Muonion keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen."
+      "title": "Muonion mökit. Majoitus Oloksella ja Muoniossa",
+      "description": "Majoitus Muoniossa vuokramökeissä. Oloksen ja Muonion keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen."
     },
     "de": {
-      "title": "Ferienhäuser in Muonio: Olos und Muonio",
-      "description": "Ferienhäuser in Muonio bei Lomarengas: Häuser in Olos und nahe dem Ort Muonio mit Entfernung, Personenzahl, Schlafzimmern und Größe."
+      "title": "Ferienhäuser in Muonio. Olos und Muonio",
+      "description": "Ferienhäuser in Muonio bei Lomarengas. Häuser in Olos und nahe dem Ort Muonio mit Entfernung, Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "ムオニオのコテージ：オロスとムオニオ村",
+      "title": "ムオニオのコテージ｜オロスとムオニオ村",
       "description": "Lomarengasに掲載されたムオニオの貸コテージ。オロスとムオニオ村周辺の物件を、距離・定員・寝室数・広さとともにまとめて紹介します。"
     },
     "es": {
-      "title": "Cabañas en Muonio: Olos y el pueblo de Muonio",
-      "description": "Cabañas de alquiler de Lomarengas en Muonio: en Olos y cerca del pueblo de Muonio, con distancia, capacidad, dormitorios y superficie en una sola página."
+      "title": "Cabañas en Muonio. Olos y el pueblo de Muonio",
+      "description": "Cabañas de alquiler de Lomarengas en Muonio. En Olos y cerca del pueblo de Muonio, con distancia, capacidad, dormitorios y superficie en una sola página."
     },
     "pt-BR": {
-      "title": "Cabanas em Muonio: Olos e Muonio",
-      "description": "Cabanas para alugar em Muonio na Lomarengas: em Olos e perto do vilarejo de Muonio, com distância, capacidade, quartos e área numa só página."
+      "title": "Cabanas em Muonio. Olos e Muonio",
+      "description": "Cabanas para alugar em Muonio na Lomarengas. Em Olos e perto do vilarejo de Muonio, com distância, capacidade, quartos e área numa só página."
     },
     "zh-CN": {
-      "title": "穆奧尼奧木屋住宿：Olos滑雪場與穆奧尼奧村",
-      "description": "Lomarengas的穆奧尼奧出租木屋：Olos滑雪場與穆奧尼奧村附近的木屋一頁看完，每棟都附距離、入住人數、臥室數與面積。穆奧尼奧位於瑞典邊境。"
+      "title": "穆奧尼奧木屋住宿，Olos滑雪場與穆奧尼奧村",
+      "description": "Lomarengas的穆奧尼奧出租木屋。Olos滑雪場與穆奧尼奧村附近的木屋一頁看完，每棟都附距離、入住人數、臥室數與面積。穆奧尼奧位於瑞典邊境。"
     },
     "ko": {
-      "title": "무오니오 숙소: 올로스와 무오니오 코티지",
+      "title": "무오니오 숙소, 올로스와 무오니오 코티지",
       "description": "Lomarengas의 무오니오 임대 코티지를 소개합니다. 올로스와 무오니오 마을 주변의 코티지를 거리, 인원, 침실 수, 면적과 함께 한 페이지에 모았습니다."
     },
     "fr": {
-      "title": "Chalets à Muonio : Olos et le village de Muonio",
-      "description": "Chalets à louer à Muonio chez Lomarengas : à Olos et près du village de Muonio, avec distance, capacité, chambres et surface sur une page."
+      "title": "Chalets à Muonio. Olos et le village de Muonio",
+      "description": "Chalets à louer à Muonio chez Lomarengas. À Olos et près du village de Muonio, avec distance, capacité, chambres et surface sur une page."
     },
     "it": {
-      "title": "Chalet a Muonio: Olos e Muonio",
-      "description": "Chalet in affitto a Muonio da Lomarengas: chalet a Olos e vicino al paese di Muonio, con distanza, persone, camere da letto e superficie in una pagina."
+      "title": "Chalet a Muonio. Olos e Muonio",
+      "description": "Chalet in affitto a Muonio da Lomarengas. Chalet a Olos e vicino al paese di Muonio, con distanza, persone, camere da letto e superficie in una pagina."
     },
     "nl": {
-      "title": "Vakantiehuisjes in Muonio: Olos en het dorp Muonio",
-      "description": "Huurhuisjes van Lomarengas in Muonio: huisjes in Olos en bij het dorp Muonio, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
+      "title": "Vakantiehuisjes in Muonio. Olos en het dorp Muonio",
+      "description": "Huurhuisjes van Lomarengas in Muonio. Huisjes in Olos en bij het dorp Muonio, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
     },
     "sv": {
-      "title": "Stugor i Muonio: Olos och Muonio centrum",
-      "description": "Hyrstugor i Muonio från Lomarengas: stugor i Olos och nära Muonio centrum med avstånd, antal personer, sovrum och storlek på en sida."
+      "title": "Stugor i Muonio. Olos och Muonio centrum",
+      "description": "Hyrstugor i Muonio från Lomarengas. Stugor i Olos och nära Muonio centrum med avstånd, antal personer, sovrum och storlek på en sida."
     }
   },
   "/cabins/pello": {
     "en": {
-      "title": "Cabins in Pello: rentals from Lomarengas",
+      "title": "Cabins in Pello. Rentals from Lomarengas",
       "description": "Pello rental cabins from Lomarengas, with the distance to Pello village, guests, bedrooms and size for every cabin."
     },
     "fi": {
-      "title": "Pellon mökit: majoitus vuokramökeissä Pellossa",
-      "description": "Majoitus Pellossa vuokramökeissä: Lomarenkaan mökit, jokaisesta etäisyys Pellon keskustaan, henkilömäärä, makuuhuoneet ja koko."
+      "title": "Pellon mökit. Majoitus vuokramökeissä Pellossa",
+      "description": "Majoitus Pellossa vuokramökeissä. Lomarenkaan mökit, jokaisesta etäisyys Pellon keskustaan, henkilömäärä, makuuhuoneet ja koko."
     },
     "de": {
       "title": "Ferienhäuser in Pello",
       "description": "Ferienhäuser in Pello bei Lomarengas mit Entfernung zum Ort, Personenzahl, Schlafzimmern und Größe für jedes Haus."
     },
     "ja": {
-      "title": "ペッロのコテージ：Lomarengasの貸別荘",
+      "title": "ペッロのコテージ｜Lomarengasの貸別荘",
       "description": "Lomarengasに掲載されたペッロの貸コテージ。各コテージについて、ペッロ村までの距離・定員・寝室数・広さを紹介します。"
     },
     "es": {
-      "title": "Cabañas en Pello: alquiler a través de Lomarengas",
+      "title": "Cabañas en Pello. Alquiler a través de Lomarengas",
       "description": "Cabañas de alquiler de Lomarengas en Pello, con la distancia al pueblo de Pello, la capacidad, los dormitorios y la superficie de cada cabaña."
     },
     "pt-BR": {
-      "title": "Cabanas em Pello: aluguel de temporada na Lomarengas",
+      "title": "Cabanas em Pello. Aluguel de temporada na Lomarengas",
       "description": "Cabanas para alugar em Pello na Lomarengas, com a distância até o vilarejo de Pello, a capacidade, os quartos e a área de cada cabana."
     },
     "zh-CN": {
-      "title": "佩洛木屋住宿：Lomarengas出租木屋",
-      "description": "Lomarengas的佩洛出租木屋一頁看完：每棟木屋都附到佩洛村的距離、入住人數、臥室數與面積。佩洛位於瑞典邊境的托爾尼奧河畔。"
+      "title": "佩洛木屋住宿，Lomarengas出租木屋",
+      "description": "Lomarengas的佩洛出租木屋一頁看完。每棟木屋都附到佩洛村的距離、入住人數、臥室數與面積。佩洛位於瑞典邊境的托爾尼奧河畔。"
     },
     "ko": {
-      "title": "펠로 숙소: Lomarengas 임대 코티지",
+      "title": "펠로 숙소, Lomarengas 임대 코티지",
       "description": "Lomarengas의 펠로 임대 코티지를 소개합니다. 코티지마다 펠로 마을까지의 거리, 인원, 침실 수, 면적을 표시합니다."
     },
     "fr": {
-      "title": "Chalets à Pello : location chez Lomarengas",
+      "title": "Chalets à Pello. Location chez Lomarengas",
       "description": "Chalets à louer à Pello chez Lomarengas, avec la distance jusqu’au village de Pello, la capacité, les chambres et la surface de chaque chalet."
     },
     "it": {
-      "title": "Chalet a Pello: in affitto su Lomarengas",
+      "title": "Chalet a Pello. In affitto su Lomarengas",
       "description": "Chalet in affitto a Pello da Lomarengas, con la distanza dal paese di Pello, il numero di persone, le camere da letto e la superficie di ogni chalet."
     },
     "nl": {
@@ -345,49 +345,49 @@
       "description": "Huurhuisjes van Lomarengas in Pello, met per huisje de afstand tot het dorp Pello, het aantal personen, de slaapkamers en de oppervlakte."
     },
     "sv": {
-      "title": "Stugor i Pello: hyr stuga vid Torne älv",
+      "title": "Stugor i Pello. Hyr stuga vid Torne älv",
       "description": "Hyrstugor i Pello från Lomarengas, med avståndet till Pello centrum, antal personer, sovrum och storlek för varje stuga."
     }
   },
   "/cabins/posio": {
     "en": {
-      "title": "Cabins in Posio: village and countryside rentals",
+      "title": "Cabins in Posio. Village and countryside rentals",
       "description": "Posio rental cabins from Lomarengas, near the village and around the municipality, with distance, guests, bedrooms and size on one page."
     },
     "fi": {
-      "title": "Posion mökit: majoitus vuokramökeissä Posiolla",
-      "description": "Majoitus Posiolla vuokramökeissä: Lomarenkaan mökit keskustan läheltä ja kunnan kylistä etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen."
+      "title": "Posion mökit. Majoitus vuokramökeissä Posiolla",
+      "description": "Majoitus Posiolla vuokramökeissä. Lomarenkaan mökit keskustan läheltä ja kunnan kylistä etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen."
     },
     "de": {
       "title": "Ferienhäuser in Posio",
       "description": "Ferienhäuser in Posio bei Lomarengas, nahe dem Ort und in der ganzen Gemeinde, mit Entfernung, Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "ポシオのコテージ：村と周辺の貸別荘",
+      "title": "ポシオのコテージ｜村と周辺の貸別荘",
       "description": "Lomarengasに掲載されたポシオの貸コテージ。村の近くからポシオ全域までの物件を、距離・定員・寝室数・広さとともにまとめて紹介します。"
     },
     "es": {
-      "title": "Cabañas en Posio: alquiler en el pueblo y en el campo",
+      "title": "Cabañas en Posio. Alquiler en el pueblo y en el campo",
       "description": "Cabañas de alquiler de Lomarengas en Posio, cerca del pueblo y en el resto del municipio, con distancia, capacidad, dormitorios y superficie en una página."
     },
     "pt-BR": {
-      "title": "Cabanas em Posio: no vilarejo e no interior",
+      "title": "Cabanas em Posio. No vilarejo e no interior",
       "description": "Cabanas para alugar em Posio na Lomarengas, perto do vilarejo e por todo o município, com distância, capacidade, quartos e área numa só página."
     },
     "zh-CN": {
-      "title": "波西奧木屋住宿：村莊與鄉間的出租木屋",
-      "description": "Lomarengas的波西奧出租木屋：波西奧村附近和市鎮各地的房源一頁看完，每棟都附距離、入住人數、臥室數與面積。里西通圖里國家公園就在波西奧境內。"
+      "title": "波西奧木屋住宿，村莊與鄉間的出租木屋",
+      "description": "Lomarengas的波西奧出租木屋。波西奧村附近和市鎮各地的房源一頁看完，每棟都附距離、入住人數、臥室數與面積。里西通圖里國家公園就在波西奧境內。"
     },
     "ko": {
-      "title": "포시오 숙소: 마을과 시골의 임대 코티지",
+      "title": "포시오 숙소, 마을과 시골의 임대 코티지",
       "description": "Lomarengas의 포시오 임대 코티지를 소개합니다. 마을 근처와 포시오 곳곳의 코티지를 거리, 인원, 침실 수, 면적과 함께 한 페이지에 모았습니다."
     },
     "fr": {
-      "title": "Chalets à Posio : au village et à la campagne",
+      "title": "Chalets à Posio. Au village et à la campagne",
       "description": "Chalets à louer à Posio chez Lomarengas, près du village et dans toute la commune, avec distance, capacité, chambres et surface sur une page."
     },
     "it": {
-      "title": "Chalet a Posio: in paese e in campagna",
+      "title": "Chalet a Posio. In paese e in campagna",
       "description": "Chalet in affitto a Posio da Lomarengas, vicino al paese e in tutto il comune, con distanza, persone, camere da letto e superficie in una pagina."
     },
     "nl": {
@@ -395,49 +395,49 @@
       "description": "Huurhuisjes van Lomarengas in Posio, bij het dorp en verspreid over de gemeente, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
     },
     "sv": {
-      "title": "Stugor i Posio: hyr stuga i byn eller på landsbygden",
+      "title": "Stugor i Posio. Hyr stuga i byn eller på landsbygden",
       "description": "Hyrstugor i Posio från Lomarengas, nära centrum och runt om i kommunen, med avstånd, antal personer, sovrum och storlek på en sida."
     }
   },
   "/cabins/pyha-luosto": {
     "en": {
-      "title": "Pyhä and Luosto cabins: holiday homes to rent",
+      "title": "Pyhä and Luosto cabins. Holiday homes to rent",
       "description": "Pyhätunturi and Luosto cabins and holiday homes in Pelkosenniemi, Sodankylä and Kemijärvi with guests, bedrooms and size. Booking on Lomarengas."
     },
     "fi": {
-      "title": "Pyhän ja Luoston mökit: vuokramökit",
-      "description": "Pyhätunturin ja Luoston mökit ja vuokramökit: Pelkosenniemen, Sodankylän ja Kemijärven mökit henkilömäärineen, makuuhuoneineen ja kokoineen."
+      "title": "Pyhän ja Luoston mökit. Vuokramökit",
+      "description": "Pyhätunturin ja Luoston mökit ja vuokramökit. Pelkosenniemen, Sodankylän ja Kemijärven mökit henkilömäärineen, makuuhuoneineen ja kokoineen."
     },
     "de": {
-      "title": "Pyhä und Luosto Ferienhäuser: Hütten mieten",
-      "description": "Ferienhäuser und Hütten am Pyhätunturi und in Luosto: Pelkosenniemi, Sodankylä und Kemijärvi mit Personenzahl, Schlafzimmern und Größe für jede Hütte."
+      "title": "Pyhä und Luosto Ferienhäuser. Hütten mieten",
+      "description": "Ferienhäuser und Hütten am Pyhätunturi und in Luosto. Pelkosenniemi, Sodankylä und Kemijärvi mit Personenzahl, Schlafzimmern und Größe für jede Hütte."
     },
     "ja": {
       "title": "ピュハとルオストのコテージ・貸別荘",
       "description": "ピュハトゥントゥリとルオストのコテージ・貸別荘。ペルコセンニエミ、ソダンキュラ、ケミヤルヴィの物件を、定員・寝室数・広さとともに紹介します。予約はLomarengasで行います。"
     },
     "es": {
-      "title": "Cabañas en Pyhä y Luosto: casas de vacaciones en alquiler",
+      "title": "Cabañas en Pyhä y Luosto. Casas de vacaciones en alquiler",
       "description": "Cabañas y casas de vacaciones en Pyhä y Luosto (Pelkosenniemi, Sodankylä y Kemijärvi), con capacidad, dormitorios y superficie. La reserva, en Lomarengas."
     },
     "pt-BR": {
-      "title": "Cabanas em Pyhä e Luosto: casas de temporada para alugar",
+      "title": "Cabanas em Pyhä e Luosto. Casas de temporada para alugar",
       "description": "Cabanas e casas de temporada no Pyhätunturi e em Luosto, em Pelkosenniemi, Sodankylä e Kemijärvi, com capacidade, quartos e área. Reserva na Lomarengas."
     },
     "zh-CN": {
-      "title": "皮哈與盧奧斯托木屋住宿：度假屋出租",
+      "title": "皮哈與盧奧斯托木屋住宿，度假屋出租",
       "description": "皮哈通圖里與盧奧斯托的出租木屋與度假屋，位於佩爾科森涅米、索丹屈萊與凱米耶爾維，附入住人數、臥室數與面積。在Lomarengas預訂。"
     },
     "ko": {
-      "title": "퓌해·루오스토 숙소: 휴가용 코티지 임대",
+      "title": "퓌해·루오스토 숙소, 휴가용 코티지 임대",
       "description": "퓌해툰투리와 루오스토의 코티지와 휴가용 주택을 소개합니다. 펠코센니에미, 소단퀼래, 케미야르비의 코티지를 인원, 침실 수, 면적과 함께 보여 드리며, 예약은 Lomarengas에서 합니다."
     },
     "fr": {
-      "title": "Chalets à Pyhä et à Luosto : maisons de vacances à louer",
+      "title": "Chalets à Pyhä et à Luosto. Maisons de vacances à louer",
       "description": "Chalets et maisons de vacances au Pyhätunturi et à Luosto (Pelkosenniemi, Sodankylä, Kemijärvi), avec capacité, chambres et surface. Réservation sur Lomarengas."
     },
     "it": {
-      "title": "Chalet a Pyhä e Luosto: case vacanza in affitto",
+      "title": "Chalet a Pyhä e Luosto. Case vacanza in affitto",
       "description": "Chalet e case vacanza al Pyhätunturi e a Luosto (Pelkosenniemi, Sodankylä, Kemijärvi), con persone, camere da letto e superficie. Prenotazione su Lomarengas."
     },
     "nl": {
@@ -445,372 +445,372 @@
       "description": "Vakantiehuisjes bij de Pyhätunturi en in Luosto, in Pelkosenniemi, Sodankylä en Kemijärvi, met personen, slaapkamers en oppervlakte. Boeken via Lomarengas."
     },
     "sv": {
-      "title": "Stugor i Pyhä och Luosto: hyr stuga vid nationalparken",
+      "title": "Stugor i Pyhä och Luosto. Hyr stuga vid nationalparken",
       "description": "Stugor och semesterbostäder vid Pyhätunturi och Luosto i Pelkosenniemi, Sodankylä och Kemijärvi med antal personer, sovrum och storlek. Bokning på Lomarengas."
     }
   },
   "/cabins/rovaniemi": {
     "en": {
-      "title": "Rovaniemi cabins: holiday homes on the Arctic Circle",
-      "description": "Rovaniemi cabins and holiday homes: riverside cabins and wilderness huts along the Ounasjoki and Kemijoki with guests, bedrooms and size."
+      "title": "Rovaniemi cabins. Holiday homes on the Arctic Circle",
+      "description": "Rovaniemi cabins and holiday homes. Riverside cabins and wilderness huts along the Ounasjoki and Kemijoki with guests, bedrooms and size."
     },
     "fi": {
-      "title": "Rovaniemen mökit: vuokramökit napapiirillä",
-      "description": "Rovaniemen mökit ja vuokramökit: Ounasjoen ja Kemijoen varren mökit ja erämaakämpät henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla."
+      "title": "Rovaniemen mökit. Vuokramökit napapiirillä",
+      "description": "Rovaniemen mökit ja vuokramökit. Ounasjoen ja Kemijoen varren mökit ja erämaakämpät henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla."
     },
     "de": {
-      "title": "Rovaniemi Ferienhäuser: Hütten am Polarkreis",
-      "description": "Ferienhäuser und Hütten in Rovaniemi: Flusshütten und Wildnishütten am Ounasjoki und Kemijoki mit Personenzahl, Schlafzimmern und Größe für jede Hütte."
+      "title": "Rovaniemi Ferienhäuser. Hütten am Polarkreis",
+      "description": "Ferienhäuser und Hütten in Rovaniemi. Flusshütten und Wildnishütten am Ounasjoki und Kemijoki mit Personenzahl, Schlafzimmern und Größe für jede Hütte."
     },
     "ja": {
-      "title": "ロヴァニエミのコテージ・貸別荘：北極圏線上の街",
+      "title": "ロヴァニエミのコテージ・貸別荘｜北極圏線上の街",
       "description": "ロヴァニエミのコテージと貸別荘。オウナス川やケミ川のほとりに建つコテージ、人里離れた小屋を、定員・寝室数・広さとともに紹介します。"
     },
     "es": {
-      "title": "Cabañas en Rovaniemi: alojamiento en el Círculo Polar",
-      "description": "Cabañas en Rovaniemi: cabañas junto al río y refugios en plena naturaleza a orillas del Ounasjoki y el Kemijoki, con capacidad, dormitorios y superficie."
+      "title": "Cabañas en Rovaniemi. Alojamiento en el Círculo Polar",
+      "description": "Cabañas en Rovaniemi. Cabañas junto al río y refugios en plena naturaleza a orillas del Ounasjoki y el Kemijoki, con capacidad, dormitorios y superficie."
     },
     "pt-BR": {
-      "title": "Cabanas em Rovaniemi: casas de temporada no Círculo Polar",
-      "description": "Cabanas e casas de temporada em Rovaniemi: à beira do rio e isoladas na natureza, ao longo do Ounasjoki e do Kemijoki, com capacidade, quartos e área."
+      "title": "Cabanas em Rovaniemi. Casas de temporada no Círculo Polar",
+      "description": "Cabanas e casas de temporada em Rovaniemi. À beira do rio e isoladas na natureza, ao longo do Ounasjoki e do Kemijoki, com capacidade, quartos e área."
     },
     "zh-CN": {
-      "title": "羅瓦涅米木屋住宿：北極圈上的度假屋",
-      "description": "羅瓦涅米的出租木屋與度假屋：奧納斯河與克米河沿岸的河畔木屋和荒野小屋，每棟都附到市中心的距離、入住人數、臥室數與面積。"
+      "title": "羅瓦涅米木屋住宿，北極圈上的度假屋",
+      "description": "羅瓦涅米的出租木屋與度假屋。奧納斯河與克米河沿岸的河畔木屋和荒野小屋，每棟都附到市中心的距離、入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "로바니에미 숙소: 북극권의 휴가용 코티지",
+      "title": "로바니에미 숙소, 북극권의 휴가용 코티지",
       "description": "로바니에미의 코티지와 휴가용 주택을 소개합니다. 오우나스강과 케미강을 따라 자리한 강변 코티지와 외딴 숲속 코티지를 인원, 침실 수, 면적과 함께 보여 드립니다."
     },
     "fr": {
-      "title": "Chalets à Rovaniemi : hébergement sur le cercle polaire",
-      "description": "Chalets à Rovaniemi : chalets au bord de la rivière et cabanes en pleine nature le long de l’Ounasjoki et du Kemijoki, avec capacité, chambres et surface."
+      "title": "Chalets à Rovaniemi. Hébergement sur le cercle polaire",
+      "description": "Chalets à Rovaniemi. Chalets au bord de la rivière et cabanes en pleine nature le long de l’Ounasjoki et du Kemijoki, avec capacité, chambres et surface."
     },
     "it": {
-      "title": "Chalet a Rovaniemi: case vacanza sul Circolo Polare Artico",
-      "description": "Chalet e case vacanza a Rovaniemi: chalet sul fiume e baite nella natura selvaggia lungo l'Ounasjoki e il Kemijoki, con persone, camere da letto e superficie."
+      "title": "Chalet a Rovaniemi. Case vacanza sul Circolo Polare Artico",
+      "description": "Chalet e case vacanza a Rovaniemi. Chalet sul fiume e baite nella natura selvaggia lungo l'Ounasjoki e il Kemijoki, con persone, camere da letto e superficie."
     },
     "nl": {
       "title": "Vakantiehuisjes in Rovaniemi, op de poolcirkel",
-      "description": "Vakantiehuisjes in Rovaniemi: rivierhuisjes en wildernishutten langs de Ounasjoki en de Kemijoki, met aantal personen, slaapkamers en oppervlakte."
+      "description": "Vakantiehuisjes in Rovaniemi. Rivierhuisjes en wildernishutten langs de Ounasjoki en de Kemijoki, met aantal personen, slaapkamers en oppervlakte."
     },
     "sv": {
-      "title": "Stugor i Rovaniemi: boende vid polcirkeln",
-      "description": "Stugor och semesterbostäder i Rovaniemi: älvnära stugor och vildmarksstugor längs Ounasjoki och Kemi älv med antal personer, sovrum och storlek."
+      "title": "Stugor i Rovaniemi. Boende vid polcirkeln",
+      "description": "Stugor och semesterbostäder i Rovaniemi. Älvnära stugor och vildmarksstugor längs Ounasjoki och Kemi älv med antal personer, sovrum och storlek."
     }
   },
   "/cabins/ruka": {
     "en": {
-      "title": "Ruka cabins: holiday homes around Rukatunturi",
-      "description": "Ruka cabins and holiday homes: the slope village and the Kuusamo lake country with guests, bedrooms and size on one page. Booking on Lomarengas."
+      "title": "Ruka cabins. Holiday homes around Rukatunturi",
+      "description": "Ruka cabins and holiday homes. The slope village and the Kuusamo lake country with guests, bedrooms and size on one page. Booking on Lomarengas."
     },
     "fi": {
       "title": "Rukan mökit ja Kuusamon järviseudun vuokramökit",
-      "description": "Rukan mökit ja majoitus vuokramökeissä: Rukatunturin rinnekylän ja Kuusamon järviseudun mökit henkilömäärineen, makuuhuoneineen ja kokoineen."
+      "description": "Rukan mökit ja majoitus vuokramökeissä. Rukatunturin rinnekylän ja Kuusamon järviseudun mökit henkilömäärineen, makuuhuoneineen ja kokoineen."
     },
     "de": {
-      "title": "Ruka Ferienhäuser: Hütten rund um den Rukatunturi",
-      "description": "Ferienhäuser und Hütten in Ruka: das Pistendorf und die Seenlandschaft von Kuusamo mit Personenzahl, Schlafzimmern und Größe auf einer Seite."
+      "title": "Ruka Ferienhäuser. Hütten rund um den Rukatunturi",
+      "description": "Ferienhäuser und Hütten in Ruka. Das Pistendorf und die Seenlandschaft von Kuusamo mit Personenzahl, Schlafzimmern und Größe auf einer Seite."
     },
     "ja": {
-      "title": "ルカのコテージ・貸別荘：ルカトゥントゥリ周辺",
+      "title": "ルカのコテージ・貸別荘｜ルカトゥントゥリ周辺",
       "description": "ルカのコテージと貸別荘。ゲレンデのある村とクーサモの湖水地方の物件を、定員・寝室数・広さとともにまとめて掲載しています。予約はLomarengasで行います。"
     },
     "es": {
-      "title": "Cabañas en Ruka: casas de vacaciones junto al Rukatunturi",
-      "description": "Cabañas y casas de vacaciones en Ruka: el pueblo de esquí y los lagos de Kuusamo, con capacidad, dormitorios y superficie. La reserva, en Lomarengas."
+      "title": "Cabañas en Ruka. Casas de vacaciones junto al Rukatunturi",
+      "description": "Cabañas y casas de vacaciones en Ruka. El pueblo de esquí y los lagos de Kuusamo, con capacidad, dormitorios y superficie. La reserva, en Lomarengas."
     },
     "pt-BR": {
-      "title": "Cabanas em Ruka: casas de temporada ao redor do Rukatunturi",
-      "description": "Cabanas e casas de temporada em Ruka: o vilarejo de esqui e a região de lagos de Kuusamo, com capacidade, quartos e área numa só página. Reserva na Lomarengas."
+      "title": "Cabanas em Ruka. Casas de temporada ao redor do Rukatunturi",
+      "description": "Cabanas e casas de temporada em Ruka. O vilarejo de esqui e a região de lagos de Kuusamo, com capacidade, quartos e área numa só página. Reserva na Lomarengas."
     },
     "zh-CN": {
-      "title": "魯卡木屋住宿：魯卡山周邊的度假屋",
-      "description": "魯卡的出租木屋與度假屋：魯卡雪道村與庫薩莫湖區的房源一頁看完，每棟都附入住人數、臥室數與面積。預訂在Lomarengas完成。"
+      "title": "魯卡木屋住宿，魯卡山周邊的度假屋",
+      "description": "魯卡的出租木屋與度假屋。魯卡雪道村與庫薩莫湖區的房源一頁看完，每棟都附入住人數、臥室數與面積。預訂在Lomarengas完成。"
     },
     "ko": {
-      "title": "루카 숙소: 루카툰투리 주변 코티지",
+      "title": "루카 숙소, 루카툰투리 주변 코티지",
       "description": "루카의 코티지와 휴가용 주택을 소개합니다. 슬로프 마을과 쿠사모 호수 지대의 코티지를 인원, 침실 수, 면적과 함께 한 페이지에 모았고, 예약은 Lomarengas에서 합니다."
     },
     "fr": {
-      "title": "Chalets à Ruka : maisons de vacances autour du Rukatunturi",
-      "description": "Chalets et maisons de vacances à Ruka : la station et le pays des lacs de Kuusamo, avec capacité, chambres et surface sur une page. Réservation sur Lomarengas."
+      "title": "Chalets à Ruka. Maisons de vacances autour du Rukatunturi",
+      "description": "Chalets et maisons de vacances à Ruka. La station et le pays des lacs de Kuusamo, avec capacité, chambres et surface sur une page. Réservation sur Lomarengas."
     },
     "it": {
-      "title": "Chalet a Ruka: case vacanza intorno al Rukatunturi",
-      "description": "Chalet e case vacanza a Ruka: il villaggio sciistico e la zona dei laghi di Kuusamo, con persone, camere da letto e superficie. Prenotazione su Lomarengas."
+      "title": "Chalet a Ruka. Case vacanza intorno al Rukatunturi",
+      "description": "Chalet e case vacanza a Ruka. Il villaggio sciistico e la zona dei laghi di Kuusamo, con persone, camere da letto e superficie. Prenotazione su Lomarengas."
     },
     "nl": {
       "title": "Vakantiehuisjes in Ruka, rond de Rukatunturi",
-      "description": "Vakantiehuisjes en vakantiehuizen in Ruka: het skidorp en het merengebied van Kuusamo, met aantal personen, slaapkamers en oppervlakte. Boeken via Lomarengas."
+      "description": "Vakantiehuisjes en vakantiehuizen in Ruka. Het skidorp en het merengebied van Kuusamo, met aantal personen, slaapkamers en oppervlakte. Boeken via Lomarengas."
     },
     "sv": {
-      "title": "Stugor i Ruka: boende runt Rukatunturi och i Kuusamo",
-      "description": "Stugor och semesterbostäder i Ruka: skidbyn och Kuusamos sjölandskap med antal personer, sovrum och storlek på en sida. Bokning på Lomarengas."
+      "title": "Stugor i Ruka. Boende runt Rukatunturi och i Kuusamo",
+      "description": "Stugor och semesterbostäder i Ruka. Skidbyn och Kuusamos sjölandskap med antal personer, sovrum och storlek på en sida. Bokning på Lomarengas."
     }
   },
   "/cabins/saariselka": {
     "en": {
-      "title": "Saariselkä cabins: holiday homes below Kaunispää",
-      "description": "Saariselkä cabins and holiday homes: log cabins and apartments around the village and towards Kakslauttanen with guests, bedrooms and size."
+      "title": "Saariselkä cabins. Holiday homes below Kaunispää",
+      "description": "Saariselkä cabins and holiday homes. Log cabins and apartments around the village and towards Kakslauttanen with guests, bedrooms and size."
     },
     "fi": {
-      "title": "Saariselän mökit: vuokramökit Kaunispään juurella",
-      "description": "Saariselän mökit ja vuokramökit: kylän ja Kakslauttasen suunnan hirsimökit ja huoneistot henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla."
+      "title": "Saariselän mökit. Vuokramökit Kaunispään juurella",
+      "description": "Saariselän mökit ja vuokramökit. Kylän ja Kakslauttasen suunnan hirsimökit ja huoneistot henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla."
     },
     "de": {
-      "title": "Saariselkä Ferienhäuser: Hütten am Kaunispää",
-      "description": "Ferienhäuser und Hütten in Saariselkä: Blockhütten und Apartments im Dorf und Richtung Kakslauttanen mit Personenzahl, Schlafzimmern und Größe."
+      "title": "Saariselkä Ferienhäuser. Hütten am Kaunispää",
+      "description": "Ferienhäuser und Hütten in Saariselkä. Blockhütten und Apartments im Dorf und Richtung Kakslauttanen mit Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "サーリセルカのコテージ・貸別荘：カウニスパーの麓",
+      "title": "サーリセルカのコテージ・貸別荘｜カウニスパーの麓",
       "description": "サーリセルカのコテージと貸別荘。村の周辺からカクスラウッタネン方面までのログキャビンとアパートメントを、定員・寝室数・広さとともに紹介します。"
     },
     "es": {
-      "title": "Cabañas en Saariselkä: alquiler al pie del Kaunispää",
-      "description": "Cabañas y casas de vacaciones en Saariselkä: cabañas de troncos y apartamentos en el pueblo y hacia Kakslauttanen, con capacidad, dormitorios y superficie."
+      "title": "Cabañas en Saariselkä. Alquiler al pie del Kaunispää",
+      "description": "Cabañas y casas de vacaciones en Saariselkä. Cabañas de troncos y apartamentos en el pueblo y hacia Kakslauttanen, con capacidad, dormitorios y superficie."
     },
     "pt-BR": {
-      "title": "Cabanas em Saariselkä: casas de temporada ao pé do Kaunispää",
-      "description": "Cabanas e casas de temporada em Saariselkä: cabanas de troncos e apartamentos no vilarejo e rumo a Kakslauttanen, com capacidade, quartos e área."
+      "title": "Cabanas em Saariselkä. Casas de temporada ao pé do Kaunispää",
+      "description": "Cabanas e casas de temporada em Saariselkä. Cabanas de troncos e apartamentos no vilarejo e rumo a Kakslauttanen, com capacidade, quartos e área."
     },
     "zh-CN": {
-      "title": "薩利色爾卡木屋住宿：考尼斯帕山下的度假屋",
-      "description": "薩利色爾卡的出租木屋與度假屋：村莊周邊及往Kakslauttanen方向的原木木屋與公寓，緊鄰烏爾霍·凱科寧國家公園，每棟都附入住人數、臥室數與面積。"
+      "title": "薩利色爾卡木屋住宿，考尼斯帕山下的度假屋",
+      "description": "薩利色爾卡的出租木屋與度假屋。村莊周邊及往Kakslauttanen方向的原木木屋與公寓，緊鄰烏爾霍·凱科寧國家公園，每棟都附入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "사리셀카 숙소: 카우니스패 아래 코티지",
+      "title": "사리셀카 숙소, 카우니스패 아래 코티지",
       "description": "사리셀카의 코티지와 휴가용 주택을 소개합니다. 마을 주변과 칵슬라우타넨 방면의 통나무집과 아파트를 인원, 침실 수, 면적과 함께 보여 드립니다."
     },
     "fr": {
-      "title": "Chalets à Saariselkä : location au pied du Kaunispää",
-      "description": "Chalets et maisons de vacances à Saariselkä : chalets en rondins et appartements autour du village et vers Kakslauttanen, avec capacité, chambres et surface."
+      "title": "Chalets à Saariselkä. Location au pied du Kaunispää",
+      "description": "Chalets et maisons de vacances à Saariselkä. Chalets en rondins et appartements autour du village et vers Kakslauttanen, avec capacité, chambres et surface."
     },
     "it": {
-      "title": "Chalet a Saariselkä: case vacanza ai piedi del Kaunispää",
-      "description": "Chalet e case vacanza a Saariselkä: baite di tronchi e appartamenti intorno al paese e verso Kakslauttanen, con persone, camere da letto e superficie."
+      "title": "Chalet a Saariselkä. Case vacanza ai piedi del Kaunispää",
+      "description": "Chalet e case vacanza a Saariselkä. Baite di tronchi e appartamenti intorno al paese e verso Kakslauttanen, con persone, camere da letto e superficie."
     },
     "nl": {
-      "title": "Vakantiehuisjes in Saariselkä: aan de voet van Kaunispää",
-      "description": "Vakantiehuisjes in Saariselkä: blokhutten en appartementen rond het dorp en richting Kakslauttanen, met aantal personen, slaapkamers en oppervlakte."
+      "title": "Vakantiehuisjes in Saariselkä. Aan de voet van Kaunispää",
+      "description": "Vakantiehuisjes in Saariselkä. Blokhutten en appartementen rond het dorp en richting Kakslauttanen, met aantal personen, slaapkamers en oppervlakte."
     },
     "sv": {
-      "title": "Stugor i Saariselkä: boende nedanför Kaunispää",
-      "description": "Stugor och semesterbostäder i Saariselkä: timmerstugor och lägenheter i byn och mot Kakslauttanen med antal personer, sovrum och storlek."
+      "title": "Stugor i Saariselkä. Boende nedanför Kaunispää",
+      "description": "Stugor och semesterbostäder i Saariselkä. Timmerstugor och lägenheter i byn och mot Kakslauttanen med antal personer, sovrum och storlek."
     }
   },
   "/cabins/salla": {
     "en": {
-      "title": "Cabins in Salla: rental cabins at Sallatunturi",
-      "description": "Salla rental cabins from Lomarengas: cabins at Sallatunturi and Salla village with distance, guests, bedrooms and size on one page."
+      "title": "Cabins in Salla. Rental cabins at Sallatunturi",
+      "description": "Salla rental cabins from Lomarengas. Cabins at Sallatunturi and Salla village with distance, guests, bedrooms and size on one page."
     },
     "fi": {
-      "title": "Sallan mökit: majoitus Sallatunturilla ja Sallassa",
-      "description": "Majoitus Sallassa vuokramökeissä: Sallatunturin ja Sallan keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen."
+      "title": "Sallan mökit. Majoitus Sallatunturilla ja Sallassa",
+      "description": "Majoitus Sallassa vuokramökeissä. Sallatunturin ja Sallan keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen."
     },
     "de": {
-      "title": "Ferienhäuser in Salla: Sallatunturi und Ort Salla",
-      "description": "Ferienhäuser in Salla bei Lomarengas: Häuser am Sallatunturi und im Ort Salla mit Entfernung, Personenzahl, Schlafzimmern und Größe."
+      "title": "Ferienhäuser in Salla. Sallatunturi und Ort Salla",
+      "description": "Ferienhäuser in Salla bei Lomarengas. Häuser am Sallatunturi und im Ort Salla mit Entfernung, Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "サッラのコテージ：サッラトゥントゥリの貸別荘",
+      "title": "サッラのコテージ｜サッラトゥントゥリの貸別荘",
       "description": "Lomarengasに掲載されたサッラの貸コテージ。サッラトゥントゥリとサッラ村の物件を、距離・定員・寝室数・広さとともにまとめて紹介します。"
     },
     "es": {
-      "title": "Cabañas en Salla: alquiler de cabañas en Sallatunturi",
-      "description": "Cabañas de alquiler de Lomarengas en Salla: en Sallatunturi y en el pueblo de Salla, con distancia, capacidad, dormitorios y superficie en una sola página."
+      "title": "Cabañas en Salla. Alquiler de cabañas en Sallatunturi",
+      "description": "Cabañas de alquiler de Lomarengas en Salla. En Sallatunturi y en el pueblo de Salla, con distancia, capacidad, dormitorios y superficie en una sola página."
     },
     "pt-BR": {
-      "title": "Cabanas em Salla: para alugar no Sallatunturi",
-      "description": "Cabanas para alugar em Salla na Lomarengas: no Sallatunturi e no vilarejo de Salla, com distância, capacidade, quartos e área numa só página."
+      "title": "Cabanas em Salla. Para alugar no Sallatunturi",
+      "description": "Cabanas para alugar em Salla na Lomarengas. No Sallatunturi e no vilarejo de Salla, com distância, capacidade, quartos e área numa só página."
     },
     "zh-CN": {
-      "title": "薩拉木屋住宿：薩拉通圖里的出租木屋",
-      "description": "Lomarengas的薩拉出租木屋：薩拉通圖里滑雪場與薩拉村附近的木屋一頁看完，每棟都附距離、入住人數、臥室數與面積。薩拉通圖里緊鄰薩拉國家公園。"
+      "title": "薩拉木屋住宿，薩拉通圖里的出租木屋",
+      "description": "Lomarengas的薩拉出租木屋。薩拉通圖里滑雪場與薩拉村附近的木屋一頁看完，每棟都附距離、入住人數、臥室數與面積。薩拉通圖里緊鄰薩拉國家公園。"
     },
     "ko": {
-      "title": "살라 숙소: 살라툰투리의 임대 코티지",
+      "title": "살라 숙소, 살라툰투리의 임대 코티지",
       "description": "Lomarengas의 살라 임대 코티지를 소개합니다. 살라툰투리와 살라 마을의 코티지를 거리, 인원, 침실 수, 면적과 함께 한 페이지에 모았습니다."
     },
     "fr": {
-      "title": "Chalets à Salla : location à Sallatunturi",
-      "description": "Chalets à louer à Salla chez Lomarengas : à Sallatunturi et au village de Salla, avec distance, capacité, chambres et surface sur une page."
+      "title": "Chalets à Salla. Location à Sallatunturi",
+      "description": "Chalets à louer à Salla chez Lomarengas. À Sallatunturi et au village de Salla, avec distance, capacité, chambres et surface sur une page."
     },
     "it": {
-      "title": "Chalet a Salla: case vacanza a Sallatunturi",
-      "description": "Chalet in affitto a Salla da Lomarengas: chalet a Sallatunturi e nel paese di Salla, con distanza, persone, camere da letto e superficie in una pagina."
+      "title": "Chalet a Salla. Case vacanza a Sallatunturi",
+      "description": "Chalet in affitto a Salla da Lomarengas. Chalet a Sallatunturi e nel paese di Salla, con distanza, persone, camere da letto e superficie in una pagina."
     },
     "nl": {
       "title": "Vakantiehuisjes in Salla en bij Sallatunturi",
-      "description": "Huurhuisjes van Lomarengas in Salla: huisjes bij Sallatunturi en in het dorp Salla, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
+      "description": "Huurhuisjes van Lomarengas in Salla. Huisjes bij Sallatunturi en in het dorp Salla, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina."
     },
     "sv": {
-      "title": "Stugor i Salla: hyr stuga vid Sallatunturi",
-      "description": "Hyrstugor i Salla från Lomarengas: stugor vid Sallatunturi och i Salla centrum med avstånd, antal personer, sovrum och storlek på en sida."
+      "title": "Stugor i Salla. Hyr stuga vid Sallatunturi",
+      "description": "Hyrstugor i Salla från Lomarengas. Stugor vid Sallatunturi och i Salla centrum med avstånd, antal personer, sovrum och storlek på en sida."
     }
   },
   "/cabins/sodankyla": {
     "en": {
-      "title": "Cabins in Sodankylä: rentals outside Luosto and Saariselkä",
-      "description": "Sodankylä rental cabins outside Luosto and Saariselkä from Lomarengas: distance, guests, bedrooms and size for every cabin."
+      "title": "Cabins in Sodankylä. Rentals outside Luosto and Saariselkä",
+      "description": "Sodankylä rental cabins outside Luosto and Saariselkä from Lomarengas. Distance, guests, bedrooms and size for every cabin."
     },
     "fi": {
-      "title": "Sodankylän mökit: majoitus vuokramökeissä",
-      "description": "Majoitus Sodankylässä vuokramökeissä Luoston ja Saariselän ulkopuolella: Lomarenkaan mökit etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen."
+      "title": "Sodankylän mökit. Majoitus vuokramökeissä",
+      "description": "Majoitus Sodankylässä vuokramökeissä Luoston ja Saariselän ulkopuolella. Lomarenkaan mökit etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen."
     },
     "de": {
       "title": "Ferienhäuser in Sodankylä",
-      "description": "Ferienhäuser in Sodankylä außerhalb von Luosto und Saariselkä bei Lomarengas: Entfernung, Personenzahl, Schlafzimmer und Größe für jedes Haus."
+      "description": "Ferienhäuser in Sodankylä außerhalb von Luosto und Saariselkä bei Lomarengas. Entfernung, Personenzahl, Schlafzimmer und Größe für jedes Haus."
     },
     "ja": {
-      "title": "ソダンキュラのコテージ：ルオスト・サーリセルカ以外の貸別荘",
+      "title": "ソダンキュラのコテージ｜ルオスト・サーリセルカ以外の貸別荘",
       "description": "Lomarengasに掲載された、ルオストとサーリセルカ以外にあるソダンキュラの貸コテージ。各コテージの距離・定員・寝室数・広さを紹介します。"
     },
     "es": {
       "title": "Cabañas en Sodankylä, fuera de Luosto y Saariselkä",
-      "description": "Cabañas de alquiler de Lomarengas en Sodankylä, fuera de Luosto y Saariselkä: distancia, capacidad, dormitorios y superficie de cada cabaña."
+      "description": "Cabañas de alquiler de Lomarengas en Sodankylä, fuera de Luosto y Saariselkä. Distancia, capacidad, dormitorios y superficie de cada cabaña."
     },
     "pt-BR": {
-      "title": "Cabanas em Sodankylä: opções fora de Luosto e Saariselkä",
-      "description": "Cabanas para alugar em Sodankylä fora de Luosto e Saariselkä, na Lomarengas: distância, capacidade, quartos e área de cada cabana."
+      "title": "Cabanas em Sodankylä. Opções fora de Luosto e Saariselkä",
+      "description": "Cabanas para alugar em Sodankylä fora de Luosto e Saariselkä, na Lomarengas. Distância, capacidade, quartos e área de cada cabana."
     },
     "zh-CN": {
-      "title": "索丹屈萊木屋住宿：盧奧斯托、薩利色爾卡以外的房源",
-      "description": "Lomarengas的索丹屈萊出租木屋，不含盧奧斯托與薩利色爾卡：每棟木屋都附到索丹屈萊村的距離、入住人數、臥室數與面積，一頁看完。"
+      "title": "索丹屈萊木屋住宿，盧奧斯托、薩利色爾卡以外的房源",
+      "description": "Lomarengas的索丹屈萊出租木屋，不含盧奧斯托與薩利色爾卡。每棟木屋都附到索丹屈萊村的距離、入住人數、臥室數與面積，一頁看完。"
     },
     "ko": {
-      "title": "소단퀼래 숙소: 루오스토·사리셀카 밖의 코티지",
+      "title": "소단퀼래 숙소, 루오스토·사리셀카 밖의 코티지",
       "description": "루오스토와 사리셀카를 제외한 소단퀼래의 Lomarengas 임대 코티지를 소개합니다. 코티지마다 거리, 인원, 침실 수, 면적을 표시합니다."
     },
     "fr": {
-      "title": "Chalets à Sodankylä : en dehors de Luosto et de Saariselkä",
-      "description": "Chalets à louer à Sodankylä en dehors de Luosto et de Saariselkä, chez Lomarengas : distance, capacité, chambres et surface de chaque chalet."
+      "title": "Chalets à Sodankylä. En dehors de Luosto et de Saariselkä",
+      "description": "Chalets à louer à Sodankylä en dehors de Luosto et de Saariselkä, chez Lomarengas. Distance, capacité, chambres et surface de chaque chalet."
     },
     "it": {
       "title": "Chalet a Sodankylä, fuori da Luosto e Saariselkä",
-      "description": "Chalet in affitto a Sodankylä fuori da Luosto e Saariselkä, da Lomarengas: distanza, persone, camere da letto e superficie di ogni chalet."
+      "description": "Chalet in affitto a Sodankylä fuori da Luosto e Saariselkä, da Lomarengas. Distanza, persone, camere da letto e superficie di ogni chalet."
     },
     "nl": {
       "title": "Vakantiehuisjes in Sodankylä, buiten Luosto en Saariselkä",
-      "description": "Huurhuisjes van Lomarengas in Sodankylä, buiten Luosto en Saariselkä: per huisje de afstand, het aantal personen, de slaapkamers en de oppervlakte."
+      "description": "Huurhuisjes van Lomarengas in Sodankylä, buiten Luosto en Saariselkä. Per huisje de afstand, het aantal personen, de slaapkamers en de oppervlakte."
     },
     "sv": {
       "title": "Stugor i Sodankylä utanför Luosto och Saariselkä",
-      "description": "Hyrstugor i Sodankylä utanför Luosto och Saariselkä från Lomarengas: avstånd, antal personer, sovrum och storlek för varje stuga."
+      "description": "Hyrstugor i Sodankylä utanför Luosto och Saariselkä från Lomarengas. Avstånd, antal personer, sovrum och storlek för varje stuga."
     }
   },
   "/cabins/utsjoki": {
     "en": {
-      "title": "Cabins in Utsjoki: Utsjoki, Nuorgam and Karigasniemi",
-      "description": "Utsjoki rental cabins from Lomarengas: cabins near Utsjoki village, Nuorgam and Karigasniemi with distance, guests, bedrooms and size."
+      "title": "Cabins in Utsjoki. Utsjoki, Nuorgam and Karigasniemi",
+      "description": "Utsjoki rental cabins from Lomarengas. Cabins near Utsjoki village, Nuorgam and Karigasniemi with distance, guests, bedrooms and size."
     },
     "fi": {
-      "title": "Utsjoen mökit: majoitus Nuorgamissa ja Karigasniemellä",
-      "description": "Majoitus Utsjoella vuokramökeissä: Utsjoen kylän, Nuorgamin ja Karigasniemen mökit Lomarenkaan valikoimasta etäisyyksineen ja henkilömäärineen."
+      "title": "Utsjoen mökit. Majoitus Nuorgamissa ja Karigasniemellä",
+      "description": "Majoitus Utsjoella vuokramökeissä. Utsjoen kylän, Nuorgamin ja Karigasniemen mökit Lomarenkaan valikoimasta etäisyyksineen ja henkilömäärineen."
     },
     "de": {
-      "title": "Ferienhäuser in Utsjoki: Ort Utsjoki, Nuorgam, Karigasniemi",
-      "description": "Ferienhäuser in Utsjoki bei Lomarengas: Häuser bei Utsjoki, Nuorgam und Karigasniemi mit Entfernung, Personenzahl, Schlafzimmern und Größe."
+      "title": "Ferienhäuser in Utsjoki. Ort Utsjoki, Nuorgam, Karigasniemi",
+      "description": "Ferienhäuser in Utsjoki bei Lomarengas. Häuser bei Utsjoki, Nuorgam und Karigasniemi mit Entfernung, Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "ウツヨキのコテージ：ウツヨキ村・ヌオルガム・カリガスニエミ",
+      "title": "ウツヨキのコテージ｜ウツヨキ村・ヌオルガム・カリガスニエミ",
       "description": "Lomarengasに掲載されたウツヨキの貸コテージ。ウツヨキ村、ヌオルガム、カリガスニエミ周辺の物件を、距離・定員・寝室数・広さとともに紹介します。"
     },
     "es": {
-      "title": "Cabañas en Utsjoki: Utsjoki, Nuorgam y Karigasniemi",
-      "description": "Cabañas de alquiler de Lomarengas en Utsjoki: cerca del pueblo de Utsjoki, de Nuorgam y de Karigasniemi, con distancia, capacidad, dormitorios y superficie."
+      "title": "Cabañas en Utsjoki. Utsjoki, Nuorgam y Karigasniemi",
+      "description": "Cabañas de alquiler de Lomarengas en Utsjoki. Cerca del pueblo de Utsjoki, de Nuorgam y de Karigasniemi, con distancia, capacidad, dormitorios y superficie."
     },
     "pt-BR": {
-      "title": "Cabanas em Utsjoki: Utsjoki, Nuorgam e Karigasniemi",
-      "description": "Cabanas para alugar em Utsjoki na Lomarengas: perto do vilarejo de Utsjoki, de Nuorgam e de Karigasniemi, com distância, capacidade, quartos e área."
+      "title": "Cabanas em Utsjoki. Utsjoki, Nuorgam e Karigasniemi",
+      "description": "Cabanas para alugar em Utsjoki na Lomarengas. Perto do vilarejo de Utsjoki, de Nuorgam e de Karigasniemi, com distância, capacidade, quartos e área."
     },
     "zh-CN": {
-      "title": "烏茨約基木屋住宿：努奧爾加姆與Karigasniemi",
-      "description": "Lomarengas的烏茨約基出租木屋：烏茨約基村、努奧爾加姆與Karigasniemi附近的木屋，附距離、入住人數、臥室數與面積。"
+      "title": "烏茨約基木屋住宿，努奧爾加姆與Karigasniemi",
+      "description": "Lomarengas的烏茨約基出租木屋。烏茨約基村、努奧爾加姆與Karigasniemi附近的木屋，附距離、入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "우츠요키 숙소: 우츠요키·누오르감·카리가스니에미",
+      "title": "우츠요키 숙소, 우츠요키·누오르감·카리가스니에미",
       "description": "Lomarengas의 우츠요키 임대 코티지를 소개합니다. 우츠요키 마을, 누오르감, 카리가스니에미 주변의 코티지를 거리, 인원, 침실 수, 면적과 함께 보여 드립니다."
     },
     "fr": {
-      "title": "Chalets à Utsjoki : Utsjoki, Nuorgam et Karigasniemi",
-      "description": "Chalets à louer à Utsjoki chez Lomarengas : près du village d’Utsjoki, de Nuorgam et de Karigasniemi, avec distance, capacité, chambres et surface."
+      "title": "Chalets à Utsjoki. Utsjoki, Nuorgam et Karigasniemi",
+      "description": "Chalets à louer à Utsjoki chez Lomarengas. Près du village d’Utsjoki, de Nuorgam et de Karigasniemi, avec distance, capacité, chambres et surface."
     },
     "it": {
-      "title": "Chalet a Utsjoki: Utsjoki, Nuorgam e Karigasniemi",
-      "description": "Chalet in affitto a Utsjoki da Lomarengas: chalet vicino al paese di Utsjoki, a Nuorgam e a Karigasniemi, con distanza, persone, camere da letto e superficie."
+      "title": "Chalet a Utsjoki. Utsjoki, Nuorgam e Karigasniemi",
+      "description": "Chalet in affitto a Utsjoki da Lomarengas. Chalet vicino al paese di Utsjoki, a Nuorgam e a Karigasniemi, con distanza, persone, camere da letto e superficie."
     },
     "nl": {
       "title": "Vakantiehuisjes in Utsjoki, Nuorgam en Karigasniemi",
-      "description": "Huurhuisjes van Lomarengas in Utsjoki: huisjes bij het dorp Utsjoki, Nuorgam en Karigasniemi, met afstand, aantal personen, slaapkamers en oppervlakte."
+      "description": "Huurhuisjes van Lomarengas in Utsjoki. Huisjes bij het dorp Utsjoki, Nuorgam en Karigasniemi, met afstand, aantal personen, slaapkamers en oppervlakte."
     },
     "sv": {
-      "title": "Stugor i Utsjoki: Utsjoki by, Nuorgam och Karigasniemi",
-      "description": "Hyrstugor i Utsjoki från Lomarengas: stugor nära Utsjoki by, Nuorgam och Karigasniemi med avstånd, antal personer, sovrum och storlek."
+      "title": "Stugor i Utsjoki. Utsjoki by, Nuorgam och Karigasniemi",
+      "description": "Hyrstugor i Utsjoki från Lomarengas. Stugor nära Utsjoki by, Nuorgam och Karigasniemi med avstånd, antal personer, sovrum och storlek."
     }
   },
   "/cabins/yllas": {
     "en": {
-      "title": "Ylläs cabins: Äkäslompolo and Ylläsjärvi",
-      "description": "Ylläs cabins and holiday homes: log cabins, lakeside cabins and ski-in apartments in Äkäslompolo and Ylläsjärvi with guests, bedrooms and size."
+      "title": "Ylläs cabins. Äkäslompolo and Ylläsjärvi",
+      "description": "Ylläs cabins and holiday homes. Log cabins, lakeside cabins and ski-in apartments in Äkäslompolo and Ylläsjärvi with guests, bedrooms and size."
     },
     "fi": {
-      "title": "Ylläksen mökit: Äkäslompolo ja Ylläsjärvi",
-      "description": "Ylläksen mökit ja vuokramökit: Äkäslompolon ja Ylläsjärven hirsimökit, rantamökit ja rinneasunnot henkilömäärineen, makuuhuoneineen ja kokoineen."
+      "title": "Ylläksen mökit. Äkäslompolo ja Ylläsjärvi",
+      "description": "Ylläksen mökit ja vuokramökit. Äkäslompolon ja Ylläsjärven hirsimökit, rantamökit ja rinneasunnot henkilömäärineen, makuuhuoneineen ja kokoineen."
     },
     "de": {
-      "title": "Ylläs Ferienhäuser: Äkäslompolo und Ylläsjärvi",
-      "description": "Ferienhäuser und Hütten in Ylläs: Blockhütten, Seehütten und Ski-in-Apartments in Äkäslompolo und Ylläsjärvi mit Personenzahl, Schlafzimmern und Größe."
+      "title": "Ylläs Ferienhäuser. Äkäslompolo und Ylläsjärvi",
+      "description": "Ferienhäuser und Hütten in Ylläs. Blockhütten, Seehütten und Ski-in-Apartments in Äkäslompolo und Ylläsjärvi mit Personenzahl, Schlafzimmern und Größe."
     },
     "ja": {
-      "title": "ユッラスのコテージ：アカスロンポロとユッラスヤルヴィ",
+      "title": "ユッラスのコテージ｜アカスロンポロとユッラスヤルヴィ",
       "description": "ユッラスのコテージと貸別荘。アカスロンポロとユッラスヤルヴィにあるログキャビン、湖畔のコテージ、ゲレンデ直結のアパートメントを、定員・寝室数・広さとともに紹介します。"
     },
     "es": {
-      "title": "Cabañas en Ylläs: Äkäslompolo e Ylläsjärvi",
-      "description": "Cabañas en Ylläs: cabañas de troncos o junto al lago y apartamentos a pie de pista en Äkäslompolo e Ylläsjärvi, con capacidad, dormitorios y superficie."
+      "title": "Cabañas en Ylläs. Äkäslompolo e Ylläsjärvi",
+      "description": "Cabañas en Ylläs. Cabañas de troncos o junto al lago y apartamentos a pie de pista en Äkäslompolo e Ylläsjärvi, con capacidad, dormitorios y superficie."
     },
     "pt-BR": {
-      "title": "Cabanas em Ylläs: Äkäslompolo e Ylläsjärvi",
-      "description": "Cabanas e casas de temporada em Ylläs: cabanas de troncos, à beira do lago e apartamentos ski-in em Äkäslompolo e Ylläsjärvi, com capacidade, quartos e área."
+      "title": "Cabanas em Ylläs. Äkäslompolo e Ylläsjärvi",
+      "description": "Cabanas e casas de temporada em Ylläs. Cabanas de troncos, à beira do lago e apartamentos ski-in em Äkäslompolo e Ylläsjärvi, com capacidade, quartos e área."
     },
     "zh-CN": {
-      "title": "於拉斯木屋住宿：阿卡斯隆波洛與於拉斯耶爾維",
-      "description": "於拉斯的出租木屋與度假屋：阿卡斯隆波洛與於拉斯耶爾維兩座村莊的原木木屋、湖畔木屋和滑入式公寓，每棟都附入住人數、臥室數與面積。"
+      "title": "於拉斯木屋住宿，阿卡斯隆波洛與於拉斯耶爾維",
+      "description": "於拉斯的出租木屋與度假屋。阿卡斯隆波洛與於拉斯耶爾維兩座村莊的原木木屋、湖畔木屋和滑入式公寓，每棟都附入住人數、臥室數與面積。"
     },
     "ko": {
-      "title": "윌래스 숙소: 애캐슬롬폴로·윌래스야르비 코티지",
+      "title": "윌래스 숙소, 애캐슬롬폴로·윌래스야르비 코티지",
       "description": "윌래스의 코티지와 휴가용 주택을 소개합니다. 애캐슬롬폴로와 윌래스야르비의 통나무집, 호숫가 코티지, 스키인 아파트를 인원, 침실 수, 면적과 함께 보여 드립니다."
     },
     "fr": {
-      "title": "Chalets à Ylläs : Äkäslompolo et Ylläsjärvi",
-      "description": "Chalets à Ylläs : chalets en rondins, chalets au bord du lac et appartements ski-in à Äkäslompolo et Ylläsjärvi, avec capacité, chambres et surface."
+      "title": "Chalets à Ylläs. Äkäslompolo et Ylläsjärvi",
+      "description": "Chalets à Ylläs. Chalets en rondins, chalets au bord du lac et appartements ski-in à Äkäslompolo et Ylläsjärvi, avec capacité, chambres et surface."
     },
     "it": {
-      "title": "Chalet a Ylläs: Äkäslompolo e Ylläsjärvi",
-      "description": "Chalet e case vacanza a Ylläs: baite di tronchi, chalet sul lago e appartamenti ski-in tra Äkäslompolo e Ylläsjärvi, con persone, camere da letto e superficie."
+      "title": "Chalet a Ylläs. Äkäslompolo e Ylläsjärvi",
+      "description": "Chalet e case vacanza a Ylläs. Baite di tronchi, chalet sul lago e appartamenti ski-in tra Äkäslompolo e Ylläsjärvi, con persone, camere da letto e superficie."
     },
     "nl": {
-      "title": "Vakantiehuisjes in Ylläs: Äkäslompolo en Ylläsjärvi",
-      "description": "Vakantiehuisjes in Ylläs: blokhutten, huisjes aan het meer en ski-in-appartementen in Äkäslompolo en Ylläsjärvi, met personen, slaapkamers en oppervlakte."
+      "title": "Vakantiehuisjes in Ylläs. Äkäslompolo en Ylläsjärvi",
+      "description": "Vakantiehuisjes in Ylläs. Blokhutten, huisjes aan het meer en ski-in-appartementen in Äkäslompolo en Ylläsjärvi, met personen, slaapkamers en oppervlakte."
     },
     "sv": {
-      "title": "Stugor i Ylläs: boende i Äkäslompolo och Ylläsjärvi",
-      "description": "Stugor i Ylläs: timmerstugor, sjönära stugor och ski-in-lägenheter i Äkäslompolo och Ylläsjärvi med antal personer, sovrum och storlek på en sida."
+      "title": "Stugor i Ylläs. Boende i Äkäslompolo och Ylläsjärvi",
+      "description": "Stugor i Ylläs. Timmerstugor, sjönära stugor och ski-in-lägenheter i Äkäslompolo och Ylläsjärvi med antal personer, sovrum och storlek på en sida."
     }
   },
   "/cookie-policy": {
     "en": {
       "title": "Cookie Policy",
-      "description": "Which cookies LaplandStays uses and why: essential consent storage, Google Analytics 4 only after opt-in, and partner-network affiliate attribution."
+      "description": "Which cookies LaplandStays uses and why. Essential consent storage, Google Analytics 4 only after opt-in, and partner-network affiliate attribution."
     },
     "fi": {
       "title": "Evästekäytäntö",
-      "description": "Mitä evästeitä LaplandStays käyttää ja miksi: suostumuksen tallennus, Google Analytics 4 vain luvalla ja kumppaniverkostojen affiliate-attribuutio."
+      "description": "Mitä evästeitä LaplandStays käyttää ja miksi. Suostumuksen tallennus, Google Analytics 4 vain luvalla ja kumppaniverkostojen affiliate-attribuutio."
     },
     "de": {
       "title": "Cookie-Richtlinie",
-      "description": "Welche Cookies LaplandStays verwendet und warum: Consent-Speicherung, Google Analytics 4 (nur nach Opt-in) und Affiliate-Attribution der Partnernetzwerke."
+      "description": "Welche Cookies LaplandStays verwendet und warum. Consent-Speicherung, Google Analytics 4 (nur nach Opt-in) und Affiliate-Attribution der Partnernetzwerke."
     },
     "ja": {
       "title": "クッキーポリシー",
@@ -818,11 +818,11 @@
     },
     "es": {
       "title": "Política de cookies y consentimiento",
-      "description": "Qué cookies usa LaplandStays y por qué: consentimiento, Google Analytics 4 solo tras aceptar y atribución de afiliados de las redes asociadas."
+      "description": "Qué cookies usa LaplandStays y por qué. Consentimiento, Google Analytics 4 solo tras aceptar y atribución de afiliados de las redes asociadas."
     },
     "pt-BR": {
       "title": "Política de cookies",
-      "description": "Quais cookies o LaplandStays usa e por quê: consentimento essencial, Google Analytics 4 somente após opt-in e atribuição de afiliados das redes parceiras."
+      "description": "Quais cookies o LaplandStays usa e por quê. Consentimento essencial, Google Analytics 4 somente após opt-in e atribuição de afiliados das redes parceiras."
     },
     "zh-CN": {
       "title": "Cookie 政策",
@@ -834,825 +834,125 @@
     },
     "fr": {
       "title": "Politique relative aux cookies",
-      "description": "Quels cookies LaplandStays utilise et pourquoi : consentement, Google Analytics 4 après opt-in uniquement et attribution d'affiliation des réseaux partenaires."
+      "description": "Quels cookies LaplandStays utilise et pourquoi. Consentement, Google Analytics 4 après opt-in uniquement et attribution d'affiliation des réseaux partenaires."
     },
     "it": {
       "title": "Cookie policy",
-      "description": "Quali cookie usa LaplandStays e perché: salvataggio del consenso, Google Analytics 4 solo dopo l'opt-in e attribuzione affiliata delle reti partner."
+      "description": "Quali cookie usa LaplandStays e perché. Salvataggio del consenso, Google Analytics 4 solo dopo l'opt-in e attribuzione affiliata delle reti partner."
     },
     "nl": {
       "title": "Cookiebeleid",
-      "description": "Welke cookies LaplandStays gebruikt en waarom: opslag van toestemming, Google Analytics 4 alleen na opt-in en affiliate-attributie via partnernetwerken."
+      "description": "Welke cookies LaplandStays gebruikt en waarom. Opslag van toestemming, Google Analytics 4 alleen na opt-in en affiliate-attributie via partnernetwerken."
     },
     "sv": {
       "title": "Cookiepolicy",
-      "description": "Vilka cookies LaplandStays använder och varför: lagring av samtycke, Google Analytics 4 endast efter opt-in och affiliateattribuering via partnernätverken."
+      "description": "Vilka cookies LaplandStays använder och varför. Lagring av samtycke, Google Analytics 4 endast efter opt-in och affiliateattribuering via partnernätverken."
     }
   },
   "/iglumajoitus": {
     "fi": {
-      "title": "Iglumajoitus Lapissa: lasi-iglu, lumi-iglu vai igluhotelli",
+      "title": "Iglumajoitus Lapissa. Lasi-iglu, lumi-iglu vai igluhotelli",
       "description": "Lasi-iglu, lumi-iglu vai igluhotelli? Erot, kohteet Levillä, Saariselällä, Rovaniemellä ja Kilpisjärvellä sekä milloin iglu-yö kannattaa varata."
-    }
-  },
-  "/news": {
-    "en": {
-      "title": "Lapland accommodation news, with sources",
-      "description": "News that changes how you choose a place to stay in Finnish Lapland. Every story is written from the original source, which is named and linked."
-    },
-    "fi": {
-      "title": "Lapin majoitusuutiset lähteineen",
-      "description": "Uutiset, jotka vaikuttavat majoituksen valintaan Suomen Lapissa. Jokainen juttu on kirjoitettu alkuperäisestä lähteestä, joka on nimetty ja linkitetty."
-    },
-    "de": {
-      "title": "Lappland: Unterkunfts-News mit Quellen",
-      "description": "Nachrichten, die Ihre Wahl der Unterkunft in Finnisch-Lappland verändern. Jeder Beitrag stammt aus der Originalquelle, die genannt und verlinkt wird."
-    },
-    "ja": {
-      "title": "ラップランドの宿泊ニュース（出典つき）",
-      "description": "フィンランド・ラップランドで宿を選ぶときの判断が変わるニュースをまとめています。どの記事も一次情報をもとに書き、出典を明記してリンクし、確認した日付も示します。"
-    },
-    "es": {
-      "title": "Laponia: noticias de alojamiento con fuentes",
-      "description": "Noticias que cambian la forma de elegir alojamiento en la Laponia finlandesa. Cada artículo se escribe a partir de la fuente original, citada y enlazada."
-    },
-    "pt-BR": {
-      "title": "Lapônia: notícias de hospedagem com fontes",
-      "description": "Notícias que mudam a forma de escolher hospedagem na Lapônia finlandesa. Cada texto é escrito a partir da fonte original, citada e com link."
-    },
-    "zh-CN": {
-      "title": "拉普蘭住宿新聞（附出處）",
-      "description": "這裡整理的是會改變你在芬蘭拉普蘭挑選住宿方式的新聞。每一篇報導都依據原始出處寫成，並且清楚標明出處、附上可以點開的連結，也會寫出我們實際查證的日期。"
-    },
-    "ko": {
-      "title": "라플란드 숙소 뉴스, 출처와 함께",
-      "description": "핀란드 라플란드에서 숙소를 고르는 방식을 바꾸는 소식을 모았습니다. 모든 기사는 원래 출처를 열어 보고 쓰며, 출처를 밝히고 링크합니다."
-    },
-    "fr": {
-      "title": "Laponie : actus hébergement et sources",
-      "description": "Les nouvelles qui changent la façon de choisir un hébergement en Laponie finlandaise. Chaque article est écrit d'après la source d'origine, nommée et liée."
-    },
-    "it": {
-      "title": "Lapponia: notizie sugli alloggi con fonti",
-      "description": "Le notizie che cambiano il modo di scegliere un alloggio nella Lapponia finlandese. Ogni articolo nasce dalla fonte originale, citata e collegata."
-    },
-    "nl": {
-      "title": "Lapland: accommodatienieuws met bronnen",
-      "description": "Nieuws dat verandert hoe u een accommodatie in Fins Lapland kiest. Elk artikel is geschreven uit de originele bron, die wordt genoemd en gelinkt."
-    },
-    "sv": {
-      "title": "Boendenyheter från Lappland, med källor",
-      "description": "Nyheter som påverkar hur du väljer boende i finska Lappland. Varje artikel är skriven ur originalkällan, som namnges och länkas."
-    }
-  },
-  "/news/aurora-alert-cameras-lapland-hotels": {
-    "en": {
-      "title": "Northern lights alert. The cameras Lapland hotels buy",
-      "description": "Dozens of Lapland hotels now run cameras that recognise the aurora and push an alert with a photo to guests. What that means when you book a room."
-    },
-    "fi": {
-      "title": "Revontulikamera hälyttää. Mitä hotellilta kannattaa kysyä",
-      "description": "Kymmenet Lapin hotellit käyttävät kameraa, joka tunnistaa revontulet ja hälyttää niistä vieraan puhelimeen. Mitä se tarkoittaa majoitusta varatessa."
-    },
-    "de": {
-      "title": "Nordlicht-Alarm. Die Kameras in Lapplands Hotels",
-      "description": "Dutzende Hotels in Lappland nutzen Kameras, die das Nordlicht erkennen und Gästen einen Alarm mit Foto aufs Handy schicken. Was das bei der Buchung bedeutet."
-    },
-    "ja": {
-      "title": "オーロラアラート、ホテルのカメラが知らせる",
-      "description": "ラップランドの多くのホテルが、オーロラを自動で認識して写真つきの通知を宿泊客のスマートフォンに送るカメラを導入しています。宿を選ぶときに何を意味するのか。"
-    },
-    "es": {
-      "title": "Alerta de auroras. Las cámaras de los hoteles de Laponia",
-      "description": "Decenas de hoteles de Laponia usan cámaras que reconocen la aurora y envían un aviso con foto al móvil del huésped. Qué significa eso al reservar alojamiento."
-    },
-    "pt-BR": {
-      "title": "Alerta de aurora. As câmeras dos hotéis da Lapônia",
-      "description": "Dezenas de hotéis da Lapônia usam câmeras que reconhecem a aurora e enviam um alerta com foto ao celular do hóspede. O que isso muda na hora de reservar."
-    },
-    "zh-CN": {
-      "title": "極光通知，飯店攝影機自動辨識",
-      "description": "芬蘭拉普蘭已經有數十家飯店使用能自動辨識極光的攝影機，並把附上照片的通知推播到住客的手機上。訂房之前，這代表什麼、又該先向住宿問清楚哪些事情。"
-    },
-    "ko": {
-      "title": "오로라 알림, 호텔 카메라가 대신 본다",
-      "description": "라플란드의 수십 개 호텔이 오로라를 스스로 인식해 사진과 함께 알림을 투숙객 휴대폰으로 보내는 카메라를 씁니다. 숙소를 고를 때 이것이 왜 중요한지 정리했습니다."
-    },
-    "fr": {
-      "title": "Alerte aurores boréales. Les caméras des hôtels de Laponie",
-      "description": "Des dizaines d'hôtels de Laponie utilisent des caméras qui reconnaissent l'aurore et envoient une alerte photo au client. Ce que cela change à la réservation."
-    },
-    "it": {
-      "title": "Allerta aurora boreale. Telecamere negli hotel in Lapponia",
-      "description": "Decine di hotel della Lapponia usano telecamere che riconoscono l'aurora e inviano un avviso con foto al telefono dell'ospite. Cosa cambia quando si prenota."
-    },
-    "nl": {
-      "title": "Noorderlicht-alarm. De camera's van hotels in Lapland",
-      "description": "Tientallen hotels in Lapland gebruiken camera's die het noorderlicht herkennen en de gast een melding met foto sturen. Wat dat betekent als u een kamer boekt."
-    },
-    "sv": {
-      "title": "Norrskensvarning. Kamerorna på Lapplands hotell",
-      "description": "Dussintals hotell i Lappland använder kameror som känner igen norrsken och skickar en varning med bild till gästens telefon. Vad det betyder när du bokar rum."
-    }
-  },
-  "/news/hiihtoloma-2027-weeks-lapland-accommodation": {
-    "en": {
-      "title": "Finland ski holiday weeks 2027. School winter break dates",
-      "description": "Finland ski holiday weeks 2027. Helsinki and Turku are off 22–26 February, Tampere 1–5 March, Oulu and Rovaniemi 8–12 March. What that means for Lapland stays."
-    },
-    "fi": {
-      "title": "Hiihtoloma 2027. Hiihtolomaviikot 8, 9 ja 10 päivämäärineen",
-      "description": "Hiihtoloma 2027. Helsinki ja Turku lomailevat 22.–26.2., Tampere 1.–5.3. sekä Oulu ja Rovaniemi 8.–12.3. Näin viikot näkyvät Lapin majoituksessa."
-    },
-    "de": {
-      "title": "Schulferien Finnland 2027. Winterferien & Lappland",
-      "description": "Winterferien Finnland 2027. Helsinki und Turku 22.–26. Februar, Tampere 1.–5. März, Oulu und Rovaniemi 8.–12. März. Was das für Lappland bedeutet."
-    },
-    "ja": {
-      "title": "フィンランド2月・3月の学校休み2027とラップランド",
-      "description": "2027年のフィンランドの冬休みは2月22日〜26日、3月1日〜5日、3月8日〜12日の三つの週に分かれます。ラップランドの宿泊への影響をまとめました。"
-    },
-    "es": {
-      "title": "Vacaciones escolares Finlandia 2027. Laponia en febrero",
-      "description": "Vacaciones escolares Finlandia 2027. Helsinki y Turku del 22 al 26 de febrero, Tampere del 1 al 5 de marzo, Oulu y Rovaniemi del 8 al 12. Efecto en Laponia."
-    },
-    "pt-BR": {
-      "title": "Férias escolares Finlândia 2027. Lapônia em fevereiro",
-      "description": "Férias escolares Finlândia 2027. Helsinque e Turku de 22 a 26 de fevereiro, Tampere de 1 a 5 de março, Oulu e Rovaniemi de 8 a 12. O que muda para a Lapônia."
-    },
-    "zh-CN": {
-      "title": "芬蘭2月、3月學校假期2027與拉普蘭住宿",
-      "description": "2027年芬蘭冬季假期分三段，2月22日至26日、3月1日至5日、3月8日至12日。預訂拉普蘭住宿之前，請先了解這些周次對住宿預訂意味著什麼。"
-    },
-    "ko": {
-      "title": "핀란드 2월·3월 겨울방학 2027, 라플란드 숙소",
-      "description": "2027년 핀란드 겨울방학은 2월 22일~26일, 3월 1일~5일, 3월 8일~12일의 세 번입니다. 라플란드 숙소 예약 전 확인할 점입니다."
-    },
-    "fr": {
-      "title": "Vacances scolaires Finlande 2027. Dates et Laponie",
-      "description": "Vacances scolaires Finlande 2027. Helsinki et Turku du 22 au 26 février, Tampere du 1 au 5 mars, Oulu et Rovaniemi du 8 au 12. Ce qui change en Laponie."
-    },
-    "it": {
-      "title": "Vacanze scolastiche Finlandia 2027. Lapponia a febbraio",
-      "description": "Vacanze scolastiche Finlandia 2027. Helsinki e Turku dal 22 al 26 febbraio, Tampere dall'1 al 5 marzo, Oulu e Rovaniemi dall'8 al 12. Cosa cambia in Lapponia."
-    },
-    "nl": {
-      "title": "Schoolvakantie Finland 2027. Lapland in februari",
-      "description": "Schoolvakantie Finland 2027. Helsinki en Turku 22–26 februari, Tampere 1–5 maart, Oulu en Rovaniemi 8–12 maart. Wat dat voor Lapland betekent."
-    },
-    "sv": {
-      "title": "Finska sportlovet 2027. Veckor och Lappland",
-      "description": "Finska sportlovet 2027. Helsingfors och Åbo 22–26 februari, Tammerfors 1–5 mars, Uleåborg och Rovaniemi 8–12 mars. Vad det betyder för boende i Lappland."
-    }
-  },
-  "/news/inari-limits-new-igloo-construction": {
-    "en": {
-      "title": "Inari curbs new aurora cabin building",
-      "description": "Inari has tightened permits for aurora cabins and glass igloos. A 60-cabin resort west of Ivalo was rejected, and new capacity now waits for zoning."
-    },
-    "fi": {
-      "title": "Inari jarruttaa revontulikotien rakentamista",
-      "description": "Inari on tiukentanut revontulikotien lupia. Ivalon länsipuolelle suunniteltu 60 mökin hanke hylättiin, ja uusi kapasiteetti odottaa kaavoitusta."
-    },
-    "de": {
-      "title": "Inari bremst den Bau von Polarlicht-Hütten",
-      "description": "Inari hat die Genehmigungen für Polarlicht-Hütten verschärft. Ein Projekt mit 60 Hütten westlich von Ivalo wurde abgelehnt, neue Kapazität wartet auf Pläne."
-    },
-    "ja": {
-      "title": "イナリ、新たなオーロラ・キャビンの建設を抑制",
-      "description": "イナリはオーロラ・キャビンとグラスイグルーの許可を厳しくしました。イヴァロ西側の60棟のリゾート計画は否決され、新しい客室は都市計画を待っています。"
-    },
-    "es": {
-      "title": "Inari frena las cabañas de auroras",
-      "description": "Inari ha endurecido los permisos de cabañas de auroras. Se rechazó un proyecto de 60 cabañas al oeste de Ivalo y la nueva capacidad espera al planeamiento."
-    },
-    "pt-BR": {
-      "title": "Inari freia novas cabanas de aurora",
-      "description": "Inari endureceu as licenças de cabanas de aurora e iglus de vidro. Um projeto de 60 cabanas a oeste de Ivalo foi rejeitado e novos quartos dependem do plano."
-    },
-    "zh-CN": {
-      "title": "伊納里收緊新建極光小屋",
-      "description": "伊納里已經收緊了新建極光小屋和玻璃屋的建設許可。伊瓦洛以西一處60棟小屋的度假村計劃已經被否決，新增的住宿容量如今都要等待城市規劃程式給出答案。"
-    },
-    "ko": {
-      "title": "이나리, 신규 오로라 캐빈 건설 제동",
-      "description": "이나리가 오로라 캐빈과 글래스 이글루 허가를 조였습니다. 이발로 서쪽의 60채 리조트 계획은 부결됐고, 새 객실은 도시계획을 기다립니다."
-    },
-    "fr": {
-      "title": "Inari freine les chalets aux aurores",
-      "description": "Inari a durci les permis pour les chalets aux aurores. Un projet de 60 chalets à l’ouest d’Ivalo a été rejeté et les capacités nouvelles attendent l’urbanisme."
-    },
-    "it": {
-      "title": "Inari frena i nuovi chalet aurora",
-      "description": "Inari ha stretto i permessi per chalet aurora e igloo di vetro. Un progetto da 60 chalet a ovest di Ivalo è stato respinto e la nuova capacità attende i piani."
-    },
-    "nl": {
-      "title": "Inari remt bouw van noorderlichthutten af",
-      "description": "Inari heeft de vergunningen voor noorderlichthutten verscherpt. Een plan voor 60 hutten bij Ivalo is afgewezen en nieuwe capaciteit wacht op planvorming."
-    },
-    "sv": {
-      "title": "Inari bromsar nya norrskensstugor",
-      "description": "Inari har skärpt loven för norrskensstugor och glasigloor. Ett projekt med 60 stugor väster om Ivalo avslogs, och ny kapacitet väntar på planläggning."
-    }
-  },
-  "/news/lapland-accommodation-building-record-2026": {
-    "en": {
-      "title": "Record building of new accommodation in Lapland",
-      "description": "Kittilä has granted 233 building permits this year, more than half for tourist accommodation. What is being built, and the new places to stay this winter."
-    },
-    "fi": {
-      "title": "Lapissa rakennetaan majoitusta ennätystahtia",
-      "description": "Kittilässä on tänä vuonna myönnetty 233 rakennuslupaa, ja yli puolet koskee matkailumajoitusta. Mitä rakennetaan ja mitkä uudet majoitukset avautuvat talveksi."
-    },
-    "de": {
-      "title": "Rekordtempo beim Bau neuer Unterkünfte in Lappland",
-      "description": "Kittilä hat dieses Jahr 233 Baugenehmigungen erteilt, mehr als die Hälfte für touristische Unterkünfte. Was entsteht und was diesen Winter neu öffnet."
-    },
-    "ja": {
-      "title": "ラップランドで宿泊施設の建設が過去最多ペースに",
-      "description": "キッティラでは今年233件の建築許可が出され、半数以上が観光客向けの宿泊施設です。何が建てられているのか、この冬に開業する新しい宿もまとめました。"
-    },
-    "es": {
-      "title": "Récord de construcción de alojamiento en Laponia",
-      "description": "Kittilä ha concedido este año 233 licencias de obra, más de la mitad para alojamiento turístico. Qué se construye y qué alojamientos abren este invierno."
-    },
-    "pt-BR": {
-      "title": "Lapônia. Construção recorde de novas hospedagens",
-      "description": "Kittilä concedeu 233 alvarás de obra neste ano, mais da metade para hospedagem turística. O que está sendo construído e as novas hospedagens deste inverno."
-    },
-    "zh-CN": {
-      "title": "拉普蘭新住宿興建量創新高",
-      "description": "芬蘭拉普蘭的基蒂萊市今年已核發233件建築執照，其中超過半數用於服務觀光客的住宿設施。究竟哪些住宿正在興建？今年冬天又有哪些新飯店與玻璃屋即將開幕？"
-    },
-    "ko": {
-      "title": "라플란드 신규 숙박 시설 건설, 기록적 속도",
-      "description": "키틸래에서는 올해 건축 허가 233건이 나왔고, 그 절반 이상이 관광객용 숙박 시설입니다. 무엇이 지어지는지와 이번 겨울 문을 여는 새 숙소를 정리했습니다."
-    },
-    "fr": {
-      "title": "Construction record de nouveaux hébergements en Laponie",
-      "description": "Kittilä a délivré 233 permis de construire cette année, plus de la moitié pour l’hébergement touristique. Ce qui se construit et les nouveautés de cet hiver."
-    },
-    "it": {
-      "title": "Costruzione record di nuovi alloggi in Lapponia",
-      "description": "Kittilä ha rilasciato 233 permessi di costruire quest’anno, oltre la metà per alloggi turistici. Che cosa si costruisce e le nuove strutture di quest’inverno."
-    },
-    "nl": {
-      "title": "Lapland bouwt nieuwe accommodatie in recordtempo",
-      "description": "Kittilä verleende dit jaar 233 bouwvergunningen, meer dan de helft voor toeristische accommodatie. Wat er gebouwd wordt en wat er deze winter nieuw opengaat."
-    },
-    "sv": {
-      "title": "Rekordbygge av nya boenden i Lappland",
-      "description": "Kittilä har beviljat 233 bygglov i år, och mer än hälften gäller turistboende. Vad som byggs och vilka nya ställen du kan bo på i vinter."
-    }
-  },
-  "/news/lapland-hotels-whatsapp-scam-messages-warning": {
-    "en": {
-      "title": "Lapland Hotels WhatsApp scam messages. What to do",
-      "description": "Lapland Hotels says WhatsApp messages about bookings sent in its name are not from the chain. Bookings stay valid, and the links should not be opened."
-    },
-    "fi": {
-      "title": "Lapland Hotels. WhatsApp-huijausviestit ja ohjeet",
-      "description": "Lapland Hotels kertoo, etteivät sen nimissä lähetetyt WhatsApp-viestit ole ketjun lähettämiä. Varaukset ovat voimassa, eikä viestien linkkejä pidä avata."
-    },
-    "de": {
-      "title": "Lapland Hotels. WhatsApp-Betrugsnachrichten im Umlauf",
-      "description": "Lapland Hotels erklärt. WhatsApp-Nachrichten zu Buchungen im Namen der Kette stammen nicht von ihr. Die Buchungen bleiben gültig, Links nicht öffnen."
-    },
-    "ja": {
-      "title": "Lapland HotelsのWhatsApp詐欺メッセージ",
-      "description": "Lapland Hotelsは、同社の名で届く予約のWhatsAppメッセージを送っていないとしています。予約は有効で、リンクは開かないよう求めています。"
-    },
-    "es": {
-      "title": "Lapland Hotels. Mensajes fraudulentos de WhatsApp",
-      "description": "Lapland Hotels afirma que los mensajes de WhatsApp sobre reservas enviados en su nombre no son de la cadena. Las reservas siguen vigentes. No abra los enlaces."
-    },
-    "pt-BR": {
-      "title": "Lapland Hotels. Mensagens falsas no WhatsApp",
-      "description": "A Lapland Hotels afirma que as mensagens de WhatsApp sobre reservas enviadas em seu nome não são da rede. As reservas continuam válidas. Não abra os links."
-    },
-    "zh-CN": {
-      "title": "Lapland Hotels的WhatsApp詐騙訊息",
-      "description": "Lapland Hotels表示，以其名義傳送的預訂WhatsApp訊息並非連鎖自己發出。飯店預訂照常有效，訊息中的連結不要開啟，也不要提供支付或登入資訊。"
-    },
-    "ko": {
-      "title": "Lapland Hotels WhatsApp 사기 메시지",
-      "description": "Lapland Hotels는 자사 이름을 쓴 예약 WhatsApp 메시지를 보내지 않았다고 밝혔습니다. 예약은 유효하며 링크는 열지 마십시오."
-    },
-    "fr": {
-      "title": "Lapland Hotels. Messages WhatsApp frauduleux",
-      "description": "Lapland Hotels indique que les messages WhatsApp envoyés en son nom au sujet des réservations ne viennent pas d'elle. Les réservations restent valables."
-    },
-    "it": {
-      "title": "Lapland Hotels. Messaggi truffa su WhatsApp",
-      "description": "Lapland Hotels dichiara che i messaggi WhatsApp sulle prenotazioni inviati a suo nome non provengono dalla catena. Le prenotazioni restano valide."
-    },
-    "nl": {
-      "title": "Lapland Hotels. Valse WhatsApp-berichten",
-      "description": "Lapland Hotels laat weten dat WhatsApp-berichten over boekingen uit zijn naam niet van de keten komen. De boekingen blijven geldig. Open de links niet."
-    },
-    "sv": {
-      "title": "Lapland Hotels. Bluffmeddelanden på WhatsApp",
-      "description": "Lapland Hotels uppger att WhatsApp-meddelanden om bokningar i kedjans namn inte kommer från kedjan. Bokningarna gäller, och länkarna ska inte öppnas."
-    }
-  },
-  "/news/levi-zoning-plans-hotel-resorts-2026": {
-    "en": {
-      "title": "New hotel and resorts planned in Levi, Lapland",
-      "description": "Comments on the plan for a hotel by Lake Immeljärvi in Levi could be submitted until 29 October. Resorts are planned on Seidantie and in Raattama."
-    },
-    "fi": {
-      "title": "Levin uusi hotelli ja resortit. Vireillä olevat kaavat",
-      "description": "Immeljärven rantaan suunnitellun hotellin kaavaehdotukseen sai jättää muistutuksen 29. lokakuuta asti. Resortteja suunnitellaan Seidantielle ja Raattamaan."
-    },
-    "de": {
-      "title": "Levi in Lappland. Neues Hotel und Resorts geplant",
-      "description": "Zum Plan für ein Hotel am See Immeljärvi in Levi waren Stellungnahmen bis 29. Oktober möglich. Resorts sind an der Seidantie und in Raattama geplant."
-    },
-    "ja": {
-      "title": "レヴィ（ラップランド）に新ホテルとリゾートの計画",
-      "description": "レヴィのインメル湖畔に建つ予定のホテルについて、計画案への意見書を10月29日まで提出できました。セイダンティエ通りとラーッタマにはリゾートが計画されています。"
-    },
-    "es": {
-      "title": "Levi, Laponia. Planean un nuevo hotel y resorts",
-      "description": "Hasta el 29 de octubre se podían presentar alegaciones al plan de un hotel junto al lago Immeljärvi, en Levi. Hay resorts previstos en Seidantie y en Raattama."
-    },
-    "pt-BR": {
-      "title": "Levi, na Lapônia. Novo hotel e resorts planejados",
-      "description": "O plano de um hotel à beira do lago Immeljärvi, em Levi, recebeu manifestações até 29 de outubro. Há resorts previstos na rua Seidantie e em Raattama."
-    },
-    "zh-CN": {
-      "title": "萊維擬建新飯店與度假村（芬蘭拉普蘭）",
-      "description": "基蒂萊市目前有多項與旅遊相關的規劃正在進行中。萊維伊梅爾湖畔擬建一座飯店，其規劃方案曾在10月29日前接受民眾提交書面意見。塞丹路和拉塔馬則另有度假村規劃。"
-    },
-    "ko": {
-      "title": "레비에 새 호텔과 리조트 계획, 핀란드 라플란드",
-      "description": "레비 임멜야르비 호숫가에 계획된 호텔의 계획안에는 10월 29일까지 의견서를 낼 수 있었습니다. 세이단티에 도로와 라타마에는 리조트가 계획되어 있습니다."
-    },
-    "fr": {
-      "title": "Levi, en Laponie. Nouvel hôtel et resorts en projet",
-      "description": "Le plan d’un hôtel au bord du lac Immeljärvi, à Levi, était ouvert aux observations jusqu’au 29 octobre. Des resorts sont prévus sur Seidantie et à Raattama."
-    },
-    "it": {
-      "title": "Levi, in Lapponia. Previsti un nuovo hotel e resort",
-      "description": "Sul piano per un hotel sul lago Immeljärvi, a Levi, si potevano presentare osservazioni fino al 29 ottobre. Sono previsti resort su Seidantie e a Raattama."
-    },
-    "nl": {
-      "title": "Levi, Lapland. Nieuw hotel en resorts gepland",
-      "description": "Op het plan voor een hotel aan het meer Immeljärvi in Levi kon tot 29 oktober worden gereageerd. Aan de Seidantie en in Raattama zijn resorts gepland."
-    },
-    "sv": {
-      "title": "Levi. Nytt hotell och resorter planeras i Lappland",
-      "description": "Anmärkningar mot planen för ett hotell vid sjön Immeljärvi i Levi kunde lämnas till den 29 oktober. Resorter planeras vid Seidantie och i Raattama."
-    }
-  },
-  "/news/new-glass-igloos-hotels-lapland-winter-2026-27": {
-    "en": {
-      "title": "New glass igloos and hotels in Lapland, winter 2026–27",
-      "description": "Two new glass igloo resorts are already taking guests in Rovaniemi. More places to stay open this winter in Muonio, Kittilä, Pello and central Rovaniemi."
-    },
-    "fi": {
-      "title": "Uudet lasi-iglut ja hotellit Lapissa talvella 2026–27",
-      "description": "Rovaniemellä kaksi uutta lasi-iglukohdetta ottaa jo vieraita. Muonioon, Kittilään, Pelloon ja Rovaniemen keskustaan avautuu uutta majoitusta talven aikana."
-    },
-    "de": {
-      "title": "Glasiglu in Lappland. Neue Hotels im Winter 2026–27",
-      "description": "Zwei neue Glasiglu-Resorts nehmen in Rovaniemi schon Gäste auf. Weitere Häuser öffnen diesen Winter in Muonio, Kittilä, Pello und im Zentrum von Rovaniemi."
-    },
-    "ja": {
-      "title": "ラップランドの新グラスイグルーとホテル、2026–27年冬",
-      "description": "ロヴァニエミでは二つの新しいグラスイグルーリゾートがすでに宿泊客を迎えています。この冬は、ムオニオ、キッティラ、ペッロ、ロヴァニエミ中心部にも新しい宿が開きます。"
-    },
-    "es": {
-      "title": "Iglús de cristal y hoteles en Laponia, invierno 2026–27",
-      "description": "Dos resorts de iglús de cristal ya reciben huéspedes en Rovaniemi. Este invierno abren más alojamientos en Muonio, Kittilä, Pello y el centro de Rovaniemi."
-    },
-    "pt-BR": {
-      "title": "Iglus de vidro e hotéis na Lapônia, inverno 2026–27",
-      "description": "Dois resorts de iglus de vidro já recebem hóspedes em Rovaniemi. Outras hospedagens abrem neste inverno em Muonio, Kittilä, Pello e no centro de Rovaniemi."
-    },
-    "zh-CN": {
-      "title": "芬蘭玻璃屋與新飯店，拉普蘭2026–27年冬季",
-      "description": "芬蘭拉普蘭的羅瓦涅米已有兩處新的玻璃屋度假村開始接待旅客。這個冬天，穆奧尼奧、基蒂萊、佩洛和羅瓦涅米市中心也有新住宿陸續開幕，以下是各處的開幕日期一覽。"
-    },
-    "ko": {
-      "title": "라플란드 새 유리 이글루와 호텔, 2026–27 겨울",
-      "description": "로바니에미에서는 새 유리 이글루 리조트 두 곳이 이미 손님을 받고 있습니다. 이번 겨울에는 무오니오, 키틸래, 펠로, 로바니에미 시내에도 새 숙소가 문을 엽니다."
-    },
-    "fr": {
-      "title": "Igloo de verre et hôtels en Laponie. Hiver 2026–27",
-      "description": "Deux resorts d’igloos de verre ont déjà ouvert à Rovaniemi. D’autres hébergements ouvrent cet hiver à Muonio, Kittilä, Pello et au centre de Rovaniemi."
-    },
-    "it": {
-      "title": "Igloo di vetro e hotel in Lapponia, inverno 2026–27",
-      "description": "Due resort di igloo di vetro accolgono già gli ospiti a Rovaniemi. Altre strutture aprono quest’inverno a Muonio, Kittilä, Pello e nel centro di Rovaniemi."
-    },
-    "nl": {
-      "title": "Glazen iglo Lapland. Nieuwe hotels winter 2026–27",
-      "description": "Twee nieuwe resorts met glazen iglo’s zijn in Rovaniemi al open. Deze winter openen meer verblijven in Muonio, Kittilä, Pello en het centrum van Rovaniemi."
-    },
-    "sv": {
-      "title": "Glasigloo i Lappland. Nya hotell vintern 2026–27",
-      "description": "Två nya glasigloo-resorter tar redan emot gäster i Rovaniemi. Fler nya boenden öppnar i vinter i Muonio, Kittilä, Pello och centrala Rovaniemi."
-    }
-  },
-  "/news/revontuli-rovaniemi-rooftop-hotel-plan": {
-    "en": {
-      "title": "Rovaniemi. Hotel planned on top of Revontuli shopping centre",
-      "description": "Rovaniemi’s city board decided on 28 September to put the plan on display. The new section would rise to 9 floors on the Koskikatu side and house a hotel."
-    },
-    "fi": {
-      "title": "Rovaniemen Revontulen päälle suunnitellaan hotellia",
-      "description": "Kaupunginhallitus päätti 28. syyskuuta asettaa kaavan nähtäville. Uusi osa nousisi Koskikadun puolella yhdeksään kerrokseen, ja siihen tulisi hotelli."
-    },
-    "de": {
-      "title": "Rovaniemi. Hotel auf dem Einkaufszentrum Revontuli geplant",
-      "description": "Rovaniemis Stadtvorstand beschloss am 28. September, den Plan öffentlich auszulegen. Der neue Teil mit 9 Geschossen an der Koskikatu würde ein Hotel aufnehmen."
-    },
-    "ja": {
-      "title": "ロヴァニエミ、ショッピングセンター「Revontuli」の上にホテル計画",
-      "description": "ロヴァニエミ市の執行委員会は9月28日、ショッピングセンター「Revontuli」の計画案を縦覧に付すと決めました。新しい部分はKoskikatu通り側で9階建てとなり、ホテルが入る予定です。"
-    },
-    "es": {
-      "title": "Rovaniemi. Planean hotel sobre el centro comercial Revontuli",
-      "description": "El gobierno municipal de Rovaniemi acordó el 28 de septiembre exponer el plan al público. La nueva parte, con 9 pisos hacia Koskikatu, albergaría un hotel."
-    },
-    "pt-BR": {
-      "title": "Rovaniemi. Hotel planejado no topo do shopping Revontuli",
-      "description": "A prefeitura de Rovaniemi decidiu em 28 de setembro pôr o plano em consulta pública. A nova parte teria 9 andares do lado da Koskikatu e abrigaria um hotel."
-    },
-    "zh-CN": {
-      "title": "羅瓦涅米，Revontuli購物中心上方擬建飯店",
-      "description": "羅瓦涅米市政府於9月28日決定，將Revontuli購物中心的新詳細規劃公開展覽。根據規劃，購物中心上方的新建部分在Koskikatu街一側將達9層，並將作為飯店使用。"
-    },
-    "ko": {
-      "title": "로바니에미, Revontuli 쇼핑센터 위 호텔 계획",
-      "description": "로바니에미시 집행위원회는 9월 28일 Revontuli 쇼핑센터 계획안을 공람에 부치기로 했습니다. 새로 지을 부분은 Koskikatu 거리 쪽이 9층이며 호텔이 들어설 예정입니다."
-    },
-    "fr": {
-      "title": "Rovaniemi. Hôtel prévu sur le centre commercial Revontuli",
-      "description": "Le 28 septembre, l’exécutif de Rovaniemi a décidé de mettre le plan en consultation. La nouvelle partie, de 9 niveaux côté Koskikatu, accueillerait un hôtel."
-    },
-    "it": {
-      "title": "Rovaniemi. Hotel previsto sul centro commerciale Revontuli",
-      "description": "Il 28 settembre la giunta comunale di Rovaniemi ha deciso di esporre il piano al pubblico. La nuova parte, alta 9 piani verso Koskikatu, ospiterebbe un hotel."
-    },
-    "nl": {
-      "title": "Rovaniemi. Hotel gepland bovenop winkelcentrum Revontuli",
-      "description": "Rovaniemi's stadsbestuur besloot op 28 september het plan ter inzage te leggen. In het nieuwe deel, aan de Koskikatu 9 bouwlagen hoog, zou een hotel komen."
-    },
-    "sv": {
-      "title": "Rovaniemi. Hotell planeras ovanpå köpcentret Revontuli",
-      "description": "Stadsstyrelsen i Rovaniemi beslöt den 28 september att ställa ut planen. Den nya delen skulle få 9 våningar mot Koskikatu och rymma ett hotell."
-    }
-  },
-  "/news/rovaniemi-arctic-garden-hotel-plan": {
-    "en": {
-      "title": "Rovaniemi riverside block becomes a hotel",
-      "description": "Rovaniemi's protected Lääninhallitus block is being turned into a hotel of about 100 rooms. According to Lapin Kansa it is planned to open in summer 2028."
-    },
-    "fi": {
-      "title": "Rovaniemen arvokortteli muuttuu hotelliksi",
-      "description": "Rovaniemen suojeltu lääninhallituksen kortteli muuttuu noin 100 huoneen hotelliksi. Lapin Kansan mukaan se on suunniteltu avattavaksi kesällä 2028."
-    },
-    "de": {
-      "title": "Rovaniemi. Viertel am Fluss wird Hotel",
-      "description": "Das denkmalgeschützte Lääninhallitus-Viertel in Rovaniemi wird zu einem Hotel mit rund 100 Zimmern. Laut Lapin Kansa soll es im Sommer 2028 öffnen."
-    },
-    "ja": {
-      "title": "ロヴァニエミ、川沿いの保護街区がホテルに",
-      "description": "ロヴァニエミの保護されたLääninhallitusの街区が約100室のホテルに変わります。Lapin Kansaによると、開業は2028年夏の予定です。"
-    },
-    "es": {
-      "title": "Rovaniemi. La manzana junto al río será un hotel",
-      "description": "La manzana protegida de Lääninhallitus, en Rovaniemi, será un hotel de unas 100 habitaciones. Según Lapin Kansa, abrirá en el verano de 2028."
-    },
-    "pt-BR": {
-      "title": "Rovaniemi. Quadra à beira do rio vira hotel",
-      "description": "A quadra protegida de Lääninhallitus, em Rovaniemi, vai virar um hotel de cerca de 100 quartos. Segundo o Lapin Kansa, deve abrir no verão de 2028."
-    },
-    "zh-CN": {
-      "title": "羅瓦涅米河畔街區將變成飯店",
-      "description": "羅瓦涅米受保護的Lääninhallitus街區正在改造成約100間客房的飯店。據Lapin Kansa的說法，飯店計劃在2028年夏天開業。"
-    },
-    "ko": {
-      "title": "로바니에미 강변 보호 블록이 호텔로",
-      "description": "로바니에미의 Lääninhallitus 블록이 약 100실 호텔로 바뀝니다. Lapin Kansa에 따르면 2028년 여름 개업 예정입니다."
-    },
-    "fr": {
-      "title": "Rovaniemi. Un îlot au bord du fleuve en hôtel",
-      "description": "À Rovaniemi, l’îlot protégé de Lääninhallitus devient un hôtel d’environ 100 chambres. Selon Lapin Kansa, l’ouverture est prévue à l’été 2028."
-    },
-    "it": {
-      "title": "Rovaniemi. L'isolato sul fiume diventa hotel",
-      "description": "A Rovaniemi l'isolato protetto di Lääninhallitus diventa un hotel di circa 100 camere. Secondo Lapin Kansa l'apertura è prevista per l'estate 2028."
-    },
-    "nl": {
-      "title": "Rovaniemi. Blok aan de rivier wordt hotel",
-      "description": "Het beschermde Lääninhallitus-blok in Rovaniemi wordt een hotel met ongeveer 100 kamers. Volgens Lapin Kansa is de opening gepland voor de zomer van 2028."
-    },
-    "sv": {
-      "title": "Rovaniemis kvarter vid älven blir hotell",
-      "description": "Rovaniemis skyddade Lääninhallitus-kvarter byggs om till ett hotell med cirka 100 rum. Enligt Lapin Kansa planeras öppningen till sommaren 2028."
-    }
-  },
-  "/news/rovaniemi-skyview-rooftop-spa-restaurant-open": {
-    "en": {
-      "title": "SkyView Rovaniemi. Rooftop spa and restaurant open",
-      "description": "The rooftop spa at SkyView Igloo Resort in Olleronvaara and Restaurant Aura, created with chef Tomi Björck, also serve guests who stay elsewhere."
-    },
-    "fi": {
-      "title": "SkyView Rovaniemi. Kattokylpylä ja ravintola auki",
-      "description": "Olleronvaaran SkyView Igloo Resortin kattokylpylä ja Tomi Björckin kanssa luotu ravintola Aura palvelevat myös muita kuin yöpyviä. Hinnat ja ajat."
-    },
-    "de": {
-      "title": "SkyView Rovaniemi. Dachspa und Restaurant geöffnet",
-      "description": "Der Dachspa des SkyView Igloo Resort in Olleronvaara und das mit dem Koch Tomi Björck entwickelte Restaurant Aura stehen auch auswärtigen Gästen offen."
-    },
-    "ja": {
-      "title": "SkyView ロヴァニエミ、屋上スパとレストラン開業",
-      "description": "ロヴァニエミのSkyView Igloo Resortの屋上スパと、シェフTomi Björckと手がけたレストランAuraは、宿泊しない人も利用できます。"
-    },
-    "es": {
-      "title": "SkyView Rovaniemi. Spa de azotea y restaurante abiertos",
-      "description": "El spa de azotea del SkyView Igloo Resort de Olleronvaara y el restaurante Aura, creado con el chef Tomi Björck, también atienden a quienes no se alojan allí."
-    },
-    "pt-BR": {
-      "title": "SkyView Rovaniemi. Spa na cobertura e restaurante abertos",
-      "description": "O spa na cobertura do SkyView Igloo Resort de Olleronvaara e o restaurante Aura, criado com o chef Tomi Björck, também atendem quem se hospeda em outro lugar."
-    },
-    "zh-CN": {
-      "title": "SkyView 羅瓦涅米，屋頂水療與餐廳開放",
-      "description": "羅瓦涅米Olleronvaara的SkyView Igloo Resort屋頂水療，以及與主廚Tomi Björck打造的餐廳Aura，也對不住宿的客人開放。"
-    },
-    "ko": {
-      "title": "SkyView 로바니에미, 루프톱 스파와 레스토랑 개방",
-      "description": "로바니에미 SkyView Igloo Resort의 루프톱 스파와 레스토랑 Aura는 리조트에 숙박하지 않는 손님도 이용할 수 있습니다."
-    },
-    "fr": {
-      "title": "SkyView Rovaniemi. Spa de toit et restaurant ouverts",
-      "description": "Le spa de toit du SkyView Igloo Resort d’Olleronvaara et le restaurant Aura, créé avec le chef Tomi Björck, accueillent aussi les clients d’autres hôtels."
-    },
-    "it": {
-      "title": "SkyView Rovaniemi. Spa sul tetto e ristorante aperti",
-      "description": "La spa sul tetto dello SkyView Igloo Resort di Olleronvaara e il ristorante Aura, creato con lo chef Tomi Björck, accolgono anche chi non alloggia lì."
-    },
-    "nl": {
-      "title": "SkyView Rovaniemi. Dakspa en restaurant open",
-      "description": "De dakspa van SkyView Igloo Resort in Olleronvaara en restaurant Aura, gemaakt met chef-kok Tomi Björck, zijn ook open voor gasten die elders slapen."
-    },
-    "sv": {
-      "title": "SkyView Rovaniemi. Takspa och restaurang öppna",
-      "description": "Takspat på SkyView Igloo Resort i Olleronvaara och restaurang Aura, skapad med kocken Tomi Björck, tar även emot gäster som bor någon annanstans."
-    }
-  },
-  "/news/ruka-break-sokos-hotel-topping-out": {
-    "en": {
-      "title": "Break Sokos Hotel Ruka opens in November 2027",
-      "description": "The frame of the new Break Sokos Hotel Ruka is finished and the 217-room hotel opens in November 2027. Rooms go on sale at sokoshotels.fi in March 2027."
-    },
-    "fi": {
-      "title": "Break Sokos Hotel Ruka avautuu marraskuussa 2027",
-      "description": "Rukan keskustaan nousevan hotellin runko on valmis ja sisätyöt ovat käynnissä. Hotelli avautuu marraskuussa 2027, ja huoneiden myynti alkaa maaliskuussa."
-    },
-    "de": {
-      "title": "Break Sokos Hotel Ruka eröffnet im November 2027",
-      "description": "Der Rohbau des neuen Break Sokos Hotel Ruka steht, das Hotel mit 217 Zimmern eröffnet im November 2027. Der Verkauf startet im März 2027 auf sokoshotels.fi."
-    },
-    "ja": {
-      "title": "ルカのBreak Sokos Hotel、2027年11月開業",
-      "description": "Break Sokos Hotel Rukaの躯体が完成しました。217室のホテルは2027年11月に開業し、客室の販売は2027年3月に始まります。"
-    },
-    "es": {
-      "title": "Break Sokos Hotel Ruka abre en noviembre de 2027",
-      "description": "La estructura del nuevo Break Sokos Hotel Ruka está lista y el hotel de 217 habitaciones abrirá en noviembre de 2027. La venta empieza en marzo de 2027."
-    },
-    "pt-BR": {
-      "title": "Break Sokos Hotel Ruka abre em novembro de 2027",
-      "description": "A estrutura do novo Break Sokos Hotel Ruka está pronta e o hotel de 217 quartos abre em novembro de 2027. A venda dos quartos começa em março de 2027."
-    },
-    "zh-CN": {
-      "title": "魯卡的Break Sokos Hotel，2027年11月開業",
-      "description": "Break Sokos Hotel Ruka的主體結構已完工，這座217間客房的飯店將於2027年11月開業，客房銷售將於2027年3月開始。"
-    },
-    "ko": {
-      "title": "Break Sokos Hotel Ruka, 2027년 개관",
-      "description": "골조가 완성된 Break Sokos Hotel Ruka는 객실 217개 규모로 2027년 11월 개관하고 판매는 2027년 3월 시작됩니다."
-    },
-    "fr": {
-      "title": "Break Sokos Hotel Ruka ouvre en novembre 2027",
-      "description": "Le gros œuvre du nouveau Break Sokos Hotel Ruka est achevé et l’hôtel de 217 chambres ouvre en novembre 2027. Les chambres seront en vente en mars 2027."
-    },
-    "it": {
-      "title": "Break Sokos Hotel Ruka apre a novembre 2027",
-      "description": "La struttura del nuovo Break Sokos Hotel Ruka è finita e l’hotel da 217 camere apre a novembre 2027. Le camere vanno in vendita su sokoshotels.fi a marzo 2027."
-    },
-    "nl": {
-      "title": "Break Sokos Hotel Ruka opent in november 2027",
-      "description": "De ruwbouw van het nieuwe Break Sokos Hotel Ruka is klaar. Het hotel met 217 kamers opent in november 2027. De verkoop begint in maart 2027 op sokoshotels.fi."
-    },
-    "sv": {
-      "title": "Break Sokos Hotel Ruka öppnar i november 2027",
-      "description": "Stommen till det nya Break Sokos Hotel Ruka är klar och hotellet med 217 rum öppnar i november 2027. Rummen börjar säljas på sokoshotels.fi i mars 2027."
-    }
-  },
-  "/news/saarua-ruka-hotel-restaurant-plan": {
-    "en": {
-      "title": "Saarua, Ruka. New hotel and restaurant planned",
-      "description": "A small hotel and a restaurant are planned next to the RukaValley hotel in Saarua. The couple behind the project own restaurants in Helsinki and Savonlinna."
-    },
-    "fi": {
-      "title": "Saarua, Ruka. Uusi hotelli ja ravintola suunnitteilla",
-      "description": "RukaValley-hotellin viereen Saaruaan suunnitellaan pientä hotellia ja ravintolaa. Takana on pariskunta, jolla on ravintolat Helsingissä ja Savonlinnassa."
-    },
-    "de": {
-      "title": "Saarua, Ruka. Neues Hotel und Restaurant geplant",
-      "description": "Neben dem Hotel RukaValley in Saarua sind ein kleines Hotel und ein Restaurant geplant. Das Paar dahinter besitzt Restaurants in Helsinki und Savonlinna."
-    },
-    "ja": {
-      "title": "サールア（ルカ）に新ホテルとレストランの計画",
-      "description": "ルカのサールアで、RukaValleyホテルの隣に小さなホテルとレストランが計画されています。計画を進めているのは、ヘルシンキとサヴォンリンナにレストランを持つ夫妻です。"
-    },
-    "es": {
-      "title": "Saarua, Ruka. Planean un nuevo hotel y restaurante",
-      "description": "Junto al hotel RukaValley, en Saarua, se proyectan un pequeño hotel y un restaurante. La pareja detrás del proyecto tiene restaurantes en Helsinki y Savonlinna."
-    },
-    "pt-BR": {
-      "title": "Saarua, Ruka. Novo hotel e restaurante planejados",
-      "description": "Um pequeno hotel e um restaurante estão previstos junto ao hotel RukaValley, em Saarua. O casal por trás do projeto tem restaurantes em Helsinque e Savonlinna."
-    },
-    "zh-CN": {
-      "title": "薩魯阿（魯卡）擬建新飯店與餐廳",
-      "description": "在庫薩莫魯卡山東側的薩魯阿，RukaValley飯店旁擬建一座小型飯店和一家餐廳。推動項目的是一對在赫爾辛基和薩翁林納擁有餐廳的夫婦，項目目前仍處於規劃階段。"
-    },
-    "ko": {
-      "title": "사루아(루카)에 새 호텔과 레스토랑 계획",
-      "description": "루카 사루아의 RukaValley 호텔 옆에 작은 호텔과 레스토랑이 계획되고 있습니다. 사업을 추진하는 부부는 헬싱키와 사본린나에 레스토랑을 소유하고 있습니다."
-    },
-    "fr": {
-      "title": "Saarua, Ruka. Nouvel hôtel et restaurant en projet",
-      "description": "Un petit hôtel et un restaurant sont prévus à côté de l’hôtel RukaValley, à Saarua. Le couple derrière le projet a des restaurants à Helsinki et à Savonlinna."
-    },
-    "it": {
-      "title": "Saarua, Ruka. In progetto nuovo hotel e ristorante",
-      "description": "Accanto all’hotel RukaValley, a Saarua, sono in progetto un piccolo hotel e un ristorante. La coppia dietro il progetto ha ristoranti a Helsinki e a Savonlinna."
-    },
-    "nl": {
-      "title": "Saarua, Ruka. Nieuw hotel en restaurant gepland",
-      "description": "Naast het hotel RukaValley in Saarua zijn een klein hotel en een restaurant gepland. Het stel achter het project heeft restaurants in Helsinki en Savonlinna."
-    },
-    "sv": {
-      "title": "Saarua, Ruka. Nytt hotell och restaurang planeras",
-      "description": "Ett litet hotell och en restaurang planeras intill hotellet RukaValley i Saarua. Paret bakom projektet äger restauranger i Helsingfors och Nyslott."
-    }
-  },
-  "/news/tornio-mustaparta-hotel-rooms-christmas-town-hall": {
-    "en": {
-      "title": "Tornio gets 23 hotel rooms and a Christmas Town Hall",
-      "description": "Mustaparta Hotels now has 59 rooms in Tornio instead of 36, and the Christmas Town Hall opened in the old town hall next door in December."
-    },
-    "fi": {
-      "title": "Tornioon 23 hotellihuonetta ja Christmas Town Hall",
-      "description": "Mustaparta Hotelsilla on Torniossa nyt 59 huonetta entisen 36:n sijaan, ja viereiseen vanhaan raatihuoneeseen avautui joulukuussa Christmas Town Hall."
-    },
-    "de": {
-      "title": "Tornio bekommt 23 Hotelzimmer und die Christmas Town Hall",
-      "description": "Mustaparta Hotels hat in Tornio jetzt 59 Zimmer statt 36, und im alten Rathaus nebenan hat im Dezember die Christmas Town Hall eröffnet."
-    },
-    "ja": {
-      "title": "トルニオに客室23室とChristmas Town Hall",
-      "description": "トルニオのMustaparta Hotelsは客室が36室から59室に増え、隣の旧市庁舎には12月にChristmas Town Hallが開業しました。"
-    },
-    "es": {
-      "title": "Tornio suma 23 habitaciones y el Christmas Town Hall",
-      "description": "Mustaparta Hotels tiene ahora 59 habitaciones en Tornio en lugar de 36, y en diciembre abrió el Christmas Town Hall en el antiguo ayuntamiento de al lado."
-    },
-    "pt-BR": {
-      "title": "Tornio ganha 23 quartos e o Christmas Town Hall",
-      "description": "A Mustaparta Hotels tem agora 59 quartos em Tornio, em vez de 36, e em dezembro abriu o Christmas Town Hall na antiga prefeitura ao lado."
-    },
-    "zh-CN": {
-      "title": "托爾尼奧客房23間和Christmas Town Hall",
-      "description": "Mustaparta Hotels在托爾尼奧的客房從36間增加到59間，Christmas Town Hall則於12月在隔壁的舊市政廳開業。"
-    },
-    "ko": {
-      "title": "토르니오 객실 23실과 Christmas Town Hall",
-      "description": "토르니오 Mustaparta Hotels 객실이 36실에서 59실로 늘고 옛 시청사에는 12월 Christmas Town Hall이 열렸습니다."
-    },
-    "fr": {
-      "title": "Tornio, 23 nouvelles chambres et le Christmas Town Hall",
-      "description": "Mustaparta Hotels compte désormais 59 chambres à Tornio au lieu de 36, et le Christmas Town Hall a ouvert en décembre dans l’ancien hôtel de ville voisin."
-    },
-    "it": {
-      "title": "Tornio, 23 nuove camere e il Christmas Town Hall",
-      "description": "Mustaparta Hotels ha ora 59 camere a Tornio invece di 36, e a dicembre nel vecchio municipio accanto ha aperto il Christmas Town Hall."
-    },
-    "nl": {
-      "title": "Tornio krijgt 23 hotelkamers en een Christmas Town Hall",
-      "description": "Mustaparta Hotels heeft in Tornio nu 59 kamers in plaats van 36, en in het oude stadhuis ernaast opende in december de Christmas Town Hall."
-    },
-    "sv": {
-      "title": "Torneå får 23 hotellrum och Christmas Town Hall",
-      "description": "Mustaparta Hotels har nu 59 rum i Torneå i stället för 36, och i det gamla rådhuset intill öppnade Christmas Town Hall i december."
     }
   },
   "/privacy": {
     "en": {
       "title": "Privacy Policy",
-      "description": "How LaPeso Oy (LaplandStays) processes personal data: newsletter signups, analytics and affiliate cookies. GDPR / ePrivacy compliant."
+      "description": "How LaPeso Oy (LaplandStays) processes personal data. Newsletter signups, analytics and affiliate cookies. GDPR / ePrivacy compliant."
     },
     "fi": {
       "title": "Tietosuojaseloste",
-      "description": "Miten LaPeso Oy (LaplandStays) käsittelee henkilötietoja: uutiskirjetilaukset, analytiikka ja affiliate-evästeet. GDPR- ja ePrivacy-yhteensopiva."
+      "description": "Miten LaPeso Oy (LaplandStays) käsittelee henkilötietoja. Uutiskirjetilaukset, analytiikka ja affiliate-evästeet. GDPR- ja ePrivacy-yhteensopiva."
     },
     "de": {
       "title": "Datenschutzerklärung",
-      "description": "Wie LaPeso Oy (LaplandStays) personenbezogene Daten verarbeitet: Newsletter-Anmeldungen, Analytics und Affiliate-Cookies. DSGVO-/ePrivacy-konform."
+      "description": "Wie LaPeso Oy (LaplandStays) personenbezogene Daten verarbeitet. Newsletter-Anmeldungen, Analytics und Affiliate-Cookies. DSGVO-/ePrivacy-konform."
     },
     "ja": {
       "title": "プライバシーポリシー",
-      "description": "LaPeso Oy（LaplandStays）の個人データの取り扱い：ニュースレター登録、アナリティクス、アフィリエイトCookie。GDPR／ePrivacy準拠。"
+      "description": "LaPeso Oy（LaplandStays）の個人データの取り扱い。ニュースレター登録、アナリティクス、アフィリエイトCookie。GDPR／ePrivacy準拠。"
     },
     "es": {
       "title": "Política de privacidad",
-      "description": "Cómo trata LaPeso Oy (LaplandStays) los datos personales: suscripciones al boletín, analítica y cookies de afiliados. Conforme al RGPD y ePrivacy."
+      "description": "Cómo trata LaPeso Oy (LaplandStays) los datos personales. Suscripciones al boletín, analítica y cookies de afiliados. Conforme al RGPD y ePrivacy."
     },
     "pt-BR": {
       "title": "Política de privacidade",
-      "description": "Como a LaPeso Oy (LaplandStays) trata dados pessoais: inscrições na newsletter, analytics e cookies de afiliados. Em conformidade com GDPR/ePrivacy."
+      "description": "Como a LaPeso Oy (LaplandStays) trata dados pessoais. Inscrições na newsletter, analytics e cookies de afiliados. Em conformidade com GDPR/ePrivacy."
     },
     "zh-CN": {
       "title": "隱私權政策",
-      "description": "LaPeso Oy（LaplandStays）如何處理個人資料：電子報訂閱、分析及聯盟 Cookie。符合 GDPR/ePrivacy。我們通過 Google Analytics 4 收集假名化的訪問分析資料。"
+      "description": "LaPeso Oy（LaplandStays）如何處理個人資料。電子報訂閱、分析及聯盟 Cookie。符合 GDPR/ePrivacy。我們通過 Google Analytics 4 收集假名化的訪問分析資料。"
     },
     "ko": {
       "title": "개인정보 처리방침",
-      "description": "LaPeso Oy(LaplandStays)의 개인정보 처리: 뉴스레터 신청, 분석 및 제휴 쿠키. GDPR/ePrivacy 준수."
+      "description": "LaPeso Oy(LaplandStays)의 개인정보 처리. 뉴스레터 신청, 분석 및 제휴 쿠키. GDPR/ePrivacy 준수."
     },
     "fr": {
       "title": "Politique de confidentialité",
-      "description": "Comment LaPeso Oy (LaplandStays) traite les données personnelles : inscriptions à la newsletter, analytics et cookies d'affiliation. Conforme RGPD/ePrivacy."
+      "description": "Comment LaPeso Oy (LaplandStays) traite les données personnelles. Inscriptions à la newsletter, analytics et cookies d'affiliation. Conforme RGPD/ePrivacy."
     },
     "it": {
       "title": "Informativa sulla privacy",
-      "description": "Come LaPeso Oy (LaplandStays) tratta i dati personali: iscrizioni alla newsletter, analytics e cookie di affiliazione. Conforme a GDPR/ePrivacy."
+      "description": "Come LaPeso Oy (LaplandStays) tratta i dati personali. Iscrizioni alla newsletter, analytics e cookie di affiliazione. Conforme a GDPR/ePrivacy."
     },
     "nl": {
       "title": "Privacybeleid",
-      "description": "Hoe LaPeso Oy (LaplandStays) persoonsgegevens verwerkt: nieuwsbriefinschrijvingen, analytics en affiliate-cookies. AVG-/ePrivacy-conform."
+      "description": "Hoe LaPeso Oy (LaplandStays) persoonsgegevens verwerkt. Nieuwsbriefinschrijvingen, analytics en affiliate-cookies. AVG-/ePrivacy-conform."
     },
     "sv": {
       "title": "Integritetspolicy",
-      "description": "Hur LaPeso Oy (LaplandStays) behandlar personuppgifter: nyhetsbrevsanmälningar, analys och affiliatecookies. Följer GDPR/ePrivacy."
+      "description": "Hur LaPeso Oy (LaplandStays) behandlar personuppgifter. Nyhetsbrevsanmälningar, analys och affiliatecookies. Följer GDPR/ePrivacy."
     }
   },
   "/terms": {
     "en": {
       "title": "Terms of Use",
-      "description": "Terms of use for laplandstays.com: an editorial affiliate travel guide operated by LaPeso Oy. Bookings are handled by partner platforms, not by us."
+      "description": "Terms of use for laplandstays.com. An editorial affiliate travel guide operated by LaPeso Oy. Bookings are handled by partner platforms, not by us."
     },
     "fi": {
       "title": "Käyttöehdot",
-      "description": "Laplandstays.comin käyttöehdot: LaPeso Oy:n ylläpitämä toimituksellinen affiliate-matkaopas. Varaukset hoitavat kumppanialustat, eivät me."
+      "description": "Laplandstays.comin käyttöehdot. LaPeso Oy:n ylläpitämä toimituksellinen affiliate-matkaopas. Varaukset hoitavat kumppanialustat, eivät me."
     },
     "de": {
       "title": "Nutzungsbedingungen",
-      "description": "Nutzungsbedingungen für laplandstays.com: ein redaktioneller Affiliate-Reiseführer von LaPeso Oy. Buchungen laufen über Partnerplattformen, nicht über uns."
+      "description": "Nutzungsbedingungen für laplandstays.com. Ein redaktioneller Affiliate-Reiseführer von LaPeso Oy. Buchungen laufen über Partnerplattformen, nicht über uns."
     },
     "ja": {
       "title": "利用規約",
-      "description": "laplandstays.comの利用規約：LaPeso Oyが運営する編集型アフィリエイト旅行ガイド。予約は当サイトではなく提携プラットフォームが取り扱います。"
+      "description": "laplandstays.comの利用規約。LaPeso Oyが運営する編集型アフィリエイト旅行ガイド。予約は当サイトではなく提携プラットフォームが取り扱います。"
     },
     "es": {
       "title": "Términos de uso",
-      "description": "Términos de uso de laplandstays.com: una guía de viaje editorial de afiliados operada por LaPeso Oy."
+      "description": "Términos de uso de laplandstays.com. Una guía de viaje editorial de afiliados operada por LaPeso Oy."
     },
     "pt-BR": {
       "title": "Termos de uso",
-      "description": "Termos de uso do laplandstays.com: um guia de viagem editorial de afiliados operado pela LaPeso Oy."
+      "description": "Termos de uso do laplandstays.com. Um guia de viagem editorial de afiliados operado pela LaPeso Oy."
     },
     "zh-CN": {
       "title": "使用條款",
-      "description": "laplandstays.com 使用條款：由 LaPeso Oy 營運的編輯型聯盟旅行指南。預訂由合作平臺處理，而非本站。訪問或使用本網站，即表示您同意本條款。"
+      "description": "laplandstays.com 使用條款。由 LaPeso Oy 營運的編輯型聯盟旅行指南。預訂由合作平臺處理，而非本站。訪問或使用本網站，即表示您同意本條款。"
     },
     "ko": {
       "title": "이용약관",
-      "description": "laplandstays.com 이용약관: LaPeso Oy가 운영하는 에디토리얼 제휴 여행 가이드입니다. 예약은 저희가 아닌 파트너 플랫폼에서 처리합니다."
+      "description": "laplandstays.com 이용약관. LaPeso Oy가 운영하는 에디토리얼 제휴 여행 가이드입니다. 예약은 저희가 아닌 파트너 플랫폼에서 처리합니다."
     },
     "fr": {
       "title": "Conditions d'utilisation",
-      "description": "Conditions d'utilisation de laplandstays.com : un guide de voyage éditorial affilié exploité par LaPeso Oy."
+      "description": "Conditions d'utilisation de laplandstays.com. Un guide de voyage éditorial affilié exploité par LaPeso Oy."
     },
     "it": {
       "title": "Termini di utilizzo",
-      "description": "Termini di utilizzo di laplandstays.com: una guida di viaggio editoriale in affiliazione gestita da LaPeso Oy."
+      "description": "Termini di utilizzo di laplandstays.com. Una guida di viaggio editoriale in affiliazione gestita da LaPeso Oy."
     },
     "nl": {
       "title": "Gebruiksvoorwaarden",
-      "description": "Gebruiksvoorwaarden van laplandstays.com: een redactionele affiliate-reisgids beheerd door LaPeso Oy. Boekingen lopen via partnerplatforms, niet via ons."
+      "description": "Gebruiksvoorwaarden van laplandstays.com. Een redactionele affiliate-reisgids beheerd door LaPeso Oy. Boekingen lopen via partnerplatforms, niet via ons."
     },
     "sv": {
       "title": "Användarvillkor",
-      "description": "Användarvillkor för laplandstays.com: en redaktionell affiliate-reseguide som drivs av LaPeso Oy. Bokningar hanteras av partnerplattformar, inte av oss."
+      "description": "Användarvillkor för laplandstays.com. En redaktionell affiliate-reseguide som drivs av LaPeso Oy. Bokningar hanteras av partnerplattformar, inte av oss."
     }
   }
 }

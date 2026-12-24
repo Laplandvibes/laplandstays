@@ -1,12 +1,12 @@
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import SEO from '../components/SEO'
 import { localizeArticle } from '../lib/jsonLd'
 import AffiliateDisclosure from '../components/AffiliateDisclosure'
 import Newsletter from '../components/Newsletter'
 import PageBreadcrumb from '../components/PageBreadcrumb'
-import { buildLomarengasUrl, buildAffiliateUrl, propertyLodgingLink, type StayDates } from '../lib/affiliate'
-import StayDateBar, { defaultStayDates } from '../components/StayDateBar'
+import { buildLomarengasUrl, buildAffiliateUrl, propertyLodgingLink } from '../lib/affiliate'
+import StayDateBar from '../components/StayDateBar'
+import { useMatkapaivat } from '../lib/matkapaivat'
 import { PROPERTY_BOOKING } from '../data/propertyBooking'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath } from '../i18n/useLang'
@@ -216,7 +216,7 @@ const BOOKING_ROWS = [
 export default function Igloos() {
   const lang = useLang()
   const to = useLocalePath()
-  const [dates, setDates] = useState<StayDates>(() => defaultStayDates())
+  const [valitutPaivat, setDates, dates] = useMatkapaivat()
 
   const mokkiHref = buildLomarengasUrl('lapland', 'iglu_mokki_lappi', lang)
   const ctaMokkiHref = buildLomarengasUrl('lapland', 'iglu_cta_mokki', lang)
@@ -260,7 +260,7 @@ export default function Igloos() {
                 <h2>Levi, Saariselkä, Rovaniemi ja Kilpisjärvi</h2>
                 <p>Iglut eivät ole hiihtokeskusten keskustoissa vaan niiden laidoilla, jossa taivas on pimeä. Nämä neljä suuntaa kattavat valtaosan Lapin iglumajoituksesta.</p>
               </div>
-              <StayDateBar value={dates} onChange={setDates} />
+              <StayDateBar value={valitutPaivat} onChange={setDates} />
               <div className="st-suunnat">
                 {LOCATIONS.map((loc) => (
                   <article key={loc.name}>
