@@ -2,8 +2,8 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Redaktionell policy, så granskar vi",
-    "description": "Så verifierar LaplandStays priser, namnger boenden, förblir oberoende av affiliatepartner och hanterar rättelser. Våra redaktionella riktlinjer."
+    "title": "Redaktionell policy. Var priser och uppgifter kommer ifrån",
+    "description": "Priserna kommer från bokningstjänsterna och boendena, vi skriver inga egna nattpriser. Läs om våra källor, provisionen och hur vi rättar fel."
   },
   "ui": {
     "eyebrow": "Redaktion",

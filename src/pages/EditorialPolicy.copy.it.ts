@@ -2,8 +2,8 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Codice editoriale, come verifichiamo",
-    "description": "Come LaplandStays verifica le tariffe, cita gli alloggi per nome, mantiene l'indipendenza dai partner e gestisce le correzioni."
+    "title": "Codice editoriale. Da dove arrivano prezzi e dati",
+    "description": "I prezzi arrivano dai servizi di prenotazione e dalle strutture, non da noi. Scopra le fonti, come guadagniamo la commissione e come correggiamo gli errori."
   },
   "ui": {
     "eyebrow": "Redazione",

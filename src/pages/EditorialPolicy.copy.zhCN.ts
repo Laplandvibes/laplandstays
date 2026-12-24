@@ -2,12 +2,12 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "編輯政策。我們如何核實",
-    "description": "芬蘭拉普蘭住宿指南LaplandStays的編輯標準。我們如何核實價格、點名住宿、維持聯盟獨立性，以及如何處理勘誤。"
+    "title": "編輯政策，價格與資訊來源",
+    "description": "價格來自預訂服務與住宿業者，我們不刊登自訂的每晚房價。這裡說明資訊來源、佣金如何運作，以及發現錯誤時我們如何更正。"
   },
   "ui": {
     "eyebrow": "編輯",
-    "h1": "編輯政策。我們如何核實",
+    "h1": "編輯政策",
     "intro": "這是LaplandStays的運作方式。您可以在此了解價格從何而來、我們如何獲得收入，以及內容有誤時怎麼處理。",
     "principlesEyebrow": "四項原則",
     "principlesH2": "您可以期待的",

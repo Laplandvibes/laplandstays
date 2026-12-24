@@ -29,7 +29,7 @@ import {
   googleReviewsUrl,
   formatRating,
   formatReviewCount,
-  formatVerifiedDate,
+  verifiedText,
   type RankableProperty,
 } from '../data/properties'
 import { useCopy } from '../locales/copy'
@@ -56,7 +56,7 @@ export default function GoogleRatingRow({
   const countText = formatReviewCount(reviewCount, lang)
   const line = e.ratingLine.replace('{r}', ratingText).replace('{n}', countText)
   const verified = lastVerified
-    ? e.verifiedOn.replace('{d}', formatVerifiedDate(lastVerified, lang))
+    ? verifiedText(e.verifiedOn, lastVerified, lang)
     : null
 
   // "Google 4,6 (1 234 arvostelua)": suluissa, koska pilkku sekoittuisi desimaalipilkkuun.

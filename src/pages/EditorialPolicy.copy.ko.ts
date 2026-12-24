@@ -2,8 +2,8 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "편집 방침. 검증 방법",
-    "description": "LaplandStays가 요금을 검증하고 숙소를 실명으로 다루며 제휴 독립성을 유지하고 정정을 처리하는 방법. 라플란드 숙박 가이드의 편집 기준."
+    "title": "편집 방침, 요금과 정보의 출처",
+    "description": "요금은 예약 서비스와 숙소에서 가져오며 자체 1박 요금은 싣지 않습니다. 정보 출처, 제휴 수수료 방식, 오류를 바로잡는 방법을 알려 드립니다."
   },
   "ui": {
     "eyebrow": "편집",

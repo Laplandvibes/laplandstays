@@ -2,8 +2,8 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Política editorial, como verificamos",
-    "description": "Como o LaplandStays verifica preços, nomeia hospedagens, mantém independência de afiliados e trata correções. Padrões editoriais do guia de hospedagem."
+    "title": "Política editorial. De onde vêm preços e informações",
+    "description": "Os preços vêm dos serviços de reserva e das hospedagens, nunca de nós. Veja nossas fontes, como ganhamos comissão e como corrigimos erros."
   },
   "ui": {
     "eyebrow": "Editorial",

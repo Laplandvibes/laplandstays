@@ -2,12 +2,12 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "編集方針。検証の進め方",
-    "description": "LaplandStaysが料金をどう検証し、施設をどう名指しで扱い、アフィリエイトの独立性をどう保ち、訂正にどう対応するか。LaplandStays宿泊ガイドの編集基準。"
+    "title": "編集方針｜料金と情報の出どころ",
+    "description": "料金は予約サービスと宿泊施設のもので、当サイト独自の1泊料金は載せていません。情報源、紹介手数料の仕組み、誤りの訂正方法をまとめています。"
   },
   "ui": {
     "eyebrow": "編集方針",
-    "h1": "編集方針。検証の進め方",
+    "h1": "編集方針",
     "intro": "LaplandStaysの運営方針です。料金の出どころ、収入の仕組み、誤りがあったときの対応をご説明します。",
     "principlesEyebrow": "4つの原則",
     "principlesH2": "ご期待いただけること",

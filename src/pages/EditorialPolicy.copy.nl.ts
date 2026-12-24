@@ -2,8 +2,8 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Redactionele code, hoe wij verifiëren",
-    "description": "Hoe LaplandStays tarieven verifieert, accommodaties bij naam noemt, partneronafhankelijkheid bewaart en correcties afhandelt."
+    "title": "Redactionele code. Waar prijzen en gegevens vandaan komen",
+    "description": "Prijzen komen van de boekingsdiensten en de accommodaties, nooit van ons. Lees hoe wij commissie verdienen en hoe wij fouten herstellen."
   },
   "ui": {
     "eyebrow": "Redactie",

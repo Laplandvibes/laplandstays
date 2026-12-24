@@ -34,7 +34,7 @@ const COPY = {
     items: [
       {
         tag: 'Hiljaisuus',
-        headline: 'Ei huminaa. Ei liikennettä. Ei naapuria.',
+        headline: 'Ei\u00a0huminaa. Ei\u00a0liikennettä. Ei\u00a0naapuria.',
         body: 'Astut pimeällä terassille ja maailma pysähtyy. Lumi narskuu askelten alla, kaukana katuvaloista taivas on sakeanaan tähtiä, ja hiljaisuus on niin täydellinen, että korvissa soi. Ensimmäisenä iltana sitä melkein säikähtää. Kolmantena et halua siitä enää luopua.',
       },
       {

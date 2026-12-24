@@ -2,8 +2,8 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Charte éditoriale, comment nous vérifions",
-    "description": "Comment LaplandStays vérifie les tarifs, nomme les hébergements, garde son indépendance vis-à-vis des partenaires et corrige les erreurs."
+    "title": "Charte éditoriale. D’où viennent les prix et les infos",
+    "description": "Les prix viennent des services de réservation et des hébergements, jamais de nous. Découvrez nos sources, notre commission et la correction des erreurs."
   },
   "ui": {
     "eyebrow": "Rédaction",

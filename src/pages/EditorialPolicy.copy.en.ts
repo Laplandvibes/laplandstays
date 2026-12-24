@@ -2,8 +2,8 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Editorial Policy, How We Test",
-    "description": "How LaplandStays verifies prices, names properties, stays affiliate-independent and handles corrections, editorial standards for our Lapland stays guide."
+    "title": "Editorial Policy. Where Prices and Facts Come From",
+    "description": "Prices come from the booking services and the properties, never from us. See our sources, how we earn a commission and how we correct mistakes."
   },
   "ui": {
     "eyebrow": "Editorial",

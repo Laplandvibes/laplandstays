@@ -394,7 +394,13 @@ export function editorialPickNote(
 ): string | undefined {
   if (!pick) return undefined;
   if (!pick.lastVerified) return e.pickReason;
-  return `${e.pickReason} · ${e.verifiedOn.replace("{d}", formatVerifiedDate(pick.lastVerified, lang))}`;
+  return `${e.pickReason} · ${verifiedText(e.verifiedOn, pick.lastVerified, lang)}`;
+}
+
+/** "tarkistettu 6.10.2026" pienellä alkukirjaimella, koska se on aina rivin tai virkkeen loppuosa. */
+export function verifiedText(template: string, date: string, lang: Lang): string {
+  const t = template.replace("{d}", formatVerifiedDate(date, lang));
+  return t.charAt(0).toLocaleLowerCase(lang) + t.slice(1);
 }
 
 /** Site locale → BCP-47 tag, for Intl number/date formatting. */
