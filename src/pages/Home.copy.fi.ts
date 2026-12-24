@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Mitä lasi-iglu Lapissa maksaa yöltä?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Se riippuu kohteesta ja viikosta. Rovaniemen Nova Skyland on lasi-iglujen edullisinta päätä, Levin Iglut, Star Arctic ja Aurora Village Ivalossa asettuvat keskelle ja Kakslauttanen Arctic Resort kalleimmaksi. Revontulisesonki on kaikkialla kallein jakso. Emme kirjoita tähän yöhintaa, koska se muuttuu päivämäärän mukaan. Omien öidesi hinnan näet varaussivulta."
+          "text": "Se riippuu paikasta ja viikosta. Rovaniemen Nova Skyland on lasi-igluista edullisimmasta päästä, Levin Iglut, Star Arctic ja Aurora Village Ivalossa ovat keskitasoa ja Kakslauttanen kalleimpia. Talvikuukaudet ovat kaikkialla kalleimmat. Emme kirjoita tähän hintaa, koska se muuttuu päivittäin. Näet sen varauspalvelusta omille päivillesi."
         }
       },
       {
@@ -23,15 +23,15 @@ const copy: PageCopy = {
         "name": "Mikä on paras paikka nähdä revontulet Lapissa?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Mitä pohjoisemmas menet, sitä useammin revontulet näkyvät. Saariselkä ja Inari sijaitsevat revontuliovaalin alueella, ja revontulia voi nähdä siellä noin 200 yönä vuodessa. Pimeimmän ja avarimman taivaan saat revontulimökeistä Saariselällä (Kakslauttanen, Muotka, Star Arctic) tai Inarijärven suunnalla (Nellim, Aurora Village Ivalo)."
+          "text": "Mitä pohjoisemmas menet, sitä useammin revontulet näkyvät. Saariselällä ja Inarissa niitä esiintyy noin 200 yönä vuodessa, ja ne näkee, kun taivas on selkeä. Pimeintä on kylien ulkopuolella, esimerkiksi Kakslauttasessa, Muotkassa ja Star Arcticissa Saariselän suunnalla tai Nellimissä Inarijärven rannalla."
         }
       },
       {
         "@type": "Question",
-        "name": "Paljonko edullisin Lapin majoitus maksaa?",
+        "name": "Mikä on edullisin tapa yöpyä Lapissa?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Edullisinta päätä ovat Lapland Hotels ja mökkiketjut, joilla on huoneita ja huoneistoja Levillä, Ylläksellä, Saariselällä ja Rovaniemellä. Harriniva Muoniossa asettuu juuri niiden yläpuolelle. Revontulimökit, kuten Apukka Resort ja Arctic SnowHotel, halpenevat selvästi huippuviikkojen ulkopuolella. Syksy elokuun lopulta alkaen ja huhtikuu maksavat samasta mökistä vähemmän kuin joulu tai helmikuu."
+          "text": "Edullisimpia ovat hotellihuoneet ja pienet huoneistot, esimerkiksi Lapland Hotelsin hotelleissa Levillä, Ylläksellä, Saariselällä ja Rovaniemellä. Harriniva Muoniossa on hieman kalliimpi. Syksyllä ja huhtikuussa sama mökki maksaa vähemmän kuin jouluna tai helmikuussa."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "Mikä on paras aika nähdä revontulet Lapin mökistä?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Revontulisesonki kestää Suomen Lapissa elokuun lopusta huhtikuun alkuun. Tasaisimmin revontulia näkyy pimeimpinä kuukausina marraskuusta helmikuuhun. Revontulihälytyksellä varustetut kohteet herättävät vain, kun taivas on selkeä ja revontulet oikeasti syttyvät. Pilvisinä öinä saat nukkua rauhassa."
+          "text": "Revontulikausi kestää Lapissa elokuun lopusta huhtikuun alkuun. Pimeintä on marraskuusta helmikuuhun. Monessa lasi-iglussa ja erämaahotellissa on revontulihälytys, joka herättää vain, kun taivas on selkeä ja revontulet näkyvät. Pilvisenä yönä saat nukkua."
         }
       },
       {
@@ -47,7 +47,7 @@ const copy: PageCopy = {
         "name": "Onko Lapin mökeissä ja lasi-igluissa omat saunat?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Kyllä. Lähes jokaisessa Lapin mökissä, huvilassa ja chalet-kohteessa on oma sauna, joko puu- tai sähkölämmitteinen, tai molemmat. Monissa rantakohteissa (Muotka, Nellim, Ylläksen rantamökit) saunasta pääsee suoraan järvelle avantouintiin."
+          "text": "Mökeissä ja huviloissa on lähes aina oma sauna, joko puu- tai sähkölämmitteinen. Lasi-igluissa oma sauna on harvinaisempi, ja usein käytössä on yhteinen sauna. Muotkassa, Nellimissä ja monessa Ylläksen rantamökissä pääsee saunasta suoraan avantoon."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Mikä Lapin kohde on paras ensikertalaiselle?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi on helpoin aloituskohde. Kittilään on suorat talvilennot, ravintolat ja kaupat ovat kävelymatkan päässä, keskustassa on Lapland Hotelsin huoneita ja huoneistoja, ja koko safarivalikoima lähtee suoraan kylästä. Ylläs on hiljaisempi ja luontopainotteisempi. Saariselkä ja Inari sopivat parhaiten niille, jotka haluavat syvemmälle erämaahan ja laajimpaan lasi-igluvalikoimaan."
+          "text": "Levi on helpoin. Kittilään lennetään talvella suoraan monesta kaupungista, ja ravintolat, kaupat ja safarit ovat kävelymatkan päässä. Ylläs on rauhallisempi. Saariselkä ja Inari sopivat, jos haluat syvemmälle erämaahan tai nukkua lasikaton alla."
         }
       }
     ]

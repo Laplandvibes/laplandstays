@@ -246,7 +246,7 @@ const ko: GlassIgloosCopy = {
     linkLabel: '라플란드 지역별 코티지',
   },
 
-  accessEyebrow: '가는 법',
+  accessEyebrow: '',
   accessH2: '항공편, 야간열차, 공항 트랜스퍼로 가는 법',
   access: [
     [

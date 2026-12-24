@@ -23,7 +23,7 @@ import { sido } from './osat/apu'
  */
 const L: Record<Lang, { heading: string; blurb: string; cta: string }> = {
   'en':    { heading: 'Things to do near your stay', blurb: 'Husky safaris, aurora hunts and snowmobile tours, book top-rated Lapland experiences from trusted local operators.', cta: 'Browse activities' },
-  'fi':    { heading: 'Tekemistä majoituksesi lähellä', blurb: 'Husky-safarit, revontuliretket ja moottorikelkkasafarit, varaa Lapin suosituimmat elämykset luotettavilta paikallisilta toimijoilta.', cta: 'Selaa aktiviteetteja' },
+  'fi':    { heading: 'Tekemistä majoituksesi lähellä', blurb: 'Huskysafarit, revontuliretket ja moottorikelkkasafarit paikallisilta yrityksiltä.', cta: 'Selaa aktiviteetteja' },
   'de':    { heading: 'Aktivitäten in der Nähe Ihrer Unterkunft', blurb: 'Husky-Safaris, Polarlichtjagden und Schneemobiltouren, buchen Sie top bewertete Lappland-Erlebnisse lokaler Anbieter.', cta: 'Aktivitäten entdecken' },
   'ja':    { heading: '宿泊先周辺のアクティビティ', blurb: 'ハスキーサファリ、オーロラ鑑賞、スノーモービルツアーなど、ラップランドの人気体験を信頼できる現地事業者から予約できます。', cta: 'アクティビティを見る' },
   'es':    { heading: 'Qué hacer cerca de su alojamiento', blurb: 'Safaris en trineo de huskies, cazas de auroras y excursiones en motonieve: reserve las mejores experiencias de Laponia con operadores locales de confianza.', cta: 'Ver actividades' },

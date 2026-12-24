@@ -59,7 +59,7 @@ const copy: PageCopy = {
         "body": "Lentokenttäbussi maksaa Kittilästä 13 €, Ivalosta 15 € ja Rovaniemeltä 8 €. Kerromme myös, millä tuntureilla pääsee suksilla ovelle, mistä järven yli näkee pohjoiseen ja mitkä kuukaudet täyttyvät ensin."
       }
     ],
-    "ctaH2": "Valmis kun olet",
+    "ctaH2": "Etsi oma majoituksesi",
     "ctaLead": "Aloita kohteesta, joka sopii matkaasi, tai vertaa neljää majoitustyyppiä.",
     "ctaPrimary": "Selaa majoitustyyppejä",
     "ctaSecondary": "Milloin matkustaa"

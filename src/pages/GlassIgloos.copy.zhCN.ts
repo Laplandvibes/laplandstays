@@ -62,8 +62,8 @@ const zhCN: GlassIgloosCopy = {
   kidsNote:
     '帶孩子出遊時，最需要留意的是冰雪飯店：Arctic SnowHotel不建議未滿5歲的兒童在雪屋客房過夜。玻璃屋是有暖氣的房間，但年齡規定以及孩子能否與大人同床，各度假村不同，訂房時請先詢問。',
 
-  seasonEyebrow: '玻璃屋季節始於黑夜，而非白雪',
-  seasonH2: '季節',
+  seasonEyebrow: '季節',
+  seasonH2: '玻璃屋季節始於黑夜，而非白雪',
   seasonBody: [
     '玻璃屋的季節跟著漆黑的夜晚走，而不是跟著雪。依本站的逐月指南，極光季從9月延續到4月，部分度假村也配合這段期間開放：Levin Iglut和Arctic SnowHotel的玻璃屋都從9月1日開始營業。只有冰雪飯店要等到12月15日。',
     '所以不必等到下雪。9月和10月，秋色與當季最早的極光之夜同時登場，而且還訂得到房。6月到7月中旬太陽不會落下，完全看不到極光。夏天躺在玻璃屋頂下，看到的是午夜陽光，那是另一種體驗，但多半不是您此行想要的。',
@@ -248,7 +248,7 @@ const zhCN: GlassIgloosCopy = {
     linkLabel: '依地區瀏覽拉普蘭木屋',
   },
 
-  accessEyebrow: '如何抵達',
+  accessEyebrow: '',
   accessH2: '如何搭飛機、夜車與接駁車前往',
   access: [
     [

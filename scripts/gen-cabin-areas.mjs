@@ -51,6 +51,7 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { AREAS, MUNI, REFS, slugOf, idOf, nearestRef } from './cabin-areas.config.mjs';
 
+import { mokinNimi } from '../src/lib/mokinNimi.ts';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SITE = resolve(HERE, '..');
 // `--src <dump>` reads a dump written elsewhere (a copy of sync_lomarengas_feed.mjs run outside
@@ -210,7 +211,7 @@ const textFor = (area, rows, split) => {
     gen[lang][area] = {
       title: NAME[area][lang],
       intro: split && HEAD_AREA[area] ? HEAD_AREA[area][lang](NAME[area][lang], split.near, split.far) : HEAD[lang](NAME[area][lang], rows.length),
-      lines: rows.slice(0, 60).map((c) => LINE[lang](c)),
+      lines: rows.slice(0, 60).map((c) => LINE[lang]({ ...c, name: mokinNimi(c.name) })),
     };
   }
 };

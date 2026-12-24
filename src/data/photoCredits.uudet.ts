@@ -301,6 +301,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Bike to ski trip in Ylläs area, Finland', paikka Ylläsjärvi, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7M4, 1/1600 s, f/4,5, ISO 50. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6544 x 4363 katsottu isona ja 100 %: etualan hiihtäjä (kasvot osin näkyvissä) ja kaksi muuta hiihtäjää on rajattu kokonaan pois. Tunturin nimeä kuvaaja ei kerro. claim: VAPAA, varattu.",
     },
   },
+  'rovaniemi-joulupukki': {
+    place: { latin: "Joulupukin Pajakylä, napapiiri, Rovaniemi" },
+    receipt: {
+      source: "Unsplash", id: "h0dtzZLRJBs", url: "https://unsplash.com/photos/brown-wooden-bench-on-snow-covered-ground-h0dtzZLRJBs", license: "Unsplash License", author: "66 north", date: "julkaistu 2020-05-09",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Tietokoneen yläkuva (768, 1920 ja 2560), SAMA valokuva kuin avaimella rovaniemi-pajakyla, josta käytetään vain puhelinversiota: kaksi rajausta samasta kuvasta samalle paikalle, ei kahta eri käyttöä. Rajaus x 0,452-1,0, y 0,205-0,667 (3420 x 1923 px): iso mökki on kokonaan pois, vasempaan reunaan jää vain puunrunko. Pieni mökki on kuvan yläosassa kohdassa x noin 38-51 %, lyhdyt alareunassa vasemmalla ja keskellä, oikealla puolella on lumista metsää ja riukuaitaa, ei rakennusta. Pieni mökki ei ole valaistu. Kuvan tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Napapiiri, Rovaniemi, Finland (66.5440, 25.8443), kamera Canon EOS 6D Mark II. Vapaata kuvaa, jossa Pajakylän rakennus olisi oikealla puoliskolla, ei löytynyt: omat talvikuvat 30.11.2026 ovat enintään 1600 px leveitä ja videot 576 px, ja vapaat päärakennuskuvat ovat VARATTU muille sivustoille. claim: varattu avaimen rovaniemi-pajakyla yhteydessä.",
+    },
+  },
   'rovaniemi-pajakyla': {
     place: { latin: "Joulupukin Pajakylä, napapiiri, Rovaniemi" },
     receipt: {

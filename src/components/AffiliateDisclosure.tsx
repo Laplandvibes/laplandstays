@@ -10,8 +10,8 @@ interface AffiliateDisclosureProps {
 
 const TEXT: Record<Lang, { compact: string; full: string }> = {
   fi: {
-    compact: 'Kumppanuuslinkkejä. Saamme pienen provision varauksistasi ilman lisäkustannuksia sinulle.',
-    full: 'Tämä sivu sisältää kumppanuuslinkkejä. Kun varaat näiden kautta, saamme pienen provision ilman lisäkustannuksia sinulle.',
+    compact: 'Kumppanuuslinkkejä. Saamme varauksestasi pienen provision, eikä se maksa sinulle mitään.',
+    full: 'Sivulla on kumppanuuslinkkejä. Kun varaat niiden kautta, saamme pienen provision, eikä se maksa sinulle mitään.',
   },
   en: {
     compact: 'Affiliate links: we earn a small commission at no extra cost when you book.',

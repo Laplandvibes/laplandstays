@@ -92,40 +92,40 @@ Onward car hire is easy; the city is the logistical base for inland Lapland road
 }
 
 const fi: DestinationBody = {
-  tagline: 'Suomen Lapin pääkaupunki, Joulupukin Pajakylä, kaksi jokea ja suora pääsy revontulille täysipalvelukaupungista.',
-  description: `Rovaniemi on Suomen Lapin hallinnollinen pääkaupunki ja pääasiallinen kansainvälinen porttikaupunki. Kaupunki sijaitsee napapiirillä, Kemijoen ja Ounasjoen yhtymäkohdassa, ja asukkaita on noin 65 000. Se on eurooppalaisittain pieni kaupunki, mutta selvästi alueen suurin.
+  tagline: 'Lapin pääkaupunki, Joulupukin Pajakylä ja kaksi jokea. Palvelut ovat lähellä, ja revontulia varten riittää lyhyt ajomatka.',
+  description: `Rovaniemi on Lapin pääkaupunki ja useimpien ensimmäinen pysähdys pohjoisessa. Kaupunki on lähellä napapiiriä Kemijoen ja Ounasjoen yhtymäkohdassa, ja asukkaita on noin 65 000.
 
-Yhdistelmä on epätavallinen. Täällä on toimiva pohjoinen kaupunki ravintoloineen, Arktikum-tiedemuseo ja Aallon suunnittelema kuntahallinnon arkkitehtuuri, ja niiden rinnalla alkuperäinen Joulupukin Pajakylä napapiirin linjalla ja mökkialueet lyhyen ajomatkan päässä. Matkailijoille, jotka haluavat revontulia ja erämaata mutta myös lentää kotiin suuren lentokentän kautta, Rovaniemi on luonnollinen tukikohta.`,
+Täältä löydät ravintolat, Arktikumin ja Alvar Aallon suunnitteleman kirjaston ja kaupungintalon. Joulupukin Pajakylä on napapiirillä noin 8 km keskustasta, ja mökkejä on lyhyen ajomatkan päässä. Jos haluat samalle matkalle revontulia, erämaata ja helpot lentoyhteydet, Rovaniemi on hyvä tukikohta.`,
   facts: [
     { label: 'Lähin lentokenttä', value: 'RVN 10 min' },
     { label: 'Väkiluku', value: '~65 000' },
-    { label: 'Napapiiri', value: 'Kulkee kaupungin läpi' },
+    { label: 'Napapiiri', value: '8 km keskustasta' },
     { label: 'Pajakylä', value: 'Auki ympäri vuoden' },
   ],
   highlights: [
-    { title: 'Joulupukin Pajakylä napapiirillä', body: 'Alkuperäinen Pajakylä. Valkoinen viiva merkitsee napapiirin kulun aukion poikki, ja Joulupukki pitää vastaanottoa vuoden jokaisena päivänä.' },
-    { title: 'Arktikum-museo', body: 'Suomen hienoin arktisen tieteen, saamelaiskulttuurin ja Lapin historian museo, 172 metrin lasiputki Ounasjoen rannalla, osoittamassa pohjoiseen.' },
-    { title: 'Ranuan eläinpuisto', body: '80 km ajomatka etelään. Yksi maailman pohjoisimmista eläinpuistoista, 50 arktista ja boreaalista lajia mukaan lukien Suomen ainoat jääkarhut sekä ahmoja ja ilveksiä.' },
-    { title: 'Ounasvaaran tunturi kaupungin sisällä', body: 'Hiihtomäki, alamäkipyöräpuisto ja revontulien näkölava, 10 minuuttia keskustasta autolla, ei kansallispuistoajoa tarvita.' },
-    { title: 'Lentoyhteydet', body: 'Rovaniemen lentokentällä on Lapin laajin talviverkosto, suorat lennot Lontooseen, Pariisiin, Frankfurtiin ja Wieniin sekä kymmeniä charter-reittejä.' },
-    { title: 'Joenvarsimökkivyöhykkeet', body: 'Kemijoen varrella ja Ounasvaaralla sijaitsevat kohteet tarjoavat revontulivalmiit pimeät taivaat 15 minuutin päässä ravintoloista ja kaupoista.' },
+    { title: 'Joulupukin Pajakylä napapiirillä', body: 'Valkoinen viiva näyttää, missä napapiiri kulkee aukion poikki. Joulupukki ottaa vieraita vastaan vuoden jokaisena päivänä.' },
+    { title: 'Arktikum', body: 'Tiedekeskus ja Lapin maakuntamuseo samassa talossa Ounasjoen rannalla. Rakennuksen tunnistaa 172 metrin lasikäytävästä, joka osoittaa pohjoiseen.' },
+    { title: 'Ranuan eläinpuisto', body: '80 km etelään. Puistossa on noin 50 pohjoista ja arktista eläinlajia, myös jääkarhuja, ahmoja ja ilveksiä.' },
+    { title: 'Ounasvaara kaupungin vieressä', body: 'Laskettelurinteet, ladut ja kesällä pyöräpuisto noin 10 minuutin ajomatkan päässä keskustasta. Näköalapaikalta katsotaan myös revontulia.' },
+    { title: 'Suorat lennot', body: 'Rovaniemen lentokentällä on Lapin laajin talviverkosto, suorat lennot Lontooseen, Pariisiin, Frankfurtiin ja Wieniin sekä kymmeniä charter-reittejä.' },
+    { title: 'Mökit jokivarressa', body: 'Kemijoen varren ja Ounasvaaran mökeissä taivas on pimeä, vaikka ravintoloihin ja kauppaan on vain 15 minuuttia.' },
   ],
-  whenToGo: `Syyskuun puoliväli–maaliskuun loppu on revontulisesonki. Marraskuu–helmikuu on syvintä talvea.
-Rovaniemellä ei ole varsinaista kaamosta. Aurinko nousee jouluaikaankin pariksi tunniksi, ja keskipäivä on pitkää sinistä hämärää.
-Kesä–heinäkuu antaa keskiyön auringon ja koskenlaskua Oikaraisenkoskella.`,
-  howToGet: `Lennä Rovaniemelle (RVN), sillä sen lentokentältä on Lapin parhaat yhteydet.
-VR liikennöi yöjunia Helsingistä autonkuljetuspalvelulla suoraan Rovaniemen asemalle.
-Jatkokulku vuokra-autolla on helppo. Kaupunki on sisämaa-Lapin automatkan logistinen tukikohta.`,
+  whenToGo: `Revontulia näkee syyskuusta maaliskuun loppuun. Marraskuusta helmikuuhun on pimeintä ja kylmintä.
+Varsinaista kaamosta Rovaniemellä ei ole. Jouluaikaankin aurinko nousee pariksi tunniksi, ja päivä on pitkää sinistä hämärää.
+Kesäkuussa ja heinäkuun alussa aurinko ei laske. Silloin voi laskea koskea Oikaraisenkoskella.`,
+  howToGet: `Lennä Rovaniemelle (RVN). Talvella sinne on Lapin kentistä eniten suoria lentoja.
+VR:n yöjuna tulee Helsingistä suoraan Rovaniemelle, ja auton saa mukaan junaan.
+Vuokra-autolla pääsee jatkamaan Leville, Ylläkselle, Pyhälle ja Saariselälle.`,
   stayTypes: [
-    'Joenvarsihirsimökit Kemijoen ja Ounasjoen varrella, 6–10 vierasta, sauna, takka, avoimet jokimaisemat.',
-    'Lasi-aurora-villat Joulupukin Pajakylän ympärillä, rakennettu napapiirikokemukseen taivaannäköalalla.',
-    'Design-huoneistot kaupungin keskustassa, kävelyetäisyydellä ravintoloista, tukikohta päiväretkisafariaikatauluille.',
-    'Ounasvaaran tunturin rinneasunnot, rinneasuminen talvella, polut kesällä, revontulihorisontti viiden minuutin päässä keskustasta.',
+    'Hirsimökit Kemijoen ja Ounasjoen varrella 6–10 hengelle. Sauna, takka ja näkymä joelle.',
+    'Lasikattoiset huoneet ja villat Joulupukin Pajakylän ympärillä. Revontulet näkee sängystä.',
+    'Hotellit ja huoneistot keskustassa. Ravintoloihin kävellään, ja safarit noutavat ovelta.',
+    'Ounasvaaran mökit ja hotellit viiden minuutin päässä keskustasta. Talvella rinteet, kesällä polut.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Yksi Suomen suurimmista hiihtokylistä, 2 tunnin ajomatka pohjoiseen.' },
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rauhallisempi tunturikohde, 2 tunnin ajomatkan päässä luoteessa.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti erämaahan, 3 tunnin ajomatkan päässä pohjoisessa.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Yksi Suomen suurimmista hiihtokeskuksista, 2 tunnin ajomatka pohjoiseen.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rauhallisempi tunturi, 2 tunnin ajomatka luoteeseen.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Urho Kekkosen kansallispuiston reunalla, 3 tunnin ajomatka pohjoiseen.' },
     { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Miten lasi-iglu, lumi-iglu ja igluhotelli eroavat ja missä iglut ovat.' },
     { name: 'Jää- ja lumihotellit', href: '/ice-hotels', blurb: 'Arctic SnowHotel Rovaniemen lähellä ja kaksi muuta paikkaa, joissa voi nukkua lumessa tänä talvena.' },
   ],
@@ -135,22 +135,22 @@ Jatkokulku vuokra-autolla on helppo. Kaupunki on sisämaa-Lapin automatkan logis
     { name: 'Kaikki Rovaniemen majoitukset', href: HOTEL_SEARCH_FOR('fi').rovaniemi, sid: 'destination_rovaniemi_all_search', note: 'Selaa kaikkia Rovaniemen hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Rovaniemen lentokentältä (RVN)', detail: 'Lentoja Helsingistä ympäri vuoden ja talvella Lontoosta, Pariisista, Barcelonasta ja Madridista. 10 km / 15 min kaupungin keskustaan.' },
-    { mode: 'bus', label: 'Lentokenttäbussi', detail: '8 € yhteen suuntaan · 15 min keskustaan · jokaisen lennon yhteydessä.' },
+    { mode: 'plane', label: 'Rovaniemen lentokentältä (RVN)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös Lontoosta, Pariisista, Barcelonasta ja Madridista. Keskustaan on 10 km eli noin 15 minuuttia.' },
+    { mode: 'bus', label: 'Lentokenttäbussi', detail: '8 € suuntaansa, keskustaan noin 15 minuuttia. Bussi odottaa jokaista lentoa.' },
     { mode: 'car', label: 'Taksi keskustaan', detail: '15–25 €. Useimmat keskustahotellit sisältävät kuljetuksen talvipaketteihin.' },
-    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna autonkuljetusvaihtoehdolla, noin 90 € makuupaikassa. Suosituin perhematkareitti.' },
+    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Helsingistä, makuupaikka noin 90 €. Auton saa mukaan, joten juna sopii hyvin perheille.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromRovaniemi,
     sid: 'destination_rovaniemi_cars_rvn',
     airport: 'Nouto Rovaniemen lentokentältä (RVN)',
-    blurb: '10 km kaupunkiin · Lapin helpoin nouto · saatavuus ympäri vuoden',
+    blurb: '10 km kaupunkiin · autoja ympäri vuoden.',
   },
   dayPlan: [
-    { day: '01', title: 'Saavu · Joulupukin Pajakylä', body: 'Lentokentältä on 10 km kaupunkiin. Jätä laukut, suuntaa suoraan Pajakylään (auki ympäri vuoden). Ylitä napapiirin viiva, lähetä kortti. Illallinen Niliissä keskustassa.' },
-    { day: '02', title: 'Husky + avantokellunta', body: 'Apukassa tai lähitilalla husky-safari (varaa etukäteen). Iltapäivällä avantokellunta kuivapuvussa Ounasjoella, yllättävän lämmin, täysin hiljainen. Revontuli-ikkuna Ounasvaaralta.' },
-    { day: '03', title: 'Arktikum + kaupunkikulttuuri', body: 'Puolipäivä Arktikumissa (saamelais- + Lapin-historian museo, kaunis lasikäytävä). Lounas kaupungissa. Iltapäivä vapaa, Lainion lumikylän päiväretki sesongissa.' },
-    { day: '04', title: 'Rauhallinen aamu · eteenpäin', body: 'Viimeinen sauna, aamiainen kaupungissa. Lennä kotiin Rovaniemeltä tai vuokraa auto ja aja 2 h pohjoiseen Leville toiselle etapille.' },
+    { day: '01', title: 'Saapuminen ja Joulupukin Pajakylä', body: 'Kentältä on 10 km kaupunkiin. Jätä laukut ja lähde suoraan Pajakylään. Astu napapiirin yli, lähetä kortti ja syö illalla keskustassa.' },
+    { day: '02', title: 'Huskysafari ja kellunta avannossa', body: 'Varaa huskysafari etukäteen esimerkiksi Apukasta. Iltapäivällä kellutaan kuivapuvussa jäisessä vedessä, eikä siinä palele. Illalla revontulia katsomaan Ounasvaaralle.' },
+    { day: '03', title: 'Arktikum ja kaupunki', body: 'Puoli päivää Arktikumissa ja lounas kaupungissa. Iltapäivä on vapaa, ja talvella ehtii päiväkäynnille lumihotelliin Lehtoahoon, jonne on 26 km.' },
+    { day: '04', title: 'Rauhallinen aamu ja lähtö', body: 'Viimeinen sauna ja aamiainen. Lennä kotiin Rovaniemeltä tai jatka vuokra-autolla Leville, jonne on kaksi tuntia.' },
   ],
   heroH1: 'Rovaniemen hotellit ja majoitus alueittain',
   seoTitle: 'Rovaniemen hotellit ja majoitus alueittain',
@@ -551,7 +551,7 @@ const ja: DestinationBody = {
   ],
   heroH1: 'ロヴァニエミのホテル',
   seoTitle: 'ロヴァニエミのホテル｜エリア別に選ぶ宿泊先',
-  seoDescription: 'ロヴァニエミのホテルをエリア別にまとめました。市中心部、オウナスヴァーラ山、北極圏線上のサンタクロース村、郊外の湖畔リゾートの4エリア20軒に加え、近郊のコテージやグラスイグルーも紹介しています。',
+  seoDescription: 'ロヴァニエミのホテルをエリア別にまとめました。市中心部、オウナスヴァーラ山、北極圏線上のサンタクロース村、郊外の湖畔リゾートの4エリア20軒に加え、近郊のコテージやガラスイグルーも紹介しています。',
 }
 
 const es: DestinationBody = {
@@ -620,7 +620,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
   ],
   guide: {
     eyebrow: 'Guía de cabañas',
-    h2: 'Cabañas en Rovaniemi: qué es un mökki y cuál le conviene',
+    h2: 'Cabañas en Rovaniemi, cuál le conviene',
     intro: `Los buscadores le enseñan cientos de "cabañas" en Rovaniemi, pero no le dicen lo único que de verdad decide la estancia: qué tipo de cabaña es, en qué zona está y qué incluye. Esta guía no es un listado, es el criterio de elección: la diferencia entre un mökki y un iglú de cristal, las cuatro zonas de Rovaniemi con sus distancias reales, cuándo hace falta coche y qué preguntar antes de pagar. Distancias y transporte comprobados el 15.8.2026 con fuentes oficiales.`,
     sections: [
       {

@@ -573,7 +573,7 @@ export default function DestinationPage(p: DestinationPageProps) {
         {/* GUIDE — optional per-locale long-form buying guide (2026-08-15). Renders only when the active locale's body provides `guide`.
             Links resolve via to() for own-site paths and plain hrefs for absolute network URLs. CTAs route through the Worker. */}
         {b.guide && (
-          <Osio otsikko={<Pari aihe={b.guide.eyebrow} lause={b.guide.h2} />} johdanto={b.guide.intro}>
+          <Osio otsikko={<Pari aihe={b.guide.h2} lause={b.guide.eyebrow} />} johdanto={b.guide.intro}>
             <div className="st-opas">
               {b.guide.sections.map((s) => {
                 const cta = s.cta && {

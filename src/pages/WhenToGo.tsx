@@ -149,7 +149,7 @@ export default function WhenToGo() {
           </div>
           <AffiliateDisclosure variant="compact" className="mt-4" />
           {/* E-E-A-T byline at the end of the page (never in the hero); pairs with the Article JSON-LD author entity above */}
-          <ReviewedBy date={REVIEWED_DATE.june2026[lang]} />
+          <ReviewedBy date={REVIEWED_DATE.december2026[lang]} />
         </Osio>
 
         <Newsletter />

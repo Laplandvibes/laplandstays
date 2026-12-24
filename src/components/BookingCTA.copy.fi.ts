@@ -1,9 +1,9 @@
 import type { Copy } from './BookingCTA.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Valmis kun olet',
+    eyebrow: 'Varaa ajoissa',
     h2: 'Revontulet eivät odota',
-    lead: 'Kakslauttasen ja Levin Iglutin lasi-iglut varataan 8–12 kuukautta etukäteen. Revontulimökit täyttyvät 4–6 kuukautta ennen sesongin huippua. Aloita haku nyt ja lukitse päivät alustalla johon jo luotat.',
+    lead: 'Kakslauttasen ja Levin Iglujen lasi-iglut varataan 8–12 kuukautta etukäteen, ja revontulimökit täyttyvät 4–6 kuukautta ennen talven vilkkaimpia viikkoja. Katso vapaat päivät nyt.',
     primaryCta: 'Katso hinnat ja saatavuus',
     secondaryCta: 'Aloita Leviltä',
     bestTimeLabel: 'Paras aika varata seuraava talvi on loppukesä',

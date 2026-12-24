@@ -15,7 +15,7 @@ const copy: PageCopy = {
 
     whyEyebrow: 'Miksi mökki',
     whyH2: 'Mitä mökki antaa, mitä hotelli ei voi',
-    whyLead: 'Mökkiin kuuluu oma rituaalinsa. Neljä syytä, miksi se voittaa hotellihuoneen viikon pohjoisreissulla:',
+    whyLead: 'Neljä syytä, miksi mökki voittaa hotellihuoneen viikon lomalla.',
     whyCards: [
       {
         title: 'Oma sauna',
@@ -37,8 +37,8 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Mistä me aloitamme haun',
     partnerH2: 'Mökkihaku Lomarenkaalla',
-    partnerBody: 'Lomarengas on suomalainen mökkivälittäjä, jolla on yli 8 000 lomakohdetta ympäri maan, Levin rinteiden hiihtomökeistä pohjoisen järvenrantamökkeihin. Kohteista näet kuvat, tarkan sijainnin ja viikkohinnat, ja jokaisen mökin tiedoissa lukee, mitä hintaan kuuluu.',
-    partnerNote: 'Alla olevat linkit vievät lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Jos varaat näiden linkkien kautta, LaplandStays saa kiinteän provision ilman lisäkustannuksia sinulle.',
+    partnerBody: 'Lomarengas on suomalainen mökkivälittäjä, jolla on kohteita ympäri maan, Levin rinteiden hiihtomökeistä pohjoisen järvenrantamökkeihin. Kohteista näet kuvat, tarkan sijainnin ja viikkohinnat, ja jokaisen mökin tiedoissa lukee, mitä hintaan kuuluu.',
+    partnerNote: 'Linkit vievät lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Kun varaat niiden kautta, LaplandStays saa provision, eikä se maksa sinulle mitään.',
     partnerCta: 'Selaa Lapin mökkejä',
 
     areasEyebrow: 'Neljä klassikkoa',
@@ -60,7 +60,7 @@ const copy: PageCopy = {
       {
         name: 'Ylläs',
         tagline: 'Hiljainen tunturimaa',
-        body: 'Suomen pisimmät rinteet yhdellä tunturilla, kaksi leppoisaa kylää (Äkäslompolo ja Ylläsjärvi) sen juurella ja Pallas-Yllästunturin kansallispuisto alkaa latuverkon reunasta. Mökkielämä on täällä enemmän ovelta hiihtämistä ja vähemmän after skitä.',
+        body: 'Suomen pisimmät rinteet, kaksi leppoisaa kylää (Äkäslompolo ja Ylläsjärvi) tunturin juurella ja Pallas-Yllästunturin kansallispuisto heti latujen vieressä. Täällä mökiltä lähdetään ladulle, eikä after skitä juuri ole.',
         bullets: [
           'Sopii parhaiten hiihtäjille, perheille ja kaikille, jotka karttavat ruuhkia',
           'Kaksi kylää tarkoittaa kauppoja ja ravintoloita ilman keskuksen hälinää',
@@ -71,7 +71,7 @@ const copy: PageCopy = {
       },
       {
         name: 'Ruka',
-        tagline: 'Alkutalven työjuhta',
+        tagline: 'Lunta ensimmäisenä syksyllä',
         body: 'Ruka avaa lokakuussa ja rinteet kestävät toukokuulle, yksi Suomen pisimmistä kausista, ja tiivis rinnekylä pitää kaiken lähellä. Tunturin alapuolella Kuusamon järviseutu on klassista mökkimaastoa, ja Oulangan kansallispuisto ja Karhunkierros ovat lähellä hiihdottomia päiviä varten.',
         bullets: [
           'Sopii parhaiten alku- ja loppukauden laskijoille, ruskaretkille ja kalastajille',
@@ -83,10 +83,10 @@ const copy: PageCopy = {
       },
       {
         name: 'Saariselkä',
-        tagline: 'Kaukopohjolan revontulitukikohta',
-        body: 'Neljästä pohjoisin, noin 68. leveysasteella, mikä vie sinut revontuliovaalin alle. Kirkkaana yönä todennäköisyydet ovat täällä yksinkertaisesti paremmat. Kylä on tiivis, Urho Kekkosen kansallispuisto alkaa sen takaa, ja tunturit jatkuvat itään sata kilometriä ilman ainuttakaan rakennusta näköpiirissä.',
+        tagline: 'Pohjoisin neljästä',
+        body: 'Neljästä pohjoisin, noin 68. leveysasteella, joten revontulia näkyy useammin kuin muilla. Kylä on tiivis, ja Urho Kekkosen kansallispuisto alkaa sen takaa. Itään päin tuntureita riittää kymmeniä kilometrejä ilman yhtään tietä.',
         bullets: [
-          'Sopii parhaiten revontulten metsästäjille, lumikenkäilijöille ja toisen kerran kävijöille',
+          'Sopii parhaiten revontulten ja lumikenkäilyn ystäville ja niille, jotka ovat käyneet Lapissa ennenkin',
           'Ivalon kenttä on noin 30 minuutin päässä',
           'Kaunispään laki ja Suomen pisin kelkkamäki ovat heti kylän yläpuolella',
         ],
@@ -111,22 +111,22 @@ const copy: PageCopy = {
       'Auto kannattaa, jos mökki ei ole kävelymatkan päässä kylästä, katso saapumisoppaamme',
       'Mökkiviikot kulkevat sesongilla yleensä lauantaista lauantaihin',
       'Joulukuusta maaliskuuhun on huippusesonki. Varaa suositut viikot monta kuukautta etukäteen',
-      'Syyskuun ruska ja kesäkuun yötön yö ovat hiljaisen kauden löydöt',
-      'Ota tossut mukaan. Suomalainen mökki on kengätön vyöhyke, ja lattiat tietävät sen.',
+      'Syyskuun ruska ja kesäkuun yötön yö ovat hiljaisen kauden parhaat ajat',
+      'Ota tossut mukaan, sillä mökissä ollaan ilman kenkiä',
     ],
 
     seasonEyebrow: 'Ajoitus',
-    seasonH2: 'Milloin pitää mökkiviikko',
-    seasonLead: 'Mökille ei ole väärää vuodenaikaa, vain erilaisia:',
+    seasonH2: 'Milloin kannattaa pitää mökkiviikko',
+    seasonLead: 'Mökille sopii jokainen vuodenaika, mutta loma on joka kerta erilainen.',
     seasons: [
-      { period: 'Joulukuu–maaliskuu', body: 'Täysi talvi. Rinteet ovat auki, ladut ajettu ja revontulikausi kuumimmillaan. Mökeillä on eniten kysyntää, joten mitä aiemmin varaat, sitä parempi valikoima.' },
-      { period: 'Huhtikuu', body: 'Kevätlaskettelua, pitkiä päiviä, kantavaa hankea ja aurinkolasikeliä terassilla. Paikalliset kutsuvat tätä hiihtovuoden parhaiten varjelluksi salaisuudeksi.' },
+      { period: 'Joulukuu–maaliskuu', body: 'Täysi talvi. Rinteet ovat auki, ladut ajettu ja revontulia näkyy eniten. Mökeillä on kova kysyntä, joten varaa ajoissa, jos haluat valita.' },
+      { period: 'Huhtikuu', body: 'Kevätlaskettelua, pitkiä päiviä, kantavaa hankea ja aurinkolasikelejä terassilla. Monen mielestä hiihtovuoden paras aika.' },
       { period: 'Kesäkuu–elokuu', body: 'Valoisa kesä tuo vaellusta, kalastusta ja uintia mökkilaiturilta. Yötön yö kestää heinäkuun puoliväliin, ja illat ovat valoisia pitkälle elokuuhun. Rantamökit ovat parhaimmillaan.' },
-      { period: 'Syyskuu–lokakuu', body: 'Ruskan aikaan tunturit hehkuvat punaista ja kultaa, ilma on terävä ja ensimmäiset revontulet palaavat pimenneelle taivaalle.' },
+      { period: 'Syyskuu–lokakuu', body: 'Ruskan aikaan tunturit hehkuvat punaisina ja kultaisina, ilma on raikas ja ensimmäiset revontulet palaavat pimeneville öille.' },
     ],
 
     ctaH2: 'Valitse ensin tunturi, sitten mökki',
-    ctaLead: 'Aloita alueesta, joka sopii porukallesi, ja vertaile sitten mökkejä Lomarenkaan listaussivuilla. Varaus tehdään lomarengas.fi-sivustolla.',
+    ctaLead: 'Aloita alueesta, joka sopii porukallesi, ja vertaile sitten mökkejä. Varaus tehdään lomarengas.fi-sivustolla.',
     ctaPrimary: 'Kaikki mökit Lomarenkaalla',
     ctaSecondary: 'Milloin matkustaa',
 

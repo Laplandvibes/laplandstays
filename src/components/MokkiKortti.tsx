@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { buildLomarengasCabinUrl } from '../lib/affiliate';
 import { trackAffiliateClick } from '../lib/analytics';
 import type { Lang } from '../i18n/useLang';
+import { mokinNimi } from '../lib/mokinNimi';
 import { Nuoli } from './osat/osat';
 
 /** Lomarenkaan mökki: tiedot tulevat suoraan syötteestä tai sivuston päivätystä luettelosta. */
@@ -44,12 +45,13 @@ export default function MokkiKortti({ m, sid, lang, t, nf, otsikko: Otsikko = 'h
   const [rikki, setRikki] = useState<string | null>(null);
   const href = buildLomarengasCabinUrl(m.slug, sid, lang);
   const maarat = MAARAT[lang];
+  const nimi = mokinNimi(m.name);
   const kuva = m.img && m.img !== rikki ? m.img : null;
   return (
     <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', sid, href)} className="ev-kortti st-mokki">
-      <div className="ev-kortti-kuva">{kuva && <img src={kuva} alt={`${m.name}, ${m.place}`} translate="no" loading="lazy" decoding="async" onError={() => setRikki(kuva)} />}</div>
+      <div className="ev-kortti-kuva">{kuva && <img src={kuva} alt={`${nimi}, ${m.place}`} translate="no" loading="lazy" decoding="async" onError={() => setRikki(kuva)} />}</div>
       <div className="ev-kortti-teksti">
-        <Otsikko translate="no">{m.name}</Otsikko>
+        <Otsikko translate="no">{nimi}</Otsikko>
         <p className="st-mokki-paikka">
           <span>{m.place === m.muni ? m.place : `${m.place}, ${m.muni}`}</span>
           {!!m.stars && <span className="st-tahdet" role="img" aria-label={`${m.stars}/5${tahdet ? ` ${tahdet}` : ''}`}>{'★'.repeat(m.stars)}</span>}

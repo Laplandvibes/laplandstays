@@ -31,62 +31,62 @@ const COPY = {
   en: {
     eyebrow: 'Lapland accommodation FAQ',
     h2: 'The questions travellers ask us most',
-    lead: 'Real prices, aurora odds and where to start. The same answers we give when friends ask about staying up here.',
+    lead: 'How the types of stay compare in price, when the northern lights show and where to start.',
   },
   fi: {
     eyebrow: 'Majoituksen UKK',
     h2: 'Kysymykset, joita meiltä kysytään useimmin',
-    lead: 'Todelliset hinnat, revontulien todennäköisyydet ja mistä aloittaa. Samat vastaukset, jotka annamme, kun ystävät kysyvät majoittumisesta täällä pohjoisessa.',
+    lead: 'Mikä on kallista ja mikä edullista, milloin revontulet näkyvät ja mistä kannattaa aloittaa.',
   },
   de: {
     eyebrow: 'FAQ zur Unterkunft',
     h2: 'Die Fragen, die uns Reisende am häufigsten stellen',
-    lead: 'Echte Preise, Polarlicht-Chancen und wo man anfängt. Dieselben Antworten, die wir Freunden geben, wenn sie nach einer Übernachtung hier oben fragen.',
+    lead: 'Was teuer ist und was nicht, wann Polarlichter zu sehen sind und wo Sie am besten anfangen.',
   },
   ja: {
     eyebrow: '宿泊のよくある質問',
     h2: '旅行者から最も多く寄せられる質問',
-    lead: '実際の料金、オーロラが見られる確率、何から始めるか。友人に聞かれたときに答えるのと同じ内容をまとめました。',
+    lead: '料金の高い宿と手頃な宿、オーロラが見える時期、何から始めればよいかをまとめました。',
   },
   es: {
     eyebrow: 'Preguntas frecuentes',
     h2: 'Las preguntas que más nos hacen los viajeros',
-    lead: 'Precios reales, probabilidades de aurora y por dónde empezar. Las mismas respuestas que damos cuando los amigos preguntan por alojarse aquí arriba.',
+    lead: 'Qué es caro y qué no, cuándo se ven las auroras y por dónde conviene empezar.',
   },
   'pt-BR': {
     eyebrow: 'Perguntas frequentes',
     h2: 'As perguntas que os viajantes mais nos fazem',
-    lead: 'Preços reais, chances de aurora e por onde começar. As mesmas respostas que damos quando amigos perguntam sobre se hospedar aqui em cima.',
+    lead: 'O que é caro e o que não é, quando a aurora aparece e por onde começar.',
   },
   'zh-CN': {
     eyebrow: '住宿常見問題',
     h2: '旅行者最常問我們的問題',
-    lead: '真實價格、極光機率、從哪裡開始。朋友問起在拉普蘭住宿時，我們給出的就是這些答案。',
+    lead: '哪些住宿較貴、哪些較實惠，何時看得到極光，以及該從哪裡開始。',
   },
   ko: {
     eyebrow: '숙박 FAQ',
     h2: '여행자들이 가장 자주 묻는 질문',
-    lead: '실제 가격, 오로라 확률, 무엇부터 시작할지. 친구들이 라플란드 숙박에 대해 물을 때 들려주는 바로 그 답변입니다.',
+    lead: '어떤 숙소가 비싸고 어떤 숙소가 저렴한지, 오로라는 언제 보이는지, 어디서부터 시작하면 좋은지 정리했습니다.',
   },
   fr: {
     eyebrow: 'FAQ hébergement',
     h2: 'Les questions que les voyageurs nous posent le plus',
-    lead: "Vrais prix, chances d'aurores et par où commencer. Les mêmes réponses que nous donnons quand des amis nous demandent où dormir ici.",
+    lead: "Ce qui est cher et ce qui l'est moins, quand on voit des aurores et par où commencer.",
   },
   it: {
     eyebrow: 'FAQ sugli alloggi',
     h2: 'Le domande che i viaggiatori ci fanno più spesso',
-    lead: 'Prezzi reali, probabilità di aurora e da dove iniziare. Le stesse risposte che diamo quando gli amici ci chiedono dove dormire quassù.',
+    lead: "Che cosa costa di più e che cosa meno, quando si vede l'aurora e da dove conviene cominciare.",
   },
   nl: {
     eyebrow: 'Veelgestelde vragen',
     h2: 'De vragen die reizigers ons het vaakst stellen',
-    lead: 'Echte prijzen, aurora-kansen en waar u begint. Dezelfde antwoorden die we geven als vrienden vragen naar overnachten hier in het noorden.',
+    lead: 'Wat duur is en wat niet, wanneer u het noorderlicht ziet en waar u het beste begint.',
   },
   sv: {
     eyebrow: 'Vanliga frågor om boende',
     h2: 'Frågorna som resenärer ställer oftast',
-    lead: 'Verkliga priser, chansen för norrsken och var du börjar. Samma svar som vi ger när vänner frågar om att bo häruppe i norr.',
+    lead: 'Vad som är dyrt och vad som är billigare, när norrskenet syns och var du bäst börjar.',
   },
 }
 

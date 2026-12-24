@@ -7,7 +7,7 @@ import type { Lang } from '../i18n/useLang'
  * verified: the 2026-06-10 full-site content audit, or later page-level work.
  * Bump the page's entry whenever its content is re-reviewed.
  */
-export const REVIEWED_DATE: Record<'june2026' | 'july2026', Record<Lang, string>> = {
+export const REVIEWED_DATE: Record<'june2026' | 'july2026' | 'december2026', Record<Lang, string>> = {
   june2026: {
     en: 'June 2026',
     fi: 'kesäkuu 2026',
@@ -35,5 +35,20 @@ export const REVIEWED_DATE: Record<'june2026' | 'july2026', Record<Lang, string>
     ja: '2026年7月',
     ko: '2026년 7월',
     'zh-CN': '2026年7月',
+  },
+  /** Tekstien tosiasiat, hinnat ja reitit tarkistettu lähteistä 24.12.2026 (uusi ilme). */
+  december2026: {
+    en: 'December 2026',
+    fi: 'joulukuu 2026',
+    sv: 'december 2026',
+    de: 'Dezember 2026',
+    es: 'diciembre de 2026',
+    'pt-BR': 'dezembro de 2026',
+    fr: 'décembre 2026',
+    it: 'dicembre 2026',
+    nl: 'december 2026',
+    ja: '2026年12月',
+    ko: '2026년 12월',
+    'zh-CN': '2026年12月',
   },
 }

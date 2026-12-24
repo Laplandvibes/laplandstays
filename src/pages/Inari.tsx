@@ -67,10 +67,10 @@ For extended wilderness trips, the road continues to Utsjoki and the Norwegian b
 }
 
 const fi: DestinationBody = {
-  tagline: 'Saamelaisten pääkaupunki, Suomen kolmanneksi suurin järvi ja koko Lapin syrjäisimmät mökit.',
-  description: `Inari on Suomen saamelaiskulttuurin pääkaupunki ja pinta-alaltaan Suomen suurin kunta. Inarijärvi on 1 040 km², jolla on 3 000 saarta, maan kolmanneksi suurin järvi ja yksi Euroopan kirkkaimmista vesistöistä.
+  tagline: 'Saamelaiskulttuurin keskus, Suomen kolmanneksi suurin järvi ja mökkejä, joista ei näy naapuria.',
+  description: `Inari on saamelaiskulttuurin keskus ja pinta-alaltaan Suomen suurin kunta. Inarijärvi on Suomen kolmanneksi suurin järvi, 1 040 neliökilometriä, ja siinä on yli 3 000 saarta.
 
-Tämä on syvä pohjoinen. Mökit täällä ovat aidosti syrjäisiä. Kymmenen minuutin ajomatka kylästä voi viedä sinut rannalle, jossa muita valoja ei näy 180 asteen horisontissa. SIIDA-museo Inarin kylässä ankkuroi saamelaisperinnön, ja ympäröivä erämaa ulottuu Utsjoen rajan tundraylängöille.`,
+Mökit ovat aidosti syrjässä. Kymmenen minuutin ajon päässä kylästä voi olla ranta, jolta ei näy yhtään valoa. Kylässä on saamelaismuseo Siida, ja pohjoisessa maisema vaihtuu avotunturiksi Utsjoen suuntaan.`,
   facts: [
     { label: 'Järven koko', value: '1 040 km²' },
     { label: 'Saaria Inari\u00ADjärvessä', value: '3 000' },
@@ -78,53 +78,53 @@ Tämä on syvä pohjoinen. Mökit täällä ovat aidosti syrjäisiä. Kymmenen m
     { label: 'Lähin lentokenttä', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Inarijärven eksklusiivisuus', body: 'Järven rannan kohteet on suunniteltu kauas toisistaan. Yksityiset laiturit, pilkkireiät talvella, kesällä veneristeilyt pyhän Ukonkiven ohi (saarelle ei enää saa nousta maihin).' },
-    { title: 'SIIDA-saamelaismuseo ja luontokeskus', body: 'Paras johdatus saamelaiskulttuuriin Pohjoismaissa, alkuperäiskansan historia, kieli ja Sápmin ekologia, kaikki yhdessä rakennuksessa.' },
-    { title: 'Revontulet avovedellä', body: 'Järvenranta tarjoaa harvinaisen 180 asteen esteettömän taivaan. Talvella revontulien heijastukset jäätyneellä pinnalla tekevät katselusta epätavallisen dramaattista.' },
-    { title: 'Saamelaiset ruokaperinteet', body: 'Paikalliset keittiöt tarjoavat poronkäristystä, kylmäsavustettua nieriää, hillajälkiruokia, raaka-aineet ympäröivästä maasta.' },
-    { title: 'Tundratuntureiden patikointi', body: 'Inarista pohjoiseen puuraja ohenee avoimeen Lapin tunturiin. Kevon ja Utsjoen kesäpatikointi on niin syrjäistä kuin Euroopassa pääsee.' },
-    { title: 'Talvinen husky- ja moottorikelkkapääsy', body: 'Inarin ympärillä toimivat tarhat järjestävät järvijää-valjakkoreittejä Inarijärvelle, avara, ei puita, epätavallisen nopea ja hiljainen.' },
+    { title: 'Oma ranta Inarijärvellä', body: 'Rannan mökit ja hotellit ovat kaukana toisistaan. Talvella kalastetaan avannosta, kesällä järvelle lähdetään veneellä pyhän Ukonkiven ohi. Saarelle ei enää nousta maihin.' },
+    { title: 'Saamelaismuseo ja luontokeskus Siida', body: 'Hyvä paikka aloittaa. Samassa talossa kerrotaan saamelaisten historiasta, kielistä ja pohjoisen luonnosta.' },
+    { title: 'Revontulet järven yllä', body: 'Järven rannalta näkee taivaan laidasta laitaan. Syksyllä revontulet heijastuvat vedestä, talvella ne valaisevat jään.' },
+    { title: 'Saamelaista ruokaa', body: 'Poronkäristystä, savustettua nieriää ja hillaa jälkiruoaksi. Raaka-aineet tulevat läheltä.' },
+    { title: 'Vaellusta avotunturissa', body: 'Inarista pohjoiseen metsä harvenee ja muuttuu avotunturiksi. Kevon ja Utsjoen reiteillä saa olla kesälläkin omissa oloissaan.' },
+    { title: 'Huskyt ja moottorikelkat järven jäällä', body: 'Talvella järjestetään valjakko- ja kelkkaretkiä Inarijärven jäälle. Aukealla näkee kauas.' },
   ],
-  whenToGo: `Syyskuun loppu–huhtikuun alku on revontulisesonki. Tällä leveysasteella revontuliovaali sijaitsee säännöllisesti suoraan pään yllä.
-Kesäkuun puoliväli–heinäkuun loppu on keskiyön auringon aikaa, eikä aurinko laske noin kuuteen viikkoon.
-Elokuun puoliväli tuo lyhyen, intensiivisen ruskan, punaiset ja oranssit värit tunturilla.`,
-  howToGet: `Lennä Ivaloon (IVL), 40 min kuljetus. Suora Helsinki–Ivalo päivittäin, kausittaisia charter-reittejä Iso-Britanniasta ja Keski-Euroopasta.
-Vuokraa auto, parhaat mökit ovat järven rannan sivuteillä ja vaativat yksityistä kulkua.
-Pidemmille erämaamatkoille tie jatkuu Utsjoelle ja Norjan rajalle.`,
+  whenToGo: `Revontulia näkee elokuun lopusta huhtikuun alkuun. Selkeänä yönä ne ovat usein suoraan pään yläpuolella.
+Toukokuun lopusta heinäkuun loppupuolelle aurinko ei laske lainkaan.
+Syyskuun alussa on ruska, ja tunturit ovat punaisia ja oransseja.`,
+  howToGet: `Lennä Ivaloon (IVL). Kentältä Inarin kylään on noin 40 minuuttia. Helsingistä lennetään joka päivä, talvella myös suoraan Britanniasta ja Keski-Euroopasta.
+Vuokra-auto on Inarissa lähes välttämätön, koska mökit ovat järven rannalla sivuteiden päässä.
+Pohjoisempaan pääsee samaa tietä Utsjoelle ja Norjan rajalle.`,
   stayTypes: [
-    'Rantamökit Inarijärvellä, 4–6 vierasta, yksityinen ranta, puulla lämpiävä sauna, pilkkivälineet.',
-    'Syrjäiset erämaavillat, off-grid-tunnelma täydellä mukavuudella, tunteja koskematonta metsää joka suuntaan.',
-    'Saamelaisperheen pyörittämät mökit, pieniä, henkilökohtaisia, usein poronhoitoperinnöllä ja paikan päällä tarinointia.',
-    'Aurora-lasiretriitit Inarin kylän pohjoispuolella, suunniteltu nimenomaan taivaan katseluun korkealla leveysasteella.',
+    'Rantamökit Inarijärvellä 4–6 hengelle. Oma ranta, puusauna ja talvella pilkkipaikka.',
+    'Erämaahuvilat kaukana kylistä. Metsää joka suuntaan, mukavuuksista tinkimättä.',
+    'Saamelaisperheiden mökit. Pieniä paikkoja, joissa isäntäväki kertoo mielellään poronhoidosta.',
+    'Lasikattoiset huoneet ja mökit Inarin ja Ivalon ympärillä. Taivasta katsotaan sängystä.',
   ],
   siblings: [
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti UKK-erämaahan, 50 min etelään.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki ja pääsaapumispiste.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Urho Kekkosen kansallispuiston reunalla, 50 minuuttia etelään.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki ja useimpien ensimmäinen pysähdys.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Iso hiihtokylä, jonka palvelut ovat kävelymatkan päässä.' },
   ],
   anchorProperties: [
-    { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Inarijärven itärannalla, kaukana taajamien valoista. Kalastusta, saunoja ja revontuliretkiä järven jäällä.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '20 min Ivalon lentokentältä, lasikattoiset mökit, revontulien herätys.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Arkkitehtien suunnittelema sviittikohde Inarin ja Saariselän välillä.' },
-    { name: 'Kaikki Inarin majoitukset', href: HOTEL_SEARCH_FOR('fi').inari, sid: 'destination_inari_all_search', note: 'Selaa kaikki Inarin kohteet Sembossa.' },
+    { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Inarijärven itärannalla, kaukana kylien valoista. Kalastusta, sauna ja revontuliretkiä järven jäälle.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '20 minuutin päässä Ivalon lentokentältä. Lasikattoisia mökkejä ja revontuliherätys.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Sviittejä arkkitehtien suunnittelemassa talossa Inarin ja Saariselän välillä.' },
+    { name: 'Kaikki Inarin majoitukset', href: HOTEL_SEARCH_FOR('fi').inari, sid: 'destination_inari_all_search', note: 'Selaa kaikkia Inarin hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden. Talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 50 km / 40 min pohjoiseen Inarin kylälle.' },
-    { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Esivarattava tilausajo tai taksi Ivalon kentältä (~40 min). Ilman varausta kenttäbussi kulkee vain Saariselän suuntaan.' },
+    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Inarin kylään on 50 km pohjoiseen eli 40 minuuttia.' },
+    { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Varaa kuljetus tai taksi etukäteen, matka kestää noin 40 minuuttia. Kenttäbussi ajaa vain Saariselälle.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '60–80 € Ivalon kentältä Inarin kylälle. Useimmat premium-kohteet tarjoavat yksityiskuljetuksen.' },
-    { mode: 'car', label: 'Ajo Saariselältä', detail: '50 min E75:llä. Helppo päiväretki jos tukikohtana on Saariselkä, moni matkailija jakaa yöt.' },
+    { mode: 'car', label: 'Ajo Saariselältä', detail: 'Noin 50 minuuttia E75-tietä. Inariin voi tehdä päiväretken Saariselältä, tai yöt voi jakaa kahteen paikkaan.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Nouto Ivalon lentokentältä (IVL)',
-    blurb: '40 min Inarin kylälle · välttämätön Nellimiin ja Inarijärven rantamökeille',
+    blurb: '40 min Inarin kylään · tarvitset auton Nellimiin ja järven rantamökeille.',
   },
   dayPlan: [
-    { day: '01', title: 'Lasku · rantamökki', body: 'Keskipäivän lento Ivaloon, ajo pohjoiseen Inarin kylälle tai Nellimiin. Asettuminen, sauna, rannankäynti. Inarin hiljaisuus asettuu tunnin kahden kuluttua.' },
-    { day: '02', title: 'Saamelaiskulttuuri · Siida-museo', body: 'Aamu Siidassa (alkuperäinen saamelaismuseo, hiljainen huippuluokan kokoelma). Lounas Inarin kylällä. Iltapäivällä pilkki tai opastettu metsäkävely.' },
-    { day: '03', title: 'Inarijärvi moottorikelkalla', body: 'Lähde oppaan kanssa moottorikelkkaretkelle Inarijärven jäälle, pyhä Ukonsaari siintää horisontissa (saarelle ei nousta maihin). Pimeää klo 14.30 talvella, takaisin mökille pitkään revontuli-ikkunaan.' },
-    { day: '04', title: 'Rauhallinen lähtö', body: 'Porotilakäynti, viimeinen sauna, ajo takaisin Ivalon kentälle. Pidennä kahdella päivällä jos voit, Inari palkitsee hitaasti.' },
+    { day: '01', title: 'Saapuminen rantamökille', body: 'Keskipäivän lento Ivaloon ja siitä autolla Inarin kylään tai Nellimiin. Saunaan ja rantaan. Hiljaisuuteen tottuu tunnissa.' },
+    { day: '02', title: 'Siida ja saamelaiskulttuuri', body: 'Aamu Siidassa ja lounas Inarin kylässä. Iltapäivällä pilkille tai opastetulle metsäkävelylle.' },
+    { day: '03', title: 'Moottorikelkalla Inarijärvelle', body: 'Lähde oppaan kanssa järven jäälle. Pyhä Ukonkivi näkyy horisontissa, mutta saarelle ei nousta. Keskitalvella hämärtyy jo iltapäivällä, joten mökille ehtii hyvin katsomaan revontulia.' },
+    { day: '04', title: 'Rauhallinen lähtö', body: 'Käynti porotilalla, viimeinen sauna ja ajo Ivalon kentälle. Jos voit, jää vielä kahdeksi päiväksi.' },
   ],
   heroH1: 'Inarin majoitus',
   seoTitle: 'Inarin majoitus. Rantamökit ja revontuli-villat',

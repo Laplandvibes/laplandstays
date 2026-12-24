@@ -70,9 +70,9 @@ From Helsinki, overnight trains to Kolari + 1-hour transfer is a scenic alternat
 
 const fi: DestinationBody = {
   tagline: 'Yksi Suomen suurimmista hiihtokeskuksista. Ravintolat ja safarit ovat kylässä ja revontulimökit lyhyen ajomatkan päässä rinteistä.',
-  description: `Levi sijaitsee Kittilän kunnassa, noin 170 km napapiirin pohjoispuolella. Yhdestä hissistä 1960-luvulla kasvoi yksi Suomen suurimmista hiihtokeskuksista. Rinteitä on 44 ja hissejä 26, ja niiden juurella on tiivis kyläkeskus, jossa kaikki on kävelymatkan päässä.
+  description: `Levi sijaitsee Kittilän kunnassa, noin 170 km napapiirin pohjoispuolella. Yhdestä 1960-luvun hissistä kasvoi yksi Suomen suurimmista hiihtokeskuksista. Rinteitä on 44 ja hissejä 26, ja niiden juurella on tiivis kylä, jossa kaikki on kävelymatkan päässä.
 
-Se on helpoin sisäänkäynti Lapin luksusmatkailuun. Kittilän lentokenttä on 15 minuutin päässä, FIS-maailmancupin pujottelu avaa kauden joka marraskuu Levi Blackilla, ja premium-mökit ovat hajallaan ympäröivässä tunturimaisemassa, riittävän lähellä kylää illalliselle, riittävän kaukana hiljaisuuteen ja revontulien katseluun pimeällä taivaalla.`,
+Levillä on helppo aloittaa Lapin-loma. Kittilän lentokentälle on 15 minuuttia, alppihiihdon maailmancupin pujottelukausi alkaa Levi Blackissa joka marraskuu, ja mökkejä on sekä kylän laidalla että tunturin takana. Illalliselle pääsee kävellen, ja revontulia varten riittää lyhyt ajomatka pimeään.`,
   facts: [
     { label: 'Napa\u00ADpiiriltä', value: '~170 km' },
     { label: 'Lähin lentokenttä', value: 'KTT 15 min' },
@@ -80,54 +80,54 @@ Se on helpoin sisäänkäynti Lapin luksusmatkailuun. Kittilän lentokenttä on 
     { label: 'Pujottelun maailmancup', value: 'Joka marraskuu' },
   ],
   highlights: [
-    { title: 'Rinneasunnot Levitunturilla', body: 'Levitunturin rinteillä sijaitsevat asunnot tarjoavat suoran pääsyn gondoliin ja pitkille sinisille ja punaisille rinteille, jotka kiertävät tunturia.' },
-    { title: 'Kävelykylä, jossa on vakavasti otettavia ravintoloita', body: 'Keskustassa on Michelin-suositeltuja ravintoloita, poronkäristyksen maistelumenuja ja tiivis kahvilakeskittymä, harvinaista tunturikohteessa.' },
-    { title: 'Täysi safariohjelma', body: 'Huskyt, moottorikelkat, porovaljakot, revontulivalokuvauskierrokset ja avantouinti lähtevät kaikki noutopisteistä kylän sisältä.' },
-    { title: 'Revontulien pimeät vyöhykkeet', body: 'Aja 15 minuuttia ulos kylästä ja valosaaste tipahtaa lähelle nollaa. Mökit tunturin pohjoispuolella tarjoavat selkeimmän horisontin.' },
-    { title: 'Kesätunturipyöräily ja keskiyön aurinko', body: 'Kesä- ja heinäkuussa aurinko ei laske. Levi avaa gondolit ja polut alamäki- ja maastopyöräilyyn.' },
-    { title: 'Maailmancupin pujottelun avaus', body: 'Joka marraskuu maailmancupin pujottelukausi avautuu Levi Black -rinteellä, kiertueen aikaisimmalla ja luotettavimmalla lumella.' },
+    { title: 'Rinneasunnot Levitunturilla', body: 'Asunnosta pääsee suoraan gondoliin ja pitkille sinisille ja punaisille rinteille, jotka kiertävät tunturia.' },
+    { title: 'Kylä, jossa autoa ei tarvitse', body: 'Ravintolat, kahvilat ja kaupat ovat keskustassa kävelymatkan päässä toisistaan. Poronkäristyksen saa melkein joka talosta.' },
+    { title: 'Safarit lähtevät kylästä', body: 'Huskyt, moottorikelkat, porot, revontuliretket ja avantouinti lähtevät noutopisteistä kylän sisältä.' },
+    { title: 'Pimeää taivasta vartin päässä', body: 'Aja 15 minuuttia pois kylästä, niin valot jäävät taakse. Tunturin pohjoispuolen mökeistä näkee laajimman taivaan.' },
+    { title: 'Kesällä pyöräillään yöttömässä yössä', body: 'Kesä- ja heinäkuussa aurinko ei laske viikkokausiin. Gondoli kulkee, ja alamäki- ja maastopyöräreitit ovat auki.' },
+    { title: 'Maailmancup joka marraskuu', body: 'Alppihiihdon maailmancupin pujottelukausi alkaa Levi Black -rinteessä. Kisaviikolla kylä on täynnä, joten varaa majoitus ajoissa.' },
   ],
-  whenToGo: `Marraskuu–maaliskuu on huippukautta. Lumi on luotettavaa, yöt ovat revontulille pimeitä ja safarikausi on täydessä vauhdissa.
-Elokuun loppu–lokakuu tuo ruskan ja ensimmäiset revontuliyöt ilman ruuhkaa.
-Kesä–heinäkuu on keskiyön auringon aikaa, 24 tunnin valoa ja erilaista mökkilomaa.`,
-  howToGet: `Lennä Kittilään (KTT). Suorat talvilennot Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä.
-Kuljetus Levin kylään on 15 km. Useimmat premium-mökit sisältävät yksityiskuljetuksen.
-Helsingistä yöjuna Kolariin + tunnin kuljetus on maisemallinen vaihtoehto.`,
+  whenToGo: `Marraskuusta maaliskuuhun on huippukausi. Rinteet ovat lumessa, yöt pimeitä revontulille ja safarit kulkevat joka päivä.
+Elokuun lopusta lokakuuhun näet ruskan ja syksyn ensimmäiset revontulet ilman ruuhkaa.
+Kesä- ja heinäkuussa aurinko ei laske, ja mökkiloma on ihan toisenlainen.`,
+  howToGet: `Lennä Kittilään (KTT). Talvella suoria lentoja tulee Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä.
+Kentältä Levin kylään on 15 km, ja matkan pääsee bussilla, taksilla tai vuokra-autolla.
+Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.`,
   stayTypes: [
-    'Aurora-lasivillat, lasikattoiset makuuhuoneet horisontista horisonttiin -taivaan katseluun, yleensä 2–4 vieraalle.',
-    'Rinneasunnot tunturilla, 6–10 vierasta, oma sauna, usein ulkopalju ja varustekuivaushuone.',
-    'Rantamökit Immeljärven varrella, hiljaisempi, metsäinen sijainti, muutaman minuutin ajomatka kylästä.',
-    'Design-huoneistot kylän ytimessä, kävelyetäisyydellä ravintoloista, hyvä ensikertalaisille Lapissa.',
+    'Lasikattoiset iglut ja villat, joissa näet revontulet sängystä. Yleensä 2–4 hengelle.',
+    'Rinneasunnot tunturilla 6–10 hengelle. Oma sauna, usein ulkopalju ja kuivaushuone varusteille.',
+    'Rantamökit Immeljärvellä. Rauhallinen metsän reuna muutaman minuutin ajomatkan päässä kylästä.',
+    'Huoneistot kylän keskustassa. Ravintoloihin kävellään, joten ne sopivat hyvin ensikertalaisille.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Hiljaisemmat sisar-tunturit Suomen pisimmillä rinteillä.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti UKK-kansallispuiston erämaahan.' },
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Syrjäinen järvi, saamelaisperintö ja pohjoisen taivas.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rauhallisempi naapuri, jossa on Suomen pisimmät rinteet.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti Urho Kekkosen kansallispuiston erämaahan.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Iso järvi, saamelaiskulttuuri ja pohjoisen taivas.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Lasi-iglut tunturilla, huippuviikot varataan 10–12 kk etukäteen.' },
-    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Levitunturin rinteessä. Gondoli pysähtyy ovelle ja hiihto alkaa pihasta.' },
-    { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Levin huoneita ja eri kokoisia huoneistoja, joissa jokaisessa oma sauna, noin 500 m rinteiltä.' },
-    { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designhuviloita Levin Taalovaarassa, concierge palvelee ympäri vuorokauden ja yksityiskokin saa pyynnöstä.' },
-    { name: 'Kaikki Levin majoitukset', href: HOTEL_SEARCH_FOR('fi').levi, sid: 'destination_levi_all_search', note: 'Vertaa kaikkia Levin hotelleja ja chalet-asuntoja Sembossa.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Lasi-iglut tunturilla. Huippuviikot täyttyvät 10–12 kuukautta etukäteen.' },
+    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Levitunturin rinteessä. Gondoli pysähtyy ovelle, ja hiihtämään pääsee pihasta.' },
+    { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Hotellihuoneita ja erikokoisia huoneistoja, joissa jokaisessa on oma sauna. Rinteille on noin 500 m.' },
+    { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designhuviloita Taalovaarassa. Concierge palvelee ympäri vuorokauden, ja kokin voi tilata huvilalle.' },
+    { name: 'Kaikki Levin majoitukset', href: HOTEL_SEARCH_FOR('fi').levi, sid: 'destination_levi_all_search', note: 'Vertaa kaikkia Levin hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Suorat talvilennot Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä. 15 km / 15 min Levin kylälle.' },
-    { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € yhteen suuntaan · 25 min · jokaisen lennon yhteydessä.' },
+    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Talvella suoria lentoja Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä. Kentältä Levin kylään on 15 km eli noin 15 minuuttia.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € suuntaansa, noin 25 minuuttia. Bussi odottaa jokaista lentoa.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '25–35 € kylälle. Useimmat premium-mökit sisältävät yksityiskuljetuksen.' },
-    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n makuuvaunu Helsingistä noin 90 €, sitten 1 h kuljetus Leville. Maisemallinen vaihtoehto talvella.' },
+    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n makuupaikka Helsingistä Kolariin noin 90 €. Sieltä on tunnin kuljetus Leville. Kaunis tapa matkustaa talvella.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Nouto Kittilän lentokentältä (KTT)',
-    blurb: '15 min Levin kylälle · nastarenkaat vakiona talvella',
+    blurb: '15 min Levin kylään · talvirenkaat valmiina.',
   },
   dayPlan: [
-    { day: '01', title: 'Saavu · asetu · lyhyt lasku', body: 'Lasku Kittilään iltapäivällä, kuljetus kylälle, vuokraa varusteet Zero Pointista. Yksi helppo rinne ennen auringonlaskua varusteiden ja jalkojen testaamiseen.' },
-    { day: '02', title: 'Täysi lasketteluvuoro · iltasauna', body: 'Hissit aukeavat klo 9.30. Lounas Tuikulla gondolin huipulla. Alas klo 15, sauna mökillä. Revontulihälytys päälle ennen nukkumaanmenoa.' },
-    { day: '03', title: 'Husky-safari + kyläillallinen', body: 'Aamulla husky-tilan safari (varaa 2 viikkoa etukäteen). Kävele kylällä iltapäivällä, Kammi-Bar poroon, Saamen Kammi perinteiseen. Selkeänä iltana revontulia voi kytätä Levin huipulta.' },
-    { day: '04', title: 'Revontuli-mökki-ilta · rauhallinen päivä', body: 'Aja 15 min pohjoiseen lasi-igluun viimeiseksi yöksi. Rauhallinen aamu, sauna, katsele taivasta. Aikaisin lento kotiin seuraavana aamuna.' },
+    { day: '01', title: 'Saapuminen ja ensimmäinen lasku', body: 'Lento laskeutuu Kittilään iltapäivällä, ja kylään pääsee bussilla. Vuokraa varusteet Zero Pointista ja laske yksi helppo rinne ennen iltaa.' },
+    { day: '02', title: 'Laskettelupäivä ja iltasauna', body: 'Hissit aukeavat klo 9.30. Lounas Tuikussa gondolin yläpäässä, alas klo 15 ja sauna mökillä. Laita revontulihälytys päälle ennen nukkumaanmenoa.' },
+    { day: '03', title: 'Huskysafari ja illallinen kylässä', body: 'Aamulla huskysafari, jonka kannattaa varata kaksi viikkoa etukäteen. Iltapäivä kylällä ja illalliseksi poroa Saamen Kammissa. Selkeänä iltana revontulia voi katsella Levin huipulta.' },
+    { day: '04', title: 'Viimeinen yö lasi-iglussa', body: 'Aja 15 minuuttia pohjoiseen ja yövy viimeinen yö lasi-iglussa. Päivällä sauna ja lepoa, kotiin aikaisella lennolla seuraavana aamuna.' },
   ],
   heroH1: 'Levin majoitus',
   seoTitle: 'Levin majoitus. Hotellit, mökit ja iglut',
@@ -527,7 +527,7 @@ const ja: DestinationBody = {
   ],
   heroH1: 'レヴィの宿泊',
   seoTitle: 'レヴィの宿泊｜ホテル、キャビン、イグルー',
-  seoDescription: 'ラップランドのレヴィでの宿選び。山上のLevin Iglutのグラスイグルー、村のLapland Hotels、スキーインシャレー。キッティラ空港から15分。',
+  seoDescription: 'ラップランドのレヴィでの宿選び：山上のLevin Iglutのガラスイグルー、村のLapland Hotels、スキーインシャレー。キッティラ空港から15分。',
 }
 
 const es: DestinationBody = {

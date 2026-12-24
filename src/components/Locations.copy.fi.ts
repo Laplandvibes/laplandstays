@@ -3,7 +3,7 @@ import type { Copy } from './Locations.copy.types'
 const copy: Copy = {
     eyebrow: 'Missä yöpyä Lapissa',
     h2: 'Neljä kohdetta, neljä erilaista matkaa',
-    lead: 'Levi helppoon saavutettavuuteen ja kyläelämään. Ylläs hiljaisuuteen. Saariselkä lasi-igluihin revontulten alla. Inari pohjoisen hiljaisuuteen jonne useimmat matkailijat eivät pääse.',
+    lead: 'Levi on helpoin aloittaa, koska kaikki on kävelymatkan päässä. Ylläs on rauhallisempi. Saariselällä nukutaan lasikaton alla, ja Inarissa ollaan jo kaukana kaikesta.',
     checkAvailability: 'Tarkista saatavuus',
     guideTo: (name: string) => {
       const allative: Record<string, string> = {
@@ -19,27 +19,27 @@ const copy: Copy = {
     locations: [
       {
         name: 'Levi',
-        tagline: 'Lapin luksuksen sydän',
-        description: 'Yksi Suomen suurimmista hiihtokeskuksista, ja kylä on tunturin juurella kävelymatkan päässä rinteistä. Valittavana on keskustan Lapland Hotels -huoneistoja, rinneasuntoja ja Levin Iglujen lasimökkejä, riittävän lähellä kyläravintoloita ja riittävän kaukana valoista, jotta revontulet näkyvät pimeällä taivaalla.',
-        highlights: ['Rinneasunnot', 'Ravintolat ja yöelämä', 'Täysi safariohjelma'],
+        tagline: 'Kaikki kävelymatkan päässä',
+        description: 'Yksi Suomen suurimmista hiihtokeskuksista, jonka kylä on rinteiden juurella. Valittavana on hotelleja ja huoneistoja keskustassa, asuntoja rinteen vieressä ja Levin Iglujen lasi-igluja tunturilla. Ravintoloihin pääsee kävellen, ja revontulia varten riittää lyhyt ajomatka pimeään.',
+        highlights: ['Rinneasunnot', 'Ravintolat ja yöelämä', 'Safarit suoraan kylästä'],
       },
       {
         name: 'Ylläs',
-        tagline: 'Koskematonta pohjoismaista erämaata',
-        description: 'Kaksi tunturia, Suomen pisimmät rinteet eikä yhtä keskustaa, Ylläs on hiljaisempi sisar. Ylläksen majoitus tarkoittaa hirsimökkejä jotka ovat hajallaan Pallas-Yllästunturin kansallispuiston reunalla, ihanteellinen kun hiljaisuus ja latupääsy ovat tärkeämpiä kuin kylähumu.',
-        highlights: ['Hiihtoladun valtakunta', 'Tunturinäköalamökit', 'Ei ruuhkaa'],
+        tagline: 'Rauhaa ja pitkiä rinteitä',
+        description: 'Kaksi pientä kylää, Suomen pisimmät rinteet eikä yhteistä keskustaa. Mökit ovat metsässä Pallas-Yllästunturin kansallispuiston reunalla. Ylläs sopii sinulle, jos ladut ja hiljaisuus ovat tärkeämpiä kuin iltaelämä.',
+        highlights: ['330 km latuja', 'Mökkejä tunturinäköalalla', 'Ei ruuhkaa'],
       },
       {
         name: 'Saariselkä',
-        tagline: 'Portti Arktikseen',
-        description: 'Urho Kekkosen kansallispuiston rajalla, yhdellä Euroopan viimeisistä suurista erämaista. Tämä on Saariselän lasi-iglu-maata, Kakslauttanen, Star Arctic ja Muotka, jossa lasikattoiset huoneet kohtaavat kullanhuuhdontajoet ja ilma kylmenee kunnolla.',
-        highlights: ['Lasi-iglu-maata', 'Kansallispuiston portti', 'Syvä revontulivyöhyke'],
+        tagline: 'Lasi-igluja kansallispuiston reunalla',
+        description: 'Urho Kekkosen kansallispuiston vieressä, yli 200 km napapiiriltä pohjoiseen. Kakslauttanen, Star Arctic ja Muotka ovat täällä, joten Saariselkä on luonteva valinta, jos haluat nukkua lasikaton alla.',
+        highlights: ['Lasi-igluja ja lasikattoja', 'Kansallispuisto vieressä', 'Revontulia usein'],
       },
       {
         name: 'Inari',
-        tagline: 'Saamelaiskulttuuri, arktiset järvet',
-        description: 'Missä saamelaisperintö kohtaa valtavan Inarijärven. Neljästä kohteesta syrjäisin ja eksklusiivisin, Inarin mökit yksityisillä järvenrannoilla, Nellimin erämaahotelli ja aurora-villat Ivalossa matkailijoille jotka mittaavat matkaa hiljaisuudella, ei pysähdyksillä.',
-        highlights: ['Inarijärvi', 'Saamelaiskulttuuri', 'Pohjoisen syrjäisyys'],
+        tagline: 'Saamelaiskulttuuria ison järven rannalla',
+        description: 'Neljästä kohteesta kauimpana kaikesta. Inarin kylässä on saamelaismuseo Siida, ja mökit ovat Inarijärven rannoilla. Nellimissä ja Ivalossa on hotelleja, joissa taivaan näkee sängystä.',
+        highlights: ['Inarijärvi', 'Saamelaiskulttuuri', 'Kaukana kaikesta'],
       },
     ],
   }

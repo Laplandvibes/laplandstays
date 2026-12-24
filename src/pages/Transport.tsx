@@ -216,7 +216,7 @@ export default function Transport() {
             </div>
           </div>
           {/* E-E-A-T byline at the end of the page (never in the hero); pairs with the Article JSON-LD author entity above */}
-          <div className="mt-4"><ReviewedBy date={REVIEWED_DATE.july2026[lang]} /></div>
+          <div className="mt-4"><ReviewedBy date={REVIEWED_DATE.december2026[lang]} /></div>
         </Osio>
 
         <Newsletter />

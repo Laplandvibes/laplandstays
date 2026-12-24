@@ -68,10 +68,10 @@ Kolari train station, 40 min away, receives overnight trains from Helsinki with 
 }
 
 const fi: DestinationBody = {
-  tagline: 'Kaksi tunturia, Suomen pisimmät rinteet ja hiljaiset metsämökit, Lappi heille jotka haluavat erämaan äänet ja kylähiljaisuuden.',
-  description: `Ylläs on Suomen hiihtokeskusten korkein tunturi pudotukseltaan, 464 metriä, ja sillä on maan pisimmät alamäkirinteet. Se sijaitsee Kolarin ja Kittilän kunnissa, noin 115 km napapiirin pohjoispuolella, Pallas-Yllästunturin kansallispuiston kupeessa.
+  tagline: 'Suomen pisimmät rinteet, kaksi pientä kylää ja mökkejä hiljaisessa metsässä. Ylläs sopii niille, jotka hakevat Lapista rauhaa.',
+  description: `Yllästunturilla on Suomen hiihtokeskusten suurin korkeusero, 464 metriä, ja maan pisimmät rinteet. Se on Kolarin ja Kittilän rajalla, noin 150 km napapiirin pohjoispuolella, Pallas-Yllästunturin kansallispuiston vieressä.
 
-Kaksi pientä kylää, Ylläsjärvi etelässä ja Äkäslompolo pohjoisessa, kehystävät tunturin. Yhtenäistä keskustaa ei ole, vaan premium-mökit ovat hajallaan metsässä ja järvien varsilla, mikä antaa Ylläkselle maineen rauhallisempana, luontopainotteisempana vaihtoehtona Levin rinnalla.`,
+Tunturin eteläpuolella on Ylläsjärvi ja pohjoispuolella Äkäslompolo. Yhteistä keskustaa ei ole, vaan mökit ovat metsässä ja järvien rannoilla. Siksi Ylläs on rauhallisempi kuin Levi.`,
   facts: [
     { label: 'Pisin rinne', value: '3 km' },
     { label: 'Latuverkko', value: '330 km' },
@@ -79,54 +79,54 @@ Kaksi pientä kylää, Ylläsjärvi etelässä ja Äkäslompolo pohjoisessa, keh
     { label: 'Pudotus\u00ADkorkeus', value: '464 m' },
   ],
   highlights: [
-    { title: 'Suomen pisimmät alamäkirinteet', body: 'Yllästunturin 3 kilometrin eturinne laskee puuttomalta huipulta männikön läpi laaksoon. Harvinaista Suomessa, sillä useimmissa keskuksissa rinteet ovat 1 km.' },
-    { title: '330 km latuverkkoa', body: 'Hoidetut perinteisen ja luistelutyylin ladut kulkevat kansallispuiston läpi ja yhdistävät Ylläsjärven, Äkäslompolon ja Pallaksen.' },
-    { title: 'Pallas-Yllästunturin kansallispuisto', body: 'Suomen kolmanneksi suurin kansallispuisto, ikimetsää, seitsemän nimettyä tunturia ja Euroopan puhtainta mitattua ilmaa.' },
-    { title: 'Hiljaiset metsämökit', body: 'Kohteet on tarkoituksella sijoitettu kauas toisistaan. Naapurisi, jos sellaista on, on muutaman sadan metrin männikön takana aukealla.' },
-    { title: 'Äkäslompolon revontulirantakaista', body: 'Äkäslompolon järvi avautuu pohjoiseen, selkeä horisontti, ei kylävaloja vastarannalla, vahva revontulinäkyvyys jäältä.' },
-    { title: 'Kesätunturipatikointi', body: 'Tunturireitit Ylläksen ja Pallaksen välillä kulkevat pitkospuilla puurajan yläpuolella, avoinna heinäkuusta syyskuuhun. Heinäkuussa valoa riittää vuorokauden ympäri, syyskuussa on ruska ja pimeät revontuliyöt.' },
+    { title: 'Suomen pisimmät rinteet', body: 'Kolmen kilometrin rinne laskee avoimelta huipulta metsän läpi laaksoon. Useimmissa Suomen keskuksissa pisin rinne on noin kilometrin.' },
+    { title: '330 km latuja', body: 'Perinteisen ja vapaan ladut kulkevat kansallispuiston läpi ja yhdistävät Ylläsjärven, Äkäslompolon ja Pallaksen.' },
+    { title: 'Pallas-Yllästunturin kansallispuisto', body: 'Suomen kolmanneksi suurin kansallispuisto. Tuntureita, vanhaa metsää ja maailman puhtaimpiin kuuluvaa ilmaa.' },
+    { title: 'Mökkejä hiljaisessa metsässä', body: 'Mökit on rakennettu väljästi. Lähin naapuri on usein muutaman sadan metrin päässä männikön takana.' },
+    { title: 'Revontulet Äkäslompolojärven jäältä', body: 'Järvi avautuu pohjoiseen, ja kylän valot jäävät selän taakse, joten jäältä näkee revontulet hyvin.' },
+    { title: 'Kesällä tunturipolut', body: 'Ylläksen ja Pallaksen väliset reitit kulkevat puurajan yläpuolella ja osin pitkospuilla. Heinäkuussa on valoisaa koko yön, syyskuussa näet ruskan ja revontulet.' },
   ],
-  whenToGo: `Joulukuu–maaliskuu on syvätalven ikkuna luotettavalla lumella ja täydellä revontulisesongilla.
-Huhtikuun alku tarjoaa "kevättalven", pitkät päivänvalon tunnit, kirkas lumi, vielä täydet lasketteluolosuhteet.
-Syyskuu tuo ruskan. Heinäkuu on keskiyön aurinkoa ja patikointia.`,
-  howToGet: `Lennä Kittilään (KTT), 50 min kuljetus Ylläkselle.
-Rovaniemen lentokenttä (RVN) on vaihtoehto, 2 tunnin ajomatka.
-Kolarin juna-asema, 40 min päässä, vastaanottaa yöjunat Helsingistä autonkuljetuspalvelulla.`,
+  whenToGo: `Joulukuusta maaliskuuhun on täysi talvi. Lunta on hyvin, ja revontulia näkyy selkeinä öinä.
+Huhtikuun alku on kevättalvea. Päivät ovat pitkiä, hanget kirkkaita ja rinteet vielä hyvässä kunnossa.
+Syyskuussa näet ruskan. Alkukesästä heinäkuun puoliväliin aurinko ei laske, ja tuntureilla voi vaeltaa läpi yön.`,
+  howToGet: `Lennä Kittilään (KTT). Kentältä Ylläkselle on 50 minuuttia.
+Myös Rovaniemen kenttä (RVN) käy, ajomatka on noin kaksi tuntia.
+Kolarin juna-asemalta on 40 minuuttia. Yöjuna Helsingistä ottaa mukaan myös auton.`,
   stayTypes: [
-    'Hirsimökit tunturin metsärinteillä, 4–8 vierasta, puusauna, takka, usein palju.',
-    'Rantavillat Äkäslompolossa ja Kesänkijärvellä, yksityinen ranta, avantopaikka talvella.',
-    'Rinneasunnot Äkäslompolossa ja Ylläsjärvellä, suora rinnepääsy, varustetilat, vähemmän väkeä kuin Levillä.',
-    'Design-erämaakohteet kansallispuiston vyöhykkeellä, arkkitehtien suunnittelemia, off-grid-tunnelma täydellä mukavuudella.',
+    'Hirsimökit tunturin juurella 4–8 hengelle. Puusauna, takka ja usein palju.',
+    'Huvilat Äkäslompolon ja Kesänkijärven rannalla. Oma ranta ja talvella avanto.',
+    'Rinneasunnot Äkäslompolossa ja Ylläsjärvellä. Rinteeseen on lyhyt matka, ja väkeä on vähemmän kuin Levillä.',
+    'Arkkitehtien suunnittelemat erämaakohteet kansallispuiston reunalla. Hiljaisuutta ilman että mukavuuksista tarvitsee tinkiä.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Isompi kylä, enemmän ravintoloita, nopeammat hissit.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti UKK-erämaahan pohjoisempana.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki ja Joulupukin pajakylä.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Isompi kylä, enemmän ravintoloita ja nopeammat hissit.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Pohjoisempana, Urho Kekkosen kansallispuiston reunalla.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki ja Joulupukin Pajakylä.' },
   ],
   anchorProperties: [
-    { name: 'Lapland Hotels Saaga', propertyQuery: 'Lapland Hotels Saaga', sid: 'destination_yllas_saaga', note: 'Kylpylähotelli Ylläsjärvellä etelärinteiden puolella, allasosasto ja gondoli 300 m päässä.' },
-    { name: 'Lapland Hotels Ylläskaltio', propertyQuery: 'Lapland Hotels Ylläskaltio', sid: 'destination_yllas_yllaskaltio', note: 'Saunallisia hotellihuoneita Äkäslompolon kylässä, panoraamaravintola, hiihtokeskus 4,5 km.' },
-    { name: 'Hotel Ylläshumina', propertyQuery: 'Hotel Ylläshumina', sid: 'destination_yllas_yllashumina', note: 'Perheen pitämä hotelli vuodesta 1945 Äkäslompolon pohjoisrannalla, pihalta näkyy järven yli kylään ja tuntureille.' },
-    { name: 'Harriniva (Muonio)', propertyQuery: 'Harriniva', sid: 'destination_yllas_harriniva', note: '40 min Ylläkseltä, husky-safari-paketit ja rantamökit.' },
-    { name: 'Kaikki Ylläksen majoitukset', href: HOTEL_SEARCH_FOR('fi').yllas, sid: 'destination_yllas_all_search', note: 'Selaa kaikki Ylläksen mökit ja chalet-asunnot Sembossa.' },
+    { name: 'Lapland Hotels Saaga', propertyQuery: 'Lapland Hotels Saaga', sid: 'destination_yllas_saaga', note: 'Kylpylähotelli Ylläsjärvellä etelärinteiden puolella. Gondolille on 300 m.' },
+    { name: 'Lapland Hotels Ylläskaltio', propertyQuery: 'Lapland Hotels Ylläskaltio', sid: 'destination_yllas_yllaskaltio', note: 'Äkäslompolon kylässä. Osassa huoneista on sauna, ja ravintolasta näkee tunturille. Rinteille on 4,5 km.' },
+    { name: 'Hotel Ylläshumina', propertyQuery: 'Hotel Ylläshumina', sid: 'destination_yllas_yllashumina', note: 'Perheen hotelli vuodesta 1945 Äkäslompolon pohjoisrannalla. Pihalta näkyy järven yli kylään ja tuntureille.' },
+    { name: 'Harriniva (Muonio)', propertyQuery: 'Harriniva', sid: 'destination_yllas_harriniva', note: '40 minuutin päässä Ylläkseltä. Huskysafareita ja mökkejä joen rannalla.' },
+    { name: 'Kaikki Ylläksen majoitukset', href: HOTEL_SEARCH_FOR('fi').yllas, sid: 'destination_yllas_all_search', note: 'Selaa kaikkia Ylläksen hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Sama lentokenttä kuin Levillä. 50 km / 45 min Äkäslompoloon (pohjois-Ylläs), 35 km / 30 min Ylläsjärvelle (etelä-Ylläs).' },
-    { mode: 'bus', label: 'Lentokenttäbussi Ylläkselle', detail: '22–26 € yhteen suuntaan · 50 min · talvilennoilla.' },
-    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n makuuvaunu Helsingistä ~90 € · 35 km / 35 min kuljetus Ylläkselle bussilla tai taksilla.' },
-    { mode: 'car', label: 'Taksi Kittilän kentältä', detail: '100–120 € Ylläksen kylälle, yleensä vain 3+ hengen ryhmille kannattavaa.' },
+    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Sama kenttä kuin Levillä. Äkäslompoloon on 50 km eli 45 minuuttia ja Ylläsjärvelle 35 km eli 30 minuuttia.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Ylläkselle', detail: '22–26 € suuntaansa, noin 50 minuuttia. Bussi kulkee talvilennoilta.' },
+    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n makuupaikka Helsingistä noin 90 €. Kolarista Ylläkselle on 35 km, ja matkan pääsee bussilla tai taksilla.' },
+    { mode: 'car', label: 'Taksi Kittilän kentältä', detail: '100–120 € Ylläkselle. Kannattaa yleensä vain, jos teitä on vähintään kolme.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromKittila,
     sid: 'destination_yllas_cars_ktt',
     airport: 'Nouto Kittilän lentokentältä (KTT)',
-    blurb: '50 min Ylläkselle · paljon halvempi kuin yli 100 € taksi 3+ ryhmille',
+    blurb: '50 min Ylläkselle · kolmen hengen porukalle taksia halvempi.',
   },
   dayPlan: [
-    { day: '01', title: 'Lasku · mökki · sauna', body: 'Saapuminen Kittilään tai Kolariin, kuljetus Äkäslompoloon tai Ylläsjärvelle. Kevyt illallinen mökillä, sauna, venyttely lennon jälkeen. Ei aikataulua.' },
-    { day: '02', title: 'Maastohiihtopäivä', body: 'Ylläksellä on Suomen pisin latuverkko (330 km). Hiihdä merkitty Aakenusjärven lenkki tai nouse gondolilla Yllästunturille laskettelemaan. Pakkaa termospullo.' },
-    { day: '03', title: 'Kansallispuistopatikointi + porot', body: 'Lumikenkäile Pallas-Yllästunturin puistossa. Käy porotilalla, Lainion Lumikylän porot tai Aakenuksen tila. Revontulia mökin pohjoisrannalta.' },
-    { day: '04', title: 'Rauhallinen aamu · lähtö', body: 'Viimeinen sauna, aamiainen, kuljetus takaisin. Pääsiäisviikolla kannattaa pidentää päivällä ja lasketella kevätauringossa.' },
+    { day: '01', title: 'Saapuminen ja sauna', body: 'Kittilästä tai Kolarista kuljetus Äkäslompoloon tai Ylläsjärvelle. Kevyt illallinen mökillä ja sauna. Muuta ohjelmaa ei tarvita.' },
+    { day: '02', title: 'Päivä ladulla tai rinteessä', body: 'Latuja on 330 km. Hiihdä Aakenusjärven lenkki tai nouse gondolilla Yllästunturille laskettelemaan. Ota termospullo mukaan.' },
+    { day: '03', title: 'Kansallispuisto ja porot', body: 'Aamulla lumikengillä Pallas-Yllästunturin kansallispuistoon, iltapäivällä porotilalle. Illalla katso revontulia mökin pohjoispuolelta.' },
+    { day: '04', title: 'Rauhallinen lähtöaamu', body: 'Viimeinen sauna, aamiainen ja kuljetus takaisin. Pääsiäisenä kannattaa jäädä päivää pidempään laskettelemaan kevätaurinkoon.' },
   ],
   heroH1: 'Ylläksen majoitus',
   seoTitle: 'Ylläksen majoitus. Hirsimökit ja chaletit',

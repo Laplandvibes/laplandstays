@@ -110,7 +110,7 @@ export default function About() {
             </div>
           </div>
           {/* E-E-A-T byline at the end of the page (never in the hero) */}
-          <div className="mt-4"><ReviewedBy date={REVIEWED_DATE.june2026[lang]} /></div>
+          <div className="mt-4"><ReviewedBy date={REVIEWED_DATE.december2026[lang]} /></div>
         </Osio>
 
         <Newsletter />

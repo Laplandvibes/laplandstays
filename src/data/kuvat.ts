@@ -5,7 +5,7 @@ import { isSummerSeason } from '../lib/seasonal';
  * tekijä, lisenssi ja kuitti löytyvät (photoCredits.ts). Osoitteet on kirjoitettu auki, jotta scripts/version-images.mjs leimaa ne
  * (mallipohjaiseen polkuun se ei yllä). Yläkuva 768–2560 px, kortti 1200 px ja 400 px:n kopio puhelimen riveille.
  */
-export type Ylakuva = { src: string; webp: string; avif?: string; /** Puhelimen oma rajaus, jossa kuvan aihe näkyy kokonaan. */ puhelin?: string; /** Kuvan kohta leveällä näytöllä (object-position), kun keskirajaus leikkaisi aiheen. */ kohta?: string };
+export type Ylakuva = { src: string; webp: string; avif?: string; /** Puhelimen oma rajaus, jossa kuvan aihe näkyy kokonaan. */ puhelin?: string; /** Kuvan kohta leveällä näytöllä (object-position), kun keskirajaus leikkaisi aiheen. */ kohta?: string; /** Aihe on kuvan vasemmassa reunassa: leveällä näytöllä kuva alkaa otsikon oikealta puolelta. */ oikealle?: boolean };
 export type Korttikuva = { src: string; srcSet: string; /** Kuvan kohta, kun kortin kuva on puhelimella kapea pystykaistale. */ kapea?: string };
 
 export const YLAKUVAT = {
@@ -16,7 +16,7 @@ export const YLAKUVAT = {
   yllas: { src: '/images/uusi/yllas-talvi.webp', webp: '/images/uusi/yllas-talvi-768.webp 768w, /images/uusi/yllas-talvi.webp 1920w, /images/uusi/yllas-talvi-2560.webp 2560w', puhelin: '/images/uusi/yllas-talvi-puhelin.webp' },
   ruka: { src: '/images/uusi/ruka-talvi.webp', webp: '/images/uusi/ruka-talvi-768.webp 768w, /images/uusi/ruka-talvi.webp 1920w, /images/uusi/ruka-talvi-2560.webp 2560w', puhelin: '/images/uusi/ruka-talvi-puhelin.webp' },
   'pyha-luosto': { src: '/images/pyha-luosto-hero.webp', webp: '/images/pyha-luosto-hero-800.webp 800w, /images/pyha-luosto-hero-1200.webp 1200w, /images/pyha-luosto-hero.webp 1920w, /images/pyha-luosto-hero-2560.webp 2560w' },
-  rovaniemi: { src: '/images/uusi/rovaniemi-talvi.webp', webp: '/images/uusi/rovaniemi-talvi-768.webp 768w, /images/uusi/rovaniemi-talvi.webp 1920w, /images/uusi/rovaniemi-talvi-2560.webp 2560w', puhelin: '/images/uusi/rovaniemi-talvi-puhelin.webp' },
+  rovaniemi: { src: '/images/uusi/rovaniemi-pajakyla.webp', webp: '/images/uusi/rovaniemi-pajakyla-768.webp 768w, /images/uusi/rovaniemi-pajakyla.webp 1920w, /images/uusi/rovaniemi-pajakyla-2560.webp 2560w', puhelin: '/images/uusi/rovaniemi-pajakyla-puhelin.webp', oikealle: true },
   saariselka: { src: '/images/saariselka-hero.webp', webp: '/images/saariselka-hero-800.webp 800w, /images/saariselka-hero-1200.webp 1200w, /images/saariselka-hero.webp 1920w' },
   inari: { src: '/images/uusi/inari-talvi.webp', webp: '/images/uusi/inari-talvi-768.webp 768w, /images/uusi/inari-talvi.webp 1920w, /images/uusi/inari-talvi-2560.webp 2560w', puhelin: '/images/uusi/inari-talvi-puhelin.webp' },
   mokit: { src: '/images/hero-cabins-1920.webp', webp: '/images/hero-cabins-800.webp 800w, /images/hero-cabins-1200.webp 1200w, /images/hero-cabins-1920.webp 1920w, /images/hero-cabins-2560.webp 2560w', avif: '/images/hero-cabins-800.avif 800w, /images/hero-cabins-1200.avif 1200w, /images/hero-cabins-1920.avif 1920w, /images/hero-cabins-2560.avif 2560w' },

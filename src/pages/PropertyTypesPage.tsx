@@ -310,7 +310,7 @@ export default function PropertyTypesPage() {
         <AmenitiesShowcase />
 
         {/* E-E-A-T byline, bottom-of-page placement; pairs with the Article JSON-LD author entity above */}
-        <Osio luokka="st-tiivis"><ReviewedBy date={REVIEWED_DATE.june2026[lang]} /></Osio>
+        <Osio luokka="st-tiivis"><ReviewedBy date={REVIEWED_DATE.december2026[lang]} /></Osio>
 
         <Newsletter />
       </div>

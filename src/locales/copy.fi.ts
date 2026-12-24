@@ -23,8 +23,8 @@ const copy: ChromeCopy = {
     eyebrow: 'Lapin majoitus · Suomi',
     h1: 'Lapin majoitus',
     lead: 'Lasi-iglu, jossa katsot revontulia suoraan tyynyltä, hirsimökki, jossa on oma sauna ja järvi heti pihalla, tai kunnon hotelli kylän keskellä.',
-    leadSummer: 'Rantamökki keskiyön auringon alla omalla saunalla, jokivarsimaja vihreällä tunturilla tai kunnon hotelli kylän keskellä.',
-    disclosure: 'Sivu sisältää kumppanuuslinkkejä. Kun varaat näiden kautta, LaplandStays saa pienen provision ilman lisäkustannuksia sinulle.',
+    leadSummer: 'Rantamökki, jossa on oma sauna ja aurinko paistaa yölläkin, maja joen varrella tai kunnon hotelli kylän keskellä.',
+    disclosure: 'Sivulla on kumppanuuslinkkejä. Kun varaat niiden kautta, LaplandStays saa pienen provision, eikä se maksa sinulle mitään.',
     alt: "Hirsitalo, jonka ikkunoissa palaa valo, vihreät revontulet tähtitaivaalla ja luminen piha mäntymetsän laidassa",
     altSummer: 'Punainen mökki vihreällä rantarinteellä Inarissa kesäkuun yössä, vasemmalla tyyni järvi ja vaalea taivas',
   },
@@ -46,7 +46,7 @@ const copy: ChromeCopy = {
     skiResorts: 'Hiihtokeskukset',
   },
   mobileStickyCta: {
-    headline: 'Tarkistetut Lapin mökit ja iglut',
+    headline: 'Lapin mökit, iglut ja hotellit',
     cta: 'Varaa nyt',
   },
   newsletter: {
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Kumppanipoiminnat', body: 'Nostamme kumppaniemme sesonkitarjouksia esiin silloin, kun niitä on.' },
     ],
   },
-  footerEditorialNote: 'Riippumaton opas, ylläpitäjä LaPeso Oy · viimeksi tarkistettu joulukuussa 2026 · saamme provision joistakin varauksista, mutta se ei vaikuta siihen mitä suosittelemme.',
+  footerEditorialNote: 'Riippumaton opas, ylläpitäjä LaPeso Oy · viimeksi tarkistettu joulukuussa 2026 · saamme provision joistakin varauksista, mutta se ei vaikuta siihen, mitä suosittelemme.',
   footerExtraLegal: { editorialPolicy: 'Toimituspolitiikka', about: 'Tietoa' },
 }
 

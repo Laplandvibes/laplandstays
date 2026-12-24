@@ -27,21 +27,21 @@ const COPY = {
   },
   fi: {
     eyebrow: 'Miksi Lappi, miksi nyt',
-    h2: 'Yöpyminen joka jää mieleen',
-    lead: 'Useimmilla matkailijoilla on vain yksi mahdollisuus Lappiin. Oikea mökki tekee siitä matkan josta puhutaan vielä vuosikymmenen päästä. Näin autamme sinua valitsemaan sen.',
-    cta: 'Katso saatavilla olevat majoitukset',
+    h2: 'Yöpyminen, joka jää mieleen',
+    lead: 'Moni käy Lapissa vain kerran. Hyvä majoitus tekee matkasta sellaisen, jota muistelee vielä vuosien päästä. Näin autamme valinnassa.',
+    cta: 'Katso vapaat majoitukset',
     reasons: [
       {
         title: 'Toimituksen poiminta',
         body: 'Unohdettavat paikat on jätetty pois. Jäljellä ovat mökit, villat ja erämaakohteet, joiden takia kannattaa lentää Lappiin.',
       },
       {
-        title: 'Oikea huone matkalle',
-        body: 'Lasimökki revontulia varten, rinneasunto Levillä, rantamökki hiljaisuudelle, sovitettu siihen mitä matka oikeasti vaatii.',
+        title: 'Paikka, joka sopii sinun matkaasi',
+        body: 'Lasimökki revontulille, rinneasunto laskettelijalle ja rantamökki hiljaisuutta kaipaavalle. Kerromme, mikä sopii kenellekin.',
       },
       {
-        title: 'Varaus luotettavilla alustoilla',
-        body: 'Jokainen haku aukeaa suoraan tunnetulla varauskumppanilla. Läpinäkyvät hinnat, maksuttomat peruutusehdot ja suojaukset jotka jo tunnet.',
+        title: 'Varaus tutussa palvelussa',
+        body: 'Haku aukeaa suoraan varauskumppanimme sivulle. Näet siellä hinnan ja peruutusehdot ennen kuin maksat.',
       },
     ],
   },

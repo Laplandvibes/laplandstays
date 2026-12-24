@@ -29,8 +29,8 @@ const COPY = {
   },
   fi: {
     eyebrow: 'Mitä tulet hakemaan',
-    h2: 'Kolme asiaa jotka matkailijat muistavat',
-    lead: 'Suunnittelet sitten mitä tahansa, huskeja, hiihtoa, poroja, hienoa ruokaa, nämä ovat asiat joista vieraat kirjoittavat kotiin ensimmäisenä.',
+    h2: 'Kolme asiaa, jotka matkailijat muistavat',
+    lead: 'Ohjelmassa voi olla huskyja, hiihtoa ja poroja, mutta näistä kolmesta kerrotaan kotona ensimmäisenä.',
     items: [
       {
         tag: 'Hiljaisuus',

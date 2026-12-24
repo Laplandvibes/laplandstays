@@ -68,10 +68,10 @@ Car rental recommended, the best dark-sky cabin roads are a short drive from the
 }
 
 const fi: DestinationBody = {
-  tagline: 'Portti Urho Kekkosen kansallispuistoon, premium-mökkejä Euroopan viimeisen aidon erämaan reunalla.',
-  description: `Saariselkä sijaitsee Inarin kunnassa, yli 200 km napapiirin pohjoispuolella, puurajalla. Idässä levittäytyy Urho Kekkosen kansallispuisto, 2 550 neliökilometriä lähes koskematonta tunturia, jokea ja ikimetsää, yksi EU:n suurimmista erämaa-alueista.
+  tagline: 'Lasi-igluja, mökkejä ja latuja Urho Kekkosen kansallispuiston reunalla, yli 200 km napapiiriltä pohjoiseen.',
+  description: `Saariselkä on Inarin kunnassa, yli 200 km napapiirin pohjoispuolella, siinä missä metsä vaihtuu tunturiksi. Kylän itäpuolella alkaa Urho Kekkosen kansallispuisto, 2 550 neliökilometriä tuntureita, jokia ja vanhaa metsää.
 
-Kylä on pieni ja kävelyetäisyydellä, ryhmittynyt muutaman hotellin, ravintolan ja rinteen ympärille. Premium-mökit sijaitsevat Ivaloon vievän tien varrella ja kansallispuiston reunalla. Sijainti merkitsee, sillä voit astua ovelta iltapäivän husky-ajelulle ja palata yksityiseen saunaan revontulten alle samana iltana.`,
+Kylä on pieni, ja hotellit, ravintolat ja rinne ovat lähellä toisiaan. Mökkejä ja lasi-igluja on myös Ivalon tien varrella ja kansallispuiston reunalla. Päivällä voit lähteä huskyajelulle kylästä ja illalla katsoa revontulia oman saunan jälkeen.`,
   facts: [
     { label: 'UKK-puisto', value: '2 550 km²' },
     { label: 'Näköala\u00ADtunturi', value: 'Kaunispää' },
@@ -79,54 +79,54 @@ Kylä on pieni ja kävelyetäisyydellä, ryhmittynyt muutaman hotellin, ravintol
     { label: 'Lähin lentokenttä', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'UKK-kansallispuisto ovellasi', body: 'Suomen toiseksi suurin kansallispuisto. Merkityt latu- ja vaellusreitit alkavat Saariselältä ja jatkuvat 60 km itään erämaahan.' },
-    { title: 'Kaunispään tunturin näköalapaikka', body: 'Kylän yläpuolella olevalla tunturilla on tie ja hissi huipulle. Selkeähorisonttinen revontulinäkymä ja kesäisin keskiyön auringon panoraamat.' },
-    { title: 'Husky- ja porotarhat', body: 'Useat toimivat tarhat 20 minuutin päässä kylästä järjestävät puolen päivän ja monipäiväisiä valjakkomatkoja kansallispuistoon.' },
-    { title: 'Revontulitaajuus', body: 'Tällä leveysasteella revontuliovaali kulkee useammin suoraan pään yli, joten näet revontulia selvästi useammin kuin etelämpänä.' },
-    { title: 'Tankavaaran kultakylä', body: '30 min ajomatka etelään. Lapin kullankaivuun perintö, huuhdontakursseja ja Kultamuseo.' },
-    { title: 'Hiljaiset talvilatuverkot', body: 'Latuverkko on laaja mutta käyttöaste matala, kilometrejä hoidettua latua lähes ilman muita hiihtäjiä arkiaamuna.' },
+    { title: 'Kansallispuisto alkaa kylästä', body: 'Urho Kekkosen kansallispuisto on Suomen toiseksi suurin. Merkityt ladut ja vaellusreitit lähtevät Saariselältä ja jatkuvat kauas erämaahan.' },
+    { title: 'Näköala Kaunispäältä', body: 'Kylän yläpuolella olevan tunturin laelle pääsee autolla ja hissillä. Sieltä näkee revontulet talvella ja keskiyön auringon kesällä.' },
+    { title: 'Husky- ja porotilat', body: 'Parinkymmenen minuutin päässä kylästä on tiloja, joilta lähdetään puolen päivän ajeluille ja monen päivän retkille.' },
+    { title: 'Revontulia useammin kuin etelämpänä', body: 'Näin pohjoisessa revontulet ovat usein suoraan pään yläpuolella, ja niitä näkee selvästi useammin kuin etelämpänä.' },
+    { title: 'Tankavaaran Kultakylä', body: '30 minuuttia etelään. Siellä on Kultamuseo, ja kesällä saa huuhtoa itse kultaa.' },
+    { title: 'Hiljaiset ladut', body: 'Latuja riittää, mutta hiihtäjiä on vähän. Arkiaamuna saat olla kilometrejä lähes yksin.' },
   ],
-  whenToGo: `Elokuun loppu–huhtikuu on revontulisesonki. Lokakuu ja helmikuu ovat tasaisimmat, selkein taivas.
-Joulukuu–maaliskuu antaa täyden lumipeitteen ja lyhyet, sinivalaistut päivät.
-Yötön yö kestää Saariselällä toukokuun lopusta noin heinäkuun 20. päivään, lähes kaksi kuukautta. Heinä–elokuu on subarktista kesää, patikointia ja melontaa, ja syyskuussa hyttyset ovat poissa.`,
-  howToGet: `Lennä Ivaloon (IVL), 25 min kuljetus. Päivittäiset lennot Helsingistä, kausittaisia suoria reittejä Iso-Britanniasta ja Keski-Euroopasta.
-Helsingistä yöjunalla Rovaniemelle + 3 tunnin ajo, tai suorat charter-lennot talvella.
-Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan päässä kyläytimestä.`,
+  whenToGo: `Revontulia näkee elokuun lopusta huhtikuun alkuun, kun taivas on selkeä.
+Joulukuusta maaliskuuhun on täysi talvi. Joulukuussa päivä on lyhyt ja sininen, maaliskuussa aurinko paistaa jo pitkään.
+Yötön yö kestää toukokuun lopusta noin heinäkuun 20. päivään. Heinä- ja elokuu ovat vaelluksen ja melonnan aikaa, ja syyskuussa hyttyset ovat poissa.`,
+  howToGet: `Lennä Ivaloon (IVL). Kentältä Saariselälle on noin 25 minuuttia. Helsingistä lennetään joka päivä, talvella myös suoraan Britanniasta ja Keski-Euroopasta.
+Toinen vaihtoehto on yöjuna Helsingistä Rovaniemelle ja sieltä kolmen tunnin ajo.
+Vuokra-auto on kätevä, koska pimeimmät mökkipaikat ovat lyhyen ajomatkan päässä kylästä.`,
   stayTypes: [
-    'Aurora-lasimökit UKK-puiston reunalla, pieniä, kahdelle hengelle, lasikatto, ei ympäröivää valoa.',
-    'Hirsivillat Kakslauttasen suunnalla, 6–10 vierasta, oma sauna, puutakka, täysi erämaa-hiljaisuus.',
-    'Rinneasunnot kylässä, kävelyetäisyydellä ravintoloista ja Kaunispään hissistä, hyvä perheille.',
-    'Premium-design-chaletit Ivalon suuntaan, suuremmat tontit, yksityiset järvet, Lapin hiljaisimmat kohteet.',
+    'Lasikattoiset mökit kansallispuiston reunalla kahdelle. Ympärillä ei ole valoja, joten taivas on pimeä.',
+    'Hirsihuvilat Kakslauttasen suunnalla 6–10 hengelle. Oma sauna, takka ja metsän hiljaisuus.',
+    'Huoneistot ja mökit kylässä. Ravintolat ja Kaunispään hissi ovat kävelymatkan päässä, joten ne sopivat perheille.',
+    'Isommat huvilat Ivalon suunnalla. Oma piha ja ranta, ja naapurit ovat kaukana.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Pohjoisempana suurella järvellä, saamelaisten sydänmaa.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki, Joulupukin pajakylä, enemmän palveluja.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Iso hiihtokylä, jonne on helpoin saapua.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Pohjoisempana ison järven rannalla, saamelaiskulttuurin keskus.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki, Joulupukin Pajakylä ja enemmän palveluja.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Iso hiihtokylä, jonne on helppo tulla.' },
     { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Miten lasi-iglu, lumi-iglu ja igluhotelli eroavat ja missä iglut ovat.' },
   ],
   anchorProperties: [
-    { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'Alkuperäiset lasi-iglut. Varataan 8–12 kk etukäteen revontuli-huipulle.' },
-    { name: 'Star Arctic Hotel', propertyQuery: 'Star Arctic Hotel', sid: 'destination_saariselka_star_arctic', note: 'Kaunispään tunturilla, lasikattoiset huoneet ja paras näkymä Saariselän kylälle.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_saariselka_muotka', note: 'Pelkkiä sviittejä, design-erämaakohde täydellä safariohjelmalla.' },
-    { name: 'Kaikki Saariselän majoitukset', href: HOTEL_SEARCH_FOR('fi').saariselka, sid: 'destination_saariselka_all_search', note: 'Selaa kaikki Saariselän kohteet Sembossa.' },
+    { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'Alkuperäiset lasi-iglut. Talvi varataan 8–12 kuukautta etukäteen.' },
+    { name: 'Star Arctic Hotel', propertyQuery: 'Star Arctic Hotel', sid: 'destination_saariselka_star_arctic', note: 'Kaunispään tunturilla. Lasikattoisia huoneita ja näkymä Saariselän kylään.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_saariselka_muotka', note: 'Pelkkiä sviittejä keskellä metsää. Hotelli järjestää myös safarit.' },
+    { name: 'Kaikki Saariselän majoitukset', href: HOTEL_SEARCH_FOR('fi').saariselka, sid: 'destination_saariselka_all_search', note: 'Selaa kaikkia Saariselän hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden. Talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 30 km / 30 min etelään Saariselän kylälle.' },
-    { mode: 'bus', label: 'Lentokenttäbussi Ivalosta', detail: '15–20 € yhteen suuntaan · 30 min · jokaisen lennon yhteydessä.' },
+    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Saariselän kylään on noin 30 km etelään eli 25 minuuttia.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Ivalosta', detail: '15–20 € suuntaansa, noin 30 minuuttia. Bussi odottaa jokaista lentoa.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '40–60 € Saariselälle. Kakslauttanen ja Muotka sisältävät yksityiskuljetuksen premium-tasolla.' },
-    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Rovaniemelle (~90 €), sitten 4 tunnin bussi tai vuokra-auto. Hidas vaihtoehto Ivalon lennon sijaan.' },
+    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Rovaniemelle, makuupaikka noin 90 €. Sieltä on bussilla neljä tuntia ja vuokra-autolla kolme. Hitaampi kuin lento Ivaloon.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromIvalo,
     sid: 'destination_saariselka_cars_ivl',
     airport: 'Nouto Ivalon lentokentältä (IVL)',
-    blurb: '30 min Saariselälle · hyödyllinen Inarin/Inarijärven sivumatkalle',
+    blurb: '25 min Saariselälle · kätevä myös Inarin-retkelle.',
   },
   dayPlan: [
-    { day: '01', title: 'Saavu · lasi-iglu', body: 'Lasku Ivaloon iltapäivällä, kuljetus 30 min etelään, kirjautuminen Kakslauttaseen / Star Arcticiin / Muotkaan. Sauna, illallinen, revontulihälytys päällä.' },
-    { day: '02', title: 'UKK-kansallispuiston lumikenkä', body: 'Puolipäiväinen opastettu lumikenkäilyretki Urho Kekkosen kansallispuistoon, kullanhuuhdontajoet, kääpiökoivuharjut. Lounas takaisin kohteessa, toinen puoli vapaata.' },
-    { day: '03', title: 'Husky- + porotila-päivä', body: 'Aamulla husky-safari Saariselän kylältä. Iltapäivällä poroajelu lähellä olevalla saamelaistilalla. Iltaisin pilkkimistä tai sauna ja järviuinti, ja revontulivahti, jos taivas on selkeä.' },
-    { day: '04', title: 'Rauhallinen aamu · ajo Inariin', body: 'Viimeinen iglu-aamu, ajo 50 min pohjoiseen Inarijärvelle saamelaiskulttuuripäivään Siida-museossa. Iltalento IVL:stä tai pidennä Inarin yöllä.' },
+    { day: '01', title: 'Saapuminen lasi-igluun', body: 'Lento laskeutuu Ivaloon iltapäivällä, ja perille on puoli tuntia. Kirjaudu Kakslauttaseen, Star Arcticiin tai Muotkaan. Sauna, illallinen ja revontulihälytys päälle.' },
+    { day: '02', title: 'Lumikengillä kansallispuistoon', body: 'Opastettu puolen päivän lumikenkäretki Urho Kekkosen kansallispuistoon. Lounas hotellilla ja loppupäivä vapaata.' },
+    { day: '03', title: 'Huskyja ja poroja', body: 'Aamulla huskysafari, iltapäivällä poroajelu tilalla. Illalla sauna ja avanto, ja revontulia katsomaan, jos taivas on selkeä.' },
+    { day: '04', title: 'Inarin kautta kotiin', body: 'Aamulla ajo Inarijärvelle, noin 50 minuuttia pohjoiseen, ja Siida-museoon. Illalla lento Ivalosta tai vielä yksi yö Inarissa.' },
   ],
   heroH1: 'Saariselän lasi-iglut ja majoitus',
   seoTitle: 'Saariselän lasi-iglut ja majoitus',
@@ -525,8 +525,8 @@ const ja: DestinationBody = {
     { day: '03', title: 'ハスキー&トナカイの日', body: '午前はサーリセルカ村発のハスキーサファリ。午後は近くのサーミ農場でトナカイ乗り。夜はアイスフィッシングまたはサウナ後の湖入り。晴れていればオーロラ観賞も。' },
     { day: '04', title: 'ゆっくり朝・イナリへドライブ', body: 'イグルーで最後の朝、北へ50分走りイナリ湖へ。Siida博物館でサーミ文化の日。夕方のIVL便で出発、またはイナリで1泊延長。' },
   ],
-  heroH1: 'サーリセルカのグラスイグルー&宿泊',
-  seoTitle: 'サーリセルカのグラスイグルー&宿泊',
+  heroH1: 'サーリセルカのガラスイグルー&宿泊',
+  seoTitle: 'サーリセルカのガラスイグルー&宿泊',
   seoDescription: 'ラップランド・サーリセルカの宿選び。カクスラウッタネンのガラスイグルー、カウニスパー山のStar Arctic、ウィルダネスホテル・ムオトカ。UKK国立公園のそば。',
 }
 
