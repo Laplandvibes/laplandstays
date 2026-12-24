@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['臥鋪位約90歐元起', '車輛託運', '科拉里終點站', '餐車'],
     railP2Pre: '夜車是家庭出行最受歡迎的抵達方式。請直接在 ',
-    railP2Mid: ' 預訂。旺季通常需要提前2–3個月。我們與VR沒有聯盟關係；此推薦純屬編輯建議。如果VR已售罄，或您想在一個地方同時比較火車和長途巴士，下方的全球旅行代理覆蓋兩種方式。',
+    railP2Mid: ' 預訂。旺季通常需要提前2–3個月。我們與VR沒有聯盟關係；此推薦純屬編輯建議。如果VR已售罄，或您想在同一個地方比較火車和長途巴士，Trip.com兩者都有。',
     compareTrains: '在Trip.com上比較HEL → RVN火車',
     orCoach: '或HEL → RVN長途巴士',
     comboKicker: '火車+租車組合',

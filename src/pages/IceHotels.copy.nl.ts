@@ -27,7 +27,7 @@ const nl: IceHotelsCopy = {
     'In de winter van 2026–27 zijn er in Fins Lapland drie plekken waar u in een kamer van sneeuw kunt slapen: Arctic SnowHotel bij Rovaniemi, SnowVillage bij Ylläs en de sneeuwiglo’s van Lucky Ranch bij Pyhä. Het bekendste ijshotel, het ICEHOTEL, staat in Zweden. Op deze pagina leest u wat er bij elke overnachting hoort en waar u een kijkje kunt nemen zonder er te slapen.',
   heroAlt: 'Een sneeuwsuite in Arctic SnowHotel bij Rovaniemi: een bed met vachten tussen ijssculpturen en een vogel met gespreide vleugels die in de sneeuwwand is uitgesneden',
 
-  staysEyebrow: 'Winter 2026–27',
+  staysEyebrow: 'Sneeuwhotels in Lapland',
   staysH2: 'Waar u in de sneeuw kunt slapen',
   staysIntro:
     'Alle drie worden elke winter opnieuw gebouwd, dus de kamers, de thema’s en de openingsdata verschillen van jaar tot jaar. Hieronder leest u wat elke plek op de eigen website over het komende seizoen vermeldt.',

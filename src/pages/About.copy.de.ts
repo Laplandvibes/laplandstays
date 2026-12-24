@@ -8,60 +8,59 @@ const copy: PageCopy = {
   "ui": {
     "eyebrow": "Über uns",
     "h1": "Über LaplandStays",
-
     "heroAlt": "Schneebedeckte Birken vor goldenem Winterhimmel in Saariselkä, Finnisch-Lappland, darunter Fichten",
-    "intro": "LaplandStays ist das Unterkunftsverzeichnis, das der Betreiber sich gewünscht hätte, als Freunde fragten, wo man übernachten soll.",
+    "intro": "LaplandStays ist der Unterkunftsführer, den wir uns gewünscht hätten, als Freunde fragten, wo man in Lappland übernachtet.",
     "missionEyebrow": "Warum es das gibt",
     "missionH2": "Ein ehrlicher Leitfaden, wo Sie in Lappland schlafen",
-    "missionP1": "LaplandStays ist ein kleiner, an benannten Unterkünften orientierter Leitfaden. Er druckt selbst keine Übernachtungspreise ab, weil ein in die Seite getippter Preis eine Woche später veraltet ist, und sagt Ihnen, wenn etwas 12 Monate im Voraus ausverkauft ist.",
-    "missionP2": "Dies ist ein redaktioneller Verlag, keine Buchungsplattform. Wenn Sie zu einem der Buchungspartner durchklicken, besteht der Vertrag zwischen Ihnen und ihnen, Reservierungen und Zahlungen werden dort abgewickelt. Eine Partnerprovision wird auf Buchungen über diese Links erzielt, aber der Provisionssatz ist im Partnerprogramm ähnlich, sodass er keinen Einfluss darauf hat, was empfohlen wird.",
+    "missionP1": "LaplandStays ist ein kleiner Führer, der Unterkünfte beim Namen nennt. Wir drucken keine Übernachtungspreise ab, weil ein Preis auf einer Webseite nach einer Woche veraltet ist. Dafür sagen wir Ihnen, welche Häuser Monate im Voraus ausgebucht sind.",
+    "missionP2": "Wir sind ein Reiseführer, kein Buchungsportal. Wenn Sie zu einem Buchungspartner wechseln, schließen Sie den Vertrag mit ihm, und er wickelt Buchung und Zahlung ab. Für Buchungen über unsere Links erhalten wir eine Provision. Sie erhöht Ihren Preis nicht und entscheidet nicht, was wir empfehlen.",
     "opEyebrow": "Betreiber",
     "opH2": "LaPeso Oy",
     "opCards": [
       {
-        "title": "In Finnland ansässig",
-        "body": "LaPeso Oy ist in Finnland eingetragen und arbeitet aus Finnisch-Lappland. Dem gleichen Ort, über den der Leitfaden schreibt."
+        "title": "Ein finnisches Unternehmen",
+        "body": "LaplandStays wird von LaPeso Oy herausgegeben. Das Unternehmen betreibt auch die anderen Lappland-Seiten des Netzwerks LaplandVibes."
       },
       {
         "title": "So erreichen Sie uns",
-        "bodyPre": "Redaktionelle Korrekturen, Partnerschaftsfragen, Presse:",
-        "emailNote": "meist Antwort am selben Tag."
+        "bodyPre": "Korrekturen, Partneranfragen und Presseanfragen senden Sie bitte an",
+        "emailNote": "wir antworten meist am selben Tag."
       },
       {
-        "title": "Redaktionelle Standards",
-        "bodyPre": "Hier steht kein Übernachtungspreis: Der Preis kommt von der Buchungsseite des Betreibers, für Ihre Daten. Keine erfundenen Statistiken. Partnerlinks tragen das EU-pflichtige ",
-        "codeWord": "sponsored",
-        "bodyMid": " rel-Attribut. Siehe ",
+        "title": "So arbeiten wir",
+        "bodyPre": "Der Preis kommt immer vom Buchungsdienst für Ihre eigenen Reisedaten, und wir erfinden keine Zahlen. Partnerlinks sind gekennzeichnet. Wie sie funktionieren, steht in Abschnitt 3 der ",
+        "codeWord": "",
+        "bodyMid": "",
         "termsLink": "Nutzungsbedingungen",
-        "bodyEnd": " §3."
+        "bodyEnd": "."
       },
       {
-        "title": "Was abgedeckt wird",
-        "body": "Glasiglus, Seehütten, Pisten-Chalets, Designer-Lodges und Lapland-Hotels in fünf Reisezielen (Levi, Ylläs, Saariselkä, Inari, Rovaniemi). Polarlicht-Saison Sep–Apr, Mitternachtssonne Jun–Jul."
+        "title": "Was der Führer abdeckt",
+        "body": "Glasiglus, Hütten am See, Ski-in-Chalets, Design-Lodges und Hotels an sieben Reisezielen, nämlich Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari und Rovaniemi. Dazu Ferienhäuser in 16 Regionen."
       }
     ],
-    "principlesEyebrow": "Wie die Prüfung funktioniert",
-    "principlesH2": "Was Sie von einer LaplandStays-Empfehlung erwarten können",
+    "principlesEyebrow": "So wählen wir aus",
+    "principlesH2": "Was Sie von LaplandStays erwarten können",
     "principles": [
       {
-        "title": "Benannte, geprüfte Unterkünfte",
-        "body": "Verweise auf Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim und Muotka, Apukka, Arctic TreeHouse, Nova Skyland, Lapland Hotels, Harriniva, mit Namen, mit Direktlinks. Kein „Premium-5-Sterne-Haus“, ohne zu sagen, welches."
+        "title": "Unterkünfte beim Namen",
+        "body": "Wir nennen jedes Haus bei seinem eigenen Namen, zum Beispiel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka oder Arctic TreeHouse Hotel. Sie müssen nie raten, welches Fünf-Sterne-Haus gemeint ist."
       },
       {
-        "title": "Ehrliche „ab“-Preise",
-        "body": "Wir nennen keine eigenen Übernachtungspreise: Was Sie nach dem Klick sehen, ist der Preis des Betreibers, für die Daten Ihrer Wahl. Wenn eine Unterkunft für die Hauptwochen ausgebucht ist, sagt die Seite das vorab, statt Sie zu einer 0-Treffer-Suche zu schicken."
+        "title": "Der Preis vom Buchungsdienst",
+        "body": "Wir drucken keine eigenen Übernachtungspreise ab. Wenn Sie einen Link öffnen, sehen Sie den Preis des Buchungsdienstes für die von Ihnen gewählten Daten."
       },
       {
-        "title": "„Geeignet für / vermeiden, wenn“-Rahmen",
-        "body": "Glasiglus sind nichts für Gruppen. Pisten-Chalets sind nichts für reine Polarlicht-Reisende. Jede Kategorie wird danach eingeordnet, für wen sie passt und für wen nicht, statt alles an alle zu verkaufen."
+        "title": "Für wen es passt und für wen nicht",
+        "body": "Ein Glasiglu ist nichts für eine große Gruppe, und ein Chalet an der Piste ist kein guter Ausgangspunkt, wenn Sie nur Polarlichter sehen möchten. Bei jeder Unterkunftsart sagen wir, für wen sie passt und wer besser anderswo schaut."
       },
       {
-        "title": "Lokales Detail",
-        "body": "Buspreise ab KTT (13 €), IVL (15 €), RVN (8 €). Welche Fjälls Ski-in/Ski-out bieten, welche Seen nach Norden für Polarlicht-Horizonte zeigen, welche Monate 12 Monate im Voraus ausgebucht sind. Die Art von Detail, die ein Freund aus Rovaniemi erwähnen würde."
+        "title": "Die kleinen Dinge, die zählen",
+        "body": "Der Flughafenbus kostet ab Kittilä 13 €, ab Ivalo 15 € und ab Rovaniemi 8 €. Wir sagen Ihnen auch, wo Sie auf Skiern bis vor die Tür fahren, welche Seen nach Norden offen liegen und welche Monate zuerst ausgebucht sind."
       }
     ],
     "ctaH2": "Bereit, wenn Sie es sind",
-    "ctaLead": "Starten Sie mit dem Reiseziel, das zu Ihrer Reise passt, oder stöbern Sie in den vier Unterkunftskategorien, die praktisch alle Premium-Aufenthalte in Lappland abdecken.",
+    "ctaLead": "Beginnen Sie mit dem Reiseziel, das zu Ihrer Reise passt, oder vergleichen Sie die vier Unterkunftsarten.",
     "ctaPrimary": "Unterkunftsarten durchsuchen",
     "ctaSecondary": "Beste Reisezeit"
   }

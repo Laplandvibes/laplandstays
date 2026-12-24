@@ -2,8 +2,8 @@
 import type { PriceGuideCopy } from './PriceGuide.copy.en'
 
 const copy: PriceGuideCopy = {
-  eyebrow: 'Prisnivå',
-  heading: 'Boenden i Lappland, från dyrast till billigast',
+  eyebrow: 'Boenden i Lappland efter pris',
+  heading: 'Från dyrast till billigast',
   lead: 'Norrsken som glider förbi glastaket, en bastu som redan är varm och vid frukosten en snötyst skog utanför fönstret. Fem sorters Lapplandsnatt, ordnade från det som händer en gång i livet till det vardagliga, med boendena bakom varje sort. Vad en natt kostar svänger med säsongen och veckan, så priset kommer från bokningssidan, för dina egna datum.',
   scale: { low: 'Billigare', high: 'Dyrare' },
   tiers: [

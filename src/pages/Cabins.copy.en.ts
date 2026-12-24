@@ -34,7 +34,7 @@ const copy = {
     ],
 
     partnerEyebrow: 'Where we look first',
-    partnerH2: 'Cabin search: Lomarengas',
+    partnerH2: 'Cabin search with Lomarengas',
     partnerBody: 'Lomarengas is a Finnish cottage rental agency with more than 8,000 holiday homes listed across the country, from ski chalets by the Levi slopes to lakeside cabins in the far north. Listings show photos, exact locations and week-by-week pricing, and every cabin lists what is included.',
     partnerNote: 'The links below take you to lomarengas.fi, where the search, prices and booking are handled by Lomarengas. If you book through these links, LaplandStays earns a fixed commission at no extra cost to you.',
     partnerCta: 'Browse Lapland cabins',

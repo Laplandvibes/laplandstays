@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: 'Cabanas à beira do lago sob o sol da meia-noite, chalés à margem do rio nas colinas verdes e hotéis da Lapônia com sauna privativa.',
     disclosure: 'Esta página contém links de afiliados. Se você reservar por eles, o LaplandStays pode receber uma comissão sem custo adicional para você.',
     alt: "Uma casa de toras com as janelas acesas, auroras boreais verdes no céu estrelado e um pátio nevado à beira de um pinheiral",
-    altSummer: 'Uma cabana com janelas amplas entre pinheiros altos em uma margem rochosa, com um deque e uma rede na frente, sob o sol baixo e dourado',
+    altSummer: 'Uma casinha vermelha numa encosta verde à beira do lago em Inari, numa noite de junho, com o lago calmo e o céu claro à esquerda',
   },
   editorial: {
     pickLabel: 'Escolha da redação',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Dicas de parceiros', body: 'Destacamos as ofertas de temporada dos nossos parceiros quando elas existem.' },
     ],
   },
-  footerEditorialNote: 'Mantido de forma independente pela LaPeso Oy na Lapônia finlandesa · última revisão em dezembro de 2026 · recebemos comissão de afiliados em algumas reservas, mas isso nunca define quais imóveis recomendamos.',
+  footerEditorialNote: 'Mantido de forma independente pela empresa finlandesa LaPeso Oy · última revisão em dezembro de 2026 · recebemos comissão de afiliados em algumas reservas, mas isso nunca define quais imóveis recomendamos.',
   footerExtraLegal: { editorialPolicy: 'Política editorial', about: 'Sobre' },
 }
 

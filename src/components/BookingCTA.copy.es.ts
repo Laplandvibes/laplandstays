@@ -9,10 +9,10 @@ const copy: Copy = {
     bestTimeLabel: 'Mejor momento para reservar: final del verano para el invierno siguiente',
     statsLabel: '5 destinos · 12+ alojamientos ancla verificados',
     trust: [
-      { title: 'Tarifas verificadas', body: 'Precios verificados en las páginas de los operadores, sin precios "desde" inflados ni recargos ocultos.' },
-      { title: 'Cancelación gratuita', body: 'La mayoría de las cabañas y fechas incluyen ventana de cancelación. Cada anuncio muestra la fecha límite.' },
-      { title: 'Confirmación instantánea', body: 'Reserve directamente con nuestro socio Trip.com. Fechas aseguradas en cuanto se procesa el pago.' },
-      { title: 'Asesoramiento local', body: 'Envíe un correo antes de reservar. Las respuestas llegan desde la propia Laponia, normalmente el mismo día.' },
+      { title: 'El precio para sus fechas', body: 'Siempre ve el precio del servicio de reservas para las fechas que elige. Aquí no publicamos precios que se quedan anticuados.' },
+      { title: 'Condiciones de cancelación claras', body: 'En muchos alojamientos puede cancelar gratis hasta una fecha límite. El servicio de reservas muestra las condiciones antes del pago.' },
+      { title: 'Confirmación instantánea', body: 'Reserva directamente con nuestro socio Trip.com y recibe la confirmación en cuanto se procesa el pago.' },
+      { title: 'Pregunte antes de reservar', body: '¿No sabe qué alojamiento le conviene? Escriba a info@laplandvibes.com. Solemos responder el mismo día.' },
     ],
     seasonAnchors: [
       { label: 'Iglús de cristal', value: 'Reserve con 8–12 meses', sub: 'Kakslauttanen / Levin Iglut' },

@@ -22,7 +22,7 @@ const copy: PageCopy = {
     rentCarAt: (code: string) => `Vuokra-auto, ${code}`,
     railEyebrow: 'Junalla',
     railH2: 'Helsinki–Rovaniemi-makuujuna',
-    railP1: 'VR:n yöjuna lähtee Helsingistä noin klo 19:00 ja saapuu Rovaniemelle klo 08:00, kaksitoista tuntia unta neljän tunnin lentoturvatarkastuksen ja lennon sijaan. Perheystävällinen, autonkuljetusvaihtoehto mukana.',
+    railP1: 'VR:n yöjuna lähtee Helsingistä noin klo 19 ja saapuu Rovaniemelle klo 8, kaksitoista tuntia unta neljän tunnin lentoturvatarkastuksen ja lennon sijaan. Perheystävällinen, autonkuljetusvaihtoehto mukana.',
     railBullets: [
       'Makuupaikka alkaen noin 90 € per henkilö, makuuhytti alkaen noin 140 €',
       'Autonkuljetus saatavilla, aja oma auto pois junasta Rovaniemellä tai Kolarissa',
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Makuupaikka alkaen noin 90 €', 'Autonkuljetus', 'Kolarin pääteasema', 'Ravintolavaunu'],
     railP2Pre: 'Juna on suosituin perhematkareitti. Varaa suoraan ',
-    railP2Mid: ', yleensä 2–3 kuukautta etukäteen huippuviikoille. Meillä ei ole kumppanuussuhdetta VR:n kanssa. Tämä suositus on puhtaasti toimituksellinen. Jos VR on loppuunmyyty tai haluat verrata sekä junia että busseja yhdessä paikassa, alla olevat matkatoimistot kattavat molemmat.',
+    railP2Mid: ', yleensä 2–3 kuukautta etukäteen huippuviikoille. Meillä ei ole kumppanuussuhdetta VR:n kanssa. Tämä suositus on puhtaasti toimituksellinen. Jos VR on loppuunmyyty tai haluat verrata junia ja busseja yhdessä paikassa, molemmat löytyvät Trip.comista.',
     compareTrains: 'Vertaa junia Helsinki–Rovaniemi Trip.comissa',
     orCoach: 'Tai bussi Helsinki–Rovaniemi',
     comboKicker: 'Juna + vuokra-auto -yhdistelmä',

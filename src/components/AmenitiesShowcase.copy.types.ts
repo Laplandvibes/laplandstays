@@ -13,7 +13,7 @@ type Widen<T> = T extends string ? string
 
 export const en = {
     eyebrow: 'What the stay includes',
-    h2: 'Six Things That Decide the Trip',
+    h2: 'Six things that decide the trip',
     lead: 'Use these as search criteria, not a wishlist. For each one we tell you which property types have it as standard, and who clearly promises it.',
     lookForLabel: 'Found in',
     cta: 'See available stays',

@@ -13,17 +13,17 @@ type Widen<T> = T extends string ? string
 
 export const en = {
     eyebrow: 'Ready when you are',
-    h2: 'The Aurora Does Not Wait',
+    h2: 'The aurora does not wait',
     lead: 'Glass igloos at Kakslauttanen and Levin Iglut book 8–12 months ahead. Aurora cabins fill four to six months before the season peaks. Start the search now and lock dates on a platform you already trust.',
     primaryCta: 'See prices & availability',
     secondaryCta: 'Start with Levi',
     bestTimeLabel: 'Best time to book: late summer for following winter',
     statsLabel: '5 destinations · 12+ verified anchor properties',
     trust: [
-      { title: 'Verified rates', body: 'Prices re-checked across operator pages: no inflated "from" prices, no hidden surcharges.' },
-      { title: 'Free cancellation', body: 'Most cabins, most dates ship with a cancellation window. Each listing shows the cutoff.' },
-      { title: 'Instant confirmation', body: 'Book through our partner, Sembo or Trip.com. Dates locked the moment payment clears.' },
-      { title: 'Local guidance', body: 'Email before you book. Responses come from inside Lapland, usually same day.' },
+      { title: 'The price for your dates', body: 'You always see the price from the booking service for the dates you pick. We do not print rates here that go out of date.' },
+      { title: 'Cancellation terms up front', body: 'Many places let you cancel for free until a set date. The booking service shows the terms before you pay.' },
+      { title: 'Instant confirmation', body: 'You book directly with our partner Sembo or Trip.com and get your confirmation as soon as the payment goes through.' },
+      { title: 'Ask before you book', body: 'Not sure which place suits you? Write to info@laplandvibes.com. We usually reply the same day.' },
     ],
     seasonAnchors: [
       { label: 'Glass igloos', value: 'Book 8–12 mo ahead', sub: 'Kakslauttanen / Levin Iglut' },

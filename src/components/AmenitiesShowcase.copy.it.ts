@@ -1,8 +1,8 @@
 import type { Copy } from './AmenitiesShowcase.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Cosa c\'è in camera',
-    h2: 'Sei filtri che decidono il viaggio',
+    eyebrow: 'Che cosa comprende l’alloggio',
+    h2: 'Sei cose che decidono il viaggio',
     lead: "Li usi come filtri di ricerca, non come lista dei desideri. Ognuno indica le categorie di alloggio in cui quel dotazione è davvero di serie, e gli operatori che la dichiarano in modo chiaro.",
     lookForLabel: 'Da cercare presso',
     cta: 'Vedi alloggi disponibili',

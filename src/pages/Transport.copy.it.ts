@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Cuccetta da ~€90', 'Trasporto auto', 'Capolinea Kolari', 'Carrozza ristorante'],
     railP2Pre: 'Il treno è il mezzo d\'arrivo più amato dalle famiglie. Prenoti direttamente su ',
-    railP2Mid: ', di norma con 2–3 mesi di anticipo per le settimane di punta. Non abbiamo un\'affiliazione con VR; quella raccomandazione è puramente editoriale. Se VR è esaurito o preferisce confrontare treno e autobus in un unico posto, le agenzie globali qui sotto coprono entrambi.',
+    railP2Mid: ', di norma con 2–3 mesi di anticipo per le settimane di punta. Non abbiamo un\'affiliazione con VR; quella raccomandazione è puramente editoriale. Se VR è esaurito o preferisce confrontare treno e autobus in un unico posto, trova entrambi su Trip.com.',
     compareTrains: 'Confronta treni HEL → RVN su Trip.com',
     orCoach: 'Oppure autobus HEL → RVN',
     comboKicker: 'Combinazione treno + noleggio',

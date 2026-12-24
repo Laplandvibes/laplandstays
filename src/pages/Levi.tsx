@@ -125,7 +125,7 @@ Helsingistä yöjuna Kolariin + tunnin kuljetus on maisemallinen vaihtoehto.`,
   },
   dayPlan: [
     { day: '01', title: 'Saavu · asetu · lyhyt lasku', body: 'Lasku Kittilään iltapäivällä, kuljetus kylälle, vuokraa varusteet Zero Pointista. Yksi helppo rinne ennen auringonlaskua varusteiden ja jalkojen testaamiseen.' },
-    { day: '02', title: 'Täysi lasketteluvuoro · iltasauna', body: 'Hissit aukeavat klo 09:30. Lounas Tuikulla gondolin huipulla. Alas klo 15:00, sauna mökillä. Revontulihälytys päälle ennen nukkumaanmenoa.' },
+    { day: '02', title: 'Täysi lasketteluvuoro · iltasauna', body: 'Hissit aukeavat klo 9.30. Lounas Tuikulla gondolin huipulla. Alas klo 15, sauna mökillä. Revontulihälytys päälle ennen nukkumaanmenoa.' },
     { day: '03', title: 'Husky-safari + kyläillallinen', body: 'Aamulla husky-tilan safari (varaa 2 viikkoa etukäteen). Kävele kylällä iltapäivällä, Kammi-Bar poroon, Saamen Kammi perinteiseen. Selkeänä iltana revontulia voi kytätä Levin huipulta.' },
     { day: '04', title: 'Revontuli-mökki-ilta · rauhallinen päivä', body: 'Aja 15 min pohjoiseen lasi-igluun viimeiseksi yöksi. Rauhallinen aamu, sauna, katsele taivasta. Aikaisin lento kotiin seuraavana aamuna.' },
   ],

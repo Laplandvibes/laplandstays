@@ -62,14 +62,14 @@ const zhCN: GlassIgloosCopy = {
   kidsNote:
     '帶孩子出遊時，最需要留意的是冰雪飯店：Arctic SnowHotel不建議未滿5歲的兒童在雪屋客房過夜。玻璃屋是有暖氣的房間，但年齡規定以及孩子能否與大人同床，各度假村不同，訂房時請先詢問。',
 
-  seasonEyebrow: '季節',
-  seasonH2: '玻璃屋季節始於黑夜，而非白雪',
+  seasonEyebrow: '玻璃屋季節始於黑夜，而非白雪',
+  seasonH2: '季節',
   seasonBody: [
     '玻璃屋的季節跟著漆黑的夜晚走，而不是跟著雪。依本站的逐月指南，極光季從9月延續到4月，部分度假村也配合這段期間開放：Levin Iglut和Arctic SnowHotel的玻璃屋都從9月1日開始營業。只有冰雪飯店要等到12月15日。',
     '所以不必等到下雪。9月和10月，秋色與當季最早的極光之夜同時登場，而且還訂得到房。6月到7月中旬太陽不會落下，完全看不到極光。夏天躺在玻璃屋頂下，看到的是午夜陽光，那是另一種體驗，但多半不是您此行想要的。',
   ],
 
-  tableH2: '度假村一覽：地區、機場與房型',
+  tableH2: '依地區、機場與房型比較度假村',
   tableIntro: '下表列出本站透過訂房合作夥伴連結的11間度假村，下方各段再依地區分別介紹。',
   tableHeaders: { name: '度假村', area: '地區', airport: '最近機場', feature: '房型', book: '預訂' },
   bookLabel: '檢視空房',
@@ -147,7 +147,7 @@ const zhCN: GlassIgloosCopy = {
   areas: {
     rovaniemi: {
       eyebrow: '適合短天數行程',
-      title: '羅瓦涅米周邊：離機場近',
+      title: '羅瓦涅米周邊，離機場近',
       intro:
         '羅瓦涅米機場（RVN）距市中心10公里。如果您的行程較短、還想順道去聖誕老人村，或希望盡量少花時間在交通接駁上，選羅瓦涅米周邊的玻璃屋最實際。',
       properties: [
@@ -171,7 +171,7 @@ const zhCN: GlassIgloosCopy = {
     },
     north: {
       eyebrow: '若以暗夜為優先',
-      title: '薩利色爾卡、伊瓦洛與伊納里：往北走',
+      title: '往北走，到薩利色爾卡、伊瓦洛與伊納里',
       intro:
         '伊瓦洛機場（IVL）距薩利色爾卡25公里，距伊瓦洛中心11公里。伊納里位置更北：Wilderness Hotels表示，從機場到旗下伊納里與內利姆的飯店約45分鐘。本站逐月指南中的日照資料以羅瓦涅米（北緯66.5°）為準，而薩利色爾卡和伊納里的冬天還要更暗。如果極光是此行的主要目的，這就是往北走的理由。',
       properties: [
@@ -204,7 +204,7 @@ const zhCN: GlassIgloosCopy = {
     },
     levi: {
       eyebrow: '如果也想滑雪',
-      title: '萊維：白天上雪道，夜裡睡在玻璃屋頂下',
+      title: '在萊維，白天上雪道，夜裡睡在玻璃屋頂下',
       intro: '基蒂萊機場（KTT）距萊維15公里。如果滑雪是行程主軸，玻璃屋是最後的犒賞，就選萊維。',
       properties: [
         {
@@ -223,8 +223,8 @@ const zhCN: GlassIgloosCopy = {
     },
   },
 
-  questionsEyebrow: '怎麼選',
-  questionsH2: '選哪個地區：三個問題',
+  questionsEyebrow: '',
+  questionsH2: '選擇地區的三個問題',
   questionsIntro: '三個地區擺在眼前，選擇就取決於三個問題。',
   questions: [
     {
@@ -249,7 +249,7 @@ const zhCN: GlassIgloosCopy = {
   },
 
   accessEyebrow: '如何抵達',
-  accessH2: '如何抵達：航班、夜車與接駁',
+  accessH2: '如何搭飛機、夜車與接駁車前往',
   access: [
     [
       '本頁的玻璃屋度假村由三座機場服務：羅瓦涅米（RVN）、前往萊維的基蒂萊（KTT），以及前往薩利色爾卡與伊納里的伊瓦洛（IVL）。羅瓦涅米全年都有從赫爾辛基出發的航班。冬季時，這三座機場還有來自多個歐洲城市的直飛航班，但航線每年都會變動，請查看您出發機場的航線。',
@@ -265,7 +265,7 @@ const zhCN: GlassIgloosCopy = {
   ],
 
   itinerariesEyebrow: '行程規劃',
-  itinerariesH2: '行程範例：玻璃屋排在哪幾晚',
+  itinerariesH2: '玻璃屋排在行程的哪幾晚',
   itinerariesIntro:
     '建議把玻璃屋排在旅程的後半段，原因有二：第一晚舟車勞頓，比較難熬夜等極光；而前幾晚如果陰天，後面的夜晚就是備案。',
   itineraries: [
@@ -284,7 +284,7 @@ const zhCN: GlassIgloosCopy = {
   ],
 
   inclusionsEyebrow: '同樣一晚，房價不同',
-  inclusionsH2: '房價包含什麼：晚餐、接駁、桑拿',
+  inclusionsH2: '房價包含晚餐、接駁與桑拿嗎？',
   inclusionsBody: [
     '以下是我們能在各度假村官網確認的例子：Kakslauttanen有含早餐和晚餐的冬季房價。在Kakslauttanen，只有Luxury Kelo-Glass Igloo的房價包含私人機場接送；Wilderness Hotel Muotka為期三晚的Aurora Adventure Break則包含伊瓦洛機場的接送。Arctic SnowHotel的雪屋客房附有專為極寒設計的睡袋。',
     '房價包含哪些內容，取決於您選的房價方案，而不只是度假村本身。訂房前值得確認三件事：',
@@ -307,7 +307,7 @@ const zhCN: GlassIgloosCopy = {
     '我們刻意不把這三項做成固定表格：它們會隨房價方案而變，固定的表格會比度假村自己的頁面更快過時。請務必在度假村的訂房頁面上確認。',
 
   bookingEyebrow: '時機',
-  bookingH2: '何時訂房：旺季週次請提前8–12個月',
+  bookingH2: '旺季請提前8–12個月訂房',
   bookingIntro:
     '旺季週次的Kakslauttanen和Levin Iglut，要提前8–12個月預訂。到了11月，隔年旺季週次的玻璃屋就已陸續被訂走，所以早在跨年之前，選擇就已越來越少。依本站逐月指南：',
   bookingRows: [

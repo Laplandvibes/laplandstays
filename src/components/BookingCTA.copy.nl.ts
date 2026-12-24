@@ -9,10 +9,10 @@ const copy: Copy = {
     bestTimeLabel: 'Beste boekmoment: late zomer voor de volgende winter',
     statsLabel: '5 bestemmingen · 12+ geverifieerde anker-accommodaties',
     trust: [
-      { title: 'Geverifieerde tarieven', body: 'Prijzen opnieuw nagekeken op de aanbiederpagina\'s, geen opgeblazen "vanaf"-prijzen, geen verborgen toeslagen.' },
-      { title: 'Gratis annuleren', body: 'De meeste cabins en data hebben een annuleringsvenster. Elke aanbieding vermeldt de uiterste datum.' },
-      { title: 'Directe bevestiging', body: 'Boek direct via Trip.com. Data zijn vastgelegd zodra de betaling is verwerkt.' },
-      { title: 'Lokale begeleiding', body: 'Stuur een e-mail voor u boekt. Antwoorden komen vanuit Lapland, meestal dezelfde dag.' },
+      { title: 'De prijs voor uw data', body: 'U ziet altijd de prijs van de boekingsdienst voor de data die u kiest. We zetten hier geen prijzen neer die verouderen.' },
+      { title: 'Annuleringsvoorwaarden vooraf', body: 'Veel accommodaties kunt u tot een bepaalde datum gratis annuleren. De boekingsdienst toont de voorwaarden voordat u betaalt.' },
+      { title: 'Directe bevestiging', body: 'U boekt rechtstreeks bij onze partner Trip.com en krijgt de bevestiging zodra de betaling is verwerkt.' },
+      { title: 'Vraag het voor u boekt', body: 'Twijfelt u welke accommodatie bij u past? Mail naar info@laplandvibes.com. We antwoorden meestal dezelfde dag.' },
     ],
     seasonAnchors: [
       { label: 'Glasiglo\'s', value: '8–12 mnd. vooruit boeken', sub: 'Kakslauttanen / Levin Iglut' },

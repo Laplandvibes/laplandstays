@@ -45,54 +45,6 @@ const websiteJsonLd = {
   '@type': 'WebSite',
   name: 'LaplandStays',
   url: 'https://laplandstays.com',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: 'https://laplandstays.com/?q={search_term_string}',
-    'query-input': 'required name=search_term_string',
-  },
-}
-
-// LodgingBusiness (brand-level) schema with localized description.
-const LODGING_DESC: Record<string, string> = {
-  en: 'Glass igloos, aurora cabins and nature hotels in Finnish Lapland, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  fi: 'Lasi-iglut, revontulimökit ja luontohotellit Suomen Lapissa, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  de: 'Glasiglus, Polarlicht-Hütten und Naturhotels in Finnisch-Lappland, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  ja: 'フィンランド・ラップランドのグラスイグルー、オーロラロッジ、自然派ホテル。レヴィ、ユッラス、サーリセルカ、イナリ、ロヴァニエミ。',
-  es: 'Iglús de cristal, cabañas de aurora y hoteles naturaleza en la Laponia finlandesa, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  'pt-BR': 'Iglus de vidro, cabanas de aurora e hotéis naturais na Lapônia finlandesa, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  'zh-CN': '芬蘭拉普蘭的玻璃屋、極光小屋與自然飯店。萊維、於拉斯、薩利色爾卡、伊納里、羅瓦涅米。',
-  ko: '핀란드 라플란드의 글래스 이글루, 오로라 캐빈, 자연 호텔. 레비, 윌래스, 사리셀카, 이나리, 로바니에미.',
-  fr: 'Igloos de verre, chalets aurores et hôtels nature en Laponie finlandaise, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  it: 'Igloo di vetro, chalet aurora e hotel natura nella Lapponia finlandese, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  nl: 'Glasiglo\'s, aurora-cabins en natuurhotels in Fins Lapland, Levi, Ylläs, Saariselkä, Inari, Rovaniemi.',
-  sv: 'Glasiglor, norrskensstugor och naturhotell i finska Lappland, Levi, Ylläs, Saariselkä, Enare, Rovaniemi.',
-}
-
-function buildLodgingSchema(lang: string) {
-  const desc = LODGING_DESC[lang] ?? LODGING_DESC.en
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'LodgingBusiness',
-    '@id': 'https://laplandstays.com/#lodging',
-    name: 'LaplandStays',
-    url: 'https://laplandstays.com',
-    description: desc,
-    image: 'https://laplandstays.com/og-default.jpg',
-    // Ei priceRangea 24.9.2026: se oli kovakoodattu €100-€1500 ja vanhenee kuten mikä tahansa
-    // sivulle kirjoitettu hinta. Skeema injektoidaan vasta selaimessa, joten dist-HTML:n
-    // hintaskannaus ei nähnyt sitä: se löytyi live-DOMista. priceRange on valinnainen kenttä.
-    areaServed: { '@type': 'AdministrativeArea', name: 'Lapland, Finland' },
-    address: {
-      '@type': 'PostalAddress',
-      addressRegion: 'Lapland',
-      addressCountry: 'FI',
-    },
-    amenityFeature: [
-      { '@type': 'LocationFeatureSpecification', name: 'Private sauna', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Aurora alarm', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Glass roof', value: true },
-    ],
-  }
 }
 
 // ---------- copy (lazy-loaded per locale) ----------
@@ -124,8 +76,8 @@ export default function Home() {
   const lang = useLang()
   const copy = usePageCopy()
   const { seo, faq } = copy
-  const lodgingSchema = buildLodgingSchema(lang)
-  const jsonLd: Record<string, unknown>[] = [organizationJsonLd, websiteJsonLd, lodgingSchema]
+  // Sivusto on opas eikä majoitusliike, joten LodgingBusiness-merkintää ei ole (se väitti sivustolla olevan oma sauna ja lasikatto).
+  const jsonLd: Record<string, unknown>[] = [organizationJsonLd, websiteJsonLd]
   if (faq) jsonLd.push(faq)
   // Visible FAQ derives from the same localized FAQPage schema block, so the
   // on-page accordion and the JSON-LD can never drift apart.

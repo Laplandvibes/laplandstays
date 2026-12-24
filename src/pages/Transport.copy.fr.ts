@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Couchette dès ~90 €', 'Transport de voiture', 'Terminus Kolari', 'Wagon-restaurant'],
     railP2Pre: 'Le train est l\'arrivée la plus populaire pour les familles. Réservez en direct sur ',
-    railP2Mid: ', généralement 2 à 3 mois à l\'avance pour les semaines de pointe. Nous n\'avons pas de relation d\'affiliation avec VR ; cette recommandation est purement éditoriale. Si VR affiche complet, ou si vous préférez comparer rail et autocar au même endroit, les agents de voyage globaux ci-dessous couvrent les deux modes.',
+    railP2Mid: ', généralement 2 à 3 mois à l\'avance pour les semaines de pointe. Nous n\'avons pas de relation d\'affiliation avec VR ; cette recommandation est purement éditoriale. Si VR affiche complet, ou si vous préférez comparer train et autocar au même endroit, vous trouverez les deux sur Trip.com.',
     compareTrains: 'Comparer les trains HEL → RVN sur Trip.com',
     orCoach: 'Ou autocar HEL → RVN',
     comboKicker: 'Combo train + location',

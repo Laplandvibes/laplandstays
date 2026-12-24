@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: "Chalets au bord du lac sous le soleil de minuit, lodges en bord de rivière dans les fjälls verdoyants et hôtels de Laponie avec sauna privé.",
     disclosure: "Cette page contient des liens d'affiliation. Si vous réservez via ces liens, LaplandStays peut percevoir une commission sans coût supplémentaire pour vous.",
     alt: "Une maison en rondins aux fenêtres éclairées, des aurores boréales vertes dans un ciel étoilé et une cour enneigée en lisière d’une pinède",
-    altSummer: 'Un chalet aux grandes baies vitrées parmi de grands pins sur une rive rocheuse, une terrasse et un hamac devant, sous un soleil bas et doré',
+    altSummer: 'Une maisonnette rouge sur une rive verte à Inari, par une nuit de juin, avec le lac calme et un ciel clair à gauche',
   },
   editorial: {
     pickLabel: 'Choix de la rédaction',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Sélection partenaires', body: 'Nous mettons en avant les offres de saison de nos partenaires quand il y en a.' },
     ],
   },
-  footerEditorialNote: "Maintenu de façon indépendante par LaPeso Oy en Laponie finlandaise · dernière révision décembre 2026 · nous percevons une commission d'affiliation sur certaines réservations, mais cela ne conditionne jamais nos recommandations.",
+  footerEditorialNote: "Maintenu de façon indépendante par l'entreprise finlandaise LaPeso Oy · dernière révision décembre 2026 · nous percevons une commission d'affiliation sur certaines réservations, mais cela ne conditionne jamais nos recommandations.",
   footerExtraLegal: { editorialPolicy: 'Politique éditoriale', about: 'À propos' },
 }
 

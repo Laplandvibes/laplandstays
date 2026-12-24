@@ -8,58 +8,62 @@ const copy: PageCopy = {
   "ui": {
     "eyebrow": "Redaktion",
     "h1": "Redaktionell policy",
-    "intro": "De riktlinjer som LaplandStays bygger på. Var priserna kommer ifrån, hur partnerrelationer hanteras och vad som händer när något är fel.",
+    "intro": "Så här arbetar LaplandStays. Här ser du var priserna kommer ifrån, hur vi får våra intäkter och vad som händer när något är fel.",
     "principlesEyebrow": "Fyra principer",
     "principlesH2": "Vad du kan förvänta dig",
     "principles": [
       {
-        "title": "Verifierade priser, varje säsong",
-        "body": "Den här sidan anger inga egna nattpriser. Varje pris läsaren ser kommer från leverantörens egen bokningssida eller våra bokningspartner, för de datum läsaren väljer, eftersom ett pris som kopieras in i en artikel är gammalt veckan därpå. Om ett boende är slutbokat under toppveckorna säger sidan det direkt i stället för att skicka läsaren till en sökning med noll träffar."
+        "title": "Priset från bokningstjänsten",
+        "body": "Vi skriver inga egna nattpriser. Varje pris du ser kommer från boendet eller från vår bokningspartner för de datum du väljer, eftersom ett pris som kopierats till en artikel är gammalt efter en vecka."
       },
       {
-        "title": "Namngivna boenden, inte \"premium med fem stjärnor\"",
-        "body": "Hänvisningar till Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim och Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels (Levi/Ylläs), Harriniva, Northern Lights Ranch, vid namn, med direktlänkar. Ingen anonym \"lyxstuga\" utan att säga vilken."
+        "title": "Boenden vid namn",
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim och Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels och Harriniva. Vi säger alltid vilket boende vi menar i stället för att bara skriva ”en lyxstuga”."
       },
       {
-        "title": "Oberoende av affiliatepartner",
-        "body": "LaplandStays tjänar en affiliateprovision på bokningar via partnerlänkar (Sembo via Adtraction och Trip.com för hotell, DiscoverCars via Travelpayouts för hyrbilar, GetYourGuide för aktiviteter). Provisionsnivån är likartad i hela partnerprogrammet, så den påverkar inte vilka boenden som rekommenderas. En leverantör utan affiliateavtal rekommenderas också (t.ex. VR för tåg) när det är rätt svar, se sidan /transport för ett exempel."
+        "title": "Provisionen avgör inte",
+        "body": "Vi får provision på bokningar via våra partnerlänkar. Partnerna är Sembo och Trip.com för hotell, Lomarengas för stugor, DiscoverCars för hyrbilar och GetYourGuide för utflykter. Vi rekommenderar också företag som inte betalar oss något. VR:s nattåg finns till exempel på vår transportsida, eftersom det passar många familjer."
       },
       {
-        "title": "Rättelser, inte tysta ändringar",
-        "body": "När något är fel rättas det och ändringen loggas i sajtens ändringslogg. Väsentliga ändringar (prisrättelser, stängda boenden, uppdaterade tidtabeller) får en datumstämpel i det aktuella avsnittet. Ser du ett fel? Mejla info@laplandvibes.com, oftast svar samma dag från Lappland."
+        "title": "Fel rättas",
+        "body": "När något är fel rättar vi det och uppdaterar månaden för den senaste kontrollen längst ner på sidan. Ser du ett fel, skriv till info@laplandvibes.com. Vi svarar oftast samma dag."
       }
     ],
     "sourcesEyebrow": "Var uppgifterna kommer ifrån",
     "sourcesH2": "Angivna källor",
-    "sourcesLead": "Affiliate kontra redaktionellt: en affiliateprovision tjänas in på de fyra första källorna, ingen på de tre sista. Den skillnaden ändrar aldrig vilken källa läsaren skickas till, den avgör bara vilken som markeras som betald.",
+    "sourcesLead": "Vi får provision från Sembo, Trip.com, Lomarengas, DiscoverCars och GetYourGuide. De andra källorna i listan betalar oss ingenting.",
     "sources": [
       {
-        "label": "Sembo & Trip.com (hotellpartner)",
-        "use": "Tillgänglighet i realtid och säsongsbaserade \"från\"-priser för de 12 huvudboendena samt sökningar på stad/region."
+        "label": "Sembo och Trip.com",
+        "use": "Lediga hotellrum och priser för dina datum"
       },
       {
-        "label": "Leverantörernas bokningssidor",
-        "use": "Direkt priskontroll när utbudet hos partnern är ofullständigt (t.ex. Kakslauttanens egen bokning, Levin Iglut, Aurora Village)."
+        "label": "Lomarengas",
+        "use": "Uppgifter, bilder och lediga veckor för hyrstugor"
       },
       {
-        "label": "DiscoverCars (Travelpayouts)",
-        "use": "Hyrbilspriser från flygplatserna KTT / RVN / IVL och hyrbil för enkel resa från Helsingfors."
+        "label": "Boendenas egna webbplatser",
+        "use": "Rum, tjänster och säsongernas öppettider"
       },
       {
-        "label": "GetYourGuides partnerprogram",
-        "use": "Aktivitetsutbud i Rovaniemi, Saariselkä, Levi, Ylläs, Inari (när en \"Aktiviteter\"-sektion läggs till)."
+        "label": "DiscoverCars",
+        "use": "Hyrbilspriser från Lapplands flygplatser och Helsingfors"
       },
       {
-        "label": "VR (Finlands järnvägar)",
-        "use": "Tidtabeller och priser för nattåget Helsingfors–Rovaniemi. Endast redaktionell hänvisning, ingen affiliate."
+        "label": "GetYourGuide",
+        "use": "Utflykter och aktiviteter nära boendet"
       },
       {
-        "label": "Meteorologiska institutet i Finland & SpaceWeatherLive",
-        "use": "Uppgifter om norrskensfrekvens och Kp-index på /when-to-go och i norrskensrelaterade texter."
+        "label": "VR",
+        "use": "Tidtabeller och priser för nattåget Helsingfors–Rovaniemi"
       },
       {
-        "label": "Visit Finland & regional turism i Lappland",
-        "use": "Kontroll av direktflyglinjer och säsongens öppningsdatum."
+        "label": "Meteorologiska institutet och SpaceWeatherLive",
+        "use": "Hur ofta norrskenet syns, och prognoser"
+      },
+      {
+        "label": "Visit Finland och turistregionerna i Lappland",
+        "use": "Direktflyg och säsongernas startdatum"
       }
     ],
     "sourceLabel": "Källa",
@@ -67,16 +71,16 @@ const copy: PageCopy = {
     "reviewerEyebrow": "Vem som sköter den",
     "reviewerH2": "Bakom LaplandStays",
     "reviewerRole": "Redaktör · Operatör · LaPeso Oy",
-    "reviewerBody1": "Vesa driver LaPeso Oy från finska Lappland och redigerar LaplandStays samt hela #LaplandVibes-ekosystemet. Varje sida på den här sajten granskas av Vesa före publicering och varje kvartal för prisförändringar. Redaktionella frågor, partnerförfrågningar, rättelser:",
-    "reviewerBody2": "oftast svar samma dag från Lappland.",
+    "reviewerBody1": "Vesa Pesola har grundat LaPeso Oy och ansvarar för innehållet på LaplandStays och de andra webbplatserna i nätverket LaplandVibes. Skicka frågor, partnerförslag och rättelser till",
+    "reviewerBody2": "vi svarar oftast samma dag.",
     "corrEyebrow": "Om något är fel",
     "corrH2": "Rättelseprocess",
-    "corrP1": "Reseuppgifter förändras. Priser rör sig, boenden stänger, flyglinjer läggs ner. När något publicerat inte längre stämmer är det bättre att få veta det än att en läsare missar sina datum på grund av det.",
-    "corrP2Pre": "Så anmäler du det: mejla ",
-    "corrP2Mid": " med sidans URL och raden som är fel. Det loggas på statussidan för respektive sajt och den publika texten uppdateras inom 1–3 dagar för icke-brådskande ärenden, samma dag för prisfel som kan påverka någons bokning.",
-    "corrP3": "Det som aldrig händer: tysta ändringar. Väsentliga rättelser får alltid en post i sajtens ändringslogg, daterad och beskriven.",
+    "corrP1": "Reseinformation förändras. Priser rör sig, ställen stänger och flyglinjer läggs ner. När något här inte längre stämmer vill vi höra det innan det förstör någons resa.",
+    "corrP2Pre": "Mejla sidans adress och raden som är fel till ",
+    "corrP2Mid": ". Ett felaktigt pris rättar vi samma dag och andra fel inom 1–3 dagar.",
+    "corrP3": "Längst ner på varje sida står månaden då uppgifterna senast kontrollerades.",
     "readOnH2": "Läs vidare",
-    "readOnLead": "De andra policy- och referenssidorna som fyller i bilden.",
+    "readOnLead": "Andra sidor om hur vi arbetar.",
     "aboutLink": "Om LaplandStays",
     "termsLink": "Användarvillkor",
     "privacyLink": "Integritetspolicy",

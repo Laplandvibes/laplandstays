@@ -32,7 +32,7 @@ const fr: IceHotelsCopy = {
     'Pendant l’hiver 2026–27, trois lieux de Laponie finlandaise vous permettent de dormir dans une chambre construite en neige : Arctic SnowHotel près de Rovaniemi, SnowVillage près d’Ylläs et les igloos de neige de Lucky Ranch près de Pyhä. L’ICEHOTEL, le plus connu des hôtels de glace, se trouve en Suède. Cette page indique ce que comprend chaque nuit et ce que vous pouvez visiter sans y dormir.',
   heroAlt: 'Une suite de neige d’Arctic SnowHotel, près de Rovaniemi : un lit couvert de fourrures parmi des sculptures de glace, et un oiseau aux ailes déployées taillé dans le mur de neige',
 
-  staysEyebrow: 'Hiver 2026–27',
+  staysEyebrow: 'Hôtels de neige en Laponie',
   staysH2: 'Où dormir dans la neige',
   staysIntro:
     'Tous trois sont reconstruits chaque hiver, si bien que les chambres, les thèmes et les dates changent d’une année à l’autre. Ce qui suit reprend ce que chaque lieu annonce sur son propre site pour la saison à venir.',

@@ -8,6 +8,7 @@ const copy: Copy = {
     highlightsEyebrow: '특별한 이유',
     highlightsH2: (n: string) => `${n}의 하이라이트`,
     whenToGoEyebrow: '방문 시기',
+    whenToGoH2: () => '방문 시기',
     seasonsH3: '계절',
     gettingThereEyebrow: '가는 방법',
     travelH3: '교통',

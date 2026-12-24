@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: 'Seehütten unter der Mitternachtssonne mit eigener Sauna, Blockhütten am Fluss in den grünen Fjälls oder ein richtiges Hotel mitten im Dorf.',
     disclosure: 'Diese Seite enthält Partnerlinks. Wenn Sie darüber buchen, erhält LaplandStays möglicherweise eine Provision ohne Mehrkosten für Sie.',
     alt: "Ein Blockhaus mit erleuchteten Fenstern, grünes Polarlicht am Sternenhimmel und ein verschneiter Hof am Rand eines Kiefernwalds",
-    altSummer: 'Eine Hütte mit großen Fenstern zwischen hohen Kiefern an einem felsigen Seeufer, davor eine Terrasse und eine Hängematte, im tiefen goldenen Sonnenlicht',
+    altSummer: 'Ein rotes Häuschen am grünen Seeufer in Inari in einer Juninacht, links der stille See und ein heller Himmel',
   },
   editorial: {
     pickLabel: 'Redaktionsempfehlung',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Partner-Empfehlungen', body: 'Wir heben die Saisonangebote unserer Partner hervor, wenn es sie gibt.' },
     ],
   },
-  footerEditorialNote: 'Unabhängig gepflegt von LaPeso Oy in Finnisch-Lappland · zuletzt geprüft Dezember 2026 · wir erhalten eine Partnerprovision auf manche Buchungen, aber sie beeinflusst nicht, welche Unterkünfte wir empfehlen.',
+  footerEditorialNote: 'Unabhängig gepflegt vom finnischen Unternehmen LaPeso Oy · zuletzt geprüft Dezember 2026 · wir erhalten eine Partnerprovision auf manche Buchungen, aber sie beeinflusst nicht, welche Unterkünfte wir empfehlen.',
   footerExtraLegal: { editorialPolicy: 'Redaktionsrichtlinien', about: 'Über uns' },
 }
 

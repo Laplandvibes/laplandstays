@@ -7,7 +7,7 @@ import { sido } from './osat/apu'
 const COPY = {
   en: {
     eyebrow: 'What you come for',
-    h2: 'The Three Things Travellers Remember',
+    h2: 'The three things travellers remember',
     lead: 'Whatever else you plan, huskies, skiing, reindeer, fine dining, these are the things guests write home about first.',
     items: [
       {

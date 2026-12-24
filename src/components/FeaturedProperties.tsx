@@ -7,13 +7,13 @@ import { sido } from './osat/apu'
 const COPY = {
   en: {
     eyebrow: 'Why Lapland, why now',
-    h2: 'A Stay That Earns Its Own Memory',
+    h2: 'A stay you will remember',
     lead: 'Most travellers only get one shot at the Arctic. The right cabin turns it into the trip you talk about for a decade. Here is how we help you pick it.',
     cta: 'See available stays',
     reasons: [
       {
         title: 'Editorially curated',
-        body: 'Written from inside Finnish Lapland. The forgettable properties are filtered out, what is left are the cabins, villas and lodges worth the flight.',
+        body: 'We leave out the forgettable properties. What is left are the cabins, villas and lodges worth the flight.',
       },
       {
         title: 'The right kind of room',
@@ -33,7 +33,7 @@ const COPY = {
     reasons: [
       {
         title: 'Toimituksen poiminta',
-        body: 'Kirjoitettu Suomen Lapista käsin. Unohdettavat kohteet on suodatettu pois, jäljelle jäävät mökit, villat ja erämaakohteet jotka ovat lennon arvoisia.',
+        body: 'Unohdettavat paikat on jätetty pois. Jäljellä ovat mökit, villat ja erämaakohteet, joiden takia kannattaa lentää Lappiin.',
       },
       {
         title: 'Oikea huone matkalle',
@@ -53,7 +53,7 @@ const COPY = {
     reasons: [
       {
         title: '編集者が厳選',
-        body: 'フィンランド・ラップランドの現地から執筆。印象に残らない施設は除外し、空の旅に値するロッジ、ヴィラ、ウィルダネス・ロッジだけをご紹介します。',
+        body: '印象に残らない施設は除外し、空の旅に値するロッジ、ヴィラ、ウィルダネス・ロッジだけをご紹介します。',
       },
       {
         title: '旅に合った客室',
@@ -71,7 +71,7 @@ const COPY = {
     lead: 'La mayoría de los viajeros solo tiene una oportunidad en el Ártico. La cabaña adecuada lo convierte en el viaje del que hablará durante una década. Así le ayudamos a elegirla.',
     cta: 'Ver alojamientos disponibles',
     reasons: [
-      { title: 'Selección editorial', body: 'Escrito desde la Laponia finlandesa. Los alojamientos olvidables quedan fuera, solo permanecen las cabañas, villas y lodges que valen el vuelo.' },
+      { title: 'Selección editorial', body: 'Los alojamientos olvidables quedan fuera. Solo permanecen las cabañas, villas y lodges que valen el vuelo.' },
       { title: 'El tipo correcto de habitación', body: 'Cabaña de cristal para la aurora, chalet ski-in para Levi, cottage junto al lago para el silencio, adaptado a lo que el viaje realmente necesita.' },
       { title: 'Reservas en plataformas de confianza', body: 'Cada búsqueda abre directamente con un socio de reservas de confianza. Precios transparentes, ventanas de cancelación gratuita y las protecciones que ya conoce.' },
     ],
@@ -82,7 +82,7 @@ const COPY = {
     lead: 'A maioria dos viajantes tem só uma chance no Ártico. A cabana certa transforma isso na viagem sobre a qual você falará por uma década. Veja como te ajudamos a escolher.',
     cta: 'Ver hospedagens disponíveis',
     reasons: [
-      { title: 'Curadoria editorial', body: 'Escrito de dentro da Lapônia finlandesa. As hospedagens esquecíveis ficam de fora, sobram cabanas, villas e lodges que valem o voo.' },
+      { title: 'Curadoria editorial', body: 'As hospedagens esquecíveis ficam de fora. Sobram as cabanas, villas e lodges que valem o voo.' },
       { title: 'O tipo certo de quarto', body: 'Cabana de vidro para a aurora, chalé ski-in para Levi, casinha à beira do lago para o silêncio, adequado ao que a viagem realmente pede.' },
       { title: 'Reservado em plataformas confiáveis', body: 'Cada busca abre direto com um parceiro de reservas confiável. Preço transparente, janelas de cancelamento grátis e as proteções que você já conhece.' },
     ],
@@ -93,7 +93,7 @@ const COPY = {
     lead: '大多數旅行者只有一次北極之旅的機會。合適的小屋會讓它成為您十年裡都在講述的旅程。我們就是這樣幫您挑選的。',
     cta: '檢視可訂住宿',
     reasons: [
-      { title: '編輯精選', body: '從芬蘭拉普蘭內部撰寫。容易遺忘的住宿被過濾掉。留下的是值得這趟飛行的小屋、別墅和旅館。' },
+      { title: '編輯精選', body: '容易遺忘的住宿都已過濾掉，留下的是值得這趟飛行的小屋、別墅和旅館。' },
       { title: '合適的房型', body: '觀賞極光的玻璃小屋、萊維的滑入式木屋、追求寧靜的湖畔小屋。與旅程的真實需求相匹配。' },
       { title: '在可信平臺預訂', body: '每次搜尋都直接開啟可信的預訂合作夥伴。價格透明、有免費取消期限，以及您已熟知的保障。' },
     ],
@@ -106,7 +106,7 @@ const COPY = {
     reasons: [
       {
         title: 'Redaktionell kuratiert',
-        body: 'Geschrieben aus Finnisch-Lappland. Die austauschbaren Häuser sind herausgefiltert, übrig bleiben die Hütten, Villen und Lodges, die den Flug wert sind.',
+        body: 'Austauschbare Häuser lassen wir weg. Übrig bleiben die Hütten, Villen und Lodges, die den Flug wert sind.',
       },
       {
         title: 'Die richtige Art von Zimmer',
@@ -124,18 +124,18 @@ const COPY = {
     lead: '대부분의 여행자에게 북극은 단 한 번의 기회입니다. 알맞은 캐빈을 만나면 10년 뒤에도 이야기하게 될 여행이 됩니다. 그 선택을 저희가 돕습니다.',
     cta: '예약 가능한 숙소 보기',
     reasons: [
-      { title: '에디터 직접 큐레이션', body: '핀란드 라플란드 현지에서 작성합니다. 기억에 남지 않는 숙소는 걸러내고, 비행기 값을 치를 가치가 있는 캐빈과 빌라, 로지만 남깁니다.' },
+      { title: '에디터 직접 큐레이션', body: '기억에 남지 않는 숙소는 걸러내고, 비행기 값을 치를 가치가 있는 캐빈과 빌라, 로지만 남깁니다.' },
       { title: '여행에 꼭 맞는 객실', body: '오로라를 위한 글래스 캐빈, 레비의 스키 인 샬레, 호숫가의 고요한 코티지. 이번 여행이 진짜로 필요로 하는 형태를 골라드립니다.' },
       { title: '신뢰할 수 있는 플랫폼 예약', body: '모든 검색은 신뢰할 수 있는 예약 파트너에서 바로 열립니다. 투명한 가격, 무료 취소 가능 기간, 익숙한 보호 정책 그대로입니다.' },
     ],
   },
   fr: {
     eyebrow: 'Pourquoi la Laponie, pourquoi maintenant',
-    h2: 'Un séjour qui mérite sa propre mémoire',
+    h2: 'Un séjour dont on se souvient',
     lead: "La plupart des voyageurs n'auront qu'une seule chance dans l'Arctique. Le bon chalet en fait le voyage dont on parle pendant dix ans. Voici comment nous vous aidons à le choisir.",
     cta: 'Voir les séjours disponibles',
     reasons: [
-      { title: 'Sélection éditoriale', body: 'Écrit depuis la Laponie finlandaise. Les adresses oubliables sont écartées, il reste les chalets, villas et lodges qui valent vraiment le vol.' },
+      { title: 'Sélection éditoriale', body: 'Les adresses oubliables sont écartées. Il reste les chalets, villas et lodges qui valent vraiment le vol.' },
       { title: 'La bonne chambre pour le voyage', body: "Chalet en verre pour les aurores, chalet ski-in pour Levi, cottage au bord du lac pour le silence, accordé à ce que le séjour réclame réellement.", },
       { title: 'Réservé sur des plateformes de confiance', body: "Chaque recherche s'ouvre directement chez un partenaire de réservation reconnu. Prix transparents, fenêtres d'annulation gratuite et les protections que vous connaissez déjà.", },
     ],
@@ -146,7 +146,7 @@ const COPY = {
     lead: "La maggior parte dei viaggiatori ha una sola occasione in Artico. Lo chalet giusto trasforma quel viaggio in un racconto che durerà dieci anni. Le mostriamo come sceglierlo.",
     cta: 'Vedi i soggiorni disponibili',
     reasons: [
-      { title: 'Selezione editoriale', body: 'Scritto dalla Lapponia finlandese. Le strutture dimenticabili vengono escluse, restano chalet, ville e lodge che valgono il volo.' },
+      { title: 'Selezione editoriale', body: 'Le strutture dimenticabili vengono escluse. Restano chalet, ville e lodge che valgono il volo.' },
       { title: 'Il tipo giusto di camera', body: "Chalet di vetro per l'aurora, chalet ski-in a Levi, cottage in riva al lago per il silenzio, accordato a ciò che il viaggio chiede davvero.", },
       { title: 'Prenotato su piattaforme affidabili', body: 'Ogni ricerca si apre direttamente presso un partner di prenotazione affidabile. Prezzi trasparenti, finestre di cancellazione gratuita e le tutele che già conosce.' },
     ],
@@ -157,7 +157,7 @@ const COPY = {
     lead: 'De meeste reizigers krijgen maar één kans op het Noordpoolgebied. De juiste cabin maakt er de reis van waar u tien jaar over praat. Zo helpen wij u kiezen.',
     cta: 'Beschikbare verblijven bekijken',
     reasons: [
-      { title: 'Redactioneel samengesteld', body: 'Geschreven vanuit Fins Lapland. De vergeetbare adressen vallen af, overblijven de cabins, villa\'s en lodges die de vlucht waard zijn.' },
+      { title: 'Redactioneel samengesteld', body: 'De vergeetbare adressen vallen af. Overblijven de cabins, villa\'s en lodges die de vlucht waard zijn.' },
       { title: 'De juiste kamer voor de reis', body: 'Glascabin voor het noorderlicht, ski-in chalet voor Levi, cottage aan het meer voor de stilte, afgestemd op wat de reis werkelijk vraagt.' },
       { title: 'Geboekt op vertrouwde platforms', body: 'Elke zoekopdracht opent direct bij een vertrouwde boekingspartner. Transparante prijzen, gratis annuleringsvensters en de bescherming die u al kent.' },
     ],
@@ -168,7 +168,7 @@ const COPY = {
     lead: 'De flesta resenärer får bara ett försök i Arktis. Rätt stuga gör det till resan du berättar om i tio år. Så här hjälper vi dig att välja den.',
     cta: 'Se lediga boenden',
     reasons: [
-      { title: 'Redaktionellt utvalt', body: 'Skrivet inifrån finska Lappland. De glömda boendena sållas bort, kvar blir stugorna, villorna och lodgerna som är värda flygresan.' },
+      { title: 'Redaktionellt utvalt', body: 'Boenden som man glömmer direkt sållas bort. Kvar blir stugorna, villorna och lodgerna som är värda flygresan.' },
       { title: 'Rätt sorts rum för resan', body: 'Glasstuga för norrskenet, ski-in-chalet för Levi, sjöstuga för tystnaden, matchat mot vad resan faktiskt kräver.' },
       { title: 'Bokat hos pålitliga plattformar', body: 'Varje sökning öppnas direkt hos en pålitlig bokningspartner. Transparenta priser, fria avbokningsfönster och skyddet du redan känner till.' },
     ],

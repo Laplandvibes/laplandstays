@@ -2,8 +2,8 @@
 import type { PriceGuideCopy } from './PriceGuide.copy.en'
 
 const copy: PriceGuideCopy = {
-  eyebrow: '宿泊タイプの価格帯',
-  heading: 'ラップランドの宿、高い順に',
+  eyebrow: 'ラップランドの宿の価格帯',
+  heading: '高い順に',
   lead: 'ガラス天井を流れるオーロラ、温まったサウナ、朝食時に窓の外に広がる雪の森。ラップランドの夜は五つのタイプに分かれます。一生に一度のものから日常的なものまで順に並べ、それぞれの代表的な宿を添えました。一泊の料金は季節と週によって動くため、ご希望の日程の料金は予約ページからご確認いただけます。',
   scale: { low: '手ごろ', high: '高め' },
   tiers: [

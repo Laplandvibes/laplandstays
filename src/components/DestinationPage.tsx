@@ -205,7 +205,7 @@ const ecoPrefix: Record<Lang, string> = {
  */
 const NB_GROUP = /(\d)[ \u202F](?=\d{3}(?!\d))/g
 const NB_UNIT = /(\d) (?=(?:km²|km|m²|m|cm|min|h|kg|°C|°|%|€)(?![A-Za-zÀ-ÿ]))/g
-const nb = (t: string) => t.replace(NB_GROUP, '$1\u00A0').replace(NB_UNIT, '$1\u00A0')
+const nb = (t: string) => t.replace(NB_GROUP, '$1\u00A0').replace(NB_UNIT, '$1\u00A0').replace(/ -(?=\p{L})/gu, ' -\u2060')
 
 /** Kohteen oma korttikuva: johdannon vieressä ja muiden sivujen "Muut kohteet" -korteissa. */
 const KORTTIKUVA: Record<string, Korttikuva> = {
@@ -281,6 +281,13 @@ const CABIN_PAGE_LABEL: Partial<Record<string, string>> = {
 }
 const CABIN_PAGE_AREA: Partial<Record<string, string>> = { levi: 'levi', yllas: 'yllas', saariselka: 'saariselka', rovaniemi: 'rovaniemi', inari: 'inari', ruka: 'ruka', 'pyha-luosto': 'pyha-luosto' }
 
+/** Kohteen nimi japaniksi, koreaksi ja perinteisellä kiinalla, samat kuin otsikoissa (H1). Muilla kielillä nimi on sivun omassa muodossa. */
+const NIMI: Partial<Record<Lang, Record<string, string>>> = {
+  ja: { levi: 'レヴィ', yllas: 'ユッラス', ruka: 'ルカ', 'pyha-luosto': 'ピュハとルオスト', rovaniemi: 'ロヴァニエミ', saariselka: 'サーリセルカ', inari: 'イナリ' },
+  ko: { levi: '레비', yllas: '윌래스', ruka: '루카', 'pyha-luosto': '퓌해·루오스토', rovaniemi: '로바니에미', saariselka: '사리셀카', inari: '이나리' },
+  'zh-CN': { levi: '萊維', yllas: '於拉斯', ruka: '魯卡', 'pyha-luosto': '皮哈與盧奧斯托', rovaniemi: '羅瓦涅米', saariselka: '薩利色爾卡', inari: '伊納里' },
+}
+
 const NAYTA_KAIKKI: Record<Lang, string> = {
   en: 'Show all {n} places to stay', fi: 'Näytä kaikki {n} majoitusta', de: 'Alle {n} Unterkünfte anzeigen', ja: '全{n}軒を表示', es: 'Ver los {n} alojamientos', 'pt-BR': 'Ver as {n} hospedagens',
   'zh-CN': '顯示全部{n}間住宿', ko: '숙소 {n}곳 모두 보기', fr: 'Voir les {n} hébergements', it: 'Mostra tutti i {n} alloggi', nl: 'Toon alle {n} accommodaties', sv: 'Visa alla {n} boenden',
@@ -298,6 +305,7 @@ export default function DestinationPage(p: DestinationPageProps) {
   // /cabins/<area> inventory pages: every site language since 19.10.2026 (fi/en/de 16.9.2026, Inari 17.10.).
   const cabinPageHref = CABIN_PAGE_LABEL[lang] && CABIN_PAGE_AREA[p.slug] ? to(`/cabins/${CABIN_PAGE_AREA[p.slug]}`) : null
   const ui = useCopy<Copy>(enCopy, loaders, cache)
+  const nimi = NIMI[lang]?.[p.slug] ?? p.name
   // One real cabin of this destination from the site's Lomarengas list (same file as /cabins/<area>), for the cabin ad.
   // 🔴 The photo comes from the Worker's daily index (/_cabins?ids=), not from the stored URL: Channable re-issues every
   // templated image, and on 1.11.2026 the stored 17.10. URLs answered 404 on all 7 destination pages (broken image in
@@ -511,8 +519,8 @@ export default function DestinationPage(p: DestinationPageProps) {
 
       <div className="st-sivu">
         {/* The shared 2-level trail matches the BreadcrumbList JSON-LD; it is the ONLY visible breadcrumb. */}
-        <Ylaosa kuva={p.hero} alt={`${p.name}, ${regionLabel}`} murut={<PageBreadcrumb />} ylarivi={regionLabel} otsikko={sido(b.heroH1 ?? p.name)} johdanto={nb(b.tagline)}>
-          <a href={searchUrl} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', `destination_overview_${sidSlug}`, searchUrl)} className="ev-nappi ev-nappi--teko">{ui.seePricesIn(p.name)}<Nuoli suunta="ulos" /></a>
+        <Ylaosa kuva={p.hero} alt={`${nimi}, ${regionLabel}`} murut={<PageBreadcrumb />} ylarivi={regionLabel} otsikko={sido(b.heroH1 ?? nimi)} johdanto={nb(b.tagline)}>
+          <a href={searchUrl} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', `destination_overview_${sidSlug}`, searchUrl)} className="ev-nappi ev-nappi--teko">{ui.seePricesIn(nimi)}<Nuoli suunta="ulos" /></a>
         </Ylaosa>
 
         {/* ETUKORTTI: kohteen luvut ja sivun osiot. Osa arvoista on lauseita ("Kulkee kaupungin läpi"), joten kaikki neljä ovat samaa,
@@ -541,7 +549,7 @@ export default function DestinationPage(p: DestinationPageProps) {
 
         {/* MISSÄ MAJOITTUA: sivuston aihe, joten heti etukortin jälkeen (SAANNOT 137). */}
         {hasAnchors && (
-          <Osio id="stay" otsikko={ui.whereToStayH2(p.name)} johdanto={b.anchorIntro ?? ui.anchorLead}>
+          <Osio id="stay" otsikko={ui.whereToStayH2(nimi)} johdanto={b.anchorIntro ?? ui.anchorLead}>
             <SemboUkCodeStrip lang={lang} surface={`destination_${sidSlug}`} className="mb-5" />
             <div className={`st-hotellikortti${pitkaLista ? ' st-hotellikortti--lyhyt' : ''}`}>
               <StayDateBar value={valitutPaivat} onChange={setStayDates} />
@@ -617,11 +625,11 @@ export default function DestinationPage(p: DestinationPageProps) {
         {/* MITÄ VARATA: majoitustyypit ja haku samassa paneelissa. Nappi vie hotellihakuun, toinen oman sivuston mökkilistaan. */}
         <Osio>
           <div className="st-paneeli">
-            <div className="st-paneeli-otsake"><h2><Pari aihe={ui.staysInEyebrow(p.name)} lause={ui.whatToBookH2} /></h2></div>
+            <div className="st-paneeli-otsake"><h2><Pari aihe={ui.staysInEyebrow(nimi)} lause={ui.whatToBookH2} /></h2></div>
             <ul className="st-pallot st-palstat">{b.stayTypes.map((t) => <li key={t}>{nb(t)}</li>)}</ul>
             <div className="st-kehotus st-kehotus--paneeli">
               <div>
-                <h3>{sido(ui.findCabinH3(p.name), 18)}</h3>
+                <h3>{sido(ui.findCabinH3(nimi), 18)}</h3>
                 <p>{ui.findCabinLead}</p>
               </div>
               <div className="st-napit">
@@ -646,16 +654,16 @@ export default function DestinationPage(p: DestinationPageProps) {
         <Osio>
           <div className="st-paneeli st-paneeli--jako st-paneeli--kuva">
             <div className="st-johdanto">
-              <h2>{sido(ui.overviewH2(p.name))}</h2>
+              <h2>{sido(ui.overviewH2(nimi))}</h2>
               <div className="st-teksti">{rivit(nb(b.description)).map((t) => <p key={t}>{t}</p>)}</div>
             </div>
-            <OsaKuva kuva={overviewPhoto} alt={`${p.name}, ${regionLabel}`} />
+            <OsaKuva kuva={overviewPhoto} alt={`${nimi}, ${regionLabel}`} />
           </div>
         </Osio>
 
         <Osio id="highlights">
           <div className="st-paneeli">
-            <div className="st-paneeli-otsake"><h2>{sido(ui.highlightsH2(p.name))}</h2></div>
+            <div className="st-paneeli-otsake"><h2>{sido(ui.highlightsH2(nimi))}</h2></div>
             <ul className="st-pallot st-palstat">
               {b.highlights.map((h, i) => {
                 const hl = p.highlightLinks?.[i]
@@ -672,7 +680,7 @@ export default function DestinationPage(p: DestinationPageProps) {
 
         <Osio id="when">
           <div className="st-paneeli">
-            <div className="st-paneeli-otsake"><h2>{ui.whenToGoEyebrow}</h2></div>
+            <div className="st-paneeli-otsake"><h2>{sido(ui.whenToGoH2(nimi))}</h2></div>
             <ul className="st-pallot st-pallot--sini st-palstat">{rivit(nb(b.whenToGo)).map((t) => <li key={t}>{t}</li>)}</ul>
           </div>
         </Osio>
@@ -681,7 +689,7 @@ export default function DestinationPage(p: DestinationPageProps) {
         <Osio id="getting-there">
           <div className="st-paneeli st-paneeli--jako">
             <div>
-              <h2>{sido(ui.gettingThereH2(p.name))}</h2>
+              <h2>{sido(ui.gettingThereH2(nimi))}</h2>
               <ul className="st-pallot st-pallot--sini mt-5">{rivit(kt(b.howToGet)).map((t) => <li key={t}>{t}</li>)}</ul>
               {(b.transport?.length ?? 0) > 0 && <p className="st-pieni mt-5">{ui.transportLead}</p>}
             </div>
@@ -720,7 +728,7 @@ export default function DestinationPage(p: DestinationPageProps) {
           <Osio id="itinerary">
             <div className="st-paneeli">
               <div className="st-paneeli-otsake">
-                <h2><Pari aihe={ui.dayPlanH2(b.dayPlan.length, p.name)} lause={ui.sampleItinerary} /></h2>
+                <h2><Pari aihe={ui.dayPlanH2(b.dayPlan.length, nimi)} lause={ui.sampleItinerary} /></h2>
                 <p className="st-teksti">{ui.dayPlanLead}</p>
               </div>
               <ol className="st-askeleet">

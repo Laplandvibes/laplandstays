@@ -135,13 +135,13 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Katsottu valmiina: horisontti suora, ei ihmisiä, kylttejä eikä roskia. Kuva on Meta-laseilla otettu, joten hienoimmat yksityiskohdat ovat hieman pehmeitä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä.",
     },
   },
-  'kohde-rovaniemi': {
+  'kohde-rovaniemi-talvi': {
     partnerCredit: 'LaplandVibes',
     place: { latin: "Joulupukin pajakylä, Rovaniemi" },
     receipt: {
       source: "LaplandVibes (oma kuva)", id: "own:olli_k07", url: "", license: "oma", author: "LaplandVibes", date: "2026-11-30",
       retrieved: '2026-12-24', priceEur: 0, changes: "Rajaus 1200x800 (3:2) pystykuvasta 1200x1600, y 560-1360, ei suurennosta; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
-      checks: "Katsottu valmiina: ei ihmisiä. Lähde on WhatsAppin pakkaama (1200 px), joten kuva on pimeässä hieman rakeinen. claim check VAPAA ja VARATTU 24.12.2026. EPÄVARMAA: tiedostossa ei ole kuvausaikaa, joten ±2 min -sääntöä ei voi todentaa. Saman illan kuvat k01, k04, k09 ja k11 ovat laplandvibes.com:lla, eri näkymiä. Sama kuva on ajastettu somekaruselliin 7.12.2026 (IG ja FB). Kuva on talvelta: se ei käy kesäkorttiin.",
+      checks: "Katsottu valmiina: ei ihmisiä. Lähde on WhatsAppin pakkaama (1200 px), joten kuva on pimeässä hieman rakeinen. claim check VAPAA ja VARATTU 24.12.2026. EPÄVARMAA: tiedostossa ei ole kuvausaikaa, joten ±2 min -sääntöä ei voi todentaa. Saman illan kuvat k01, k04, k09 ja k11 ovat laplandvibes.com:lla, eri näkymiä. Sama kuva on ajastettu somekaruselliin 7.12.2026 (IG ja FB). Kuva on talvelta: se ei käy kesäkorttiin. SIIRRETTY 24.12.2026: rivi oli avaimella kohde-rovaniemi, tiedostot kopioitu nimille kohde-rovaniemi-talvi.webp ja -400.webp.",
     },
   },
   'kausi-ruska': {
@@ -153,12 +153,12 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'kausi-keskiyo': {
-    partnerCredit: 'LaplandVibes',
-    place: { latin: "Kemijärvi" },
+    credit: { author: "Tevfik Teker", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Midnight_Sun_in_Inari_-_panoramio_(2).jpg" },
+    place: { latin: "Inari" },
     receipt: {
-      source: "LaplandVibes (oma kuva)", id: "own:20260719_000009_818ed61c", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-19",
-      retrieved: '2026-12-24', priceEur: 0, changes: "Horisontti suoristettu (kierto 0,8 astetta), rajaus 2430x1620 (3:2), hotellin kyltti, tienkaide ja tie rajattu pois; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
-      checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä eikä kylttejä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä. Kellonaika 00.00.09 tiedostonimestä; aurinko ei näy, joten älä kirjoita 'keskiyön aurinko'.",
+      source: "Wikimedia Commons", id: "Midnight Sun in Inari - panoramio (2).jpg", url: "https://commons.wikimedia.org/wiki/File:Midnight_Sun_in_Inari_-_panoramio_(2).jpg", license: "CC BY 3.0", author: "Tevfik Teker", date: "2013-06-13",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Commonsin rajapinnasta luettu 24.12.2026: CC BY 3.0, tekijä Tevfik Teker, kuvaajan oma nimi ja kuvaus 'Midnight Sun in Inari', kuvattu 13.6.2013, kameran kello 01.44 (kesäajassa aurinko on Inarissa alimmillaan noin klo 1.10), koordinaatit 68.9070, 27.0251, lisenssi tarkistettu Panoramiosta (Panoramio upload bot, 24.2.2017). Tiedosto sama kuin Commonsissa (sha1 täsmää). Alkuperäinen 3888 x 2592 katsottu isona ja 100 %: aurinko näkyy kirkkaana taivaanrannan yllä, ei ihmisiä. Rajattu kohtaan x 0,18-1,0, y 0-0,82, jolloin ruostunut teline jää pois. Sama kuvaaja ja sama yö kuin etusivu-kesa-kuvassa, 79 sekuntia myöhemmin mutta eri suuntaan ja eri aiheesta. Muut keskiyön aurinko -kuvat olivat VARATTU (Jätkänkynttilä 2020 laplandwellness ja laplandweddings, Inari nro 3 laplanddining, nro 5 laplandweddings). Korvaa oman kuvan own:20260719_000009_818ed61c, vanhat webp-tiedostot tallessa kansiossa haku/vanhat-omat/. claim: VAPAA, varattu.",
     },
   },
   'mukavuus-rinne': {
@@ -299,6 +299,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Unsplash", id: "yWgwVwjXC8c", url: "https://unsplash.com/photos/yWgwVwjXC8c", license: "Unsplash License", author: "Taneli Kantanen", date: "julkaistu 2023-08-20",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Bike to ski trip in Ylläs area, Finland', paikka Ylläsjärvi, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7M4, 1/1600 s, f/4,5, ISO 50. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6544 x 4363 katsottu isona ja 100 %: etualan hiihtäjä (kasvot osin näkyvissä) ja kaksi muuta hiihtäjää on rajattu kokonaan pois. Tunturin nimeä kuvaaja ei kerro. claim: VAPAA, varattu.",
+    },
+  },
+  'rovaniemi-pajakyla': {
+    place: { latin: "Joulupukin Pajakylä, napapiiri, Rovaniemi" },
+    receipt: {
+      source: "Unsplash", id: "h0dtzZLRJBs", url: "https://unsplash.com/photos/brown-wooden-bench-on-snow-covered-ground-h0dtzZLRJBs", license: "Unsplash License", author: "66 north", date: "julkaistu 2020-05-09",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu 9.5.2020, paikka Napapiiri, Rovaniemi, Finland (66.5440, 25.8443 eli Joulupukin Pajakylä), kamera Canon EOS 6D Mark II, 1/40 s, f/4,5, ISO 200. Paikka varmistettu rakennuksesta: sama A-mallinen mökki tähtineen, kartiokattoineen ja riukuaitoineen näkyy omassa Pajakylän videossamme 30.11.2026 (olli_v09). Alkuperäinen 6240 x 4160 katsottu isona ja 100 %: ei ihmisiä, ei yrityksen kylttiä, ovessa pieni paperi, jota ei voi lukea julkaisukoossa. Mökki on kuvan vasemmassa yläosassa ja lyhdyt keskellä ja oikealla: otsikko mahtuu mökin alapuolelle, kun se on kuvan keskikorkeudella tai alempana. Kuvateksti ei väitä päärakennusta. Pajakylän päärakennuksen vapaat talvikuvat olivat VARATTU (Pexels 30301008 laplandchristmas, Rovaniemi pajakyla 1 ja 2 laplandnightlife ja laplandchristmas, Santa Claus Village 20120209 laplandluxuryvillas ja laplandweddings). claim: VAPAA, varattu.",
     },
   },
   'rovaniemi-talvi': {
@@ -444,6 +452,15 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Unsplash", id: "GHFMGTA4K1g", url: "https://unsplash.com/photos/a-pole-with-many-signs-on-it-in-the-snow-GHFMGTA4K1g", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2022-02-03",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'Sign post along the Hetta-Pallas Trail.', paikka Hetta - Pallas Trail, Finland, kamera Sony ILCE-6500, 1/320 s, f/11, ISO 100. Alkuperäinen 6000 x 4000 katsottu isona: viitoissa reitin tupien nimiä ja kilometrejä, ei yrityskylttejä, ei ihmisiä. claim: VAPAA, varattu.",
+    },
+  },
+  'kohde-rovaniemi': {
+    credit: { author: "Richard Mortel", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_(6)_(36547217671).jpg" },
+    place: { latin: "Rovaniemi" },
+    receipt: {
+      source: "Wikimedia Commons", id: "Rovaniemi, Finland (6) (36547217671).jpg", url: "https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_(6)_(36547217671).jpg", license: "CC BY 2.0", author: "Richard Mortel", date: "2017-07-16",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Commonsin rajapinnasta luettu 24.12.2026: CC BY 2.0, tekijä Richard Mortel, kuvattu 16.7.2017 klo 9.22, luokat Summer in Rovaniemi ja 2017 in Rovaniemi, Flickr-lisenssi tarkistettu (FlickreviewR 2), kamera Nikon D7200. Tiedosto sama kuin Commonsissa (sha1 täsmää). Alkuperäinen 5890 x 3828 katsottu isona ja 100 %: rannan pieni kalastaja rajattu pois, ei muita ihmisiä eikä kylttejä. Joen nimeä ei mainita kuvan tiedoissa, joten alt ei nimeä sitä. Tunnetumpi Jätkänkynttilän silta samalta kuvaajalta (36289830220) oli VARATTU laplandvibes.com:lle; tämä on eri päivältä ja eri näkymä. claim: VAPAA, varattu.",
     },
   },
 }

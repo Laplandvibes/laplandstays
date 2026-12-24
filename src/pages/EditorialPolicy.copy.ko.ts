@@ -8,58 +8,62 @@ const copy: PageCopy = {
   "ui": {
     "eyebrow": "편집",
     "h1": "편집 방침",
-    "intro": "LaplandStays가 따르는 기준입니다. 요금은 어디서 오고, 제휴 관계는 어떻게 다루며, 잘못된 부분이 있을 때 어떻게 처리하는지 정리했습니다.",
+    "intro": "LaplandStays의 운영 방식입니다. 요금이 어디에서 오는지, 어떻게 수익을 얻는지, 오류가 있을 때 어떻게 하는지 설명합니다.",
     "principlesEyebrow": "네 가지 원칙",
     "principlesH2": "독자가 기대할 수 있는 것",
     "principles": [
       {
-        "title": "시즌마다 검증된 요금",
-        "body": "이 사이트는 자체 1박 요금을 싣지 않습니다. 독자가 보는 모든 요금은 독자가 고른 날짜에 대해 운영사의 자체 예약 페이지나 저희 예약 파트너에 표시되는 요금입니다. 기사에 옮겨 적은 요금은 다음 주면 옛것이 되기 때문입니다. 성수기에 매진된 숙소는 결과 0건 검색으로 보내지 않고, 페이지 상단에서 미리 알려 드립니다."
+        "title": "요금은 예약 서비스에서",
+        "body": "자체 1박 요금은 싣지 않습니다. 보시는 요금은 모두 선택한 날짜에 대해 숙소나 예약 파트너가 제시하는 요금입니다. 기사에 옮겨 적은 요금은 일주일이면 낡은 정보가 되기 때문입니다."
       },
       {
-        "title": "실명 숙소, \"프리미엄 5성급\" 같은 표현 지양",
-        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim과 Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels(레비/윌래스), Harriniva, Northern Lights Ranch. 모두 이름과 직접 링크로 언급합니다. 어떤 곳인지 밝히지 않은 익명의 \"럭셔리 캐빈\"은 다루지 않습니다."
+        "title": "숙소는 실명으로",
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim과 Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels, Harriniva처럼 어느 숙소인지 항상 밝힙니다. 그냥 ‘럭셔리 캐빈’이라고만 쓰지 않습니다."
       },
       {
-        "title": "제휴로부터의 독립",
-        "body": "LaplandStays는 파트너 링크(호텔은 Adtraction을 통한 Sembo와 Trip.com, 렌터카는 Travelpayouts를 통한 DiscoverCars, 액티비티는 GetYourGuide)를 통한 예약에서 제휴 수수료를 받습니다. 파트너 프로그램 전반의 수수료율이 비슷하기 때문에 추천 숙소 선정에는 영향을 주지 않습니다. 비제휴 운영사라도 정답이라면 추천합니다(예: 열차는 VR). /transport 페이지가 그 예시입니다."
+        "title": "수수료가 추천을 정하지 않습니다",
+        "body": "제휴 링크로 이루어진 예약에서 수수료를 받습니다. 제휴사는 호텔은 Sembo와 Trip.com, 코티지는 Lomarengas, 렌터카는 DiscoverCars, 투어는 GetYourGuide입니다. 저희에게 아무것도 지급하지 않는 회사도 추천합니다. 예를 들어 VR 야간열차는 많은 가족에게 잘 맞기 때문에 교통 페이지에 소개합니다."
       },
       {
-        "title": "정정 기록, 조용한 수정 금지",
-        "body": "잘못된 부분은 수정하고 그 변경 사항을 사이트 변경 로그에 기록합니다. 중요한 변경(요금 정정, 숙소 폐업, 스키마 업데이트)에는 해당 섹션에 날짜를 표시합니다. 오류를 발견하셨다면 info@laplandvibes.com으로 메일을 보내 주세요. 보통 라플란드 현지에서 당일 회신해 드립니다."
+        "title": "오류는 바로잡습니다",
+        "body": "잘못된 내용이 있으면 고치고, 페이지 하단의 최종 확인 월을 갱신합니다. 오류를 발견하시면 info@laplandvibes.com으로 알려 주세요. 보통 당일에 답변드립니다."
       }
     ],
-    "sourcesEyebrow": "데이터 출처",
+    "sourcesEyebrow": "정보의 출처",
     "sourcesH2": "인용 출처",
-    "sourcesLead": "제휴 vs 편집: 앞의 네 출처에서는 제휴 수수료가 발생하고 뒤의 세 출처에서는 발생하지 않습니다. 이 구분은 독자가 안내받는 출처를 바꾸지 않으며, 단지 어떤 것이 유료 표기되는지를 정합니다.",
+    "sourcesLead": "수수료는 Sembo, Trip.com, Lomarengas, DiscoverCars, GetYourGuide에서 받습니다. 목록의 다른 출처에서는 아무것도 받지 않습니다.",
     "sources": [
       {
-        "label": "Sembo & Trip.com (호텔 파트너)",
-        "use": "12개 주요 숙소 및 도시/지역 검색의 실시간 예약 가능 여부와 시즌별 \"최저가\"."
+        "label": "Sembo와 Trip.com",
+        "use": "선택한 날짜의 호텔 빈 객실과 요금"
       },
       {
-        "label": "운영사 예약 페이지",
-        "use": "파트너 재고가 불완전할 때 직접 요금 확인(예: Kakslauttanen 직영 예약, Levin Iglut, Aurora Village)."
+        "label": "Lomarengas",
+        "use": "임대 코티지 정보, 사진, 비어 있는 주"
       },
       {
-        "label": "DiscoverCars (Travelpayouts)",
-        "use": "KTT / RVN / IVL 공항 및 헬싱키 편도 픽업 렌터카 요금."
+        "label": "숙소 공식 사이트",
+        "use": "객실, 서비스, 운영 기간"
       },
       {
-        "label": "GetYourGuide 파트너 프로그램",
-        "use": "로바니에미, 사리셀카, 레비, 윌래스, 이나리의 액티비티 재고(\"Activities\" 섹션 추가 시)."
+        "label": "DiscoverCars",
+        "use": "라플란드 공항과 헬싱키의 렌터카 요금"
       },
       {
-        "label": "VR (핀란드 철도)",
-        "use": "헬싱키–로바니에미 야간열차 시간표와 요금. 편집 참고 전용. 제휴 없음."
+        "label": "GetYourGuide",
+        "use": "숙소 주변 투어와 액티비티"
       },
       {
-        "label": "핀란드 기상청 및 SpaceWeatherLive",
-        "use": "/when-to-go 및 오로라 관련 본문의 오로라 빈도와 Kp 지수 데이터."
+        "label": "VR",
+        "use": "헬싱키–로바니에미 야간열차 시간표와 요금"
       },
       {
-        "label": "Visit Finland 및 라플란드 지역 관광청",
-        "use": "직항 노선과 시즌 개장일의 교차 확인."
+        "label": "핀란드 기상연구소와 SpaceWeatherLive",
+        "use": "오로라 출현 빈도와 예보"
+      },
+      {
+        "label": "Visit Finland와 라플란드 관광 지역",
+        "use": "직항 노선과 시즌 시작일"
       }
     ],
     "sourceLabel": "출처",
@@ -67,16 +71,16 @@ const copy: PageCopy = {
     "reviewerEyebrow": "운영자",
     "reviewerH2": "LaplandStays를 만드는 사람",
     "reviewerRole": "편집자 · 운영자 · LaPeso Oy",
-    "reviewerBody1": "Vesa는 핀란드 라플란드에서 LaPeso Oy를 운영하며 LaplandStays와 #LaplandVibes 생태계 전체를 편집합니다. 본 사이트의 모든 페이지는 게시 전에 Vesa가 검토하고, 분기마다 요금 변동을 재확인합니다. 편집 문의, 파트너십 문의, 정정 요청:",
-    "reviewerBody2": "보통 라플란드 현지에서 당일 회신해 드립니다.",
+    "reviewerBody1": "Vesa Pesola는 LaPeso Oy의 창업자로, LaplandStays와 LaplandVibes 네트워크 사이트의 내용을 책임지고 있습니다. 질문, 제휴, 정정 요청은 이메일로 보내 주세요.",
+    "reviewerBody2": "보통 당일에 답변드립니다.",
     "corrEyebrow": "잘못된 부분이 있을 때",
     "corrH2": "정정 절차",
-    "corrP1": "여행 데이터는 변합니다. 요금이 움직이고 숙소가 문을 닫고 항공 노선이 끊깁니다. 게시된 내용이 더 이상 정확하지 않다면, 독자가 일정을 놓치는 것보다 미리 알려 주시는 편이 낫습니다.",
-    "corrP2Pre": "알려 주시는 방법: ",
-    "corrP2Mid": "으로 페이지 URL과 잘못된 문장을 함께 보내 주세요. 사이트별 상태 페이지에 기록되며, 비긴급 사항은 1–3일 내, 예약에 영향을 줄 수 있는 요금 오류는 당일 공개 본문이 업데이트됩니다.",
-    "corrP3": "절대 일어나지 않는 일: 조용한 수정. 중요한 정정에는 항상 사이트 변경 로그에 날짜와 설명을 담은 기록이 남습니다.",
+    "corrP1": "여행 정보는 바뀝니다. 요금이 달라지고, 숙소가 문을 닫고, 항공 노선이 없어집니다. 내용이 더 이상 맞지 않을 때, 누군가의 여행을 망치기 전에 알려 주시면 고맙겠습니다.",
+    "corrP2Pre": "페이지 주소와 잘못된 부분을 이메일로 보내 주세요. 주소는 ",
+    "corrP2Mid": "입니다. 잘못된 요금은 당일에, 다른 오류는 1–3일 안에 고칩니다.",
+    "corrP3": "각 페이지 하단에 마지막으로 확인한 달이 표시됩니다.",
     "readOnH2": "더 읽어보기",
-    "readOnLead": "전체 그림을 채워 주는 다른 정책 및 참고 페이지.",
+    "readOnLead": "운영 방식을 설명하는 다른 페이지입니다.",
     "aboutLink": "LaplandStays 소개",
     "termsLink": "이용약관",
     "privacyLink": "개인정보처리방침",

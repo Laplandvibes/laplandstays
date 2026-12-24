@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: "Chalet in riva al lago sotto il sole di mezzanotte, lodge lungo il fiume tra i fjäll verdi e hotel della Lapponia con sauna privata.",
     disclosure: 'Questa pagina contiene link di affiliazione. Se prenota tramite questi link, LaplandStays può ricevere una commissione senza costi aggiuntivi per Lei.',
     alt: "Una casa di tronchi con le finestre illuminate, aurore boreali verdi nel cielo stellato e un cortile innevato ai margini di una pineta",
-    altSummer: "Una baita con grandi finestre tra alti pini su una riva rocciosa, con una terrazza e un'amaca davanti, nella luce dorata del sole basso",
+    altSummer: 'Una casetta rossa su una riva verde a Inari in una notte di giugno, con il lago calmo e un cielo chiaro a sinistra',
   },
   editorial: {
     pickLabel: 'Scelta della redazione',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Scelte dei partner', body: 'Mettiamo in evidenza le offerte stagionali dei nostri partner quando ci sono.' },
     ],
   },
-  footerEditorialNote: 'Gestita in modo indipendente da LaPeso Oy nella Lapponia finlandese · ultima revisione dicembre 2026 · riceviamo una commissione di affiliazione su alcune prenotazioni, ma non influisce mai sulle proprietà che raccomandiamo.',
+  footerEditorialNote: 'Gestita in modo indipendente dall\'azienda finlandese LaPeso Oy · ultima revisione dicembre 2026 · riceviamo una commissione di affiliazione su alcune prenotazioni, ma non influisce mai sulle proprietà che raccomandiamo.',
   footerExtraLegal: { editorialPolicy: 'Politica editoriale', about: 'Chi siamo' },
 }
 

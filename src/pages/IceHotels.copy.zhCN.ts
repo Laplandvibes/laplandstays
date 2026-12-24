@@ -28,7 +28,7 @@ const zhCN: IceHotelsCopy = {
     '2026–27年冬季，芬蘭拉普蘭有三個地方能讓您睡在用雪砌成的房間裡：羅瓦涅米附近的Arctic SnowHotel、於拉斯附近的SnowVillage，以及皮哈附近Lucky Ranch的雪屋。名氣最大的冰旅館ICEHOTEL其實在瑞典。本頁說明每個地方的住宿包含哪些內容，以及不過夜也能參觀的地點。',
   heroAlt: '羅瓦涅米附近Arctic SnowHotel的雪屋套房：冰雕環繞著鋪有毛皮的床，雪牆上刻著一隻展翅的鳥',
 
-  staysEyebrow: '2026–27年冬季',
+  staysEyebrow: '拉普蘭雪飯店',
   staysH2: '可以在雪屋過夜的地方',
   staysIntro:
     '這三處每年冬天都會重建，所以房間、主題和日期年年不同。以下是各家官網針對即將到來的這一季所做的說明。',

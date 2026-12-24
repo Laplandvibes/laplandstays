@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Couchette vanaf ~€90', 'Autotransport', 'Eindpunt Kolari', 'Restauratiewagen'],
     railP2Pre: 'De trein is de populairste aankomstroute voor gezinnen. Boek rechtstreeks op ',
-    railP2Mid: ', meestal 2 à 3 maanden van tevoren voor piekweken. We hebben geen affiliate relatie met VR; die aanbeveling is puur redactioneel. Is VR uitverkocht, of vergelijkt u liever trein en bus op één plek, dan dekken de mondiale reisagenten hieronder beide.',
+    railP2Mid: ', meestal 2 à 3 maanden van tevoren voor piekweken. We hebben geen affiliate relatie met VR; die aanbeveling is puur redactioneel. Is VR uitverkocht, of vergelijkt u liever trein en bus op één plek, dan vindt u beide op Trip.com.',
     compareTrains: 'Vergelijk HEL → RVN-treinen op Trip.com',
     orCoach: 'Of HEL → RVN-bus',
     comboKicker: 'Trein + huurauto combinatie',

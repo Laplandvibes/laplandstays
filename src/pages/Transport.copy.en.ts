@@ -29,7 +29,7 @@ const copy = {
     ],
     railBulletStrong: ['Couchette from ~€90', 'Car carriage', 'Kolari terminus', 'Restaurant car'],
     railP2Pre: 'The train is the most popular family arrival route. Book direct on ',
-    railP2Mid: ', usually 2–3 months ahead for peak weeks. We do not have an affiliate relationship with VR; that recommendation is purely editorial. If VR is sold out or you would rather compare both rail and coach in one place, the global travel agents below cover both modes.',
+    railP2Mid: ', usually 2–3 months ahead for peak weeks. We do not have an affiliate relationship with VR; that recommendation is purely editorial. If VR is sold out or you would rather compare rail and coach in one place, Trip.com covers both.',
     compareTrains: 'Compare HEL → RVN trains on Trip.com',
     orCoach: 'Or HEL → RVN coach',
     comboKicker: 'Train + rental combo',

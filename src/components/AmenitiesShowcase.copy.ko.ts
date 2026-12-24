@@ -1,8 +1,8 @@
 import type { Copy } from './AmenitiesShowcase.copy.types'
 
 const copy: Copy = {
-    eyebrow: '객실에는 무엇이 있나',
-    h2: '여행을 결정짓는 6가지 필터',
+    eyebrow: '숙소에 포함된 것',
+    h2: '여행을 결정짓는 6가지',
     lead: '이것은 위시리스트가 아니라 검색 필터로 활용하세요. 각 항목은 그 설비가 실제로 기본인 숙소 카테고리와, 그 사실을 명확히 표기하는 운영사를 가리킵니다.',
     lookForLabel: '찾을 수 있는 곳',
     cta: '예약 가능한 숙소 보기',

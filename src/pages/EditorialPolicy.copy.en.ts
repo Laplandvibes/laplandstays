@@ -8,58 +8,62 @@ const copy: PageCopy = {
   "ui": {
     "eyebrow": "Editorial",
     "h1": "Editorial Policy",
-    "intro": "The standards LaplandStays runs on. Where the prices come from, how affiliate relationships are handled, what happens when something is wrong.",
+    "intro": "This is how LaplandStays works. Here you can see where the prices come from, how we earn our income and what happens when something is wrong.",
     "principlesEyebrow": "Four principles",
     "principlesH2": "What you can expect",
     "principles": [
       {
-        "title": "Verified rates, every season",
-        "body": "This site prints no nightly rates of its own. Every price a reader sees comes from the operator's own booking page or from our booking partners, for the dates the reader picks, because a rate copied into an article is out of date the week after. Where a property is sold out for peak weeks the page says so up front instead of routing readers to a 0-result search."
+        "title": "Prices from the booking service",
+        "body": "We print no nightly rates of our own. Every price you see comes from the property or from our booking partner for the dates you pick, because a rate copied into an article is out of date a week later."
       },
       {
-        "title": "Named properties, not \"premium 5-stars\"",
-        "body": "References to Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim and Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels (Levi/Ylläs), Harriniva, Northern Lights Ranch, by name, with deep links. No anonymous \"luxury cabin\" without saying which."
+        "title": "Places by name",
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim and Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels and Harriniva. We always say which place we mean instead of just writing \"a luxury cabin\"."
       },
       {
-        "title": "Affiliate independence",
-        "body": "LaplandStays earns an affiliate commission on bookings made through partner links (Sembo via Adtraction and Trip.com for hotels, DiscoverCars via Travelpayouts for cars, GetYourGuide for activities). The commission rate is similar across the partner programme, so it has no influence on which properties are recommended. A non-affiliate operator is also recommended (e.g. VR for trains) when it is the right answer, see the /transport page for an example."
+        "title": "Commission does not decide",
+        "body": "We earn a commission on bookings made through our partner links. The partners are Sembo and Trip.com for hotels, Lomarengas for cabins, DiscoverCars for rental cars and GetYourGuide for tours. We also recommend companies that pay us nothing. The VR night train, for example, is on our transport page because it suits many families."
       },
       {
-        "title": "Corrections, not silent edits",
-        "body": "When something is wrong it gets fixed and the change is logged in the site changelog. Material changes (price corrections, property closures, schema updates) carry a date stamp on the relevant section. If you spot an error, email info@laplandvibes.com, usually same-day response from inside Lapland."
+        "title": "Mistakes get corrected",
+        "body": "When something is wrong, we correct it and update the month of the latest check at the bottom of the page. If you spot an error, write to info@laplandvibes.com. We usually reply the same day."
       }
     ],
-    "sourcesEyebrow": "Where the data comes from",
+    "sourcesEyebrow": "Where the information comes from",
     "sourcesH2": "Sources cited",
-    "sourcesLead": "Affiliate vs editorial: an affiliate commission is earned on the first four sources, none on the last three. That distinction never changes which source readers are sent to; it changes which one is flagged as paid.",
+    "sourcesLead": "We earn a commission from Sembo, Trip.com, Lomarengas, DiscoverCars and GetYourGuide. The other sources on the list pay us nothing.",
     "sources": [
       {
-        "label": "Sembo & Trip.com (hotel partners)",
-        "use": "Real-time availability and seasonal \"from\" prices for the 12 anchor properties + city/region searches."
+        "label": "Sembo and Trip.com",
+        "use": "Available hotel rooms and prices for your dates"
       },
       {
-        "label": "Operator booking pages",
-        "use": "Direct rate verification when partner inventory is incomplete (e.g. Kakslauttanen own booking, Levin Iglut, Aurora Village)."
+        "label": "Lomarengas",
+        "use": "Rental cabin details, photos and free weeks"
       },
       {
-        "label": "DiscoverCars (Travelpayouts)",
-        "use": "Car rental rates from KTT / RVN / IVL airports and Helsinki one-way pickups."
+        "label": "The properties' own websites",
+        "use": "Rooms, services and opening seasons"
       },
       {
-        "label": "GetYourGuide partner programme",
-        "use": "Activity inventory in Rovaniemi, Saariselkä, Levi, Ylläs, Inari (when an \"Activities\" surface is added)."
+        "label": "DiscoverCars",
+        "use": "Rental car prices from the Lapland airports and Helsinki"
       },
       {
-        "label": "VR (Finnish Railways)",
-        "use": "Helsinki–Rovaniemi sleeper schedules and pricing. Editorial reference only, no affiliate."
+        "label": "GetYourGuide",
+        "use": "Tours and activities near your stay"
       },
       {
-        "label": "Finnish Meteorological Institute & SpaceWeatherLive",
-        "use": "Aurora frequency and Kp-index claims on /when-to-go and aurora-related copy."
+        "label": "VR",
+        "use": "Timetables and fares of the Helsinki–Rovaniemi night train"
       },
       {
-        "label": "Visit Finland & Lapland regional tourism",
-        "use": "Sanity check on direct flight routes and seasonal opening dates."
+        "label": "Finnish Meteorological Institute and SpaceWeatherLive",
+        "use": "How often the northern lights appear, and forecasts"
+      },
+      {
+        "label": "Visit Finland and the Lapland tourist regions",
+        "use": "Direct flight routes and the start of each season"
       }
     ],
     "sourceLabel": "Source",
@@ -67,16 +71,16 @@ const copy: PageCopy = {
     "reviewerEyebrow": "Who maintains this",
     "reviewerH2": "Behind LaplandStays",
     "reviewerRole": "Editor · Operator · LaPeso Oy",
-    "reviewerBody1": "Vesa runs LaPeso Oy from Finnish Lapland and edits LaplandStays plus the wider #LaplandVibes ecosystem. Every page on this site is reviewed by Vesa before publication and every quarter for price drift. Editorial questions, partnership enquiries, corrections:",
-    "reviewerBody2": "usually same-day response from inside Lapland.",
+    "reviewerBody1": "Vesa Pesola is the founder of LaPeso Oy and is responsible for the content of LaplandStays and the other sites in the LaplandVibes network. Send questions, partnership enquiries and corrections to",
+    "reviewerBody2": "we usually reply the same day.",
     "corrEyebrow": "If something is wrong",
     "corrH2": "Correction process",
-    "corrP1": "Travel data drifts. Prices move, properties close, flight routes get cut. When something published is no longer accurate, it is better to hear about it than to have a reader miss their dates because of it.",
-    "corrP2Pre": "How to flag it: email ",
-    "corrP2Mid": " with the page URL and the line that is off. It gets logged in the per-site status page and the public-facing copy is updated within 1–3 days for non-urgent issues, same day for price errors that could affect someone's booking.",
-    "corrP3": "What never happens: silent edits. Material corrections always get an entry in the site changelog, dated and described.",
+    "corrP1": "Travel information changes. Prices move, places close and flight routes end. When something here is no longer true, we want to hear about it before it spoils anyone's trip.",
+    "corrP2Pre": "Email the page address and the line that is wrong to ",
+    "corrP2Mid": ". We correct a wrong price the same day and other errors within 1–3 days.",
+    "corrP3": "The month of the latest check is at the bottom of every page.",
     "readOnH2": "Read on",
-    "readOnLead": "The other policy and reference pages that fill in the picture.",
+    "readOnLead": "Other pages about how we work.",
     "aboutLink": "About LaplandStays",
     "termsLink": "Terms of Use",
     "privacyLink": "Privacy Policy",

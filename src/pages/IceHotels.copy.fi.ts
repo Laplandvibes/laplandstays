@@ -23,7 +23,7 @@ const fi: IceHotelsCopy = {
     'Talvella 2026–27 Suomen Lapissa voi nukkua lumesta rakennetussa huoneessa kolmessa paikassa, Arctic SnowHotelissa Rovaniemellä, Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
   heroAlt: 'Arctic SnowHotelin lumisviitti Rovaniemen lähellä, turkispeitteinen sänky jääveistosten keskellä ja lumiseinään kaiverrettu siipensä levittänyt lintu',
 
-  staysEyebrow: 'Talvi 2026–27',
+  staysEyebrow: 'Lumihotellit Lapissa',
   staysH2: 'Voiko lumessa nukkua?',
   staysIntro:
     'Voi, talvella 2026–27 kolmessa paikassa Suomen Lapissa. Kaikki kolme rakennetaan joka talvi uudelleen, joten huoneet, teemat ja päivät vaihtuvat vuosittain. Kokosimme alle, mitä kohteet kertovat tulevasta kaudesta omilla sivuillaan.',

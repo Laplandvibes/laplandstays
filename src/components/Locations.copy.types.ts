@@ -13,7 +13,7 @@ type Widen<T> = T extends string ? string
 
 export const en = {
     eyebrow: 'Where to stay in Lapland',
-    h2: 'Four Destinations, Four Different Trips',
+    h2: 'Four destinations, four different trips',
     lead: 'Levi for easy access and village life. Ylläs for silence. Saariselkä for glass igloos under the aurora. Inari for the far-north quiet most travellers never reach.',
     checkAvailability: 'Check availability',
     guideTo: (name: string) => `Guide to ${name}`,

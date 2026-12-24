@@ -18,12 +18,12 @@ const aboutPageJsonLd = {
   name: 'About LaplandStays',
   url: 'https://laplandstays.com/about',
   description:
-    'LaplandStays is operated by LaPeso Oy in Finnish Lapland. Editorial accommodation guide, verified rates, named anchor properties, sources cited.',
+    'LaplandStays is an accommodation guide to Finnish Lapland, published by the Finnish company LaPeso Oy.',
   publisher: {
     '@type': 'Organization',
     name: 'LaPeso Oy',
     url: 'https://laplandstays.com',
-    address: { '@type': 'PostalAddress', addressCountry: 'FI', addressRegion: 'Lapland' },
+    address: { '@type': 'PostalAddress', addressCountry: 'FI', addressLocality: 'Pori' },
     email: 'info@laplandvibes.com',
   },
 }

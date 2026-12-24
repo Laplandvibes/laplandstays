@@ -57,14 +57,14 @@ const de: GlassIgloosCopy = {
   kidsNote:
     'Mit Kindern sollten Sie vor allem beim Schneehotel genau hinsehen: Das Arctic SnowHotel rät von einer Nacht in den Schneezimmern mit Kindern unter 5 Jahren ab. Glasiglus sind beheizte Zimmer, aber Altersregeln und die Frage, ob ein Kind im Bett der Eltern schlafen darf, sind je nach Resort verschieden. Fragen Sie bei der Buchung nach.',
 
-  seasonEyebrow: 'Saison',
-  seasonH2: 'Die Glasiglu-Saison beginnt mit der Dunkelheit, nicht mit dem Schnee',
+  seasonEyebrow: 'Die Saison beginnt mit der Dunkelheit',
+  seasonH2: 'Glasiglu-Saison',
   seasonBody: [
     'Die Glasiglu-Saison richtet sich nach den dunklen Nächten, nicht nach dem Schnee. Im Monatsüberblick dieser Website reicht die Polarlichtsaison von September bis April, und einige Resorts öffnen passend dazu: Levin Iglut und die Glasiglus des Arctic SnowHotel öffnen beide am 1. September. Nur das Schneehotel wartet bis zum 15. Dezember.',
     'Sie müssen nicht auf Schnee warten. Im September und Oktober treffen Herbstfarben und die ersten Polarlichtnächte zusammen, und es ist noch etwas frei. Von Juni bis Mitte Juli geht die Sonne nicht unter, und Polarlichter sind überhaupt nicht zu sehen. Unter einem Glasdach im Sommer sehen Sie stattdessen die Mitternachtssonne. Auch das ist ein Erlebnis, aber vermutlich nicht das, weswegen Sie kommen.',
   ],
 
-  tableH2: 'Die Resorts: Region, Flughafen und Zimmertyp',
+  tableH2: 'Die Resorts nach Region und Zimmertyp',
   tableIntro:
     'Die Tabelle zeigt die 11 Resorts, auf die diese Website über ihren Buchungspartner verlinkt, in den Abschnitten unten nach Region geordnet.',
   tableHeaders: { name: 'Resort', area: 'Region', airport: 'Nächster Flughafen', feature: 'Zimmer', book: 'Buchen' },
@@ -143,7 +143,7 @@ const de: GlassIgloosCopy = {
   areas: {
     rovaniemi: {
       eyebrow: 'Für eine kurze Reise',
-      title: 'Rund um Rovaniemi: nah am Flughafen',
+      title: 'Glasiglus bei Rovaniemi, nah am Flughafen',
       intro:
         'Der Flughafen Rovaniemi (RVN) liegt 10 km vom Stadtzentrum. Ein Iglu rund um Rovaniemi ist die vernünftige Wahl, wenn Ihre Reise kurz ist, wenn Sie auch das Weihnachtsmanndorf sehen möchten oder wenn Sie möglichst wenig Zeit mit Transfers verbringen wollen.',
       properties: [
@@ -167,7 +167,7 @@ const de: GlassIgloosCopy = {
     },
     north: {
       eyebrow: 'Wenn der dunkle Himmel zählt',
-      title: 'Saariselkä, Ivalo und Inari: ab nach Norden',
+      title: 'Saariselkä, Ivalo und Inari im Norden',
       intro:
         'Der Flughafen Ivalo (IVL) liegt 25 km von Saariselkä und 11 km vom Zentrum Ivalos. Inari liegt weiter nördlich: Wilderness Hotels nennen vom Flughafen zu ihren Hotels in Inari und Nellim etwa 45 Minuten. Die Tageslichtwerte im Monatsüberblick dieser Website gelten für Rovaniemi (66,5° N), und der Winter in Saariselkä und Inari ist noch dunkler. Wenn das Polarlicht der Hauptgrund der Reise ist, ist das der Grund, nach Norden zu fahren.',
       properties: [
@@ -200,7 +200,7 @@ const de: GlassIgloosCopy = {
     },
     levi: {
       eyebrow: 'Wenn Sie auch Ski fahren wollen',
-      title: 'Levi: tagsüber die Piste, nachts das Glasdach',
+      title: 'Levi, tagsüber Piste und nachts Glasdach',
       intro:
         'Der Flughafen Kittilä (KTT) liegt 15 km von Levi. Wählen Sie Levi, wenn das Skifahren im Mittelpunkt steht und das Iglu der Höhepunkt am Ende sein soll.',
       properties: [
@@ -220,8 +220,8 @@ const de: GlassIgloosCopy = {
     },
   },
 
-  questionsEyebrow: 'So wählen Sie',
-  questionsH2: 'Welche Region: drei Fragen',
+  questionsEyebrow: '',
+  questionsH2: 'Drei Fragen zur Wahl der Region',
   questionsIntro: 'Mit den drei Regionen vor Augen läuft die Wahl auf drei Fragen hinaus.',
   questions: [
     {
@@ -246,7 +246,7 @@ const de: GlassIgloosCopy = {
   },
 
   accessEyebrow: 'Anreise',
-  accessH2: 'Anreise: Flüge, Nachtzug und Transfers',
+  accessH2: 'Anreise mit Flugzeug oder Nachtzug',
   access: [
     [
       'Die Iglu-Resorts auf dieser Seite werden über drei Flughäfen erreicht: Rovaniemi (RVN), Kittilä (KTT) für Levi und Ivalo (IVL) für Saariselkä und Inari. Rovaniemi wird das ganze Jahr von Helsinki aus angeflogen. Im Winter haben alle drei Flughäfen zusätzlich Direktflüge aus mehreren europäischen Städten; die Verbindungen ändern sich von Jahr zu Jahr, prüfen Sie also Ihren eigenen Abflughafen.',
@@ -262,7 +262,7 @@ const de: GlassIgloosCopy = {
   ],
 
   itinerariesEyebrow: 'Planung',
-  itinerariesH2: 'Beispielreisen: wohin mit den Iglu-Nächten',
+  itinerariesH2: 'Wo die Iglu-Nächte in die Reise passen',
   itinerariesIntro:
     'Legen Sie die Iglu-Nächte in die zweite Hälfte der Reise, aus zwei Gründen: Am ersten Abend sind Sie von der Anreise müde und bleiben seltener für das Polarlicht wach, und spätere Nächte sind eine Reserve, falls die ersten bewölkt sind.',
   itineraries: [
@@ -281,7 +281,7 @@ const de: GlassIgloosCopy = {
   ],
 
   inclusionsEyebrow: 'Gleiche Nacht, anderer Tarif',
-  inclusionsH2: 'Was im Preis enthalten ist: Abendessen, Transfer, Sauna',
+  inclusionsH2: 'Abendessen, Transfer und Sauna inklusive?',
   inclusionsBody: [
     'Beispiele, die wir auf den eigenen Websites der Resorts bestätigen konnten: Kakslauttanen bietet eine Winterrate mit Frühstück und Abendessen an. Bei Kakslauttanen sind private Flughafentransfers nur im Preis des Luxury Kelo-Glass Igloo enthalten, und das Aurora Adventure Break des Wilderness Hotel Muotka mit drei Nächten schließt Transfers vom Flughafen Ivalo ein. In den Schneezimmern des Arctic SnowHotel gehören Schlafsäcke für extreme Kälte zum Zimmer.',
     'Was im Preis enthalten ist, hängt vom gebuchten Tarif ab, nicht nur vom Resort. Drei Dinge sollten Sie vor der Buchung prüfen:',
@@ -304,7 +304,7 @@ const de: GlassIgloosCopy = {
     'Diese drei Punkte stehen hier mit Absicht nicht in einer festen Tabelle: Sie ändern sich mit jedem Tarif, und eine feste Tabelle wäre schneller veraltet als die Seiten der Resorts. Prüfen Sie es immer auf der Buchungsseite des Resorts.',
 
   bookingEyebrow: 'Zeitpunkt',
-  bookingH2: 'Wann buchen: 8–12 Monate vorher für die Spitzenwochen',
+  bookingH2: 'Spitzenwochen 8–12 Monate im Voraus buchen',
   bookingIntro:
     'Für die Spitzenwochen werden Kakslauttanen und Levin Iglut 8–12 Monate im Voraus gebucht. Schon im November beginnen sich die Iglus für die Spitzenwochen des darauffolgenden Winters zu füllen, die Auswahl wird also lange vor dem Jahreswechsel kleiner. Nach dem Monatsüberblick dieser Website:',
   bookingRows: [

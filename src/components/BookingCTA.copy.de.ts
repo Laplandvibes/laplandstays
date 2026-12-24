@@ -9,10 +9,10 @@ const copy: Copy = {
     bestTimeLabel: 'Beste Buchungszeit: Spätsommer für den folgenden Winter',
     statsLabel: '5 Reiseziele · 12+ geprüfte Anker-Unterkünfte',
     trust: [
-      { title: 'Geprüfte Preise', body: 'Preise werden auf den Betreiberseiten gegengeprüft, keine aufgeblähten „ab“-Preise, keine versteckten Aufschläge.' },
-      { title: 'Kostenlose Stornierung', body: 'Die meisten Hütten zu den meisten Daten haben ein Stornierungsfenster. Jedes Angebot zeigt die Frist.' },
-      { title: 'Sofortige Bestätigung', body: 'Buchen Sie direkt über Sembo. Daten sind sofort nach Zahlungseingang gesichert.' },
-      { title: 'Lokale Beratung', body: 'Schreiben Sie vor der Buchung. Antworten kommen aus Lappland, meist am selben Tag.' },
+      { title: 'Der Preis für Ihre Daten', body: 'Sie sehen immer den Preis des Buchungsdienstes für Ihre gewählten Daten. Wir drucken hier keine Preise ab, die veralten.' },
+      { title: 'Stornobedingungen vorab', body: 'Viele Häuser lassen sich bis zu einem Stichtag kostenlos stornieren. Der Buchungsdienst zeigt die Bedingungen vor der Zahlung.' },
+      { title: 'Sofortige Bestätigung', body: 'Sie buchen direkt bei unserem Partner Sembo und erhalten die Bestätigung, sobald die Zahlung durch ist.' },
+      { title: 'Fragen Sie vor der Buchung', body: 'Nicht sicher, welche Unterkunft zu Ihnen passt? Schreiben Sie an info@laplandvibes.com. Wir antworten meist am selben Tag.' },
     ],
     seasonAnchors: [
       { label: 'Glasiglus', value: '8–12 Mon. im Voraus buchen', sub: 'Kakslauttanen / Levin Iglut' },

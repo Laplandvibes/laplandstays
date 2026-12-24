@@ -8,58 +8,62 @@ const copy: PageCopy = {
   "ui": {
     "eyebrow": "Redazione",
     "h1": "Codice editoriale",
-    "intro": "Gli standard su cui si basa LaplandStays. Da dove arrivano i prezzi, come vengono gestiti i rapporti di affiliazione, cosa accade quando qualcosa è sbagliato.",
+    "intro": "Ecco come lavora LaplandStays. Qui vede da dove arrivano i prezzi, come guadagniamo e che cosa succede quando qualcosa è sbagliato.",
     "principlesEyebrow": "Quattro principi",
     "principlesH2": "Cosa può aspettarsi",
     "principles": [
       {
-        "title": "Tariffe verificate ogni stagione",
-        "body": "Questo sito non pubblica tariffe a notte proprie. Ogni prezzo che il lettore vede arriva dalla pagina di prenotazione dell'operatore o dai nostri partner di prenotazione, per le date scelte, perché una tariffa copiata in un articolo è vecchia la settimana dopo. Quando una struttura è esaurita per le settimane di punta, la pagina lo segnala in apertura invece di rimandare a una ricerca con zero risultati."
+        "title": "Il prezzo del servizio di prenotazione",
+        "body": "Non pubblichiamo prezzi a notte nostri. Ogni prezzo che vede arriva dalla struttura o dal nostro partner di prenotazione per le date che sceglie, perché un prezzo copiato in un articolo è vecchio dopo una settimana."
       },
       {
-        "title": "Strutture citate per nome, niente \"5 stelle premium\"",
-        "body": "I riferimenti a Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim e Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels (Levi/Ylläs), Harriniva, Northern Lights Ranch, sono fatti per nome, con link diretti. Nessuna \"baita di lusso\" anonima senza dire quale."
+        "title": "Strutture per nome",
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim e Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels e Harriniva. Diciamo sempre di quale posto si tratta, invece di scrivere solo «uno chalet di lusso»."
       },
       {
-        "title": "Indipendenza dai partner",
-        "body": "LaplandStays riceve una commissione di affiliazione sulle prenotazioni effettuate tramite link partner (Sembo via Adtraction e Trip.com per gli hotel, DiscoverCars via Travelpayouts per le auto, GetYourGuide per le attività). Le commissioni sono simili all'interno del programma, quindi non influenzano la scelta delle strutture consigliate. Un operatore non affiliato viene consigliato comunque (ad esempio VR per i treni) quando è la risposta giusta, veda la pagina /transport."
+        "title": "Non decide la commissione",
+        "body": "Riceviamo una commissione sulle prenotazioni fatte dai nostri link partner. I partner sono Sembo e Trip.com per gli hotel, Lomarengas per gli chalet, DiscoverCars per le auto a noleggio e GetYourGuide per le escursioni. Consigliamo anche aziende che non ci pagano nulla. Il treno notturno di VR, per esempio, è nella nostra pagina sui trasporti perché va bene per molte famiglie."
       },
       {
-        "title": "Correzioni, non modifiche silenziose",
-        "body": "Quando qualcosa è sbagliato viene corretto e la modifica viene registrata nel changelog del sito. Le correzioni rilevanti (variazioni di prezzo, chiusure, aggiornamenti di schema) riportano una data nella sezione interessata. Se nota un errore, scriva a info@laplandvibes.com, di norma risposta in giornata dalla Lapponia."
+        "title": "Gli errori si correggono",
+        "body": "Quando qualcosa è sbagliato, lo correggiamo e aggiorniamo il mese dell'ultimo controllo in fondo alla pagina. Se nota un errore, scriva a info@laplandvibes.com. Di norma rispondiamo in giornata."
       }
     ],
     "sourcesEyebrow": "Da dove arrivano i dati",
     "sourcesH2": "Fonti citate",
-    "sourcesLead": "Affiliazione vs redazione: una commissione viene maturata sulle prime quattro fonti, nessuna sulle ultime tre. Questa distinzione non cambia mai la fonte verso cui Lei viene indirizzato, cambia solo quale viene segnalata come a pagamento.",
+    "sourcesLead": "Riceviamo una commissione da Sembo, Trip.com, Lomarengas, DiscoverCars e GetYourGuide. Le altre fonti dell'elenco non ci pagano nulla.",
     "sources": [
       {
-        "label": "Sembo & Trip.com (partner alberghieri)",
-        "use": "Disponibilità in tempo reale e tariffe \"da\" stagionali per le 12 strutture di riferimento e per le ricerche di città/regione."
+        "label": "Sembo e Trip.com",
+        "use": "Camere libere e prezzi per le sue date"
       },
       {
-        "label": "Pagine di prenotazione degli operatori",
-        "use": "Verifica diretta delle tariffe quando l'inventario del partner è incompleto (ad es. prenotazione diretta Kakslauttanen, Levin Iglut, Aurora Village)."
+        "label": "Lomarengas",
+        "use": "Schede, foto e settimane libere degli chalet in affitto"
       },
       {
-        "label": "DiscoverCars (Travelpayouts)",
-        "use": "Tariffe di autonoleggio dagli aeroporti KTT / RVN / IVL e ritiri sola andata a Helsinki."
+        "label": "I siti delle strutture",
+        "use": "Camere, servizi e periodi di apertura"
       },
       {
-        "label": "Programma partner GetYourGuide",
-        "use": "Attività a Rovaniemi, Saariselkä, Levi, Ylläs, Inari (quando verrà aggiunta una sezione \"Attività\")."
+        "label": "DiscoverCars",
+        "use": "Prezzi delle auto a noleggio dagli aeroporti della Lapponia e da Helsinki"
       },
       {
-        "label": "VR (Ferrovie finlandesi)",
-        "use": "Orari e prezzi del treno notturno Helsinki–Rovaniemi. Riferimento solo editoriale, nessuna affiliazione."
+        "label": "GetYourGuide",
+        "use": "Escursioni e attività vicino all'alloggio"
+      },
+      {
+        "label": "VR",
+        "use": "Orari e prezzi del treno notturno Helsinki–Rovaniemi"
       },
       {
         "label": "Istituto meteorologico finlandese e SpaceWeatherLive",
-        "use": "Dati su frequenza delle aurore e indice Kp riportati su /when-to-go e nelle pagine aurore."
+        "use": "Frequenza delle aurore e previsioni"
       },
       {
-        "label": "Visit Finland e turismo regionale della Lapponia",
-        "use": "Riscontro su rotte aeree dirette e date di apertura stagionali."
+        "label": "Visit Finland e le regioni turistiche della Lapponia",
+        "use": "Voli diretti e inizio di ogni stagione"
       }
     ],
     "sourceLabel": "Fonte",
@@ -67,16 +71,16 @@ const copy: PageCopy = {
     "reviewerEyebrow": "Chi mantiene il sito",
     "reviewerH2": "Dietro LaplandStays",
     "reviewerRole": "Redattore · Operatore · LaPeso Oy",
-    "reviewerBody1": "Vesa gestisce LaPeso Oy dalla Lapponia finlandese e cura LaplandStays e l'intero ecosistema #LaplandVibes. Ogni pagina del sito viene revisionata da Vesa prima della pubblicazione e ogni trimestre per controllare l'andamento dei prezzi. Domande editoriali, richieste di partnership, correzioni:",
-    "reviewerBody2": "di norma risposta in giornata dalla Lapponia.",
+    "reviewerBody1": "Vesa Pesola ha fondato LaPeso Oy ed è responsabile dei contenuti di LaplandStays e degli altri siti della rete LaplandVibes. Invii domande, proposte di collaborazione e correzioni a",
+    "reviewerBody2": "di norma rispondiamo in giornata.",
     "corrEyebrow": "Se qualcosa non torna",
     "corrH2": "Procedura di correzione",
-    "corrP1": "I dati di viaggio si muovono. I prezzi cambiano, le strutture chiudono, le rotte aeree saltano. Quando un'informazione pubblicata non è più accurata, è meglio saperlo che vedere un lettore perdere le proprie date a causa di ciò.",
-    "corrP2Pre": "Come segnalare: scriva a ",
-    "corrP2Mid": " indicando l'URL della pagina e la riga errata. Viene registrato nella pagina di stato del sito e il testo pubblico viene aggiornato entro 1–3 giorni per le segnalazioni non urgenti, in giornata per gli errori di prezzo che potrebbero influire su una prenotazione.",
-    "corrP3": "Cosa non accade mai: modifiche silenziose. Le correzioni rilevanti hanno sempre una voce datata e descritta nel changelog del sito.",
+    "corrP1": "Le informazioni di viaggio cambiano. I prezzi si muovono, alcune strutture chiudono e alcune rotte aeree finiscono. Quando qualcosa non è più vero, vogliamo saperlo prima che rovini il viaggio a qualcuno.",
+    "corrP2Pre": "Invii l'indirizzo della pagina e la riga sbagliata a ",
+    "corrP2Mid": ". Un prezzo errato lo correggiamo in giornata, gli altri errori entro 1–3 giorni.",
+    "corrP3": "In fondo a ogni pagina è indicato il mese dell'ultimo controllo.",
     "readOnH2": "Continua a leggere",
-    "readOnLead": "Le altre pagine di policy e di riferimento che completano il quadro.",
+    "readOnLead": "Altre pagine su come lavoriamo.",
     "aboutLink": "Su LaplandStays",
     "termsLink": "Condizioni d'uso",
     "privacyLink": "Informativa privacy",

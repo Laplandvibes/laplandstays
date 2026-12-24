@@ -8,6 +8,7 @@ const copy: Copy = {
     highlightsEyebrow: '特別な理由',
     highlightsH2: (n: string) => `${n}のハイライト`,
     whenToGoEyebrow: '訪れる時期',
+    whenToGoH2: () => '訪れる時期',
     seasonsH3: '季節',
     gettingThereEyebrow: 'アクセス',
     travelH3: '移動手段',

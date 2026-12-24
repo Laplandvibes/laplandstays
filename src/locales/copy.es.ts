@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: 'Cabañas junto al lago bajo el sol de medianoche, refugios a la orilla del río en las verdes colinas y hoteles de Laponia con sauna privada, seleccionados en Levi, Ylläs, Saariselkä e Inari para las largas noches de luz.',
     disclosure: 'Esta página contiene enlaces de afiliación. Si reserva a través de ellos, LaplandStays puede recibir una comisión sin coste adicional para usted.',
     alt: "Una casa de troncos con las ventanas iluminadas, auroras boreales verdes en un cielo estrellado y un patio nevado junto a un pinar",
-    altSummer: 'Una cabaña con grandes ventanales entre altos pinos en una orilla rocosa, con una terraza y una hamaca delante, bajo un sol bajo y dorado',
+    altSummer: 'Una casita roja en una ladera verde junto al lago en Inari, en una noche de junio, con el lago en calma y un cielo claro a la izquierda',
   },
   editorial: {
     pickLabel: 'Selección editorial',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Selección de socios', body: 'Destacamos las ofertas de temporada de nuestros socios cuando las hay.' },
     ],
   },
-  footerEditorialNote: 'Mantenido de forma independiente por LaPeso Oy en la Laponia finlandesa · última revisión diciembre de 2026 · ganamos una comisión de afiliación en algunas reservas, pero nunca condiciona las propiedades recomendadas.',
+  footerEditorialNote: 'Mantenido de forma independiente por la empresa finlandesa LaPeso Oy · última revisión diciembre de 2026 · ganamos una comisión de afiliación en algunas reservas, pero nunca condiciona las propiedades recomendadas.',
   footerExtraLegal: { editorialPolicy: 'Política editorial', about: 'Acerca de' },
 }
 

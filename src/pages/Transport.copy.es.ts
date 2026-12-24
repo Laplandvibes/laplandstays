@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Litera desde ~90 €', 'Transporte de coche', 'Terminal de Kolari', 'Coche restaurante'],
     railP2Pre: 'El tren es la ruta de llegada más popular para familias. Reserve directamente en ',
-    railP2Mid: ', normalmente 2–3 meses antes para semanas pico. No tenemos relación de afiliación con VR; esa recomendación es puramente editorial. Si VR está agotado o prefiere comparar tren y autobús en un solo lugar, los agentes de viajes globales de abajo cubren ambos modos.',
+    railP2Mid: ', normalmente 2–3 meses antes para semanas pico. No tenemos relación de afiliación con VR; esa recomendación es puramente editorial. Si VR está agotado o prefiere comparar tren y autobús en un solo lugar, encontrará ambos en Trip.com.',
     compareTrains: 'Comparar trenes HEL → RVN en Trip.com',
     orCoach: 'O autobús HEL → RVN',
     comboKicker: 'Combo tren + alquiler',

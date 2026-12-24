@@ -63,14 +63,14 @@ const en: GlassIgloosCopy = {
   kidsNote:
     'With children, the snow hotel is the one to check: Arctic SnowHotel does not recommend a night in its snow rooms for children under 5. Glass igloos are heated rooms, but age rules and whether a child can share a bed differ by resort, so ask when you book.',
 
-  seasonEyebrow: 'Season',
-  seasonH2: 'Glass igloo season starts with darkness, not snow',
+  seasonEyebrow: 'The season starts with darkness, not snow',
+  seasonH2: 'Glass igloo season',
   seasonBody: [
     'The glass igloo season follows dark nights, not snow. In this site’s month-by-month guide, the aurora season runs from September to April, and some resorts open to match: Levin Iglut and Arctic SnowHotel’s glass igloos both open on 1 September. Only the snow hotel waits for 15 December.',
     'You do not have to wait for snow. In September and October, autumn colours and the first aurora nights come together, and there is still availability. From June to mid-July the sun does not set and the aurora cannot be seen at all. Under a summer glass roof you watch the midnight sun instead, which is an experience of its own, but probably not the one you came for.',
   ],
 
-  tableH2: 'The resorts: area, airport and room type',
+  tableH2: 'The resorts by area, airport and room type',
   tableIntro:
     'The table covers the 11 resorts this site links to through its booking partner, grouped by area in the sections below.',
   tableHeaders: { name: 'Resort', area: 'Area', airport: 'Nearest airport', feature: 'Rooms', book: 'Book' },
@@ -149,7 +149,7 @@ const en: GlassIgloosCopy = {
   areas: {
     rovaniemi: {
       eyebrow: 'For a short trip',
-      title: 'Around Rovaniemi: close to the airport',
+      title: 'Igloos near Rovaniemi and its airport',
       intro:
         'Rovaniemi airport (RVN) is 10 km from the city centre. An igloo around Rovaniemi is the sensible choice if your trip is short, if you also want to see Santa Claus Village, or if you want as little transfer time as possible.',
       properties: [
@@ -173,7 +173,7 @@ const en: GlassIgloosCopy = {
     },
     north: {
       eyebrow: 'If dark skies come first',
-      title: 'Saariselkä, Ivalo and Inari: go north',
+      title: 'Go north to Saariselkä, Ivalo and Inari',
       intro:
         'Ivalo airport (IVL) is 25 km from Saariselkä and 11 km from Ivalo centre. Inari is further north: Wilderness Hotels quote about 45 minutes from the airport to their Inari and Nellim hotels. This site’s month-by-month daylight figures are for Rovaniemi (66.5° N), and winter in Saariselkä and Inari is darker still. If the aurora is the main reason for the trip, that is the reason to go north.',
       properties: [
@@ -206,7 +206,7 @@ const en: GlassIgloosCopy = {
     },
     levi: {
       eyebrow: 'If you also want to ski',
-      title: 'Levi: slopes by day, glass roof at night',
+      title: 'Levi, slopes by day, glass roof by night',
       intro:
         'Kittilä airport (KTT) is 15 km from Levi. Choose Levi when skiing is the main plan and the igloo is the treat at the end.',
       properties: [
@@ -226,8 +226,8 @@ const en: GlassIgloosCopy = {
     },
   },
 
-  questionsEyebrow: 'How to choose',
-  questionsH2: 'Which area: three questions',
+  questionsEyebrow: '',
+  questionsH2: 'Three questions for choosing the area',
   questionsIntro: 'With the three areas in front of you, the choice comes down to three questions.',
   questions: [
     {
@@ -252,7 +252,7 @@ const en: GlassIgloosCopy = {
   },
 
   accessEyebrow: 'Getting there',
-  accessH2: 'Getting there: flights, the night train and transfers',
+  accessH2: 'Getting there by plane or night train',
   access: [
     [
       'The igloo resorts on this page are served by three airports: Rovaniemi (RVN), Kittilä (KTT) for Levi and Ivalo (IVL) for Saariselkä and Inari. Rovaniemi has flights from Helsinki all year. In winter all three airports also get direct flights from several European cities, and the routes change from year to year, so check your own departure airport.',
@@ -268,7 +268,7 @@ const en: GlassIgloosCopy = {
   ],
 
   itinerariesEyebrow: 'Planning',
-  itinerariesH2: 'Sample trips: where to put the igloo nights',
+  itinerariesH2: 'Where to put the igloo nights in your trip',
   itinerariesIntro:
     'Put the igloo nights in the second half of the trip, for two reasons: on the first evening you are tired from travelling and less likely to stay up for the aurora, and later nights are a back-up if the first ones are cloudy.',
   itineraries: [
@@ -287,7 +287,7 @@ const en: GlassIgloosCopy = {
   ],
 
   inclusionsEyebrow: 'Same night, different rate',
-  inclusionsH2: 'What the rate includes: dinner, transfers, sauna',
+  inclusionsH2: 'Are dinner, transfers and sauna included?',
   inclusionsBody: [
     'Examples we could confirm on the resorts’ own websites: Kakslauttanen sells a winter rate with breakfast and dinner included. At Kakslauttanen, private airport transfers are included only in the Luxury Kelo-Glass Igloo price, and Wilderness Hotel Muotka’s three-night Aurora Adventure Break includes transfers from Ivalo airport. In Arctic SnowHotel’s snow rooms, sleeping bags made for extreme cold come with the room.',
     'What a rate includes depends on the rate plan, not only on the resort. Three things are worth checking before you book:',
@@ -310,7 +310,7 @@ const en: GlassIgloosCopy = {
     'We do not put these three in a fixed table on purpose: they change with each rate plan, and a fixed table would go out of date before the resorts’ own pages do. Always confirm on the resort’s booking page.',
 
   bookingEyebrow: 'Timing',
-  bookingH2: 'When to book: 8–12 months ahead for peak weeks',
+  bookingH2: 'Book the peak weeks 8–12 months ahead',
   bookingIntro:
     'For peak weeks, Kakslauttanen and Levin Iglut book 8–12 months ahead. By November, igloos for the following winter’s peak weeks have started to fill, so the choice narrows long before the year turns. Based on this site’s month-by-month guide:',
   bookingRows: [

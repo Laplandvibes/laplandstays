@@ -32,7 +32,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Liegeplatz ab rund 90 €', 'Autotransport', 'Der Endbahnhof Kolari', 'Speisewagen'],
     railP2Pre: 'Der Zug ist die beliebteste Anreise für Familien. Buchen Sie direkt auf ',
-    railP2Mid: ', meist 2–3 Monate im Voraus für die Hauptwochen. Wir haben keine Partnerbeziehung mit VR; diese Empfehlung ist rein redaktionell. Wenn VR ausgebucht ist oder Sie Bahn und Fernbus an einem Ort vergleichen möchten, decken die globalen Reiseagenten unten beide Modi ab.',
+    railP2Mid: ', meist 2–3 Monate im Voraus für die Hauptwochen. Wir haben keine Partnerbeziehung mit VR; diese Empfehlung ist rein redaktionell. Wenn VR ausgebucht ist oder Sie Bahn und Fernbus an einem Ort vergleichen möchten, finden Sie beides auf Trip.com.',
     compareTrains: 'Züge HEL → RVN auf Trip.com vergleichen',
     orCoach: 'Oder Fernbus HEL → RVN',
     comboKicker: 'Zug + Mietwagen-Kombination',

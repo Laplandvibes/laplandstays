@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Liggplats från ca 90 €', 'Biltransport', 'Ändstationen Kolari', 'Restaurangvagn'],
     railP2Pre: 'Tåget är den populäraste ankomstvägen för familjer. Boka direkt på ',
-    railP2Mid: ', oftast 2–3 månader i förväg för toppveckorna. Vi har ingen affiliaterelation med VR; den rekommendationen är helt redaktionell. Är VR slutbokat, eller vill du hellre jämföra både tåg och buss på ett ställe, täcker de globala resebyråerna nedan båda alternativen.',
+    railP2Mid: ', oftast 2–3 månader i förväg för toppveckorna. Vi har ingen affiliaterelation med VR; den rekommendationen är helt redaktionell. Är VR slutsålt, eller vill du hellre jämföra tåg och buss på ett ställe, hittar du båda på Trip.com.',
     compareTrains: 'Jämför tåg HEL → RVN på Trip.com',
     orCoach: 'Eller buss HEL → RVN',
     comboKicker: 'Tåg + hyrbil i kombination',

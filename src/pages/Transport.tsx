@@ -16,8 +16,9 @@ import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import type { PageCopy } from './Transport.copy.types'
 import enCopy from './Transport.copy.en'
 import { Jaksot, Nuoli, Osio, Pari, Paneeli, Vinkki, Ylaosa } from '../components/osat/osat'
-import { pilkuin, sido } from '../components/osat/apu'
+import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
 import { kentat } from '../lib/kentat'
+import { erotinOsat } from '../shared/Erotin'
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -65,6 +66,14 @@ function usePageCopy(): PageCopy {
   return copy
 }
 
+
+/** Kaksi kohdetta samassa solussa ("25–35 € Leville · 100–120 € Ylläkselle") omille riveilleen, lyhyt tieto ("8 € · 15 min") pilkulla. */
+const hinnat = (teksti: string, lang: Lang) => {
+  const osat = erotinOsat(teksti)
+  return osat.length > 1 && osat.every((o) => o.length > 8)
+    ? osat.map((o) => <span key={o} className="block">{sidoLuvut(o)}</span>)
+    : sidoLuvut(pilkuin(teksti, lang))
+}
 
 // Per language, not per module load (see lib/affiliate.ts).
 const airportMetaFor = (lang: Lang) => [
@@ -120,10 +129,10 @@ export default function Transport() {
                 <article key={a.code} id={a.code.toLowerCase()} className="st-rivikortti st-osa st-kentta-kortti">
                   <h3 className="st-rivikortti-nauha">{a.name} ({a.code})</h3>
                   <dl>
-                    <div><dt>{ui.servesLabel}</dt><dd>{pilkuin(a.serves, lang)}</dd></div>
+                    <div><dt>{ui.servesLabel}</dt><dd>{sidoLuvut(pilkuin(a.serves, lang))}</dd></div>
                     <div><dt>{ui.routesLabel}</dt><dd>{pilkuin(kentat(a.routes, lang), lang)}</dd></div>
-                    <div><dt>{ui.busLabel}</dt><dd>{pilkuin(a.busPrice, lang)}</dd></div>
-                    <div><dt>{ui.taxiLabel}</dt><dd>{pilkuin(a.taxiPrice, lang)}</dd></div>
+                    <div><dt>{ui.busLabel}</dt><dd>{hinnat(a.busPrice, lang)}</dd></div>
+                    <div><dt>{ui.taxiLabel}</dt><dd>{hinnat(a.taxiPrice, lang)}</dd></div>
                   </dl>
                   <div className="st-rivi-pari">
                     <TripCTA kind="flight" from="hel" to={meta.iata} sid={meta.flightSid}>{kentat(ui.compareFlights(a.name), lang)}<Nuoli suunta="ulos" /></TripCTA>

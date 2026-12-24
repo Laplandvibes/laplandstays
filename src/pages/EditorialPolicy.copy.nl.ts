@@ -8,58 +8,62 @@ const copy: PageCopy = {
   "ui": {
     "eyebrow": "Redactie",
     "h1": "Redactionele code",
-    "intro": "De normen waarop LaplandStays draait. Waar de prijzen vandaan komen, hoe wij omgaan met partnerrelaties en wat er gebeurt als iets niet klopt.",
+    "intro": "Zo werkt LaplandStays. Hier ziet u waar de prijzen vandaan komen, hoe we onze inkomsten krijgen en wat er gebeurt als er iets niet klopt.",
     "principlesEyebrow": "Vier principes",
     "principlesH2": "Wat u mag verwachten",
     "principles": [
       {
-        "title": "Tarieven elk seizoen geverifieerd",
-        "body": "Deze site drukt geen eigen nachttarieven af. Elke prijs die de lezer ziet, komt van de boekingspagina van de aanbieder of van onze boekingspartners, voor de gekozen data, want een in een artikel gekopieerd tarief is een week later verouderd. Is een accommodatie volgeboekt voor de piekweken, dan vermeldt de pagina dat vooraf in plaats van u door te sturen naar een lege zoekopdracht."
+        "title": "De prijs van de boekingsdienst",
+        "body": "We vermelden geen eigen nachtprijzen. Elke prijs die u ziet, komt van de accommodatie of van onze boekingspartner voor de data die u kiest, want een prijs die in een artikel is overgenomen, is na een week verouderd."
       },
       {
-        "title": "Genoemde accommodaties, geen \"premium 5-sterren\"",
-        "body": "Verwijzingen naar Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim en Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels (Levi/Ylläs), Harriniva, Northern Lights Ranch, bij naam, met directe links. Geen anonieme \"luxe hut\" zonder erbij te zeggen welke."
+        "title": "Accommodaties bij naam",
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim en Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels en Harriniva. We zeggen altijd welke plek we bedoelen en schrijven niet alleen “een luxe huisje”."
       },
       {
-        "title": "Onafhankelijk van partners",
-        "body": "LaplandStays ontvangt een affiliate-commissie op boekingen via partnerlinks (Sembo via Adtraction en Trip.com voor hotels, DiscoverCars via Travelpayouts voor huurauto's, GetYourGuide voor activiteiten). De commissiepercentages binnen het partnerprogramma zijn vergelijkbaar, dus dit heeft geen invloed op welke accommodaties worden aanbevolen. Een niet-affiliate aanbieder wordt ook aanbevolen (bijv. VR voor de trein) wanneer dat het juiste antwoord is, zie de pagina /transport."
+        "title": "De commissie beslist niet",
+        "body": "We krijgen commissie over boekingen via onze partnerlinks. De partners zijn Sembo en Trip.com voor hotels, Lomarengas voor huisjes, DiscoverCars voor huurauto's en GetYourGuide voor excursies. We bevelen ook bedrijven aan die ons niets betalen. De nachttrein van VR staat bijvoorbeeld op onze vervoerspagina omdat hij voor veel gezinnen goed past."
       },
       {
-        "title": "Correcties, geen stille aanpassingen",
-        "body": "Als iets niet klopt wordt het hersteld en de wijziging wordt vastgelegd in de changelog van de site. Materiële correcties (prijswijzigingen, sluitingen, schema-updates) krijgen een datumstempel in het betreffende onderdeel. Ziet u een fout? Mail naar info@laplandvibes.com, meestal dezelfde dag antwoord vanuit Lapland."
+        "title": "Fouten worden hersteld",
+        "body": "Als er iets niet klopt, passen we het aan en werken we onder aan de pagina de maand van de laatste controle bij. Ziet u een fout, schrijf dan naar info@laplandvibes.com. We antwoorden meestal dezelfde dag."
       }
     ],
-    "sourcesEyebrow": "Waar de gegevens vandaan komen",
+    "sourcesEyebrow": "Waar de informatie vandaan komt",
     "sourcesH2": "Geciteerde bronnen",
-    "sourcesLead": "Affiliate vs redactioneel: op de eerste vier bronnen wordt een commissie verdiend, op de laatste drie niet. Dit onderscheid verandert nooit naar welke bron u wordt verwezen, het bepaalt alleen welke als betaald wordt gemarkeerd.",
+    "sourcesLead": "We krijgen commissie van Sembo, Trip.com, Lomarengas, DiscoverCars en GetYourGuide. De andere bronnen in de lijst betalen ons niets.",
     "sources": [
       {
-        "label": "Sembo & Trip.com (hotelpartners)",
-        "use": "Realtime beschikbaarheid en seizoens-\"vanaf\"-prijzen voor de 12 hoofdaccommodaties en stad/regio-zoekopdrachten."
+        "label": "Sembo en Trip.com",
+        "use": "Vrije hotelkamers en prijzen voor uw data"
       },
       {
-        "label": "Boekingspagina's van aanbieders",
-        "use": "Directe tariefcontrole wanneer de partnervoorraad onvolledig is (bijv. directe boeking Kakslauttanen, Levin Iglut, Aurora Village)."
+        "label": "Lomarengas",
+        "use": "Gegevens, foto's en vrije weken van de vakantiehuisjes"
       },
       {
-        "label": "DiscoverCars (Travelpayouts)",
-        "use": "Huurautotarieven vanaf KTT / RVN / IVL en eenrichtingsritten vanuit Helsinki."
+        "label": "De eigen sites van de accommodaties",
+        "use": "Kamers, voorzieningen en openingsseizoenen"
       },
       {
-        "label": "GetYourGuide-partnerprogramma",
-        "use": "Activiteitenaanbod in Rovaniemi, Saariselkä, Levi, Ylläs, Inari (zodra een \"Activiteiten\"-sectie wordt toegevoegd)."
+        "label": "DiscoverCars",
+        "use": "Huurautoprijzen vanaf de luchthavens in Lapland en Helsinki"
       },
       {
-        "label": "VR (Finse Spoorwegen)",
-        "use": "Dienstregeling en tarieven van de nachttrein Helsinki–Rovaniemi. Uitsluitend redactionele verwijzing, geen affiliate."
+        "label": "GetYourGuide",
+        "use": "Excursies en activiteiten bij uw verblijf"
       },
       {
-        "label": "Fins Meteorologisch Instituut & SpaceWeatherLive",
-        "use": "Noorderlichtfrequentie en Kp-index op /when-to-go en in noorderlichtgerelateerde teksten."
+        "label": "VR",
+        "use": "Dienstregeling en prijzen van de nachttrein Helsinki–Rovaniemi"
       },
       {
-        "label": "Visit Finland en regionaal toerisme Lapland",
-        "use": "Controle op directe vluchten en seizoensopeningen."
+        "label": "Fins Meteorologisch Instituut en SpaceWeatherLive",
+        "use": "Hoe vaak het noorderlicht te zien is, en verwachtingen"
+      },
+      {
+        "label": "Visit Finland en de toeristische regio's van Lapland",
+        "use": "Rechtstreekse vluchten en het begin van elk seizoen"
       }
     ],
     "sourceLabel": "Bron",
@@ -67,16 +71,16 @@ const copy: PageCopy = {
     "reviewerEyebrow": "Wie het onderhoudt",
     "reviewerH2": "Achter LaplandStays",
     "reviewerRole": "Redacteur · Operator · LaPeso Oy",
-    "reviewerBody1": "Vesa runt LaPeso Oy vanuit Fins Lapland en redigeert LaplandStays plus het bredere #LaplandVibes-ecosysteem. Elke pagina van deze site wordt vóór publicatie door Vesa nagelezen en elk kwartaal op prijsverandering gecontroleerd. Redactionele vragen, partnerverzoeken, correcties:",
-    "reviewerBody2": "meestal dezelfde dag antwoord vanuit Lapland.",
+    "reviewerBody1": "Vesa Pesola is oprichter van LaPeso Oy en verantwoordelijk voor de inhoud van LaplandStays en de andere sites van het LaplandVibes-netwerk. Stuur vragen, samenwerkingsvoorstellen en correcties naar",
+    "reviewerBody2": "we antwoorden meestal dezelfde dag.",
     "corrEyebrow": "Als iets niet klopt",
     "corrH2": "Correctieproces",
-    "corrP1": "Reisgegevens veranderen. Prijzen bewegen, accommodaties sluiten, vluchten verdwijnen. Wanneer iets gepubliceerds niet meer klopt, horen wij dat liever dan dat een lezer er zijn data door mist.",
-    "corrP2Pre": "Hoe u het meldt: mail naar ",
-    "corrP2Mid": " met de URL van de pagina en de regel die niet klopt. Het wordt vastgelegd op de statuspagina per site en de publieke tekst wordt binnen 1–3 dagen bijgewerkt voor niet-urgente zaken, dezelfde dag voor prijsfouten die een boeking kunnen raken.",
-    "corrP3": "Wat nooit gebeurt: stille bewerkingen. Materiële correcties krijgen altijd een gedateerd en beschreven bericht in de changelog van de site.",
+    "corrP1": "Reisinformatie verandert. Prijzen bewegen, plekken sluiten en vliegroutes stoppen. Als iets hier niet meer klopt, horen we het graag voordat het iemands reis bederft.",
+    "corrP2Pre": "Mail het adres van de pagina en de regel die niet klopt naar ",
+    "corrP2Mid": ". Een verkeerde prijs passen we dezelfde dag aan, andere fouten binnen 1–3 dagen.",
+    "corrP3": "Onder aan elke pagina staat de maand van de laatste controle.",
     "readOnH2": "Verder lezen",
-    "readOnLead": "De andere beleids- en referentiepagina's die het plaatje compleet maken.",
+    "readOnLead": "Andere pagina's over hoe we werken.",
     "aboutLink": "Over LaplandStays",
     "termsLink": "Gebruiksvoorwaarden",
     "privacyLink": "Privacybeleid",

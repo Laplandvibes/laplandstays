@@ -8,6 +8,7 @@ const copy: Copy = {
     highlightsEyebrow: 'Was es besonders macht',
     highlightsH2: (n: string) => `Highlights von ${n}`,
     whenToGoEyebrow: 'Beste Reisezeit',
+    whenToGoH2: () => 'Beste Reisezeit',
     seasonsH3: 'Jahreszeiten',
     gettingThereEyebrow: 'Anreise',
     travelH3: 'Reise',

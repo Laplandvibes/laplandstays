@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Cama compartilhada ~90 €', 'Transporte de carro', 'Terminal Kolari', 'Vagão restaurante'],
     railP2Pre: 'O trem é a rota de chegada mais popular pra famílias. Reserve direto em ',
-    railP2Mid: ', normalmente 2–3 meses antes nas semanas de pico. Não temos relação de afiliação com a VR; essa recomendação é puramente editorial. Se a VR estiver esgotada ou preferir comparar trem e ônibus em um só lugar, os agentes globais abaixo cobrem ambos os modos.',
+    railP2Mid: ', normalmente 2–3 meses antes nas semanas de pico. Não temos relação de afiliação com a VR; essa recomendação é puramente editorial. Se a VR estiver esgotada ou se preferir comparar trem e ônibus em um só lugar, os dois estão no Trip.com.',
     compareTrains: 'Comparar trens HEL → RVN no Trip.com',
     orCoach: 'Ou ônibus HEL → RVN',
     comboKicker: 'Combo trem + aluguel',

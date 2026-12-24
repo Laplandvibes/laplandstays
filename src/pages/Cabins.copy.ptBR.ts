@@ -36,7 +36,7 @@ const copy: PageCopy = {
     ],
 
     partnerEyebrow: 'Onde procuramos primeiro',
-    partnerH2: 'Busca de cabanas: Lomarengas',
+    partnerH2: 'Busca de cabanas na Lomarengas',
     partnerBody: 'A Lomarengas é uma agência finlandesa de aluguel de cabanas com mais de 8.000 casas de temporada listadas por todo o país, de chalés de esqui junto às pistas de Levi a cabanas à beira de lago no extremo norte. Os anúncios mostram fotos, localização exata e preços semana a semana, e cada cabana detalha o que está incluído.',
     partnerNote: 'Os links abaixo levam ao lomarengas.fi, onde a busca, os preços e a reserva ficam por conta da Lomarengas. Se você reservar por esses links, a LaplandStays recebe uma comissão fixa sem custo adicional para você.',
     partnerCta: 'Ver cabanas da Lapônia',

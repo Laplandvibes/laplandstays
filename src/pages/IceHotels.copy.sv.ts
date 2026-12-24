@@ -29,7 +29,7 @@ const sv: IceHotelsCopy = {
     'Vintern 2026–27 finns det tre ställen i finska Lappland där du kan sova i ett rum byggt av snö: Arctic SnowHotel nära Rovaniemi, SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL i Jukkasjärvi, ligger i Sverige. Här får du veta vad som ingår i en natt på varje ställe och var du kan göra ett besök utan att övernatta.',
   heroAlt: 'En svit av snö på Arctic SnowHotel nära Rovaniemi: en säng med pälsfällar bland isskulpturer och en fågel med utbredda vingar utskuren i snöväggen',
 
-  staysEyebrow: 'Vintern 2026–27',
+  staysEyebrow: 'Snöhotell i Lappland',
   staysH2: 'Här kan du sova i snö',
   staysIntro:
     'Alla tre byggs upp på nytt varje vinter, så rum, teman och datum ändras från år till år. Här nedan följer vad varje ställe skriver på sin egen webbplats om den kommande säsongen.',

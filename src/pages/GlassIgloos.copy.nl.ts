@@ -59,14 +59,14 @@ const nl: GlassIgloosCopy = {
   kidsNote:
     'Reist u met kinderen, kijk dan vooral goed naar het sneeuwhotel: Arctic SnowHotel raadt een nacht in de sneeuwkamers af voor kinderen onder de 5 jaar. Glazen iglo’s zijn verwarmde kamers, maar de leeftijdsregels en of een kind een bed mag delen verschillen per resort, dus vraag ernaar bij het boeken.',
 
-  seasonEyebrow: 'Seizoen',
-  seasonH2: 'Het seizoen van de glazen iglo’s begint met het donker, niet met sneeuw',
+  seasonEyebrow: 'Het seizoen begint met het donker',
+  seasonH2: 'Seizoen van de glazen iglo’s',
   seasonBody: [
     'Het seizoen van de glazen iglo’s volgt de donkere nachten, niet de sneeuw. In de maandgids van deze site loopt het noorderlichtseizoen van september tot april, en sommige resorts stemmen hun opening daarop af: Levin Iglut en de glazen iglo’s van Arctic SnowHotel gaan allebei op 1 september open. Alleen het sneeuwhotel wacht tot 15 december.',
     'Op sneeuw hoeft u niet te wachten. In september en oktober vallen de herfstkleuren en de eerste noorderlichtnachten samen, en er is dan nog plaats. Van juni tot half juli gaat de zon niet onder en is het noorderlicht helemaal niet te zien. Onder een glazen dak ziet u ’s zomers in plaats daarvan de middernachtzon. Dat is een belevenis op zich, maar waarschijnlijk niet waarvoor u gekomen bent.',
   ],
 
-  tableH2: 'De resorts: gebied, luchthaven en kamertype',
+  tableH2: 'De resorts per gebied en kamertype',
   tableIntro:
     'De tabel bevat de 11 resorts waarnaar we via onze boekingspartner verwijzen; in de secties hieronder staan ze per gebied.',
   tableHeaders: { name: 'Resort', area: 'Gebied', airport: 'Dichtstbijzijnde luchthaven', feature: 'Kamers', book: 'Boeken' },
@@ -145,7 +145,7 @@ const nl: GlassIgloosCopy = {
   areas: {
     rovaniemi: {
       eyebrow: 'Voor een korte reis',
-      title: 'Rond Rovaniemi: dicht bij de luchthaven',
+      title: 'Iglo’s bij Rovaniemi en de luchthaven',
       intro:
         'De luchthaven van Rovaniemi (RVN) ligt 10 km van het stadscentrum. Een iglo rond Rovaniemi is de verstandige keuze als uw reis kort is, als u ook het Kerstmandorp wilt zien, of als u zo min mogelijk tijd aan transfers kwijt wilt zijn.',
       properties: [
@@ -169,7 +169,7 @@ const nl: GlassIgloosCopy = {
     },
     north: {
       eyebrow: 'Als een donkere hemel voorop staat',
-      title: 'Saariselkä, Ivalo en Inari: naar het noorden',
+      title: 'Noordwaarts, naar Saariselkä, Ivalo en Inari',
       intro:
         'De luchthaven van Ivalo (IVL) ligt 25 km van Saariselkä en 11 km van het centrum van Ivalo. Inari ligt verder naar het noorden: volgens Wilderness Hotels is het ongeveer 45 minuten van de luchthaven naar hun hotels in Inari en Nellim. De daglichtcijfers per maand op deze site gelden voor Rovaniemi (66,5° N), en de winter is in Saariselkä en Inari nog donkerder. Komt u vooral voor het noorderlicht, dan is dat de reden om naar het noorden te gaan.',
       properties: [
@@ -202,7 +202,7 @@ const nl: GlassIgloosCopy = {
     },
     levi: {
       eyebrow: 'Als u ook wilt skiën',
-      title: 'Levi: overdag de piste, ’s nachts het glazen dak',
+      title: 'Levi, overdag de piste, ’s nachts een iglo',
       intro:
         'De luchthaven van Kittilä (KTT) ligt 15 km van Levi. Kies Levi als skiën centraal staat en de iglo de kers op de taart is aan het eind van de reis.',
       properties: [
@@ -222,8 +222,8 @@ const nl: GlassIgloosCopy = {
     },
   },
 
-  questionsEyebrow: 'Zo kiest u',
-  questionsH2: 'Welk gebied: drie vragen',
+  questionsEyebrow: '',
+  questionsH2: 'Drie vragen die het gebied bepalen',
   questionsIntro: 'Met de drie gebieden op een rij komt de keuze neer op drie vragen.',
   questions: [
     {
@@ -247,8 +247,8 @@ const nl: GlassIgloosCopy = {
     linkLabel: 'Vakantiehuisjes in Lapland per gebied',
   },
 
-  accessEyebrow: 'Vervoer',
-  accessH2: 'Zo komt u er: vluchten, nachttrein en transfers',
+  accessEyebrow: '',
+  accessH2: 'Zo komt u er per vliegtuig of nachttrein',
   access: [
     [
       'De resorts met glazen iglo’s op deze pagina zijn bereikbaar via drie luchthavens: Rovaniemi (RVN), Kittilä (KTT) voor Levi en Ivalo (IVL) voor Saariselkä en Inari. Rovaniemi heeft het hele jaar vluchten vanuit Helsinki. In de winter krijgen alle drie de luchthavens daarnaast rechtstreekse vluchten uit verschillende Europese steden, en de routes veranderen van jaar tot jaar, dus kijk wat er vanaf uw eigen luchthaven vliegt.',
@@ -264,7 +264,7 @@ const nl: GlassIgloosCopy = {
   ],
 
   itinerariesEyebrow: 'Planning',
-  itinerariesH2: 'Voorbeeldreizen: waar de iglonachten passen',
+  itinerariesH2: 'Waar de iglonachten in uw reis passen',
   itinerariesIntro:
     'Plan de iglonachten in de tweede helft van de reis, om twee redenen: op de eerste avond bent u moe van de reis en blijft u minder snel op voor het noorderlicht, en latere nachten zijn een reserve als de eerste bewolkt zijn.',
   itineraries: [
@@ -283,7 +283,7 @@ const nl: GlassIgloosCopy = {
   ],
 
   inclusionsEyebrow: 'Zelfde nacht, ander tarief',
-  inclusionsH2: 'Wat er in het tarief zit: diner, transfer, sauna',
+  inclusionsH2: 'Zijn diner, transfer en sauna inbegrepen?',
   inclusionsBody: [
     'Voorbeelden die we op de eigen websites van de resorts konden bevestigen: Kakslauttanen verkoopt een wintertarief met ontbijt en diner inbegrepen. Bij Kakslauttanen zitten privé-luchthaventransfers alleen in de prijs van de Luxury Kelo-Glass Igloo, en de Aurora Adventure Break van drie nachten bij Wilderness Hotel Muotka is inclusief transfers vanaf de luchthaven van Ivalo. In de sneeuwkamers van Arctic SnowHotel horen slaapzakken voor extreme kou bij de kamer.',
     'Wat er in de prijs zit, hangt af van het gekozen tarief, niet alleen van het resort. Drie dingen kunt u het best nagaan voordat u boekt:',
@@ -306,7 +306,7 @@ const nl: GlassIgloosCopy = {
     'Deze drie zetten we bewust niet in een vaste tabel: ze verschillen per tarief, en een vaste tabel zou eerder verouderd zijn dan de eigen pagina’s van de resorts. Controleer het altijd op de boekingspagina van het resort.',
 
   bookingEyebrow: 'Timing',
-  bookingH2: 'Wanneer boeken: 8–12 maanden vooruit voor de piekweken',
+  bookingH2: 'Boek de piekweken 8–12 maanden vooruit',
   bookingIntro:
     'Voor de piekweken worden Kakslauttanen en Levin Iglut 8–12 maanden vooruit geboekt. In november beginnen de iglo’s voor de piekweken van de winter daarna al vol te raken, dus de keuze wordt al lang voor de jaarwisseling kleiner. Op basis van de maandgids van deze site:',
   bookingRows: [

@@ -36,7 +36,7 @@ const copy: PageCopy = {
     ],
 
     partnerEyebrow: 'Où nous cherchons en premier',
-    partnerH2: 'Recherche de chalets : Lomarengas',
+    partnerH2: 'Recherche de chalets sur Lomarengas',
     partnerBody: "Lomarengas est une agence finlandaise de location de chalets avec plus de 8 000 maisons de vacances référencées dans tout le pays, des chalets de ski au pied des pistes de Levi aux cabanes au bord d'un lac dans le Grand Nord. Les annonces montrent des photos, des emplacements précis et des prix semaine par semaine, et chaque chalet indique ce qui est inclus.",
     partnerNote: "Les liens ci-dessous mènent à lomarengas.fi, où la recherche, les prix et la réservation sont gérés par Lomarengas. Si vous réservez via ces liens, LaplandStays perçoit une commission fixe, sans coût supplémentaire pour vous.",
     partnerCta: 'Voir les chalets',

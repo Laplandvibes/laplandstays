@@ -39,6 +39,13 @@ function omaSid(href: string, sid: string): string {
 }
 preloadLazyCopy(cache, loaders)
 
+const POSTI = 'info@laplandvibes.com'
+/** Tekstissä oleva sähköpostiosoite linkkinä. */
+const sahkoposti = (teksti: string) => {
+  const [ennen, jalkeen] = teksti.split(POSTI)
+  return jalkeen === undefined ? teksti : <>{ennen}<a href={`mailto:${POSTI}`}>{POSTI}</a>{jalkeen}</>
+}
+
 export default function BookingCTA() {
   const lang = useLang()
   const c = useCopy<Copy>(enCopy, loaders, cache)
@@ -75,7 +82,7 @@ export default function BookingCTA() {
           ))}
         </dl>
         <ul className="st-lupaukset">
-          {c.trust.map((t) => <li key={t.title}><b>{t.title}</b><span className="st-vain-iso">{t.body}</span></li>)}
+          {c.trust.map((t) => <li key={t.title}><b>{t.title}</b><span className="st-vain-iso">{sahkoposti(t.body)}</span></li>)}
         </ul>
       </div>
       <p className="st-pieni mt-4">{c.bestTimeLabel}</p>

@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: 'Hutten aan het meer onder de middernachtzon, lodges aan de rivier in de groene fjälls en Lapland-hotels met privé-sauna.',
     disclosure: 'Deze pagina bevat affiliate links. Als u via deze links boekt, kan LaplandStays een commissie ontvangen zonder extra kosten voor u.',
     alt: "Een blokhut met verlichte ramen, groen noorderlicht aan een sterrenhemel en een besneeuwd erf aan de rand van een dennenbos",
-    altSummer: 'Een huisje met grote ramen tussen hoge dennen aan een rotsachtige oever, met een terras en een hangmat ervoor, in de lage gouden zon',
+    altSummer: 'Een rood huisje op een groene oever in Inari op een juninacht, met links het kalme meer en een lichte hemel',
   },
   editorial: {
     pickLabel: 'Keuze van de redactie',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Partnertips', body: 'We lichten de seizoensaanbiedingen van onze partners uit wanneer ze er zijn.' },
     ],
   },
-  footerEditorialNote: 'Onafhankelijk beheerd door LaPeso Oy in Fins Lapland · laatst beoordeeld december 2026 · we verdienen affiliate commissie op sommige boekingen, maar dit beïnvloedt nooit welke accommodaties we aanbevelen.',
+  footerEditorialNote: 'Onafhankelijk beheerd door het Finse bedrijf LaPeso Oy · laatst beoordeeld december 2026 · we verdienen affiliate commissie op sommige boekingen, maar dit beïnvloedt nooit welke accommodaties we aanbevelen.',
   footerExtraLegal: { editorialPolicy: 'Redactioneel beleid', about: 'Over ons' },
 }
 

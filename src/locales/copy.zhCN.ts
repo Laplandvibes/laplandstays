@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: '午夜陽光下的湖畔小屋、蔥鬱山丘間的河畔木屋，以及帶私人桑拿的拉普蘭飯店。',
     disclosure: '本頁面包含聯盟連結。如果您通過這些連結預訂，LaplandStays可能獲得佣金，您本人不會產生額外費用。',
     alt: "窗內亮著燈的原木屋，星空中的綠色極光，以及松林邊白雪覆蓋的庭院",
-    altSummer: '低斜的金色陽光下，多石湖岸高大松林間一座大窗小屋，屋前有露臺和吊床',
+    altSummer: '六月夜晚，伊納里綠意湖岸上的紅色小屋，左側是平靜的湖面與明亮的天空',
   },
   editorial: {
     pickLabel: '編輯推薦',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: '夥伴精選', body: '當合作夥伴有季節優惠時，我們會為您精選呈現。' },
     ],
   },
-  footerEditorialNote: '由LaPeso Oy在芬蘭拉普蘭獨立營運 · 上次審閱於2026年12月 · 我們從部分預訂中獲得聯盟佣金，但絕不影響我們推薦的房源選擇。',
+  footerEditorialNote: '由芬蘭公司LaPeso Oy獨立營運 · 上次審閱於2026年12月 · 我們從部分預訂中獲得聯盟佣金，但絕不影響我們推薦的房源選擇。',
   footerExtraLegal: { editorialPolicy: '編輯方針', about: '關於' },
 }
 

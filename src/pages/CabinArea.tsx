@@ -131,6 +131,22 @@ const refPhrase = (ref: string | undefined, lang: Lang): string | null => {
   return r[REF_KEY[lang]] ?? r.en
 }
 
+/** Yhden luettelon mökkisivun (ei lähi- ja kaukoryhmää) väliotsikko luettelon yllä. Muilla alueilla otsikot tulevat ryhmistä (split). */
+const LISTAN_OTSIKKO: Record<Lang, Partial<Record<string, string>>> = {
+  en: { levi: 'Cabins to rent in Levi', 'pyha-luosto': 'Cabins to rent in Pyhä and Luosto', sodankyla: 'Cabins to rent in Sodankylä', pello: 'Cabins to rent in Pello' },
+  fi: { levi: 'Levin vuokramökit', 'pyha-luosto': 'Vuokramökit Pyhällä ja Luostolla', sodankyla: 'Sodankylän vuokramökit', pello: 'Pellon vuokramökit' },
+  de: { levi: 'Ferienhaus in Levi mieten', 'pyha-luosto': 'Ferienhaus in Pyhä und Luosto mieten', sodankyla: 'Ferienhaus in Sodankylä mieten', pello: 'Ferienhaus in Pello mieten' },
+  ja: { levi: 'レヴィの貸別荘一覧', 'pyha-luosto': 'ピュハとルオストの貸別荘一覧', sodankyla: 'ソダンキュラの貸別荘一覧', pello: 'ペッロの貸別荘一覧' },
+  es: { levi: 'Cabañas de alquiler en Levi', 'pyha-luosto': 'Cabañas de alquiler en Pyhä y Luosto', sodankyla: 'Cabañas de alquiler en Sodankylä', pello: 'Cabañas de alquiler en Pello' },
+  'pt-BR': { levi: 'Cabanas para alugar em Levi', 'pyha-luosto': 'Cabanas para alugar em Pyhä e Luosto', sodankyla: 'Cabanas para alugar em Sodankylä', pello: 'Cabanas para alugar em Pello' },
+  'zh-CN': { levi: '萊維出租木屋', 'pyha-luosto': '皮哈與盧奧斯托出租木屋', sodankyla: '索丹屈萊出租木屋', pello: '佩洛出租木屋' },
+  ko: { levi: '레비 숙소 목록', 'pyha-luosto': '퓌해·루오스토 숙소 목록', sodankyla: '소단퀼래 숙소 목록', pello: '펠로 숙소 목록' },
+  fr: { levi: 'Chalets à louer à Levi', 'pyha-luosto': 'Chalets à louer à Pyhä et à Luosto', sodankyla: 'Chalets à louer à Sodankylä', pello: 'Chalets à louer à Pello' },
+  it: { levi: 'Chalet in affitto a Levi', 'pyha-luosto': 'Chalet in affitto a Pyhä e Luosto', sodankyla: 'Chalet in affitto a Sodankylä', pello: 'Chalet in affitto a Pello' },
+  nl: { levi: 'Huisjes te huur in Levi', 'pyha-luosto': 'Huisjes te huur in Pyhä en Luosto', sodankyla: 'Huisjes te huur in Sodankylä', pello: 'Huisjes te huur in Pello' },
+  sv: { levi: 'Hyr stuga i Levi', 'pyha-luosto': 'Hyr stuga i Pyhä och Luosto', sodankyla: 'Hyr stuga i Sodankylä', pello: 'Hyr stuga i Pello' },
+}
+
 /** Yläosan päänappi vie omaan listaan samalla sivulla. Lomarenkaalle siirrytään mökin kortista tai listan lopusta (SAANNOT 137). */
 const NAYTA: Record<Lang, string> = {
   en: 'See {count} cabins', fi: 'Katso {count} mökkiä', de: '{count} Hütten ansehen', ja: '{count}件のコテージを見る', es: 'Ver {count} cabañas', 'pt-BR': 'Ver {count} cabanas',
@@ -289,7 +305,7 @@ export default function CabinArea() {
         lang={lang}
         t={copy}
         nf={nf}
-        otsikko={split ? 'h3' : 'h2'}
+        otsikko="h3"
         etaisyys={from && cabin.km != null ? (cabin.km < 1 ? copy.distanceUnder1 : copy.distance.replace('{km}', nf.format(cabin.km))).replace('{from}', from) : undefined}
         eiHintaa={copy.priceOnPartner}
         tahdet={copy.starsLabel}
@@ -344,6 +360,7 @@ export default function CabinArea() {
         </Ylaosa>
 
         <Osio id="mokit">
+          {!c.split && LISTAN_OTSIKKO[lang][slug] && <div className="st-otsake"><OsionOtsikko otsikko={LISTAN_OTSIKKO[lang][slug]!} /></div>}
           {!groups ? (
             <div className="st-mokit st-mokit--lista">{Array.from({ length: 8 }).map((_, i) => <div key={i} className="st-mokki--odottaa" />)}</div>
           ) : split ? (

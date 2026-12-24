@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['クシェット約90ユーロから', '自動車輸送', 'コラリ終着駅', 'レストランカー'],
     railP2Pre: '列車は家族旅行で最も人気の到着ルートです。直接予約は ',
-    railP2Mid: '。ピーク週はおおむね2〜3カ月前。VRとはアフィリエイト関係がなく、このおすすめは純粋に編集的なものです。VRが満席の場合や、鉄道とバスを1カ所で比較したい場合は、下記のグローバル旅行代理店が両モードに対応しています。',
+    railP2Mid: '。ピーク週はおおむね2〜3カ月前。VRとはアフィリエイト関係がなく、このおすすめは純粋に編集的なものです。VRが満席の場合や、鉄道とバスを1カ所で比較したい場合は、Trip.comで両方を探せます。',
     compareTrains: 'Trip.comでHEL → RVNの列車を比較',
     orCoach: 'またはHEL → RVNの長距離バス',
     comboKicker: '列車+レンタカーの組み合わせ',
@@ -74,7 +74,7 @@ const copy: PageCopy = {
       { code: 'RVN', name: 'ロヴァニエミ', serves: 'ロヴァニエミ（8km）', routes: '通年HEL · 冬季LHR · CDG · BCN · MAD', busPrice: '8ユーロ · 15分', taxiPrice: '15〜25ユーロ' },
       { code: 'KTT', name: 'キッティラ', serves: 'レヴィ（15km） · ユッラス（50km）', routes: '冬季LHR · CDG · AMS · FRA · ZRH · HEL', busPrice: 'レヴィへ13ユーロ · ユッラスへ22〜26ユーロ', taxiPrice: 'レヴィへ25〜35ユーロ · ユッラスへ100〜120ユーロ' },
       { code: 'IVL', name: 'イヴァロ', serves: 'サーリセルカ（30km） · イナリ（40km）', routes: '冬季HEL · LHR · CDG · AMS', busPrice: 'サーリセルカへ15〜20ユーロ · イナリへは路線バスなし（要予約の送迎のみ）', taxiPrice: 'サーリセルカへ40〜60ユーロ · イナリへ60〜80ユーロ' },
-      { code: 'ENF', name: 'エノンテキエ', serves: '北部の山々（ユッラス · ヘッタ）', routes: '冬季HELのみで限定運航', busPrice: '事前手配の送迎のみ', taxiPrice: '80ユーロ以上' },
+      { code: 'ENF', name: 'エノンテキオ', serves: '北部の山々（ユッラス · ヘッタ）', routes: '冬季HELのみで限定運航', busPrice: '事前手配の送迎のみ', taxiPrice: '80ユーロ以上' },
     ],
   },
 }

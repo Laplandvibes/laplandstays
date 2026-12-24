@@ -9,58 +9,58 @@ const copy: PageCopy = {
     "eyebrow": "About",
     "h1": "About LaplandStays",
     "heroAlt": "Snow-laden birch trees against a golden winter sky in Saariselkä, Finnish Lapland, spruces below",
-    "intro": "LaplandStays is the accommodation directory the operator wished existed when friends asked where to stay.",
+    "intro": "LaplandStays is the accommodation guide we wished we had when friends asked where to stay in Lapland.",
     "missionEyebrow": "Why this exists",
     "missionH2": "One honest guide to where to sleep in Lapland",
-    "missionP1": "LaplandStays is a small guide to named properties. It prints no nightly rate of its own, because a rate typed into a page is out of date the week after, and it tells you when something is sold out 12 months ahead.",
-    "missionP2": "This is an editorial publisher, not a booking platform. When you click through to one of the booking partners, the contract is between you and them; reservations and payments are handled there. An affiliate commission is earned on bookings made through these links, but the commission rate is similar across the partner programme, so it has no influence on what is recommended.",
+    "missionP1": "LaplandStays is a small guide that names the places it writes about. We print no nightly rates, because a rate typed into a page is out of date a week later. What we do tell you is which places fill up months ahead.",
+    "missionP2": "We are a guide, not a booking service. When you move on to a booking partner, your contract is with them, and they handle the reservation and the payment. We earn a commission on bookings made through our links. It does not raise your price, and it does not decide what we recommend.",
     "opEyebrow": "Operator",
     "opH2": "LaPeso Oy",
     "opCards": [
       {
-        "title": "Based in Finland",
-        "body": "LaPeso Oy is registered in Finland and operates from inside Finnish Lapland. The same place the guide writes about."
+        "title": "A Finnish company",
+        "body": "LaplandStays is published by LaPeso Oy, which also runs the other Lapland sites of the LaplandVibes network."
       },
       {
         "title": "How to reach us",
-        "bodyPre": "Editorial corrections, partnership questions, press:",
-        "emailNote": "usually same-day response."
+        "bodyPre": "Send corrections, partnership enquiries and press questions to",
+        "emailNote": "we usually reply the same day."
       },
       {
-        "title": "Editorial standards",
-        "bodyPre": "No nightly rate is printed here: the price comes from the operator's own booking page, for your dates. No invented stats. Affiliate links carry the EU-required ",
-        "codeWord": "sponsored",
-        "bodyMid": " rel attribute. See ",
+        "title": "How we work",
+        "bodyPre": "The price always comes from the booking service for your own dates, and we do not make up numbers. Partner links are marked, and section 3 of our ",
+        "codeWord": "",
+        "bodyMid": "",
         "termsLink": "Terms",
-        "bodyEnd": " §3."
+        "bodyEnd": " explains how they work."
       },
       {
-        "title": "What is covered",
-        "body": "Glass igloos, lakeside cabins, ski-in chalets, designer lodges and Lapland Hotels in five destinations (Levi, Ylläs, Saariselkä, Inari, Rovaniemi). Aurora season Sep–Apr, midnight sun Jun–Jul."
+        "title": "What the guide covers",
+        "body": "Glass igloos, lakeside cabins, ski-in chalets, design lodges and hotels in seven destinations, which are Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari and Rovaniemi. Plus rental cabins in 16 areas."
       }
     ],
-    "principlesEyebrow": "How testing works",
-    "principlesH2": "What you can expect from a LaplandStays review",
+    "principlesEyebrow": "How we choose",
+    "principlesH2": "What you can expect from LaplandStays",
     "principles": [
       {
-        "title": "Named, verified properties",
-        "body": "References to Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim and Muotka, Apukka, Arctic TreeHouse, Nova Skyland, Lapland Hotels, Harriniva, by name, with deep links. No \"premium 5-star property\" without saying which one."
+        "title": "Places by name",
+        "body": "We always use a place's own name, such as Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka or Arctic TreeHouse Hotel. You never have to guess which five-star property we mean."
       },
       {
-        "title": "Honest \"from\" prices",
-        "body": "We print no nightly rate of our own: the price you see when you click through is the operator's, for the dates you pick. If a property is sold out for peak weeks, the page says so up front instead of routing you to a 0-result search."
+        "title": "Prices from the booking service",
+        "body": "We print no nightly rates of our own. When you open a link, you see the booking service's price for the dates you picked."
       },
       {
-        "title": "\"Best for / Avoid if\" framing",
-        "body": "Glass igloos are not for groups. Ski chalets are not for aurora-only travellers. Each category is framed by who it is for and who it is not, instead of selling everything to everyone."
+        "title": "Who it suits and who it does not",
+        "body": "A glass igloo is not for a big group, and a ski chalet is a poor base if all you want is to see the northern lights. For each type of stay we say who it suits and who should look elsewhere."
       },
       {
-        "title": "Local detail",
-        "body": "Bus prices from KTT (€13), IVL (€15), RVN (€8). Which fells have ski-in / ski-out, which lakes face north for aurora horizons, which months book out 12 months ahead. The kind of detail a friend from Rovaniemi would mention."
+        "title": "The small things that matter",
+        "body": "The airport bus costs €13 from Kittilä, €15 from Ivalo and €8 from Rovaniemi. We also tell you where you can ski to your door, which lakes open to the north and which months fill up first."
       }
     ],
     "ctaH2": "Ready when you are",
-    "ctaLead": "Start with the destination that fits your trip, or browse the four property categories that cover virtually all premium Lapland stays.",
+    "ctaLead": "Start with the destination that fits your trip, or compare the four types of stay.",
     "ctaPrimary": "Browse property types",
     "ctaSecondary": "When to go"
   }

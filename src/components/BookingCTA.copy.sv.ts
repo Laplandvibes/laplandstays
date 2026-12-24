@@ -9,10 +9,10 @@ const copy: Copy = {
     bestTimeLabel: 'Bästa tiden att boka: sensommaren inför nästa vinter',
     statsLabel: '5 destinationer · 12+ verifierade ankarboenden',
     trust: [
-      { title: 'Verifierade priser', body: 'Priser kontrollerade på nytt på leverantörernas sidor – inga uppblåsta "från"-priser, inga dolda avgifter.' },
-      { title: 'Fri avbokning', body: 'De flesta stugor, de flesta datum har ett avbokningsfönster. Varje annons visar sista datum.' },
-      { title: 'Omedelbar bekräftelse', body: 'Boka direkt via Sembo. Datumen låses så snart betalningen går igenom.' },
-      { title: 'Lokal vägledning', body: 'Mejla innan du bokar. Svaren kommer från Lappland – oftast samma dag.' },
+      { title: 'Priset för dina datum', body: 'Du ser alltid bokningstjänstens pris för de datum du väljer. Vi skriver inga priser här som blir gamla.' },
+      { title: 'Avbokningsvillkor i förväg', body: 'Många boenden kan avbokas gratis fram till ett visst datum. Bokningstjänsten visar villkoren innan du betalar.' },
+      { title: 'Omedelbar bekräftelse', body: 'Du bokar direkt hos vår partner Sembo och får bekräftelsen så snart betalningen har gått igenom.' },
+      { title: 'Fråga innan du bokar', body: 'Osäker på vilket boende som passar dig? Mejla info@laplandvibes.com. Vi svarar oftast samma dag.' },
     ],
     seasonAnchors: [
       { label: 'Glasiglos', value: 'Boka 8–12 mån i förväg', sub: 'Kakslauttanen / Levin Iglut' },

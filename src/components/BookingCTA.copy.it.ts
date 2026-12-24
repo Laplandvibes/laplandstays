@@ -9,10 +9,10 @@ const copy: Copy = {
     bestTimeLabel: 'Momento migliore per prenotare: fine estate per l\'inverno successivo',
     statsLabel: '5 mete · oltre 12 strutture-ancora verificate',
     trust: [
-      { title: 'Tariffe verificate', body: 'Prezzi controllati di nuovo sulle pagine degli operatori, niente prezzi "da" gonfiati, niente supplementi nascosti.' },
-      { title: 'Cancellazione gratuita', body: 'La maggior parte degli chalet, nella maggior parte delle date, prevede una finestra di cancellazione. Ogni annuncio mostra la scadenza.' },
-      { title: 'Conferma immediata', body: 'Prenoti direttamente tramite Trip.com. Le date si bloccano nel momento in cui il pagamento va a buon fine.' },
-      { title: 'Consigli dal posto', body: 'Ci scriva una mail prima di prenotare. Le risposte arrivano dalla Lapponia, di norma in giornata.' },
+      { title: 'Il prezzo per le sue date', body: 'Vede sempre il prezzo del servizio di prenotazione per le date scelte. Qui non pubblichiamo tariffe che invecchiano.' },
+      { title: 'Condizioni di cancellazione chiare', body: 'Molte strutture si possono cancellare gratis fino a una data limite. Il servizio di prenotazione mostra le condizioni prima del pagamento.' },
+      { title: 'Conferma immediata', body: 'Prenota direttamente dal nostro partner Trip.com e riceve la conferma appena il pagamento va a buon fine.' },
+      { title: 'Chieda prima di prenotare', body: 'Non sa quale alloggio fa per lei? Scriva a info@laplandvibes.com. Di norma rispondiamo in giornata.' },
     ],
     seasonAnchors: [
       { label: 'Igloo di vetro', value: 'Prenotare 8–12 mesi prima', sub: 'Kakslauttanen / Levin Iglut' },

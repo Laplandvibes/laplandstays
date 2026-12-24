@@ -9,58 +9,58 @@ const copy: PageCopy = {
     "eyebrow": "Tietoa",
     "h1": "Tietoa LaplandStaysistä",
     "heroAlt": "Lumen peittämiä koivuja kultaisella talvitaivaalla Saariselällä Suomen Lapissa, alhaalla kuusia",
-    "intro": "LaplandStays on majoitushakemisto, jonka ylläpitäjä olisi toivonut olevan olemassa, kun ystävät kysyivät missä Lapissa kannattaa yöpyä.",
+    "intro": "LaplandStays on majoitusopas, jollaista kaipasimme, kun ystävät kysyivät, missä Lapissa kannattaa yöpyä.",
     "missionEyebrow": "Miksi tämä on olemassa",
     "missionH2": "Yksi rehellinen opas Lapin majoitukseen",
-    "missionP1": "LaplandStays on pieni, nimettyihin kohteisiin keskittyvä opas. Se ei kirjoita sivuilleen omia yöhintoja, koska sivulle kirjoitettu hinta on viikon päästä vanha, ja se kertoo, kun jokin on loppuunmyyty 12 kuukautta etukäteen.",
-    "missionP2": "Tämä on toimituksellinen julkaisu, ei varausalusta. Kun klikkaat johonkin varauskumppaniin, sopimus on sinun ja heidän välillä, varaukset ja maksut hoidetaan siellä. Kumppanuusprovisio ansaitaan näiden linkkien kautta tehdyistä varauksista, mutta provisio on samaa luokkaa kaikilla kumppaneilla, joten se ei vaikuta siihen, mitä suositellaan.",
+    "missionP1": "LaplandStays on pieni opas, joka puhuu majoituspaikoista nimeltä. Emme kirjoita sivuille yöhintoja, koska sivulle kirjoitettu hinta on viikon päästä vanha. Sen sijaan kerromme, mitkä paikat täyttyvät kuukausia etukäteen.",
+    "missionP2": "Olemme opas, emme varauspalvelu. Kun siirryt varauskumppanin sivulle, teet sopimuksen sen kanssa, ja se hoitaa varauksen ja maksun. Saamme provision linkkiemme kautta tehdyistä varauksista. Se ei nosta hintaasi eikä ratkaise, mitä suosittelemme.",
     "opEyebrow": "Ylläpitäjä",
     "opH2": "LaPeso Oy",
     "opCards": [
       {
-        "title": "Suomessa rekisteröity",
-        "body": "LaPeso Oy on rekisteröity Suomeen ja toimii Suomen Lapista käsin. Samasta paikasta, josta opas kirjoitetaan."
+        "title": "Suomalainen yritys",
+        "body": "LaplandStaysia julkaisee LaPeso Oy. Sama yritys ylläpitää LaplandVibes-verkoston muita Lappi-sivustoja."
       },
       {
-        "title": "Miten ottaa yhteyttä",
-        "bodyPre": "Toimitukselliset korjaukset, kumppanuudet ja lehdistö hoituvat osoitteessa",
-        "emailNote": "yleensä vastaus samana päivänä."
+        "title": "Näin tavoitat meidät",
+        "bodyPre": "Korjaukset, kumppanuudet ja median kysymykset voi lähettää osoitteeseen",
+        "emailNote": "vastaamme yleensä samana päivänä."
       },
       {
-        "title": "Toimitusperiaatteet",
-        "bodyPre": "Emme kirjoita sivuille yöhintoja, vaan hinnan näet varaussivulta omille päivillesi. Ei keksittyjä tilastoja. Kumppanuuslinkit kantavat EU:n vaatimaa ",
-        "codeWord": "sponsored",
-        "bodyMid": " rel-attribuuttia. Katso ",
-        "termsLink": "Käyttöehdot",
-        "bodyEnd": " §3."
+        "title": "Näin toimimme",
+        "bodyPre": "Hinta tulee aina varauspalvelusta valitsemillesi päiville, emmekä keksi lukuja. Kumppanilinkit on merkitty, ja niistä kerrotaan lisää ",
+        "codeWord": "",
+        "bodyMid": "",
+        "termsLink": "käyttöehtojen",
+        "bodyEnd": " kohdassa 3."
       },
       {
-        "title": "Mitä käsitellään",
-        "body": "Lasi-iglut, rantamökit, rinneasunnot, design-erämaakohteet ja Lapin hotellit viidessä kohteessa (Levi, Ylläs, Saariselkä, Inari, Rovaniemi). Revontulisesonki syys–huhtikuussa, keskiyön aurinko kesä–heinäkuussa."
+        "title": "Mitä oppaasta löytyy",
+        "body": "Lasi-iglut, rantamökit, rinneasunnot, design-lodget ja hotellit seitsemässä kohteessa, jotka ovat Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari ja Rovaniemi. Lisäksi vuokramökit 16 alueelta."
       }
     ],
-    "principlesEyebrow": "Miten testaus toimii",
-    "principlesH2": "Mitä LaplandStays-arvostelulta voi odottaa",
+    "principlesEyebrow": "Näin valitsemme",
+    "principlesH2": "Mitä voit odottaa LaplandStaysilta",
     "principles": [
       {
-        "title": "Nimettyjä, tarkistettuja kohteita",
-        "body": "Viittaukset Kakslauttanen Arctic Resortiin, Levin Iglutiin, Star Arcticiin, Aurora Village Ivaloon, Wilderness Hotel Nellimiin ja Muotkaan, Apukkaan, Arctic TreeHouseen, Nova Skylandiin, Lapland Hotelsiin ja Harrinivaan, nimellä, syvälinkein. Ei \"premium-5-tähden-kohdetta\" kertomatta, mikä kohde."
+        "title": "Paikat nimeltä",
+        "body": "Puhumme aina paikasta sen omalla nimellä, esimerkiksi Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka tai Arctic TreeHouse Hotel. Sinun ei tarvitse arvata, mitä viiden tähden kohdetta tarkoitamme."
       },
       {
-        "title": "Rehelliset \"alkaen\"-hinnat",
-        "body": "Emme ilmoita omia yöhintoja. Varaussivulla näkyvä hinta on operaattorin oma, valitsemillesi päiville. Jos kohde on loppuunmyyty huippuviikoille, sivu sanoo niin etukäteen sen sijaan, että ohjaisi sinut nollatulokseen."
+        "title": "Hinta varauspalvelusta",
+        "body": "Emme kirjoita omia yöhintoja. Kun avaat linkin, näet varauspalvelun hinnan valitsemillesi päiville."
       },
       {
-        "title": "\"Sopii / vältä jos\" -kehystys",
-        "body": "Lasi-iglut eivät sovi ryhmille. Rinneasunnot eivät sovi pelkille revontulimatkailijoille. Jokainen kategoria kehystetään sen mukaan, kenelle se sopii ja kenelle ei, eikä myydä kaikkea kaikille."
+        "title": "Kenelle sopii ja kenelle ei",
+        "body": "Lasi-iglu ei sovi isolle ryhmälle, eikä rinneasunto ole hyvä tukikohta, jos haluat vain nähdä revontulet. Kerromme jokaisesta majoitustyypistä, kenelle se sopii ja kenen kannattaa katsoa muualta."
       },
       {
-        "title": "Paikallinen yksityiskohta",
-        "body": "Bussihinnat Kittilän (13 €), Ivalon (15 €) ja Rovaniemen (8 €) kentältä. Mitkä tunturit tarjoavat rinneasumisen, mitkä järvet avautuvat pohjoiseen revontulihorisontille, mitkä kuukaudet menevät täyteen 12 kuukautta etukäteen. Sellaisia yksityiskohtia joita rovaniemeläinen ystävä mainitsisi."
+        "title": "Pienet asiat, jotka ratkaisevat",
+        "body": "Lentokenttäbussi maksaa Kittilästä 13 €, Ivalosta 15 € ja Rovaniemeltä 8 €. Kerromme myös, millä tuntureilla pääsee suksilla ovelle, mistä järven yli näkee pohjoiseen ja mitkä kuukaudet täyttyvät ensin."
       }
     ],
     "ctaH2": "Valmis kun olet",
-    "ctaLead": "Aloita kohteesta joka sopii matkaasi, tai selaa neljää majoitustyyppiä, jotka kattavat käytännössä kaiken Lapin premium-majoituksen.",
+    "ctaLead": "Aloita kohteesta, joka sopii matkaasi, tai vertaa neljää majoitustyyppiä.",
     "ctaPrimary": "Selaa majoitustyyppejä",
     "ctaSecondary": "Milloin matkustaa"
   }

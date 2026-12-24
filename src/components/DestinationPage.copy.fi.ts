@@ -27,6 +27,7 @@ const copy: Copy = {
     highlightsEyebrow: 'Nähtävää ja koettavaa',
     highlightsH2: (n: string) => `${gen(n)} kohokohdat`,
     whenToGoEyebrow: 'Milloin matkustaa',
+    whenToGoH2: () => 'Milloin matkustaa',
     seasonsH3: 'Vuodenajat',
     gettingThereEyebrow: 'Saapuminen',
     travelH3: 'Kulkuyhteydet',

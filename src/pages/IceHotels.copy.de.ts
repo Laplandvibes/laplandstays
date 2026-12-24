@@ -26,7 +26,7 @@ const de: IceHotelsCopy = {
     'Im Winter 2026/27 können Sie in Finnisch-Lappland an drei Orten in einem Zimmer aus Schnee übernachten: im Arctic SnowHotel bei Rovaniemi, im SnowVillage bei Ylläs und in den Schneeiglus der Lucky Ranch bei Pyhä. Das bekannteste Eishotel, das ICEHOTEL, liegt in Schweden. Hier lesen Sie, was zu jeder Übernachtung gehört und welche Orte Sie auch ohne Übernachtung besuchen können.',
   heroAlt: 'Eine Schneesuite im Arctic SnowHotel bei Rovaniemi: ein Bett mit Felldecken zwischen Eisskulpturen und ein in die Schneewand geschnitzter Vogel mit ausgebreiteten Flügeln',
 
-  staysEyebrow: 'Winter 2026/27',
+  staysEyebrow: 'Schneehotels in Lappland',
   staysH2: 'Wo Sie im Schnee übernachten können',
   staysIntro:
     'Alle drei werden jeden Winter neu gebaut, deshalb ändern sich Zimmer, Themen und Termine von Jahr zu Jahr. Die Angaben unten stammen jeweils von der eigenen Website des Ortes und beziehen sich auf die kommende Saison.',

@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: '백야의 태양 아래 호숫가 캐빈, 푸른 구릉의 강가 로지, 그리고 전용 사우나가 있는 라플란드 호텔.',
     disclosure: '이 페이지에는 제휴 링크가 포함되어 있습니다. 이 링크를 통해 예약하시면 귀하에게 추가 비용이 발생하지 않으며, LaplandStays가 수수료를 받습니다.',
     alt: "창문에 불이 켜진 통나무집, 별이 빛나는 하늘에 펼쳐진 초록빛 오로라, 소나무 숲 가장자리의 눈 덮인 마당",
-    altSummer: '낮게 비치는 황금빛 햇살 아래 바위 호숫가의 키 큰 소나무 사이에 선 큰 창의 캐빈, 앞에는 데크와 해먹',
+    altSummer: '6월 밤 이나리의 푸른 호숫가 언덕에 선 빨간 오두막, 왼쪽으로 잔잔한 호수와 밝은 하늘',
   },
   editorial: {
     pickLabel: '편집부 선정',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: '파트너 추천', body: '파트너의 시즌 특가가 있을 때 골라서 소개해 드립니다.' },
     ],
   },
-  footerEditorialNote: '라플란드의 LaPeso Oy가 독립적으로 관리 · 마지막 검토: 2026년 12월 · 일부 예약에서 제휴 수수료를 받지만, 이는 추천 숙소에 영향을 주지 않습니다.',
+  footerEditorialNote: '핀란드 회사 LaPeso Oy가 독립적으로 관리 · 마지막 검토: 2026년 12월 · 일부 예약에서 제휴 수수료를 받지만, 이는 추천 숙소에 영향을 주지 않습니다.',
   footerExtraLegal: { editorialPolicy: '편집 정책', about: '소개' },
 }
 

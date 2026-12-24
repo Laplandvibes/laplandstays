@@ -36,7 +36,7 @@ const copy: PageCopy = {
     ],
 
     partnerEyebrow: '우리가 가장 먼저 찾는 곳',
-    partnerH2: '코티지 검색: Lomarengas',
+    partnerH2: 'Lomarengas에서 코티지 검색',
     partnerBody: 'Lomarengas는 핀란드 전역에 8,000채가 넘는 휴가용 주택을 등록한 핀란드 코티지 중개사입니다. 레비 슬로프 옆 스키 샬레부터 최북단 호숫가 코티지까지. 매물에는 사진, 정확한 위치, 주 단위 요금이 표시되며, 코티지마다 포함 사항이 명시되어 있습니다.',
     partnerNote: '아래 링크는 lomarengas.fi로 연결되며, 검색·요금·예약은 Lomarengas에서 처리됩니다. 이 링크로 예약하시면 추가 비용 없이 LaplandStays가 고정 수수료를 받습니다.',
     partnerCta: '코티지 보기',

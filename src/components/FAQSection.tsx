@@ -30,7 +30,7 @@ const FAQ_LINKS: (keyof typeof FAQ_ROUTE)[][] = [
 const COPY = {
   en: {
     eyebrow: 'Lapland accommodation FAQ',
-    h2: 'The Questions Travellers Ask Us Most',
+    h2: 'The questions travellers ask us most',
     lead: 'Real prices, aurora odds and where to start. The same answers we give when friends ask about staying up here.',
   },
   fi: {

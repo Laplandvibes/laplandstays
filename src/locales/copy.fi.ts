@@ -26,7 +26,7 @@ const copy: ChromeCopy = {
     leadSummer: 'Rantamökki keskiyön auringon alla omalla saunalla, jokivarsimaja vihreällä tunturilla tai kunnon hotelli kylän keskellä.',
     disclosure: 'Sivu sisältää kumppanuuslinkkejä. Kun varaat näiden kautta, LaplandStays saa pienen provision ilman lisäkustannuksia sinulle.',
     alt: "Hirsitalo, jonka ikkunoissa palaa valo, vihreät revontulet tähtitaivaalla ja luminen piha mäntymetsän laidassa",
-    altSummer: 'Isoikkunainen mökki korkeiden mäntyjen keskellä kallioisella järvenrannalla, edessä terassi ja riippumatto, matalan kultaisen auringon valossa',
+    altSummer: 'Punainen mökki vihreällä rantarinteellä Inarissa kesäkuun yössä, vasemmalla tyyni järvi ja vaalea taivas',
   },
   editorial: {
     pickLabel: 'Toimituksen valinta',
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Kumppanipoiminnat', body: 'Nostamme kumppaniemme sesonkitarjouksia esiin silloin, kun niitä on.' },
     ],
   },
-  footerEditorialNote: 'Riippumaton opas, ylläpitäjä LaPeso Oy, Suomen Lappi · viimeksi tarkistettu joulukuussa 2026 · saamme provision joistakin varauksista, mutta se ei vaikuta siihen mitä suosittelemme.',
+  footerEditorialNote: 'Riippumaton opas, ylläpitäjä LaPeso Oy · viimeksi tarkistettu joulukuussa 2026 · saamme provision joistakin varauksista, mutta se ei vaikuta siihen mitä suosittelemme.',
   footerExtraLegal: { editorialPolicy: 'Toimituspolitiikka', about: 'Tietoa' },
 }
 

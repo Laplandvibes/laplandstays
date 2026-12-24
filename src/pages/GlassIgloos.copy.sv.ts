@@ -63,14 +63,14 @@ const sv: GlassIgloosCopy = {
   kidsNote:
     'Reser du med barn är det snöhotellet du ska titta närmare på: Arctic SnowHotel avråder från en natt i snörummen för barn under 5 år. Glasigloor är uppvärmda rum, men åldersgränserna och om ett barn får dela säng skiljer sig mellan anläggningarna, så fråga när du bokar.',
 
-  seasonEyebrow: 'Säsong',
-  seasonH2: 'Glasigloosäsongen börjar med mörkret, inte med snön',
+  seasonEyebrow: 'Säsongen börjar med mörkret, inte med snön',
+  seasonH2: 'Glasigloosäsongen',
   seasonBody: [
     'Glasigloosäsongen följer de mörka nätterna, inte snön. I vår guide månad för månad pågår norrskenssäsongen från september till april, och en del anläggningar öppnar i takt med den: Levin Iglut och glasigloorna på Arctic SnowHotel öppnar båda den 1 september. Bara snöhotellet väntar till den 15 december.',
     'Du behöver inte vänta på snön. I september och oktober sammanfaller höstfärgerna med de första norrskensnätterna, och det finns fortfarande lediga rum. Från juni till mitten av juli går solen inte ner, och norrsken syns inte alls. Under ett glastak på sommaren ser du midnattssolen i stället. Det är en upplevelse i sig, men förmodligen inte den du kom för.',
   ],
 
-  tableH2: 'Anläggningarna: område, flygplats och rumstyp',
+  tableH2: 'Anläggningarna efter område och rumstyp',
   tableIntro:
     'Tabellen visar de 11 anläggningar som sajten länkar till via sin bokningspartner. Avsnitten nedan går igenom dem område för område.',
   tableHeaders: { name: 'Anläggning', area: 'Område', airport: 'Närmaste flygplats', feature: 'Rum', book: 'Boka' },
@@ -149,7 +149,7 @@ const sv: GlassIgloosCopy = {
   areas: {
     rovaniemi: {
       eyebrow: 'För en kort resa',
-      title: 'Runt Rovaniemi: nära flygplatsen',
+      title: 'Igloor runt Rovaniemi, nära flygplatsen',
       intro:
         'Rovaniemi flygplats (RVN) ligger 10 km från stadens centrum. En igloo runt Rovaniemi är det rimliga valet om resan är kort, om du också vill se Jultomtens by eller om du vill lägga så lite tid som möjligt på transfer.',
       properties: [
@@ -173,7 +173,7 @@ const sv: GlassIgloosCopy = {
     },
     north: {
       eyebrow: 'Om mörk himmel är viktigast',
-      title: 'Saariselkä, Ivalo och Inari: åk norrut',
+      title: 'Åk norrut till Saariselkä, Ivalo och Inari',
       intro:
         'Ivalo flygplats (IVL) ligger 25 km från Saariselkä och 11 km från Ivalo centrum. Inari ligger längre norrut: Wilderness Hotels anger cirka 45 minuter från flygplatsen till sina hotell i Inari och Nellim. Dagsljussiffrorna i vår guide månad för månad gäller Rovaniemi (66,5° N), och vintern i Saariselkä och Inari är ännu mörkare. Är norrskenet huvudskälet till resan är det därför du ska åka norrut.',
       properties: [
@@ -206,7 +206,7 @@ const sv: GlassIgloosCopy = {
     },
     levi: {
       eyebrow: 'Om du också vill åka skidor',
-      title: 'Levi: backarna på dagen, glastaket på natten',
+      title: 'Levi, backar på dagen och glastak på natten',
       intro:
         'Kittilä flygplats (KTT) ligger 15 km från Levi. Välj Levi när skidåkningen är huvudsaken och igloon är guldkanten på slutet.',
       properties: [
@@ -226,8 +226,8 @@ const sv: GlassIgloosCopy = {
     },
   },
 
-  questionsEyebrow: 'Så väljer du',
-  questionsH2: 'Vilket område: tre frågor',
+  questionsEyebrow: '',
+  questionsH2: 'Tre frågor som avgör området',
   questionsIntro: 'Med de tre områdena framför dig handlar valet om tre frågor.',
   questions: [
     {
@@ -251,8 +251,8 @@ const sv: GlassIgloosCopy = {
     linkLabel: 'Stugor i finska Lappland per område',
   },
 
-  accessEyebrow: 'Resan dit',
-  accessH2: 'Så tar du dig dit: flyg, nattåg och transfer',
+  accessEyebrow: '',
+  accessH2: 'Så tar du dig dit med flyg eller nattåg',
   access: [
     [
       'Iglooanläggningarna på den här sidan nås via tre flygplatser: Rovaniemi (RVN), Kittilä (KTT) för Levi och Ivalo (IVL) för Saariselkä och Inari. Rovaniemi har flyg från Helsingfors året runt. På vintern har alla tre flygplatserna dessutom direktflyg från flera europeiska städer, och linjerna ändras från år till år, så kolla vad som gäller från din egen flygplats.',
@@ -268,7 +268,7 @@ const sv: GlassIgloosCopy = {
   ],
 
   itinerariesEyebrow: 'Planering',
-  itinerariesH2: 'Exempelresor: var igloonätterna passar in',
+  itinerariesH2: 'Var igloonätterna passar in i resan',
   itinerariesIntro:
     'Lägg igloonätterna i resans andra halva, av två skäl: första kvällen är du trött efter resan och orkar mer sällan vara uppe för norrskenet, och de senare nätterna blir en reserv om de första är molniga.',
   itineraries: [
@@ -287,7 +287,7 @@ const sv: GlassIgloosCopy = {
   ],
 
   inclusionsEyebrow: 'Samma natt, olika pris',
-  inclusionsH2: 'Vad som ingår i priset: middag, transfer, bastu',
+  inclusionsH2: 'Ingår middag, transfer och bastu i priset?',
   inclusionsBody: [
     'Exempel som vi kunde bekräfta på anläggningarnas egna webbplatser: Kakslauttanen säljer ett vinterpris med frukost och middag. På Kakslauttanen ingår privat flygplatstransfer bara i priset för Luxury Kelo-Glass Igloo, och i Wilderness Hotel Muotkas paket Aurora Adventure Break på tre nätter ingår transfer från Ivalo flygplats. I snörummen på Arctic SnowHotel ingår sovsäckar gjorda för extrem kyla.',
     'Vad som ingår beror på prisalternativet, inte bara på anläggningen. Tre saker är värda att kolla innan du bokar:',
@@ -310,7 +310,7 @@ const sv: GlassIgloosCopy = {
     'Vi ställer medvetet inte upp de här tre i en fast tabell: de ändras med varje prisalternativ, och en fast tabell skulle bli inaktuell snabbare än anläggningarnas egna sidor. Bekräfta alltid på anläggningens bokningssida.',
 
   bookingEyebrow: 'Timing',
-  bookingH2: 'När du ska boka: 8–12 månader i förväg inför toppveckorna',
+  bookingH2: 'Boka toppveckorna 8–12 månader i förväg',
   bookingIntro:
     'Inför toppveckorna bokas Kakslauttanen och Levin Iglut 8–12 månader i förväg. Redan i november har igloorna för följande vinters toppveckor börjat fyllas, så urvalet krymper långt före årsskiftet. Utifrån vår guide månad för månad:',
   bookingRows: [

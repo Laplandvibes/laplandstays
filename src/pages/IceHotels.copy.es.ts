@@ -32,7 +32,7 @@ const es: IceHotelsCopy = {
     'En el invierno 2026–27 hay tres lugares de la Laponia finlandesa donde se puede dormir en una habitación construida con nieve: el Arctic SnowHotel, cerca de Rovaniemi; SnowVillage, cerca de Ylläs; y los iglús de nieve de Lucky Ranch, cerca de Pyhä. El hotel de hielo más conocido, el ICEHOTEL, está en Suecia. Esta página explica qué incluye cada noche y qué lugares se pueden visitar sin alojarse en ellos.',
   heroAlt: 'Una suite de nieve del Arctic SnowHotel, cerca de Rovaniemi: una cama con mantas de piel entre esculturas de hielo y un ave con las alas abiertas tallada en la pared de nieve',
 
-  staysEyebrow: 'Invierno 2026–27',
+  staysEyebrow: 'Hoteles de nieve en Laponia',
   staysH2: 'Dónde dormir en la nieve',
   staysIntro:
     'Los tres se reconstruyen cada invierno, así que las habitaciones, las temáticas y las fechas cambian de un año a otro. Lo que sigue es lo que cada lugar anuncia en su propia web para la próxima temporada.',

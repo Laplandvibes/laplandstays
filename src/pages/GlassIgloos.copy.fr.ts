@@ -61,14 +61,14 @@ const fr: GlassIgloosCopy = {
   kidsNote:
     'Avec des enfants, c’est l’hôtel de neige qu’il faut regarder de près : Arctic SnowHotel déconseille la nuit dans ses chambres de neige aux enfants de moins de 5 ans. Les igloos de verre sont des chambres chauffées, mais les limites d’âge et la possibilité pour un enfant de partager le lit varient d’un resort à l’autre : renseignez-vous au moment de réserver.',
 
-  seasonEyebrow: 'Saison',
-  seasonH2: 'La saison des igloos de verre commence avec l’obscurité, pas avec la neige',
+  seasonEyebrow: 'La saison commence avec l’obscurité',
+  seasonH2: 'Saison des igloos de verre',
   seasonBody: [
     'La saison des igloos de verre suit les nuits noires, pas la neige. Dans le guide mois par mois de ce site, la saison des aurores boréales va de septembre à avril, et certains resorts ouvrent en conséquence : Levin Iglut et les igloos de verre d’Arctic SnowHotel ouvrent tous deux le 1er septembre. Seul l’hôtel de neige attend le 15 décembre.',
     'Inutile d’attendre la neige. En septembre et en octobre, les couleurs d’automne et les premières nuits d’aurores arrivent ensemble, et il reste des disponibilités. De juin à la mi-juillet, le soleil ne se couche pas et les aurores sont totalement invisibles. Sous un toit de verre en été, c’est le soleil de minuit que vous regardez : une expérience en soi, mais sans doute pas celle qui vous amène ici.',
   ],
 
-  tableH2: 'Les resorts : région, aéroport et type de chambre',
+  tableH2: 'Les resorts par région et type de chambre',
   tableIntro:
     'Le tableau recense les 11 resorts vers lesquels ce site renvoie via son partenaire de réservation, regroupés par région dans les sections ci-dessous.',
   tableHeaders: { name: 'Resort', area: 'Région', airport: 'Aéroport le plus proche', feature: 'Chambres', book: 'Réserver' },
@@ -147,7 +147,7 @@ const fr: GlassIgloosCopy = {
   areas: {
     rovaniemi: {
       eyebrow: 'Pour un séjour court',
-      title: 'Autour de Rovaniemi : près de l’aéroport',
+      title: 'Igloos près de Rovaniemi et de l’aéroport',
       intro:
         'L’aéroport de Rovaniemi (RVN) est à 10 km du centre-ville. Un igloo à Rovaniemi ou dans ses environs est le choix logique si votre séjour est court, si vous voulez aussi voir le Village du Père Noël, ou si vous voulez réduire au maximum le temps de transfert.',
       properties: [
@@ -171,7 +171,7 @@ const fr: GlassIgloosCopy = {
     },
     north: {
       eyebrow: 'Si le ciel noir passe avant tout',
-      title: 'Saariselkä, Ivalo et Inari : cap au nord',
+      title: 'Cap au nord, vers Saariselkä, Ivalo et Inari',
       intro:
         'L’aéroport d’Ivalo (IVL) est à 25 km de Saariselkä et à 11 km du centre d’Ivalo. Inari est plus au nord : Wilderness Hotels indique environ 45 minutes entre l’aéroport et ses hôtels d’Inari et de Nellim. Les durées du jour indiquées dans le guide mois par mois de ce site sont celles de Rovaniemi (66,5° N), et l’hiver est encore plus sombre à Saariselkä et à Inari. Si les aurores boréales sont le but principal du voyage, c’est une bonne raison de monter vers le nord.',
       properties: [
@@ -204,7 +204,7 @@ const fr: GlassIgloosCopy = {
     },
     levi: {
       eyebrow: 'Si vous voulez aussi skier',
-      title: 'Levi : les pistes le jour, le toit de verre la nuit',
+      title: 'Levi, ski le jour et toit de verre la nuit',
       intro:
         'L’aéroport de Kittilä (KTT) est à 15 km de Levi. Choisissez Levi si le ski est au cœur du programme et l’igloo, le plaisir de fin de séjour.',
       properties: [
@@ -224,8 +224,8 @@ const fr: GlassIgloosCopy = {
     },
   },
 
-  questionsEyebrow: 'Comment choisir',
-  questionsH2: 'Quelle région : trois questions',
+  questionsEyebrow: '',
+  questionsH2: 'Trois questions pour choisir la région',
   questionsIntro: 'Une fois les trois régions sous les yeux, le choix se résume à trois questions.',
   questions: [
     {
@@ -249,8 +249,8 @@ const fr: GlassIgloosCopy = {
     linkLabel: 'Chalets en Laponie par région',
   },
 
-  accessEyebrow: 'Accès',
-  accessH2: 'Y aller : vols, train de nuit et transferts',
+  accessEyebrow: '',
+  accessH2: 'Accès en avion ou en train de nuit',
   access: [
     [
       'Les resorts à igloos présentés sur cette page sont desservis par trois aéroports : Rovaniemi (RVN), Kittilä (KTT) pour Levi et Ivalo (IVL) pour Saariselkä et Inari. Rovaniemi est reliée à Helsinki par avion toute l’année. En hiver, les trois aéroports reçoivent aussi des vols directs depuis plusieurs villes européennes, et les lignes changent d’une année à l’autre : vérifiez les vols depuis votre aéroport de départ.',
@@ -266,7 +266,7 @@ const fr: GlassIgloosCopy = {
   ],
 
   itinerariesEyebrow: 'Organisation',
-  itinerariesH2: 'Exemples de séjours : où placer les nuits en igloo',
+  itinerariesH2: 'Où placer les nuits en igloo dans le séjour',
   itinerariesIntro:
     'Placez les nuits en igloo dans la seconde moitié du séjour, pour deux raisons : le premier soir, la fatigue du voyage vous donne moins envie de veiller pour les aurores, et les nuits suivantes offrent une seconde chance si les premières sont nuageuses.',
   itineraries: [
@@ -285,7 +285,7 @@ const fr: GlassIgloosCopy = {
   ],
 
   inclusionsEyebrow: 'Même nuit, autre tarif',
-  inclusionsH2: 'Ce que comprend le tarif : dîner, transferts, sauna',
+  inclusionsH2: 'Dîner, transferts et sauna inclus ?',
   inclusionsBody: [
     'Exemples que nous avons pu vérifier sur les sites des resorts : Kakslauttanen propose un tarif d’hiver avec petit-déjeuner et dîner inclus. À Kakslauttanen, les transferts privés depuis l’aéroport ne sont inclus que dans le prix du Luxury Kelo-Glass Igloo, et le séjour Aurora Adventure Break de trois nuits du Wilderness Hotel Muotka comprend les transferts depuis l’aéroport d’Ivalo. Dans les chambres de neige d’Arctic SnowHotel, les sacs de couchage conçus pour le froid extrême sont fournis avec la chambre.',
     'Ce que comprend un tarif dépend de la formule réservée, pas seulement du resort. Trois points méritent d’être vérifiés avant de réserver :',
@@ -307,8 +307,8 @@ const fr: GlassIgloosCopy = {
   inclusionsNote:
     'Nous ne mettons volontairement pas ces trois points dans un tableau figé : ils changent avec chaque formule tarifaire, et un tableau figé serait périmé avant les pages des resorts eux-mêmes. Vérifiez toujours sur la page de réservation du resort.',
 
-  bookingEyebrow: 'Calendrier',
-  bookingH2: 'Quand réserver : 8 à 12 mois à l’avance pour les semaines les plus demandées',
+  bookingEyebrow: 'Semaines les plus demandées',
+  bookingH2: 'Réservez 8 à 12 mois à l’avance',
   bookingIntro:
     'Pour les semaines les plus demandées, Kakslauttanen et Levin Iglut se réservent 8 à 12 mois à l’avance. Dès novembre, les igloos commencent à se remplir pour les semaines les plus demandées de l’hiver suivant : le choix se réduit donc bien avant le passage à la nouvelle année. D’après le guide mois par mois de ce site :',
   bookingRows: [

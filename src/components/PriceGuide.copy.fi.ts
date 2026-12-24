@@ -2,7 +2,7 @@
 import type { PriceGuideCopy } from './PriceGuide.copy.en'
 
 const copy: PriceGuideCopy = {
-  eyebrow: 'Hintataso',
+  eyebrow: 'Lapin majoituksen hintataso',
   heading: 'Majoitustyypit kalleimmasta edullisimpaan',
   lead: 'Revontulet lasikaton läpi, sauna valmiiksi lämmitettynä ja aamulla lumihiljainen metsä ikkunan takana. Viisi erilaista Lapin yötä järjestyksessä kerran elämässä -luokasta arkiseen, ja kunkin luokan kohteet. Yön hinta heittelee kauden ja viikon mukaan, joten se tulee varaussivulta omille päivillesi.',
   scale: { low: 'Edullisempi', high: 'Kalliimpi' },

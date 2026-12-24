@@ -8,58 +8,62 @@ const copy: PageCopy = {
   "ui": {
     "eyebrow": "Toimitus",
     "h1": "Toimituspolitiikka",
-    "intro": "Periaatteet, joiden mukaan LaplandStays toimii. Mistä hinnat tulevat, miten kumppanuussuhteita käsitellään, mitä tapahtuu, kun jokin on väärin.",
+    "intro": "Näiden periaatteiden mukaan LaplandStays toimii. Täältä näet, mistä hinnat tulevat, miten saamme tulomme ja mitä tapahtuu, kun jokin on väärin.",
     "principlesEyebrow": "Neljä periaatetta",
     "principlesH2": "Mitä voit odottaa",
     "principles": [
       {
-        "title": "Tarkistetut hinnat joka kausi",
-        "body": "Tämä sivusto ei ilmoita omia yöhintoja. Jokainen lukijan näkemä hinta tulee operaattorin omalta varaussivulta tai varauskumppaneiltamme lukijan valitsemille päiville, koska artikkeliin kopioitu hinta on viikon päästä vanha. Kun kohde on loppuunmyyty huippuviikoille, sivu sanoo niin etukäteen sen sijaan, että ohjaisi lukijat nollahakuun."
+        "title": "Hinta varauspalvelusta",
+        "body": "Emme kirjoita omia yöhintoja. Jokainen hinta, jonka näet, tulee majoituspaikan tai varauskumppanimme sivulta valitsemillesi päiville, koska artikkeliin kopioitu hinta on viikon päästä vanha."
       },
       {
-        "title": "Nimettyjä kohteita, ei \"premium-5-tähtiä\"",
-        "body": "Viittaukset Kakslauttanen Arctic Resortiin, Levin Iglutiin, Star Arcticiin, Aurora Village Ivaloon, Wilderness Hotel Nellimiin ja Muotkaan, Apukka Resortiin, Arctic TreeHouse Hoteliin, Nova Skylandiin, Lapland Hotelsiin (Levi/Ylläs), Harrinivaan ja Northern Lights Ranchiin, nimellä, syvälinkein. Ei nimetöntä \"luksusmökkiä\" mainitsematta kumpaa."
+        "title": "Paikat nimeltä",
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim ja Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels ja Harriniva. Kerromme aina, mitä paikkaa tarkoitamme, emmekä puhu vain luksusmökistä."
       },
       {
-        "title": "Kumppanuusriippumattomuus",
-        "body": "LaplandStays ansaitsee kumppanuusprovision varauksista, jotka tehdään kumppanilinkkien kautta (hotellit Sembon (Adtraction) ja Trip.comin kautta, autot DiscoverCars (Travelpayouts), aktiviteetit GetYourGuide). Provisioaste on samaa luokkaa kaikissa kumppaniohjelmissa, joten se ei vaikuta siihen, mitä suositellaan. Suositellaan myös ei-kumppania (esim. VR junamatkoilla), kun se on oikea vastaus, katso /transport-sivu esimerkkinä."
+        "title": "Provisio ei ratkaise suositusta",
+        "body": "Saamme provision varauksista, jotka tehdään kumppanilinkkiemme kautta. Hotelleissa kumppanit ovat Sembo ja Trip.com, mökeissä Lomarengas, vuokra-autoissa DiscoverCars ja retkissä GetYourGuide. Suosittelemme myös yrityksiä, jotka eivät maksa meille mitään. Esimerkiksi VR:n yöjuna on liikennesivullamme, koska se sopii monelle perheelle."
       },
       {
-        "title": "Korjauksia, ei hiljaisia muokkauksia",
-        "body": "Kun jokin on väärin, se korjataan ja muutos kirjataan sivuston muutoslokiin. Olennaiset muutokset (hintakorjaukset, kohteiden sulkemiset, schema-päivitykset) saavat päiväyksen kyseiseen osioon. Jos huomaat virheen, lähetä sähköpostia info@laplandvibes.com, yleensä vastaus samana päivänä Lapista."
+        "title": "Virheet korjataan",
+        "body": "Kun jokin on väärin, korjaamme sen ja päivitämme sivun alalaitaan kuukauden, jolloin tiedot on tarkistettu. Jos huomaat virheen, kirjoita osoitteeseen info@laplandvibes.com. Vastaamme yleensä samana päivänä."
       }
     ],
-    "sourcesEyebrow": "Mistä data tulee",
+    "sourcesEyebrow": "Mistä tiedot tulevat",
     "sourcesH2": "Lähteet",
-    "sourcesLead": "Kumppanuus on eri asia kuin toimituksellinen sisältö. Kumppanuusprovisio ansaitaan neljästä ensimmäisestä lähteestä, ei kolmesta viimeisestä. Tämä ero ei muuta minne lukijat ohjataan, se muuttaa mikä merkitään maksulliseksi.",
+    "sourcesLead": "Saamme provision Sembosta, Trip.comista, Lomarenkaalta, DiscoverCarsista ja GetYourGuidesta. Muut luettelon lähteet eivät maksa meille mitään.",
     "sources": [
       {
-        "label": "Sembo & Trip.com (hotellikumppanit)",
-        "use": "Reaaliaikainen saatavuus ja kausittaiset \"alkaen\"-hinnat 12 ankkurikohteelle + kaupunki/aluehakuihin."
+        "label": "Sembo ja Trip.com",
+        "use": "Hotellien vapaat huoneet ja hinnat valitsemillesi päiville"
       },
       {
-        "label": "Operaattorien varaussivut",
-        "use": "Suora hintojen tarkistus kun kumppanin tarjonta on epätäydellinen (esim. Kakslauttasen oma varaus, Levin Iglut, Aurora Village)."
+        "label": "Lomarengas",
+        "use": "Vuokramökkien tiedot, kuvat ja vapaat viikot"
       },
       {
-        "label": "DiscoverCars (Travelpayouts)",
-        "use": "Vuokra-autohinnat KTT / RVN / IVL -lentokentiltä ja Helsingin yhdensuuntaisista noudoista."
+        "label": "Majoituspaikkojen omat sivut",
+        "use": "Huoneet, palvelut ja aukiolokaudet"
       },
       {
-        "label": "GetYourGuide-kumppaniohjelma",
-        "use": "Aktiviteettitarjonta Rovaniemellä, Saariselällä, Levillä, Ylläksellä, Inarissa (kun \"Aktiviteetit\"-pintaa lisätään)."
+        "label": "DiscoverCars",
+        "use": "Vuokra-autojen hinnat Lapin lentokentiltä ja Helsingistä"
       },
       {
-        "label": "VR (Suomen rautatiet)",
-        "use": "Helsinki–Rovaniemi-makuujunaaikataulut ja -hinnoittelu. Vain toimituksellinen viittaus, ei kumppanuutta."
+        "label": "GetYourGuide",
+        "use": "Retket ja aktiviteetit majoituksen lähellä"
       },
       {
-        "label": "Ilmatieteen laitos & SpaceWeatherLive",
-        "use": "Revontulitaajuus- ja Kp-indeksiväitteet /when-to-go- ja revontuliaiheisessa tekstissä."
+        "label": "VR",
+        "use": "Helsingin ja Rovaniemen välisen yöjunan aikataulut ja hinnat"
       },
       {
-        "label": "Visit Finland ja Lapin alueellinen matkailu",
-        "use": "Suorien lentoreittien ja kausittaisten avauspäivien tarkistus."
+        "label": "Ilmatieteen laitos ja SpaceWeatherLive",
+        "use": "Revontulien yleisyys ja ennusteet"
+      },
+      {
+        "label": "Visit Finland ja Lapin matkailualueet",
+        "use": "Suorat lentoreitit ja kausien avauspäivät"
       }
     ],
     "sourceLabel": "Lähde",
@@ -67,16 +71,16 @@ const copy: PageCopy = {
     "reviewerEyebrow": "Kuka ylläpitää",
     "reviewerH2": "LaplandStaysin takana",
     "reviewerRole": "Toimittaja · Ylläpitäjä · LaPeso Oy",
-    "reviewerBody1": "Vesa pyörittää LaPeso Oy:tä Suomen Lapista käsin ja toimittaa LaplandStaysin sekä laajempaa #LaplandVibes-ekosysteemiä. Jokainen tämän sivuston sivu on Vesan tarkistama ennen julkaisua ja joka neljännes hintojen muutosten varalta. Toimituskysymykset, kumppanuustiedustelut ja korjaukset hoituvat osoitteessa",
-    "reviewerBody2": "yleensä vastaus samana päivänä Lapista.",
+    "reviewerBody1": "Vesa Pesola on LaPeso Oy:n perustaja ja vastaa LaplandStaysin ja muiden LaplandVibes-verkoston sivustojen sisällöstä. Kysymykset, kumppanuudet ja korjaukset voi lähettää osoitteeseen",
+    "reviewerBody2": "vastaamme yleensä samana päivänä.",
     "corrEyebrow": "Jos jokin on väärin",
     "corrH2": "Korjausprosessi",
-    "corrP1": "Matkadata muuttuu. Hinnat liikkuvat, kohteet sulkeutuvat, lentoreitit lakkautetaan. Kun julkaistu tieto ei enää pidä paikkaansa, on parempi kuulla siitä kuin että lukija menettäisi päivänsä sen takia.",
-    "corrP2Pre": "Näin ilmoitat virheestä. Lähetä sähköpostia ",
-    "corrP2Mid": " sivun URL:n ja virheellisen rivin kanssa. Se kirjataan kohdekohtaiseen statussivulle ja julkinen teksti päivitetään 1–3 päivän sisällä ei-kiireellisille asioille, samana päivänä hintavirheille, jotka voivat vaikuttaa varauksiin.",
-    "corrP3": "Emme tee hiljaisia muokkauksia. Olennaiset korjaukset saavat aina merkinnän sivuston muutoslokiin, päivättynä ja kuvattuna.",
+    "corrP1": "Matkailutieto muuttuu. Hinnat nousevat ja laskevat, paikkoja suljetaan ja lentoreittejä lopetetaan. Kun jokin tieto ei enää pidä paikkaansa, haluamme kuulla siitä ennen kuin se pilaa kenenkään matkan.",
+    "corrP2Pre": "Lähetä sivun osoite ja virheellinen kohta sähköpostilla osoitteeseen ",
+    "corrP2Mid": ". Korjaamme väärän hinnan samana päivänä ja muut virheet 1–3 päivässä.",
+    "corrP3": "Jokaisen sivun alalaidassa lukee kuukausi, jolloin tiedot on viimeksi tarkistettu.",
     "readOnH2": "Lue lisää",
-    "readOnLead": "Muut politiikka- ja viitesivut, jotka täydentävät kokonaiskuvan.",
+    "readOnLead": "Muut sivut, joilla kerrotaan, miten toimimme.",
     "aboutLink": "Tietoa LaplandStaysistä",
     "termsLink": "Käyttöehdot",
     "privacyLink": "Tietosuojaseloste",

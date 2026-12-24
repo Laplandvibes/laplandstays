@@ -9,10 +9,10 @@ const copy: Copy = {
     bestTimeLabel: 'Paras aika varata seuraava talvi on loppukesä',
     statsLabel: '5 kohdetta · yli 12 tarkistettua ankkurikohdetta',
     trust: [
-      { title: 'Tarkistetut hinnat', body: 'Hinnat tarkistetaan operaattorien sivuilta, ei paisuteltuja "alkaen"-hintoja, ei piilolisämaksuja.' },
-      { title: 'Maksuton peruutus', body: 'Useimmilla mökeillä ja päivillä on peruutusikkuna. Jokainen kohde näyttää määräajan.' },
-      { title: 'Välitön vahvistus', body: 'Varaa suoraan kumppanimme Sembon kautta. Päivät lukitaan heti kun maksu menee läpi.' },
-      { title: 'Paikallinen opastus', body: 'Lähetä sähköpostia ennen varausta. Vastaukset tulevat Lapista, yleensä samana päivänä.' },
+      { title: 'Hinta omille päivillesi', body: 'Näet hinnan aina varauspalvelusta valitsemillesi päiville. Emme kirjoita tänne hintoja, jotka vanhenevat.' },
+      { title: 'Peruutusehdot näkyvissä', body: 'Monessa kohteessa voi peruuttaa maksutta määräpäivään asti. Ehdot näkyvät varauspalvelussa ennen maksua.' },
+      { title: 'Välitön vahvistus', body: 'Varaat suoraan kumppanimme Sembon kautta ja saat vahvistuksen heti, kun maksu on mennyt läpi.' },
+      { title: 'Kysy ennen varausta', body: 'Etkö ole varma, mikä paikka sopii sinulle? Kirjoita osoitteeseen info@laplandvibes.com. Vastaamme yleensä samana päivänä.' },
     ],
     seasonAnchors: [
       { label: 'Lasi-iglut', value: 'Varaa 8–12 kk etukäteen', sub: 'Kakslauttanen / Levin Iglut' },

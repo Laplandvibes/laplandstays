@@ -1,8 +1,8 @@
 import type { Copy } from './AmenitiesShowcase.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Wat in de kamer hoort',
-    h2: 'Zes filters die de reis bepalen',
+    eyebrow: 'Wat bij het verblijf hoort',
+    h2: 'Zes dingen die de reis bepalen',
     lead: 'Gebruik deze als zoekfilters, niet als verlanglijst. Elk wijst u op de accommodatiecategorieën waarin de voorziening écht standaard is, en op de aanbieders die haar zichtbaar vermelden.',
     lookForLabel: 'Te vinden bij',
     cta: 'Beschikbare accommodaties bekijken',

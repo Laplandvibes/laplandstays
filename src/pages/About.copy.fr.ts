@@ -9,58 +9,58 @@ const copy: PageCopy = {
     "eyebrow": "À propos",
     "h1": "À propos de LaplandStays",
     "heroAlt": "Bouleaux chargés de neige devant un ciel doré d'hiver à Saariselkä, en Laponie finlandaise, des épicéas en contrebas",
-    "intro": "LaplandStays est l'annuaire d'hébergements dont l'opérateur rêvait quand des amis lui demandaient où loger.",
+    "intro": "LaplandStays est le guide d'hébergement que nous aurions aimé avoir quand des amis nous demandaient où loger en Laponie.",
     "missionEyebrow": "Pourquoi ce site existe",
     "missionH2": "Un guide honnête sur où dormir en Laponie",
-    "missionP1": "LaplandStays est un petit guide centré sur des adresses nommées. Il n'affiche aucun tarif à la nuit de son cru, parce qu'un tarif tapé dans une page est périmé la semaine suivante, et vous dit quand une chambre est complète 12 mois à l'avance.",
-    "missionP2": "C'est un média éditorial, pas une plateforme de réservation. Quand vous cliquez vers l'un des partenaires de réservation, le contrat se noue entre vous et eux, réservations et paiements sont traités chez eux. Une commission d'affiliation est perçue sur les réservations passées via ces liens, mais le taux est similaire dans tout le programme partenaire, ce qui n'a donc aucune influence sur ce qui est recommandé.",
+    "missionP1": "LaplandStays est un petit guide qui nomme les lieux dont il parle. Nous n'affichons aucun prix à la nuit, car un prix écrit sur une page est périmé au bout d'une semaine. En revanche, nous vous disons quels établissements se remplissent des mois à l'avance.",
+    "missionP2": "Nous sommes un guide, pas un service de réservation. Quand vous passez chez un partenaire de réservation, le contrat est conclu avec lui, et c'est lui qui gère la réservation et le paiement. Nous touchons une commission sur les réservations faites depuis nos liens. Elle n'augmente pas votre prix et ne décide pas de ce que nous recommandons.",
     "opEyebrow": "Opérateur",
     "opH2": "LaPeso Oy",
     "opCards": [
       {
-        "title": "Basée en Finlande",
-        "body": "LaPeso Oy est enregistrée en Finlande et opère depuis la Laponie finlandaise. Le même lieu que celui dont parle le guide."
+        "title": "Une entreprise finlandaise",
+        "body": "LaplandStays est publié par LaPeso Oy, qui gère aussi les autres sites du réseau LaplandVibes consacrés à la Laponie."
       },
       {
         "title": "Comment nous joindre",
-        "bodyPre": "Corrections éditoriales, partenariats, presse :",
-        "emailNote": "réponse en général le jour même."
+        "bodyPre": "Envoyez vos corrections, propositions de partenariat et questions de presse à",
+        "emailNote": "nous répondons généralement le jour même."
       },
       {
-        "title": "Standards éditoriaux",
-        "bodyPre": "Aucun tarif à la nuit n'est affiché ici : le prix vient de la page de réservation de l'opérateur, pour vos dates. Pas de statistiques inventées. Les liens d'affiliation portent l'attribut rel ",
-        "codeWord": "sponsored",
-        "bodyMid": " requis par l'UE. Voir les ",
-        "termsLink": "Conditions",
-        "bodyEnd": " §3."
+        "title": "Notre façon de travailler",
+        "bodyPre": "Le prix vient toujours du service de réservation, pour vos propres dates, et nous n'inventons aucun chiffre. Les liens partenaires sont signalés, et l'article 3 des ",
+        "codeWord": "",
+        "bodyMid": "",
+        "termsLink": "Conditions d'utilisation",
+        "bodyEnd": " explique leur fonctionnement."
       },
       {
-        "title": "Ce qui est couvert",
-        "body": "Igloos de verre, chalets au bord du lac, chalets ski-in, lodges signés et hôtels de Laponie dans cinq destinations (Levi, Ylläs, Saariselkä, Inari, Rovaniemi). Saison aurores sept.–avr., soleil de minuit juin–juil."
+        "title": "Ce que couvre le guide",
+        "body": "Igloos de verre, chalets au bord d'un lac, chalets au pied des pistes, lodges design et hôtels dans sept destinations, à savoir Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari et Rovaniemi. Et des chalets à louer dans 16 secteurs."
       }
     ],
-    "principlesEyebrow": "Comment fonctionne la vérification",
-    "principlesH2": "Ce que vous pouvez attendre d'une recommandation LaplandStays",
+    "principlesEyebrow": "Comment nous choisissons",
+    "principlesH2": "Ce que vous pouvez attendre de LaplandStays",
     "principles": [
       {
-        "title": "Hébergements nommés et vérifiés",
-        "body": "Références à Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim et Muotka, Apukka, Arctic TreeHouse, Nova Skyland, Lapland Hotels, Harriniva, nommés, avec liens directs. Pas d'« hébergement 5 étoiles premium » sans préciser lequel."
+        "title": "Des lieux nommés",
+        "body": "Nous donnons toujours le vrai nom de l'établissement, par exemple Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka ou Arctic TreeHouse Hotel. Vous n'avez jamais à deviner de quel cinq étoiles il s'agit."
       },
       {
-        "title": "Prix « à partir de » honnêtes",
-        "body": "Nous n'affichons aucun tarif à la nuit de notre cru : le prix que vous voyez après le clic est celui de l'opérateur, pour les dates que vous choisissez. Si une adresse est complète en semaine de pointe, la page le dit d'emblée au lieu de vous renvoyer vers une recherche à 0 résultat."
+        "title": "Le prix du service de réservation",
+        "body": "Nous n'affichons aucun prix à la nuit de notre cru. En ouvrant un lien, vous voyez le prix du service de réservation pour les dates choisies."
       },
       {
-        "title": "Cadre « idéal pour / à éviter si »",
-        "body": "Les igloos de verre ne sont pas pour les groupes. Les chalets de ski ne sont pas pour les voyageurs venus uniquement pour l'aurore. Chaque catégorie est définie par les voyageurs auxquels elle convient, et ceux auxquels elle ne convient pas, plutôt que de tout vendre à tout le monde."
+        "title": "À qui cela convient, et à qui non",
+        "body": "Un igloo de verre n'est pas fait pour un grand groupe, et un chalet au pied des pistes n'est pas une bonne base si vous venez seulement pour les aurores. Pour chaque type d'hébergement, nous disons à qui il convient et qui devrait chercher ailleurs."
       },
       {
-        "title": "Détail local",
-        "body": "Tarifs de bus depuis KTT (13 €), IVL (15 €), RVN (8 €). Quels fjälls offrent du ski-in/ski-out, quels lacs regardent au nord pour la ligne d'horizon aurores, quels mois sont complets 12 mois à l'avance. Le genre de détail qu'un ami de Rovaniemi mentionnerait."
+        "title": "Les petits détails qui comptent",
+        "body": "La navette de l'aéroport coûte 13 € depuis Kittilä, 15 € depuis Ivalo et 8 € depuis Rovaniemi. Nous vous disons aussi où l'on rentre skis aux pieds, quels lacs s'ouvrent vers le nord et quels mois se remplissent en premier."
       }
     ],
     "ctaH2": "Prêts quand vous l'êtes",
-    "ctaLead": "Commencez par la destination qui correspond à votre séjour, ou parcourez les quatre catégories d'hébergement qui couvrent la quasi-totalité des séjours premium en Laponie.",
+    "ctaLead": "Commencez par la destination qui convient à votre voyage, ou comparez les quatre types d'hébergement.",
     "ctaPrimary": "Voir les types d'hébergement",
     "ctaSecondary": "Quand partir"
   }
