@@ -243,7 +243,7 @@ export default function Igloos() {
       <div className="st-sivu">
         <Ylaosa
           kuva="iglut"
-          alt="Lasi-igluja lumisessa metsässä Lapissa"
+          alt="Lasikattoisia mökkejä lumisessa metsässä Rovaniemellä iltahämärässä"
           murut={<PageBreadcrumb nimi="Iglumajoitus" />}
           ylarivi="Sisältää mainoslinkkejä"
           otsikko="Iglumajoitus Lapissa"
@@ -340,7 +340,7 @@ export default function Igloos() {
                 <img src="/images/partners/lomarengas.png" alt="Lomarengas" width={472} height={150} loading="lazy" decoding="async" className="st-kumppanilogo" />
               </div>
             </div>
-            <OsaKuva kuva={korttikuva('tyyppi-rantamokki')} alt="Hirsimökki mäntyjen keskellä lumisen järven rannalla Kuusamossa, laituri ja vene lumen alla" />
+            <OsaKuva kuva={korttikuva('tyyppi-rantamokki')} alt="Mökki lumisen järven rannalla Lapissa iltahämärässä" />
           </div>
         </Osio>
 

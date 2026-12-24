@@ -21,7 +21,8 @@ import { PAGE_CLUSTERS } from '../i18n/pageClusters'
 import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import type { PageCopy } from './PropertyTypesPage.copy.types'
 import enCopy from './PropertyTypesPage.copy.en'
-import { korttikuva } from '../data/kuvat'
+import { korttikuva, ylakuvaKortissa } from '../data/kuvat'
+import { kuvanPaikka } from '../data/photoCredits'
 import { Nuoli, OsaKuva, Osio, Ylaosa } from '../components/osat/osat'
 import { sido } from '../components/osat/apu'
 
@@ -128,7 +129,7 @@ const categoryMetaFor = (lang: Lang) => [
     concentratedSlugs: ['saariselka', 'levi', 'inari', 'rovaniemi'],
     ctaHref: HOTEL_SEARCH_FOR(lang).auroraGlass,
     ctaSid: 'property_aurora_glass_section_cta',
-    kuva: 'tyyppi-iglu',
+    kuva: ylakuvaKortissa('iglut'),
   },
   {
     id: 'lakeside-cabins',
@@ -137,13 +138,12 @@ const categoryMetaFor = (lang: Lang) => [
       { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'property_lakeside_muotka' },
       { name: 'Apukka Resort', propertyQuery: 'Apukka Resort Rovaniemi', sid: 'property_lakeside_apukka' },
       { name: 'Wilderness Hotel Inari', propertyQuery: 'Wilderness Hotel Inari', sid: 'property_lakeside_wilderness_inari' },
-      { name: 'Lapland Hotels Ounasvaara', propertyQuery: 'Lapland Hotels Ounasvaara', sid: 'property_lakeside_ounasvaara' },
       { name: 'Harriniva (Muonio)', propertyQuery: 'Harriniva', sid: 'property_lakeside_harriniva' },
     ],
     concentratedSlugs: ['inari', 'rovaniemi', 'saariselka'],
     ctaHref: HOTEL_SEARCH_FOR(lang).lakesideCabin,
     ctaSid: 'property_lakeside_cabin_section_cta',
-    kuva: 'tyyppi-rantamokki',
+    kuva: korttikuva('kohde-inari'),
   },
   {
     id: 'mountain-chalets',
@@ -154,12 +154,12 @@ const categoryMetaFor = (lang: Lang) => [
       { name: 'K5 Levi', propertyQuery: 'K5 Levi', sid: 'property_chalet_k5_levi' },
       { name: 'Lapland Hotels Saaga (Ylläs)', propertyQuery: 'Lapland Hotels Saaga', sid: 'property_chalet_saaga' },
       { name: 'Lapland Hotels Ylläskaltio', propertyQuery: 'Lapland Hotels Ylläskaltio', sid: 'property_chalet_yllaskaltio' },
-      { name: 'Harriniva (Muonio)', propertyQuery: 'Harriniva', sid: 'property_chalet_harriniva' },
+      { name: 'Lapland Hotels Ounasvaara', propertyQuery: 'Lapland Hotels Ounasvaara', sid: 'property_chalet_ounasvaara' },
     ],
     concentratedSlugs: ['levi', 'yllas'],
     ctaHref: HOTEL_SEARCH_FOR(lang).mountainChalet,
     ctaSid: 'property_mountain_chalet_section_cta',
-    kuva: 'tyyppi-rinne',
+    kuva: ylakuvaKortissa('ruka'),
   },
   {
     id: 'designer-lodges',
@@ -173,7 +173,7 @@ const categoryMetaFor = (lang: Lang) => [
     concentratedSlugs: ['rovaniemi', 'inari'],
     ctaHref: HOTEL_SEARCH_FOR(lang).designerLodge,
     ctaSid: 'property_designer_lodge_section_cta',
-    kuva: 'tyyppi-puumaja',
+    kuva: korttikuva('muisto-hiljaisuus'),
   },
 ] as const
 
@@ -271,7 +271,7 @@ export default function PropertyTypesPage() {
           return (
             <Osio key={m.id} id={m.id}>
               <div className="st-paneeli st-paneeli--jako st-paneeli--tyyppi">
-                <OsaKuva kuva={korttikuva(m.kuva)} alt={cat.title} />
+                <OsaKuva kuva={m.kuva} alt={kuvanPaikka(m.kuva.src, lang) ?? cat.title} />
                 <div>
                   <h2>{sido(cat.title)}</h2>
                   <div className="st-teksti mt-4"><p>{cat.body}</p></div>

@@ -4,12 +4,12 @@
  * Yhteinen esirenderöijä kirjoittaa H1:ksi titlen. Näkyvä H1 on eri asia (esimerkiksi /fi/destinations/levi/: H1 "Levin majoitus",
  * title "Levin majoitus. Hotellit, mökit ja iglut"), ja tekoälyrobotit lukevat usein vain HTML:n (SEO-asiantuntija 24.12.2026: ero 358
  * sivulla). Otsikot luetaan samoista kielitiedostoista kuin sivu itse, joten erillistä luetteloa ei tarvitse ylläpitää. Ajetaan heti
- * _prerender_routes.mjs:n jälkeen. Kaataa rakennuksen, jos otsikko puuttuu tai sivulla ei ole tasan yhtä H1:tä. Uutisilla ja
- * lakisivuilla on omat esirenderöijänsä.
+ * _prerender_routes.mjs:n jälkeen. Kaataa rakennuksen, jos otsikko puuttuu tai sivulla ei ole tasan yhtä H1:tä. Lakisivuilla
+ * on oma esirenderöijänsä.
  *
  *   node scripts/nakyvat-h1.mjs [dist-kansio]
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import ts from 'typescript';
 
@@ -79,6 +79,15 @@ for (const [kieli, [kansio, paate]] of Object.entries(KIELET)) {
   // Mökkilistat: CabinArea.copy.<kieli>.ts, areas.<alue>.h1
   const alueet = kopio('pages/CabinArea.copy.*.ts', kieli, paate);
   for (const [avainTeksti, h1] of tekstit(alueet, kieli)) { const m = /^\S+ areas\.([a-z-]+)\.h1$/.exec(avainTeksti); if (m) vaihda(`cabins/${m[1]}`, kansio, h1); }
+}
+// Uutislista ja jutut: näkyvä otsikko on kielitiedoston index.h1 ja jutun title, hakutulokseen menee oma seoTitle.
+for (const [kieli, [kansio]] of Object.entries(KIELET)) {
+  const lue = (polku) => JSON.parse(readFileSync(polku, 'utf8'));
+  vaihda('news', kansio, lue(`src/news/i18n/${kieli}.json`).index.h1);
+  for (const juttu of readdirSync('src/news/articles')) {
+    const tiedosto = `src/news/articles/${juttu}/${kieli}.json`;
+    if (existsSync(tiedosto) && existsSync(join(DIST, kansio, 'news', juttu, 'index.html'))) vaihda(`news/${juttu}`, kansio, lue(tiedosto).title);
+  }
 }
 // Suomen iglusivu on oma sivunsa ilman kielitiedostoa.
 const iglut = /otsikko="([^"]+)"/.exec(readFileSync('src/pages/Igloos.tsx', 'utf8').split('<Ylaosa')[1] ?? '')?.[1];

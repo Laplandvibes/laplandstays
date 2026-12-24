@@ -38,9 +38,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'alue-muonio': {
-    place: { latin: "Olos, Muonio" },
+    credit: { author: "Ximonic (Simo Räsänen)", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:A_snowy_landscape_on_Lommoltunturi,_Muonio,_Finland,_2019_January_-_2.jpg" },
+    place: { latin: "Lommoltunturi, Muonio" },
     receipt: {
-      source: "Unsplash", id: "V3gicYepyLw", url: "https://unsplash.com/photos/winter-sunset-over-a-snowy-landscape-V3gicYepyLw", license: "Unsplash License", author: "Oscar Brouchot", date: "julkaistu 2025-03-19",
+      source: "Wikimedia Commons", id: "A snowy landscape on Lommoltunturi, Muonio, Finland, 2019 January - 2.jpg", url: "https://commons.wikimedia.org/wiki/File:A_snowy_landscape_on_Lommoltunturi,_Muonio,_Finland,_2019_January_-_2.jpg", license: "CC BY-SA 3.0", author: "Ximonic (Simo Räsänen)", date: "2019-01-17",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -200,13 +201,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
-  'tyyppi-iglu': {
-    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
-    receipt: {
-      source: "Unsplash", id: "leaml6425xU", url: "https://unsplash.com/photos/a-night-time-scene-of-a-cabin-in-the-woods-leaml6425xU", license: "Unsplash License", author: "Illia Panasenko", date: "julkaistu 2022-01-13",
-      retrieved: '2026-12-25', priceEur: 0,
-    },
-  },
   'tyyppi-rantamokki': {
     receipt: {
       source: "Pexels", id: "pexels:35728990", url: "https://www.pexels.com/photo/35728990/", license: "Pexels License", author: "Ivan Dražić", date: "kuvattu 2026-01-18, julkaistu 2026-01-18",
@@ -221,15 +215,17 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'tyyppi-puumaja': {
+    place: { latin: "Rovaniemi" },
     receipt: {
-      source: "Unsplash", id: "WC8ct970OSc", url: "https://unsplash.com/photos/aurora-borealis-over-snowy-cabin-WC8ct970OSc", license: "Unsplash License", author: "Regard Vrai IDF", date: "julkaistu 2026-10-19",
+      source: "Pexels", id: "pexels:37131466", url: "https://www.pexels.com/photo/37131466/", license: "Pexels License", author: "Mingyang LIU", date: "kuvattu 2026-03-28, julkaistu 2026-04-17",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
   'mukavuus-revontuli': {
-    place: { latin: "Pallas" },
+    credit: { author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Northern_Lights_(40234785864).jpg" },
+    place: { latin: "Ruka, Kuusamo" },
     receipt: {
-      source: "Unsplash", id: "InET0AwCX48", url: "https://unsplash.com/photos/a-cabin-in-the-snow-under-a-green-aurora-bore-InET0AwCX48", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2022-01-31",
+      source: "Wikimedia Commons", id: "Northern Lights (40234785864).jpg", url: "https://commons.wikimedia.org/wiki/File:Northern_Lights_(40234785864).jpg", license: "CC BY-SA 2.0", author: "Timo Newton-Syms", date: "2018-02-22",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -241,37 +237,42 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'muisto-sauna': {
-    place: { latin: "Muonio" },
+    credit: { author: "Ninara", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Kilpisj%C3%A4rvi,_Lapland_(52227839224).jpg" },
+    place: { latin: "Kilpisjärvi, Enontekiö" },
     receipt: {
-      source: "Unsplash", id: "j9H1arwi_ao", url: "https://unsplash.com/photos/cozy-cabin-with-wood-stove-overlooking-a-serene-lake-j9H1arwi_ao", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2025-09-26",
+      source: "Wikimedia Commons", id: "Kilpisjärvi, Lapland (52227839224).jpg", url: "https://commons.wikimedia.org/wiki/File:Kilpisj%C3%A4rvi,_Lapland_(52227839224).jpg", license: "CC BY 2.0", author: "Ninara", date: "2022-06-26",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
   'muisto-taivas': {
-    place: { latin: "Kittilä" },
+    credit: { author: "Javier Casado Tirado", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Aurora_boreal_cerca_de_Enontekio_-_panoramio.jpg" },
+    place: { latin: "Hetta, Enontekiö" },
     receipt: {
-      source: "Unsplash", id: "pNwf0vjFMRo", url: "https://unsplash.com/photos/a-green-and-red-aurora-bore-in-the-night-sky-pNwf0vjFMRo", license: "Unsplash License", author: "Christian Ruehmer", date: "julkaistu 2022-12-26",
+      source: "Wikimedia Commons", id: "Aurora boreal cerca de Enontekio - panoramio.jpg", url: "https://commons.wikimedia.org/wiki/File:Aurora_boreal_cerca_de_Enontekio_-_panoramio.jpg", license: "CC BY-SA 3.0", author: "Javier Casado Tirado", date: "2011-03-12",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
   'varaus-tupa': {
-    place: { latin: "Rovaniemi" },
+    credit: { author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ruka_Log_Cabin_(2166656897).jpg" },
+    place: { latin: "Ruka, Kuusamo" },
     receipt: {
-      source: "Unsplash", id: "_eBT8KCpOOg", url: "https://unsplash.com/photos/white-and-brown-window-curtain-_eBT8KCpOOg", license: "Unsplash License", author: "Robert Tjalondo", date: "julkaistu 2020-03-16",
+      source: "Wikimedia Commons", id: "Ruka Log Cabin (2166656897).jpg", url: "https://commons.wikimedia.org/wiki/File:Ruka_Log_Cabin_(2166656897).jpg", license: "CC BY-SA 2.0", author: "Timo Newton-Syms", date: "2007-12-31",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
   'kausi-revontuli': {
-    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
+    credit: { author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxing_Day_Aurora_(38531273465).jpg" },
+    place: { latin: "Ruka, Kuusamo" },
     receipt: {
-      source: "Unsplash", id: "kV7NcU7oiV4", url: "https://unsplash.com/photos/a-snowy-landscape-with-a-tree-covered-in-snow-and-an-aurora-light-in-the-background-kV7NcU7oiV4", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
+      source: "Wikimedia Commons", id: "Boxing Day Aurora (38531273465).jpg", url: "https://commons.wikimedia.org/wiki/File:Boxing_Day_Aurora_(38531273465).jpg", license: "CC BY-SA 2.0", author: "Timo Newton-Syms", date: "2017-12-26",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
   'kausi-hiihto': {
-    place: { latin: "Kilpisjärvi, Enontekiö" },
+    credit: { author: "Tadeáš Gregor", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Pitsusk%C3%B6ngas_Canyon_-_panoramio.jpg" },
+    place: { latin: "Pihtsusköngäs, Enontekiö" },
     receipt: {
-      source: "Unsplash", id: "55utip-GkRQ", url: "https://unsplash.com/photos/a-man-riding-skis-down-a-snow-covered-slope-55utip-GkRQ", license: "Unsplash License", author: "Taneli Kantanen", date: "julkaistu 2023-08-22",
+      source: "Wikimedia Commons", id: "Pitsusköngas Canyon - panoramio.jpg", url: "https://commons.wikimedia.org/wiki/File:Pitsusk%C3%B6ngas_Canyon_-_panoramio.jpg", license: "CC BY-SA 3.0", author: "Tadeáš Gregor", date: "2010-03-09",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -332,9 +333,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'kohde-saariselka-talvi': {
+    credit: { author: "Nicolas Buffler", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Village_de_Saariselk%C3%A4_Laponie_2019_(46535194454).jpg" },
     place: { latin: "Saariselkä, Inari" },
     receipt: {
-      source: "Unsplash", id: "249eztzqpog", url: "https://unsplash.com/photos/a-person-riding-a-snow-bike-on-a-snowy-surface-249eztzqpog", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2023-01-02",
+      source: "Wikimedia Commons", id: "Village de Saariselkä Laponie 2019 (46535194454).jpg", url: "https://commons.wikimedia.org/wiki/File:Village_de_Saariselk%C3%A4_Laponie_2019_(46535194454).jpg", license: "CC BY-SA 2.0", author: "Nicolas Buffler", date: "2019-02-23",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -384,9 +386,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'mokit-ruka': {
-    place: { latin: "Oulanka, Kuusamo" },
+    credit: { author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Satellite_Dishes_(25221918615).jpg" },
+    place: { latin: "Ruka, Kuusamo" },
     receipt: {
-      source: "Unsplash", id: "mFRlF0eFBWQ", url: "https://unsplash.com/photos/small-wooden-cabin-on-snowy-cliff-overlooking-river-mFRlF0eFBWQ", license: "Unsplash License", author: "Himmel S", date: "julkaistu 2026-02-05",
+      source: "Wikimedia Commons", id: "Satellite Dishes (25221918615).jpg", url: "https://commons.wikimedia.org/wiki/File:Satellite_Dishes_(25221918615).jpg", license: "CC BY-SA 2.0", author: "Timo Newton-Syms", date: "2016-02-23",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -412,9 +415,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'mokit-inari': {
-    place: { latin: "Ravadasjärvi, Inari" },
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Inari" },
     receipt: {
-      source: "Unsplash", id: "ADCCMKJotHE", url: "https://unsplash.com/photos/a-sign-in-the-snow-near-a-cabin-ADCCMKJotHE", license: "Unsplash License", author: "Harri P", date: "julkaistu 2023-03-07",
+      source: "LaplandVibes (oma kuva)", id: "own:20261013_081932", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-13",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
