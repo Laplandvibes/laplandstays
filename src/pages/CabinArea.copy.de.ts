@@ -9,7 +9,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Ferienhäuser und Hütten in Levi auf einer Seite. Blockhütten, Ski-in-Apartments und Villen in Sirkka und Kittilä mit Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Levi Ferienhäuser',
-      intro: 'Lomarengas führt {count} Ferienhäuser rund um Levi, vom Dorf Sirkka bis Kittilä: Blockhütten an den Hängen des Fjälls, Ski-in-Apartments neben den Liften und große Villen für die ganze Gruppe. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
+      intro: 'Lomarengas führt {count} Ferienhäuser rund um Levi, vom Dorf Sirkka bis Kittilä: Blockhütten an den Hängen des Fjälls, Ski-in-Apartments neben den Liften und große Villen für die ganze Gruppe. Jede Karte zeigt Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
     },
     yllas: {
       seo: {
@@ -17,7 +17,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Ferienhäuser und Hütten in Ylläs. Blockhütten, Seehütten und Ski-in-Apartments in Äkäslompolo und Ylläsjärvi mit Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Ylläs Ferienhäuser',
-      intro: 'Lomarengas führt {count} Ferienhäuser rund um Ylläs und seine zwei Dörfer: Äkäslompolo auf der Nordseite des Fjälls und Ylläsjärvi an den Südhängen. Blockhütten an bewaldeten Hängen, Seehütten und Ski-in-Apartments. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
+      intro: 'Lomarengas führt {count} Ferienhäuser rund um Ylläs und seine zwei Dörfer: Äkäslompolo auf der Nordseite des Fjälls und Ylläsjärvi an den Südhängen. Blockhütten an bewaldeten Hängen, Seehütten und Ski-in-Apartments. Jede Karte zeigt Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
       split: {
         nearH2: 'Äkäslompolo, Ylläsjärvi und Umgebung',
         nearNote: 'Ferienhäuser bis zu 10 km von Äkäslompolo oder Ylläsjärvi entfernt.',
@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Ferienhäuser und Hütten in Saariselkä. Blockhütten und Apartments im Dorf und Richtung Kakslauttanen mit Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Saariselkä Ferienhäuser',
-      intro: 'Lomarengas führt {count} Ferienhäuser rund um Saariselkä und den Kaunispää, am Rand des Urho-Kekkonen-Nationalparks. Es ist das nördlichste der vier Skigebiete, die Polarlichtnächte sind hier am dunkelsten. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
+      intro: 'Lomarengas führt {count} Ferienhäuser rund um Saariselkä und den Kaunispää, am Rand des Urho-Kekkonen-Nationalparks. Es ist das nördlichste der vier Skigebiete, die Polarlichtnächte sind hier am dunkelsten. Jede Karte zeigt Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
       split: {
         nearH2: 'Saariselkä und Umgebung',
         nearNote: 'Ferienhäuser im Ort Saariselkä und bis zu 10 km davon entfernt.',
@@ -59,7 +59,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Ferienhäuser und Hütten am Pyhätunturi und in Luosto. Pelkosenniemi, Sodankylä und Kemijärvi mit Personenzahl, Schlafzimmern und Größe für jede Hütte.',
       },
       h1: 'Pyhä und Luosto Ferienhäuser',
-      intro: 'Lomarengas führt {count} Ferienhäuser zwischen den beiden Fjälls Pyhä und Luosto, direkt am Pyhä-Luosto-Nationalpark. Eine ruhigere Alternative zu Levi und Ruka, und vom Flughafen Rovaniemi in unter zwei Stunden erreichbar. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
+      intro: 'Lomarengas führt {count} Ferienhäuser zwischen den beiden Fjälls Pyhä und Luosto, direkt am Pyhä-Luosto-Nationalpark. Eine ruhigere Alternative zu Levi und Ruka, und vom Flughafen Rovaniemi in unter zwei Stunden erreichbar. Jede Karte zeigt Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
     },
     rovaniemi: {
       seo: {

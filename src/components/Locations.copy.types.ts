@@ -21,7 +21,7 @@ export const en = {
       {
         name: 'Levi',
         tagline: 'The heart of Lapland luxury',
-        description: "Finland's biggest ski resort with a walkable village at the foot of the fell. Levi accommodation scatters outward from Lapland Hotels apartments in the centre to ski-in chalets and glass cabins at Levin Iglut, close enough for dinner in town, far enough for dark-sky aurora viewing.",
+        description: "One of the biggest ski resorts in Finland, with a walkable village at the foot of the fell. Levi accommodation scatters outward from Lapland Hotels apartments in the centre to ski-in chalets and glass cabins at Levin Iglut, close enough for dinner in town, far enough for dark-sky aurora viewing.",
         highlights: ['Ski-in chalets', 'Restaurants & nightlife', 'Full safari menu'],
       },
       {

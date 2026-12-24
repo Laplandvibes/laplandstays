@@ -21,7 +21,7 @@ Neither village is a large resort. Pyhä has 15 slopes and Luosto 10, each villa
   highlights: [
     { title: 'Isokuru gorge and its waterfall', body: 'Isokuru, the largest gorge in the park, is 220 m deep. A 17-metre waterfall drops into Pyhänkasteenlampi, a clear pond 12 m deep. Swimming in the pond and going near the falls are both prohibited.' },
     { title: 'Lampivaara Amethyst Mine', body: 'About 5 km from Luosto, this is one of the few gem mines in the world open to visitors, and everyone digs an amethyst of their own. Winter tours run from 1 November 2026 to 18 April 2027. A tour from the Ukko-Luosto car park costs €78 per adult, including the mine’s own transport: private cars are not allowed.' },
-    { title: 'Two ski areas on one chain of fells', body: 'Pyhä has 15 slopes, 9 lifts and a 280 m vertical drop; Luosto has 10 slopes and 4 lifts. Pyhä aims to open on 20 November 2026 and Luosto on 28 November.' },
+    { title: 'Two ski areas on one chain of fells', body: 'Pyhä has 15 slopes, 9 lifts and a 280 m vertical drop. Luosto has 10 slopes and 4 lifts. Pyhä aims to open on 20 November 2026 and Luosto on 28 November.' },
     { title: 'Aurora alert in Luosto', body: 'Luosto has its own aurora sensor with a free real-time alert, and a camera on top of Luosto fell streams the sky around the clock.' },
     { title: 'Old forest on Ukko-Luosto', body: 'On the south-west side of Ukko-Luosto and Lampivaara the forest has never been felled, and the trees are up to 400 years old.' },
     { title: 'The highest summits', body: 'Noitatunturi (540 m) and Ukko-Luosto (514 m) are the highest summits in the chain.' },
@@ -70,7 +70,7 @@ By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from
   transport: [
     { mode: 'plane', label: 'From Rovaniemi Airport (RVN)', detail: 'Rovaniemi is about 115 km from Luosto and, via Kemijärvi, about 130 km from Pyhä.' },
     { mode: 'bus', label: 'Bus to Luosto and Pyhä', detail: 'From Rovaniemi airport, railway station and bus station: four departures a day in winter, two in summer.' },
-    { mode: 'train', label: 'Night train to Kemijärvi', detail: 'From Helsinki; buses run from Kemijärvi station to Pyhä, about 47 km.' },
+    { mode: 'train', label: 'Night train to Kemijärvi', detail: 'From Helsinki. Buses run from Kemijärvi station to Pyhä, about 47 km.' },
     { mode: 'car', label: 'Between the villages', detail: '25 km on road 962, and a bus runs between Pyhä and Luosto.' },
   ],
   carRental: {
@@ -86,7 +86,7 @@ By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from
 
 const fi: DestinationBody = {
   tagline: 'Kaksi tunturikylää Itä-Lapissa 25 km:n päässä toisistaan, Pyhä-Luoston kansallispuiston eri päissä. Kummassakin on omat rinteet.',
-  description: `Pyhä ja Luosto ovat kaksi pientä matkailukylää maantien 962 varrella, 25 km:n päässä toisistaan: Pyhä Pelkosenniemellä ja Luosto Sodankylässä. Niiden välissä kulkee 35 kilometrin tunturiketju. Se on jäänne yhdestä maailman vanhimmista vuorijonoista ja Suomen eteläisin suurtunturialue. Vuodesta 2005 ketju on ollut suojeltu Pyhä-Luoston kansallispuistona, joka syntyi, kun vuonna 1938 perustettua Pyhätunturin kansallispuistoa laajennettiin.
+  description: `Pyhä ja Luosto ovat kaksi pientä matkailukylää maantien 962 varrella, 25 km:n päässä toisistaan, Pyhä Pelkosenniemellä ja Luosto Sodankylässä. Niiden välissä kulkee 35 kilometrin tunturiketju. Se on jäänne yhdestä maailman vanhimmista vuorijonoista ja Suomen eteläisin suurtunturialue. Vuodesta 2005 ketju on ollut suojeltu Pyhä-Luoston kansallispuistona, joka syntyi, kun vuonna 1938 perustettua Pyhätunturin kansallispuistoa laajennettiin.
 
 Kumpikaan kylä ei ole suuri matkailukeskus. Pyhällä on 15 rinnettä ja Luostolla 10, kummassakin kylässä on muutama hotelli, ja muu majoitus on huoneistoja, hirsimökkejä ja lasikattoisia huoneita. Rovaniemeltä Luostolle on noin 115 km, ja talvella bussit kulkevat lentoasemalta molempiin kyliin neljästi päivässä.`,
   facts: [
@@ -96,21 +96,21 @@ Kumpikaan kylä ei ole suuri matkailukeskus. Pyhällä on 15 rinnettä ja Luosto
     { label: 'Rinteet', value: 'Pyhä 15 · Luosto 10' },
   ],
   highlights: [
-    { title: 'Isokuru ja sen putous', body: 'Puiston suurin rotkolaakso Isokuru on 220 metriä syvä. Kirkkaaseen, 12 metriä syvään Pyhänkasteenlampeen laskee 17 metrin putous; lammessa uiminen ja putouksen lähelle meneminen on kielletty.' },
+    { title: 'Isokuru ja sen putous', body: 'Puiston suurin rotkolaakso Isokuru on 220 metriä syvä. Kirkkaaseen, 12 metriä syvään Pyhänkasteenlampeen laskee 17 metrin putous. Lammessa uiminen ja putouksen lähelle meneminen on kielletty.' },
     { title: 'Lampivaaran ametistikaivos', body: 'Noin 5 km Luostolta on yksi maailman harvoista jalokivikaivoksista, joissa voi vierailla, ja jokainen kävijä kaivaa itselleen oman ametistin. Talvikierroksia on 1.11.2026–18.4.2027. Ukko-Luoston pysäköintialueelta kierros maksaa aikuiselta 78 €, ja kaivokselle mennään kaivoksen omalla kyydillä, koska yksityisautoilu ei ole sallittua.' },
-    { title: 'Kaksi hiihtokeskusta samassa tunturiketjussa', body: 'Pyhällä on 15 rinnettä, 9 hissiä ja 280 metrin korkeusero; Luostolla 10 rinnettä ja 4 hissiä. Pyhä aikoo avata rinteensä 20.11.2026 ja Luosto 28.11.2026.' },
+    { title: 'Kaksi hiihtokeskusta samassa tunturiketjussa', body: 'Pyhällä on 15 rinnettä, 9 hissiä ja 280 metrin korkeusero. Luostolla 10 rinnettä ja 4 hissiä. Pyhä aikoo avata rinteensä 20.11.2026 ja Luosto 28.11.2026.' },
     { title: 'Revontulihälytys Luostolla', body: 'Luostolla on oma revontulianturi ja maksuton reaaliaikainen hälytys, ja Luostotunturin laella oleva kamera lähettää taivaasta kuvaa ympäri vuorokauden.' },
     { title: 'Vanha metsä Ukko-Luostolla', body: 'Ukko-Luoston ja Lampivaaran lounaisrinteillä metsää ei ole koskaan hakattu, ja puut ovat jopa 400-vuotiaita.' },
-    { title: 'Korkeimmat huiput', body: 'Noitatunturi kohoaa 540 metriin ja Ukko-Luosto 514 metriin; ne ovat tunturiketjun korkeimmat huiput.' },
+    { title: 'Korkeimmat huiput', body: 'Noitatunturi kohoaa 540 metriin ja Ukko-Luosto 514 metriin. Ne ovat tunturiketjun korkeimmat huiput.' },
   ],
-  whenToGo: `Pyhä tavoittelee rinteiden avaamista 20.11.2026 ja Luosto 28.11.2026; Pyhän kausi jatkuu toukokuun alkuun.
-Tilastollisesti revontulia näkee todennäköisimmin elokuun puolivälistä huhtikuun puoliväliin; Luoston revontulihälytys ja tunturikamera kertovat, milloin kannattaa katsoa taivaalle.
+  whenToGo: `Pyhä tavoittelee rinteiden avaamista 20.11.2026 ja Luosto 28.11.2026. Pyhän kausi jatkuu toukokuun alkuun.
+Tilastollisesti revontulia näkee todennäköisimmin elokuun puolivälistä huhtikuun puoliväliin. Luoston revontulihälytys ja tunturikamera kertovat, milloin kannattaa katsoa taivaalle.
 Ametistikaivoksen talvikierroksia on 1.11.2026–18.4.2027, ja 1.12.–28.3. joka päivä (paitsi 24.12.).`,
   howToGet: `Lennä Rovaniemelle (RVN). Lentoasemalta kulkee bussi Luostolle ja edelleen Pyhälle talvella neljästi ja kesällä kahdesti päivässä.
 Yöjuna kulkee Helsingistä Kemijärvelle, josta on bussiyhteys Pyhälle (noin 47 km).
 Autolla Rovaniemeltä Luostolle on noin 115 km (valtatietä 4 pohjoiseen ja Torvisesta tietä 962) ja Rovaniemeltä Kemijärven kautta Pyhälle noin 130 km. Kylien välillä kulkee myös bussi.`,
   stayTypes: [
-    'Lasikattoisia huoneita ja igluja kummassakin kylässä: taivasta voi katsella sängystä.',
+    'Lasikattoisia huoneita ja igluja kummassakin kylässä. Taivasta voi katsella sängystä.',
     'Tunturihotellit kylien keskustoissa, lähellä rinteitä ja kansallispuiston polkuja.',
     'Hirsimökit ja huoneistot Luoston hirsikylässä ja Pyhän rinteiden ympärillä.',
     'Lomakohteet Pyhäjärven rannalla Pyhätunturin juurella.',
@@ -124,10 +124,10 @@ Autolla Rovaniemeltä Luostolle on noin 115 km (valtatietä 4 pohjoiseen ja Torv
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Keskellä Pyhää: 46 kahden hengen huonetta, viisi superior-huonetta ja yksi panoraamahuone; hintaan sisältyvät aamiainen, sauna ja kuntosali.' },
-        { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Huoneita, joissa on iglumainen lasikatto, keskellä hiihtokeskusta; jokaiseen on oma sisäänkäynti ulkoa.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Osassa mökeistä on lasikatto suoraan sängyn yläpuolella; lisäksi sauna, palju ja kuljetukset Rovaniemen lentoasemalta.' },
-        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Pyhäjärven rannalla kansallispuiston vieressä; Aamu-sviiteissä on tilaa 1–4 hengelle.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Keskellä Pyhää, 46 kahden hengen huonetta, viisi superior-huonetta ja yksi panoraamahuone. Hintaan sisältyvät aamiainen, sauna ja kuntosali.' },
+        { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Huoneita, joissa on iglumainen lasikatto, keskellä hiihtokeskusta. Jokaiseen on oma sisäänkäynti ulkoa.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Osassa mökeistä on lasikatto suoraan sängyn yläpuolella. Lisäksi sauna, palju ja kuljetukset Rovaniemen lentoasemalta.' },
+        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Pyhäjärven rannalla kansallispuiston vieressä. Aamu-sviiteissä on tilaa 1–4 hengelle.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: 'Päärakennuksessa on 17 sviittiä Pyhäjärven rannalla, ja se lämmitetään järvestä saatavalla maalämmöllä.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Hotellihuoneita ja huoneistoja seitsemää eri kokoa, lähellä rinteitä ja kansallispuistoa.' },
       ],
@@ -135,7 +135,7 @@ Autolla Rovaniemeltä Luostolle on noin 115 km (valtatietä 4 pohjoiseen ja Torv
     {
       title: 'Luosto',
       items: [
-        { name: 'Lapland Hotels Luostotunturi', propertyQuery: 'Lapland Hotels Luostotunturi', sid: 'destination_luosto_luostotunturi', note: 'Luoston hirsikylässä kansallispuiston vieressä: hotellihuoneita, huoneistoja ja hirsimökkejä sekä Amethyst Spa.' },
+        { name: 'Lapland Hotels Luostotunturi', propertyQuery: 'Lapland Hotels Luostotunturi', sid: 'destination_luosto_luostotunturi', note: 'Luoston hirsikylässä kansallispuiston vieressä. Hotellihuoneita, huoneistoja ja hirsimökkejä sekä Amethyst Spa.' },
         { name: 'Santa’s Hotel Aurora & Igloos', propertyQuery: 'Santa’s Hotel Aurora & Igloos', sid: 'destination_luosto_aurora', note: 'Jokaisessa hotellihuoneessa on oma sauna. Hotellin yhteydessä on kymmenen lasi-iglua, ja jokaisessa on revontulihälytin.' },
       ],
     },
@@ -146,7 +146,7 @@ Autolla Rovaniemeltä Luostolle on noin 115 km (valtatietä 4 pohjoiseen ja Torv
   ],
   transport: [
     { mode: 'plane', label: 'Rovaniemen lentoasemalta (RVN)', detail: 'Rovaniemeltä Luostolle noin 115 km ja Kemijärven kautta Pyhälle noin 130 km.' },
-    { mode: 'bus', label: 'Bussi Luostolle ja Pyhälle', detail: 'Rovaniemen lentoasemalta, rautatieasemalta ja linja-autoasemalta: talvella neljä lähtöä päivässä, kesällä kaksi.' },
+    { mode: 'bus', label: 'Bussi Luostolle ja Pyhälle', detail: 'Rovaniemen lentoasemalta, rautatieasemalta ja linja-autoasemalta. Talvella neljä lähtöä päivässä, kesällä kaksi.' },
     { mode: 'train', label: 'Yöjuna Kemijärvelle', detail: 'Helsingistä. Kemijärven asemalta on bussiyhteys Pyhälle, noin 47 km.' },
     { mode: 'car', label: 'Kylien välillä', detail: '25 km tietä 962. Pyhän ja Luoston välillä kulkee myös bussi.' },
   ],
@@ -224,7 +224,7 @@ Mit dem Auto sind es von Rovaniemi nach Luosto etwa 115 km (Staatsstraße 4 nach
   transport: [
     { mode: 'plane', label: 'Ab Flughafen Rovaniemi (RVN)', detail: 'Von Rovaniemi sind es etwa 115 km nach Luosto und über Kemijärvi etwa 130 km nach Pyhä.' },
     { mode: 'bus', label: 'Bus nach Luosto und Pyhä', detail: 'Ab Flughafen, Bahnhof und Busbahnhof Rovaniemi: im Winter vier Abfahrten täglich, im Sommer zwei.' },
-    { mode: 'train', label: 'Nachtzug nach Kemijärvi', detail: 'Ab Helsinki; vom Bahnhof Kemijärvi fahren Busse nach Pyhä, etwa 47 km.' },
+    { mode: 'train', label: 'Nachtzug nach Kemijärvi', detail: 'Ab Helsinki. Vom Bahnhof Kemijärvi fahren Busse nach Pyhä, etwa 47 km.' },
     { mode: 'car', label: 'Zwischen den Dörfern', detail: '25 km auf der Straße 962, und zwischen Pyhä und Luosto fährt ein Bus.' },
   ],
   carRental: {
@@ -378,7 +378,7 @@ Med bil är det cirka 115 km från Rovaniemi till Luosto (riksväg 4 norrut, sed
   transport: [
     { mode: 'plane', label: 'Från Rovaniemi flygplats (RVN)', detail: 'Från Rovaniemi är det cirka 115 km till Luosto och, via Kemijärvi, cirka 130 km till Pyhä.' },
     { mode: 'bus', label: 'Buss till Luosto och Pyhä', detail: 'Från Rovaniemi flygplats, järnvägsstationen och busstationen: fyra avgångar om dagen på vintern, två på sommaren.' },
-    { mode: 'train', label: 'Nattåg till Kemijärvi', detail: 'Från Helsingfors; från stationen i Kemijärvi går bussar till Pyhä, cirka 47 km.' },
+    { mode: 'train', label: 'Nattåg till Kemijärvi', detail: 'Från Helsingfors. Från stationen i Kemijärvi går bussar till Pyhä, cirka 47 km.' },
     { mode: 'car', label: 'Mellan byarna', detail: '25 km längs väg 962, och det går en buss mellan Pyhä och Luosto.' },
   ],
   carRental: {
@@ -406,16 +406,16 @@ Ninguno de los dos pueblos es una gran estación. Pyhä tiene 15 pistas y Luosto
   highlights: [
     { title: 'El desfiladero de Isokuru y su cascada', body: 'Isokuru, el mayor desfiladero del parque, tiene 220 m de profundidad. Una cascada de 17 metros cae en el estanque de Pyhänkasteenlampi, de aguas claras y 12 m de profundidad; está prohibido bañarse en el estanque y acercarse a la cascada.' },
     { title: 'Mina de amatistas de Lampivaara', body: 'Una de las pocas minas de gemas del mundo abiertas al público, a unos 5 km de Luosto, y cada visitante extrae su propia amatista. Las visitas de invierno van del 1 de noviembre de 2026 al 18 de abril de 2027; desde el aparcamiento de Ukko-Luosto, la visita cuesta 78 € por adulto, con el transporte de la propia mina, porque no se permiten los coches particulares.' },
-    { title: 'Dos zonas de esquí en la misma cadena de fjäll', body: 'Pyhä tiene 15 pistas, 9 remontes y 280 m de desnivel; Luosto tiene 10 pistas y 4 remontes. Pyhä se propone abrir el 20 de noviembre de 2026 y Luosto, el 28 de noviembre.' },
+    { title: 'Dos zonas de esquí en la misma cadena de fjäll', body: 'Pyhä tiene 15 pistas, 9 remontes y 280 m de desnivel. Luosto tiene 10 pistas y 4 remontes. Pyhä se propone abrir el 20 de noviembre de 2026 y Luosto, el 28 de noviembre.' },
     { title: 'Alerta de auroras en Luosto', body: 'Luosto tiene su propio sensor de auroras con una alerta gratuita en tiempo real, y una cámara en la cima del fjäll Luosto retransmite el cielo en directo día y noche.' },
     { title: 'Bosque antiguo en Ukko-Luosto', body: 'En la ladera suroeste de Ukko-Luosto y Lampivaara nunca se ha talado el bosque, y los árboles tienen hasta 400 años.' },
     { title: 'Las cimas más altas', body: 'Noitatunturi alcanza los 540 m y Ukko-Luosto los 514 m: son las cimas más altas de la cadena.' },
   ],
-  whenToGo: `Pyhä se propone abrir sus pistas el 20 de noviembre de 2026 y Luosto, el 28 de noviembre; la temporada de Pyhä dura hasta principios de mayo.
-Estadísticamente, la aurora boreal es más probable de mediados de agosto a mediados de abril; la alerta de auroras de Luosto y la cámara de la cima le indican cuándo mirar al cielo.
+  whenToGo: `Pyhä se propone abrir sus pistas el 20 de noviembre de 2026 y Luosto, el 28 de noviembre. La temporada de Pyhä dura hasta principios de mayo.
+Estadísticamente, la aurora boreal es más probable de mediados de agosto a mediados de abril. La alerta de auroras de Luosto y la cámara de la cima le indican cuándo mirar al cielo.
 Las visitas de invierno a la mina de amatistas van del 1 de noviembre de 2026 al 18 de abril de 2027, a diario del 1 de diciembre al 28 de marzo (cerrada el 24 de diciembre).`,
   howToGet: `Vuele a Rovaniemi (RVN). Desde el aeropuerto salen autobuses a Luosto que continúan hasta Pyhä, cuatro veces al día en invierno y dos en verano.
-Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi; desde la estación de Kemijärvi salen autobuses a Pyhä, a unos 47 km.
+Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi. Desde la estación de Kemijärvi salen autobuses a Pyhä, a unos 47 km.
 En coche, de Rovaniemi a Luosto hay unos 115 km (carretera 4 hacia el norte y, en Torvinen, la carretera 962), y de Rovaniemi a Pyhä por Kemijärvi, unos 130 km. También hay autobús entre los dos pueblos.`,
   stayTypes: [
     'Habitaciones e iglús con techo de cristal en los dos pueblos, para mirar el cielo desde la cama.',
@@ -432,9 +432,9 @@ En coche, de Rovaniemi a Luosto hay unos 115 km (carretera 4 hacia el norte y, e
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'En el corazón de Pyhä: 46 habitaciones dobles, cinco habitaciones superiores y una habitación panorámica; desayuno, sauna y gimnasio incluidos.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'En el corazón de Pyhä: 46 habitaciones dobles, cinco habitaciones superiores y una habitación panorámica. Desayuno, sauna y gimnasio incluidos.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Habitaciones con techo de cristal en forma de iglú en el centro de la estación de esquí, cada una con entrada propia desde el exterior.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algunas cabañas tienen el techo de cristal justo encima de la cama; sauna, jacuzzi y traslados desde el aeropuerto de Rovaniemi.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algunas cabañas tienen el techo de cristal justo encima de la cama. Sauna, jacuzzi y traslados desde el aeropuerto de Rovaniemi.' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'A orillas del lago Pyhäjärvi, junto al parque nacional; sus Aamu Suites alojan de una a cuatro personas.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suites en el edificio principal, junto al lago Pyhäjärvi, con calefacción geotérmica que se obtiene del propio lago.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Habitaciones de hotel y apartamentos de siete tamaños, cerca de las pistas y del parque nacional.' },
@@ -455,7 +455,7 @@ En coche, de Rovaniemi a Luosto hay unos 115 km (carretera 4 hacia el norte y, e
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Rovaniemi (RVN)', detail: 'Rovaniemi está a unos 115 km de Luosto y, por Kemijärvi, a unos 130 km de Pyhä.' },
     { mode: 'bus', label: 'Autobús a Luosto y Pyhä', detail: 'Desde el aeropuerto, la estación de tren y la estación de autobuses de Rovaniemi: cuatro salidas al día en invierno y dos en verano.' },
-    { mode: 'train', label: 'Tren nocturno a Kemijärvi', detail: 'Desde Helsinki; desde la estación de Kemijärvi salen autobuses a Pyhä, a unos 47 km.' },
+    { mode: 'train', label: 'Tren nocturno a Kemijärvi', detail: 'Desde Helsinki. Desde la estación de Kemijärvi salen autobuses a Pyhä, a unos 47 km.' },
     { mode: 'car', label: 'Entre los dos pueblos', detail: '25 km por la carretera 962, y hay autobús entre Pyhä y Luosto.' },
   ],
   carRental: {
@@ -482,8 +482,8 @@ Nenhum dos dois é uma grande estação de esqui. Pyhä tem 15 pistas e Luosto, 
   ],
   highlights: [
     { title: 'O desfiladeiro Isokuru e a sua cachoeira', body: 'O Isokuru, o maior desfiladeiro do parque, tem 220 m de profundidade. Uma cachoeira de 17 metros cai na lagoa Pyhänkasteenlampi, de água límpida e 12 m de profundidade; é proibido nadar na lagoa e se aproximar da cachoeira.' },
-    { title: 'Mina de ametista de Lampivaara', body: 'Uma das poucas minas de pedras preciosas do mundo abertas a visitantes, a cerca de 5 km de Luosto, onde cada visitante garimpa a sua própria ametista. As visitas de inverno vão de 1º de novembro de 2026 a 18 de abril de 2027; saindo do estacionamento de Ukko-Luosto, a visita custa €78 por adulto, com o transporte da própria mina, porque carros particulares não são permitidos.' },
-    { title: 'Duas áreas de esqui na mesma cadeia de fjäll', body: 'Pyhä tem 15 pistas, 9 teleféricos e 280 m de desnível; Luosto tem 10 pistas e 4 teleféricos. Pyhä pretende abrir em 20 de novembro de 2026 e Luosto, em 28 de novembro.' },
+    { title: 'Mina de ametista de Lampivaara', body: 'Uma das poucas minas de pedras preciosas do mundo abertas a visitantes, a cerca de 5 km de Luosto, onde cada visitante garimpa a sua própria ametista. As visitas de inverno vão de 1º de novembro de 2026 a 18 de abril de 2027. Saindo do estacionamento de Ukko-Luosto, a visita custa €78 por adulto, com o transporte da própria mina, porque carros particulares não são permitidos.' },
+    { title: 'Duas áreas de esqui na mesma cadeia de fjäll', body: 'Pyhä tem 15 pistas, 9 teleféricos e 280 m de desnível. Luosto tem 10 pistas e 4 teleféricos. Pyhä pretende abrir em 20 de novembro de 2026 e Luosto, em 28 de novembro.' },
     { title: 'Alerta de aurora em Luosto', body: 'Luosto tem o seu próprio sensor de aurora, com um alerta gratuito em tempo real, e uma câmera no topo do fjäll Luosto transmite imagens do céu dia e noite.' },
     { title: 'Floresta antiga em Ukko-Luosto', body: 'Na face sudoeste de Ukko-Luosto e Lampivaara, a floresta nunca foi cortada, e as árvores têm até 400 anos.' },
     { title: 'Os picos mais altos', body: 'O Noitatunturi chega a 540 m e o Ukko-Luosto, a 514 m: são os picos mais altos da cadeia.' },
@@ -509,9 +509,9 @@ De carro, de Rovaniemi a Luosto são cerca de 115 km (rodovia 4 rumo ao norte e,
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'No coração de Pyhä: 46 quartos duplos, cinco quartos superiores e um quarto panorâmico; café da manhã, sauna e academia estão incluídos.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'No coração de Pyhä: 46 quartos duplos, cinco quartos superiores e um quarto panorâmico. Café da manhã, sauna e academia estão incluídos.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Quartos com teto de vidro em forma de iglu no centro da estação de esqui, cada um com entrada própria pelo lado de fora.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algumas cabanas têm teto de vidro logo acima da cama; sauna, ofurô e traslados do aeroporto de Rovaniemi.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algumas cabanas têm teto de vidro logo acima da cama. Sauna, ofurô e traslados do aeroporto de Rovaniemi.' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Às margens do lago Pyhäjärvi, ao lado do parque nacional; as suas Aamu Suites acomodam de uma a quatro pessoas.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suítes no lodge principal, junto ao lago Pyhäjärvi, aquecidas com energia geotérmica do lago.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Quartos de hotel e apartamentos em sete tamanhos, perto das pistas e do parque nacional.' },
@@ -532,7 +532,7 @@ De carro, de Rovaniemi a Luosto são cerca de 115 km (rodovia 4 rumo ao norte e,
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Rovaniemi (RVN)', detail: 'Rovaniemi fica a cerca de 115 km de Luosto e, passando por Kemijärvi, a cerca de 130 km de Pyhä.' },
     { mode: 'bus', label: 'Ônibus para Luosto e Pyhä', detail: 'Do aeroporto, da estação ferroviária e da rodoviária de Rovaniemi: quatro saídas por dia no inverno e duas no verão.' },
-    { mode: 'train', label: 'Trem noturno para Kemijärvi', detail: 'De Helsinque; da estação de Kemijärvi saem ônibus para Pyhä, a cerca de 47 km.' },
+    { mode: 'train', label: 'Trem noturno para Kemijärvi', detail: 'De Helsinque. Da estação de Kemijärvi saem ônibus para Pyhä, a cerca de 47 km.' },
     { mode: 'car', label: 'Entre os vilarejos', detail: '25 km pela rodovia 962, e há ônibus entre Pyhä e Luosto.' },
   ],
   carRental: {
@@ -714,16 +714,16 @@ Nessuno dei due villaggi è una grande stazione. Pyhä ha 15 piste e Luosto 10, 
   highlights: [
     { title: 'La gola di Isokuru e la sua cascata', body: 'Isokuru, la gola più grande del parco, è profonda 220 m. Una cascata di 17 metri si getta nel limpido laghetto Pyhänkasteenlampi, profondo 12 m; è vietato fare il bagno nel laghetto e avvicinarsi alla cascata.' },
     { title: 'Miniera di ametiste di Lampivaara', body: "Una delle poche miniere di pietre preziose al mondo aperte ai visitatori, a circa 5 km da Luosto, e ogni visitatore scava la propria ametista. Le visite invernali si svolgono dal 1° novembre 2026 al 18 aprile 2027; dal parcheggio di Ukko-Luosto una visita costa 78 € per adulto, con il trasporto della miniera, perché le auto private non sono ammesse." },
-    { title: 'Due aree sciistiche sulla stessa catena di fjäll', body: 'Pyhä ha 15 piste, 9 impianti e un dislivello di 280 m; Luosto ha 10 piste e 4 impianti. Pyhä punta ad aprire il 20 novembre 2026 e Luosto il 28 novembre.' },
+    { title: 'Due aree sciistiche sulla stessa catena di fjäll', body: 'Pyhä ha 15 piste, 9 impianti e un dislivello di 280 m. Luosto ha 10 piste e 4 impianti. Pyhä punta ad aprire il 20 novembre 2026 e Luosto il 28 novembre.' },
     { title: 'Allerta aurora a Luosto', body: "Luosto ha un proprio sensore per l'aurora con un'allerta gratuita in tempo reale, e una webcam in cima al fjäll Luosto trasmette in diretta le immagini del cielo giorno e notte." },
     { title: "Foresta antica sull'Ukko-Luosto", body: "Sul versante sud-occidentale dell'Ukko-Luosto e del Lampivaara la foresta non è mai stata tagliata, e gli alberi hanno fino a 400 anni." },
     { title: 'Le cime più alte', body: "Il Noitatunturi sale a 540 m e l'Ukko-Luosto a 514 m: sono le cime più alte della catena." },
   ],
-  whenToGo: `Pyhä punta ad aprire le piste il 20 novembre 2026 e Luosto il 28 novembre; la stagione di Pyhä dura fino all'inizio di maggio.
-Statisticamente l'aurora boreale è più probabile da metà agosto a metà aprile; l'allerta aurora di Luosto e la webcam in cima al fjäll Le dicono quando alzare lo sguardo.
+  whenToGo: `Pyhä punta ad aprire le piste il 20 novembre 2026 e Luosto il 28 novembre. La stagione di Pyhä dura fino all'inizio di maggio.
+Statisticamente l'aurora boreale è più probabile da metà agosto a metà aprile. L'allerta aurora di Luosto e la webcam in cima al fjäll Le dicono quando alzare lo sguardo.
 Le visite invernali alla miniera di ametiste si svolgono dal 1° novembre 2026 al 18 aprile 2027, tutti i giorni dal 1° dicembre al 28 marzo (chiusa il 24 dicembre).`,
   howToGet: `Voli per Rovaniemi (RVN). Dall'aeroporto partono bus per Luosto che proseguono fino a Pyhä, quattro volte al giorno in inverno e due in estate.
-In treno, prenda il notturno da Helsinki a Kemijärvi; dalla stazione di Kemijärvi partono bus per Pyhä, a circa 47 km.
+In treno, prenda il notturno da Helsinki a Kemijärvi. Dalla stazione di Kemijärvi partono bus per Pyhä, a circa 47 km.
 In auto, da Rovaniemi a Luosto sono circa 115 km (strada nazionale 4 verso nord, poi la strada 962 a Torvinen) e da Rovaniemi a Pyhä passando per Kemijärvi circa 130 km. Un bus collega anche i due villaggi.`,
   stayTypes: [
     'Camere e igloo con tetto di vetro in entrambi i villaggi, per guardare il cielo dal letto.',
@@ -740,9 +740,9 @@ In auto, da Rovaniemi a Luosto sono circa 115 km (strada nazionale 4 verso nord,
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Nel cuore di Pyhä: 46 camere doppie, cinque camere superior e una camera panoramica; colazione, sauna e palestra sono incluse.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Nel cuore di Pyhä: 46 camere doppie, cinque camere superior e una camera panoramica. Colazione, sauna e palestra sono incluse.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: "Camere con un soffitto di vetro simile a un igloo nel centro della stazione sciistica, ognuna con un proprio ingresso dall'esterno." },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: "Alcuni chalet hanno il tetto di vetro proprio sopra il letto; sauna, vasca idromassaggio e transfer dall'aeroporto di Rovaniemi." },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: "Alcuni chalet hanno il tetto di vetro proprio sopra il letto. Sauna, vasca idromassaggio e transfer dall'aeroporto di Rovaniemi." },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Sulla riva del lago Pyhäjärvi, accanto al parco nazionale; le sue Aamu Suites ospitano da una a quattro persone.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: "17 suite nell'edificio principale accanto al lago Pyhäjärvi, riscaldate con l'energia geotermica del lago." },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: "Camere d'hotel e appartamenti di sette dimensioni diverse, vicino alle piste e al parco nazionale." },
@@ -763,7 +763,7 @@ In auto, da Rovaniemi a Luosto sono circa 115 km (strada nazionale 4 verso nord,
   transport: [
     { mode: 'plane', label: "Dall'aeroporto di Rovaniemi (RVN)", detail: 'Rovaniemi dista circa 115 km da Luosto e, passando per Kemijärvi, circa 130 km da Pyhä.' },
     { mode: 'bus', label: 'Bus per Luosto e Pyhä', detail: "Dall'aeroporto, dalla stazione ferroviaria e dalla stazione degli autobus di Rovaniemi: quattro partenze al giorno in inverno, due in estate." },
-    { mode: 'train', label: 'Treno notturno per Kemijärvi', detail: 'Da Helsinki; dalla stazione di Kemijärvi partono bus per Pyhä, a circa 47 km.' },
+    { mode: 'train', label: 'Treno notturno per Kemijärvi', detail: 'Da Helsinki. Dalla stazione di Kemijärvi partono bus per Pyhä, a circa 47 km.' },
     { mode: 'car', label: 'Tra i due villaggi', detail: '25 km sulla strada 962, e un bus collega Pyhä e Luosto.' },
   ],
   carRental: {
@@ -791,7 +791,7 @@ Geen van beide dorpen is een groot vakantieoord. Pyhä heeft 15 pistes en Luosto
   highlights: [
     { title: 'De kloof Isokuru en de waterval', body: 'Isokuru, de grootste kloof van het park, is 220 m diep. Een waterval van 17 meter stort in het heldere meertje Pyhänkasteenlampi, dat 12 m diep is; zwemmen in het meertje en het naderen van de waterval zijn verboden.' },
     { title: 'Amethistmijn Lampivaara', body: 'Een van de weinige edelsteenmijnen ter wereld die open zijn voor bezoekers, ongeveer 5 km van Luosto, en elke bezoeker graaft er zelf een amethist op. De winterrondleidingen lopen van 1 november 2026 tot 18 april 2027; vanaf de parkeerplaats Ukko-Luosto kost een rondleiding €78 per volwassene, met het eigen vervoer van de mijn, want privéauto’s zijn er niet toegestaan.' },
-    { title: 'Twee skigebieden op één fjällketen', body: 'Pyhä heeft 15 pistes, 9 liften en 280 m hoogteverschil; Luosto heeft 10 pistes en 4 liften. Pyhä mikt op een opening op 20 november 2026, Luosto op 28 november.' },
+    { title: 'Twee skigebieden op één fjällketen', body: 'Pyhä heeft 15 pistes, 9 liften en 280 m hoogteverschil. Luosto heeft 10 pistes en 4 liften. Pyhä mikt op een opening op 20 november 2026, Luosto op 28 november.' },
     { title: 'Noorderlichtalarm in Luosto', body: 'Luosto heeft een eigen noorderlichtsensor met een gratis realtime-alarm, en een camera boven op de fjäll Luosto zendt de hemel de klok rond live uit.' },
     { title: 'Oud bos op Ukko-Luosto', body: 'Op de zuidwestflank van Ukko-Luosto en Lampivaara is het bos nooit gekapt, en de bomen zijn tot 400 jaar oud.' },
     { title: 'De hoogste toppen', body: 'Noitatunturi reikt tot 540 m en Ukko-Luosto tot 514 m: de hoogste toppen van de keten.' },

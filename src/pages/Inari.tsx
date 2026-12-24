@@ -70,7 +70,7 @@ const fi: DestinationBody = {
   tagline: 'Saamelaisten pääkaupunki, Suomen kolmanneksi suurin järvi ja koko Lapin syrjäisimmät mökit.',
   description: `Inari on Suomen saamelaiskulttuurin pääkaupunki ja pinta-alaltaan Suomen suurin kunta. Inarijärvi on 1 040 km², jolla on 3 000 saarta, maan kolmanneksi suurin järvi ja yksi Euroopan kirkkaimmista vesistöistä.
 
-Tämä on syvä pohjoinen. Mökit täällä ovat aidosti syrjäisiä: kymmenen minuutin ajomatka kylästä voi viedä sinut rannalle, jossa muita valoja ei näy 180 asteen horisontissa. SIIDA-museo Inarin kylässä ankkuroi saamelaisperinnön, ja ympäröivä erämaa ulottuu Utsjoen rajan tundraylängöille.`,
+Tämä on syvä pohjoinen. Mökit täällä ovat aidosti syrjäisiä. Kymmenen minuutin ajomatka kylästä voi viedä sinut rannalle, jossa muita valoja ei näy 180 asteen horisontissa. SIIDA-museo Inarin kylässä ankkuroi saamelaisperinnön, ja ympäröivä erämaa ulottuu Utsjoen rajan tundraylängöille.`,
   facts: [
     { label: 'Järven koko', value: '1 040 km²' },
     { label: 'Saaria Inari\u00ADjärvessä', value: '3 000' },
@@ -85,8 +85,8 @@ Tämä on syvä pohjoinen. Mökit täällä ovat aidosti syrjäisiä: kymmenen m
     { title: 'Tundratuntureiden patikointi', body: 'Inarista pohjoiseen puuraja ohenee avoimeen Lapin tunturiin. Kevon ja Utsjoen kesäpatikointi on niin syrjäistä kuin Euroopassa pääsee.' },
     { title: 'Talvinen husky- ja moottorikelkkapääsy', body: 'Inarin ympärillä toimivat tarhat järjestävät järvijää-valjakkoreittejä Inarijärvelle, avara, ei puita, epätavallisen nopea ja hiljainen.' },
   ],
-  whenToGo: `Syyskuun loppu–huhtikuun alku on revontulisesonki; tällä leveysasteella revontuliovaali sijaitsee säännöllisesti suoraan pään yllä.
-Kesäkuun puoliväli–heinäkuun loppu on keskiyön aurinkoa: aurinko ei laske noin kuuteen viikkoon.
+  whenToGo: `Syyskuun loppu–huhtikuun alku on revontulisesonki. Tällä leveysasteella revontuliovaali sijaitsee säännöllisesti suoraan pään yllä.
+Kesäkuun puoliväli–heinäkuun loppu on keskiyön auringon aikaa, eikä aurinko laske noin kuuteen viikkoon.
 Elokuun puoliväli tuo lyhyen, intensiivisen ruskan, punaiset ja oranssit värit tunturilla.`,
   howToGet: `Lennä Ivaloon (IVL), 40 min kuljetus. Suora Helsinki–Ivalo päivittäin, kausittaisia charter-reittejä Iso-Britanniasta ja Keski-Euroopasta.
 Vuokraa auto, parhaat mökit ovat järven rannan sivuteillä ja vaativat yksityistä kulkua.
@@ -109,7 +109,7 @@ Pidemmille erämaamatkoille tie jatkuu Utsjoelle ja Norjan rajalle.`,
     { name: 'Kaikki Inarin majoitukset', href: HOTEL_SEARCH_FOR('fi').inari, sid: 'destination_inari_all_search', note: 'Selaa kaikki Inarin kohteet Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden; talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 50 km / 40 min pohjoiseen Inarin kylälle.' },
+    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden. Talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 50 km / 40 min pohjoiseen Inarin kylälle.' },
     { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Esivarattava tilausajo tai taksi IVL:ltä (~40 min). Ilman varausta kenttäbussi kulkee vain Saariselän suuntaan.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '60–80 € IVL:stä Inarin kylälle. Useimmat premium-kohteet tarjoavat yksityiskuljetuksen.' },
     { mode: 'car', label: 'Ajo Saariselältä', detail: '50 min E75:llä. Helppo päiväretki jos tukikohtana on Saariselkä, moni matkailija jakaa yöt.' },

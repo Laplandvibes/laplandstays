@@ -5,7 +5,7 @@
 export const cabinAreas = {
   "levi": {
     "title": "Levin mökit",
-    "intro": "Levin mökit: 228 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Levin mökit: 228 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Levi star west a, Levi (Kittilä), noin 3 km Leviltä: 12 vierasta, 5 makuuhuonetta, 120 m², 5 tähteä.",
       "Levi secret chalet, Levi (Kittilä), noin 4 km Leviltä: 10 vierasta, 5 makuuhuonetta, 150 m², 5 tähteä.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Ylläksen mökit",
-    "intro": "Ylläksen mökit: 231 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Ylläksen mökit: 231 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 8 vierasta, 2 makuuhuonetta, 127 m², 5 tähteä.",
       "Vanamoinen, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 120 m², 5 tähteä.",
@@ -137,7 +137,7 @@ export const cabinAreas = {
   },
   "ruka": {
     "title": "Rukan ja Kuusamon mökit",
-    "intro": "Rukan ja Kuusamon mökit: Lomarenkaan valikoimassa 252 vuokramökkiä Rukalla ja enintään 10 km:n päässä Rukan kylästä sekä 64 mökkiä kauempana Kuusamon järviseudulla. Jokaisesta mökistä etäisyys Rukalle, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Rukan ja Kuusamon mökit: Lomarenkaan valikoimassa 252 vuokramökkiä Rukalla ja enintään 10 km:n päässä Rukan kylästä sekä 64 mökkiä kauempana Kuusamon järviseudulla. Jokaisesta mökistä etäisyys Rukalle, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Ruka panorama, Ruka (Kuusamo), noin 2 km Rukalta: 14 vierasta, 4 makuuhuonetta, 300 m², 5 tähteä.",
       "Holy lake chalet b, Kuusamo, noin 5 km Rukalta: 10 vierasta, 4 makuuhuonetta, 320 m², 5 tähteä.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Saariselän mökit",
-    "intro": "Saariselän mökit: 293 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Saariselän mökit: 293 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), alle 1 km Saariselältä: 12 vierasta, 6 makuuhuonetta, 254 m², 5 tähteä.",
       "Kairapolanne b, Saariselkä (Inari), alle 1 km Saariselältä: 10 vierasta, 5 makuuhuonetta, 205 m², 5 tähteä.",
@@ -269,7 +269,7 @@ export const cabinAreas = {
   },
   "pyha-luosto": {
     "title": "Pyhän ja Luoston mökit",
-    "intro": "Pyhän ja Luoston mökit: 99 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Pyhän ja Luoston mökit: 99 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Pyhän kivi, Pyhä (Pelkosenniemi), noin 2 km Pyhältä: 14 vierasta, 6 makuuhuonetta, 300 m², 5 tähteä.",
       "Satukero, Pyhä (Pelkosenniemi), noin 2 km Pyhältä: 14 vierasta, 5 makuuhuonetta, 190 m², 5 tähteä.",
@@ -335,7 +335,7 @@ export const cabinAreas = {
   },
   "rovaniemi": {
     "title": "Rovaniemen mökit",
-    "intro": "Rovaniemen mökit: 45 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Rovaniemen mökit: 45 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Petäjä a, Rovaniemi, noin 7 km Rovaniemen keskustasta: 8 vierasta, 2 makuuhuonetta, 84 m², 4 tähteä.",
       "Aihki a, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Kilpisjärven ja Enontekiön mökit",
-    "intro": "Kilpisjärven ja Enontekiön mökit: 57 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Kilpisjärven ja Enontekiön mökit: 57 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Villa northern lights, Raattama (Enontekiö), noin 5 km Raattamasta: 10 vierasta, 3 makuuhuonetta, 200 m², 4 tähteä.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), noin 5 km Kilpisjärveltä: 6 vierasta, 2 makuuhuonetta, 101 m², 4 tähteä.",
@@ -449,7 +449,7 @@ export const cabinAreas = {
   },
   "inari": {
     "title": "Inarin mökit",
-    "intro": "Inarin mökit: 55 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Inarin mökit: 55 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Autumn leaf ivalo, Inari, noin 8 km Ivalosta: 10 vierasta, 3 makuuhuonetta, 130 m², 4 tähteä.",
       "Inarinlahti, Inari, noin 7 km Inarin kylästä: 6 vierasta, 2 makuuhuonetta, 80 m², 4 tähteä.",
@@ -510,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Utsjoen mökit",
-    "intro": "Utsjoen mökit: 22 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Utsjoen mökit: 22 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Mökki tenolla, Utsjoki, noin 5 km Utsjoen kylästä: 7 vierasta, 2 makuuhuonetta, 110 m², 4 tähteä.",
       "Torvokoski, Karigasniemi (Utsjoki), alle 1 km Karigasniemeltä: 6 vierasta, 3 makuuhuonetta, 150 m², 4 tähteä.",
@@ -538,7 +538,7 @@ export const cabinAreas = {
   },
   "salla": {
     "title": "Sallan mökit",
-    "intro": "Sallan mökit: 56 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Sallan mökit: 56 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Lux iii, Sallatunturi (Salla), noin 2 km Sallatunturilta: 10 vierasta, 3 makuuhuonetta, 164 m², 4 tähteä.",
       "Rantahovi, Sallatunturi (Salla), noin 1 km Sallatunturilta: 10 vierasta, 3 makuuhuonetta, 150 m², 4 tähteä.",
@@ -600,7 +600,7 @@ export const cabinAreas = {
   },
   "kemijarvi": {
     "title": "Kemijärven mökit",
-    "intro": "Kemijärven mökit: 38 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Kemijärven mökit: 38 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Majatalo villa, Suomu (Kemijärvi), noin 1 km Suomulta: 10 vierasta, 5 makuuhuonetta, 124 m², 4 tähteä.",
       "Tieva, Suomu (Kemijärvi), noin 1 km Suomulta: 8 vierasta, 3 makuuhuonetta, 99 m², 4 tähteä.",
@@ -644,7 +644,7 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Posion mökit",
-    "intro": "Posion mökit: 26 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Posion mökit: 26 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Posion marski, Posio, noin 6 km Posion keskustasta: 8 vierasta, 2 makuuhuonetta, 102 m², 4 tähteä.",
       "Tykkytie cottage, Posio, noin 5 km Posion keskustasta: 4 vierasta, 1 makuuhuone, 46 m², 4 tähteä.",
@@ -676,7 +676,7 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "Kittilän mökit",
-    "intro": "Kittilän mökit: 22 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Kittilän mökit: 22 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Huvila vielmansavu, Levi (Kittilä), noin 2 km Leviltä: 11 vierasta, 3 makuuhuonetta, 128 m², 4 tähteä.",
       "Tunturi velho, Kittilä, noin 5 km Leviltä: 6 vierasta, 2 makuuhuonetta, 86 m², 4 tähteä.",
@@ -704,7 +704,7 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "Pellon mökit",
-    "intro": "Pellon mökit: 13 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Pellon mökit: 13 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Huvila tornionjoen rannalla, Pello, noin 9 km Pellon keskustasta: 6 vierasta, 2 makuuhuonetta, 100 m², 4 tähteä.",
       "Savutaival, Pello, noin 14 km Pellon keskustasta: 5 vierasta, 91 m², 3 tähteä.",
@@ -723,7 +723,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Sodankylän mökit",
-    "intro": "Sodankylän mökit: 14 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Sodankylän mökit: 14 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Puljunharju, Sodankylä, noin 11 km Sodankylän keskustasta: 5 vierasta, 2 makuuhuonetta, 80 m², 3 tähteä.",
       "Luonnonrauha a, Sodankylä, noin 33 km Sodankylän keskustasta: 6 vierasta, 1 makuuhuone, 80 m², 3 tähteä.",
@@ -743,7 +743,7 @@ export const cabinAreas = {
   },
   "muonio": {
     "title": "Muonion mökit",
-    "intro": "Muonion mökit: 9 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Muonion mökit: 9 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Pirrakoija, Muonio, noin 5 km Olokselta: 8 vierasta, 2 makuuhuonetta, 125 m², 4 tähteä.",
       "Siikaranta, Muonio, noin 5 km Olokselta: 8 vierasta, 2 makuuhuonetta, 95 m², 4 tähteä.",

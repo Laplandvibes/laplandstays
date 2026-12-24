@@ -515,3 +515,10 @@
 :is(.ev-osio:has(> .ev-sisus.st-ads:empty), .ev-osio.st-ads:has(> .ev-sisus:empty)) { display: none; }
 /* Japanin pikkutekstit ja tietorivit katkeavat fraasien välistä kuten otsikot. */
 html:lang(ja) :is(small, dt, dd, .st-kausi, .st-pieni, .ev-ots-johdanto) { word-break: auto-phrase; line-break: strict; }
+
+/* Mökkialueen sivu: listan jälkeen johdannon loppu ja linkki Lomarenkaan omaan listaan. Mökkien määrä näkyy vasta, kun lista on ladattu. */
+.st-lista-loppu { display: grid; gap: 8px; justify-items: start; margin-top: 30px; }
+.st-lista-loppu > p { max-width: 86ch; font-size: 17px; line-height: 1.6; }
+.st-lista-loppu > .ev-linkki { min-height: 44px; }
+.st-sivu[data-lataa] .st-hero :is(.st-levy-johdanto, .ev-nappi--teko) { visibility: hidden; }
+@media (max-width: 639.98px) { .st-hero--pitkaotsikko .st-levy h1 { font-size: clamp(27px, 7.7vw, 31px); line-height: 1.1; } }

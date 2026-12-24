@@ -20,8 +20,8 @@ const fi: IceHotelsCopy = {
   adBadge: 'Sisältää kumppanilinkkejä',
   h1: 'Jäähotellit Lapissa',
   lead:
-    'Talvella 2026–27 Suomen Lapissa voi nukkua lumesta rakennetussa huoneessa kolmessa paikassa: Arctic SnowHotelissa Rovaniemellä, Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
-  heroAlt: 'Arctic SnowHotelin lumisviitti Rovaniemen lähellä: turkispeitteinen sänky jääveistosten keskellä ja lumiseinään kaiverrettu siipensä levittänyt lintu',
+    'Talvella 2026–27 Suomen Lapissa voi nukkua lumesta rakennetussa huoneessa kolmessa paikassa, Arctic SnowHotelissa Rovaniemellä, Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
+  heroAlt: 'Arctic SnowHotelin lumisviitti Rovaniemen lähellä, turkispeitteinen sänky jääveistosten keskellä ja lumiseinään kaiverrettu siipensä levittänyt lintu',
 
   staysEyebrow: 'Talvi 2026–27',
   staysH2: 'Voiko lumessa nukkua?',
@@ -29,7 +29,7 @@ const fi: IceHotelsCopy = {
     'Voi, talvella 2026–27 kolmessa paikassa Suomen Lapissa. Kaikki kolme rakennetaan joka talvi uudelleen, joten huoneet, teemat ja päivät vaihtuvat vuosittain. Kokosimme alle, mitä kohteet kertovat tulevasta kaudesta omilla sivuillaan.',
   arctic: {
     name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi: noin 26 km (30 min) keskustasta ja Joulupukin Pajakylästä, lentoasemalta 40 min',
+    place: 'Lehtoahontie 27, Rovaniemi. Noin 26 km (30 min) keskustasta ja Joulupukin Pajakylästä, lentoasemalta 40 min',
     facts: [
       'Lumihotelli avautuu 15.12.2026, ja kausi jatkuu 31.3. asti.',
       'Lumi- ja jäähotellin sisälämpötila pysyy 0 ja −5 asteen välillä.',
@@ -69,7 +69,7 @@ const fi: IceHotelsCopy = {
   nightEyebrow: 'Ennen varausta',
   nightH2: 'Millainen on yö lumessa?',
   night: [
-    { title: 'Pakkasta koko yön', body: 'Arctic SnowHotelin huoneessa lämpötila pysyy koko yön 0 ja −5 asteen välillä, ja Lucky Ranchin igluissa on aina pakkasta. Kylmä kuuluu asiaan: lämmitetty huone on lasi-iglu, ei lumihotelli.' },
+    { title: 'Pakkasta koko yön', body: 'Arctic SnowHotelin huoneessa lämpötila pysyy koko yön 0 ja −5 asteen välillä, ja Lucky Ranchin igluissa on aina pakkasta. Kylmä kuuluu asiaan. Lämmitetty huone on lasi-iglu, ei lumihotelli.' },
     { title: 'Makuupussi lämmittää', body: 'Arctic SnowHotelilta saat kovaan pakkaseen tarkoitetun makuupussin ja Lucky Ranchilta lämpimän makuupussin ja kuumavesipullon. Omaa makuupussia ei tarvitse tuoda.' },
     { title: 'Lämmin tila on vieressä', body: 'Arctic SnowHotelissa on lämmin Snowhotel Lounge ja sauna, Lucky Ranchilla lämmin tila iglujen vieressä. Jos yö käy liian kylmäksi, pääset lämpimään.' },
     { title: 'Lapset', body: 'Arctic SnowHotel ei suosittele yötä lumihuoneessa alle 5-vuotiaille. Lucky Ranch suosittelee igluja terveille aikuisille ja lapsille. SnowVillage ei kerro ikärajaa, joten kysy ennen varausta.' },
@@ -130,7 +130,7 @@ const fi: IceHotelsCopy = {
   ],
 
   checkedNote:
-    'Tiedot on tarkistettu kunkin kohteen omilta sivuilta 22.10.2026. Lumihotellit rakennetaan joka talvi uudelleen, joten päivät ja yöhön kuuluvat palvelut voivat muuttua: tarkista ne kohteen omalta sivulta ennen varausta.',
+    'Tiedot on tarkistettu kunkin kohteen omilta sivuilta 22.10.2026. Lumihotellit rakennetaan joka talvi uudelleen, joten päivät ja yöhön kuuluvat palvelut voivat muuttua. Tarkista ne kohteen omalta sivulta ennen varausta.',
 }
 
 export default fi

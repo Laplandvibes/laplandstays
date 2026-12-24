@@ -205,7 +205,7 @@ const HERO_ALT: Record<Lang, string> = {
 const IGLOO_PATHS = PAGE_CLUSTERS['glass-igloos'].paths
 const IGLOO_DEEP_LINK: Partial<Record<Lang, { lead: string; label: string }>> = {
   en: { lead: 'This category has its own comparison page: ', label: 'Glass igloos in Finland, 11 resorts by area, airport and room type' },
-  fi: { lead: 'Iglumajoitusta vertaillaan tarkemmin omalla sivullaan: ', label: 'Iglumajoitus Lapissa: lasi-iglu, lumi-iglu vai igluhotelli' },
+  fi: { lead: 'Iglumajoitusta vertaillaan tarkemmin omalla sivullaan. ', label: 'Iglumajoitus Lapissa. Lasi-iglu, lumi-iglu vai igluhotelli' },
   de: { lead: 'Für diese Kategorie gibt es eine eigene Vergleichsseite: ', label: 'Glasiglus in Finnland, 11 Resorts nach Region, Flughafen und Zimmertyp' },
   ja: { lead: 'このカテゴリーだけを深掘りした比較ページがあります：', label: 'ガラスイグルー比較：11施設を料金・場所・予約時期で' },
   sv: { lead: 'Den här kategorin har en egen jämförelsesida: ', label: 'Glasigloor i Finland, 11 anläggningar efter område, flygplats och rumstyp' },

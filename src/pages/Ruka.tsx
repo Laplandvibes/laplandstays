@@ -86,9 +86,9 @@ By train, take the night train from Helsinki to Kemijärvi and the connecting bu
 
 const fi: DestinationBody = {
   tagline: 'Autoton kylä 41 rinteen juurella Kuusamossa, aivan Lapin rajan eteläpuolella. Oulangan kansallispuistoon on 30 kilometriä.',
-  description: `Ruka on tunturi- ja hiihtokeskus Kuusamossa, Koillismaalla Pohjois-Pohjanmaalla. Se on aivan Lapin maakunnan ulkopuolella, mutta lunta riittää yhtä lailla: maa on lumen peitossa noin 200 päivää vuodessa, lokakuun lopusta toukokuun puoliväliin.
+  description: `Ruka on tunturi- ja hiihtokeskus Kuusamossa, Koillismaalla Pohjois-Pohjanmaalla. Se on aivan Lapin maakunnan ulkopuolella, mutta lunta riittää yhtä lailla. Maa on lumen peitossa noin 200 päivää vuodessa, lokakuun lopusta toukokuun puoliväliin.
 
-Rinteitä on 41 ja hissejä 22, ja tämän talven kausi kestää 2.10.2026–2.5.2027. Rukan kylä on rinteiden juurella: autoton keskusta, jossa on yli 1 000 vuodepaikkaa matkailijoille, 15 ravintolaa ja maanalainen pysäköintihalli. Suurin osa alueen majoituksesta on hotellien sijaan lomahuoneistoja ja mökkejä, joita Kuusamossa on noin 7 500.`,
+Rinteitä on 41 ja hissejä 22, ja tämän talven kausi kestää 2.10.2026–2.5.2027. Rukan kylä on rinteiden juurella. Se on autoton keskusta, jossa on yli 1 000 vuodepaikkaa matkailijoille, 15 ravintolaa ja maanalainen pysäköintihalli. Suurin osa alueen majoituksesta on hotellien sijaan lomahuoneistoja ja mökkejä, joita Kuusamossa on noin 7 500.`,
   facts: [
     { label: 'Rinteet ja hissit', value: '41 · 22' },
     { label: 'Tunturin laki', value: '492 m' },
@@ -97,23 +97,23 @@ Rinteitä on 41 ja hissejä 22, ja tämän talven kausi kestää 2.10.2026–2.5
   ],
   highlights: [
     { title: 'Autoton kylä rinteiden juurella', body: 'Autot jäävät 320 paikan maanalaiseen pysäköintihalliin. Skibussi, lentokenttäbussi ja Karhunkierroksen bussi pysähtyvät kylän eteläreunan kääntöpaikalla, ja Village-2-Valley-gondoli kulkee kylästä Ruka Valleyyn.' },
-    { title: 'Karhunkierros, 81 km', body: 'Suomen suosituimman vaellusreitin lähtö- ja päätepiste on Itä-Rukan Saaruassa, jossa pysäköinti on maksutonta. Reitti kulkee Oulangan kansallispuiston läpi, ja sillä vaelletaan toukokuun lopusta lokakuuhun; talvella reitti ei ole turvallinen.' },
+    { title: 'Karhunkierros, 81 km', body: 'Suomen suosituimman vaellusreitin lähtö- ja päätepiste on Itä-Rukan Saaruassa, jossa pysäköinti on maksutonta. Reitti kulkee Oulangan kansallispuiston läpi, ja sillä vaelletaan toukokuun lopusta lokakuuhun. Talvella reitti ei ole turvallinen.' },
     { title: 'Oulangan kansallispuisto', body: 'Perustettu vuonna 1956, pinta-ala 286 km², Rukalta 30 km. Vuonna 2024 puistossa käytiin 187 400 kertaa, enemmän kuin missään muussa Kuusamon seudun kansallispuistossa.' },
-    { title: 'Riisitunturi ja tykkylumi', body: 'Riisitunturin kansallispuistossa, 30 km Rukalta, kuusiin alkaa kertyä tykkylunta viimeistään lokakuussa. Tunturin laella on autiotupa; puistoon ei kulje julkista liikennettä.' },
-    { title: 'Revontulten katselupaikat', body: 'Ruka suosittelee Juhannuskalliota, jonne pääsee autolla, sekä Valtavaaran ja Konttaisen aluetta. Elo–marraskuussa revontulet voi nähdä Kuusamon järvien ja lampien rannoilla kahteen kertaan: taivaalla ja vedenpinnassa.' },
-    { title: 'Kesä: pyöräpuisto ja yötön yö', body: 'Ruka Bike Parkiin pääsee neljällä hissillä, ja alueella on 300 km retkeilyreittejä ja 180 km maastopyöräreittejä. Kuusamossa yötön yö kestää kesäkuun puolivälistä kuun loppuun.' },
+    { title: 'Riisitunturi ja tykkylumi', body: 'Riisitunturin kansallispuistossa, 30 km Rukalta, kuusiin alkaa kertyä tykkylunta viimeistään lokakuussa. Tunturin laella on autiotupa. Puistoon ei kulje julkista liikennettä.' },
+    { title: 'Revontulten katselupaikat', body: 'Ruka suosittelee Juhannuskalliota, jonne pääsee autolla, sekä Valtavaaran ja Konttaisen aluetta. Elo–marraskuussa revontulet voi nähdä Kuusamon järvien ja lampien rannoilla kahteen kertaan, taivaalla ja vedenpinnassa.' },
+    { title: 'Kesällä pyöräpuisto ja yötön yö', body: 'Ruka Bike Parkiin pääsee neljällä hissillä, ja alueella on 300 km retkeilyreittejä ja 180 km maastopyöräreittejä. Kuusamossa yötön yö kestää kesäkuun puolivälistä kuun loppuun.' },
   ],
   whenToGo: `Hiihtokausi kestää 2.10.2026–2.5.2027. Iltalaskua on perjantaisin klo 19–23 joulukuusta huhtikuun puoliväliin.
-Revontulia voi nähdä, kun yöt ovat pimeitä, eli syksystä alkukevääseen; elo–marraskuussa ne voivat heijastua järvien sulasta vedestä.
-Karhunkierroksella vaelletaan toukokuun lopusta lokakuuhun; vilkkainta on heinäkuussa ja ruska-aikaan syyskuussa.`,
-  howToGet: `Lennä Kuusamoon (KAO): Finnair lentää Helsingistä ympäri vuoden noin tunnissa, ja talvella 2026–27 Kuusamoon on lisäksi 9 suoraa lentoa 8 Euroopan kaupungista. Lentoasemalta Rukalle on 30 minuutin ajomatka.
-Lentokenttäbussi odottaa jokaista aikataulun mukaista lentoa. Varaa paikka etukäteen, viimeistään vuorokautta ennen matkaa; ilman varausta pääset kyytiin vain, jos tilaa on.
+Revontulia voi nähdä, kun yöt ovat pimeitä, eli syksystä alkukevääseen. Elo–marraskuussa ne voivat heijastua järvien sulasta vedestä.
+Karhunkierroksella vaelletaan toukokuun lopusta lokakuuhun. Vilkkainta on heinäkuussa ja ruska-aikaan syyskuussa.`,
+  howToGet: `Lennä Kuusamoon (KAO). Finnair lentää Helsingistä ympäri vuoden noin tunnissa, ja talvella 2026–27 Kuusamoon on lisäksi 9 suoraa lentoa 8 Euroopan kaupungista. Lentoasemalta Rukalle on 30 minuutin ajomatka.
+Lentokenttäbussi odottaa jokaista aikataulun mukaista lentoa. Varaa paikka etukäteen, viimeistään vuorokautta ennen matkaa. Ilman varausta pääset kyytiin vain, jos tilaa on.
 Yöjuna kulkee Helsingistä Kemijärvelle, josta on bussiyhteys Rukalle. Autolla Helsingistä on vähän yli 800 km valtatietä 5 pitkin.`,
   stayTypes: [
-    'Huoneistot autottomassa kylässä hissien vieressä; jokaisessa Ski-Inn RukaVillage -huoneistossa on sauna ja kuivauskaappi.',
+    'Huoneistot autottomassa kylässä hissien vieressä. Jokaisessa Ski-Inn RukaVillage -huoneistossa on sauna ja kuivauskaappi.',
     'Hotellit tunturilla, esimerkiksi vuoristohotelli, josta pääsee suksilla suoraan rinteeseen, ja hotelli, jonka huoneista näkyy Juhannuskallio.',
     'Lomamökit tunturin ympärillä ja Kuusamon järvien rannoilla.',
-    'Kauempana rinteistä: kartano järven rannalla sekä vesipuisto- ja kylpylähotelli Kuusamon keskustan lähellä, 22 km:n päässä.',
+    'Kauempana rinteistä ovat kartano järven rannalla sekä vesipuisto- ja kylpylähotelli Kuusamon keskustan lähellä, 22 km:n päässä.',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: 'Kaksi tunturikylää Itä-Lapissa, 25 km:n päässä toisistaan.' },
@@ -124,18 +124,18 @@ Yöjuna kulkee Helsingistä Kemijärvelle, josta on bussiyhteys Rukalle. Autolla
     {
       title: 'Rukan kylä ja rinteet',
       items: [
-        { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Vuoristohotelli kylässä: ovelta pääsee suksilla suoraan rinteeseen, ja talossa on yökerho.' },
+        { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Vuoristohotelli kylässä. Ovelta pääsee suksilla suoraan rinteeseen, ja talossa on yökerho.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Huoneistoja keskellä kylää, kaikissa sauna ja kuivauskaappi, osassa poreallas.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Kävelymatkan päässä hisseistä; isommissa (46–81,5 m²) on oma sauna.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Osasta huoneista näkyy Juhannuskallio; ravintolassa tarjoillaan Kitkajärven kalaa ja poroa.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Kävelymatkan päässä hisseistä. Isommissa (46–81,5 m²) on oma sauna.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Osasta huoneista näkyy Juhannuskallio. Ravintolassa tarjoillaan Kitkajärven kalaa ja poroa.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Hotellihuoneita ja huoneistoja Ruka Valleyssa, tunturin Saaruan puolella.' },
       ],
     },
     {
       title: 'Kuusamon seutu',
       items: [
-        { name: 'House of Northern Senses', propertyQuery: 'House of Northern Senses', sid: 'destination_ruka_northern_senses', note: 'Kunnostettu kartano järven rannalla: kahdeksan huonetta ja sviittiä enintään 22 vieraalle, savusauna ja rantasauna.' },
-        { name: 'Holiday Club Kuusamon Tropiikki', propertyQuery: 'Holiday Club Kuusamon Tropiikki', sid: 'destination_ruka_tropiikki', note: 'Kuusamon keskustan lähellä: vesipuisto ja kylpylä. Rinteille 22 km ja lentoasemalle 6,5 km.' },
+        { name: 'House of Northern Senses', propertyQuery: 'House of Northern Senses', sid: 'destination_ruka_northern_senses', note: 'Kunnostettu kartano järven rannalla. Kahdeksan huonetta ja sviittiä enintään 22 vieraalle, savusauna ja rantasauna.' },
+        { name: 'Holiday Club Kuusamon Tropiikki', propertyQuery: 'Holiday Club Kuusamon Tropiikki', sid: 'destination_ruka_tropiikki', note: 'Kuusamon keskustan lähellä, vesipuisto ja kylpylä. Rinteille 22 km ja lentoasemalle 6,5 km.' },
       ],
     },
   ],
@@ -143,7 +143,7 @@ Yöjuna kulkee Helsingistä Kemijärvelle, josta on bussiyhteys Rukalle. Autolla
     { name: 'Kaikki Rukan majoitukset', href: HOTEL_SEARCH_FOR('fi').ruka, sid: 'destination_ruka_all_search', note: 'Selaa Rukan hotelleja ja huoneistoja Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Kuusamon lentoasemalta (KAO)', detail: 'Finnair Helsingistä ympäri vuoden, noin 1 h; talvella 2026–27 lisäksi 9 suoraa lentoa 8 Euroopan kaupungista. Autolla Rukalle 30 min.' },
+    { mode: 'plane', label: 'Kuusamon lentoasemalta (KAO)', detail: 'Finnair Helsingistä ympäri vuoden, noin 1 h. Talvella 2026–27 lisäksi 9 suoraa lentoa 8 Euroopan kaupungista. Autolla Rukalle 30 min.' },
     { mode: 'bus', label: 'Lentokenttäbussi Rukan kylään', detail: 'Odottaa jokaista aikataulun mukaista lentoa. Varaa paikka etukäteen, viimeistään 24 h ennen.' },
     { mode: 'train', label: 'Yöjuna Kemijärvelle', detail: 'Päivittäin Helsingistä. Rukalle jatkava bussi odottaa myöhässä olevaa junaa enintään 60 min.' },
     { mode: 'car', label: 'Autolla Helsingistä', detail: 'Vähän yli 800 km valtatietä 5. Kylässä auto jää maanalaiseen pysäköintihalliin.' },
@@ -410,7 +410,7 @@ El Karhunkierros se recorre de finales de mayo a octubre; julio y septiembre, es
 El autobús del aeropuerto espera a todos los vuelos regulares. Reserve plaza con antelación, como muy tarde 24 horas antes; sin reserva, solo podrá subir si hay sitio.
 Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús de conexión a Ruka. En coche son algo más de 800 km desde Helsinki por la carretera 5.`,
   stayTypes: [
-    'Apartamentos en el pueblo sin coches, a unos pasos de los remontes; todos los apartamentos de Ski-Inn RukaVillage tienen sauna y armario de secado para el equipo de esquí.',
+    'Apartamentos en el pueblo sin coches, a unos pasos de los remontes. Todos los apartamentos de Ski-Inn RukaVillage tienen sauna y armario de secado para el equipo de esquí.',
     'Hoteles en el fjäll, desde un hotel de montaña a pie de pista hasta habitaciones con vistas a Juhannuskallio.',
     'Cabañas de vacaciones alrededor del fjäll y a orillas de los lagos de Kuusamo.',
     'Lejos de las pistas: una casa señorial junto a un lago y un hotel con parque acuático y spa en la localidad de Kuusamo, a 22 km.',
@@ -426,7 +426,7 @@ Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús 
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Hotel de montaña en el pueblo, con acceso directo a las pistas y discoteca.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Apartamentos en pleno centro del pueblo, todos con sauna y armario de secado, algunos con jacuzzi.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'A poca distancia a pie de los remontes; los alojamientos más grandes (46–81,5 m²) tienen sauna privada.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'A poca distancia a pie de los remontes. Los alojamientos más grandes (46–81,5 m²) tienen sauna privada.' },
         { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Algunas habitaciones tienen vistas a Juhannuskallio; el restaurante sirve pescado del lago Kitka y carne de reno.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Habitaciones de hotel y apartamentos en Ruka Valley, en la vertiente del fjäll que da a Saarua.' },
       ],
@@ -710,7 +710,7 @@ Il Karhunkierros si percorre da fine maggio a ottobre; luglio e settembre, con i
 Il bus dell'aeroporto attende ogni volo di linea. Prenoti il posto in anticipo, al più tardi 24 ore prima; senza prenotazione si sale solo se c'è posto.
 In treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenza per Ruka. In auto sono poco più di 800 km da Helsinki sulla strada nazionale 5.`,
   stayTypes: [
-    "Appartamenti nel villaggio senza auto, a pochi passi dagli impianti; tutti gli appartamenti dello Ski-Inn RukaVillage hanno la sauna e un armadio asciugatore per l'attrezzatura da sci.",
+    "Appartamenti nel villaggio senza auto, a pochi passi dagli impianti. Tutti gli appartamenti dello Ski-Inn RukaVillage hanno la sauna e un armadio asciugatore per l'attrezzatura da sci.",
     'Hotel sul fjäll, da un hotel di montagna ski-in/ski-out a camere con vista su Juhannuskallio.',
     'Chalet per le vacanze intorno al fjäll e sulle rive dei laghi di Kuusamo.',
     'Lontano dalle piste: una casa padronale in riva al lago e un hotel con parco acquatico e spa poco fuori dal centro di Kuusamo, a 22 km.',
@@ -726,7 +726,7 @@ In treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenz
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Hotel di montagna nel villaggio, con accesso ski-in/ski-out e un nightclub.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Appartamenti nel centro del villaggio, tutti con sauna e armadio asciugatore, alcuni con jacuzzi.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Raggiungibili a piedi dagli impianti; le unità più grandi (46–81,5 m²) hanno una sauna privata.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Raggiungibili a piedi dagli impianti. Le unità più grandi (46–81,5 m²) hanno una sauna privata.' },
         { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Alcune camere guardano verso Juhannuskallio; il ristorante serve pesce del lago Kitka e renna.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: "Camere d'hotel e appartamenti a Ruka Valley, sul versante del fjäll verso Saarua." },
       ],
@@ -801,7 +801,7 @@ Per trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende 
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Een berghotel in het dorp met ski-in, ski-out en een nachtclub.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Appartementen midden in het dorp, allemaal met sauna en droogkast, sommige met jacuzzi.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Op loopafstand van de liften; de grotere chalets (46–81,5 m²) hebben een eigen sauna.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Op loopafstand van de liften. De grotere chalets (46–81,5 m²) hebben een eigen sauna.' },
         { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Een deel van de kamers kijkt uit op Juhannuskallio; het restaurant serveert vis uit het Kitkameer en rendier.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Hotelkamers en appartementen in Ruka Valley, aan de Saarua-kant van de fjäll.' },
       ],

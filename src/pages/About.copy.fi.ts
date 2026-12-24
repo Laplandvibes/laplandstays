@@ -28,7 +28,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Toimitusperiaatteet",
-        "bodyPre": "Emme kirjoita sivuille yöhintoja: hinnan näet varaussivulta omille päivillesi. Ei keksittyjä tilastoja. Kumppanuuslinkit kantavat EU:n vaatimaa ",
+        "bodyPre": "Emme kirjoita sivuille yöhintoja, vaan hinnan näet varaussivulta omille päivillesi. Ei keksittyjä tilastoja. Kumppanuuslinkit kantavat EU:n vaatimaa ",
         "codeWord": "sponsored",
         "bodyMid": " rel-attribuuttia. Katso ",
         "termsLink": "Käyttöehdot",
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Rehelliset \"alkaen\"-hinnat",
-        "body": "Emme ilmoita omia yöhintoja: klikkauksen takana näkyvä hinta on operaattorin oma, valitsemillesi päiville. Jos kohde on loppuunmyyty huippuviikoille, sivu sanoo niin etukäteen sen sijaan, että ohjaisi sinut nollatulokseen."
+        "body": "Emme ilmoita omia yöhintoja. Varaussivulla näkyvä hinta on operaattorin oma, valitsemillesi päiville. Jos kohde on loppuunmyyty huippuviikoille, sivu sanoo niin etukäteen sen sijaan, että ohjaisi sinut nollatulokseen."
       },
       {
         "title": "\"Sopii / vältä jos\" -kehystys",

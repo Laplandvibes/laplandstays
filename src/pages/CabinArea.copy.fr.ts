@@ -12,7 +12,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets et maisons de vacances à Levi sur une page. Chalets en rondins, appartements ski-in et villas à Sirkka et Kittilä, avec capacité, chambres et surface.',
       },
       h1: 'Chalets à Levi',
-      intro: 'Lomarengas propose {count} chalets à louer autour de Levi, du village de Sirkka jusqu’à Kittilä : chalets en rondins sur les pentes du fjäll, appartements ski-in à côté des remontées mécaniques et grandes villas pour tout un groupe. Chaque fiche ci-dessous indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {count} chalets à louer autour de Levi, du village de Sirkka jusqu’à Kittilä : chalets en rondins sur les pentes du fjäll, appartements ski-in à côté des remontées mécaniques et grandes villas pour tout un groupe. Chaque fiche indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
     },
     yllas: {
       seo: {
@@ -20,7 +20,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à Ylläs. Chalets en rondins, chalets au bord du lac et appartements ski-in à Äkäslompolo et Ylläsjärvi, avec capacité, chambres et surface.',
       },
       h1: 'Chalets à Ylläs',
-      intro: 'Lomarengas propose {count} chalets à louer autour d’Ylläs et de ses deux villages : Äkäslompolo, sur le versant nord du fjäll, et Ylläsjärvi, au pied des pentes sud. On y trouve des chalets en rondins sur des versants boisés, des chalets au bord du lac et des appartements ski-in. Chaque fiche ci-dessous indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {count} chalets à louer autour d’Ylläs et de ses deux villages : Äkäslompolo, sur le versant nord du fjäll, et Ylläsjärvi, au pied des pentes sud. On y trouve des chalets en rondins sur des versants boisés, des chalets au bord du lac et des appartements ski-in. Chaque fiche indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Äkäslompolo, Ylläsjärvi et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour d’Äkäslompolo ou d’Ylläsjärvi.',
@@ -48,7 +48,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets et maisons de vacances à Saariselkä. Chalets en rondins et appartements autour du village et vers Kakslauttanen, avec capacité, chambres et surface.',
       },
       h1: 'Chalets à Saariselkä',
-      intro: 'Lomarengas propose {count} chalets à louer autour de Saariselkä et du Kaunispää, en bordure du parc national Urho Kekkonen. C’est la plus septentrionale des quatre grandes stations de ski, et donc celle où les nuits d’aurores boréales sont les plus sombres. Chaque fiche ci-dessous indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {count} chalets à louer autour de Saariselkä et du Kaunispää, en bordure du parc national Urho Kekkonen. C’est la plus septentrionale des quatre grandes stations de ski, et donc celle où les nuits d’aurores boréales sont les plus sombres. Chaque fiche indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Saariselkä et alentours',
         nearNote: 'Chalets dans le village de Saariselkä et dans un rayon de 10 km alentour.',
@@ -62,7 +62,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets et maisons de vacances au Pyhätunturi et à Luosto (Pelkosenniemi, Sodankylä, Kemijärvi), avec capacité, chambres et surface. Réservation sur Lomarengas.',
       },
       h1: 'Chalets à Pyhä et à Luosto',
-      intro: 'Lomarengas propose {count} chalets à louer entre les deux fjälls de Pyhä et de Luosto, à côté du parc national de Pyhä-Luosto. Une alternative plus calme à Levi et à Ruka, à moins de deux heures de l’aéroport de Rovaniemi. Chaque fiche ci-dessous indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {count} chalets à louer entre les deux fjälls de Pyhä et de Luosto, à côté du parc national de Pyhä-Luosto. Une alternative plus calme à Levi et à Ruka, à moins de deux heures de l’aéroport de Rovaniemi. Chaque fiche indique le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
     },
     rovaniemi: {
       seo: {

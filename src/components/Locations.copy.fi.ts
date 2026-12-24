@@ -20,7 +20,7 @@ const copy: Copy = {
       {
         name: 'Levi',
         tagline: 'Lapin luksuksen sydän',
-        description: 'Suomen suurin hiihtokeskus kävelyetäisyydellä olevalla kylällä tunturin juurella. Levin majoitus sijoittuu Lapland Hotels -huoneistoista keskustasta aina rinneasuntoihin ja lasimökkeihin Levin Iglutissa, riittävän lähellä kyläravintoloita, riittävän kaukana revontulien katseluun pimeällä taivaalla.',
+        description: 'Yksi Suomen suurimmista hiihtokeskuksista, ja kylä on tunturin juurella kävelymatkan päässä rinteistä. Valittavana on keskustan Lapland Hotels -huoneistoja, rinneasuntoja ja Levin Iglujen lasimökkejä, riittävän lähellä kyläravintoloita ja riittävän kaukana valoista, jotta revontulet näkyvät pimeällä taivaalla.',
         highlights: ['Rinneasunnot', 'Ravintolat ja yöelämä', 'Täysi safariohjelma'],
       },
       {

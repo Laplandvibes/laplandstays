@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'Kakslauttasen ja Levin Iglutin lasi-iglut varataan 8–12 kuukautta etukäteen. Revontulimökit täyttyvät 4–6 kuukautta ennen sesongin huippua. Aloita haku nyt ja lukitse päivät alustalla johon jo luotat.',
     primaryCta: 'Katso hinnat ja saatavuus',
     secondaryCta: 'Aloita Leviltä',
-    bestTimeLabel: 'Paras varausaika: loppukesä seuraavaa talvea varten',
+    bestTimeLabel: 'Paras aika varata seuraava talvi on loppukesä',
     statsLabel: '5 kohdetta · yli 12 tarkistettua ankkurikohdetta',
     trust: [
       { title: 'Tarkistetut hinnat', body: 'Hinnat tarkistetaan operaattorien sivuilta, ei paisuteltuja "alkaen"-hintoja, ei piilolisämaksuja.' },

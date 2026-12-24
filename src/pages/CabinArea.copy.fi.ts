@@ -9,7 +9,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Levin mökit ja vuokramökit yhdellä sivulla. Sirkan ja Kittilän hirsimökit, rinneasunnot ja huvilat henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Levin mökit',
-      intro: 'Levillä on Lomarenkaan valikoimassa {count} vuokramökkiä Sirkan kylästä Kittilän kirkonkylään: hirsimökkejä tunturin rinteillä, rinneasuntoja hissien vieressä ja isoja huviloita koko porukalle. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
+      intro: 'Levillä on Lomarenkaan valikoimassa {count} vuokramökkiä Sirkan kylästä Kittilän kirkonkylään, hirsimökkejä tunturin rinteillä, rinneasuntoja hissien vieressä ja isoja huviloita koko porukalle. Jokaisessa kortissa on mökin henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
     },
     yllas: {
       seo: {
@@ -17,7 +17,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Ylläksen mökit ja vuokramökit. Äkäslompolon ja Ylläsjärven hirsimökit, rantamökit ja rinneasunnot henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Ylläksen mökit',
-      intro: 'Ylläksellä on Lomarenkaan valikoimassa {count} vuokramökkiä kahden kylän ympärillä: Äkäslompolo tunturin pohjoispuolella ja Ylläsjärvi etelärinteiden puolella. Hirsimökkejä metsärinteillä, rantamökkejä ja rinneasuntoja. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
+      intro: 'Ylläksellä on Lomarenkaan valikoimassa {count} vuokramökkiä kahden kylän ympärillä. Äkäslompolo on tunturin pohjoispuolella ja Ylläsjärvi etelärinteiden puolella. Hirsimökkejä metsärinteillä, rantamökkejä ja rinneasuntoja. Jokaisessa kortissa on mökin henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
       split: {
         nearH2: 'Äkäslompolo, Ylläsjärvi ja lähialue',
         nearNote: 'Mökit enintään 10 kilometrin päässä Äkäslompolosta tai Ylläsjärveltä.',
@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Saariselän mökit ja vuokramökit. Kylän ja Kakslauttasen suunnan hirsimökit ja huoneistot henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla.',
       },
       h1: 'Saariselän mökit',
-      intro: 'Saariselällä on Lomarenkaan valikoimassa {count} vuokramökkiä kylän ja Kaunispään ympärillä, Urho Kekkosen kansallispuiston reunalla. Pohjoisin neljästä hiihtokeskuksesta, joten revontuliyöt ovat täällä pimeimmät. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
+      intro: 'Saariselällä on Lomarenkaan valikoimassa {count} vuokramökkiä kylän ja Kaunispään ympärillä, Urho Kekkosen kansallispuiston reunalla. Pohjoisin neljästä hiihtokeskuksesta, joten revontuliyöt ovat täällä pimeimmät. Jokaisessa kortissa on mökin henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
       split: {
         nearH2: 'Saariselkä ja lähialue',
         nearNote: 'Mökit Saariselän kylässä ja enintään 10 kilometrin päässä siitä.',
@@ -59,7 +59,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Pyhätunturin ja Luoston mökit ja vuokramökit. Pelkosenniemen, Sodankylän ja Kemijärven mökit henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Pyhän ja Luoston mökit',
-      intro: 'Pyhällä ja Luostolla on Lomarenkaan valikoimassa {count} vuokramökkiä kahden tunturin välissä, Pyhä-Luoston kansallispuiston kupeessa. Rauhallisempi vaihtoehto Leville ja Rukalle, ja Rovaniemen kentältä pääsee perille alle kahdessa tunnissa. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
+      intro: 'Pyhällä ja Luostolla on Lomarenkaan valikoimassa {count} vuokramökkiä kahden tunturin välissä, Pyhä-Luoston kansallispuiston kupeessa. Rauhallisempi vaihtoehto Leville ja Rukalle, ja Rovaniemen kentältä pääsee perille alle kahdessa tunnissa. Jokaisessa kortissa on mökin henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
     },
     rovaniemi: {
       seo: {
@@ -217,7 +217,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Kuvat ja tiedot Lomarenkaan tuotesyötteestä. Hinnan ja vapaat viikot näet Lomarenkaan sivuilla, joilla varaus myös tehdään.',
   distance: 'noin {km} km {from}',
   distanceUnder1: 'alle 1 km {from}',
-  distanceNote: 'Etäisyys mitataan linnuntietä mökin sijainnista (Lomarenkaan mökkisivun mukaan) lähimpään kylään, kaupungin keskustaan tai hiihtokeskukseen ja pyöristetään kokonaisiin kilometreihin; tietä pitkin matka on pidempi.',
+  distanceNote: 'Etäisyys mitataan linnuntietä mökin sijainnista (Lomarenkaan mökkisivun mukaan) lähimpään kylään, kaupungin keskustaan tai hiihtokeskukseen ja pyöristetään kokonaisiin kilometreihin. Tietä pitkin matka on pidempi.',
   otherAreasH2: 'Mökit muilla paikkakunnilla',
   destinationLink: 'Alueen hotellit, iglut ja opas',
   breadcrumbHome: 'Etusivu',

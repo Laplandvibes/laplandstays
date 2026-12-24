@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "Mistä data tulee",
     "sourcesH2": "Lähteet",
-    "sourcesLead": "Kumppanuus vs. toimituksellinen: kumppanuusprovisio ansaitaan neljästä ensimmäisestä lähteestä, ei kolmesta viimeisestä. Tämä ero ei muuta minne lukijat ohjataan, se muuttaa mikä merkitään maksulliseksi.",
+    "sourcesLead": "Kumppanuus on eri asia kuin toimituksellinen sisältö. Kumppanuusprovisio ansaitaan neljästä ensimmäisestä lähteestä, ei kolmesta viimeisestä. Tämä ero ei muuta minne lukijat ohjataan, se muuttaa mikä merkitään maksulliseksi.",
     "sources": [
       {
         "label": "Sembo & Trip.com (hotellikumppanit)",
@@ -72,9 +72,9 @@ const copy: PageCopy = {
     "corrEyebrow": "Jos jokin on väärin",
     "corrH2": "Korjausprosessi",
     "corrP1": "Matkadata muuttuu. Hinnat liikkuvat, kohteet sulkeutuvat, lentoreitit lakkautetaan. Kun julkaistu tieto ei enää pidä paikkaansa, on parempi kuulla siitä kuin että lukija menettäisi päivänsä sen takia.",
-    "corrP2Pre": "Miten ilmoittaa: lähetä sähköpostia ",
+    "corrP2Pre": "Näin ilmoitat virheestä. Lähetä sähköpostia ",
     "corrP2Mid": " sivun URL:n ja virheellisen rivin kanssa. Se kirjataan kohdekohtaiseen statussivulle ja julkinen teksti päivitetään 1–3 päivän sisällä ei-kiireellisille asioille, samana päivänä hintavirheille, jotka voivat vaikuttaa varauksiin.",
-    "corrP3": "Mitä ei koskaan tapahdu: hiljaisia muokkauksia. Olennaiset korjaukset saavat aina merkinnän sivuston muutoslokiin, päivättynä ja kuvattuna.",
+    "corrP3": "Emme tee hiljaisia muokkauksia. Olennaiset korjaukset saavat aina merkinnän sivuston muutoslokiin, päivättynä ja kuvattuna.",
     "readOnH2": "Lue lisää",
     "readOnLead": "Muut politiikka- ja viitesivut, jotka täydentävät kokonaiskuvan.",
     "aboutLink": "Tietoa LaplandStaysistä",

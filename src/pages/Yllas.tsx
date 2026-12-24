@@ -71,7 +71,7 @@ const fi: DestinationBody = {
   tagline: 'Kaksi tunturia, Suomen pisimmät rinteet ja hiljaiset metsämökit, Lappi heille jotka haluavat erämaan äänet ja kylähiljaisuuden.',
   description: `Ylläs on Suomen hiihtokeskusten korkein tunturi pudotukseltaan, 464 metriä, ja sillä on maan pisimmät alamäkirinteet. Se sijaitsee Kolarin ja Kittilän kunnissa, noin 115 km napapiirin pohjoispuolella, Pallas-Yllästunturin kansallispuiston kupeessa.
 
-Kaksi pientä kylää, Ylläsjärvi etelässä ja Äkäslompolo pohjoisessa, kehystävät tunturin. Yhtenäistä keskustaa ei ole: premium-mökit ovat hajallaan metsässä ja järvien varsilla, mikä antaa Ylläkselle maineen rauhallisempana, luontopainotteisempana vaihtoehtona Levin rinnalla.`,
+Kaksi pientä kylää, Ylläsjärvi etelässä ja Äkäslompolo pohjoisessa, kehystävät tunturin. Yhtenäistä keskustaa ei ole, vaan premium-mökit ovat hajallaan metsässä ja järvien varsilla, mikä antaa Ylläkselle maineen rauhallisempana, luontopainotteisempana vaihtoehtona Levin rinnalla.`,
   facts: [
     { label: 'Pisin rinne', value: '3 km' },
     { label: 'Latuverkko', value: '330 km' },
@@ -79,16 +79,16 @@ Kaksi pientä kylää, Ylläsjärvi etelässä ja Äkäslompolo pohjoisessa, keh
     { label: 'Pudotus\u00ADkorkeus', value: '464 m' },
   ],
   highlights: [
-    { title: 'Suomen pisimmät alamäkirinteet', body: 'Yllästunturin 3 kilometrin eturinne laskee puuttomalta huipulta männikön läpi laaksoon. Harvinaista Suomessa: useimmissa keskuksissa rinteet ovat 1 km.' },
+    { title: 'Suomen pisimmät alamäkirinteet', body: 'Yllästunturin 3 kilometrin eturinne laskee puuttomalta huipulta männikön läpi laaksoon. Harvinaista Suomessa, sillä useimmissa keskuksissa rinteet ovat 1 km.' },
     { title: '330 km latuverkkoa', body: 'Hoidetut perinteisen ja luistelutyylin ladut kulkevat kansallispuiston läpi ja yhdistävät Ylläsjärven, Äkäslompolon ja Pallaksen.' },
     { title: 'Pallas-Yllästunturin kansallispuisto', body: 'Suomen kolmanneksi suurin kansallispuisto, ikimetsää, seitsemän nimettyä tunturia ja Euroopan puhtainta mitattua ilmaa.' },
     { title: 'Hiljaiset metsämökit', body: 'Kohteet on tarkoituksella sijoitettu kauas toisistaan. Naapurisi, jos sellaista on, on muutaman sadan metrin männikön takana aukealla.' },
     { title: 'Äkäslompolon revontulirantakaista', body: 'Äkäslompolon järvi avautuu pohjoiseen, selkeä horisontti, ei kylävaloja vastarannalla, vahva revontulinäkyvyys jäältä.' },
-    { title: 'Kesätunturipatikointi', body: 'Tunturireitit Ylläksen ja Pallaksen välillä kulkevat pitkospuilla puurajan yläpuolella, avoinna heinäkuusta syyskuuhun: heinäkuussa valoa vuorokauden ympäri, syyskuussa ruska ja pimeät revontuliyöt.' },
+    { title: 'Kesätunturipatikointi', body: 'Tunturireitit Ylläksen ja Pallaksen välillä kulkevat pitkospuilla puurajan yläpuolella, avoinna heinäkuusta syyskuuhun. Heinäkuussa valoa riittää vuorokauden ympäri, syyskuussa on ruska ja pimeät revontuliyöt.' },
   ],
   whenToGo: `Joulukuu–maaliskuu on syvätalven ikkuna luotettavalla lumella ja täydellä revontulisesongilla.
 Huhtikuun alku tarjoaa "kevättalven", pitkät päivänvalon tunnit, kirkas lumi, vielä täydet lasketteluolosuhteet.
-Syyskuu tuo ruskan; heinäkuu on keskiyön aurinkoa ja patikointia.`,
+Syyskuu tuo ruskan. Heinäkuu on keskiyön aurinkoa ja patikointia.`,
   howToGet: `Lennä Kittilään (KTT), 50 min kuljetus Ylläkselle.
 Rovaniemen lentokenttä (RVN) on vaihtoehto, 2 tunnin ajomatka.
 Kolarin juna-asema, 40 min päässä, vastaanottaa yöjunat Helsingistä autonkuljetuspalvelulla.`,
@@ -126,7 +126,7 @@ Kolarin juna-asema, 40 min päässä, vastaanottaa yöjunat Helsingistä autonku
     { day: '01', title: 'Lasku · mökki · sauna', body: 'KTT- tai Kolari-saapuminen, kuljetus Äkäslompoloon tai Ylläsjärvelle. Kevyt illallinen mökillä, sauna, venyttely lennon jälkeen. Ei aikataulua.' },
     { day: '02', title: 'Maastohiihtopäivä', body: 'Ylläksellä on Suomen pisin latuverkko (330 km). Hiihdä merkitty Aakenusjärven lenkki tai nouse gondolilla Yllästunturille laskettelemaan. Pakkaa termospullo.' },
     { day: '03', title: 'Kansallispuistopatikointi + porot', body: 'Lumikenkäile Pallas-Yllästunturin puistossa. Käy porotilalla, Lainion Lumikylän porot tai Aakenuksen tila. Revontulia mökin pohjoisrannalta.' },
-    { day: '04', title: 'Rauhallinen aamu · lähtö', body: 'Viimeinen sauna, aamiainen, kuljetus takaisin. Pääsiäisviikon matkailijat: pidennä päivällä laskettelemaan kevätaurinkoa.' },
+    { day: '04', title: 'Rauhallinen aamu · lähtö', body: 'Viimeinen sauna, aamiainen, kuljetus takaisin. Pääsiäisviikolla kannattaa pidentää päivällä ja lasketella kevätauringossa.' },
   ],
   heroH1: 'Ylläksen majoitus',
   seoTitle: 'Ylläksen majoitus. Hirsimökit ja chaletit',

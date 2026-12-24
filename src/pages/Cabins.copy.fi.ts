@@ -19,7 +19,7 @@ const copy: PageCopy = {
     whyCards: [
       {
         title: 'Oma sauna',
-        body: 'Useimmissa vuokramökeissä on oma sauna, ja paremmissa se lämpiää puilla. Ladulle, saunaan, ruoanlaittoon ja revontulivahtiin: siinä mökkiviikon päivärytmi.',
+        body: 'Useimmissa vuokramökeissä on oma sauna, ja paremmissa se lämpiää puilla. Ladulle, saunaan, ruoanlaittoon ja revontulivahtiin, siinä mökkiviikon päivärytmi.',
       },
       {
         title: 'Tilaa koko porukalle',
@@ -36,21 +36,21 @@ const copy: PageCopy = {
     ],
 
     partnerEyebrow: 'Mistä me aloitamme haun',
-    partnerH2: 'Mökkihaku: Lomarengas',
+    partnerH2: 'Mökkihaku Lomarenkaalla',
     partnerBody: 'Lomarengas on suomalainen mökkivälittäjä, jolla on yli 8 000 lomakohdetta ympäri maan, Levin rinteiden hiihtomökeistä pohjoisen järvenrantamökkeihin. Kohteista näet kuvat, tarkan sijainnin ja viikkohinnat, ja jokaisen mökin tiedoissa lukee, mitä hintaan kuuluu.',
     partnerNote: 'Alla olevat linkit vievät lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Jos varaat näiden linkkien kautta, LaplandStays saa kiinteän provision ilman lisäkustannuksia sinulle.',
     partnerCta: 'Selaa Lapin mökkejä',
 
     areasEyebrow: 'Neljä klassikkoa',
     areasH2: 'Levi, Ylläs, Ruka vai Saariselkä?',
-    areasLead: 'Kaikista neljästä löytyy rinteet, ladut ja mökit lyhyen ajomatkan päässä kylästä. Ero on tunnelmassa: kuinka paljon kylää haluat mökin oven ulkopuolelle.',
+    areasLead: 'Kaikista neljästä löytyy rinteet, ladut ja mökit lyhyen ajomatkan päässä kylästä. Ero on tunnelmassa ja siinä, kuinka paljon kylää haluat mökin oven ulkopuolelle.',
     areas: [
       {
         name: 'Levi',
         tagline: 'Täyden palvelun keskus',
         body: 'Suomen vilkkain hiihtokeskus, jossa ajetaan maailmancupin pujottelu joka marraskuu ja jonka kylässä ravintolat, välinevuokraamot ja safarinoudot ovat kävelymatkan päässä. Mökit kiertävät tunturia, joten voit valita ski-in-sijainnin gondolin läheltä tai rauhallisemman tontin muutaman kilometrin päästä.',
         bullets: [
-          'Parhaimmillaan: ensikertalaisille ja porukoille, jotka haluavat ravintolat ja menoa mökin lähelle',
+          'Sopii parhaiten ensikertalaisille ja porukoille, jotka haluavat ravintolat ja menoa mökin lähelle',
           'Kylän palvelut kävelymatkan päässä lähimmiltä mökkialueilta',
           'Kittilän kenttä on noin 15 minuutin päässä, Lapin helpoin siirtymä',
         ],
@@ -62,7 +62,7 @@ const copy: PageCopy = {
         tagline: 'Hiljainen tunturimaa',
         body: 'Suomen pisimmät rinteet yhdellä tunturilla, kaksi leppoisaa kylää (Äkäslompolo ja Ylläsjärvi) sen juurella ja Pallas-Yllästunturin kansallispuisto alkaa latuverkon reunasta. Mökkielämä on täällä enemmän ovelta hiihtämistä ja vähemmän after skitä.',
         bullets: [
-          'Parhaimmillaan: hiihtäjille, perheille ja kaikille, jotka karttavat ruuhkia',
+          'Sopii parhaiten hiihtäjille, perheille ja kaikille, jotka karttavat ruuhkia',
           'Kaksi kylää tarkoittaa kauppoja ja ravintoloita ilman keskuksen hälinää',
           'Sama Kittilän kenttä kuin Levillä, siirtymä noin 50 minuuttia',
         ],
@@ -74,7 +74,7 @@ const copy: PageCopy = {
         tagline: 'Alkutalven työjuhta',
         body: 'Ruka avaa lokakuussa ja rinteet kestävät toukokuulle, yksi Suomen pisimmistä kausista, ja tiivis rinnekylä pitää kaiken lähellä. Tunturin alapuolella Kuusamon järviseutu on klassista mökkimaastoa, ja Oulangan kansallispuisto ja Karhunkierros ovat lähellä hiihdottomia päiviä varten.',
         bullets: [
-          'Parhaimmillaan: alku- ja loppukauden laskijoille, ruskaretkille ja kalastajille',
+          'Sopii parhaiten alku- ja loppukauden laskijoille, ruskaretkille ja kalastajille',
           'Kuusamon kenttä on noin 25 minuutin päässä rinteistä',
           'Ympäröivältä Kuusamon maaseudulta löytyy valtava valikoima rantamökkejä',
         ],
@@ -84,9 +84,9 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'Kaukopohjolan revontulitukikohta',
-        body: 'Neljästä pohjoisin, noin 68. leveysasteella, mikä vie sinut revontuliovaalin alle: kirkkaana yönä todennäköisyydet ovat täällä yksinkertaisesti paremmat. Kylä on tiivis, Urho Kekkosen kansallispuisto alkaa sen takaa, ja tunturit jatkuvat itään sata kilometriä ilman ainuttakaan rakennusta näköpiirissä.',
+        body: 'Neljästä pohjoisin, noin 68. leveysasteella, mikä vie sinut revontuliovaalin alle. Kirkkaana yönä todennäköisyydet ovat täällä yksinkertaisesti paremmat. Kylä on tiivis, Urho Kekkosen kansallispuisto alkaa sen takaa, ja tunturit jatkuvat itään sata kilometriä ilman ainuttakaan rakennusta näköpiirissä.',
         bullets: [
-          'Parhaimmillaan: revontulten metsästäjille, lumikenkäilijöille ja toisen kerran kävijöille',
+          'Sopii parhaiten revontulten metsästäjille, lumikenkäilijöille ja toisen kerran kävijöille',
           'Ivalon kenttä on noin 30 minuutin päässä',
           'Kaunispään laki ja Suomen pisin kelkkamäki ovat heti kylän yläpuolella',
         ],
@@ -100,17 +100,17 @@ const copy: PageCopy = {
     practicalLead: 'Suomalaiset mökki-ilmoitukset ovat rehellisiä mutta niukkasanaisia. Nämä kannattaa tarkistaa ennen kuin sitoudut viikkoon:',
     checkTitle: 'Tarkista ilmoituksesta',
     checkList: [
-      'Saunan tyyppi: puulämmitteinen on se täysi kokemus, sähkökiuas arkinen',
-      'Liinavaatteet ja loppusiivous: usein erikseen hinnoiteltuja, lisää ne ennen hintavertailua',
+      'Saunan tyyppi. Puulämmitteinen on se täysi kokemus, sähkökiuas arkinen',
+      'Liinavaatteet ja loppusiivous. Usein erikseen hinnoiteltuja, lisää ne ennen hintavertailua',
       'Etäisyys rinteisiin, laduille ja lähikauppaan, kilometreinä eikä adjektiiveina',
-      'Takka ja polttopuut: kuuluvat yleensä hintaan, mutta varmista jos sillä on väliä',
+      'Takka ja polttopuut. Kuuluvat yleensä hintaan, mutta varmista, jos sillä on väliä',
       'Talvikunnossapito ja pysäköinti, etenkin kylien ulkopuolisissa mökeissä',
     ],
     knowTitle: 'Hyvä tietää',
     knowList: [
       'Auto kannattaa, jos mökki ei ole kävelymatkan päässä kylästä, katso saapumisoppaamme',
       'Mökkiviikot kulkevat sesongilla yleensä lauantaista lauantaihin',
-      'Joulukuusta maaliskuuhun on huippusesonki; varaa suositut viikot monta kuukautta etukäteen',
+      'Joulukuusta maaliskuuhun on huippusesonki. Varaa suositut viikot monta kuukautta etukäteen',
       'Syyskuun ruska ja kesäkuun yötön yö ovat hiljaisen kauden löydöt',
       'Ota tossut mukaan. Suomalainen mökki on kengätön vyöhyke, ja lattiat tietävät sen.',
     ],
@@ -119,10 +119,10 @@ const copy: PageCopy = {
     seasonH2: 'Milloin pitää mökkiviikko',
     seasonLead: 'Mökille ei ole väärää vuodenaikaa, vain erilaisia:',
     seasons: [
-      { period: 'Joulukuu–maaliskuu', body: 'Täysi talvi: rinteet auki, ladut ajettu ja revontulikausi kuumimmillaan. Mökeillä on eniten kysyntää, joten mitä aiemmin varaat, sitä parempi valikoima.' },
-      { period: 'Huhtikuu', body: 'Kevätlaskettelu: pitkät päivät, kantava hanki ja aurinkolasikeli terassilla. Paikalliset kutsuvat tätä hiihtovuoden parhaiten varjelluksi salaisuudeksi.' },
-      { period: 'Kesäkuu–elokuu', body: 'Valoisa kesä: vaellusta, kalastusta ja uintia mökkilaiturilta. Yötön yö kestää heinäkuun puoliväliin, ja illat ovat valoisia pitkälle elokuuhun. Rantamökit ovat parhaimmillaan.' },
-      { period: 'Syyskuu–lokakuu', body: 'Ruska: tunturit hehkuvat punaista ja kultaa, ilma on terävä ja ensimmäiset revontulet palaavat pimenneelle taivaalle.' },
+      { period: 'Joulukuu–maaliskuu', body: 'Täysi talvi. Rinteet ovat auki, ladut ajettu ja revontulikausi kuumimmillaan. Mökeillä on eniten kysyntää, joten mitä aiemmin varaat, sitä parempi valikoima.' },
+      { period: 'Huhtikuu', body: 'Kevätlaskettelua, pitkiä päiviä, kantavaa hankea ja aurinkolasikeliä terassilla. Paikalliset kutsuvat tätä hiihtovuoden parhaiten varjelluksi salaisuudeksi.' },
+      { period: 'Kesäkuu–elokuu', body: 'Valoisa kesä tuo vaellusta, kalastusta ja uintia mökkilaiturilta. Yötön yö kestää heinäkuun puoliväliin, ja illat ovat valoisia pitkälle elokuuhun. Rantamökit ovat parhaimmillaan.' },
+      { period: 'Syyskuu–lokakuu', body: 'Ruskan aikaan tunturit hehkuvat punaista ja kultaa, ilma on terävä ja ensimmäiset revontulet palaavat pimenneelle taivaalle.' },
     ],
 
     ctaH2: 'Valitse ensin tunturi, sitten mökki',
@@ -133,7 +133,7 @@ const copy: PageCopy = {
     showcase: {
       eyebrow: 'Vapaat mökit hiihtokeskuksissa',
       h2: 'Oma mökki, oma sauna, koko viikko',
-      lead: 'Hirsimökkejä ja rinneasuntoja koko porukalle. Poiminnat päivittyvät joka päivä Lomarenkaan valikoimasta; avaa mökki, niin näet vapaat viikot ja oman viikkosi hinnan.',
+      lead: 'Hirsimökkejä ja rinneasuntoja koko porukalle. Poiminnat päivittyvät joka päivä Lomarenkaan valikoimasta. Avaa mökki, niin näet vapaat viikot ja oman viikkosi hinnan.',
       weekFrom: 'vko alkaen {price} €',
       guestsLabel: 'henkilöä',
       bedroomsLabel: 'makuuhuonetta',

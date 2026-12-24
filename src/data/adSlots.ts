@@ -22,10 +22,10 @@ import { DEFAULT_PREMIUM_SPOTS } from '../shared/PremiumSpotGrid'
  */
 const auroraHolidays: Partner = {
   name: 'Aurora Holidays',
-  tagline: 'Utsjoki: mökki Tenon rannalla, oma sauna',
+  tagline: 'Mökki Tenon rannalla Utsjoella, oma sauna',
   taglineEn: 'Utsjoki: a cabin on the Teno, with its own sauna',
   taglineSv: 'Utsjoki: stuga vid Tana älv, med egen bastu',
-  description: 'Suomen pohjoisin kunta, 450 km napapiiriltä pohjoiseen, ja lähin katuvalo on liian kaukana häiritäkseen. Saamelaisen perheyrityksen omat mökit joen rannalla: kaksi makuuhuonetta, oma sauna, viiden hengen perhe mahtuu, ja opastetut revontuliretket syyskuusta huhtikuuhun.',
+  description: 'Suomen pohjoisin kunta, 450 km napapiiriltä pohjoiseen, ja lähin katuvalo on liian kaukana häiritäkseen. Saamelaisen perheyrityksen omat mökit joen rannalla, kaksi makuuhuonetta, oma sauna, viiden hengen perhe mahtuu, ja opastetut revontuliretket syyskuusta huhtikuuhun.',
   descriptionEn: 'Finland\'s northernmost municipality, 450 km north of the Arctic Circle, with the nearest streetlight too far away to matter. A Sámi family business with its own riverside cabins: two bedrooms, a private sauna, room for a family of five, and guided aurora tours from September to April.',
   descriptionSv: 'Finlands nordligaste kommun, 450 km norr om polcirkeln, och närmaste gatlykta är för långt borta för att störa. Ett samiskt familjeföretag med egna stugor vid älven: två sovrum, egen bastu, plats för en familj på fem och guidade norrskensturer från september till april.',
   url: 'https://go.laplandvibes.com/go/auroraholidays?sid=stays_card_b',

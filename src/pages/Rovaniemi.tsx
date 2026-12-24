@@ -93,9 +93,9 @@ Onward car hire is easy; the city is the logistical base for inland Lapland road
 
 const fi: DestinationBody = {
   tagline: 'Suomen Lapin pääkaupunki, Joulupukin Pajakylä, kaksi jokea ja suora pääsy revontulille täysipalvelukaupungista.',
-  description: `Rovaniemi on Suomen Lapin hallinnollinen pääkaupunki ja pääasiallinen kansainvälinen porttikaupunki. Kaupunki sijaitsee napapiirillä, Kemijoen ja Ounasjoen yhtymäkohdassa, ja asukkaita on noin 65 000: eurooppalaisittain pieni kaupunki, mutta selvästi alueen suurin.
+  description: `Rovaniemi on Suomen Lapin hallinnollinen pääkaupunki ja pääasiallinen kansainvälinen porttikaupunki. Kaupunki sijaitsee napapiirillä, Kemijoen ja Ounasjoen yhtymäkohdassa, ja asukkaita on noin 65 000. Se on eurooppalaisittain pieni kaupunki, mutta selvästi alueen suurin.
 
-Yhdistelmä on epätavallinen: toimiva pohjoinen kaupunki ravintoloineen, Arktikum-tiedemuseo ja Aallon suunnittelema kuntahallinnon arkkitehtuuri, ja niiden rinnalla alkuperäinen Joulupukin Pajakylä napapiirin linjalla ja mökkialueet lyhyen ajomatkan päässä. Matkailijoille, jotka haluavat revontulia ja erämaata mutta myös lentää kotiin suuren lentokentän kautta, Rovaniemi on luonnollinen tukikohta.`,
+Yhdistelmä on epätavallinen. Täällä on toimiva pohjoinen kaupunki ravintoloineen, Arktikum-tiedemuseo ja Aallon suunnittelema kuntahallinnon arkkitehtuuri, ja niiden rinnalla alkuperäinen Joulupukin Pajakylä napapiirin linjalla ja mökkialueet lyhyen ajomatkan päässä. Matkailijoille, jotka haluavat revontulia ja erämaata mutta myös lentää kotiin suuren lentokentän kautta, Rovaniemi on luonnollinen tukikohta.`,
   facts: [
     { label: 'Lähin lentokenttä', value: 'RVN 10 min' },
     { label: 'Väkiluku', value: '~65 000' },
@@ -103,19 +103,19 @@ Yhdistelmä on epätavallinen: toimiva pohjoinen kaupunki ravintoloineen, Arktik
     { label: 'Pajakylä', value: 'Auki ympäri vuoden' },
   ],
   highlights: [
-    { title: 'Joulupukin Pajakylä napapiirillä', body: 'Alkuperäinen: valkoinen viiva merkitsee napapiirin kulun aukion poikki, ja Joulupukki pitää vastaanottoa vuoden jokaisena päivänä.' },
+    { title: 'Joulupukin Pajakylä napapiirillä', body: 'Alkuperäinen Pajakylä. Valkoinen viiva merkitsee napapiirin kulun aukion poikki, ja Joulupukki pitää vastaanottoa vuoden jokaisena päivänä.' },
     { title: 'Arktikum-museo', body: 'Suomen hienoin arktisen tieteen, saamelaiskulttuurin ja Lapin historian museo, 172 metrin lasiputki Ounasjoen rannalla, osoittamassa pohjoiseen.' },
-    { title: 'Ranuan eläinpuisto', body: '80 km ajomatka etelään: yksi maailman pohjoisimmista eläinpuistoista, 50 arktista ja boreaalista lajia mukaan lukien Suomen ainoat jääkarhut sekä ahmoja ja ilveksiä.' },
+    { title: 'Ranuan eläinpuisto', body: '80 km ajomatka etelään. Yksi maailman pohjoisimmista eläinpuistoista, 50 arktista ja boreaalista lajia mukaan lukien Suomen ainoat jääkarhut sekä ahmoja ja ilveksiä.' },
     { title: 'Ounasvaaran tunturi kaupungin sisällä', body: 'Hiihtomäki, alamäkipyöräpuisto ja revontulien näkölava, 10 minuuttia keskustasta autolla, ei kansallispuistoajoa tarvita.' },
-    { title: 'Lentoyhteydet', body: 'Rovaniemen lentokentällä on Lapin laajin talviverkosto: suoria Lontooseen, Pariisiin, Frankfurtiin, Wieniin ja kymmeniä charter-reittejä.' },
+    { title: 'Lentoyhteydet', body: 'Rovaniemen lentokentällä on Lapin laajin talviverkosto, suorat lennot Lontooseen, Pariisiin, Frankfurtiin ja Wieniin sekä kymmeniä charter-reittejä.' },
     { title: 'Joenvarsimökkivyöhykkeet', body: 'Kemijoen varrella ja Ounasvaaralla sijaitsevat kohteet tarjoavat revontulivalmiit pimeät taivaat 15 minuutin päässä ravintoloista ja kaupoista.' },
   ],
-  whenToGo: `Syyskuun puoliväli–maaliskuun loppu on revontulisesonki; marraskuu–helmikuu on syvintä talvea.
-Rovaniemellä ei ole varsinaista kaamosta: aurinko nousee jouluaikaankin pariksi tunniksi, ja keskipäivä on pitkää sinistä hämärää.
+  whenToGo: `Syyskuun puoliväli–maaliskuun loppu on revontulisesonki. Marraskuu–helmikuu on syvintä talvea.
+Rovaniemellä ei ole varsinaista kaamosta. Aurinko nousee jouluaikaankin pariksi tunniksi, ja keskipäivä on pitkää sinistä hämärää.
 Kesä–heinäkuu antaa keskiyön auringon ja koskenlaskua Oikaraisenkoskella.`,
-  howToGet: `Lennä Rovaniemelle (RVN): sen lentokentältä on Lapin parhaat yhteydet.
+  howToGet: `Lennä Rovaniemelle (RVN), sillä sen lentokentältä on Lapin parhaat yhteydet.
 VR liikennöi yöjunia Helsingistä autonkuljetuspalvelulla suoraan Rovaniemen asemalle.
-Jatkokulku vuokra-autolla on helppo; kaupunki on sisämaa-Lapin automatkan logistinen tukikohta.`,
+Jatkokulku vuokra-autolla on helppo. Kaupunki on sisämaa-Lapin automatkan logistinen tukikohta.`,
   stayTypes: [
     'Joenvarsihirsimökit Kemijoen ja Ounasjoen varrella, 6–10 vierasta, sauna, takka, avoimet jokimaisemat.',
     'Lasi-aurora-villat Joulupukin Pajakylän ympärillä, rakennettu napapiirikokemukseen taivaannäköalalla.',
@@ -126,7 +126,7 @@ Jatkokulku vuokra-autolla on helppo; kaupunki on sisämaa-Lapin automatkan logis
     { name: 'Levi', href: '/destinations/levi', blurb: 'Suomen suurin hiihtokylä, 2 tunnin ajomatkan päässä pohjoisessa.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rauhallisempi tunturikohde, 2 tunnin ajomatkan päässä luoteessa.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti erämaahan, 3 tunnin ajomatkan päässä pohjoisessa.' },
-    { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Lasi-iglu, lumi-iglu vai igluhotelli: miten ne eroavat ja missä iglut ovat.' },
+    { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Miten lasi-iglu, lumi-iglu ja igluhotelli eroavat ja missä iglut ovat.' },
     { name: 'Jää- ja lumihotellit', href: '/ice-hotels', blurb: 'Arctic SnowHotel Rovaniemen lähellä ja kaksi muuta paikkaa, joissa voi nukkua lumessa tänä talvena.' },
   ],
   anchorIntro: hotelsFi.intro,
@@ -627,7 +627,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
         h3: 'Qué es un mökki (y en qué se diferencia de un iglú de cristal)',
         paras: [
           'En Finlandia, la palabra para cabaña es mökki: una construcción independiente, casi siempre de madera, pensada para alojarse por cuenta propia, con cocina, chimenea o estufa y, muy a menudo, sauna propia. Es alojamiento, no producto de experiencia: se paga por metros, equipamiento y ubicación.',
-          'Un iglú de cristal es lo contrario: una habitación con techo de cristal que se vende como experiencia, una o dos noches, precio por el cielo sobre la cama, servicios de hotel. Entre ambos quedan chalets y villas con servicio hotelero. Si busca una semana con cocina y sauna, busque mökki; si busca una noche mirando el cielo desde la cama, eso es otra categoría y otro presupuesto.',
+          'Un iglú de cristal es lo contrario: una habitación con techo de cristal que se vende como experiencia, una o dos noches, precio por el cielo sobre la cama, servicios de hotel. Entre ambos quedan chalets y villas con servicio hotelero. Si busca una semana con cocina y sauna, busque mökki. Si busca una noche mirando el cielo desde la cama, eso es otra categoría y otro presupuesto.',
         ],
         links: [
           { label: 'Tipos de alojamiento en Laponia', href: '/property-types' },

@@ -44,7 +44,7 @@ const copy: Copy = {
     rentCarLabel: 'Vuokraa auto · DiscoverCars',
     sampleItinerary: 'Esimerkkimatka',
     dayPlanH2: (n: number, name: string) => `${n} päivää ${loc(name)}`,
-    dayPlanLead: 'Esimerkki tavallisesta matkasta revontulikaudella. Muokkaa suunnitelmaa omien taitojesi mukaan: tämä on lähtökohta, ei valmis ohjelma.',
+    dayPlanLead: 'Esimerkki tavallisesta matkasta revontulikaudella. Muokkaa suunnitelmaa omien taitojesi mukaan, sillä tämä on lähtökohta eikä valmis ohjelma.',
     moreLapland: 'Lisää Lappia',
     otherDestinations: 'Muut kohteet',
     seeStays: 'Katso majoitukset',

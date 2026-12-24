@@ -75,8 +75,9 @@ export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, 
   const k = YLAKUVAT[kuva] as Ylakuva;
   // Pitkälle johdannolle leveämpi palsta. Kiinan, japanin ja korean merkki vie kahden kirjaimen tilan.
   const pitka = typeof johdanto === 'string' && johdanto.length + (johdanto.match(/[\u3000-\u9fff\uac00-\ud7af]/g)?.length ?? 0) > 150;
+  const pitkaOtsikko = typeof otsikko === 'string' && otsikko.length > 36;
   return (
-    <section className={`st-hero st-hero--iso${etusivu ? '' : ' st-hero--sivu'}${pitka ? ' st-hero--pitka' : ''}`}>
+    <section className={`st-hero st-hero--iso${etusivu ? '' : ' st-hero--sivu'}${pitka ? ' st-hero--pitka' : ''}${pitkaOtsikko ? ' st-hero--pitkaotsikko' : ''}`}>
       <div className="st-hero-kuva">
         <picture>
           {k.puhelin && <source media="(max-width: 639.98px)" srcSet={k.puhelin} type="image/webp" />}

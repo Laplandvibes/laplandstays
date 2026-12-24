@@ -3,8 +3,8 @@ import { HOTEL_SEARCH_FOR, CARS_FOR } from '../lib/affiliate'
 import { isSummerSeason } from '../lib/seasonal'
 
 const en: DestinationBody = {
-  tagline: "Finland's biggest ski resort with restaurants, safaris and aurora cabins a short drive from the lifts.",
-  description: `Levi sits in Kittilä municipality, about 170 km north of the Arctic Circle. It grew from a single lift in the 1960s into Finland's largest ski resort, with 44 slopes and 26 lifts served by a compact, walkable village centre.
+  tagline: 'One of the biggest ski resorts in Finland, with restaurants, safaris and aurora cabins a short drive from the lifts.',
+  description: `Levi sits in Kittilä municipality, about 170 km north of the Arctic Circle. It grew from a single lift in the 1960s into one of the largest ski resorts in Finland, with 44 slopes and 26 lifts served by a compact, walkable village centre.
 
 It is the easiest entry point into luxury Lapland travel: Kittilä airport is 15 minutes away, the FIS World Cup slalom opens each November on Levi Black, and premium cabins are scattered through the surrounding fell landscape, close enough to the village for dinner, far enough for silence and dark-sky aurora viewing.`,
   facts: [
@@ -69,10 +69,10 @@ From Helsinki, overnight trains to Kolari + 1-hour transfer is a scenic alternat
 }
 
 const fi: DestinationBody = {
-  tagline: 'Suomen suurin hiihtokeskus ravintoloineen, safareineen ja revontulimökkeineen lyhyen ajomatkan päässä rinteistä.',
-  description: `Levi sijaitsee Kittilän kunnassa, noin 170 km napapiirin pohjoispuolella. Yhdestä hissistä 1960-luvulla kasvoi Suomen suurin hiihtokeskus: 44 rinnettä ja 26 hissiä, joita palvelee tiivis, kävelyetäisyydellä oleva kyläkeskus.
+  tagline: 'Yksi Suomen suurimmista hiihtokeskuksista. Ravintolat ja safarit ovat kylässä ja revontulimökit lyhyen ajomatkan päässä rinteistä.',
+  description: `Levi sijaitsee Kittilän kunnassa, noin 170 km napapiirin pohjoispuolella. Yhdestä hissistä 1960-luvulla kasvoi yksi Suomen suurimmista hiihtokeskuksista. Rinteitä on 44 ja hissejä 26, ja niiden juurella on tiivis kyläkeskus, jossa kaikki on kävelymatkan päässä.
 
-Se on helpoin sisäänkäynti Lapin luksusmatkailuun: Kittilän lentokenttä on 15 minuutin päässä, FIS-maailmancupin pujottelu avaa kauden joka marraskuu Levi Blackilla, ja premium-mökit ovat hajallaan ympäröivässä tunturimaisemassa, riittävän lähellä kylää illalliselle, riittävän kaukana hiljaisuuteen ja revontulien katseluun pimeällä taivaalla.`,
+Se on helpoin sisäänkäynti Lapin luksusmatkailuun. Kittilän lentokenttä on 15 minuutin päässä, FIS-maailmancupin pujottelu avaa kauden joka marraskuu Levi Blackilla, ja premium-mökit ovat hajallaan ympäröivässä tunturimaisemassa, riittävän lähellä kylää illalliselle, riittävän kaukana hiljaisuuteen ja revontulien katseluun pimeällä taivaalla.`,
   facts: [
     { label: 'Napa\u00ADpiiriltä', value: '~170 km' },
     { label: 'Lähin lentokenttä', value: 'KTT 15 min' },
@@ -87,9 +87,9 @@ Se on helpoin sisäänkäynti Lapin luksusmatkailuun: Kittilän lentokenttä on 
     { title: 'Kesätunturipyöräily ja keskiyön aurinko', body: 'Kesä- ja heinäkuussa aurinko ei laske. Levi avaa gondolit ja polut alamäki- ja maastopyöräilyyn.' },
     { title: 'Maailmancupin pujottelun avaus', body: 'Joka marraskuu maailmancupin pujottelukausi avautuu Levi Black -rinteellä, kiertueen aikaisimmalla ja luotettavimmalla lumella.' },
   ],
-  whenToGo: `Marraskuu–maaliskuu on huippukautta: luotettava lumi, revontuliyöt ja täysi safarikausi.
+  whenToGo: `Marraskuu–maaliskuu on huippukautta. Lumi on luotettavaa, yöt ovat revontulille pimeitä ja safarikausi on täydessä vauhdissa.
 Elokuun loppu–lokakuu tuo ruskan ja ensimmäiset revontuliyöt ilman ruuhkaa.
-Kesä–heinäkuu on keskiyön auringon aikaa: 24 tunnin valoa ja erilaista mökkilomaa.`,
+Kesä–heinäkuu on keskiyön auringon aikaa, 24 tunnin valoa ja erilaista mökkilomaa.`,
   howToGet: `Lennä Kittilään (KTT). Suorat talvilennot Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä.
 Kuljetus Levin kylään on 15 km. Useimmat premium-mökit sisältävät yksityiskuljetuksen.
 Helsingistä yöjuna Kolariin + tunnin kuljetus on maisemallinen vaihtoehto.`,
@@ -106,7 +106,7 @@ Helsingistä yöjuna Kolariin + tunnin kuljetus on maisemallinen vaihtoehto.`,
   ],
   anchorProperties: [
     { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Lasi-iglut tunturilla, huippuviikot varataan 10–12 kk etukäteen.' },
-    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Levitunturin rinteessä: gondoli pysähtyy ovelle ja hiihto alkaa pihasta.' },
+    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Levitunturin rinteessä. Gondoli pysähtyy ovelle ja hiihto alkaa pihasta.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Levin huoneita ja eri kokoisia huoneistoja, joissa jokaisessa oma sauna, noin 500 m rinteiltä.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designhuviloita Levin Taalovaarassa, concierge palvelee ympäri vuorokauden ja yksityiskokin saa pyynnöstä.' },
     { name: 'Kaikki Levin majoitukset', href: HOTEL_SEARCH_FOR('fi').levi, sid: 'destination_levi_all_search', note: 'Vertaa kaikkia Levin hotelleja ja chalet-asuntoja Sembossa.' },
@@ -135,8 +135,8 @@ Helsingistä yöjuna Kolariin + tunnin kuljetus on maisemallinen vaihtoehto.`,
 }
 
 const de: DestinationBody = {
-  tagline: 'Finnlands größtes Skizentrum mit Restaurants, Safaris und Polarlicht-Hütten wenige Autominuten von den Liften entfernt.',
-  description: `Levi liegt in der Gemeinde Kittilä, rund 170 km nördlich des Polarkreises. Aus einem einzigen Lift in den 1960er Jahren ist Finnlands größtes Skizentrum gewachsen: 44 Pisten und 26 Lifte, bedient von einem kompakten, fußläufigen Dorfkern.
+  tagline: 'Eines der größten Skizentren Finnlands mit Restaurants, Safaris und Polarlicht-Hütten wenige Autominuten von den Liften entfernt.',
+  description: `Levi liegt in der Gemeinde Kittilä, rund 170 km nördlich des Polarkreises. Aus einem einzigen Lift in den 1960er Jahren ist eines der größten Skizentren Finnlands gewachsen: 44 Pisten und 26 Lifte, bedient von einem kompakten, fußläufigen Dorfkern.
 
 Es ist der einfachste Einstieg in den Luxus-Lappland-Tourismus: Der Flughafen Kittilä ist 15 Minuten entfernt, der FIS-Slalom-Weltcup eröffnet jedes Jahr im November auf der Levi Black, und Premium-Hütten verteilen sich über die umliegende Fjäll-Landschaft, nah genug für ein Abendessen im Dorf, weit genug für Stille und Polarlicht-Beobachtung bei dunklem Himmel.`,
   facts: [
@@ -201,8 +201,8 @@ Aus Helsinki ist der Nachtzug nach Kolari + 1-stündiger Transfer eine landschaf
 }
 
 const ko: DestinationBody = {
-  tagline: '리프트에서 가까운 거리에 레스토랑, 사파리, 오로라 캐빈이 어우러진 핀란드 최대의 스키 리조트.',
-  description: `레비는 키틸래 시 자치체에 속하며 북극권에서 약 170km 북쪽에 자리합니다. 1960년대에 단 한 대의 리프트로 시작해 지금은 슬로프 44개, 리프트 26대를 갖춘 핀란드 최대의 스키 리조트로 성장했고, 도보로 걸을 수 있는 아담한 마을 중심이 그 모든 시설을 받쳐줍니다.
+  tagline: '리프트에서 가까운 거리에 레스토랑, 사파리, 오로라 캐빈이 어우러진, 핀란드에서 손꼽히는 스키 리조트.',
+  description: `레비는 키틸래 시 자치체에 속하며 북극권에서 약 170km 북쪽에 자리합니다. 1960년대에 단 한 대의 리프트로 시작해 지금은 슬로프 44개, 리프트 26대를 갖춘 핀란드에서 손꼽히는 대형 스키 리조트로 성장했고, 도보로 걸을 수 있는 아담한 마을 중심이 그 모든 시설을 받쳐줍니다.
 
 이곳은 라플란드 럭셔리 여행으로 들어가는 가장 쉬운 관문입니다. 키틸래 공항까지 15분, FIS 월드컵 슬랄롬이 매년 11월 Levi Black에서 시즌을 열며, 프리미엄 캐빈은 주변 산자락에 흩어져 있습니다. 마을에서 저녁식사를 즐길 만큼 가깝지만, 다크 스카이에서 오로라를 볼 만큼 떨어진 거리입니다.`,
   facts: [
@@ -267,8 +267,8 @@ const ko: DestinationBody = {
 }
 
 const fr: DestinationBody = {
-  tagline: "La plus grande station de ski de Finlande, avec restaurants, safaris et chalets aurores à quelques minutes des remontées.",
-  description: `Levi se situe dans la commune de Kittilä, à environ 170 km au nord du cercle polaire arctique. D'un unique téléski dans les années 1960, la station est devenue la plus grande du pays : 44 pistes, 26 remontées et un cœur de village compact, qui se parcourt à pied.
+  tagline: "L'une des plus grandes stations de ski de Finlande, avec restaurants, safaris et chalets aurores à quelques minutes des remontées.",
+  description: `Levi se situe dans la commune de Kittilä, à environ 170 km au nord du cercle polaire arctique. D'un unique téléski dans les années 1960, la station est devenue l'une des plus grandes du pays : 44 pistes, 26 remontées et un cœur de village compact, qui se parcourt à pied.
 
 C'est la porte d'entrée la plus simple vers la Laponie haut de gamme : l'aéroport de Kittilä est à 15 minutes, la Coupe du monde FIS de slalom ouvre chaque novembre sur Levi Black, et les chalets premium se dispersent dans le paysage de fjälls environnant, assez près du village pour y dîner, assez loin pour le silence et l'observation des aurores sous un ciel noir.`,
   facts: [
@@ -333,8 +333,8 @@ Depuis Helsinki, le train de nuit jusqu'à Kolari + 1 h de transfert constitue u
 }
 
 const it: DestinationBody = {
-  tagline: 'La più grande stazione sciistica della Finlandia, con ristoranti, safari e chalet aurora a pochi minuti dagli impianti.',
-  description: `Levi sorge nel comune di Kittilä, circa 170 km a nord del Circolo Polare. Da un solo impianto degli anni Sessanta è cresciuta fino a diventare la più grande stazione sciistica del Paese: 44 piste, 26 impianti e un piccolo centro paese, percorribile a piedi, a fare da snodo.
+  tagline: 'Una delle più grandi stazioni sciistiche della Finlandia, con ristoranti, safari e chalet aurora a pochi minuti dagli impianti.',
+  description: `Levi sorge nel comune di Kittilä, circa 170 km a nord del Circolo Polare. Da un solo impianto degli anni Sessanta è cresciuta fino a diventare una delle più grandi stazioni sciistiche del Paese: 44 piste, 26 impianti e un piccolo centro paese, percorribile a piedi, a fare da snodo.
 
 È il modo più semplice per entrare nel turismo di lusso in Lapponia: l'aeroporto di Kittilä è a 15 minuti, la Coppa del Mondo FIS di slalom apre ogni novembre su Levi Black e gli chalet premium sono distribuiti nel paesaggio dei fjäll, abbastanza vicini al paese per cenare, abbastanza lontani per il silenzio e l'osservazione dell'aurora sotto un cielo scuro.`,
   facts: [
@@ -399,8 +399,8 @@ Da Helsinki, il treno notturno per Kolari + 1 ora di trasferimento è un'alterna
 }
 
 const nl: DestinationBody = {
-  tagline: 'Het grootste skiresort van Finland, met restaurants, safari\'s en noorderlichthutten op korte afstand van de liften.',
-  description: `Levi ligt in de gemeente Kittilä, ongeveer 170 km ten noorden van de Poolcirkel. Van één lift in de jaren zestig groeide het uit tot het grootste skiresort van Finland: 44 pistes en 26 liften rond een compact, beloopbaar dorpscentrum.
+  tagline: 'Een van de grootste skiresorts van Finland, met restaurants, safari\'s en noorderlichthutten op korte afstand van de liften.',
+  description: `Levi ligt in de gemeente Kittilä, ongeveer 170 km ten noorden van de Poolcirkel. Van één lift in de jaren zestig groeide het uit tot een van de grootste skiresorts van Finland: 44 pistes en 26 liften rond een compact, beloopbaar dorpscentrum.
 
 Het is het makkelijkste startpunt voor luxueus reizen door Lapland: de luchthaven Kittilä ligt op 15 minuten, de FIS-wereldbeker slalom opent elk jaar in november op Levi Black, en premium hutten liggen verspreid in het fjäll-landschap eromheen, dichtbij genoeg om in het dorp te eten, ver genoeg voor stilte en noorderlicht onder een donkere hemel.`,
   facts: [
@@ -465,8 +465,8 @@ Vanuit Helsinki is de nachttrein naar Kolari + 1 uur transfer een schilderachtig
 }
 
 const ja: DestinationBody = {
-  tagline: 'リフトからわずかな距離にレストラン、サファリ、オーロラキャビンが集まる、フィンランド最大のスキーリゾートです。',
-  description: `レヴィは北極圏のおよそ170km北、キッティラ自治体に位置します。1960年代に1基のリフトから始まり、いまではスロープ44本、リフト26基を擁するフィンランド最大のスキーリゾートへと成長し、徒歩で回れるコンパクトな村の中心がそのすべてを支えています。
+  tagline: 'リフトからわずかな距離にレストラン、サファリ、オーロラキャビンが集まる、フィンランド有数のスキーリゾートです。',
+  description: `レヴィは北極圏のおよそ170km北、キッティラ自治体に位置します。1960年代に1基のリフトから始まり、いまではスロープ44本、リフト26基を擁するフィンランド有数のスキーリゾートへと成長し、徒歩で回れるコンパクトな村の中心がそのすべてを支えています。
 
 ラップランドの上質な旅への入り口として最も気軽に訪れられる場所です。キッティラ空港まで15分、FISワールドカップのスラロームが毎年11月にLevi Blackで開幕し、プレミアムキャビンは周囲の丘陵地に点在しています。村まで夕食に出かけられる距離でありながら、静寂と暗い空でのオーロラ観賞を楽しめる距離です。`,
   facts: [
@@ -531,8 +531,8 @@ const ja: DestinationBody = {
 }
 
 const es: DestinationBody = {
-  tagline: 'La estación de esquí más grande de Finlandia, con restaurantes, safaris y cabañas con aurora a pocos minutos en coche de los remontes.',
-  description: `Levi se encuentra en el municipio de Kittilä, a unos 170 km al norte del Círculo Polar Ártico. De un único remonte en los años sesenta creció hasta convertirse en la mayor estación de esquí de Finlandia: 44 pistas y 26 remontes alrededor de un centro de pueblo compacto y peatonal.
+  tagline: 'Una de las estaciones de esquí más grandes de Finlandia, con restaurantes, safaris y cabañas con aurora a pocos minutos en coche de los remontes.',
+  description: `Levi se encuentra en el municipio de Kittilä, a unos 170 km al norte del Círculo Polar Ártico. De un único remonte en los años sesenta creció hasta convertirse en una de las mayores estaciones de esquí de Finlandia: 44 pistas y 26 remontes alrededor de un centro de pueblo compacto y peatonal.
 
 Es la puerta de entrada más sencilla al turismo de lujo en Laponia: el aeropuerto de Kittilä queda a 15 minutos, la Copa del Mundo FIS de eslalon abre cada noviembre en Levi Black y las cabañas premium se reparten por el paisaje de fjäll circundante, lo bastante cerca del pueblo para cenar, lo bastante lejos para disfrutar del silencio y observar la aurora bajo un cielo oscuro.`,
   facts: [
@@ -597,8 +597,8 @@ Desde Helsinki, el tren nocturno a Kolari y 1 hora de traslado es una alternativ
 }
 
 const ptBR: DestinationBody = {
-  tagline: 'A maior estação de esqui da Finlândia, com restaurantes, safáris e cabanas com aurora a poucos minutos de carro dos teleféricos.',
-  description: `Levi fica no município de Kittilä, cerca de 170 km ao norte do Círculo Polar Ártico. De um único teleférico nos anos 1960, cresceu até se tornar a maior estação de esqui da Finlândia: 44 pistas e 26 teleféricos em torno de um centro de vila compacto, que se percorre a pé.
+  tagline: 'Uma das maiores estações de esqui da Finlândia, com restaurantes, safáris e cabanas com aurora a poucos minutos de carro dos teleféricos.',
+  description: `Levi fica no município de Kittilä, cerca de 170 km ao norte do Círculo Polar Ártico. De um único teleférico nos anos 1960, cresceu até se tornar uma das maiores estações de esqui da Finlândia: 44 pistas e 26 teleféricos em torno de um centro de vila compacto, que se percorre a pé.
 
 É a porta de entrada mais simples para o turismo de luxo na Lapônia: o aeroporto de Kittilä fica a 15 minutos, a Copa do Mundo FIS de slalom abre a temporada todo novembro em Levi Black e as cabanas premium estão espalhadas pelo entorno dos fjäll, perto o bastante da vila para jantar, longe o bastante para o silêncio e a observação da aurora sob céu escuro.`,
   facts: [
@@ -663,8 +663,8 @@ De Helsinque, o trem noturno até Kolari + 1 hora de traslado é uma alternativa
 }
 
 const zhCN: DestinationBody = {
-  tagline: '芬蘭最大的滑雪度假區，餐廳、雪地探險和極光小屋距纜車僅數分鐘車程。',
-  description: `萊維位於基蒂萊市，大約在北極圈以北170公里。從1960年代的一部纜車起步，如今已發展為芬蘭最大的滑雪度假區，擁有44條雪道、26部纜車，以及一個緊湊、可步行的村莊中心。
+  tagline: '芬蘭數一數二的滑雪度假區，餐廳、雪地探險和極光小屋距纜車僅數分鐘車程。',
+  description: `萊維位於基蒂萊市，大約在北極圈以北170公里。從1960年代的一部纜車起步，如今已發展為芬蘭數一數二的大型滑雪度假區，擁有44條雪道、26部纜車，以及一個緊湊、可步行的村莊中心。
 
 這裡是進入拉普蘭高檔旅行最便捷的入口：基蒂萊機場15分鐘可達，FIS世界盃迴轉賽每年11月在Levi Black揭幕，周圍山地散佈著高檔小屋。離村中心近得可以前去用晚餐，遠得足以享受寂靜與暗空中的極光。`,
   facts: [
@@ -729,8 +729,8 @@ const zhCN: DestinationBody = {
 }
 
 const sv: DestinationBody = {
-  tagline: 'Finlands största skidort, med restauranger, safarier och norrskensstugor en kort bilresa från liftarna.',
-  description: `Levi ligger i Kittilä kommun, omkring 170 km norr om polcirkeln. Från en enda lift på 1960-talet har orten vuxit till Finlands största skidort: 44 nedfarter och 26 liftar, med ett kompakt bycentrum som går att gå runt i.
+  tagline: 'En av Finlands största skidorter, med restauranger, safarier och norrskensstugor en kort bilresa från liftarna.',
+  description: `Levi ligger i Kittilä kommun, omkring 170 km norr om polcirkeln. Från en enda lift på 1960-talet har orten vuxit till en av Finlands största skidorter: 44 nedfarter och 26 liftar, med ett kompakt bycentrum som går att gå runt i.
 
 Det är den enklaste vägen in i Lapplands lyxresande: Kittilä flygplats ligger 15 minuter bort, FIS-världscupens slalom öppnar säsongen varje november på Levi Black, och premiumstugorna ligger utspridda i fjällandskapet runtom, nära nog byn för en middag, långt nog bort för tystnad och norrsken under mörk himmel.`,
   facts: [

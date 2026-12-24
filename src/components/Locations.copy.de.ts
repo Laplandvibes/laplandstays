@@ -10,7 +10,7 @@ const copy: Copy = {
       {
         name: 'Levi',
         tagline: 'Das Herz des Lappland-Luxus',
-        description: 'Finnlands größtes Skizentrum mit einem fußläufigen Dorf am Fuß des Fjälls. Die Levi-Unterkünfte verteilen sich von Lapland-Hotels-Apartments im Zentrum bis zu Pisten-Chalets und Glashütten in Levin Iglut, nah genug fürs Abendessen im Ort, weit genug für Polarlicht-Beobachtung bei dunklem Himmel.',
+        description: 'Eines der größten Skizentren Finnlands mit einem fußläufigen Dorf am Fuß des Fjälls. Die Levi-Unterkünfte verteilen sich von Lapland-Hotels-Apartments im Zentrum bis zu Pisten-Chalets und Glashütten in Levin Iglut, nah genug fürs Abendessen im Ort, weit genug für Polarlicht-Beobachtung bei dunklem Himmel.',
         highlights: ['Pisten-Chalets', 'Restaurants & Nachtleben', 'Volles Safari-Programm'],
       },
       {

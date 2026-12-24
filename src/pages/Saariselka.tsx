@@ -71,7 +71,7 @@ const fi: DestinationBody = {
   tagline: 'Portti Urho Kekkosen kansallispuistoon, premium-mökkejä Euroopan viimeisen aidon erämaan reunalla.',
   description: `Saariselkä sijaitsee Inarin kunnassa, yli 200 km napapiirin pohjoispuolella, puurajalla. Idässä levittäytyy Urho Kekkosen kansallispuisto, 2 550 neliökilometriä lähes koskematonta tunturia, jokea ja ikimetsää, yksi EU:n suurimmista erämaa-alueista.
 
-Kylä on pieni ja kävelyetäisyydellä, ryhmittynyt muutaman hotellin, ravintolan ja rinteen ympärille. Premium-mökit sijaitsevat Ivaloon vievän tien varrella ja kansallispuiston reunalla. Sijainti merkitsee: voit astua ovelta iltapäivän husky-ajelulle ja palata yksityiseen saunaan revontulten alle samana iltana.`,
+Kylä on pieni ja kävelyetäisyydellä, ryhmittynyt muutaman hotellin, ravintolan ja rinteen ympärille. Premium-mökit sijaitsevat Ivaloon vievän tien varrella ja kansallispuiston reunalla. Sijainti merkitsee, sillä voit astua ovelta iltapäivän husky-ajelulle ja palata yksityiseen saunaan revontulten alle samana iltana.`,
   facts: [
     { label: 'UKK-puisto', value: '2 550 km²' },
     { label: 'Näköala\u00ADtunturi', value: 'Kaunispää' },
@@ -83,12 +83,12 @@ Kylä on pieni ja kävelyetäisyydellä, ryhmittynyt muutaman hotellin, ravintol
     { title: 'Kaunispään tunturin näköalapaikka', body: 'Kylän yläpuolella olevalla tunturilla on tie ja hissi huipulle. Selkeähorisonttinen revontulinäkymä ja kesäisin keskiyön auringon panoraamat.' },
     { title: 'Husky- ja porotarhat', body: 'Useat toimivat tarhat 20 minuutin päässä kylästä järjestävät puolen päivän ja monipäiväisiä valjakkomatkoja kansallispuistoon.' },
     { title: 'Revontulitaajuus', body: 'Tällä leveysasteella revontuliovaali kulkee useammin suoraan pään yli, joten näet revontulia selvästi useammin kuin etelämpänä.' },
-    { title: 'Tankavaaran kultakylä', body: '30 min ajomatka etelään: Lapin kullankaivuun perintö, huuhdontakursseja ja Kultamuseo.' },
+    { title: 'Tankavaaran kultakylä', body: '30 min ajomatka etelään. Lapin kullankaivuun perintö, huuhdontakursseja ja Kultamuseo.' },
     { title: 'Hiljaiset talvilatuverkot', body: 'Latuverkko on laaja mutta käyttöaste matala, kilometrejä hoidettua latua lähes ilman muita hiihtäjiä arkiaamuna.' },
   ],
   whenToGo: `Elokuun loppu–huhtikuu on revontulisesonki. Lokakuu ja helmikuu ovat tasaisimmat, selkein taivas.
 Joulukuu–maaliskuu antaa täyden lumipeitteen ja lyhyet, sinivalaistut päivät.
-Yötön yö kestää Saariselällä toukokuun lopusta noin heinäkuun 20. päivään, lähes kaksi kuukautta. Heinä–elokuu on subarktista kesää: patikointia, joenkanoottia, ei hyttysiä syyskuussa.`,
+Yötön yö kestää Saariselällä toukokuun lopusta noin heinäkuun 20. päivään, lähes kaksi kuukautta. Heinä–elokuu on subarktista kesää, patikointia ja melontaa, ja syyskuussa hyttyset ovat poissa.`,
   howToGet: `Lennä Ivaloon (IVL), 25 min kuljetus. Päivittäiset lennot Helsingistä, kausittaisia suoria reittejä Iso-Britanniasta ja Keski-Euroopasta.
 Helsingistä yöjunalla Rovaniemelle + 3 tunnin ajo, tai suorat charter-lennot talvella.
 Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan päässä kyläytimestä.`,
@@ -102,7 +102,7 @@ Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan pä�
     { name: 'Inari', href: '/destinations/inari', blurb: 'Pohjoisempana suurella järvellä, saamelaisten sydänmaa.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapin pääkaupunki, Joulupukin pajakylä, enemmän palveluja.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Lapin suurin kylä ja helpoin saapuminen.' },
-    { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Lasi-iglu, lumi-iglu vai igluhotelli: miten ne eroavat ja missä iglut ovat.' },
+    { name: 'Iglumajoitus Lapissa', href: '/iglumajoitus', blurb: 'Miten lasi-iglu, lumi-iglu ja igluhotelli eroavat ja missä iglut ovat.' },
   ],
   anchorProperties: [
     { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'Alkuperäiset lasi-iglut. Varataan 8–12 kk etukäteen revontuli-huipulle.' },
@@ -111,7 +111,7 @@ Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan pä�
     { name: 'Kaikki Saariselän majoitukset', href: HOTEL_SEARCH_FOR('fi').saariselka, sid: 'destination_saariselka_all_search', note: 'Selaa kaikki Saariselän kohteet Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden; talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 30 km / 30 min etelään Saariselän kylälle.' },
+    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Suorat lennot Helsingistä ympäri vuoden. Talvikaudella kausireittejä mm. Lontoosta (Gatwick) ja Pariisista. 30 km / 30 min etelään Saariselän kylälle.' },
     { mode: 'bus', label: 'IVL-lentokenttäbussi', detail: '15–20 € yhteen suuntaan · 30 min · jokaisen lennon yhteydessä.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '40–60 € Saariselälle. Kakslauttanen ja Muotka sisältävät yksityiskuljetuksen premium-tasolla.' },
     { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Rovaniemelle (~90 €), sitten 4 tunnin bussi tai vuokra-auto. Hidas vaihtoehto IVL-lennon sijaan.' },
@@ -125,7 +125,7 @@ Vuokra-autoa suositellaan, parhaat pimeätaivasmökit ovat lyhyen ajomatkan pä�
   dayPlan: [
     { day: '01', title: 'Saavu · lasi-iglu', body: 'IVL iltapäivällä, kuljetus 30 min etelään, kirjautuminen Kakslauttaseen / Star Arcticiin / Muotkaan. Sauna, illallinen, revontulihälytys päällä.' },
     { day: '02', title: 'UKK-kansallispuiston lumikenkä', body: 'Puolipäiväinen opastettu lumikenkäilyretki Urho Kekkosen kansallispuistoon, kullanhuuhdontajoet, kääpiökoivuharjut. Lounas takaisin kohteessa, toinen puoli vapaata.' },
-    { day: '03', title: 'Husky- + porotila-päivä', body: 'Aamulla husky-safari Saariselän kylältä. Iltapäivällä poroajelu lähellä olevalla saamelaistilalla. Iltaisin: pilkki tai sauna-järviuinti, ja revontulivahti jos taivas on selkeä.' },
+    { day: '03', title: 'Husky- + porotila-päivä', body: 'Aamulla husky-safari Saariselän kylältä. Iltapäivällä poroajelu lähellä olevalla saamelaistilalla. Iltaisin pilkkimistä tai sauna ja järviuinti, ja revontulivahti, jos taivas on selkeä.' },
     { day: '04', title: 'Rauhallinen aamu · ajo Inariin', body: 'Viimeinen iglu-aamu, ajo 50 min pohjoiseen Inarijärvelle saamelaiskulttuuripäivään Siida-museossa. Iltalento IVL:stä tai pidennä Inarin yöllä.' },
   ],
   heroH1: 'Saariselän lasi-iglut ja majoitus',

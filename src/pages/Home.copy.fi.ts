@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Mitä lasi-iglu Lapissa maksaa yöltä?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Se riippuu kohteesta ja viikosta. Rovaniemen Nova Skyland on lasi-iglujen edullisinta päätä, Levin Iglut, Star Arctic ja Aurora Village Ivalossa asettuvat keskelle ja Kakslauttanen Arctic Resort kalleimmaksi. Revontulisesonki on kaikkialla kallein jakso. Emme kirjoita tähän yöhintaa, koska se muuttuu päivämäärän mukaan: omien öidesi hinnan näet varaussivulta."
+          "text": "Se riippuu kohteesta ja viikosta. Rovaniemen Nova Skyland on lasi-iglujen edullisinta päätä, Levin Iglut, Star Arctic ja Aurora Village Ivalossa asettuvat keskelle ja Kakslauttanen Arctic Resort kalleimmaksi. Revontulisesonki on kaikkialla kallein jakso. Emme kirjoita tähän yöhintaa, koska se muuttuu päivämäärän mukaan. Omien öidesi hinnan näet varaussivulta."
         }
       },
       {
@@ -31,7 +31,7 @@ const copy: PageCopy = {
         "name": "Paljonko edullisin Lapin majoitus maksaa?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Edullisinta päätä ovat Lapland Hotels ja mökkiketjut, joilla on huoneita ja huoneistoja Levillä, Ylläksellä, Saariselällä ja Rovaniemellä. Harriniva Muoniossa asettuu juuri niiden yläpuolelle. Revontulimökit, kuten Apukka Resort ja Arctic SnowHotel, halpenevat selvästi huippuviikkojen ulkopuolella: syksy elokuun lopulta alkaen ja huhtikuu maksavat samasta mökistä vähemmän kuin joulu tai helmikuu."
+          "text": "Edullisinta päätä ovat Lapland Hotels ja mökkiketjut, joilla on huoneita ja huoneistoja Levillä, Ylläksellä, Saariselällä ja Rovaniemellä. Harriniva Muoniossa asettuu juuri niiden yläpuolelle. Revontulimökit, kuten Apukka Resort ja Arctic SnowHotel, halpenevat selvästi huippuviikkojen ulkopuolella. Syksy elokuun lopulta alkaen ja huhtikuu maksavat samasta mökistä vähemmän kuin joulu tai helmikuu."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "Mikä on paras aika nähdä revontulet Lapin mökistä?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Revontulisesonki kestää Suomen Lapissa elokuun lopusta huhtikuun alkuun. Tasaisimmin revontulia näkyy pimeimpinä kuukausina marraskuusta helmikuuhun. Revontulihälytyksellä varustetut kohteet herättävät vain, kun taivas on selkeä ja revontulet oikeasti syttyvät; pilvisinä öinä saat nukkua rauhassa."
+          "text": "Revontulisesonki kestää Suomen Lapissa elokuun lopusta huhtikuun alkuun. Tasaisimmin revontulia näkyy pimeimpinä kuukausina marraskuusta helmikuuhun. Revontulihälytyksellä varustetut kohteet herättävät vain, kun taivas on selkeä ja revontulet oikeasti syttyvät. Pilvisinä öinä saat nukkua rauhassa."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Mikä Lapin kohde on paras ensikertalaiselle?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi on helpoin aloituskohde: suorat talvilennot Kittilään, ravintolat ja kaupat kävelymatkan päässä, Lapland Hotelsin huoneita ja huoneistoja keskustassa ja koko safarivalikoima suoraan kylästä. Ylläs on hiljaisempi ja luontopainotteisempi. Saariselkä ja Inari sopivat parhaiten niille, jotka haluavat syvemmälle erämaahan ja laajimpaan lasi-igluvalikoimaan."
+          "text": "Levi on helpoin aloituskohde. Kittilään on suorat talvilennot, ravintolat ja kaupat ovat kävelymatkan päässä, keskustassa on Lapland Hotelsin huoneita ja huoneistoja, ja koko safarivalikoima lähtee suoraan kylästä. Ylläs on hiljaisempi ja luontopainotteisempi. Saariselkä ja Inari sopivat parhaiten niille, jotka haluavat syvemmälle erämaahan ja laajimpaan lasi-igluvalikoimaan."
         }
       }
     ]

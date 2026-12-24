@@ -121,13 +121,13 @@ const LINE = {
   de: (c) => `${c.name}, ${where(c)}${DIST.de(c)}: ${plural('de', c.guests, '# Person', '# Personen')}${opt(c.br, `, ${c.br} Schlafzimmer`)}${opt(c.sqm, `, ${c.sqm} m²`)}${opt(c.stars, `, ${plural('de', c.stars, '# Stern', '# Sterne')}`)}.`,
 };
 const HEAD = {
-  fi: (name, n) => `${name}: ${n} vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.`,
+  fi: (name, n) => `${name}: ${n} vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.`,
   en: (name, n) => `${name}: ${n} rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.`,
   de: (name, n) => `${name}: ${n} Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.`,
 };
 const HEAD_AREA = {
   ruka: {
-    fi: (name, near, far) => `${name}: Lomarenkaan valikoimassa ${near} vuokramökkiä Rukalla ja enintään ${NEAR_KM} km:n päässä Rukan kylästä sekä ${far} mökkiä kauempana Kuusamon järviseudulla. Jokaisesta mökistä etäisyys Rukalle, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus; viikkohinnat ja vapaat viikot Lomarenkaalla.`,
+    fi: (name, near, far) => `${name}: Lomarenkaan valikoimassa ${near} vuokramökkiä Rukalla ja enintään ${NEAR_KM} km:n päässä Rukan kylästä sekä ${far} mökkiä kauempana Kuusamon järviseudulla. Jokaisesta mökistä etäisyys Rukalle, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.`,
     en: (name, near, far) => `${name}: ${near} Lomarengas rental cabins in Ruka and up to ${NEAR_KM} km from Ruka village, and ${far} more further out in the Kuusamo lake country. Distance to Ruka, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.`,
     de: (name, near, far) => `${name}: Lomarengas bietet ${near} Ferienhäuser in Ruka und bis zu ${NEAR_KM} km vom Ort Ruka entfernt sowie ${far} weitere in der Seenlandschaft von Kuusamo. Entfernung nach Ruka, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.`,
   },

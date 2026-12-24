@@ -131,6 +131,22 @@ const refPhrase = (ref: string | undefined, lang: Lang): string | null => {
   return r[REF_KEY[lang]] ?? r.en
 }
 
+/** Yläosan päänappi vie omaan listaan samalla sivulla. Lomarenkaalle siirrytään mökin kortista tai listan lopusta (SAANNOT 137). */
+const NAYTA: Record<Lang, string> = {
+  en: 'See {count} cabins', fi: 'Katso {count} mökkiä', de: '{count} Hütten ansehen', ja: '{count}件のコテージを見る', es: 'Ver {count} cabañas', 'pt-BR': 'Ver {count} cabanas',
+  'zh-CN': '查看{count}棟木屋', ko: '코티지 {count}곳 보기', fr: 'Voir {count} chalets', it: 'Vedi {count} chalet', nl: 'Bekijk {count} huisjes', sv: 'Se {count} stugor',
+}
+
+/** Yläosaan jää johdannon alku (noin kolme riviä), loput ovat listan jälkeen. Viimeinen virke kertoo kortin tiedot (japanissa kaksi viimeistä). */
+function jaaJohdanto(teksti: string, lang: Lang): [string, string] {
+  const virkkeet = teksti.match(/[^.。!?]+[.。!?]+\s*/g) ?? [teksti]
+  const tavoite = lang === 'ja' || lang === 'zh-CN' || lang === 'ko' ? 50 : 100
+  const enintaan = virkkeet.length - (lang === 'ja' ? 2 : 1)
+  let n = 1
+  while (n < enintaan && virkkeet.slice(0, n).join('').length < tavoite) n++
+  return [virkkeet.slice(0, n).join('').trim(), virkkeet.slice(n).join('').trim()]
+}
+
 const PAGE = 24
 /** Puhelimella ensin kahdeksan mökkiä: 24 korttia allekkain olisi yli kymmenen ruutua (SAANNOT 53). */
 const alkuun = () => (window.matchMedia('(max-width: 639.98px)').matches ? 8 : PAGE)
@@ -248,10 +264,11 @@ export default function CabinArea() {
 
   const c = copy.areas[slug]
   const count = data?.count ?? 0
-  const intro = c.intro
+  const luvut = (t: string) => t
     .replace('{count}', nf.format(count))
     .replace('{near}', nf.format(data?.split?.near ?? 0))
     .replace('{far}', nf.format(data?.split?.far ?? 0))
+  const [alku, loput] = jaaJohdanto(c.intro, lang).map(luvut)
   const browseHref = buildLomarengasUrl(PARTNER_AREA[slug], `cabinpage_${slug}_all`, lang)
   const destination = DESTINATION[slug]
   const split = data?.split && c.split ? c.split : null
@@ -304,7 +321,7 @@ export default function CabinArea() {
         jsonLd={{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs }}
       />
 
-      <div className="st-sivu">
+      <div className="st-sivu" data-lataa={data ? undefined : ''}>
         <Ylaosa
           kuva={YLAKUVA[slug]}
           alt={kuvanPaikka(YLAKUVAT[YLAKUVA[slug]].src, lang) ?? c.h1}
@@ -317,13 +334,13 @@ export default function CabinArea() {
             </nav>
           )}
           otsikko={sido(c.h1)}
-          johdanto={intro}
+          johdanto={alku}
         >
-          <a href={browseHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', `cabinpage_${slug}_all`, browseHref)} className="ev-nappi ev-nappi--teko">{copy.browseAll}<Nuoli suunta="ulos" /></a>
+          <a href="#mokit" className="ev-nappi ev-nappi--teko">{NAYTA[lang].replace('{count}', nf.format(count))}<Nuoli suunta="alas" /></a>
           {destination && <Link to={to(destination)} className="ev-nappi st-nappi-reuna">{copy.destinationLink}<Nuoli /></Link>}
         </Ylaosa>
 
-        <Osio>
+        <Osio id="mokit">
           {!groups ? (
             <div className="st-mokit st-mokit--lista">{Array.from({ length: 8 }).map((_, i) => <div key={i} className="st-mokki--odottaa" />)}</div>
           ) : split ? (
@@ -342,6 +359,10 @@ export default function CabinArea() {
             grid([...groups.near, ...groups.far], shown, () => setShown((n) => n + PAGE))
           )}
 
+          <div className="st-lista-loppu">
+            {loput && <p>{loput}</p>}
+            <a href={browseHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', `cabinpage_${slug}_all`, browseHref)} className="ev-linkki">{copy.browseAll}<Nuoli suunta="ulos" /></a>
+          </div>
           {/* Japanese and Chinese sentences end in 。 and run on without a space. */}
           <p className="st-pieni mt-6 max-w-[110ch]">
             {copy.dataNote}
