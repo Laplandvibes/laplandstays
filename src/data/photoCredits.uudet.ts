@@ -208,9 +208,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'tyyppi-rinne': {
+    credit: { author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ruka_Cottage_(6636501879).jpg" },
     place: { latin: "Ruka, Kuusamo" },
     receipt: {
-      source: "Unsplash", id: "HceE_AJ7GoE", url: "https://unsplash.com/photos/snow-covered-trees-and-a-ski-lift-in-the-background-HceE_AJ7GoE", license: "Unsplash License", author: "Henniina Salomäki", date: "julkaistu 2025-01-24",
+      source: "Wikimedia Commons", id: "Ruka Cottage (6636501879).jpg", url: "https://commons.wikimedia.org/wiki/File:Ruka_Cottage_(6636501879).jpg", license: "CC BY-SA 2.0", author: "Timo Newton-Syms", date: "2012-01-04",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -237,10 +238,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'muisto-sauna': {
-    credit: { author: "Ninara", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Kilpisj%C3%A4rvi,_Lapland_(52227839224).jpg" },
-    place: { latin: "Kilpisjärvi, Enontekiö" },
+    credit: { author: "johanleijon", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://www.flickr.com/photos/30981697@N03/4206093873/" },
+    place: { latin: "Rovaniemi" },
     receipt: {
-      source: "Wikimedia Commons", id: "Kilpisjärvi, Lapland (52227839224).jpg", url: "https://commons.wikimedia.org/wiki/File:Kilpisj%C3%A4rvi,_Lapland_(52227839224).jpg", license: "CC BY 2.0", author: "Ninara", date: "2022-06-26",
+      source: "Flickr", id: "flickr:4206093873", url: "https://www.flickr.com/photos/30981697@N03/4206093873/", license: "CC BY-SA 2.0", author: "johanleijon", date: "2009-12-20",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },

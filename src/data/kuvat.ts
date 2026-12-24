@@ -55,7 +55,7 @@ export const KORTTIKUVAT = {
   'tyyppi-puumaja': { src: '/images/uusi/tyyppi-puumaja.webp', srcSet: '/images/uusi/tyyppi-puumaja-400.webp 400w, /images/uusi/tyyppi-puumaja-800.webp 800w, /images/uusi/tyyppi-puumaja.webp 1200w' },
   'varaus-tupa': { src: '/images/uusi/varaus-tupa.webp', srcSet: '/images/uusi/varaus-tupa-400.webp 400w, /images/uusi/varaus-tupa-800.webp 800w, /images/uusi/varaus-tupa.webp 1200w' },
   'muisto-hiljaisuus': { src: '/images/uusi/muisto-hiljaisuus.webp', srcSet: '/images/uusi/muisto-hiljaisuus-400.webp 400w, /images/uusi/muisto-hiljaisuus-800.webp 800w, /images/uusi/muisto-hiljaisuus.webp 1200w' },
-  'muisto-sauna': { src: '/images/uusi/muisto-sauna.webp', srcSet: '/images/uusi/muisto-sauna-400.webp 400w, /images/uusi/muisto-sauna-800.webp 800w, /images/uusi/muisto-sauna.webp 1200w' },
+  'muisto-sauna': { src: '/images/uusi/muisto-sauna.webp', srcSet: '/images/uusi/muisto-sauna-400.webp 400w, /images/uusi/muisto-sauna-800.webp 800w, /images/uusi/muisto-sauna.webp 1024w' },
   'muisto-taivas': { src: '/images/uusi/muisto-taivas.webp', srcSet: '/images/uusi/muisto-taivas-400.webp 400w, /images/uusi/muisto-taivas-800.webp 800w, /images/uusi/muisto-taivas.webp 1200w' },
   'mukavuus-revontuli': { src: '/images/uusi/mukavuus-revontuli.webp', srcSet: '/images/uusi/mukavuus-revontuli-400.webp 400w, /images/uusi/mukavuus-revontuli-800.webp 800w, /images/uusi/mukavuus-revontuli.webp 1200w' },
   'mukavuus-rinne': { src: '/images/uusi/mukavuus-rinne.webp', srcSet: '/images/uusi/mukavuus-rinne-400.webp 400w, /images/uusi/mukavuus-rinne-800.webp 800w, /images/uusi/mukavuus-rinne.webp 1200w' },
