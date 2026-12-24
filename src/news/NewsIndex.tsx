@@ -10,7 +10,7 @@ import type { NewsMeta } from './types';
 
 const KUVIEN_TEKIJAT: Partial<Record<Lang, string>> & { en: string } = {
   en: 'Photo credits', fi: 'Kuvien tekijät', de: 'Bildnachweise', ja: '写真のクレジット', es: 'Créditos de las fotos', 'pt-BR': 'Créditos das fotos',
-  'zh-CN': '图片来源', ko: '사진 출처', fr: 'Crédits photo', it: 'Crediti fotografici', nl: 'Fotocredits', sv: 'Bildkällor',
+  'zh-CN': '圖片來源', ko: '사진 출처', fr: 'Crédits photo', it: 'Crediti fotografici', nl: 'Fotocredits', sv: 'Bildkällor',
 };
 
 /**
