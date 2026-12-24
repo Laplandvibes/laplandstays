@@ -1,81 +1,27 @@
-/* Self-hosted Google Fonts (Bebas Neue + DM Sans variable), 2026-07-26.
-   The old CSS @import to fonts.googleapis.com failed intermittently per
-   page load, rendering whole documents in the fallback sans (Vesa saw blog
-   pages without Bebas). Files live in public/fonts/; rules below are
-   Google's own css2 output with URLs rewritten. */
-/* latin-ext */
-@font-face {
-  font-family: 'Bebas Neue';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/v16-JTUSjIg69CK48gW7PXoo9Wdhyzbi.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Bebas Neue';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/v16-JTUSjIg69CK48gW7PXoo9Wlhyw.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: italic;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Fp2ywxg089UriCZa4ET-DNl0.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: italic;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Fp2ywxg089UriCZa4Hz-D.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Hp2ywxg089UriCZ2IHSeH.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Hp2ywxg089UriCZOIHQ.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
 @import "tailwindcss";
 @source "./shared/**/*.{ts,tsx}";
 
 @theme {
-  /* LV ecosystem tokens required by shared/ components (added 2026-08-04:
-     without them Tailwind v4 silently drops e.g. bg-vibe-pink from the build). */
-  --color-arctic-cyan: #06B6D4;
-  --font-heading: 'Bebas Neue', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
-  --font-display: 'Bebas Neue', sans-serif;
-  --color-pink: #EC4899;
+  /* Verkoston yhteiset värit (alaosa, evästelippu, mainokset ja muut jaetut osat). */
   --color-vibe-pink: #EC4899;
-  --color-amber: #F59E0B;
-  --color-gold: #D4A574;
-  --color-night: #0F172A;
+  --color-pink: #DB2777;
+  --color-arctic-cyan: #06B6D4;
+  --color-aurora-green: #10B981;
   --color-deep-night: #0F172A;
+  --color-finland-blue: #002F6C;
   --color-snow: #F9FAFB;
-  --color-charcoal: #1F2937;
-  --color-aurora-green: #34D399;
+
+  /* Uusi ilme (24.12.2026): vaaleansininen pohja, valkoiset kortit, tummansininen ja pinkki. Sama kuin hubissa (--ev-*). */
+  --color-lumi: #F4F8FD;
+  --color-jaa: #E4EDF8;
+  --color-muste: #0F172A;
+  --color-sivu: #334155;
+  --color-reuna: #B4C7DD;
+  --color-night: #0F172A;
+
+  /* Schibsted Grotesk kaikkialla, määritelty shared/uusiIlme/fontti.css:ssä. */
+  --font-heading: "LV Otsikko", "Schibsted Grotesk", sans-serif;
+  --font-body: "Schibsted Grotesk", sans-serif;
 }
 
 @layer base {
@@ -83,17 +29,25 @@
     scroll-behavior: smooth;
   }
 
+  /* Kohdistusrengas: näppäimistöllä pinkki rengas, hiiren klikkauksesta ei mitään. */
+  :focus-visible {
+    outline: 2px solid #DB2777;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+
   body {
     font-family: var(--font-body);
-    color: var(--color-charcoal);
-    background-color: #FAFAF8;
+    color: var(--color-muste);
+    background-color: var(--color-lumi);
+    font-feature-settings: 'kern', 'liga';
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Headings balance their line breaks so a single word never orphans onto its
-     own last line (premium_design_standard gate: text-wrap:balance on all
-     headings, no orphan words). */
   h1, h2, h3, h4, h5, h6 {
     /* Pitkä yhdyssana katkeaa ennemmin kuin leikkautuu reunaan (auditti 4.8.:
        "Tietosuojaseloste" 411 px 311 px:n laatikossa @375). hyphens tuottaa
@@ -102,12 +56,12 @@
     hyphens: auto;
     /* 🔴 Mitattu blogiarkki-portilla 19.9. (transport) ja 20.9. (hubi): selaimen
        tavutussanakirja katkoi 375 px:lla LYHYITA sanoja otsikoissa — "Nacht-zug",
-       "Rei-sende", "Lap-pland", "ve-rano". Tavutus on pitkan yhdyssanan hatavara,
-       ei ladontakeino: vain >= 12-merkkinen sana saa katketa ja kummallekin
-       riville jaa >= 5 merkkia. Selaimet jotka eivat tue tata kayttaytyvat
-       kuten ennen — ei huonone. */
+       "Rei-sende", "Lap-pland", "ve-rano". Vain >= 12-merkkinen sana saa katketa ja
+       kummallekin riville jaa >= 5 merkkia. */
     hyphenate-limit-chars: 12 5 5;
     font-family: var(--font-heading);
+    color: var(--color-muste);
+    letter-spacing: 0.01em;
     text-wrap: balance;
   }
 
@@ -117,84 +71,9 @@
   }
 
   ::selection {
-    background-color: #F59E0B;
+    background-color: #FBCFE8;
     color: #0F172A;
   }
-}
-
-/* ───────────────────────────────────────────────────────────────────────────
-   Premium editorial surface system — the CREAM idiom (this site's identity).
-   Mirrors the hub's .lv-surface depth language, but light: warm paper-white
-   cards with a soft amber/pink lift instead of dark glass. Use these instead of
-   re-inventing card shadows per component so the look stays cohesive.
-   ─────────────────────────────────────────────────────────────────────────── */
-@layer components {
-  /* Elevated editorial card on the cream page — soft, premium, never flat. */
-  .lvs-card {
-    background: linear-gradient(180deg, #FFFFFF 0%, #FDFCFA 100%);
-    border: 1px solid rgba(15, 23, 42, 0.07);
-    border-radius: 1rem;
-    box-shadow:
-      0 1px 0 rgba(255, 255, 255, 0.9) inset,
-      0 24px 60px -34px rgba(15, 23, 42, 0.30);
-  }
-  .lvs-card-hover {
-    transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
-  }
-  .lvs-card-hover:hover {
-    border-color: rgba(236, 72, 153, 0.30);
-    box-shadow:
-      0 1px 0 rgba(255, 255, 255, 0.9) inset,
-      0 30px 70px -30px rgba(180, 83, 9, 0.28);
-    transform: translateY(-3px);
-  }
-
-  /* Warm pink/amber veil for section bands so a light section never reads as a
-     plain white void. Apply to a relative-positioned <section>. */
-  .lvs-warm-veil { position: relative; }
-  .lvs-warm-veil::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background:
-      radial-gradient(55% 45% at 12% 0%, rgba(236, 72, 153, 0.06) 0%, transparent 60%),
-      radial-gradient(55% 50% at 88% 8%, rgba(245, 158, 11, 0.07) 0%, transparent 62%);
-  }
-
-  /* Thin gold hairline rule for editorial dividers. */
-  .lvs-rule {
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(212, 165, 116, 0.55), transparent);
-  }
-
-  /* Equal-height grid items: pair `.lvs-equal` on the grid with h-full flex
-     children so cards in a row share a height regardless of copy length
-     (premium_design_standard gate: equal card heights, no ragged rows). */
-  .lvs-equal {
-    align-items: stretch;
-  }
-}
-
-/* QA D2 (2026-07-10): comparison tables stack into card-like rows below sm —
-   hard rule: no sideways-scrolling tables on mobile. Desktop unchanged. */
-@media (max-width: 639px) {
-  .stack-table { overflow-x: visible !important; }
-  .stack-table table { min-width: 0 !important; }
-  .stack-table thead { display: none; }
-  .stack-table table, .stack-table tbody, .stack-table tr, .stack-table td { display: block; width: 100%; }
-  .stack-table tr { padding: 0.65rem 1rem; }
-  .stack-table tr + tr { border-top: 1px solid rgba(128,128,128,0.25); }
-  .stack-table td { display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; padding: 0.15rem 0 !important; text-align: right !important; border: none !important; max-width: none !important; white-space: normal !important; }
-  .stack-table td::before { content: attr(data-label); text-align: left; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.55; flex-shrink: 0; }
-  .stack-table td:first-child { font-weight: 700; text-align: left !important; padding-bottom: 0.35rem !important; display: block; }
-  .stack-table td:first-child::before { content: none; }
-  .stack-table td svg { margin-left: 0; margin-right: 0; }
-  /* Sentence cells (editorial-policy sources, 9.11.2026): label above, sentence left-aligned at full width.
-     Beside a long label (de "WOFÜR SIE VERWENDET WIRD") the sentence got a third of the row, right-aligned,
-     and one word overflowed the page by 4 px at 360 px (gate:tabletti). */
-  .stack-table.stack-lause td:not(:first-child) { display: block; text-align: left !important; }
-  .stack-table.stack-lause td:not(:first-child)::before { display: block; margin-bottom: 0.2rem; }
 }
 
 /* LV-ORPOSANA:alku
@@ -284,29 +163,6 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
   .lv-navvasen .lv-wm-paikka { display: contents; }
 }
 /* LV-NAV-SANAMERKKI:loppu */
-
-/* LV-LOGO:alku  Uusi logo (Vesa 20.12.2026 "logo kyllä"). Sama korkeus kaikilla sivustoilla: puhelin 19 px, 768 px:stä 22,3 px,
-   linkkirivin kanssa 18,6 px (ei leveämpi kuin entinen merkki) ja 1720 px:stä 22,3 px. --lv-wm-s = kuvan leveys / korkeus.
-   Kuvan alareunassa on p-kirjaimen häntä, joten L-kirjain siirretään nappien keskilinjalle. Virallinen logo on ilman varjoa. */
-.lv-wm.lv-wm { display: inline-flex; align-items: center; gap: 0; filter: none; --lv-wm-k: calc(var(--lv-wm-s) * .679); }
-.lv-wm .lv-merkki { width: calc(var(--lv-wm-k) * 1em); max-width: none; height: auto; transform: translateY(6.4%); }
-.lv-wm .lv-merkki[src$="-vaalealle.svg"] { transform: translateY(7.7%); }
-@media (min-width: 768px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .7433); --lv-wm-max-md: 30px; } }
-@media (min-width: 1280px) and (max-width: 1719.98px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .62); } }
-/* LV-LOGO:loppu */
-
-/* LV-ALAOSA:alku  Alaosan liukuma alkaa yllä olevan osion väristä (Hero 23.12.2026: valkoinen raita kahden tumman osion välissä).
-   Sivun pohja on vaalea, joten liukuma nostetaan yllä olevan osion viimeisen 48 px:n päälle. Toimii tumman ja vaalean osion alla. */
-footer[data-fv] > div[aria-hidden]:first-child { position: relative; margin-top: -48px; pointer-events: none; }
-/* LV-ALAOSA:loppu */
-
-/* Evästelipun fontti (src/shared/evasteet). Haetaan vasta, kun lippu tulee näkyviin. */
-@font-face {
-  font-family: 'Schibsted Grotesk';
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('/kirje/schibsted-grotesk-latin.woff2') format('woff2');
-}
 
 /* LV-KIRJE:alku  Uutiskirjekortin yläreuna: yllä oleva vaalea osio liukuu kortin siniseen #DCE9F7, ei kovaa rajaa (24.12.2026).
    Kortti itse on yhteinen (src/shared/uutiskirje), eikä sitä muuteta täällä. */

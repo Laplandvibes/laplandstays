@@ -75,7 +75,7 @@ export default function CookiePolicy() {
         description={meta.description}
         canonicalPath="/cookie-policy"
       />
-      <CookieContent siteId="laplandstays" siteName="LaplandStays" lang={lang} />
+      <div className="st-ehdot"><CookieContent siteId="laplandstays" siteName="LaplandStays" lang={lang} /></div>
     </>
   );
 }

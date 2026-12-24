@@ -2,7 +2,7 @@ import type { PageCopy } from './Home.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "ラップランドの宿泊：グラスイグルーとロッジ",
+    "title": "ラップランドの宿泊、ガラスイグルー・ロッジ・ホテル",
     "description": "ラップランドで泊まる場所：レヴィ、ユッラス、サーリセルカ、イナリのグラスイグルー、オーロラロッジ、ホテルを比較し、先に予約すべき宿もご案内します。"
   },
   "faq": {

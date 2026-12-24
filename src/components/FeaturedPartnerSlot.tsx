@@ -73,16 +73,11 @@ function contextLabel(placement: FeaturedPlacement, locale: string): string {
 export default function FeaturedPartnerSlot({
   placement,
   locale,
-  surface = 'light',
-  className,
   cardLayout = false,
 }: {
   /** `undefined` = tuntematon pinta → ei renderöidä mitään (fail closed). */
   placement: FeaturedPlacement | undefined
   locale: string
-  /** Sivun pohja: `light` = cream-sivu, `dark` = night-osio. */
-  surface?: 'light' | 'dark'
-  className?: string
   /**
    * Myyty paikka isona korttina (kuva, kuvaus, CTA ja juttulinkki) bannerin sijaan.
    * 23.10.2026 Visit Inari: kohdesivun myyty paikka johdannon jälkeen täysleveänä; banneri
@@ -97,67 +92,30 @@ export default function FeaturedPartnerSlot({
 
   const m = markerCopy(locale)
   const context = contextLabel(placement, locale)
-  const wrap = ['mb-10 sm:mb-12', className].filter(Boolean).join(' ')
-  const markerTone = surface === 'dark' ? 'text-white/45' : 'text-charcoal/55'
 
-  // Myyty paikka isona korttina: oma kuvavetoinen asettelu, yksi mainosmerkintä oikeassa alakulmassa
-  // (Vesa 24.10.2026: merkintä oli kahdesti ja teksti valkoisella laatikolla valkoisella sivulla).
+  // Myyty paikka isona korttina: oma kuvavetoinen asettelu, yksi mainosmerkintä (Vesa 24.10.2026: merkintä oli kahdesti).
   if (partner && cardLayout) {
     return (
-      <div className={wrap} data-featured-partner={placement}>
-        <FeaturedPartnerCard partner={partner} locale={locale} marker={`${m.ad} · ${m.featured}`} />
+      <div className="st-kumppanipaikka" data-featured-partner={placement}>
+        <FeaturedPartnerCard partner={partner} locale={locale} marker={[m.ad, m.featured]} />
       </div>
     )
   }
 
-  if (partner) {
-    return (
-      <div className={wrap} data-featured-partner={placement}>
-        <p
-          className={`flex flex-wrap items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] mb-2 ${markerTone}`}
-        >
-          <span className="inline-flex items-center rounded-full bg-pink/90 px-2 py-0.5 text-white">
-            {m.ad}
-          </span>
-          <span>
-            {m.featured}{context ? ` · ${context}` : ''}
-          </span>
-        </p>
-        {/* Kanoninen PartnerSlot-banneri on tummalla pinnalla hyvin vähäeleinen
-            `bg-white/5` -lasikortti. Lisätään sivuston oma amber-hiusviiva
-            PELKKÄNÄ LISÄYKSENÄ (ring + varjo eivät kilpaile minkään olemassa
-            olevan declarationin kanssa, joten Tailwind-luokkajärjestys ei voi
-            kumota sitä) → maksava kumppani ei huku pintaan. Vaalealla
-            cream-pinnalla PartnerSlot renderöi jo oman valkoisen korttinsa,
-            joten siellä riittää kevyt reunus. */}
-        <PartnerSlot
-          variant={cardLayout ? 'card' : 'banner'}
-          layout={cardLayout ? 'wide' : undefined}
-          partner={partner}
-          locale={locale}
-          surface={surface}
-          className={
-            surface === 'dark'
-              ? 'ring-1 ring-amber/40 shadow-lg shadow-black/40'
-              : 'ring-1 ring-night/10 shadow-md shadow-night/5'
-          }
-        />
-      </div>
-    )
-  }
-
+  // Bannerissa merkintä on oma rivinsä sen yllä. Tyhjä paikka on verkoston vaalea oma mainos (tyyli st.css .st-mainokset).
   return (
-    <div className={wrap} data-featured-partner={placement}>
+    <div className="st-kumppanipaikka st-mainokset" data-featured-partner={placement}>
+      {partner && <p className="st-pieni mb-2"><b>{m.ad}</b> {m.featured}{context ? `, ${context}` : ''}</p>}
       <PartnerSlot
         variant="banner"
-        partner={null}
+        partner={partner ?? null}
         locale={locale}
-        surface={surface}
-        placeholder={{
+        surface="light"
+        placeholder={partner ? undefined : {
           siteSlug: AD_SLOTS.siteSlug,
           slotId: `featured_${placement}`,
           level: 'premium',
-          label: `${m.featured} · ${context}`,
+          label: context ? `${m.featured}, ${context}` : m.featured,
         }}
       />
     </div>

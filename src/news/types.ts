@@ -53,6 +53,8 @@ export interface NewsText {
 export interface PhotoCredit {
   author: string;
   license: string;
+  /** Kuvaa on rajattu: lisenssi vaatii maininnan. */
+  cropped?: boolean;
   licenseUrl: string;
   /** Kuvan sivu lähteessä (Commons-tiedostosivu tms.). */
   sourceUrl: string;
@@ -85,6 +87,11 @@ export interface NewsHero {
   src: string;
   /** Pieni versio kortteihin (800 px). */
   srcSmall: string;
+  /** Isoin leveys ja AVIF-sarja, kun jutulla ne on. */
+  srcLarge?: string;
+  /** Isoimman version leveys, kun alkuperäinen on alle 2400 px (oletus 2400). */
+  srcLargeWidth?: number;
+  avif?: { small: string; src: string; large: string };
   width: number;
   height: number;
   /** object-position 16:9-kehyksessä, kun kuva on eri kuvasuhteessa (vain näyttö, tiedostoa ei rajata). */
@@ -112,12 +119,12 @@ export interface NewsUi {
     seoTitle: string;
     description: string;
     h1: string;
+    /** Uutisosion etusivun valokuvan alt (16.10.2026). */
+    heroAlt: string;
     lead: string;
     aboutTitle: string;
     aboutText: string;
     allRoutes: string;
-    /** Osion etusivun valokuvaheron alt (14.10.2026), pakollinen news-prerender.mjs:ssä. */
-    heroAlt: string;
   };
   ui: {
     home: string;
@@ -134,5 +141,10 @@ export interface NewsUi {
     latest: string;
     allNews: string;
     moreNews: string;
+    /** Tekijärivin tiedot (TekijaRivi.tsx), samat sanat kuin hubin artikkeleissa, ja BY- ja BY-SA-kuvan merkintä "rajattu". */
+    readTime: string;
+    minShort: string;
+    writtenIn: string;
+    cropped: string;
   };
 }

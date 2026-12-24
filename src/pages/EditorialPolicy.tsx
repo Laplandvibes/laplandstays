@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight, ShieldCheck, Edit3, AlertCircle, Repeat, Mail } from 'lucide-react'
 import SEO from '../components/SEO'
 import { localizeArticle } from '../lib/jsonLd'
 import Newsletter from '../components/Newsletter'
@@ -7,7 +6,9 @@ import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import type { PageCopy } from './EditorialPolicy.copy.types'
 import enCopy from './EditorialPolicy.copy.en'
-import { Erotinrivi, erotinOsat } from '../shared/Erotin';
+import PageBreadcrumb from '../components/PageBreadcrumb'
+import { Askeleet, Nuoli, Osio, Paneeli, Ylaosa } from '../components/osat/osat'
+import { pilkuin, sido } from '../components/osat/apu'
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -54,10 +55,9 @@ function usePageCopy(): PageCopy {
   return copy
 }
 
-const ICONS = [ShieldCheck, Edit3, AlertCircle, Repeat]
-
 export default function EditorialPolicy() {
   const to = useLocalePath()
+  const lang = useLang()
   const copy = usePageCopy()
   const { seo, ui } = copy
 
@@ -72,145 +72,41 @@ export default function EditorialPolicy() {
         jsonLd={[localizeArticle(articleJsonLd, seo)]}
       />
 
-      {/* Same hero frame as the other sub-pages (WhenToGo/Transport/PropertyTypes
-          use min-h-[70svh], About 64svh). This page had no min-height at all, so
-          its hero came out ~379 px vs 576–717 px elsewhere — the exact "hero is
-          shorter than the other pages" defect Vesa caught on /property-types
-          2026-07-25. Imageless hero, so it sits at the 56svh recipe floor. */}
-      <section className="relative overflow-hidden bg-night text-white">
-        <div aria-hidden="true" className="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-pink opacity-[0.10] blur-[120px] rounded-full pointer-events-none" />
-        <div className="relative min-h-[56svh] flex items-center justify-center px-4 sm:px-6 pt-24 sm:pt-28 pb-14 sm:pb-16">
-        <div className="relative max-w-4xl mx-auto text-center">
-          <p className="text-pink uppercase tracking-[0.3em] text-sm font-semibold mb-4">{ui.eyebrow}</p>
-          <h1 className="font-heading text-5xl sm:text-6xl md:text-7xl tracking-wide mb-5">
-            {ui.h1}
-          </h1>
-          <p className="text-white/75 text-lg max-w-2xl mx-auto leading-relaxed max-lg:mx-auto max-lg:w-fit max-lg:text-left">
-            {ui.intro}
-          </p>
-          </div>
-        </div>
-      </section>
+      <div className="st-sivu">
+        <Ylaosa kuva="toimitus-hero" murut={<PageBreadcrumb nimi={ui.eyebrow} />} otsikko={sido(ui.h1)} johdanto={ui.intro}>
+          <Link to={to('/property-types')} className="ev-nappi ev-nappi--teko">{ui.propertyLink}<Nuoli /></Link>
+        </Ylaosa>
 
-      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-white">
-        <div className="max-w-3xl mx-auto">
-          <p className="text-pink uppercase tracking-[0.3em] text-xs font-semibold mb-3 text-center lg:text-left">{ui.principlesEyebrow}</p>
-          <h2 className="font-heading text-4xl sm:text-5xl text-night tracking-wide mb-10 text-center lg:text-left">
-            {ui.principlesH2}
-          </h2>
+        <Paneeli otsikko={ui.principlesH2} pikku={ui.principlesEyebrow}><Askeleet kohdat={ui.principles} /></Paneeli>
 
-          <ol className="space-y-8">
-            {ui.principles.map((p, i) => {
-              const Icon = ICONS[i]
-              return (
-                <li key={p.title} className="flex gap-5 items-start">
-                  <div className="shrink-0">
-                    <div className="w-12 h-12 rounded-xl bg-pink/10 flex items-center justify-center">
-                      <Icon className="w-6 h-6 text-pink" />
-                    </div>
-                    <p className="font-heading text-2xl text-pink/40 mt-2 text-center leading-none">{String(i + 1).padStart(2, '0')}</p>
-                  </div>
-                  <div className="min-w-0">
-                    <h3 className="font-heading text-2xl text-night tracking-wide mb-2 break-words">{p.title}</h3>
-                    <p className="text-charcoal/75 leading-relaxed text-[15px]">{p.body}</p>
-                  </div>
-                </li>
-              )
-            })}
-          </ol>
-        </div>
-      </section>
+        <Paneeli otsikko={ui.sourcesH2} pikku={ui.sourcesEyebrow} johdanto={ui.sourcesLead}>
+          <dl className="st-jaksot st-jaksot--leveat">{ui.sources.map((k) => <div key={k.label}><dt>{k.label}</dt><dd>{k.use}</dd></div>)}</dl>
+        </Paneeli>
 
-      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-night text-white">
-        <div className="max-w-4xl mx-auto">
-          <p className="text-pink uppercase tracking-[0.3em] text-xs font-semibold mb-3 text-center lg:text-left">{ui.sourcesEyebrow}</p>
-          <h2 className="font-heading text-4xl sm:text-5xl tracking-wide mb-6 text-center lg:text-left">{ui.sourcesH2}</h2>
-          <p className="text-white/65 text-base leading-relaxed mb-8 max-w-2xl mx-auto w-fit lg:mx-0 lg:w-auto">
-            {ui.sourcesLead}
-          </p>
-          <div className="stack-table stack-lause overflow-x-auto rounded-xl border border-white/10">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="bg-white/[0.04] text-left">
-                  <th className="px-4 py-3 font-semibold text-white">{ui.sourceLabel}</th>
-                  <th className="px-4 py-3 font-semibold text-white">{ui.useLabel}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {ui.sources.map((s, i) => (
-                  <tr key={s.label} className={i % 2 === 0 ? 'bg-white/[0.02]' : ''}>
-                    <td className="px-4 py-3 font-heading text-base text-pink whitespace-nowrap align-top">{s.label}</td>
-                    <td data-label={ui.useLabel} className="px-4 py-3 text-white/75 text-[14px] leading-relaxed">{s.use}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
+        <Paneeli otsikko={ui.reviewerH2} pikku={ui.reviewerEyebrow}>
+          <h3 className="st-valiotsikko mt-0">Vesa Pesola</h3>
+          <p className="st-kausi mb-3">{pilkuin(ui.reviewerRole, lang)}</p>
+          <div className="st-teksti"><p>{ui.reviewerBody1} <a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a>, {ui.reviewerBody2}</p></div>
+        </Paneeli>
 
-      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-gradient-to-b from-white to-pink/5">
-        <div className="max-w-3xl mx-auto">
-          <p className="text-pink uppercase tracking-[0.3em] text-xs font-semibold mb-3 text-center lg:text-left">{ui.reviewerEyebrow}</p>
-          <h2 className="font-heading text-4xl sm:text-5xl text-night tracking-wide mb-6 text-center lg:text-left">{ui.reviewerH2}</h2>
-          <div className="bg-white border border-pink/15 rounded-2xl p-7 sm:p-8 shadow-sm">
-            <div className="flex items-start gap-5">
-              <div className="w-16 h-16 rounded-full bg-pink/10 flex items-center justify-center shrink-0">
-                <span className="font-heading text-3xl text-pink">VP</span>
-              </div>
-              <div>
-                <p className="font-heading text-2xl text-night tracking-wide">Vesa Pesola</p>
-                <Erotinrivi className="text-pink text-sm font-semibold uppercase tracking-widest mt-0.5 mb-3" osat={erotinOsat(ui.reviewerRole)} />
-                <p className="text-charcoal/75 leading-relaxed text-[15px]">
-                  {ui.reviewerBody1}{' '}
-                  <a href="mailto:info@laplandvibes.com" className="text-pink font-semibold hover:underline">info@laplandvibes.com</a>{' '}
-, {ui.reviewerBody2}
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-white">
-        <div className="max-w-3xl mx-auto">
-          <p className="text-pink uppercase tracking-[0.3em] text-xs font-semibold mb-3 text-center lg:text-left">{ui.corrEyebrow}</p>
-          <h2 className="font-heading text-4xl sm:text-5xl text-night tracking-wide mb-6 text-center lg:text-left">{ui.corrH2}</h2>
-          <div className="space-y-5 text-charcoal/75 text-lg leading-relaxed">
+        <Paneeli otsikko={ui.corrH2} pikku={ui.corrEyebrow}>
+          <div className="st-teksti st-teksti--palstat">
             <p>{ui.corrP1}</p>
-            <p>
-              {ui.corrP2Pre}
-              <a href="mailto:info@laplandvibes.com" className="text-pink font-semibold hover:underline">info@laplandvibes.com</a>
-              {ui.corrP2Mid}
-            </p>
+            <p>{ui.corrP2Pre}<a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a>{ui.corrP2Mid}</p>
             <p>{ui.corrP3}</p>
           </div>
-          <div className="mt-8 inline-flex items-center gap-2 bg-pink/5 border border-pink/15 rounded-xl px-5 py-3">
-            <Mail className="w-4 h-4 text-pink shrink-0" />
-            <a href="mailto:info@laplandvibes.com" className="text-pink font-semibold text-sm">info@laplandvibes.com</a>
-          </div>
-        </div>
-      </section>
+        </Paneeli>
 
-      <section className="py-16 px-4 sm:px-6 bg-night text-white text-center">
-        <div className="max-w-2xl mx-auto">
-          <h2 className="font-heading text-3xl sm:text-4xl tracking-wide mb-3">{ui.readOnH2}</h2>
-          <p className="text-white/65 mb-8 leading-relaxed max-lg:mx-auto max-lg:w-fit max-lg:text-left">
-            {ui.readOnLead}
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <Link to={to('/about')} className="border border-white/30 hover:border-pink/60 text-white hover:text-pink font-semibold py-3 px-6 rounded-xl transition-colors text-sm uppercase tracking-widest">{ui.aboutLink}</Link>
-            <Link to={to('/terms')} className="border border-white/30 hover:border-pink/60 text-white hover:text-pink font-semibold py-3 px-6 rounded-xl transition-colors text-sm uppercase tracking-widest">{ui.termsLink}</Link>
-            <Link to={to('/privacy')} className="border border-white/30 hover:border-pink/60 text-white hover:text-pink font-semibold py-3 px-6 rounded-xl transition-colors text-sm uppercase tracking-widest">{ui.privacyLink}</Link>
-            <Link to={to('/property-types')} className="bg-[#DB2777] hover:bg-[#BE185D] text-white font-semibold py-3 px-6 rounded-xl transition-colors text-sm uppercase tracking-widest inline-flex items-center gap-2">
-              {ui.propertyLink}
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+        <Osio otsikko={ui.readOnH2} johdanto={ui.readOnLead}>
+          <div className="st-ruudut st-ruudut--sivut">
+            <Link to={to('/about')}><span>{ui.aboutLink}</span><Nuoli /></Link>
+            <Link to={to('/terms')}><span>{ui.termsLink}</span><Nuoli /></Link>
+            <Link to={to('/privacy')}><span>{ui.privacyLink}</span><Nuoli /></Link>
           </div>
-        </div>
-      </section>
+        </Osio>
 
-      <Newsletter topColor="var(--color-deep-night)" />
+        <Newsletter />
+      </div>
     </>
   )
 }

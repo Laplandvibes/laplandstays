@@ -13,7 +13,7 @@
  *  - title = aiheen otsikko, lukijan tilanne tällä sivustolla (CLAUDE.md "Mainos rakennetaan sivun aiheesta käsin").
  *  - UNIT_COPY = laplandvisitin revontuli- (8.9.) ja hätänumeroyksiköt (9.9.) sellaisinaan.
  *
- * "Everything Lapland." EI ole tässä: brändiohjeen §1 mukaan se kulkee logon mukana englanniksi kaikilla kielillä
+ * "Everything Lapland." EI ole tässä: brändiohjeen §1 mukaan se kulkee logon mukana englanniksi, suomeksi "Kaikki Lapista."
  * (komponentin Lockup), ja otsikko on kokonaan sivun kielellä (Vesa 1.10.2026).
  *
  * 🔴 CJK-otsikoissa ja -otsakkeissa | = fraasiraja: komponentti tekee siitä <wbr>-katkokohdan ja asettaa keep-all, jotta
@@ -45,7 +45,7 @@ export const COPY: Record<string, Copy> = {
   en: {
     cta: 'Get the free app',
     note: 'Installing is free and needs no store account.',
-    lead: 'Once installed the app works offline too: places, trails and emergency numbers stay on the phone.',
+    lead: 'Once installed the app works offline too. Places, trails and emergency numbers stay on the phone.',
     scan: 'Scan to open on your phone',
     dismiss: 'Close',
     more: 'See every feature in the app',
@@ -77,7 +77,7 @@ export const COPY: Record<string, Copy> = {
   fi: {
     cta: 'Lataa ilmainen sovellus',
     note: 'Asennus on ilmainen, eikä sovelluskaupan tiliä tarvita.',
-    lead: 'Asennettuna appi toimii myös ilman verkkoa: paikat, reitit ja hätänumerot ovat tallessa puhelimessa.',
+    lead: 'Asennettuna paikat, reitit ja hätänumerot toimivat myös ilman verkkoa.',
     scan: 'Skannaa ja avaa puhelimessa',
     dismiss: 'Sulje',
     more: 'Katso kaikki appin ominaisuudet',
@@ -97,8 +97,8 @@ export const COPY: Record<string, Copy> = {
       near: ['Lähellä', 'Ravintolat, saunat, kaupat'],
       weather: ['Sää ja keli', 'Tunneittain, Ilmatieteen laitos'],
       sos: ['Hätänumerot', '112 ja muut numerot soittonappeina'],
-      routes: ['Kelkkareitit', 'Kaikki merkityt urat kunnittain'],
-      ski: ['Hiihtokeskukset', '{slopes} rinnettä ja {lifts} hissiä, {resorts} keskusta'],
+      routes: ['Kelkka\u00ADreitit', 'Kaikki merkityt urat kunnittain'],
+      ski: ['Hiihto\u00ADkeskukset', '{slopes} rinnettä ja {lifts} hissiä, {resorts} keskusta'],
       taxi: ['Taksi', 'Paikalliset numerot kohteittain'],
       carhelp: ['Auto rikki', 'Hinaus, renkaat ja korjaamot, lähin ensin'],
       outdoors: ['Ulkoilu', 'Reitit, leirintä, laavut'],
@@ -109,7 +109,7 @@ export const COPY: Record<string, Copy> = {
   sv: {
     cta: 'Hämta appen gratis',
     note: 'Installationen är gratis och kräver inget butikskonto.',
-    lead: 'Installerad fungerar appen även utan nät: platser, leder och nödnummer finns i telefonen.',
+    lead: 'Installerad fungerar appen även utan nät. Platser, leder och nödnummer finns i telefonen.',
     scan: 'Skanna för att öppna i telefonen',
     dismiss: 'Stäng',
     more: 'Se alla funktioner i appen',
@@ -141,7 +141,7 @@ export const COPY: Record<string, Copy> = {
   de: {
     cta: 'Kostenlose App holen',
     note: 'Die Installation ist kostenlos und braucht kein Store-Konto.',
-    lead: 'Einmal installiert läuft die App auch offline: Orte, Routen und Notrufnummern bleiben auf dem Handy.',
+    lead: 'Einmal installiert läuft die App auch offline. Orte, Routen und Notrufnummern bleiben auf dem Handy.',
     scan: 'Mit dem Handy scannen und öffnen',
     dismiss: 'Schließen',
     more: 'Alle Funktionen der App ansehen',
@@ -160,7 +160,7 @@ export const COPY: Record<string, Copy> = {
       now: ['Jetzt vor Ort', 'Wetter, Polarlicht-Chance und Wind am Reiseziel'],
       near: ['In der Nähe', 'Restaurants, Saunen, Läden'],
       weather: ['Wetter', 'Stunde für Stunde, offizielle Vorhersage'],
-      sos: ['Notrufnummern', '112 und weitere Nummern direkt anrufen'],
+      sos: ['Notruf\u00ADnummern', '112 und weitere Nummern direkt anrufen'],
       routes: ['Schneemobil', 'Alle markierten Strecken, nach Gemeinden'],
       ski: ['Skigebiete', '{slopes} Pisten und {lifts} Lifte in {resorts} Skigebieten'],
       taxi: ['Taxi', 'Lokale Nummern je Ort'],
@@ -173,7 +173,7 @@ export const COPY: Record<string, Copy> = {
   fr: {
     cta: 'Obtenir l’appli gratuite',
     note: 'L\'installation est gratuite et ne demande aucun compte de store.',
-    lead: 'Une fois installée, l\'application fonctionne aussi hors ligne : les lieux, les itinéraires et les numéros d\'urgence restent sur le téléphone.',
+    lead: 'Une fois installée, l\'application fonctionne aussi hors ligne. Les lieux, les itinéraires et les numéros d\'urgence restent sur le téléphone.',
     scan: 'Scannez pour ouvrir sur votre téléphone',
     dismiss: 'Fermer',
     more: 'Voir toutes les fonctionnalités de l’appli',
@@ -205,7 +205,7 @@ export const COPY: Record<string, Copy> = {
   es: {
     cta: 'Consiga la app gratis',
     note: 'Instalarla es gratis y no hace falta cuenta de ninguna tienda.',
-    lead: 'Una vez instalada la app funciona también sin conexión: los sitios, las rutas y los números de emergencia se quedan en el móvil.',
+    lead: 'Una vez instalada la app funciona también sin conexión. Los sitios, las rutas y los números de emergencia se quedan en el móvil.',
     scan: 'Escanee para abrirla en su teléfono',
     dismiss: 'Cerrar',
     more: 'Ver todas las funciones de la app',
@@ -237,7 +237,7 @@ export const COPY: Record<string, Copy> = {
   it: {
     cta: 'Scarichi l’app gratis',
     note: 'L\'installazione è gratuita e non serve un account dello store.',
-    lead: 'Una volta installata l\'app funziona anche offline: luoghi, itinerari e numeri di emergenza restano sul telefono.',
+    lead: 'Una volta installata l\'app funziona anche offline. Luoghi, itinerari e numeri di emergenza restano sul telefono.',
     scan: 'Inquadri il codice per aprirla sul telefono',
     dismiss: 'Chiudi',
     more: 'Scopri tutte le funzioni dell’app',
@@ -269,7 +269,7 @@ export const COPY: Record<string, Copy> = {
   nl: {
     cta: 'Download de gratis app',
     note: 'Installeren is gratis en u hebt geen storeaccount nodig.',
-    lead: 'Eenmaal geïnstalleerd werkt de app ook offline: plekken, routes en alarmnummers blijven op de telefoon staan.',
+    lead: 'Eenmaal geïnstalleerd werkt de app ook offline. Plekken, routes en alarmnummers blijven op de telefoon staan.',
     scan: 'Scan om op uw telefoon te openen',
     dismiss: 'Sluiten',
     more: 'Bekijk alle functies van de app',
@@ -288,20 +288,20 @@ export const COPY: Record<string, Copy> = {
       now: ['Nu ter plaatse', 'Weer, kans op noorderlicht en wind op uw bestemming'],
       near: ['Dichtbij', 'Restaurants, sauna\'s, winkels'],
       weather: ['Weer', 'Uur voor uur, officiële verwachting'],
-      sos: ['Alarmnummers', '112 en andere nummers als belknoppen'],
-      routes: ['Sneeuwscooter', 'Alle gemarkeerde routes, per gemeente'],
+      sos: ['Alarm\u00ADnummers', '112 en andere nummers als belknoppen'],
+      routes: ['Sneeuw\u00ADscooter', 'Alle gemarkeerde routes, per gemeente'],
       ski: ['Skigebieden', '{slopes} pistes en {lifts} liften in {resorts} skigebieden'],
       taxi: ['Taxi', 'Lokale nummers per plaats'],
       carhelp: ['Pechhulp', 'Sleepdienst, banden en garages, dichtstbijzijnde eerst'],
       outdoors: ['Buiten', 'Routes, camping, schuilhutten'],
       activities: ['Activiteiten', 'Tochten om te boeken op uw bestemming'],
-      events: ['Evenementen', 'Festivals en wedstrijden'],
+      events: ['Evene\u00ADmenten', 'Festivals en wedstrijden'],
     },
   },
   'pt-BR': {
     cta: 'Baixar o app grátis',
     note: 'Instalar é gratuito e não precisa de conta em loja.',
-    lead: 'Depois de instalado, o aplicativo funciona offline também: lugares, trilhas e telefones de emergência ficam no celular.',
+    lead: 'Depois de instalado, o aplicativo funciona offline também. Lugares, trilhas e telefones de emergência ficam no celular.',
     scan: 'Escaneie para abrir no celular',
     dismiss: 'Fechar',
     more: 'Ver todos os recursos do app',
@@ -397,7 +397,7 @@ export const COPY: Record<string, Copy> = {
   'zh-CN': {
     cta: '免費下載應用',
     note: '安裝免費，也不需要應用商店帳號。',
-    lead: '裝好之後離線也能用：地點、路線和急救電話都留在手機裡。',
+    lead: '裝好之後離線也能用。地點、路線和急救電話都留在手機裡。',
     scan: '掃碼在手機上開啟',
     dismiss: '關閉',
     more: '檢視應用的全部功能',

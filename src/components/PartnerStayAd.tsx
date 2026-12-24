@@ -1,12 +1,12 @@
-import type { LucideIcon } from 'lucide-react'
-import { ArrowRight, Home, Car } from 'lucide-react'
+import type { CSSProperties } from 'react'
 import { useLang, type Lang } from '../i18n/useLang'
 import { trackAffiliateClick } from '../lib/analytics'
 import { buildAffiliateUrl, buildLomarengasUrl, type LomarengasArea } from '../lib/affiliate'
 import AffiliateDisclosure from './AffiliateDisclosure'
 import { BrandBand, type AdBand } from '../shared/ads/AdUnit'
 import carsAd, { DISCOVERCARS_BAND } from '../shared/ads/advertisers/cars'
-import { BY, PICTURED, SUPPLIED } from './PhotoMark'
+import { Nuoli } from './osat/osat'
+import { KuvanTekija } from './KuvienTekijat'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // PartnerStayAd, a brand-skinned affiliate ad card for LaplandStays' booking
@@ -25,11 +25,8 @@ import { BY, PICTURED, SUPPLIED } from './PhotoMark'
 //
 // premium_design_standard §6 + affiliate_ad_creative_process: each ad adopts the
 // ADVERTISER's own brand (real logo + their accent colour) as a clearly-labelled
-// "Mainos / Ad" unit. The card is rendered in this site's LIGHT editorial idiom
-// (warm paper-white .lvs-card with the advertiser's accent as a top rule + soft
-// corner wash) so it reads as an authentic partner placement that still belongs
-// on the cream page — Lomarengas yellow with its navy ink and the car-rental
-// teal both sit cleanly on white. Offers are EVERGREEN and accurate (no time-limited promos
+// "Mainos / Ad" unit (SAANNOT 131). The card itself is the site's white card with the
+// advertiser's accent as a top rule. Offers are EVERGREEN and accurate (no time-limited promos
 // hardcoded, no invented stats), per the affiliate creative rule.
 //
 // Required affiliate attributes (LV spec): target="_blank"
@@ -49,9 +46,8 @@ interface PartnerConfig {
   accentDark: string
   /** CTA text colour on the accent pill (the brand's own ink, measured ≥ 4.5:1). */
   accentInk: string
-  icon: LucideIcon
   trackKey: string
-  /** Mainostajan oma kaista (BrandBand): kun se on, kortti ei piirrä ikonia, logoriviä, yläviivaa eikä väripilveä. */
+  /** Mainostajan oma kaista (BrandBand): kun se on, kortti ei piirrä omaa logoriviä eikä yläviivaa. */
   band?: AdBand
 }
 
@@ -65,7 +61,6 @@ const CONFIG: Record<PartnerKey, PartnerConfig> = {
     accent: '#FDC300',
     accentDark: '#153D8A',
     accentInk: '#153D8A',
-    icon: Home,
     trackKey: 'lomarengas',
   },
   // Car rental: DiscoverCars via the go.laplandvibes.com/go/discovercars Worker
@@ -80,7 +75,6 @@ const CONFIG: Record<PartnerKey, PartnerConfig> = {
     accent: carsAd.accent,
     accentDark: carsAd.accentDark,
     accentInk: '#FFFFFF',
-    icon: Car,
     trackKey: 'discovercars',
   },
 }
@@ -339,20 +333,15 @@ interface PartnerStayAdProps {
   /** lomarengas: cottage-search area for the deep link (default: all Lapland).
    *  Same rule — the ad must never land on lomarengas.fi's front page. */
   lomarengasArea?: LomarengasArea
-  /**
-   * Photo for the card (24.10.2026, Vesa: "ehkä niitä voisi vähän tuunata? jokin taustakuva … jotain eloa").
-   * Left column from md, a clean band on top on a phone; `place` + `by` become the small bottom-right mark
-   * ("Kuvassa: … / Kuva: …"), supplied photos (Lomarengas feed) with the CJK "supplied by" wording.
-   */
-  photo?: { src: string; srcSet?: string; place: string; by: string; supplied?: boolean; position?: string }
-  className?: string
+  /** Kortin kuva (Vesa 24.10.2026: "jokin taustakuva … jotain eloa"). Oman kuvan tekijä on alaosan luettelossa, Lomarenkaan syötteen
+   *  kuva on kumppanin oma. */
+  photo?: { src: string; srcSet?: string; position?: string }
 }
 
-export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomarengasArea = 'lapland', photo, className = '' }: PartnerStayAdProps) {
+export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomarengasArea = 'lapland', photo }: PartnerStayAdProps) {
   const lang = useLang()
   const cfg = CONFIG[partner]
   const c = COPY[partner][lang] ?? COPY[partner].en
-  const Icon = cfg.icon
   // Deep links only: cars → the airport's DiscoverCars page (pickup preselected),
   // lomarengas → the area's cottage-search listing, both locale-aware and
   // carrying the REAL placement sid (the old fixed 'stays_partner' blended
@@ -362,129 +351,37 @@ export default function PartnerStayAd({ partner, sid, carsPickup = 'RVN', lomare
     : buildAffiliateUrl({ partner: 'discovercars', sid, destination: carsPickup, lang })
 
   return (
-    <section
-      className={`lvs-card relative overflow-hidden ${className}`}
-      style={cfg.band ? undefined : { borderTop: `3px solid ${cfg.accent}` }}
-      aria-label={c.headline}
-    >
-      {cfg.band ? <BrandBand band={cfg.band} brand={cfg.brand} eyebrow={c.eyebrow} headline={c.headline} adLabel={c.adLabel} /> : null}
-      {/* Soft advertiser-accent wash, top-right, ties the card to their brand. */}
-      {!cfg.band && <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full"
-        style={{ background: `radial-gradient(closest-side, ${cfg.accent}1F, transparent)` }}
-      />}
-
-      <div className={photo ? 'relative md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]' : 'relative'}>
-      {photo && (
-        <a href={href} target="_blank" rel="sponsored nofollow noopener" tabIndex={-1} aria-hidden="true" className="group/photo block">
-          <div className="relative aspect-[16/9] md:aspect-auto md:h-full overflow-hidden">
-            <img
-              src={photo.src}
-              srcSet={photo.srcSet}
-              sizes={photo.srcSet ? '(min-width: 768px) 40vw, 100vw' : undefined}
-              alt=""
-              loading="lazy"
-              decoding="async"
-              className={`absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover/photo:scale-[1.03] ${photo.position ?? 'object-center'}`}
-            />
-            {/* md+: small mark in the photo's bottom-right corner. */}
-            <span className="hidden md:block absolute bottom-2 right-2 w-fit max-w-[calc(100%-1rem)] rounded bg-black/60 px-1.5 py-[3px] text-right text-[10px] leading-tight text-white">
-              <span className="block">{PICTURED[lang] + photo.place}</span>
-              <span className="block">{((photo.supplied && SUPPLIED[lang]) || BY[lang]) + photo.by}</span>
-            </span>
-          </div>
-          {/* Phone: one line under the photo, not over it (feedback_kuvakrediitti 26.–28.9.: card photo ⇒ mark below;
-              24.10. the corner mark covered the Lomarengas watermark at 390 px). */}
-          <span className="md:hidden block px-6 sm:px-8 pt-2 text-right text-[12px] leading-snug text-charcoal/60">
-            <span className="block">{PICTURED[lang] + photo.place}</span>
-            <span className="block">{((photo.supplied && SUPPLIED[lang]) || BY[lang]) + photo.by}</span>
-          </span>
-        </a>
-      )}
-      <div className="relative p-6 sm:p-8">
-        {/* Header: icon badge + eyebrow left, BIG real partner logo right.
-            (Ad label moved to the bottom-right corner — Vesa 2026-07-06.)
-            <sm the logo gets its own row on top (flex-col-reverse): the h-14
-            logo + shrink-0 next to the eyebrow overflowed the card's inner
-            ~300px at 375px and overflow-hidden clipped it (Vesa 2026-08-09). */}
-        {/* With a photo the text column is narrow: logo on its own row (the 24.10. layout put the logo over the eyebrow at
-            1024–1280 px), and no header logo at all when the feed photo already carries the Lomarengas mark. */}
-        {!cfg.band && <>
-        <div className={photo ? 'mb-4 flex flex-col-reverse gap-3' : 'mb-4 flex flex-col-reverse gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4'}>
-          <div className="flex items-center gap-3 min-w-0">
-            <span
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl"
-              style={{ background: `${cfg.accent}14`, boxShadow: `inset 0 0 0 1px ${cfg.accent}33` }}
-            >
-              <Icon className="h-5 w-5" style={{ color: cfg.accent }} aria-hidden="true" />
-            </span>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: cfg.accentDark }}>
-              {c.eyebrow}
-            </p>
-          </div>
-          {photo && partner === 'lomarengas' ? null : cfg.logo ? (
-            <img
-              src={cfg.logo}
-              alt={cfg.brand}
-              width={260}
-              height={80}
-              loading="lazy"
-              decoding="async"
-              className={photo ? 'h-10 sm:h-12 w-auto max-w-[200px] shrink-0 self-start' : 'h-10 sm:h-14 md:h-20 w-auto max-w-[240px] sm:max-w-[260px] shrink-0 self-start'}
-            />
-          ) : (
-            // Category advertiser (car rental) without a brand logo: brand name
-            // as a wordmark keeps the header balanced, no fake logo.
-            <span className="font-heading text-2xl sm:text-3xl text-night tracking-wide shrink-0 self-start">
-              {cfg.brand}
-            </span>
-          )}
-        </div>
-
-        <h3 className="font-heading text-2xl sm:text-3xl text-night tracking-wide leading-tight mb-3 max-w-2xl text-balance">
-          {c.headline}
-        </h3>
-        </>}
-        <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed max-w-2xl">{c.sub}</p>
-
-        {/* Trust points, advertiser-accent dots. */}
-        <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2.5">
-          {c.trust.map((point) => (
-            <li key={point} className="flex items-center gap-2 text-charcoal/80 text-sm">
-              <span className="h-1.5 w-1.5 rounded-full shrink-0" style={{ backgroundColor: cfg.accent }} aria-hidden="true" />
-              <span>{point}</span>
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-6">
-          <a
-            href={href}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            onClick={() => trackAffiliateClick(cfg.trackKey, `stay_ad:${sid}`, href)}
-            className="group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-semibold no-underline shadow-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 whitespace-nowrap"
-            style={{ backgroundColor: cfg.accent, color: cfg.accentInk, boxShadow: `0 14px 30px -12px ${cfg.accent}8C` }}
-          >
-            {c.cta}
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+    <aside className="st-automainos st-ads" style={cfg.band ? undefined : { borderTop: `6px solid ${cfg.accent}` }} aria-label={c.headline}>
+      {cfg.band && <BrandBand band={cfg.band} brand={cfg.brand} eyebrow={c.eyebrow} headline={c.headline} adLabel={c.adLabel} />}
+      <div className={photo ? 'st-automainos-sisus' : 'st-automainos-sisus st-automainos-sisus--yksi'}>
+        {photo && (
+          <a href={href} target="_blank" rel="sponsored nofollow noopener" tabIndex={-1} aria-hidden="true" className="st-osakuva">
+            <img src={photo.src} srcSet={photo.srcSet} sizes={photo.srcSet ? '(min-width: 1024px) 560px, 100vw' : undefined} alt="" loading="lazy" decoding="async" style={photo.position ? { objectPosition: photo.position } : undefined} />
+            <KuvanTekija src={photo.src} />
           </a>
+        )}
+        <div>
+          {!cfg.band && (
+            <>
+              <div className="st-mainos-yla">
+                {cfg.logo && <img src={cfg.logo} alt={cfg.brand} width={472} height={150} loading="lazy" decoding="async" />}
+                <span>{c.adLabel}</span>
+              </div>
+              <h3 className="st-mainos-otsikko">{c.headline}</h3>
+            </>
+          )}
+          <div className="st-teksti"><p>{c.sub}</p></div>
+          <ul className="st-mainos-edut" style={{ '--mainos': cfg.accentDark } as CSSProperties}>
+            {c.trust.map((point) => <li key={point}>{point}</li>)}
+          </ul>
+          <div className="st-napit mt-5">
+            <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick(cfg.trackKey, `stay_ad:${sid}`, href)} className="ev-nappi" style={{ backgroundColor: cfg.accent, color: cfg.accentInk, boxShadow: 'none' }}>{c.cta}<Nuoli suunta="ulos" /></a>
+          </div>
           {/* Attribution under the CTA, not beside it (Vesa 2026-07-07). */}
-          <p className="mt-2.5 text-charcoal/40 text-[10.5px] uppercase tracking-[0.12em]">{c.poweredBy}</p>
+          <p className="st-pieni mt-3">{c.poweredBy}</p>
+          <AffiliateDisclosure variant="compact" />
         </div>
-
-        <AffiliateDisclosure variant="compact" className="mt-6 !justify-start text-left" />
       </div>
-      </div>
-
-      {/* Ad label — bottom-right corner (Vesa 2026-07-06). Kaistallisessa kortissa merkintä on kaistassa. */}
-      {!cfg.band && <span
-        className="absolute bottom-3.5 right-4 z-10 inline-flex items-center rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em]"
-        style={{ background: `${cfg.accent}14`, color: cfg.accentDark }}
-      >
-        {c.adLabel}
-      </span>}
-    </section>
+    </aside>
   )
 }

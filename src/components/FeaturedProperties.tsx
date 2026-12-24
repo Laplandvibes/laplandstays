@@ -1,7 +1,8 @@
-import { ArrowRight, ShieldCheck, Compass, Bed } from 'lucide-react'
 import { HOTEL_SEARCH_FOR } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, pick } from '../i18n/useLang'
+import { Nuoli, Osio } from './osat/osat'
+import { sido } from './osat/apu'
 
 const COPY = {
   en: {
@@ -174,65 +175,26 @@ const COPY = {
   },
 }
 
-const ICONS = [Compass, Bed, ShieldCheck]
-
 export default function WhyBookWithUs() {
   const lang = useLang()
   const c = pick(lang, COPY.en, COPY.fi, COPY.de, COPY.ja, COPY.es, COPY['pt-BR'], COPY['zh-CN'], COPY.ko, COPY.fr, COPY.it, COPY.nl, COPY.sv)
-  const onClick = () => {
-    trackAffiliateClick('lodging', 'why_book_cta', HOTEL_SEARCH_FOR(lang).lapland)
-  }
+  const href = HOTEL_SEARCH_FOR(lang).lapland
 
+  // Kolme perustelua yhdessä paneelissa: pelkkää vakuuttelua, joten se ei saa viedä puhelimella kolmea ruutua (Vesa 9.8.2026).
   return (
-    // Mobile is deliberately COMPACT: this section is pure reassurance copy, and
-    // as three tower cards it filled ~3 phone screens without giving the reader
-    // anything concrete (Vesa 2026-08-09). Below md each reason is an icon-left
-    // ROW (network rule: rivi > tornikortti), md+ keeps the 3-card grid.
-    <section className="py-14 sm:py-20 lg:py-28 px-4 sm:px-6 bg-gradient-to-b from-white to-pink/5">
-      <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-8 sm:mb-14 max-w-3xl mx-auto">
-          <p className="text-pink uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold mb-3">{c.eyebrow}</p>
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-heading text-night tracking-wide">
-            {c.h2}
-          </h2>
-          <p className="mt-4 sm:mt-5 mx-auto max-lg:w-fit max-lg:text-left text-charcoal/70 text-base sm:text-lg leading-relaxed">
-            {c.lead}
-          </p>
+    <Osio yla="lumi" ala="jaa">
+      <div className="st-paneeli">
+        <div className="st-paneeli-otsake">
+          <h2>{sido(c.h2)}</h2>
+          <p className="st-teksti">{c.lead}</p>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 md:gap-6 mb-8 sm:mb-12 md:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 md:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center md:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.75rem)]">
-          {c.reasons.map((r, i) => {
-            const Icon = ICONS[i] ?? Compass
-            return (
-              <div
-                key={r.title}
-                className="bg-white rounded-2xl p-5 md:p-8 shadow-sm border border-gray-100 hover:shadow-lg hover:border-pink/30 transition-all duration-300 flex items-start gap-4 md:block"
-              >
-                <div className="w-10 h-10 md:w-12 md:h-12 rounded-xl bg-pink/10 flex items-center justify-center shrink-0 md:mb-5">
-                  <Icon className="w-5 h-5 md:w-6 md:h-6 text-pink" />
-                </div>
-                <div className="min-w-0">
-                  <h3 className="text-xl md:text-2xl font-heading text-night tracking-wide mb-1 md:mb-3">{r.title}</h3>
-                  <p className="text-charcoal/70 leading-relaxed text-sm md:text-base">{r.body}</p>
-                </div>
-              </div>
-            )
-          })}
-        </div>
-
-        <div className="text-center">
-          <a
-            href={HOTEL_SEARCH_FOR(lang).lapland}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            onClick={onClick}
-            className="inline-flex items-center gap-3 bg-[#DB2777] hover:bg-[#BE185D] text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300 text-sm uppercase tracking-widest shadow-lg hover:shadow-xl hover:-translate-y-0.5"
-          >
-            {c.cta}
-            <ArrowRight className="w-4 h-4" />
-          </a>
+        <ul className="st-pallot st-palstat">
+          {c.reasons.map((r) => <li key={r.title}><strong>{r.title}</strong><br />{r.body}</li>)}
+        </ul>
+        <div className="st-napit mt-6">
+          <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', 'why_book_cta', href)} className="ev-nappi ev-nappi--teko">{c.cta}<Nuoli suunta="ulos" /></a>
         </div>
       </div>
-    </section>
+    </Osio>
   )
 }

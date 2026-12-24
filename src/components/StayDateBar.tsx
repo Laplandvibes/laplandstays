@@ -1,5 +1,6 @@
 import { useLang, type Lang } from '../i18n/useLang'
 import type { StayDates } from '../lib/affiliate'
+import { Kentta } from './osat/osat'
 
 /**
  * Kevyt päivävalitsin hotellikorttien yhteyteen (21.12.2026).
@@ -60,18 +61,12 @@ export default function StayDateBar({
   const checkout = value.checkout ?? ''
   const adults = value.adults ?? 2
 
-  const labelCls = 'block text-[11px] font-semibold uppercase tracking-[0.14em] text-charcoal/60'
-  const fieldCls =
-    'mt-1 w-full rounded-xl border border-charcoal/15 bg-white px-3 py-2.5 text-sm text-night focus:border-pink focus:outline-none focus:ring-2 focus:ring-pink/25'
-
   return (
-    <fieldset className="rounded-2xl border border-pink/15 bg-white p-4 sm:p-5" aria-label={c.aria}>
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:items-end">
-        <label className="block">
-          <span className={labelCls}>{c.checkin}</span>
+    <fieldset className="st-paivat" aria-label={c.aria}>
+      <div className="st-kentat st-kentat--3">
+        <Kentta nimi={c.checkin}>
           <input
             type="date"
-            className={fieldCls}
             value={checkin}
             min={today}
             onChange={(e) => {
@@ -80,31 +75,15 @@ export default function StayDateBar({
               onChange({ ...value, checkin: nextIn, checkout: nextOut })
             }}
           />
-        </label>
-        <label className="block">
-          <span className={labelCls}>{c.checkout}</span>
-          <input
-            type="date"
-            className={fieldCls}
-            value={checkout}
-            min={checkin ? addDays(checkin, 1) : today}
-            onChange={(e) => onChange({ ...value, checkout: e.target.value })}
-          />
-        </label>
-        <label className="block col-span-2 sm:col-span-1">
-          <span className={labelCls}>{c.adults}</span>
-          <select
-            className={fieldCls}
-            value={adults}
-            onChange={(e) => onChange({ ...value, adults: Number(e.target.value) })}
-          >
-            {[1, 2, 3, 4, 5, 6].map((n) => (
-              <option key={n} value={n}>
-                {n} {n === 1 ? c.guest : c.guests}
-              </option>
-            ))}
+        </Kentta>
+        <Kentta nimi={c.checkout}>
+          <input type="date" value={checkout} min={checkin ? addDays(checkin, 1) : today} onChange={(e) => onChange({ ...value, checkout: e.target.value })} />
+        </Kentta>
+        <Kentta nimi={c.adults} valitsin>
+          <select value={adults} onChange={(e) => onChange({ ...value, adults: Number(e.target.value) })}>
+            {[1, 2, 3, 4, 5, 6].map((n) => <option key={n} value={n}>{n} {n === 1 ? c.guest : c.guests}</option>)}
           </select>
-        </label>
+        </Kentta>
       </div>
     </fieldset>
   )

@@ -25,7 +25,6 @@
  * Not an affiliate link: `rel="nofollow noopener"`, no `sponsored`. The card's
  * own booking CTA keeps its affiliate attributes; this one is a citation.
  */
-import { Star } from 'lucide-react'
 import {
   googleReviewsUrl,
   formatRating,
@@ -35,17 +34,13 @@ import {
 } from '../data/properties'
 import { useCopy } from '../locales/copy'
 import { useLang } from '../i18n/useLang'
-import { Erotinrivi, erotinOsat } from '../shared/Erotin';
+import { erotinOsat } from '../shared/Erotin'
+import { pilkuin } from './osat/apu'
 
 export default function GoogleRatingRow({
   property,
-  tone = 'dark',
-  className,
 }: {
   property: RankableProperty | null | undefined
-  /** `dark` = on the night-blue anchor cards, `light` = on the cream page. */
-  tone?: 'dark' | 'light'
-  className?: string
 }) {
   const copy = useCopy()
   const lang = useLang()
@@ -64,31 +59,20 @@ export default function GoogleRatingRow({
     ? e.verifiedOn.replace('{d}', formatVerifiedDate(lastVerified, lang))
     : null
 
-  const skin =
-    tone === 'light'
-      ? 'border-night/12 bg-night/[0.04] text-charcoal/85 hover:text-charcoal hover:border-night/25'
-      : 'border-white/15 bg-white/[0.06] text-white/85 hover:text-white hover:border-amber/50'
+  // "Google 4,6 (1 234 arvostelua)": suluissa, koska pilkku sekoittuisi desimaalipilkkuun.
+  const [arvosana, maara] = erotinOsat(line)
+  const rivi = !maara ? arvosana : lang === 'ja' || lang === 'zh-CN' ? `${arvosana}（${maara}）` : `${arvosana} (${maara})`
 
   return (
     <a
       href={googleReviewsUrl(googlePlaceId)}
       target="_blank"
       rel="nofollow noopener"
-      title={verified ? `${line} · ${verified}` : line}
+      title={verified ? pilkuin(`${rivi} · ${verified}`, lang) : rivi}
       data-google-rating={ratingText}
-      className={[
-        // `relative` anchors the sr-only absolute to this pill instead of a
-        // higher positioned ancestor (Lomarengas lesson, 2026-07-25).
-        'relative inline-flex items-center gap-1.5 self-start rounded-full no-underline',
-        'border px-2.5 py-1 text-[11px] transition-colors',
-        skin,
-        className,
-      ]
-        .filter(Boolean)
-        .join(' ')}
+      className="st-arvio"
     >
-      <Star className="w-3 h-3 text-amber shrink-0" aria-hidden="true" />
-      <Erotinrivi as="span" className="font-semibold" osat={erotinOsat(line)} />
+      {rivi}
       <span className="sr-only">{` (${e.ratingAria}${verified ? `, ${verified}` : ''})`}</span>
     </a>
   )

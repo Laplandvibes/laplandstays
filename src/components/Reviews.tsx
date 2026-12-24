@@ -1,4 +1,8 @@
 import { useLang, pick } from '../i18n/useLang'
+import { korttikuva } from '../data/kuvat'
+import { KuvanTekija } from './KuvienTekijat'
+import { Osio } from './osat/osat'
+import { sido } from './osat/apu'
 
 const COPY = {
   en: {
@@ -176,64 +180,29 @@ const COPY = {
 // card art); warmth is a purpose-generated sauna interior (Picsart gemini-2K,
 // 2026-08-09). All AI-generated, unique to this site. They illustrate the THEME
 // (alt = the card headline), they do not name or promise any property.
-const IMAGES = [
-  '/images/arctic-lakeside-retreat-inari.webp',
-  '/images/sense-sauna.webp',
-  '/images/aurora-class-villa-levi.webp',
-]
+const KUVAT = ['muisto-hiljaisuus', 'muisto-sauna', 'muisto-taivas'].map(korttikuva)
 
 export default function Reviews() {
   const lang = useLang()
   const c = pick(lang, COPY.en, COPY.fi, COPY.de, COPY.ja, COPY.es, COPY['pt-BR'], COPY['zh-CN'], COPY.ko, COPY.fr, COPY.it, COPY.nl, COPY.sv)
 
   return (
-    // Dark "beat" mid-page: a run of pale cream sections (Locations → this →
-    // Activities → FAQ) had no rhythm and read as empty (Vesa 2026-07-09). A
-    // deep-night testimonial band breaks the monotony and reads as premium,
-    // while the cream editorial look stays the page's default.
-    <section className="py-14 sm:py-20 px-4 sm:px-6 bg-night">
-      <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-8 sm:mb-14 max-w-3xl mx-auto">
-          <p className="text-pink uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold mb-3">{c.eyebrow}</p>
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-heading text-snow tracking-wide">
-            {c.h2}
-          </h2>
-          <p className="mt-4 sm:mt-5 mx-auto max-lg:w-fit max-lg:text-left text-snow/70 text-base sm:text-lg leading-relaxed">
-            {c.lead}
-          </p>
-        </div>
-
-        {/* Image-led cards (Vesa 2026-08-09: text-only dark cards had zero pull).
-            The tag pill sits on the image over a bottom scrim; body stays below. */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8 md:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 md:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center md:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_1rem)]">
-          {c.items.map((v, i) => (
-            <div
-              key={v.tag}
-              className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04]"
-            >
-              <div className="relative">
-                <img
-                  src={IMAGES[i]}
-                  alt={v.headline}
-                  width={1920}
-                  height={1440}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-44 sm:h-52 w-full object-cover"
-                />
-                <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-night/70 via-transparent to-transparent" />
-                <p className="absolute bottom-3 left-5 text-xs uppercase tracking-[0.25em] text-pink font-semibold [text-shadow:0_1px_8px_rgba(0,0,0,0.9)]">
-                  {v.tag}
-                </p>
-              </div>
-              <div className="p-5 sm:p-8">
-                <h3 className="text-2xl font-heading text-snow tracking-wide mb-2.5">{v.headline}</h3>
-                <p className="text-snow/70 text-[15px] sm:text-base leading-relaxed">{v.body}</p>
-              </div>
+    <Osio yla="lumi" ala="jaa" otsikko={c.h2} johdanto={c.lead}>
+      <div className="st-ruudukko">
+        {c.items.map((v, i) => (
+          <article key={v.tag} className="ev-kortti">
+            <div className="ev-kortti-kuva">
+              <img src={KUVAT[i].src} srcSet={KUVAT[i].srcSet} sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 480px" alt={v.headline} loading="lazy" decoding="async" />
+              <KuvanTekija src={KUVAT[i].src} />
             </div>
-          ))}
-        </div>
+            <div className="ev-kortti-teksti">
+              <p className="st-kausi">{v.tag}</p>
+              <h3>{sido(v.headline)}</h3>
+              <p>{v.body}</p>
+            </div>
+          </article>
+        ))}
       </div>
-    </section>
+    </Osio>
   )
 }

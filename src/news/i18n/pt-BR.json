@@ -25,6 +25,10 @@
     "photo": "Foto",
     "latest": "Últimas notícias de hospedagem",
     "allNews": "Todas as notícias de hospedagem",
-    "moreNews": "Mais notícias de hospedagem"
+    "moreNews": "Mais notícias de hospedagem",
+    "readTime": "Leitura",
+    "minShort": "min",
+    "writtenIn": "Escrito na Finlândia",
+    "cropped": "recortada"
   }
 }

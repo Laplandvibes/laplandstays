@@ -25,6 +25,10 @@
     "photo": "Foto",
     "latest": "Ultime notizie sugli alloggi",
     "allNews": "Tutte le notizie sugli alloggi",
-    "moreNews": "Altre notizie sugli alloggi"
+    "moreNews": "Altre notizie sugli alloggi",
+    "readTime": "Lettura",
+    "minShort": "min",
+    "writtenIn": "Scritto in Finlandia",
+    "cropped": "ritagliata"
   }
 }

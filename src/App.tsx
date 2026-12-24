@@ -4,13 +4,15 @@ import { AppPromoNudge } from './components/AppPromo'
 import { useEffect, lazy, Suspense } from 'react'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
+import KuvienTekijat from './components/KuvienTekijat'
+import { ALAOSA_TEKSTIT } from './components/alaosaTekstit'
 import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import MobileStickyCta from './components/MobileStickyCta'
 import NewsletterPopup from './components/NewsletterPopup'
 import { useLang, useLocalePath, useHtmlLang } from './i18n/useLang'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
-import { useCopy, footerDict } from './locales/copy'
+import { useCopy } from './locales/copy'
 
 /**
  * 🔴 The app layout's landmark, EXCEPT on /terms.
@@ -26,14 +28,14 @@ import { useCopy, footerDict } from './locales/copy'
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
-  return <Tag className="flex-1">{children}</Tag>;
+  // Yläosa (.st-hero) varaa itse kiinteän yläpalkin korkeuden, muut sivut saavat sen st-main-luokasta (st.css).
+  return <Tag className="st-main flex-1 bg-lumi">{children}</Tag>;
 }
 
 function FooterWrapper() {
   const lang = useLang()
   const to = useLocalePath()
   const c = useCopy()
-  const fd = footerDict(lang)
   const FOOTER_PILLARS = [
     { name: c.nav.news, href: to('/news') },
     { name: c.nav.propertyTypes, href: to('/property-types') },
@@ -53,7 +55,9 @@ function FooterWrapper() {
       pillarLinks={FOOTER_PILLARS}
       editorialNote={c.footerEditorialNote}
       extraLegalLinks={FOOTER_EXTRA_LEGAL}
-      dict={fd}
+      // Tekstit samat kuin laplandvibes.comin alaosassa (SAANNOT 103). Vain omien linkkien otsikko on sivuston oma aihe.
+      dict={{ ...ALAOSA_TEKSTIT[lang], travelGuideKicker: c.hero.eyebrow.split(' · ')[0] }}
+      photoCredits={<KuvienTekijat />}
     />
   )
 }

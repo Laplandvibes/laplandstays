@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { Search, MapPin, Calendar, Users, Car, Hotel, Plane, ArrowRight, ChevronDown } from 'lucide-react'
 import { trackAffiliateClick } from '../lib/analytics'
 import { buildAffiliateUrl } from '../lib/affiliate'
 import { buildTripFlightUrl } from '../lib/tripcom'
@@ -9,6 +8,7 @@ import { preloadLazyCopy } from '../i18n/lazyCopy'
 import enCopy from './TravelSearchWidget.copy.en'
 import type { Copy } from './TravelSearchWidget.copy.types'
 import SemboUkCodeStrip from './SemboUkCodeStrip'
+import { Kentta, Nuoli } from './osat/osat'
 
 
 // Hotels search destinations. Values feed the Worker's ss= as-is: the fi
@@ -113,7 +113,8 @@ type Tab = 'hotels' | 'flights' | 'cars'
 
 interface Props {
   defaultTab?: Tab
-  className?: string
+  /** Kumppanuuslinkeistä kertova lause hakukortin alareunaan. */
+  huomautus?: string
 }
 
 
@@ -135,7 +136,7 @@ const loaders: Record<Lang, () => Promise<{ default: Copy }>> = {
 const cache: Partial<Record<Lang, Copy>> = {}
 preloadLazyCopy(cache, loaders)
 
-export default function TravelSearchWidget({ defaultTab = 'hotels', className = '' }: Props) {
+export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }: Props) {
   const [activeTab, setActiveTab] = useState<Tab>(defaultTab)
   const defaults = getDefaults()
   const lang = useLang()
@@ -190,164 +191,93 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', className = 
     window.open(url, '_blank', 'noopener')
   }
 
-  const tabs: { key: Tab; label: string; icon: typeof Hotel; provider: string }[] = [
+  const tabs: { key: Tab; label: string; provider: string }[] = [
     // Hotels brand follows the Worker's locale routing (SEMBO_MARKETS, LV-SEMBO-UK 17.10.2026):
     // fi/sv/de/en → Sembo, the rest → Trip.com.
-    { key: 'hotels', label: wc.tabs.hotels, icon: Hotel, provider: lang === 'en' ? 'Sembo or Trip.com' : ['fi', 'sv', 'de'].includes(lang) ? 'Sembo' : 'Trip.com' },
-    { key: 'flights', label: wc.tabs.flights, icon: Plane, provider: 'Trip.com' },
-    { key: 'cars', label: wc.tabs.cars, icon: Car, provider: 'DiscoverCars' },
+    { key: 'hotels', label: wc.tabs.hotels, provider: lang === 'en' ? 'Sembo or Trip.com' : ['fi', 'sv', 'de'].includes(lang) ? 'Sembo' : 'Trip.com' },
+    { key: 'flights', label: wc.tabs.flights, provider: 'Trip.com' },
+    { key: 'cars', label: wc.tabs.cars, provider: 'DiscoverCars' },
   ]
+  const nappi = activeTab === 'hotels' ? wc.searchHotels : activeTab === 'flights' ? wc.searchFlights : wc.compareCars
 
-  // Light card over the dark hero (Vesa 24.10.2026: "widget on liian tumma"): the navy box sat on a navy
-  // photograph and disappeared into it. Inputs are pale grey with dark ink, the active tab is the white sheet.
-  const selectCls = 'w-full bg-[#F4F6FA] text-night rounded-xl pl-12 pr-10 py-4 text-[15px] border border-night/15 hover:border-[#DB2777]/50 focus:border-[#DB2777] focus:bg-white outline-none appearance-none cursor-pointer transition-colors'
-  // appearance-none hides the OS arrow, so every <select> draws its own chevron
-  const chevronCls = 'absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-charcoal/55 pointer-events-none'
-  const dateCls = 'w-full bg-[#F4F6FA] text-night rounded-xl pl-12 pr-3 py-4 text-[15px] border border-night/15 hover:border-[#DB2777]/50 focus:border-[#DB2777] focus:bg-white outline-none [color-scheme:light] transition-colors'
-  const iconCls = 'absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#DB2777] pointer-events-none'
-  const labelCls = 'block text-[11px] uppercase tracking-[0.18em] text-charcoal/70 font-semibold mb-2'
-  const optStyle = { background: '#ffffff', color: '#0F172A' }
-
+  // Luokka st-rivikortti: isolla näytöllä kortti on yläosan kuvan päällä omalla rivillään (st.css, .st-kaari--haku).
   return (
-    <div className={`relative rounded-3xl overflow-hidden bg-white shadow-[0_24px_60px_-12px_rgba(2,6,23,0.55)] ${className}`}>
-      <div className="absolute top-0 left-0 right-0 h-[3px] bg-[#DB2777] z-20" />
+    <div id="search" className="st-rivikortti st-haku">
+      <div className="st-haku-valilehdet" role="tablist">
+        {tabs.map(({ key, label }) => (
+          <button key={key} type="button" role="tab" aria-selected={activeTab === key} onClick={() => setActiveTab(key)}>{label}</button>
+        ))}
+      </div>
 
-      <div className="relative z-10">
-        <div className="flex">
-          {tabs.map(({ key, label, icon: Icon }) => (
-            <button
-              key={key}
-              onClick={() => setActiveTab(key)}
-              className={`flex-1 min-w-0 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2.5 px-1 py-3 sm:py-6 text-[11px] sm:text-[16px] font-bold tracking-wide uppercase leading-tight text-center transition-all border-b-2 ${
-                activeTab === key
-                  ? 'bg-white text-night border-[#DB2777]'
-                  : 'bg-[#EEF2F7] text-charcoal/80 hover:text-night hover:bg-[#E4E9F1] border-transparent'
-              }`}
-            >
-              <Icon className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
-              <span>{label}</span>
-            </button>
-          ))}
-        </div>
+      <div className="st-haku-sisus">
+        {activeTab === 'hotels' && (
+          <div className="st-kentat">
+            <Kentta nimi={wc.destination} valitsin>
+              <select value={hotelDest} onChange={(e) => setHotelDest(e.target.value)}>
+                <option value={HOTEL_RESORTS[0].value}>{wc.destOptions.all}</option>
+                <optgroup label={wc.groups.resorts}>
+                  {HOTEL_RESORTS.map((d) => <option key={d.label} value={d.value}>{d.label}</option>)}
+                </optgroup>
+                <optgroup label={wc.groups.municipalities}>
+                  {HOTEL_MUNICIPALITIES.map((d) => <option key={d.label} value={d.value}>{d.label}</option>)}
+                </optgroup>
+              </select>
+            </Kentta>
+            <Kentta nimi={wc.checkIn}>
+              <input type="date" value={hotelCheckIn} onChange={(e) => setHotelCheckIn(e.target.value)} />
+            </Kentta>
+            <Kentta nimi={wc.checkOut}>
+              <input type="date" value={hotelCheckOut} onChange={(e) => setHotelCheckOut(e.target.value)} />
+            </Kentta>
+            <Kentta nimi={wc.guests} valitsin>
+              <select value={hotelGuests} onChange={(e) => setHotelGuests(Number(e.target.value))}>
+                {[1, 2, 3, 4, 5, 6].map((n) => <option key={n} value={n}>{n} {n === 1 ? wc.guestSingular : wc.guestPlural}</option>)}
+              </select>
+            </Kentta>
+          </div>
+        )}
 
-        <div className="h-px bg-night/10" />
+        {activeTab === 'flights' && (
+          <div className="st-kentat st-kentat--3">
+            <Kentta nimi={wc.helsinkiTo} valitsin>
+              <select value={flightDest} onChange={(e) => setFlightDest(e.target.value)}>
+                {FLIGHT_DESTINATIONS.map((d) => <option key={d.iata} value={d.iata}>{d.label}</option>)}
+              </select>
+            </Kentta>
+            <Kentta nimi={wc.depart}>
+              <input type="date" value={flightDepart} onChange={(e) => setFlightDepart(e.target.value)} />
+            </Kentta>
+            <Kentta nimi={wc.return}>
+              <input type="date" value={flightReturn} onChange={(e) => setFlightReturn(e.target.value)} />
+            </Kentta>
+          </div>
+        )}
 
-        <div className="p-5 sm:p-8">
-          {activeTab === 'hotels' && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label className={labelCls}>{wc.destination}</label>
-                <div className="relative">
-                  <MapPin className={iconCls} />
-                  <select aria-label={wc.destination} value={hotelDest} onChange={(e) => setHotelDest(e.target.value)} className={selectCls}>
-                    <option value={HOTEL_RESORTS[0].value} style={optStyle}>{wc.destOptions.all}</option>
-                    <optgroup label={wc.groups.resorts} style={optStyle}>
-                      {HOTEL_RESORTS.map((d) => (
-                        <option key={d.label} value={d.value} style={optStyle}>{d.label}</option>
-                      ))}
-                    </optgroup>
-                    <optgroup label={wc.groups.municipalities} style={optStyle}>
-                      {HOTEL_MUNICIPALITIES.map((d) => (
-                        <option key={d.label} value={d.value} style={optStyle}>{d.label}</option>
-                      ))}
-                    </optgroup>
-                  </select>
-                  <ChevronDown className={chevronCls} aria-hidden="true" />
-                </div>
-              </div>
-              <div>
-                <label className={labelCls}>{wc.guests}</label>
-                <div className="relative">
-                  <Users className={iconCls} />
-                  <select aria-label={wc.guests} value={hotelGuests} onChange={(e) => setHotelGuests(Number(e.target.value))} className={selectCls}>
-                    {[1, 2, 3, 4, 5, 6].map(n => <option key={n} value={n} style={optStyle}>{n} {n === 1 ? wc.guestSingular : wc.guestPlural}</option>)}
-                  </select>
-                  <ChevronDown className={chevronCls} aria-hidden="true" />
-                </div>
-              </div>
-              <div>
-                <label className={labelCls}>{wc.checkIn}</label>
-                <div className="relative">
-                  <Calendar className={iconCls} />
-                  <input aria-label={wc.checkIn} type="date" value={hotelCheckIn} onChange={(e) => setHotelCheckIn(e.target.value)} className={dateCls} />
-                </div>
-              </div>
-              <div>
-                <label className={labelCls}>{wc.checkOut}</label>
-                <div className="relative">
-                  <Calendar className={iconCls} />
-                  <input aria-label={wc.checkOut} type="date" value={hotelCheckOut} onChange={(e) => setHotelCheckOut(e.target.value)} className={dateCls} />
-                </div>
-              </div>
-            </div>
-          )}
+        {activeTab === 'cars' && (
+          <div className="st-kentat st-kentat--1">
+            <Kentta nimi={wc.pickUpLocation} valitsin>
+              <select value={carLocation} onChange={(e) => setCarLocation(e.target.value)}>
+                <optgroup label={wc.groups.airports}>
+                  {CAR_AIRPORTS.map((l) => <option key={l.id} value={l.id}>{l.label}</option>)}
+                </optgroup>
+                <optgroup label={wc.groups.towns}>
+                  {CAR_TOWNS.map((l) => <option key={l.id} value={l.id}>{l.label}</option>)}
+                </optgroup>
+              </select>
+            </Kentta>
+          </div>
+        )}
 
-          {activeTab === 'flights' && (
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div>
-                <label className={labelCls}>{wc.helsinkiTo}</label>
-                <div className="relative">
-                  <Plane className={iconCls} />
-                  <select aria-label={wc.helsinkiTo} value={flightDest} onChange={(e) => setFlightDest(e.target.value)} className={selectCls}>
-                    {FLIGHT_DESTINATIONS.map((d) => (
-                      <option key={d.iata} value={d.iata} style={optStyle}>{d.label}</option>
-                    ))}
-                  </select>
-                  <ChevronDown className={chevronCls} aria-hidden="true" />
-                </div>
-              </div>
-              <div>
-                <label className={labelCls}>{wc.depart}</label>
-                <div className="relative">
-                  <Calendar className={iconCls} />
-                  <input aria-label={wc.depart} type="date" value={flightDepart} onChange={(e) => setFlightDepart(e.target.value)} className={dateCls} />
-                </div>
-              </div>
-              <div>
-                <label className={labelCls}>{wc.return}</label>
-                <div className="relative">
-                  <Calendar className={iconCls} />
-                  <input aria-label={wc.return} type="date" value={flightReturn} onChange={(e) => setFlightReturn(e.target.value)} className={dateCls} />
-                </div>
-              </div>
-            </div>
-          )}
+        <button type="button" onClick={handleSearch} className="ev-nappi ev-nappi--teko st-haku-nappi">{nappi}<Nuoli suunta="ulos" /></button>
 
-          {activeTab === 'cars' && (
-            <div>
-              <label className={labelCls}>{wc.pickUpLocation}</label>
-              <div className="relative">
-                <Car className={iconCls} />
-                <select aria-label={wc.pickUpLocation} value={carLocation} onChange={(e) => setCarLocation(e.target.value)} className={selectCls}>
-                  <optgroup label={wc.groups.airports} style={optStyle}>
-                    {CAR_AIRPORTS.map(l => <option key={l.id} value={l.id} style={optStyle}>{l.label}</option>)}
-                  </optgroup>
-                  <optgroup label={wc.groups.towns} style={optStyle}>
-                    {CAR_TOWNS.map(l => <option key={l.id} value={l.id} style={optStyle}>{l.label}</option>)}
-                  </optgroup>
-                </select>
-                <ChevronDown className={chevronCls} aria-hidden="true" />
-              </div>
-              <p className="text-charcoal/70 text-xs mt-3">{wc.carsDatesNote}</p>
-            </div>
-          )}
+        {activeTab === 'cars' && <p className="st-haku-huom">{wc.carsDatesNote}</p>}
+        {/* English hotel searches open sembo.co.uk: Sembo UK's code for November bookings. */}
+        {activeTab === 'hotels' && <SemboUkCodeStrip lang={lang} surface="hero_widget" />}
+      </div>
 
-          <button
-            onClick={handleSearch}
-            className="mt-6 w-full bg-[#DB2777] hover:bg-[#BE185D] text-white font-bold py-4 sm:py-5 rounded-xl transition-all duration-300 text-[15px] sm:text-base uppercase tracking-wider inline-flex items-center justify-center gap-2.5 hover:shadow-xl hover:shadow-vibe-pink/30 hover:-translate-y-0.5 active:translate-y-0"
-          >
-            <Search className="w-5 h-5" />
-            {activeTab === 'hotels' ? wc.searchHotels : activeTab === 'flights' ? wc.searchFlights : wc.compareCars}
-            <ArrowRight className="w-4 h-4" />
-          </button>
-
-          {/* English hotel searches open sembo.co.uk: Sembo UK's code for November bookings. */}
-          {activeTab === 'hotels' && <SemboUkCodeStrip lang={lang} surface="hero_widget" className="mt-4" />}
-
-          <p className="text-center text-charcoal/70 text-xs mt-4">
-            {wc.poweredBy(tabs.find(t => t.key === activeTab)?.provider || '')}
-          </p>
-        </div>
+      <div className="st-haku-ala">
+        <p>{wc.poweredBy(tabs.find((t) => t.key === activeTab)?.provider || '')}</p>
+        {huomautus && <p>{huomautus}</p>}
       </div>
     </div>
   )

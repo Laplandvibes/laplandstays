@@ -918,9 +918,7 @@ export default function Ruka() {
     <DestinationPage
       slug="ruka"
       name="Ruka"
-      heroImage="/images/ruka-hero.webp"
-      heroSrcSet="/images/ruka-hero-800.webp 800w, /images/ruka-hero-1200.webp 1200w, /images/ruka-hero.webp 1920w, /images/ruka-hero-2560.webp 2560w"
-      heroPhotoId="ruka-hero"
+      hero="ruka"
       region={{ label: RUKA_REGION, schema: 'North Ostrobothnia' }}
       ogImage="/og/destinations-ruka.jpg"
       seoKeywords={['ruka accommodation', 'ruka hotels', 'rukan majoitus', 'ruka finland', 'kuusamo hotels', 'ruka ski resort', 'ruka village apartments', 'karhunkierros accommodation']}

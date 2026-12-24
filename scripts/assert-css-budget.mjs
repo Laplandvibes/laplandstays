@@ -30,7 +30,7 @@ const DIR = 'dist/assets';
 // alaskannatun buildin (~74 kt), jotta normaali vaihtelu ei laukaise tata.
 const MIN_BYTES = 108_000;
 // Luokat jotka tulevat VAIN taman sivuston src/:sta -- ei shared/:sta.
-const REQUIRED = ['text-charcoal', 'text-night', 'border-gray-100'];
+const REQUIRED = ['.bg-lumi', 'max-w-\\[110ch\\]', 'min-\\[90rem\\]'];
 
 const files = readdirSync(DIR).filter((f) => /^index-.*\.css$/.test(f));
 if (files.length !== 1) {

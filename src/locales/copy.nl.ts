@@ -21,7 +21,7 @@ const copy: ChromeCopy = {
   },
   hero: {
     eyebrow: 'Lapland accommodatie · Finland',
-    h1: 'Waar te verblijven in Fins Lapland',
+    h1: 'Overnachten in Lapland',
     lead: 'Glazen iglo\'s onder het noorderlicht, noorderlichthutten in het dennenbos en Lapland-hotels met privé-sauna.',
     leadSummer: 'Hutten aan het meer onder de middernachtzon, lodges aan de rivier in de groene fjälls en Lapland-hotels met privé-sauna.',
     disclosure: 'Deze pagina bevat affiliate links. Als u via deze links boekt, kan LaplandStays een commissie ontvangen zonder extra kosten voor u.',

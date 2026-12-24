@@ -1,15 +1,19 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ArrowRight, BedDouble, ExternalLink, MapPin, Ruler, Users } from 'lucide-react'
 import SEO from '../components/SEO'
 import NotFound from './NotFound'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
-import { buildLomarengasCabinUrl, buildLomarengasUrl, CABINS_API, type LomarengasArea } from '../lib/affiliate'
+import { buildLomarengasUrl, CABINS_API, type LomarengasArea } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
 import type { CabinAreaPageCopy, CabinAreaSlug } from './CabinArea.copy.types'
 import enCopy from './CabinArea.copy.en'
 import REFS from '../data/cabins/refs.json'
+import MokkiKortti from '../components/MokkiKortti'
+import { isSummerSeason } from '../lib/seasonal'
+import type { YlakuvaTunnus } from '../data/kuvat'
+import { Nuoli, Osio, OsionOtsikko, Ylaosa } from '../components/osat/osat'
+import { sido } from '../components/osat/apu'
 
 /**
  * /cabins/<area> — one page per resort or municipality listing the real Lomarengas rental cabins.
@@ -71,6 +75,13 @@ const DESTINATION: Partial<Record<CabinAreaSlug, string>> = {
   inari: '/destinations/inari', ruka: '/destinations/ruka', 'pyha-luosto': '/destinations/pyha-luosto',
 }
 
+/** Alueen oma yläkuva (data/kuvat.ts). */
+const YLAKUVA: Record<CabinAreaSlug, YlakuvaTunnus> = {
+  levi: isSummerSeason() ? 'levi-kesa' : 'levi-talvi', yllas: 'yllas', ruka: 'ruka', saariselka: 'saariselka', 'pyha-luosto': 'pyha-luosto', rovaniemi: 'rovaniemi', inari: 'inari',
+  enontekio: 'alue-enontekio', utsjoki: 'alue-utsjoki', muonio: 'alue-muonio', kittila: 'alue-kittila', sodankyla: 'alue-sodankyla', salla: 'alue-salla',
+  kemijarvi: 'alue-kemijarvi', posio: 'alue-posio', pello: 'alue-pello',
+}
+
 interface Cabin {
   id: string
   name: string
@@ -121,6 +132,8 @@ const refPhrase = (ref: string | undefined, lang: Lang): string | null => {
 }
 
 const PAGE = 24
+/** Puhelimella ensin kahdeksan mökkiä: 24 korttia allekkain olisi yli kymmenen ruutua (SAANNOT 53). */
+const alkuun = () => (window.matchMedia('(max-width: 639.98px)').matches ? 8 : PAGE)
 
 // Daily "week from" price for EVERY cabin (Worker /_cabins?prices=1, 2026-09-17), not only
 // the 12/group of the showcase feed. The dated note under the grid says when the prices were
@@ -193,8 +206,8 @@ export default function CabinArea() {
 
   const [data, setData] = useState<AreaData | null>(null)
   const [live, setLive] = useState<Map<string, number> | null>(liveCache)
-  const [shown, setShown] = useState(PAGE)
-  const [shownFar, setShownFar] = useState(PAGE)
+  const [shown, setShown] = useState(alkuun)
+  const [shownFar, setShownFar] = useState(alkuun)
   const [, setFreshTick] = useState(0)
 
   // A split area (Ruka) shows two lists, each with its own "show more".
@@ -216,8 +229,8 @@ export default function CabinArea() {
     if (!slug) return
     let alive = true
     setData(null)
-    setShown(PAGE)
-    setShownFar(PAGE)
+    setShown(alkuun())
+    setShownFar(alkuun())
     LOADERS[slug]().then((mod) => { if (alive) setData(mod.default) })
     loadLivePrices().then((m) => { if (alive) setLive(m) })
     return () => { alive = false }
@@ -242,107 +255,35 @@ export default function CabinArea() {
   const browseHref = buildLomarengasUrl(PARTNER_AREA[slug], `cabinpage_${slug}_all`, lang)
   const destination = DESTINATION[slug]
   const split = data?.split && c.split ? c.split : null
-  const CardTitle = split ? 'h3' : 'h2'
   const sentenceGap = lang === 'ja' || lang === 'zh-CN' ? '' : ' '
 
   const card = (cabin: Cabin) => {
-    const sid = `cabinpage_${slug}`
-    const href = buildLomarengasCabinUrl(cabin.slug, sid, lang)
-    const price = live?.get(cabin.id)
-    // Until the index answers, no <img>: the stored URL is likely dead and would
-    // flash the gradient on every card first.
-    const img = freshImg.has(cabin.id) ? (freshImg.get(cabin.id) || cabin.img) : (freshFailed ? cabin.img : null)
     const from = refPhrase(cabin.ref, lang)
+    // Until the index answers, no <img>: the stored URL is likely dead and would flash the empty card first.
+    const img = freshImg.has(cabin.id) ? (freshImg.get(cabin.id) || cabin.img) : (freshFailed ? cabin.img : null)
     return (
-      <a
+      <MokkiKortti
         key={cabin.id}
-        href={href}
-        target="_blank"
-        rel="sponsored nofollow noopener"
-        onClick={() => trackAffiliateClick('lomarengas', sid, href)}
-        className="relative bg-white rounded-2xl overflow-hidden group shadow-[0_6px_24px_rgba(0,0,0,0.25)] hover:shadow-[0_10px_36px_rgba(236,72,153,0.35)] transition-shadow"
-      >
-        <div className={`aspect-[4/3] overflow-hidden bg-charcoal/30${img ? '' : ' motion-safe:animate-pulse'}`}>
-          {img && <img
-            key={img}
-            src={img}
-            alt={`${cabin.name}, ${cabin.place}`}
-            translate="no"
-            loading="lazy"
-            decoding="async"
-            className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
-            onError={(e) => { const el = e.currentTarget; el.style.display = 'none'; el.parentElement?.classList.add('bg-gradient-to-br', 'from-[#0d2818]', 'via-[#0F172A]', 'to-[#1e1b4b]') }}
-          />}
-        </div>
-        <div className="p-4">
-          <div className="flex items-baseline justify-between gap-2 mb-0.5">
-            {/* translate="no": a Lomarengas cabin name is a proper noun, the same in every language. */}
-            <CardTitle translate="no" className="font-heading text-xl text-night tracking-wide min-w-0 break-words">{cabin.name}</CardTitle>
-            {cabin.stars > 0 && (
-              <span className="text-amber-500 text-[11px] shrink-0" aria-label={`${cabin.stars}/5 ${copy.starsLabel}`}>
-                {'★'.repeat(cabin.stars)}
-              </span>
-            )}
-          </div>
-          <p className={`text-charcoal/60 text-[13px] break-words ${from && cabin.km != null ? 'mb-1' : 'mb-3'}`}>
-            {cabin.place === cabin.muni ? cabin.place : `${cabin.place}, ${cabin.muni}`}
-          </p>
-          {from && cabin.km != null && (
-            <p className="inline-flex items-center gap-1.5 text-charcoal/75 text-[13px] mb-3">
-              <MapPin className="w-3.5 h-3.5 text-pink shrink-0" aria-hidden="true" />
-              {(cabin.km < 1 ? copy.distanceUnder1 : copy.distance.replace('{km}', nf.format(cabin.km))).replace('{from}', from)}
-            </p>
-          )}
-          <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[13px] text-charcoal/75 mb-3.5">
-            <span className="inline-flex items-center gap-1.5">
-              <Users className="w-3.5 h-3.5 text-pink" aria-hidden="true" />
-              <span className="sr-only">{copy.guestsLabel}: </span>
-              {cabin.guests}
-            </span>
-            {cabin.br > 0 && (
-              <span className="inline-flex items-center gap-1.5">
-                <BedDouble className="w-3.5 h-3.5 text-pink" aria-hidden="true" />
-                <span className="sr-only">{copy.bedroomsLabel}: </span>
-                {cabin.br}
-              </span>
-            )}
-            {cabin.sqm > 0 && (
-              <span className="inline-flex items-center gap-1.5">
-                <Ruler className="w-3.5 h-3.5 text-pink" aria-hidden="true" />
-                <span className="sr-only">{copy.sizeLabel}: </span>
-                {nf.format(cabin.sqm)} m²
-              </span>
-            )}
-          </div>
-          <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 border-t border-gray-100 pt-3">
-            <p className="text-[13px] text-charcoal/75 min-w-0">
-              {price
-                ? copy.weekFrom.replace('{price}', nf.format(Math.round(price)))
-                : copy.priceOnPartner}
-            </p>
-            <span className="inline-flex items-center gap-1 text-pink text-[13px] font-semibold shrink-0">
-              {copy.viewCabin}
-              <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-            </span>
-          </div>
-        </div>
-      </a>
+        m={{ id: cabin.id, name: cabin.name, img, slug: cabin.slug, place: cabin.place, muni: cabin.muni, p: cabin.guests, pe: 0, sqm: cabin.sqm, br: cabin.br, stars: cabin.stars, weeklyFrom: live?.get(cabin.id) ?? null }}
+        sid={`cabinpage_${slug}`}
+        lang={lang}
+        t={copy}
+        nf={nf}
+        otsikko={split ? 'h3' : 'h2'}
+        etaisyys={from && cabin.km != null ? (cabin.km < 1 ? copy.distanceUnder1 : copy.distance.replace('{km}', nf.format(cabin.km))).replace('{from}', from) : undefined}
+        eiHintaa={copy.priceOnPartner}
+        tahdet={copy.starsLabel}
+      />
     )
   }
 
   const grid = (list: Cabin[], n: number, more: () => void) => (
     <>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">{list.slice(0, n).map(card)}</div>
+      <div className="st-mokit st-mokit--lista">{list.slice(0, n).map(card)}</div>
       {n < list.length && (
-        <div className="mt-8 text-center">
-          <button
-            type="button"
-            onClick={more}
-            className="inline-flex items-center justify-center gap-2 text-sm px-6 py-3 min-h-11 rounded-full border border-white/30 text-white font-semibold hover:border-pink hover:text-pink transition-colors"
-          >
-            {sentenceGap ? `${copy.showMore} (${nf.format(n)}/${nf.format(list.length)})` : `${copy.showMore}（${nf.format(n)}/${nf.format(list.length)}）`}
-          </button>
-        </div>
+        <button type="button" onClick={more} className="ev-nappi ev-nappi--toinen st-lisaa">
+          {sentenceGap ? `${copy.showMore} (${nf.format(n)}/${nf.format(list.length)})` : `${copy.showMore}（${nf.format(n)}/${nf.format(list.length)}）`}<Nuoli suunta="alas" />
+        </button>
       )}
     </>
   )
@@ -363,60 +304,37 @@ export default function CabinArea() {
         jsonLd={{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs }}
       />
 
-      <section className="bg-white pt-24 sm:pt-28 pb-10 sm:pb-12 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <Link to={to('/cabins')} className="flex w-fit items-center gap-1.5 text-[13px] font-semibold text-charcoal/60 hover:text-pink transition-colors mb-6 max-lg:mx-auto">
-            <ArrowRight className="w-3.5 h-3.5 rotate-180" aria-hidden="true" />
-            {copy.breadcrumbCabins}
-          </Link>
-          <p className="text-pink uppercase tracking-[0.3em] text-xs font-semibold mb-3 text-center lg:text-left">{copy.eyebrow}</p>
-          <h1 className="font-heading text-4xl sm:text-6xl text-night tracking-wide mb-5 text-center lg:text-left">{c.h1}</h1>
-          <p className="text-charcoal/80 text-lg leading-relaxed max-w-3xl mb-8 mx-auto w-fit lg:mx-0 lg:w-auto">{intro}</p>
-          {/* Button labels wrap instead of truncating: "SELAA KAIKKIA ALUEEN MÖKKEJ…" ended in an
-              ellipsis on every phone (measured 17.10.2026, 320–414 px, fi/en/de). */}
-          <div className="flex flex-col items-stretch gap-3 max-w-sm mx-auto sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:justify-center lg:justify-start lg:mx-0">
-            <a
-              href={browseHref}
-              target="_blank"
-              rel="sponsored nofollow noopener"
-              onClick={() => trackAffiliateClick('lomarengas', `cabinpage_${slug}_all`, browseHref)}
-              className="inline-flex max-w-full items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white font-semibold py-3.5 px-6 rounded-xl transition-colors text-sm uppercase tracking-wider"
-            >
-              <span className="min-w-0 break-words leading-snug">{copy.browseAll}</span>
-              <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
-            </a>
-            {destination && (
-              <Link
-                to={to(destination)}
-                className="inline-flex max-w-full items-center justify-center gap-2 border border-night/20 text-night font-semibold py-3.5 px-6 rounded-xl hover:border-pink hover:text-pink transition-colors text-sm"
-              >
-                <span className="min-w-0 break-words leading-snug">{copy.destinationLink}</span>
-                <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-              </Link>
-            )}
-          </div>
-        </div>
-      </section>
+      <div className="st-sivu">
+        <Ylaosa
+          kuva={YLAKUVA[slug]}
+          alt={c.h1}
+          murut={(
+            <nav aria-label={copy.breadcrumbCabins}>
+              <ol className="flex flex-wrap items-center gap-x-2">
+                <li><Link to={to('/')} className="inline-flex items-center">{copy.breadcrumbHome}</Link></li>
+                <li className="flex items-center gap-x-2"><span aria-hidden="true">›</span><Link to={to('/cabins')} className="inline-flex items-center">{copy.breadcrumbCabins}</Link></li>
+              </ol>
+            </nav>
+          )}
+          otsikko={sido(c.h1)}
+          johdanto={intro}
+        >
+          <a href={browseHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', `cabinpage_${slug}_all`, browseHref)} className="ev-nappi ev-nappi--teko">{copy.browseAll}<Nuoli suunta="ulos" /></a>
+          {destination && <Link to={to(destination)} className="ev-nappi st-nappi-reuna">{copy.destinationLink}<Nuoli /></Link>}
+        </Ylaosa>
 
-      <section className="bg-night text-white py-12 sm:py-16 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
+        <Osio>
           {!groups ? (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-              {Array.from({ length: 6 }).map((_, i) => (
-                <div key={i} className="rounded-2xl bg-white/10 animate-pulse aspect-[4/5]" />
-              ))}
-            </div>
+            <div className="st-mokit st-mokit--lista">{Array.from({ length: 8 }).map((_, i) => <div key={i} className="st-mokki--odottaa" />)}</div>
           ) : split ? (
             <>
-              <h2 className="font-heading text-3xl sm:text-4xl text-white tracking-wide mb-2 text-center lg:text-left">{split.nearH2}</h2>
-              <p className="text-white/75 text-[15px] leading-relaxed max-w-3xl mb-6 mx-auto w-fit lg:mx-0 lg:w-auto">{split.nearNote}</p>
+              <div className="st-otsake"><OsionOtsikko otsikko={split.nearH2} johdanto={split.nearNote} /></div>
               {grid(groups.near, shown, () => setShown((n) => n + PAGE))}
               {groups.far.length > 0 && (
-                <>
-                  <h2 className="font-heading text-3xl sm:text-4xl text-white tracking-wide mt-14 mb-2 text-center lg:text-left">{split.farH2}</h2>
-                  <p className="text-white/75 text-[15px] leading-relaxed max-w-3xl mb-6 mx-auto w-fit lg:mx-0 lg:w-auto">{split.farNote}</p>
+                <div className="mt-14">
+                  <div className="st-otsake"><OsionOtsikko otsikko={split.farH2} johdanto={split.farNote} /></div>
                   {grid(groups.far, shownFar, () => setShownFar((n) => n + PAGE))}
-                </>
+                </div>
               )}
             </>
           ) : (
@@ -425,31 +343,19 @@ export default function CabinArea() {
           )}
 
           {/* Japanese and Chinese sentences end in 。 and run on without a space. */}
-          <p className="mt-8 text-white/50 text-[12px] leading-relaxed max-w-3xl">
+          <p className="st-pieni mt-6 max-w-[110ch]">
             {copy.dataNote}
             {data?.cabins.some((x) => x.km != null) ? sentenceGap + copy.distanceNote : ''}
             {priceDate ? sentenceGap + copy.pricesDated.replace('{date}', priceDate) : ''}
           </p>
-        </div>
-      </section>
+        </Osio>
 
-      <section className="bg-white py-12 sm:py-16 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading text-3xl sm:text-4xl text-night tracking-wide mb-6 text-center lg:text-left">{copy.otherAreasH2}</h2>
-          <div className="flex flex-wrap justify-center gap-3 lg:justify-start">
-            {AREAS.filter((a) => a !== slug).map((a) => (
-              <Link
-                key={a}
-                to={to(`/cabins/${a}`)}
-                className="inline-flex items-center gap-1.5 text-sm px-4 py-2.5 min-h-11 rounded-full bg-pink/10 text-pink font-semibold hover:bg-pink hover:text-white transition-colors"
-              >
-                {copy.areas[a].h1}
-                <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-              </Link>
-            ))}
+        <Osio otsikko={copy.otherAreasH2}>
+          <div className="st-valinnat st-valinnat--muut">
+            {AREAS.filter((a) => a !== slug).map((a) => <Link key={a} to={to(`/cabins/${a}`)}>{copy.areas[a].h1}<Nuoli /></Link>)}
           </div>
-        </div>
-      </section>
+        </Osio>
+      </div>
     </>
   )
 }

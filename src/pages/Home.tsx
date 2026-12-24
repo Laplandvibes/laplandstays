@@ -4,7 +4,7 @@ import finlaysonPicks from '../shared/ads/data/finlaysonPicks'
 import Hero from '../components/Hero'
 import PropertyTypes from '../components/PropertyTypes'
 import PriceGuide from '../components/PriceGuide'
-import FeaturedProperties from '../components/FeaturedProperties'
+import WhyBookWithUs from '../components/FeaturedProperties'
 import AmenitiesShowcase from '../components/AmenitiesShowcase'
 import Locations from '../components/Locations'
 import Reviews from '../components/Reviews'
@@ -24,6 +24,7 @@ import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import type { PageCopy } from './Home.copy.types'
 import enCopy from './Home.copy.en'
 import { AppPromoHero } from '../components/AppPromo';
+import { taustat } from '../components/osat/apu'
 
 const organizationJsonLd = {
   '@context': 'https://schema.org',
@@ -153,69 +154,50 @@ export default function Home() {
         ]}
         jsonLd={jsonLd}
       />
-      <Hero />
-      {/* Real, bookable cabins with live weekly prices FIRST, straight under
-          the hero (Vesa 17.9.2026, audit item 3). Until then the first screen
-          after the hero was the app promo and the second a "your ad here"
-          house-ad; the first real accommodation content sat on the third
-          screen of a 33 000 px page. The same band runs on /cabins. */}
-      <HomeCabinShowcase />
-      <PropertyTypes />
-      {/* PÄÄKUMPPANI-banneri (LV Media; tyhjä → house-ad) vasta ensimmäisen
-          majoitussisällön jälkeen, ei heron alla (Vesa 17.9.2026). Vaalea
-          pinta — istuu sivun cream-taustaan. Jos paikka myydään, sijainti
-          sovitaan kumppanin kanssa erikseen. */}
-      <MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" />
-      <PriceGuide />
-      {/* App launch block. It sat directly under the hero from 9.9.2026 (at
-          the foot of the page it had measured 81 % down the page, and an
-          announcement nobody scrolls to is not an announcement). Vesa moved
-          it below the first accommodation sections on 17.9.2026: the site's
-          own inventory comes before the network's announcement. */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <AppPromoHero />
+      {/* Isolla näytöllä yläosan kuva jatkuu tämän kääreen sisällä hakukortin ja ensimmäisen otsikon taakse ja loppuu ennen
+          mökkikortteja (st.css, .st-kaari--haku). Real, bookable cabins with live weekly prices come FIRST, straight under the
+          search (Vesa 17.9.2026, audit item 3). The same band runs on /cabins. */}
+      <div className="st-kaari st-kaari--haku">
+        <Hero />
+        <HomeCabinShowcase />
       </div>
-      <FeaturedProperties />
-      {/* LV Media -kumppaniosio: kakkospääkumppani + 6 kohdepaikkaa
-          (house-adit kun tyhjänä). */}
-      {/* Yksi kumppanikortti (Aurora Holidays) samaan kuvavetoiseen korttiin kuin kohdesivun esittelykumppani:
-          jaettu kortti oli valkoinen tekstilaatikko valkoisella sivulla (Vesa 24.10.2026: "aurora holidays on edelleen
-          valkoinen valkoista taustaa vasten?"). Kaksi korttia tai tyhjä paikka = jaettu HomeAdSlots ennallaan. */}
+      <PropertyTypes />
+      {/* PÄÄKUMPPANI-banneri (LV Media; tyhjä → verkoston oma mainos) vasta ensimmäisen majoitussisällön jälkeen, ei heron alla
+          (Vesa 17.9.2026). */}
+      <div className="st-mainokset"><MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" /></div>
+      <PriceGuide />
+      {/* App launch block below the first accommodation sections (Vesa 17.9.2026): the site's own inventory comes before the
+          network's announcement. */}
+      <section className="ev-osio ev-sovellus" style={taustat('lumi', 'lumi')}>
+        <div className="ev-sisus"><AppPromoHero /></div>
+      </section>
+      <WhyBookWithUs />
+      {/* LV Media -kumppaniosio. Yksi kumppanikortti (Aurora Holidays) samaan kuvavetoiseen korttiin kuin kohdesivun
+          esittelykumppani. Kaksi korttia tai tyhjä paikka = jaettu HomeAdSlots. */}
       {AD_SLOTS.cards?.[0] && !AD_SLOTS.cards?.[1] ? (
-        <section className="py-12 sm:py-16 px-4 sm:px-6">
-          <div className="max-w-6xl mx-auto">
-            <FeaturedPartnerCard partner={AD_SLOTS.cards[0]} locale={lang} marker={adSlotsCopy(lang).badge} />
-          </div>
+        <section className="ev-osio" style={taustat('jaa', 'jaa')}>
+          <div className="ev-sisus"><FeaturedPartnerCard partner={AD_SLOTS.cards[0]} locale={lang} marker={[adSlotsCopy(lang).badge]} /></div>
         </section>
       ) : (
-        <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" />
+        <div className="st-mainokset st-mainokset--jaa"><HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" /></div>
       )}
-      {/* Majoitushaku heti esiteltyjen kohteiden ja maksetun kumppanin jälkeen (Vesa 13.11.2026: "nosta ylemmäksi"). Oli sivun
-          lopussa UKK:n jälkeen: klikkiloki 18.10.–12.11. ei kirjannut sille yhtään näyttöä. Maksetun kumppanin alapuolella, jotta
-          se ei vie kumppanin paikkaa. */}
+      {/* Majoitushaku heti esiteltyjen kohteiden ja maksetun kumppanin jälkeen (Vesa 13.11.2026: "nosta ylemmäksi"). Maksetun
+          kumppanin alapuolella, jotta se ei vie kumppanin paikkaa. */}
       <BookingCTA />
-      {/* Oikea tuoterivi tyhjän house-ad-kortin tilalle (Vesa 4.9.). */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-        <ProductRail partner={finlaysonRail} snapshot={finlaysonPicks} lang={lang as RailLang} sid="home_bed_linen" variant="light" />
-      </div>
-      {/* Car rental built from the cabin reader's situation (rule 14.9.). Replaced the
-          generic Lomarengas card 17.9.2026: 0 clicks in 60 days, and the real cabin band
-          now sits directly under the hero, so the card only repeated it. */}
-      <section className="py-14 sm:py-16 px-4 sm:px-6 bg-gradient-to-b from-white to-pink/5">
-        <div className="max-w-5xl mx-auto">
-          <CabinCarAd />
-        </div>
+      {/* Oikea tuoterivi tyhjän house-ad-kortin tilalle (Vesa 4.9.) ja autonvuokraus mökkiläisen tilanteesta (sääntö 14.9.). */}
+      <section className="ev-osio" style={taustat('lumi', 'lumi')}>
+        <div className="ev-sisus st-ads"><ProductRail partner={finlaysonRail} snapshot={finlaysonPicks} lang={lang as RailLang} sid="home_bed_linen" variant="light" /></div>
       </section>
-      {/* Kaksi ILMAISTA nimettyjen kohteiden pintaa (mukavuuskorttien
-          kohdepillerit + kohdekortit) saivat kärkeensä myytävän
+      <section className="ev-osio" style={taustat('lumi', 'lumi')}>
+        <div className="ev-sisus"><CabinCarAd /></div>
+      </section>
+      {/* Kaksi ILMAISTA nimettyjen kohteiden pintaa (mukavuuskorttien kohdelinkit + kohdekortit) saivat kärkeensä myytävän
           Esittelykumppani-paikan, Vesa 2026-07-26. Ks. src/data/adSlots.ts. */}
       <AmenitiesShowcase placement="home_amenities" />
       <Locations placement="home_locations" />
       <Reviews />
       <ActivitiesCrossSell />
       <FAQSection items={faqItems} />
-      {/* EKTA travel-insurance ad removed 2026-07-03 (Vesa): off-topic for an
-          accommodation site; the relevant Lomarengas cabin ad stays above. */}
       <Newsletter />
     </>
   )

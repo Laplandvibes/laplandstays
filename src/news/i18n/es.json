@@ -25,6 +25,10 @@
     "photo": "Foto",
     "latest": "Últimas noticias de alojamiento",
     "allNews": "Todas las noticias de alojamiento",
-    "moreNews": "Más noticias de alojamiento"
+    "moreNews": "Más noticias de alojamiento",
+    "readTime": "Lectura",
+    "minShort": "min",
+    "writtenIn": "Escrito en Finlandia",
+    "cropped": "recortada"
   }
 }

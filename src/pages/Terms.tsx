@@ -75,7 +75,7 @@ export default function Terms() {
         description={meta.description}
         canonicalPath="/terms"
       />
-      <TermsContent siteName="LaplandStays" siteUrl="laplandstays.com" lang={lang} />
+      <div className="st-ehdot"><TermsContent siteName="LaplandStays" siteUrl="laplandstays.com" lang={lang} /></div>
     </>
   );
 }

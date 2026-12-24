@@ -25,6 +25,10 @@
     "photo": "Foto",
     "latest": "Senaste boendenyheterna",
     "allNews": "Alla boendenyheter",
-    "moreNews": "Fler boendenyheter"
+    "moreNews": "Fler boendenyheter",
+    "readTime": "Lästid",
+    "minShort": "min",
+    "writtenIn": "Skrivet i Finland",
+    "cropped": "beskuren"
   }
 }

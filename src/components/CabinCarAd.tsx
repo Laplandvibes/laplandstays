@@ -1,11 +1,12 @@
-import { ArrowRight } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
 import { buildAffiliateUrl } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
 import AffiliateDisclosure from './AffiliateDisclosure'
 import { BrandBand } from '../shared/ads/AdUnit'
-import carsAd, { DISCOVERCARS_BAND } from '../shared/ads/advertisers/cars'
-import { BY, PICTURED } from './PhotoMark'
+import { DISCOVERCARS_BAND } from '../shared/ads/advertisers/cars'
+import { erotinOsat } from '../shared/Erotin'
+import { KuvanTekija } from './KuvienTekijat'
+import { Nuoli } from './osat/osat'
 
 /**
  * CabinCarAd — car rental built from the CABIN reader's situation, not from the product.
@@ -149,77 +150,41 @@ const COPY: Record<Lang, Copy> = {
   },
 }
 
-// DiscoverCarsin omat värit verkoston yhteisestä automainoksesta (Vesa 10.12.2026: "eikö tämä pitänyt olla yhtenäinen komponentti?").
-const ACCENT = carsAd.accent
+const KUVA = '/images/ads/road-saariselka-ivalo-fells-1600.webp'
 
-export default function CabinCarAd({ className = '' }: { className?: string }) {
+export default function CabinCarAd() {
   const lang = useLang()
   const c = COPY[lang] ?? COPY.en
   return (
-    <section
-      className={`lvs-card relative overflow-hidden ${className}`}
-      aria-label={c.h2}
-    >
+    <aside className="st-automainos st-ads" aria-label={c.h2}>
       <BrandBand band={DISCOVERCARS_BAND} brand="DiscoverCars" eyebrow={c.eyebrow} headline={c.h2} adLabel={c.adLabel} />
-      {/* Photo column (Vesa 24.10.2026: "etusivulla on myös economy booking ilman kuvaa"): own photo from the
-          October trip, road between Saariselkä and Ivalo with the fells behind; no people, no plates. */}
-      <div className="relative md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-      <div className="relative aspect-[16/9] md:aspect-auto overflow-hidden">
-        <img
-          src="/images/ads/road-saariselka-ivalo-fells-1600.webp"
-          srcSet="/images/ads/road-saariselka-ivalo-fells-900.webp 900w, /images/ads/road-saariselka-ivalo-fells-1600.webp 1600w"
-          sizes="(min-width: 768px) 40vw, 100vw"
-          alt=""
-          loading="lazy"
-          decoding="async"
-          className="absolute inset-0 h-full w-full object-cover object-[40%_center]"
-        />
-        <span className="hidden md:block absolute bottom-2 right-2 rounded bg-black/60 px-1.5 py-[3px] text-right text-[10px] leading-tight text-white">
-          <span className="block">{PICTURED[lang]}{lang === 'ja' ? 'サーリセルカ–イヴァロ' : lang === 'ko' ? '사리셀카–이발로' : lang === 'zh-CN' ? '薩利色爾卡–伊瓦洛' : 'Saariselkä–Ivalo'}</span>
-          <span className="block">{BY[lang]}LaplandVibes</span>
-        </span>
-      </div>
-      {/* Phone: the photo mark as one line under the photo, not over it. */}
-      <p className="md:hidden px-6 sm:px-8 pt-2 text-right text-[12px] leading-snug text-charcoal/60">
-        <span className="block">{PICTURED[lang]}{lang === 'ja' ? 'サーリセルカ–イヴァロ' : lang === 'ko' ? '사리셀카–이발로' : lang === 'zh-CN' ? '薩利色爾卡–伊瓦洛' : 'Saariselkä–Ivalo'}</span>
-        <span className="block">{BY[lang]}LaplandVibes</span>
-      </p>
-      <div className="relative p-6 sm:p-8">
-        <p className="text-charcoal/75 text-sm sm:text-base leading-relaxed max-w-2xl">{c.body}</p>
-
-        <p className="mt-6 mb-2.5 text-xs font-semibold uppercase tracking-[0.16em]" style={{ color: carsAd.accentDark }}>
-          {c.pick}
-        </p>
-        {/* One measurable click per airport: the resort is the context the Worker link carries. */}
-        <ul className="flex flex-wrap gap-2.5">
-          {AIRPORTS.map((iata, i) => {
-            const sid = `home_cars_${iata.toLowerCase()}`
-            const href = buildAffiliateUrl({ partner: 'discovercars', sid, destination: iata, lang })
-            return (
-              <li key={iata}>
-                <a
-                  href={href}
-                  target="_blank"
-                  rel="sponsored nofollow noopener"
-                  onClick={() => trackAffiliateClick('discovercars', `stay_ad:${sid}`, href)}
-                  className="group inline-flex min-h-11 items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold text-night no-underline transition-colors hover:text-white"
-                  style={{ borderColor: `${ACCENT}66`, background: `${ACCENT}0F` }}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = ACCENT }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = `${ACCENT}0F` }}
-                >
-                  {c.airports[i]}
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+      <div className="st-automainos-sisus">
+        {/* Photo column (Vesa 24.10.2026: "etusivulla on myös economy booking ilman kuvaa"): own photo from the
+            October trip, road between Saariselkä and Ivalo with the fells behind; no people, no plates. */}
+        <div className="st-osakuva">
+          <img src={KUVA} srcSet={`/images/ads/road-saariselka-ivalo-fells-900.webp 900w, ${KUVA} 1600w`} sizes="(min-width: 1024px) 560px, 100vw" alt="" loading="lazy" decoding="async" style={{ objectPosition: '40% 50%' }} />
+          <KuvanTekija src={KUVA} />
+        </div>
+        <div>
+          <div className="st-teksti"><p>{c.body}</p></div>
+          <p className="st-valiotsikko">{c.pick.replace(/\s*[:：]\s*$/, '')}</p>
+          {/* One measurable click per airport: the resort is the context the Worker link carries. */}
+          <div className="st-valinnat st-lentoasemat">
+            {AIRPORTS.map((iata, i) => {
+              const sid = `home_cars_${iata.toLowerCase()}`
+              const href = buildAffiliateUrl({ partner: 'discovercars', sid, destination: iata, lang })
+              const [asema, kohteet] = erotinOsat(c.airports[i])
+              return (
+                <a key={iata} href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('discovercars', `stay_ad:${sid}`, href)}>
+                  <span>{asema}{kohteet && <small>{kohteet}</small>}</span><Nuoli suunta="ulos" />
                 </a>
-              </li>
-            )
-          })}
-        </ul>
-        <p className="mt-3 text-charcoal/55 text-[12px] leading-relaxed">{c.note}</p>
-
-        <AffiliateDisclosure variant="compact" className="mt-6 !justify-start text-left" />
+              )
+            })}
+          </div>
+          <p className="st-pieni mt-3">{c.note}</p>
+          <AffiliateDisclosure variant="compact" className="mt-1" />
+        </div>
       </div>
-      </div>
-
-    </section>
+    </aside>
   )
 }

@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import { Compass, ArrowRight } from 'lucide-react'
 import AffiliateCTA from './AffiliateCTA'
 import { useLang, type Lang } from '../i18n/useLang'
+import { Nuoli, Osio } from './osat/osat'
+import { sido } from './osat/apu'
 
 /**
  * Activities cross-sell for the accommodation site: stay visitors also book tours.
@@ -73,24 +74,11 @@ export default function ActivitiesCrossSell({ gygSlug = 'lappi-suomi-l2652', cmp
   }, [lang, locationId])
 
   return (
-    <section className="py-16 sm:py-20 px-4 sm:px-6" aria-labelledby="activities-crosssell-title">
-      <div
-        className="max-w-6xl mx-auto rounded-3xl px-5 sm:px-10 py-10 sm:py-12 shadow-sm"
-        style={{ background: '#FFFFFF', border: '1px solid rgba(236,72,153,0.18)' }}
-      >
-        <div className="text-center max-w-2xl mx-auto mb-8">
-          <div
-            className="inline-flex items-center justify-center w-12 h-12 rounded-full mb-5"
-            style={{ background: 'rgba(236,72,153,0.10)', border: '1px solid rgba(236,72,153,0.28)' }}
-          >
-            <Compass className="w-6 h-6" style={{ color: '#EC4899' }} />
-          </div>
-          <h2 id="activities-crosssell-title" className="font-heading text-3xl sm:text-4xl tracking-wide mb-4" style={{ color: '#1F2937' }}>
-            {t.heading}
-          </h2>
-          <p className="text-base sm:text-lg leading-relaxed max-lg:mx-auto max-lg:w-fit max-lg:text-left" style={{ color: '#4B5563' }}>
-            {t.blurb}
-          </p>
+    <Osio yla="jaa" ala="lumi">
+      <div className="st-paneeli">
+        <div className="st-paneeli-otsake">
+          <h2>{sido(t.heading)}</h2>
+          <p className="st-teksti">{t.blurb}</p>
         </div>
 
         {/* GetYourGuide's own product cards: photo, live price, availability. */}
@@ -106,19 +94,10 @@ export default function ActivitiesCrossSell({ gygSlug = 'lappi-suomi-l2652', cmp
           data-gyg-number-of-items="4"
         />
 
-        <div className="text-center mt-8">
-          <AffiliateCTA
-            partner="activities"
-            sid="crosssell_things_to_do"
-            destination={gygSlug}
-            className="inline-flex items-center gap-2 font-semibold py-4 px-9 rounded-xl text-sm uppercase tracking-widest transition-all duration-300 shadow-lg hover:-translate-y-0.5"
-            style={{ background: '#DB2777', color: '#FFFFFF' }}
-          >
-            {t.cta}
-            <ArrowRight className="w-4 h-4" />
-          </AffiliateCTA>
+        <div className="st-napit mt-5">
+          <AffiliateCTA partner="activities" sid="crosssell_things_to_do" destination={gygSlug} className="ev-nappi ev-nappi--teko">{t.cta}<Nuoli suunta="ulos" /></AffiliateCTA>
         </div>
       </div>
-    </section>
+    </Osio>
   )
 }

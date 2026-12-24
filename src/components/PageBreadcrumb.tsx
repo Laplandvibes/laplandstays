@@ -2,14 +2,8 @@ import Breadcrumbs from '../shared/Breadcrumbs'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { useCopy } from '../locales/copy'
 
-/**
- * Ecosystem breadcrumb, rendered BELOW the hero (mounted once per inline hero,
- * right after the hero's closing </section>) so it reads as the first line of
- * page content instead of a bar wedged between the nav and the hero. Self-hides
- * on home + unmapped routes (shared/Breadcrumbs returns null there), so each
- * page can mount it unconditionally after its hero.
- */
-export default function PageBreadcrumb() {
+/** Murupolku yläosan tekstin ensimmäisenä rivinä (components/osat Ylaosa). Etusivulla ja tuntemattomilla reiteillä tyhjä. `nimi` on sivun oma nimi, kun reitti ei ole valikossa. */
+export default function PageBreadcrumb({ nimi }: { nimi?: string }) {
   const lang = useLang()
   const to = useLocalePath()
   const c = useCopy().nav
@@ -32,10 +26,10 @@ export default function PageBreadcrumb() {
       lang={lang}
       to={to}
       labelMap={labelMap}
-      className="bg-white text-deep-night border-b border-deep-night/10"
-      accentClassName="hover:text-vibe-pink hover:opacity-100"
-      // Alle 1024 px murupolku keskelle samalle akselille kuin keskitetty otsikko (Vesa 17.10.2026); tietokoneella vasen reuna ennallaan.
-      containerClassName="max-w-7xl mx-auto px-4 sm:px-6 max-lg:justify-center"
+      currentLabel={nimi}
+      className=""
+      accentClassName="hover:underline"
+      containerClassName=""
     />
   )
 }

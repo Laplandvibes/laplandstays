@@ -25,6 +25,10 @@
     "photo": "사진",
     "latest": "최신 숙소 뉴스",
     "allNews": "숙소 뉴스 전체",
-    "moreNews": "숙소 뉴스 더 보기"
+    "moreNews": "숙소 뉴스 더 보기",
+    "readTime": "읽는 시간",
+    "minShort": "분",
+    "writtenIn": "핀란드에서 작성",
+    "cropped": "일부 잘라냄"
   }
 }

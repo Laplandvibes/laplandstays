@@ -3,11 +3,12 @@
  *
  * Osio on kopioitu laplandnature.comista (25.9.2026), joka kopioi sen laplandflights.fi:stä.
  * Kaikki muu src/news/:ssä on tavu tavulta sama: tietomalli, rekisteri, kortit, runko, portti.
- * Vain tämä tiedosto + news.css + embeds.tsx tuntevat sivuston.
+ * Vain tämä tiedosto, embeds.tsx ja upotukset.css tuntevat sivuston. Ulkoasu on 24.12.2026 alkaen sama artikkelipohja kuin
+ * laplandvibes.comissa ja laplandwork.comissa (SAANNOT 106).
  *
  * Erot naturen versioon, kaikki sivuston omasta rakenteesta:
- *  1. Navi ja alatunniste tulevat App.tsx:stä ⇒ NewsChrome kääriytyy vain omaan juureensa,
- *     ja osion yläpalkkiin jätetään tilaa kiinteälle navigaatiolle (padding-top news.css:ssä).
+ *  1. Navi ja alatunniste tulevat App.tsx:stä ⇒ NewsChrome kääriytyy vain omaan juureensa.
+ *     Tilan kiinteälle yläpalkille antaa st-main (st.css).
  *  2. Otsikot ja metat menevät sivuston omalla <SEO>-komponentilla, joka on komponentti eikä
  *     hookki ⇒ useNewsHead palauttaa ReactNoden, ei objektilistaa.
  *  3. Murupolun JSON-LD:tä EI latota tässä: esirenderöijä kirjoittaa BreadcrumbListin jokaiselle
@@ -24,7 +25,10 @@ import type { NewsBlock, NewsMeta } from './types'
 import { renderStaysEmbed } from './embeds'
 import { renderFactsEmbed } from './factsEmbeds'
 import { renderActionEmbed } from './actionEmbed'
+import { renderKuvaEmbed } from './kuvaEmbed'
 import './news.css'
+import './lisat.css'
+import './upotukset.css'
 
 export const SITE = {
   name: 'LaplandStays',
@@ -97,7 +101,7 @@ export function useNewsHead(m: {
 
 /** Jutun omat upotukset (viikkokortit, lukupaneeli): src/news/embeds.tsx. Toimintanappi: actionEmbed.tsx. */
 export function renderEmbed(block: Extract<NewsBlock, { t: 'embed' }>, meta: NewsMeta): ReactNode {
-  return renderActionEmbed(block, meta) ?? renderFactsEmbed(block, meta) ?? renderStaysEmbed(block, meta)
+  return renderActionEmbed(block, meta) ?? renderKuvaEmbed(block, meta) ?? renderFactsEmbed(block, meta) ?? renderStaysEmbed(block, meta)
 }
 
 /** Tällä sivustolla ei ole jutun alle tulevaa mainosruudukkoa. */
@@ -108,11 +112,7 @@ export function NewsAds(_: { meta: NewsMeta }) {
 export function NotFoundPage() {
   return (
     <div className="nw">
-      <header className="nw-head">
-        <div className="wrap">
-          <h1 className="nw-h1">404</h1>
-        </div>
-      </header>
+      <div className="nwa"><div className="nwa-sailio"><header className="nwa-alku"><h1 className="nwa-otsikko">404</h1></header></div></div>
     </div>
   )
 }

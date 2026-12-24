@@ -21,7 +21,7 @@ const copy: ChromeCopy = {
   },
   hero: {
     eyebrow: 'Lapland Accommodation · Finland',
-    h1: 'Where to Stay in Finnish Lapland',
+    h1: 'Lapland accommodation',
     lead: 'A glass igloo where you watch the aurora from your pillow, a log cabin with your own sauna and the lake right outside, or a proper hotel in the village.',
     leadSummer: 'A lakeside cabin under the midnight sun with your own sauna, a riverside lodge in the green fells, or a proper hotel in the village.',
     disclosure: 'This page contains affiliate links. If you book through them, LaplandStays may earn a commission at no extra cost to you.',

@@ -21,7 +21,7 @@ const copy: ChromeCopy = {
   },
   hero: {
     eyebrow: 'Hospedagem na Lapônia · Finlândia',
-    h1: 'Onde se hospedar na Lapônia finlandesa',
+    h1: 'Hospedagem na Lapônia',
     lead: 'Iglus de vidro sob a aurora, cabanas de aurora no pinheiral e hotéis da Lapônia com sauna privativa.',
     leadSummer: 'Cabanas à beira do lago sob o sol da meia-noite, chalés à margem do rio nas colinas verdes e hotéis da Lapônia com sauna privativa.',
     disclosure: 'Esta página contém links de afiliados. Se você reservar por eles, o LaplandStays pode receber uma comissão sem custo adicional para você.',

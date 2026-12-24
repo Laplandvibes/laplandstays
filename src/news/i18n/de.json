@@ -25,6 +25,10 @@
     "photo": "Foto",
     "latest": "Neueste Unterkunfts-News",
     "allNews": "Alle Unterkunfts-News",
-    "moreNews": "Mehr Unterkunfts-News"
+    "moreNews": "Mehr Unterkunfts-News",
+    "readTime": "Lesezeit",
+    "minShort": "Min.",
+    "writtenIn": "Geschrieben in Finnland",
+    "cropped": "zugeschnitten"
   }
 }

@@ -29,6 +29,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
+import { sido } from './sido';
 import type { NewsBlock, NewsMeta } from './types';
 
 export type ActionKind = 'stay' | 'tickets' | 'activity' | 'flights' | 'cars' | 'jobs';
@@ -51,23 +52,23 @@ const EYEBROW: Record<ActionKind, Record<Lang, string>> = {
   },
   tickets: {
     en: 'Tickets', fi: 'Liput', de: 'Tickets', ja: 'チケット', es: 'Entradas', 'pt-BR': 'Ingressos',
-    'zh-CN': '門票', ko: '티켓', fr: 'Billets', it: 'Biglietti', nl: 'Tickets', sv: 'Biljetter',
+    'zh-CN': '门票', ko: '티켓', fr: 'Billets', it: 'Biglietti', nl: 'Tickets', sv: 'Biljetter',
   },
   activity: {
     en: 'Guided trips', fi: 'Retket', de: 'Touren', ja: 'ツアー', es: 'Excursiones', 'pt-BR': 'Passeios',
-    'zh-CN': '當地活動', ko: '투어', fr: 'Excursions', it: 'Escursioni', nl: 'Excursies', sv: 'Utflykter',
+    'zh-CN': '当地活动', ko: '투어', fr: 'Excursions', it: 'Escursioni', nl: 'Excursies', sv: 'Utflykter',
   },
   flights: {
     en: 'Flights', fi: 'Lennot', de: 'Flüge', ja: '航空券', es: 'Vuelos', 'pt-BR': 'Voos',
-    'zh-CN': '機票', ko: '항공권', fr: 'Vols', it: 'Voli', nl: 'Vluchten', sv: 'Flyg',
+    'zh-CN': '机票', ko: '항공권', fr: 'Vols', it: 'Voli', nl: 'Vluchten', sv: 'Flyg',
   },
   cars: {
     en: 'Car rental', fi: 'Vuokra-auto', de: 'Mietwagen', ja: 'レンタカー', es: 'Alquiler de coches', 'pt-BR': 'Aluguel de carro',
-    'zh-CN': '租車', ko: '렌터카', fr: 'Location de voiture', it: 'Noleggio auto', nl: 'Autohuur', sv: 'Hyrbil',
+    'zh-CN': '租车', ko: '렌터카', fr: 'Location de voiture', it: 'Noleggio auto', nl: 'Autohuur', sv: 'Hyrbil',
   },
   jobs: {
     en: 'Open jobs', fi: 'Avoimet työpaikat', de: 'Offene Stellen', ja: '求人', es: 'Ofertas de empleo', 'pt-BR': 'Vagas abertas',
-    'zh-CN': '招募職位', ko: '채용 공고', fr: "Offres d'emploi", it: 'Offerte di lavoro', nl: 'Vacatures', sv: 'Lediga jobb',
+    'zh-CN': '招聘职位', ko: '채용 공고', fr: "Offres d'emploi", it: 'Offerte di lavoro', nl: 'Vacatures', sv: 'Lediga jobb',
   },
 };
 
@@ -128,8 +129,8 @@ function ActionCard({ block, cfg }: { block: Extract<NewsBlock, { t: 'embed' }>;
   return (
     <aside className="nw-act" aria-label={eyebrow ?? label}>
       {eyebrow && <p className="nw-act-eyebrow">{eyebrow}</p>}
-      {block.title && <h3 className="nw-act-title">{glue(block.title)}</h3>}
-      {block.text && <p className="nw-act-text">{glue(block.text)}</p>}
+      {block.title && <h3 className="nw-act-title">{sido(glue(block.title))}</h3>}
+      {block.text && <p className="nw-act-text">{sido(glue(block.text))}</p>}
       <div className="nw-act-row">
         <ActionLink href={cfg.href} className="nw-act-btn">
           <span>{label}</span>

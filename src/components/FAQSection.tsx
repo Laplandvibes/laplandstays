@@ -1,8 +1,7 @@
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ChevronDown, ArrowRight } from 'lucide-react'
 import { useLang, useLocalePath, pick } from '../i18n/useLang'
 import { useCopy } from '../locales/copy'
+import { Kysymykset, Osio } from './osat/osat'
 
 export interface FAQItem {
   q: string
@@ -99,7 +98,6 @@ export default function FAQSection({ items }: { items: FAQItem[] }) {
   const to = useLocalePath()
   const chrome = useCopy()
   const c = pick(lang, COPY.en, COPY.fi, COPY.de, COPY.ja, COPY.es, COPY['pt-BR'], COPY['zh-CN'], COPY.ko, COPY.fr, COPY.it, COPY.nl, COPY.sv)
-  const [openIndex, setOpenIndex] = useState<number | null>(null)
 
   if (items.length === 0) return null
 
@@ -112,71 +110,20 @@ export default function FAQSection({ items }: { items: FAQItem[] }) {
   }
 
   return (
-    <section id="faq" className="py-16 sm:py-20 px-4 sm:px-6 bg-white">
-      <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-14 max-w-3xl mx-auto">
-          <p className="text-pink uppercase tracking-[0.3em] text-sm font-semibold mb-3">{c.eyebrow}</p>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-heading text-night tracking-wide">{c.h2}</h2>
-          <p className="mt-5 mx-auto max-lg:w-fit max-lg:text-left text-charcoal/70 text-lg leading-relaxed">{c.lead}</p>
-        </div>
-
-        <div className="space-y-4">
-          {items.map((faq, index) => {
-            const isOpen = openIndex === index
-            return (
-              // Open state stays a WHITE card (the old pink/5 wash turned the whole
-              // card pale and the answer text mushy — Vesa 2026-08-09), and the
-              // button gets a brand focus ring instead of the browser's black
-              // default outline that framed the clicked question.
-              <div
-                key={index}
-                className={`rounded-2xl border transition-all duration-300 ${
-                  isOpen ? 'bg-white border-pink/40 shadow-md' : 'bg-white border-gray-100 shadow-sm hover:border-pink/30'
-                }`}
-              >
-                <button
-                  onClick={() => setOpenIndex(isOpen ? null : index)}
-                  className="w-full flex items-start justify-between gap-4 px-5 sm:px-7 py-5 sm:py-6 text-left rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-pink/60"
-                  aria-expanded={isOpen}
-                >
-                  <div className="flex items-start gap-4 flex-1 min-w-0">
-                    <span className={`font-heading text-xl shrink-0 leading-tight pt-0.5 ${isOpen ? 'text-pink' : 'text-pink/50'}`}>
-                      {String(index + 1).padStart(2, '0')}
-                    </span>
-                    <span className="font-semibold text-night text-base sm:text-lg leading-snug">{faq.q}</span>
-                  </div>
-                  <ChevronDown
-                    className={`w-5 h-5 shrink-0 transition-transform duration-200 mt-1 ${
-                      isOpen ? 'rotate-180 text-pink' : 'text-charcoal/50'
-                    }`}
-                    aria-hidden="true"
-                  />
-                </button>
-                {isOpen && (
-                  <div className="px-5 sm:px-7 pb-6 pl-14 sm:pl-[4.25rem]">
-                    <div className="border-t border-gray-100 pt-4">
-                      <p className="text-charcoal/90 leading-relaxed text-sm sm:text-base">{faq.a}</p>
-                      {(FAQ_LINKS[index] ?? []).length > 0 && (
-                        <div className="flex flex-wrap gap-x-6 gap-y-2 mt-4">
-                          {FAQ_LINKS[index].map((key) => (
-                            <Link
-                              key={key}
-                              to={to(FAQ_ROUTE[key])}
-                              className="lv-tap inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#DB2777] hover:text-night transition-colors"
-                            >
-                              {navLabels[key]} <ArrowRight className="w-3.5 h-3.5 shrink-0" />
-                            </Link>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                )}
-              </div>
-            )
-          })}
-        </div>
-      </div>
-    </section>
+    <Osio id="faq" yla="lumi" ala="jaa" otsikko={c.h2} johdanto={c.lead}>
+      <Kysymykset
+        items={items.map((f, i) => ({
+          q: f.q,
+          a: (
+            <>
+              <p>{f.a}</p>
+              {(FAQ_LINKS[i] ?? []).length > 0 && (
+                <p className="st-ukk-linkit">{FAQ_LINKS[i].map((key) => <Link key={key} to={to(FAQ_ROUTE[key])}>{navLabels[key]}</Link>)}</p>
+              )}
+            </>
+          ),
+        }))}
+      />
+    </Osio>
   )
 }

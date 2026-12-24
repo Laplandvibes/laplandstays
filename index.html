@@ -5,7 +5,7 @@
     <script>
       (function () {
         try {
-          var T = {"en":"Lapland Accommodation: Glass Igloos & Cabins","fi":"Lapin majoitus: lasi-iglut ja mökit","de":"Lappland-Unterkünfte: Glasiglus & Hütten","ja":"ラップランドの宿泊：グラスイグルーとロッジ","es":"Alojamiento en Laponia: iglús de cristal y cabañas","pt-br":"Hospedagem na Lapônia: iglus de vidro e cabanas","zh-cn":"芬蘭拉普蘭住宿：極光玻璃屋、小木屋與飯店","kr":"라플란드 숙박: 글래스 이글루와 캐빈","fr":"Hébergements en Laponie : igloos de verre et chalets","it":"Alloggi in Lapponia: igloo di vetro e chalet","nl":"Accommodatie in Lapland: glasiglo's en hutten","sv":"Boende i Lappland: glasiglos och stugor"};
+          var T = {"en":"Lapland Accommodation and Stays in Levi, Ylläs and Inari","fi":"Lapin majoitus, kohteina Levi, Ylläs, Saariselkä ja Inari","de":"Unterkünfte in Lappland, in Levi, Ylläs, Saariselkä und Inari","ja":"ラップランドの宿泊、ガラスイグルー・ロッジ・ホテル","es":"Alojamiento en Laponia, en Levi, Ylläs, Saariselkä e Inari","pt-br":"Hospedagem na Lapônia, iglus de vidro, cabanas e hotéis","zh-cn":"拉普蘭與羅瓦涅米住宿，芬蘭玻璃屋、小木屋與飯店","kr":"라플란드 숙소, 로바니에미·레비·사리셀카·이나리","fr":"Logement en Laponie, hébergements à Levi, Ylläs et Inari","it":"Dove alloggiare in Lapponia, a Levi, Ylläs, Saariselkä e Inari","nl":"Overnachten in Lapland, accommodatie in Levi, Ylläs en Inari","sv":"Boende i finska Lappland, i Levi, Ylläs, Saariselkä och Inari"};
           var path = location.pathname || '/';
           var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
           var loc = 'en';
@@ -16,7 +16,7 @@
           // reitti kantaa yha kuoren EN-oletusta (= esirenderoimaton reitti). Vertailu tehdaan
           // readyState 'interactive' -hetkella, kun title-elementti on jasennetty.
           // Lahde: scripts/lib/otsikkovartija.mjs, ala muokkaa kasin.
-          var oletus = "Lapland Accommodation: Glass Igloos & Cabins";
+          var oletus = "Lapland Accommodation and Stays in Levi, Ylläs and Inari";
           var aseta = function () {
             try {
               var nyt = (document.title || '').trim();
@@ -88,10 +88,10 @@
     <meta charset="UTF-8" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#0F172A" />
+    <meta name="theme-color" content="#FFFFFF" />
 
     <!-- Primary SEO -->
-    <title>Lapland Accommodation: Glass Igloos & Cabins</title>
+    <title>Lapland Accommodation and Stays in Levi, Ylläs and Inari</title>
     <meta name="description" content="Where to stay in Lapland: glass igloos, aurora cabins and village hotels across Levi, Ylläs, Saariselkä and Inari. When they sell out and what is worth booking first." />
     <meta name="keywords" content="lapland accommodation, where to stay in lapland, glass igloo lapland, glass igloo finland, lapland hotel, lapland cabin, northern lights cabin, kakslauttanen, arctic treehouse hotel, luxury lapland accommodation" />
     <meta name="author" content="LaplandStays editorial, verified by local Lapland experts" />
@@ -106,7 +106,7 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LaplandStays" />
-    <meta property="og:title" content="Lapland Accommodation: Glass Igloos & Cabins" />
+    <meta property="og:title" content="Lapland Accommodation and Stays in Levi, Ylläs and Inari" />
     <meta property="og:description" content="Where to stay in Lapland: glass igloos, aurora cabins and village hotels across Levi, Ylläs and Saariselkä. When they sell out and what is worth booking first." />
     <meta property="og:url" content="https://laplandstays.com/" />
     <meta property="og:image" content="https://laplandstays.com/og.jpg?v=54847cb2" />
@@ -121,36 +121,31 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@laplandvibes" />
-    <meta name="twitter:title" content="Lapland Accommodation: Glass Igloos & Cabins" />
+    <meta name="twitter:title" content="Lapland Accommodation and Stays in Levi, Ylläs and Inari" />
     <meta name="twitter:description" content="Where to stay in Lapland: glass igloos, northern lights cabins and hotels with verified nightly rates across Finnish Lapland." />
     <meta name="twitter:image" content="https://laplandstays.com/og.jpg?v=54847cb2" />
 
-    <!-- Fonts are self-hosted from public/fonts (network standard Bebas Neue + DM Sans).
+    <!-- Schibsted Grotesk omasta kansiosta (public/fonts, määritelty src/shared/uusiIlme/fontti.css:ssä).
          crossorigin is required even same-origin: fonts are fetched in CORS mode and a
          preload without it downloads the file twice. -->
     <link rel="preload" as="font" type="font/woff2" crossorigin
-          href="/fonts/v16-JTUSjIg69CK48gW7PXoo9Wlhyw.woff2" />
-    <link rel="preload" as="font" type="font/woff2" crossorigin
-          href="/fonts/v17-rP2Hp2ywxg089UriCZOIHQ.woff2" />
+          href="/fonts/SchibstedGrotesk-latin.woff2" />
 
 
-    <!-- Hero LCP preload — the homepage Hero is the largest-contentful element.
-         It is a seasonal SPA component (summer/winter) rendered only after React
-         mounts, so inject a responsive <link rel=preload imagesrcset> here in
-         <head> to fetch the correct AVIF variant (mobile → 800px ~33KB) before
-         the JS bundle parses. -->
+    <!-- Hero LCP preload: vain etusivulla. Kuva vaihtuu kauden mukaan ja piirtyy vasta Reactin jälkeen, joten oikea koko haetaan
+         täältä valmiiksi. Samat osoitteet kuin src/data/kuvat.ts (etusivu, etusivu-kesa) ja kesän raja kuin src/lib/seasonal.ts. -->
     <script>
       (function () {
+        if (!/^\/(?:(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/.test(location.pathname)) return;
         /* Kesa = touko-elo. Syyskuusta huhtikuuhun hero myy talvea, koska
-           talven varausikkuna on auki jo syyskuussa.
-           Sama raja kuin src/lib/seasonal.ts — pida synkassa. */
-        var summer = (function () { var m = new Date().getMonth() + 1; return m >= 5 && m <= 8; })();
+           talven varausikkuna on auki jo syyskuussa. */
+        var m = new Date().getMonth() + 1, summer = m >= 5 && m <= 8;
         var l = document.createElement('link');
-        l.rel = 'preload'; l.as = 'image'; l.type = 'image/avif';
+        l.rel = 'preload'; l.as = 'image'; l.type = summer ? 'image/webp' : 'image/avif';
         l.setAttribute('fetchpriority', 'high');
         l.imageSizes = '100vw';
         l.imageSrcset = summer
-          ? '/images/hero-summer-800.avif 800w, /images/hero-summer-1200.avif 1200w'
+          ? '/images/uusi/etusivu-kesa-768.webp 768w, /images/uusi/etusivu-kesa.webp 1920w, /images/uusi/etusivu-kesa-2560.webp 2560w'
           : '/images/hero-800.avif 800w, /images/hero-1200.avif 1200w, /images/hero.avif 1920w, /images/hero-2560.avif 2560w';
         document.head.appendChild(l);
       })();

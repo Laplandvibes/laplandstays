@@ -25,6 +25,10 @@
     "photo": "照片",
     "latest": "最新住宿新聞",
     "allNews": "全部住宿新聞",
-    "moreNews": "更多住宿新聞"
+    "moreNews": "更多住宿新聞",
+    "readTime": "阅读时间",
+    "minShort": "分钟",
+    "writtenIn": "写于芬兰",
+    "cropped": "已裁剪"
   }
 }

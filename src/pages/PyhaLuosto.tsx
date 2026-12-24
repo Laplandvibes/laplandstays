@@ -925,9 +925,7 @@ export default function PyhaLuosto() {
       slug="pyha-luosto"
       name="Pyhä–Luosto"
       searchName="Pyhätunturi"
-      heroImage="/images/pyha-luosto-hero.webp"
-      heroSrcSet="/images/pyha-luosto-hero-800.webp 800w, /images/pyha-luosto-hero-1200.webp 1200w, /images/pyha-luosto-hero.webp 1920w, /images/pyha-luosto-hero-2560.webp 2560w"
-      heroPhotoId="pyha-luosto-hero"
+      hero="pyha-luosto"
       ogImage="/og/destinations-pyha-luosto.jpg"
       seoKeywords={['pyha luosto accommodation', 'luosto hotel', 'pyhätunturi majoitus', 'luosto majoitus', 'pyha ski resort', 'pyha-luosto national park', 'lapland hotels luostotunturi', 'amethyst mine luosto']}
       body={{ en, fi, de, ja, es, 'pt-BR': ptBR, 'zh-CN': zhCN, ko, fr, it, nl, sv }}

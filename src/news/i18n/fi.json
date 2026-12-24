@@ -25,6 +25,10 @@
     "photo": "Kuva",
     "latest": "Uusimmat majoitusuutiset",
     "allNews": "Kaikki majoitusuutiset",
-    "moreNews": "Lisää majoitusuutisia"
+    "moreNews": "Lisää majoitusuutisia",
+    "readTime": "Lukuaika",
+    "minShort": "min",
+    "writtenIn": "Kirjoitettu Suomessa",
+    "cropped": "rajattu"
   }
 }

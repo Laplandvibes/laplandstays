@@ -1,4 +1,3 @@
-import { Info } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
 
 interface AffiliateDisclosureProps {
@@ -69,13 +68,5 @@ export default function AffiliateDisclosure({
   const resolved: Lang = lang ?? auto
   const text = TEXT[resolved][variant]
 
-  return (
-    <p
-      className={`flex items-center justify-center gap-2 text-xs text-charcoal/70 ${className}`}
-      role="note"
-    >
-      <Info className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-      <span>{text}</span>
-    </p>
-  )
+  return <p className={`st-pieni ${className}`.trim()} role="note">{text}</p>
 }

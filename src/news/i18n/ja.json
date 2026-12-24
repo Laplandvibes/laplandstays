@@ -25,6 +25,10 @@
     "photo": "写真",
     "latest": "最新の宿泊ニュース",
     "allNews": "宿泊ニュース一覧",
-    "moreNews": "ほかの宿泊ニュース"
+    "moreNews": "ほかの宿泊ニュース",
+    "readTime": "読了時間",
+    "minShort": "分",
+    "writtenIn": "フィンランドより",
+    "cropped": "トリミング済み"
   }
 }

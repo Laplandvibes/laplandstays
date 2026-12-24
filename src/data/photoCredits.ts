@@ -4,8 +4,8 @@
  * Avain = kuvatiedoston nimi ilman päätettä ja kokopäätettä (`hero`, `hero-about`, `inari-hero` …).
  * Samaa avainta käyttävät kaikki variantit (-800/-1200/-1920/-2560, .avif/.webp).
  *
- * 🔴 CC BY / CC BY-SA: tekijä, lisenssi (versioineen) ja linkit näkyvät kuvan päällä (PhotoMark) tai
- *    kuvaluettelona (PhotoCreditLine). Tiedostoa EI rajata eikä sumenneta, vain pienennetty
+ * 🔴 CC BY / CC BY-SA: tekijä, lisenssi (versioineen) ja linkit ovat alaosan luettelossa "Kuvien tekijät"
+ *    (components/KuvienTekijat.tsx, SAANNOT 121). Tiedostoa EI rajata eikä sumenneta, vain pienennetty
  *    (rajaus näytöllä CSS:llä, object-fit).
  * 🔴 CC0 / PD: ei nimeämisvelvoitetta; kuitti on silti tässä.
  * 🔴 Paikka (`place`) näytetään "Kuvassa: …" vain kun se on varmistettu Commonsin GPS:stä tai kuvauksesta.
@@ -198,6 +198,33 @@ export const PHOTO_CREDITS: Record<string, PhotoEntry> = {
       changes: 'vain pienennys 3840x2160 -> 900 px, AVIF + WebP, ei rajausta', checks: CHECKS + '; paikka Pyhtää (ei Lappi) => paikkaa ei väitetä; ei ihmisiä',
     },
   },
+  // Automainosten oma kuva lokakuun matkalta (public/images/ads).
+  'road-saariselka-ivalo-fells-1600': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: 'Saariselkä–Ivalo', ja: 'サーリセルカ–イヴァロ', ko: '사리셀카–이발로', 'zh-CN': '薩利色爾卡–伊瓦洛' },
+    receipt: {
+      source: 'LaplandVibes (oma kuva)', id: 'own:road-saariselka-ivalo-fells', url: '', license: 'oma', author: 'LaplandVibes', date: '2026-10',
+      retrieved: '2026-10-24', priceEur: 0, changes: 'vain pienennys 1600 ja 900 px WebP',
+      checks: 'oma kuva lokakuun 2026 matkalta: maantie Saariselän ja Ivalon välillä, taustalla tunturit, ei ihmisiä eikä luettavia rekisterikilpiä',
+    },
+  },
+  'road-4-utsjoki-frost-1600': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: 'E75, Inari', ja: 'E75、イナリ', ko: 'E75, 이나리', 'zh-CN': 'E75，伊納里' },
+    receipt: {
+      source: 'LaplandVibes (oma kuva)', id: 'own:road-4-utsjoki-frost', url: '', license: 'oma', author: 'LaplandVibes', date: '2026-10-13',
+      retrieved: '2026-10-24', priceEur: 0, changes: 'vain pienennys 1600 ja 900 px WebP',
+      checks: 'oma kuva 13.10.2026: tie 4 Inarin pohjoispuolella kuuraisessa metsässä, ei autoja, ihmisiä eikä kilpiä',
+    },
+  },
+  'inarijarvi-shore-1200': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: 'Inarijärvi', ja: 'イナリ湖', ko: '이나리 호수', 'zh-CN': '伊納里湖' },
+    receipt: {
+      source: 'LaplandVibes (oma kuva)', id: 'own:inarijarvi-shore', url: '', license: 'oma', author: 'LaplandVibes', date: '2026-10-14',
+      retrieved: '2026-10-24', priceEur: 0, changes: 'vain pienennys 1200 ja 700 px WebP', checks: 'oma kuva Inarijärven rannalta 12.–14.10.2026, ei ihmisiä',
+    },
+  },
   // ---------------------------------------------------------------- KUMPPANIN KUVAT
   // Lasi-iglusivu (/glass-igloos, /de/glass-igloos, /ja/glass-igloos), 18.10.2026. Kohteen oma valokuva
   // Sembon hotellisivulta, jonne en/de-varausnappi vie (Vesa 10.9.: kuva samasta kumppanilähteestä).
@@ -263,5 +290,5 @@ export const PHOTO_CREDITS: Record<string, PhotoEntry> = {
 
 export const photoIdFromSrc = (src: string): string => {
   const f = src.split('?')[0].split('/').pop() ?? ''
-  return f.replace(/\.(avif|webp|jpe?g|png)$/i, '').replace(/-(800|1200|1920|2560)$/, '')
+  return f.replace(/\.(avif|webp|jpe?g|png)$/i, '').replace(/-(400|768|800|1200|1920|2560|puhelin)$/, '')
 }

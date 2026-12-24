@@ -1,0 +1,52 @@
+import type { CSSProperties } from 'react';
+import type { Lang } from '../../i18n/useLang';
+import { erotinOsat } from '../../shared/Erotin';
+
+/** Osion alaväri (`ala`) on aina seuraavan osion yläväri (`yla`), joten rajakohdassa väri ei taitu. */
+const VARIT = { lumi: 'var(--ev-lumi)', jaa: 'var(--ev-jaa)' } as const;
+export type Vari = keyof typeof VARIT;
+
+export const taustat = (yla: Vari, ala: Vari): CSSProperties =>
+  ({ '--yla': VARIT[yla], '--ala': VARIT[ala], ...(yla === ala ? { '--keski': VARIT[ala] } : {}) }) as CSSProperties;
+
+/** Luku ja sen yksikkö, pykälämerkki, tuhansien väli, puhelinnumero, katuosoite ja lukuväli (1–9) pysyvät samalla rivillä. Käy myös HTML-tekstiin. */
+export const sidoLuvut = (t: string): string => t
+  .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
+  .replace(/(\d{3}) (?=\d{4}(?!\d))/g, '$1\u00a0')
+  .replace(/(\d\.?)–(?=\d)/g, '$1–\u2060')
+  .replace(/(\p{L}(?:tie|katu|raitti)) (\d+)(?: ([A-Z])(?!\p{L}))?/gu, (_, tie: string, nro: string, rappu?: string) => `${tie}\u00a0${nro}${rappu ? `\u00a0${rappu}` : ''}`)
+  .replace(/(\d) (?=(?:€|Std|Min|km|cm|mm|min|h|m²|%|§|°C|kWh)(?![\p{L}\d])|l\/)/gu, '$1\u00a0');
+
+/**
+ * Sama kuin sidoLuvut, ja lisäksi viimeinen sana tulee samalle riville edellisen kanssa, kun pari on lyhyt.
+ * Kiinan, japanin ja korean otsikot rivittää shared/cjk fraaseittain, joten niihin ei lisätä sitovaa väliä.
+ */
+export const sido = (t: string): string => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? sidoLuvut(t) : sidoLuvut(t)
+  .replace(/(\S+) (\S+)$/, (koko, a: string, b: string) => (a.length + b.length <= 15 ? `${a}\u00a0${b}` : koko)));
+
+/** Onko jokin nimi liian pitkä puolikkaaseen puhelimen riviin? Kiinan, japanin ja korean merkki on leveämpi. */
+const LEVEA = /[\u3000-\u9fff\uac00-\ud7af]/g;
+const pitka = (nimet: readonly string[], raja: number) => nimet.some((n) => n.length + (n.match(LEVEA)?.length ?? 0) * 0.8 > raja);
+
+/** Nappien ja linkkiruutujen luokat: pitkät nimet ovat puhelimella yhtenä palstana, jotta mikään nappi ei mene kahdelle riville. */
+export const valinnat = (nimet: readonly string[]): string => (pitka(nimet, 15) ? 'st-valinnat st-valinnat--pitka' : 'st-valinnat');
+export const ruudut = (nimet: readonly string[]): string => (pitka(nimet, 10) ? 'st-ruudut st-ruudut--pitka' : 'st-ruudut');
+
+/** Lyhyt luettelo pilkuilla. Näkyvissä teksteissä ei ole välipisteitä, joten vanhat " · " -rivit puretaan osiin ennen tätä (shared/Erotin erotinOsat). */
+export const luettelo = (osat: readonly string[], lang: string): string => osat.join(lang === 'ja' || lang === 'zh-CN' ? '、' : ', ');
+/** Vanha rivi, jossa osien välissä on " · ", pilkuilla kirjoitettuna. */
+export const pilkuin = (teksti: string, lang: string): string => luettelo(erotinOsat(teksti), lang);
+/** Rivinvaihdoilla erotetut virkkeet omina kohtinaan. */
+export const rivit = (teksti: string): string[] => teksti.split(/\n+/).map((r) => r.trim()).filter(Boolean);
+
+/** Puhelimella pitkästä listasta näkyy ensin kolme tai neljä kohtaa (SAANNOT 53). */
+export const NAYTA_KAIKKI: Record<Lang, string> = {
+  en: 'Show all', fi: 'Näytä kaikki', de: 'Alle anzeigen', ja: 'すべて表示', es: 'Ver todo', 'pt-BR': 'Ver tudo',
+  'zh-CN': '顯示全部', ko: '모두 보기', fr: 'Tout afficher', it: 'Mostra tutto', nl: 'Alles tonen', sv: 'Visa alla',
+};
+
+/** Toistaako pieni lisärivi otsikon alun tai koko otsikon? */
+export const toistaa = (otsikko: string, pikku: string): boolean => {
+  const a = otsikko.toLocaleLowerCase(), b = pikku.toLocaleLowerCase();
+  return a.startsWith(b) || b.startsWith(a);
+};
