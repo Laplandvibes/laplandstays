@@ -89,6 +89,7 @@
 .st-mokit-ala { display: grid; gap: 12px; margin-top: 20px; }
 .st-mokit-ala .ev-nappi { white-space: normal; text-align: center; text-wrap: balance; }
 .st-mokit-ala .st-pieni { text-wrap: pretty; }
+.st-mokit-ala .ev-linkki { display: inline-flex; align-items: center; justify-self: center; min-height: 44px; margin: 0; }
 @media (min-width: 640px) { .st-mokit-ala { display: flex; flex-wrap: wrap; gap: 12px 14px; } .st-mokit-ala .st-pieni { flex: 1 0 100%; } }
 /* Kohdevälilehtiä on seitsemän: puhelimella kolme palstaa, ja viimeinen täyttää rivin. */
 @media (max-width: 639.98px) {
@@ -158,7 +159,7 @@
 @media (max-width: 639.98px) {
   .st-kohdekortit .ev-kortti { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
   .st-kohdekortit .ev-kortti-kuva { aspect-ratio: auto; }
-  .st-kohdekortit .ev-kortti-kuva img { object-position: var(--kapea, 50% 50%); }
+  .ev-kortti-kuva img { object-position: var(--kapea, 50% 50%); }
   .st-kohdekortit .ev-kortti-teksti { padding: 14px 14px 12px; }
   .st-kohdekortit :is(.st-kohdekuvaus, .st-merkit) { display: none; }
   .st-kohdekortit .st-napit { gap: 2px; padding-top: 4px; }

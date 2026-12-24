@@ -128,7 +128,7 @@ export default function CabinShowcase({ copy, areaNames, lang, areaHrefs, areaLi
   const tabs: { key: GroupKey; name: string }[] = [...TABS.map((key, i) => ({ key, name: areaNames[i] ?? key })), ...extraTabs]
 
   return (
-    <section className="ev-osio" style={taustat('jaa', 'jaa')}>
+    <section id="mokit" className="ev-osio st-osa" style={taustat('jaa', 'jaa')}>
       <div className="ev-sisus">
         <div className="st-mokit-otsake">
           <div>
@@ -154,7 +154,7 @@ export default function CabinShowcase({ copy, areaNames, lang, areaHrefs, areaLi
         {ready && total > 0 && (
           <div className="st-mokit-ala">
             {areaHrefs?.[tab] && areaLinkLabel && <Link to={areaHrefs[tab]!} className="ev-nappi">{areaLinkLabel}<Nuoli /></Link>}
-            <a href={moreHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', `cabin_more_${sidTab}`, moreHref)} className="ev-nappi ev-nappi--toinen">
+            <a href={moreHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', `cabin_more_${sidTab}`, moreHref)} className={areaHrefs?.[tab] && areaLinkLabel ? 'ev-linkki' : 'ev-nappi ev-nappi--toinen'}>
               {copy.browseAll.replace('{count}', nf.format(total))}<Nuoli suunta="ulos" />
             </a>
             <p className="st-pieni">

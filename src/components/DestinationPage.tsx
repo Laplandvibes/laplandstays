@@ -520,7 +520,9 @@ export default function DestinationPage(p: DestinationPageProps) {
       <div className="st-sivu">
         {/* The shared 2-level trail matches the BreadcrumbList JSON-LD; it is the ONLY visible breadcrumb. */}
         <Ylaosa kuva={p.hero} alt={`${nimi}, ${regionLabel}`} murut={<PageBreadcrumb />} ylarivi={regionLabel} otsikko={sido(b.heroH1 ?? nimi)} johdanto={nb(b.tagline)}>
-          <a href={searchUrl} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', `destination_overview_${sidSlug}`, searchUrl)} className="ev-nappi ev-nappi--teko">{ui.seePricesIn(nimi)}<Nuoli suunta="ulos" /></a>
+          {/* Päänappi vie sivun omaan majoituslistaan, varauspalvelun hintahaku on toisena (SAANNOT 137) */}
+          {hasAnchors && <a href="#stay" className="ev-nappi ev-nappi--teko">{ui.findCabinH3(nimi)}<Nuoli suunta="alas" /></a>}
+          <a href={searchUrl} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', `destination_overview_${sidSlug}`, searchUrl)} className={hasAnchors ? 'ev-nappi st-nappi-reuna' : 'ev-nappi ev-nappi--teko'}>{ui.seePricesIn(nimi)}<Nuoli suunta="ulos" /></a>
         </Ylaosa>
 
         {/* ETUKORTTI: kohteen luvut ja sivun osiot. Osa arvoista on lauseita ("Kulkee kaupungin läpi"), joten kaikki neljä ovat samaa,

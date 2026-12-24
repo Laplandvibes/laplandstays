@@ -114,7 +114,7 @@ export function KuvaLinkki({ kuva, alt, sijainti, nimi, kausi, teksti, linkki, k
 }) {
   return (
     <LinkkiKehys {...kohde} className="ev-kortti">
-      <div className="ev-kortti-kuva">
+      <div className="ev-kortti-kuva" style={kuva.kapea ? ({ '--kapea': kuva.kapea } as CSSProperties) : undefined}>
         <img src={kuva.src} srcSet={kuva.srcSet} sizes={koot} alt={alt} style={sijainti ? { objectPosition: sijainti } : undefined} loading="lazy" decoding="async" />
         <KuvanTekija src={kuva.src} />
       </div>

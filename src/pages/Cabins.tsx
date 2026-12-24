@@ -80,7 +80,6 @@ export default function Cabins() {
   const { seo, ui } = copy
   const onLomarengas = (sid: string, href: string) => () => trackAffiliateClick('lomarengas', sid, href)
 
-  const heroHref = buildLomarengasUrl('lapland', 'article_cabin_partner', lang)
   // Internal link to /cabins/<area>, the crawlable inventory page (every site language since 19.10.2026).
   const AREA_PAGE_LABEL: Partial<Record<string, string>> = {
     fi: 'Kaikki alueen mökit tällä sivustolla',
@@ -132,7 +131,8 @@ export default function Cabins() {
         {/* Mainosmerkintä heti otsikon yllä: KKV ja Lomarenkaan ehdot, näkyy ennen kaupallista sisältöä. Yksi merkintä riittää
             (Vesa 2026-07-23: yläosassa oli kaksi linkki-ilmoitusta). */}
         <Ylaosa kuva="mokit" alt={ui.heroAlt} sijainti="50% 34%" murut={<PageBreadcrumb />} ylarivi={pilkuin(ui.adNotice, lang)} otsikko={sido(ui.h1)} johdanto={ui.lead}>
-          <a href={heroHref} target="_blank" rel="sponsored nofollow noopener" onClick={onLomarengas('article_cabin_partner', heroHref)} className="ev-nappi ev-nappi--teko">{ui.partnerCta}<Nuoli suunta="ulos" /></a>
+          {/* Nappi vie sivun omaan mökkilistaan, ei suoraan kumppanille (SAANNOT 137) */}
+          <a href="#mokit" className="ev-nappi ev-nappi--teko">{ui.partnerCta}<Nuoli suunta="alas" /></a>
         </Ylaosa>
 
         {/* Every area page, biggest selection first. */}

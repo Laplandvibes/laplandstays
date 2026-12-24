@@ -75,7 +75,7 @@ Kylä on pieni, ja hotellit, ravintolat ja rinne ovat lähellä toisiaan. Mökke
   facts: [
     { label: 'UKK-puisto', value: '2 550 km²' },
     { label: 'Näköala\u00ADtunturi', value: 'Kaunispää' },
-    { label: 'Revontuli\u00ADyöt', value: '~200/v' },
+    { label: 'Revontuli\u00ADyöt', value: '~200 vuodessa' },
     { label: 'Lähin lentokenttä', value: 'IVL 25 min' },
   ],
   highlights: [
