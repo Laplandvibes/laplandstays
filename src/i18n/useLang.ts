@@ -1,3 +1,4 @@
+import { clusterOf } from './pageClusters'
 import { useLocation } from 'react-router-dom'
 
 export type Lang = 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv'
@@ -44,7 +45,9 @@ export function useLocalePath() {
     if (lang === 'en') return path
     const prefix = URL_PREFIX[lang]
     if (path === '/') return prefix
-    return `${prefix}${path.startsWith('/') ? path : `/${path}`}`
+    // Sivulla voi olla tällä kielellä oma polku (/glass-igloos on suomeksi /iglumajoitus). Uutisen linkki vei ennen tätä 404-sivulle.
+    const oma = clusterOf('en', path)?.paths[lang] ?? path
+    return `${prefix}${oma.startsWith('/') ? oma : `/${oma}`}`
   }
 }
 
