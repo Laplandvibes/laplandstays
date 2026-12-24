@@ -25,7 +25,7 @@ export type PhotoEntry = {
   partnerCredit?: string
   place?: PlaceNames
   receipt: {
-    source: 'Wikimedia Commons' | 'Pexels' | 'Unsplash' | 'Sembo' | 'Snowhotel Family -mediapankki' | 'LaplandVibes (oma kuva)'
+    source: 'Wikimedia Commons' | 'Pexels' | 'Pixabay' | 'Flickr' | 'Unsplash' | 'Sembo' | 'Snowhotel Family -mediapankki' | 'LaplandVibes (oma kuva)'
     id: string
     url: string
     license: string
@@ -33,8 +33,8 @@ export type PhotoEntry = {
     date: string
     retrieved: string
     priceEur: 0
-    changes: string
-    checks: string
+    changes?: string
+    checks?: string
   }
 }
 
