@@ -75,7 +75,7 @@ export default function BookingCTA() {
           ))}
         </dl>
         <ul className="st-lupaukset">
-          {c.trust.map((t) => <li key={t.title}><b>{t.title}</b>{t.body}</li>)}
+          {c.trust.map((t) => <li key={t.title}><b>{t.title}</b><span className="st-vain-iso">{t.body}</span></li>)}
         </ul>
       </div>
       <p className="st-pieni mt-4">{c.bestTimeLabel}</p>

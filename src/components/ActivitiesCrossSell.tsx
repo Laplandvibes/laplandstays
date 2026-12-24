@@ -75,7 +75,7 @@ export default function ActivitiesCrossSell({ gygSlug = 'lappi-suomi-l2652', cmp
 
   return (
     <Osio yla="jaa" ala="lumi">
-      <div className="st-paneeli">
+      <div className={`st-paneeli relative${blocked ? ' st-kehotus' : ''}`}>
         <div className="st-paneeli-otsake">
           <h2>{sido(t.heading)}</h2>
           <p className="st-teksti">{t.blurb}</p>
@@ -85,7 +85,7 @@ export default function ActivitiesCrossSell({ gygSlug = 'lappi-suomi-l2652', cmp
         <div
           ref={boxRef}
           key={`gyg-${lang}-${locationId}`}
-          className={blocked ? 'h-0 overflow-hidden' : 'min-h-[120px]'}
+          className={blocked ? 'absolute inset-x-0 bottom-0 h-0 overflow-hidden' : 'min-h-[120px]'}
           data-gyg-widget="activities"
           data-gyg-partner-id={GYG_PARTNER_ID}
           data-gyg-locale-code={GYG_LOCALE[lang]}
@@ -94,7 +94,7 @@ export default function ActivitiesCrossSell({ gygSlug = 'lappi-suomi-l2652', cmp
           data-gyg-number-of-items="4"
         />
 
-        <div className="st-napit mt-5">
+        <div className={blocked ? 'st-napit' : 'st-napit mt-5'}>
           <AffiliateCTA partner="activities" sid="crosssell_things_to_do" destination={gygSlug} className="ev-nappi ev-nappi--teko">{t.cta}<Nuoli suunta="ulos" /></AffiliateCTA>
         </div>
       </div>

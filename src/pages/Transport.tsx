@@ -136,7 +136,7 @@ export default function Transport() {
         </Osio>
 
         <Osio>
-          <div className="st-paneeli st-paneeli--jako">
+          <div className="st-paneeli st-paneeli--jako st-paneeli--juna">
             <div>
               <h2><Pari aihe={ui.railH2} lause={ui.railEyebrow} /></h2>
               <div className="st-teksti mt-5">

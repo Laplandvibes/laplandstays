@@ -5,7 +5,7 @@
 .nw .nw-wk-3 { --wk: #0F766E; --wk-soft: #7DD3C0; }
 .nw .nw-wk-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; }
 .nw .nw-wk-label { font-family: var(--font-body); font-size: 24px; font-weight: 750; line-height: 1.15; letter-spacing: -.024em; color: var(--wk); }
-.nw .nw-wk-dates { font: 700 18px/1.3 var(--font-body); color: #0F172A; font-variant-numeric: tabular-nums; text-wrap: balance; }
+.nw .nw-wk-dates { font: 700 18px/1.3 var(--font-body); color: #0F172A; text-wrap: balance; }
 .nw .nw-wk-cities { flex: 1; margin: 8px 0 0; font-size: 16.5px; line-height: 1.5; color: #0F172A; }
 .nw .nw-wk-track { position: relative; flex: none; height: 12px; margin: 14px 0 0; overflow: hidden; border-radius: 6px; background: #E4EDF8; }
 .nw .nw-wk-track i { position: absolute; top: 0; bottom: 0; border-radius: 6px; }

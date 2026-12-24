@@ -186,10 +186,10 @@ export default function WhyBookWithUs() {
       <div className="st-paneeli">
         <div className="st-paneeli-otsake">
           <h2>{sido(c.h2)}</h2>
-          <p className="st-teksti">{c.lead}</p>
+          <p className="st-teksti st-vain-iso">{c.lead}</p>
         </div>
         <ul className="st-pallot st-palstat">
-          {c.reasons.map((r) => <li key={r.title}><strong>{r.title}</strong><br />{r.body}</li>)}
+          {c.reasons.map((r) => <li key={r.title}><strong>{r.title}</strong><br /><span className="st-vain-iso">{r.body}</span></li>)}
         </ul>
         <div className="st-napit mt-6">
           <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', 'why_book_cta', href)} className="ev-nappi ev-nappi--teko">{c.cta}<Nuoli suunta="ulos" /></a>

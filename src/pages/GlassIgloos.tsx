@@ -14,8 +14,10 @@ import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import { PAGE_CLUSTERS } from '../i18n/pageClusters'
 import type { GlassIgloosCopy, IglooRowKey } from './GlassIgloos.copy.types'
 import enCopy from './GlassIgloos.copy.en'
-import { Askeleet, Jaksot, Nuoli, Osio, Paneeli, RikasTeksti, Vertailu, Ylaosa } from '../components/osat/osat'
-import { pilkuin, sido } from '../components/osat/apu'
+import { Askeleet, Jaksot, Nuoli, OsaKuva, Osio, Paneeli, Pari, RikasTeksti, Vertailu, Ylaosa } from '../components/osat/osat'
+import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
+import { korttikuva } from '../data/kuvat'
+import { kuvanPaikka } from '../data/photoCredits'
 
 /**
  * Glass-igloo comparison: /glass-igloos in en and ten more languages (/de, /ja since 18.10.2026,
@@ -71,9 +73,9 @@ const ROWS: IglooRowKey[] = [
 ]
 
 const AREA_SEARCH = {
-  rovaniemi: { slug: 'rovaniemi', destination: 'Rovaniemi, Finland' },
-  north: { slug: 'saariselka', destination: 'Saariselkä, Finland' },
-  levi: { slug: 'levi', destination: 'Levi, Finland' },
+  rovaniemi: { slug: 'rovaniemi', destination: 'Rovaniemi, Finland', kuva: 'kohde-rovaniemi-talvi' },
+  north: { slug: 'saariselka', destination: 'Saariselkä, Finland', kuva: 'kohde-saariselka' },
+  levi: { slug: 'levi', destination: 'Levi, Finland', kuva: 'kohde-levi-talvi' },
 } as const
 
 /** Link from the snow-hotel type card to /ice-hotels (all 12 languages since 22.10.2026, tehtävä C). */
@@ -227,15 +229,25 @@ export default function GlassIgloos() {
             lang,
             query: { checkin: dates.checkin, checkout: dates.checkout, adults: dates.adults },
           })
+          const kuva = korttikuva(AREA_SEARCH[id].kuva)
           return (
-            <Paneeli key={id} otsikko={area.title} pikku={area.eyebrow} johdanto={area.intro}>
-              <ul className="st-pallot st-palstat">{area.properties.map((p) => <li key={p.name}><strong>{p.name}</strong><br />{p.body}</li>)}</ul>
-              {area.outro && <div className="st-teksti"><p>{area.outro}</p></div>}
-              <div className="st-kohdat-linkit">
-                <a href={ctaHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', ctaSid, ctaHref)} className="ev-nappi">{area.ctaLabel}<Nuoli suunta="ulos" /></a>
-                {area.guideLinks.map((g) => <Link key={g.to} to={to(g.to)} className="ev-linkki">{g.label}<Nuoli /></Link>)}
+            <Osio key={id}>
+              <div className="st-paneeli st-paneeli--jako st-paneeli--kuva">
+                <div>
+                  <div className="st-paneeli-otsake">
+                    <h2><Pari aihe={area.title} lause={area.eyebrow} /></h2>
+                    <p className="st-teksti">{sidoLuvut(area.intro)}</p>
+                  </div>
+                  <ul className="st-pallot">{area.properties.map((p) => <li key={p.name}><strong>{p.name}</strong><br />{p.body}</li>)}</ul>
+                  {area.outro && <div className="st-teksti mt-5"><p>{area.outro}</p></div>}
+                  <div className="st-kohdat-linkit">
+                    <a href={ctaHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', ctaSid, ctaHref)} className="ev-nappi">{area.ctaLabel}<Nuoli suunta="ulos" /></a>
+                    {area.guideLinks.map((g) => <Link key={g.to} to={to(g.to)} className="ev-linkki">{g.label}<Nuoli /></Link>)}
+                  </div>
+                </div>
+                <OsaKuva kuva={kuva} alt={kuvanPaikka(kuva.src, lang) ?? area.title} />
               </div>
-            </Paneeli>
+            </Osio>
           )
         })}
 

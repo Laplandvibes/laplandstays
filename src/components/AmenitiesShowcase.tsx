@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { HOTEL_SEARCH_FOR, PROPERTY_SEARCH_FOR, buildAffiliateUrl } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, type Lang } from '../i18n/useLang'
@@ -12,7 +12,7 @@ import type { Copy } from './AmenitiesShowcase.copy.types'
 import { korttikuva } from '../data/kuvat'
 import { KuvanTekija } from './KuvienTekijat'
 import { Nuoli, Osio, Pari } from './osat/osat'
-import { NAYTA_KAIKKI, sido } from './osat/apu'
+import { sido } from './osat/apu'
 
 
 // Built per language: the plain HOTEL_SEARCH / PROPERTY_SEARCH exports are the
@@ -75,7 +75,6 @@ export default function AmenitiesShowcase({ placement }: { placement?: FeaturedP
   const lang = useLang()
   const chrome = useChrome()
   const META = useMemo(() => buildMeta(lang), [lang])
-  const [kaikki, setKaikki] = useState(false)
   // Dedicated SID: the button used to reuse HOTEL_SEARCH.lapland, whose SID is
   // `hero_cta`, so the partner reported these as hero clicks.
   const allLaplandHref = buildAffiliateUrl({
@@ -89,7 +88,7 @@ export default function AmenitiesShowcase({ placement }: { placement?: FeaturedP
       {/* Myytävä Esittelykumppani-paikka (KKV: merkitty mainokseksi). Tyhjänä vaalea oma mainos, muilla kuin myyntikielillä ei mitään. */}
       <FeaturedPartnerSlot placement={placement} locale={lang} />
 
-      <ul className={`st-ruudukko${kaikki ? '' : ' st-lyhyt'}`}>
+      <ul className="st-ruudukko st-rulla">
         {c.items.map((it, i) => {
           const { kuva, hrefs } = META[i]
           return (
@@ -114,7 +113,6 @@ export default function AmenitiesShowcase({ placement }: { placement?: FeaturedP
           )
         })}
       </ul>
-      {!kaikki && <button type="button" className="ev-nappi ev-nappi--toinen st-nayta" onClick={() => setKaikki(true)}>{NAYTA_KAIKKI[lang]}<Nuoli suunta="alas" /></button>}
 
       <div className="st-valintarivi">
         <div className="st-napit">

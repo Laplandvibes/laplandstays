@@ -81,7 +81,7 @@ export default function Locations({ placement }: { placement?: FeaturedPlacement
           )
         })}
       </div>
-      <div className="st-ruudut st-ruudut--sivut mt-3 sm:mt-5">
+      <div className="st-ruudut st-ruudut--sivut st-ruudut--kolme mt-3 sm:mt-5">
         {MUUT.map((m) => <Link key={m.slug} to={to(`/destinations/${m.slug}`)}><span>{nav[m.nimi]}</span><Nuoli /></Link>)}
       </div>
     </Osio>

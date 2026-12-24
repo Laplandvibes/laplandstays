@@ -11,7 +11,8 @@ import { PROPERTY_BOOKING } from '../data/propertyBooking'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { PAGE_CLUSTERS } from '../i18n/pageClusters'
-import { Jaksot, Nuoli, Osio, Paneeli, Vertailu, Ylaosa } from '../components/osat/osat'
+import { korttikuva } from '../data/kuvat'
+import { Jaksot, Nuoli, OsaKuva, Osio, Paneeli, Vertailu, Ylaosa } from '../components/osat/osat'
 
 /**
  * Iglumajoitus Lapissa — FINNISH-ONLY comparison page (/fi/iglumajoitus).
@@ -321,22 +322,25 @@ export default function Igloos() {
 
         {/* Lomarengas: iglu-yö ja mökkiviikko. Kumppanin nimi ja logo näkyvät mökkisisällön vieressä (ohjelman ehto). */}
         <Osio>
-          <div className="st-paneeli">
-            <div className="st-mokit-otsake">
-              <div>
+          <div className="st-paneeli st-paneeli--jako st-paneeli--kuva">
+            <div>
+              <div className="st-paneeli-otsake">
                 <h2>Iglu-yö ja mökkiviikko <small>Näin useimmat sen tekevät</small></h2>
+              </div>
+              <div className="st-teksti">
                 <p>
                   Iglu hinnoitellaan elämyksenä, ei viikkomajoituksena. Siksi toimivin Lapin-loma on usein yksi tai kaksi yötä iglussa ja loput mökissä saman alueen tuntumassa: mökkiin mahtuu koko porukka, ja samalla rahalla saa oman saunan ja keittiön koko viikoksi. Lomarenkaan Lapin mökkihausta näet kohteiden kuvat, sijainnit ja viikkohinnat.
                 </p>
               </div>
-              <img src="/images/partners/lomarengas.png" alt="Lomarengas" width={472} height={150} loading="lazy" decoding="async" />
+              <p className="st-pieni mt-4">
+                Linkki vie lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Jos varaat linkin kautta, LaplandStays saa kiinteän provision ilman lisäkustannuksia sinulle.
+              </p>
+              <div className="st-kohdat-linkit">
+                <a href={mokkiHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', 'iglu_mokki_lappi', mokkiHref)} className="ev-nappi">Selaa Lapin mökkejä<Nuoli suunta="ulos" /></a>
+                <img src="/images/partners/lomarengas.png" alt="Lomarengas" width={472} height={150} loading="lazy" decoding="async" className="st-kumppanilogo" />
+              </div>
             </div>
-            <p className="st-pieni">
-              Linkki vie lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Jos varaat linkin kautta, LaplandStays saa kiinteän provision ilman lisäkustannuksia sinulle.
-            </p>
-            <div className="st-kohdat-linkit">
-              <a href={mokkiHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', 'iglu_mokki_lappi', mokkiHref)} className="ev-nappi">Selaa Lapin mökkejä<Nuoli suunta="ulos" /></a>
-            </div>
+            <OsaKuva kuva={korttikuva('tyyppi-rantamokki')} alt="Punainen mökki lumen keskellä Ylläsjärvellä" />
           </div>
         </Osio>
 

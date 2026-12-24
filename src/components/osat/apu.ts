@@ -1,5 +1,4 @@
 import type { CSSProperties } from 'react';
-import type { Lang } from '../../i18n/useLang';
 import { erotinOsat } from '../../shared/Erotin';
 
 /** Osion alaväri (`ala`) on aina seuraavan osion yläväri (`yla`), joten rajakohdassa väri ei taitu. */
@@ -38,12 +37,6 @@ export const luettelo = (osat: readonly string[], lang: string): string => osat.
 export const pilkuin = (teksti: string, lang: string): string => luettelo(erotinOsat(teksti), lang);
 /** Rivinvaihdoilla erotetut virkkeet omina kohtinaan. */
 export const rivit = (teksti: string): string[] => teksti.split(/\n+/).map((r) => r.trim()).filter(Boolean);
-
-/** Puhelimella pitkästä listasta näkyy ensin kolme tai neljä kohtaa (SAANNOT 53). */
-export const NAYTA_KAIKKI: Record<Lang, string> = {
-  en: 'Show all', fi: 'Näytä kaikki', de: 'Alle anzeigen', ja: 'すべて表示', es: 'Ver todo', 'pt-BR': 'Ver tudo',
-  'zh-CN': '顯示全部', ko: '모두 보기', fr: 'Tout afficher', it: 'Mostra tutto', nl: 'Alles tonen', sv: 'Visa alla',
-};
 
 /** Toistaako pieni lisärivi otsikon alun tai koko otsikon? */
 export const toistaa = (otsikko: string, pikku: string): boolean => {

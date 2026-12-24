@@ -28,9 +28,13 @@ import { useCopy } from './locales/copy'
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
+  const etusivu = /^\/(?:[a-z]{2}\/?)?$/.test(pathname);
   // Yläosa (.st-hero) varaa itse kiinteän yläpalkin korkeuden, muut sivut saavat sen st-main-luokasta (st.css).
-  return <Tag className="st-main flex-1 bg-lumi">{children}</Tag>;
+  return <Tag className={`st-main flex-1 bg-lumi${etusivu ? ' st-etusivu' : ''}`}>{children}</Tag>;
 }
+
+/** Alaosan tietorivin osat näkyvät omina riveinään, joten jokainen niistä alkaa isolla kirjaimella. */
+const isotAlut = (t: string) => t.split(' · ').map((o) => o.charAt(0).toLocaleUpperCase() + o.slice(1)).join(' · ')
 
 function FooterWrapper() {
   const lang = useLang()
@@ -53,7 +57,7 @@ function FooterWrapper() {
   return (
     <Footer
       pillarLinks={FOOTER_PILLARS}
-      editorialNote={c.footerEditorialNote}
+      editorialNote={isotAlut(c.footerEditorialNote)}
       extraLegalLinks={FOOTER_EXTRA_LEGAL}
       // Tekstit samat kuin laplandvibes.comin alaosassa (SAANNOT 103). Vain omien linkkien otsikko on sivuston oma aihe.
       dict={{ ...ALAOSA_TEKSTIT[lang], travelGuideKicker: c.hero.eyebrow.split(' · ')[0] }}

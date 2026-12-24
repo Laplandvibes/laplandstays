@@ -175,11 +175,8 @@ const COPY = {
   },
 }
 
-// Mood image per memory, order matches items: [quiet, warmth, sky]. Quiet and
-// sky come from the site's own previously-unused pool (the old FeaturedProperties
-// card art); warmth is a purpose-generated sauna interior (Picsart gemini-2K,
-// 2026-08-09). All AI-generated, unique to this site. They illustrate the THEME
-// (alt = the card headline), they do not name or promise any property.
+// Kuva jokaiselle muistolle, järjestys kuten items: hiljaisuus, lämpö ja taivas. 24.12.2026 alkaen aitoja valokuvia Lapista
+// (tekijä ja lisenssi photoCredits.ts:ssä). Kuva kertoo aiheesta (alt on kortin otsikko), se ei nimeä eikä lupaa mitään kohdetta.
 const KUVAT = (['muisto-hiljaisuus', 'muisto-sauna', 'muisto-taivas'] as const).map(korttikuva)
 
 export default function Reviews() {
@@ -188,9 +185,9 @@ export default function Reviews() {
 
   return (
     <Osio yla="lumi" ala="jaa" otsikko={c.h2} johdanto={c.lead}>
-      <div className="st-ruudukko">
+      <ul className="st-ruudukko st-muistot">
         {c.items.map((v, i) => (
-          <article key={v.tag} className="ev-kortti">
+          <li key={v.tag}><article className="ev-kortti">
             <div className="ev-kortti-kuva">
               <img src={KUVAT[i].src} srcSet={KUVAT[i].srcSet} sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 480px" alt={v.headline} loading="lazy" decoding="async" />
               <KuvanTekija src={KUVAT[i].src} />
@@ -198,11 +195,11 @@ export default function Reviews() {
             <div className="ev-kortti-teksti">
               <p className="st-kausi">{v.tag}</p>
               <h3>{sido(v.headline)}</h3>
-              <p>{v.body}</p>
+              <p className="st-vain-iso">{v.body}</p>
             </div>
-          </article>
+          </article></li>
         ))}
-      </div>
+      </ul>
     </Osio>
   )
 }

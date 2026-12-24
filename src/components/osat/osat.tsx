@@ -73,8 +73,10 @@ export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, 
   etusivu?: boolean; kuva: YlakuvaTunnus; alt?: string; sijainti?: string; murut?: ReactNode; ylarivi?: ReactNode; otsikko: ReactNode; johdanto?: ReactNode; children?: ReactNode;
 }) {
   const k = YLAKUVAT[kuva] as { src: string; webp: string; avif?: string; puhelin?: string };
+  // Pitkälle johdannolle leveämpi palsta. Kiinan, japanin ja korean merkki vie kahden kirjaimen tilan.
+  const pitka = typeof johdanto === 'string' && johdanto.length + (johdanto.match(/[\u3000-\u9fff\uac00-\ud7af]/g)?.length ?? 0) > 150;
   return (
-    <section className={`st-hero st-hero--iso${etusivu ? '' : ' st-hero--sivu'}`}>
+    <section className={`st-hero st-hero--iso${etusivu ? '' : ' st-hero--sivu'}${pitka ? ' st-hero--pitka' : ''}`}>
       <div className="st-hero-kuva">
         <picture>
           {k.puhelin && <source media="(max-width: 639.98px)" srcSet={k.puhelin} type="image/webp" />}

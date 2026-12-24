@@ -5,6 +5,15 @@ import type { PhotoEntry } from './photoCredits'
  * Omat kuvat ja vapaan lisenssin kuvat, ei tekoälykuvia. Näkyvä luettelo on alaosassa (components/KuvienTekijat.tsx).
  */
 export const UUDET_KUVAT: Record<string, PhotoEntry> = {
+  'levi-kesa': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20260720_165523_70b0c7a7", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-20",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Pystykuva 3024x4032: rajaus 3024x1701 (16:9, y 0.1416), pienennykset 2560/1920/768; puhelin 960x837 (py 0.2, mukana pitkospuut). Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: terävä, horisontti suora, ei ihmisiä, kylttejä eikä kilpiä. claim check VAPAA ja VARATTU 24.12.2026. Lähin käytetty ruutu 20260720_165254 on 2 min 29 s aiemmin.",
+    },
+  },
   'alue-utsjoki': {
     partnerCredit: 'LaplandVibes',
     place: { latin: "Tenojoen varsi, tie 970, Utsjoki" },
@@ -14,6 +23,33 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Katsottu isona ja valmiina: terävä, horisontti suora, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä. Vastaranta ja lumihuippu ovat Norjan puolella.",
     },
   },
+  'alue-kittila': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Levitunturi, Kittilä" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20260720_203634_e3f096a0", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-20",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Pystykuva 2798x3732: rajaus 2600x1462 (16:9), x 0-2600, y 1000-2462, kypärän visiiri ja moottorikelkkamerkki rajattu pois; pienennykset 2560/1920/768; puhelin 960x837 keskeltä. Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: ei ihmisiä, kylttejä eikä kilpiä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±10 min sisällä. Kylää ei näy; kuva on tunturin laelta, ei muualta Kittilästä.",
+    },
+  },
+  'alue-sodankyla': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Valtatie 4 Sodankylän ja Vuotson välillä, Sodankylä" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20261011_161256", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-11",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Kierto -0,35 astetta, rajaus 3080x1732 (16:9), puukaide rajattu pois; pienennykset 2560/1920/768; puhelin 960x837 oikealta (px 0.8). Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä. PAIKAT.tsv:n varmuus tieosuudelle on keskitaso, mutta koko osuus on Sodankylän kuntaa (7 min ennen Vuotson kylttiä). Järven nimeä ei ole varmistettu, joten sitä ei nimetä.",
+    },
+  },
+  'alue-kemijarvi': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Kemijärvi" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20260718_211725_b674a7f6", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-18",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Pystykuva 2732x3644: rajaus 2640x1485 (16:9), y 520-2005, tienkaide rajattu pois; pienennykset 2560/1920/768; puhelin 960x837 (px 0.6). Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä eikä kylttejä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±10 min sisällä. Sama laituri näkyy kausi-keskiyo-kortissa (eri aika ja valo).",
+    },
+  },
   'alue-posio': {
     partnerCredit: 'LaplandVibes',
     place: { latin: "Livojärvi, Posio" },
@@ -21,6 +57,23 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "LaplandVibes (oma kuva)", id: "own:20261010_134149", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-10",
       retrieved: '2026-12-24', priceEur: 0, changes: "Horisontti suoristettu (kierto 0,85 astetta), rajaus 3792x2133 (16:9), pienennykset 2560/1920/768; puhelin 960x837 oikealta (px 0.75). Ei sävymuutoksia, EXIF pois.",
       checks: "Katsottu isona ja valmiina: terävä, horisontti suora, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Lähin käytetty ruutu 20261010_134515 on 3 min 26 s myöhemmin (hubin Livojärven kortti, sama ranta-alue).",
+    },
+  },
+  'alue-pello': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Turtola, Pello" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20260721_180152_13f74d97", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-21",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Pystykuva 2800x3735: rajaus 2800x1575 (16:9), kypärän visiiri, tienkaide ja pöytä rajattu pois; pienennykset 2560/1920/768; puhelin 960x837 oikealta (px 0.9). Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä, kylttejä eikä roskia. Paikka varmistettu saman pysähdyksen kuvasta 20260721_180145, jossa opastaulu 'Turtola, Kirkonkylä'. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±10 min sisällä.",
+    },
+  },
+  'toimitus-hero': {
+    partnerCredit: 'LaplandVibes',
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20261013_152942", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-13",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Horisontti suoristettu (kierto 0,36 astetta), rajaus 3940x2216 (16:9), pienennykset 2560/1920/768; puhelin 960x837 oikealta (px 0.78). Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä. Paikka on tien 92 varrella Karigasniemen ja Inarin välillä (PAIKAT.tsv: keskitaso), joten paikkaa ei nimetä.",
     },
   },
   'kohde-levi': {
@@ -39,6 +92,42 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "LaplandVibes (oma kuva)", id: "own:20260717_174915", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-17",
       retrieved: '2026-12-24', priceEur: 0, changes: "Rajaus 2490x1660 (3:2), x 300-2790, y 260-1920, etualan lumivaraston peite rajattu pois; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
       checks: "Katsottu isona ja valmiina: terävä, horisontti suora, ei ihmisiä, kyltit eivät ole luettavissa. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä.",
+    },
+  },
+  'kohde-pyha-luosto': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Pyhätunturi, Pelkosenniemi" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20260719_160540_b0f38852", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-19",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Horisontti suoristettu (kierto 0,95 astetta), rajaus 2660x1773 (3:2) pystykuvasta; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu valmiina: horisontti suora, ei ihmisiä, kylttejä eikä roskia. Kuva on Meta-laseilla otettu, joten hienoimmat yksityiskohdat ovat hieman pehmeitä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä.",
+    },
+  },
+  'kohde-rovaniemi': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Joulupukin pajakylä, Rovaniemi" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:olli_k07", url: "", license: "oma", author: "LaplandVibes", date: "2026-11-30",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Rajaus 1200x800 (3:2) pystykuvasta 1200x1600, y 560-1360, ei suurennosta; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu valmiina: ei ihmisiä. Lähde on WhatsAppin pakkaama (1200 px), joten kuva on pimeässä hieman rakeinen. claim check VAPAA ja VARATTU 24.12.2026. EPÄVARMAA: tiedostossa ei ole kuvausaikaa, joten ±2 min -sääntöä ei voi todentaa. Saman illan kuvat k01, k04, k09 ja k11 ovat laplandvibes.com:lla, eri näkymiä. Sama kuva oli somekarusellissa 7.12.2026 (IG ja FB).",
+    },
+  },
+  'kausi-ruska': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Kaamanen, Inari" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20261012_162439", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-12",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Rajaus 3378x2252 (3:2), x 0.48; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: terävä, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Lähin käytetty ruutu 20261012_162740 on 3 min 1 s myöhemmin (lapland.blog, sama järvi avoimelta rannalta, eri näkymä). Keltainen väri on ilta-aurinkoa männyissä, ei ruskalehtiä: kirjoita 'syksy', ei 'ruska kuvassa'.",
+    },
+  },
+  'kausi-keskiyo': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Kemijärvi" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:20260719_000009_818ed61c", url: "", license: "oma", author: "LaplandVibes", date: "2026-07-19",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Horisontti suoristettu (kierto 0,8 astetta), rajaus 2430x1620 (3:2), hotellin kyltti, tienkaide ja tie rajattu pois; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
+      checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä eikä kylttejä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä. Kellonaika 00.00.09 tiedostonimestä; aurinko ei näy, joten älä kirjoita 'keskiyön aurinko'.",
     },
   },
   'mukavuus-rinne': {
@@ -66,6 +155,22 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan merkitsemä paikka Levi, Kittilä, avainsanat levi ja drone, kamera Hasselblad L2D-20c, 1/400 s, f/2,8, ISO 100. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5272 x 3948 katsottu isona ja 100 %: rinteet, hissit ja yksi mökki, laskettelijat vain pisteinä, ei kasvoja, kilpiä eikä kylttejä. claim: VAPAA, varattu.",
     },
   },
+  'alue-muonio': {
+    place: { latin: "Olos, Muonio" },
+    receipt: {
+      source: "Unsplash", id: "V3gicYepyLw", url: "https://unsplash.com/photos/winter-sunset-over-a-snowy-landscape-V3gicYepyLw", license: "Unsplash License", author: "Oscar Brouchot", date: "julkaistu 2025-03-19",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Lever de soleil en Laponie Finlandaise' (auringonnousu Suomen Lapissa), paikka Oloshotellintie, 99300 Muonio, Finland, kamera Nikon Z 6, 1/60 s, f/14, ISO 200. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6048 x 4024 katsottu isona: ei ihmisiä, rakennuksia eikä kylttejä. claim: VAPAA, varattu.",
+    },
+  },
+  'alue-enontekio': {
+    place: { latin: "Kuohkimajärvi, Kilpisjärvi, Enontekiö" },
+    receipt: {
+      source: "Unsplash", id: "ZuR0IkHqjko", url: "https://unsplash.com/photos/a-lone-tree-in-the-middle-of-a-snowy-field-ZuR0IkHqjko", license: "Unsplash License", author: "Harri P", date: "julkaistu 2023-05-08",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Lonely tree in tundra.', paikka Kuohkimajärvi Open Wilderness Hut, Enontekiö, Finland (69.0603, 20.5572), kuvaaja asuu Suomessa, kamera Fujifilm X100V, 1/480 s, f/2,8, ISO 160. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6240 x 4160 katsottu isona: ei ihmisiä, rakennuksia eikä kylttejä. Valo on pilvinen ja sinertävä. claim: VAPAA, varattu.",
+    },
+  },
   'tyyppi-iglu': {
     place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
     receipt: {
@@ -88,6 +193,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Unsplash", id: "HceE_AJ7GoE", url: "https://unsplash.com/photos/snow-covered-trees-and-a-ski-lift-in-the-background-HceE_AJ7GoE", license: "Unsplash License", author: "Henniina Salomäki", date: "julkaistu 2025-01-24",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Ruka, Finland, avainsanat hotel, lapland ja ruka, kamera Apple iPhone 13 Pro, 1/99 s, f/2,8, ISO 40. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 3024 x 4032 katsottu isona ja 100 %: ei ihmisiä, kilpiä eikä kylttejä. claim: VAPAA, varattu.",
+    },
+  },
+  'tyyppi-puumaja': {
+    place: { latin: "Lappi" },
+    receipt: {
+      source: "Unsplash", id: "WC8ct970OSc", url: "https://unsplash.com/photos/aurora-borealis-over-snowy-cabin-WC8ct970OSc", license: "Unsplash License", author: "Regard Vrai IDF", date: "julkaistu 2026-10-19",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Glass-fronted cabin beneath vivid northern lights in Finnish Lapland, surrounded by snow-covered pine trees on a clear night.', paikka Lapland, Finland (tarkempaa paikkaa ei kerrota), kamera Sony ILCE-7M3, 13 s, f/2,8, ISO 3200. Julkaistu 2026, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6000 x 4000 katsottu isona ja 100 %: ikkunassa metsän ja kuun heijastus, ei ihmisiä eikä kylttejä. Ei ole puumaja vaan moderni mökki: ensin valittu Arctic TreeHouse Hotelin kuva (Pexels 37131465) oli VARATTU sivustolle laplandluxuryvillas. claim: VAPAA, varattu.",
     },
   },
   'mukavuus-revontuli': {
@@ -136,6 +249,22 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Unsplash", id: "kV7NcU7oiV4", url: "https://unsplash.com/photos/a-snowy-landscape-with-a-tree-covered-in-snow-and-an-aurora-light-in-the-background-kV7NcU7oiV4", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Levi, Kittilä, Finland, avainsanat northern lights, levi ja lappland, kamera Canon EOS R5, 30 s, f/2,5, ISO 400. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5464 x 8192 katsottu: ei ihmisiä eikä kylttejä, taivaanrannassa valonkajo. claim: VAPAA, varattu.",
+    },
+  },
+  'kausi-hiihto': {
+    place: { latin: "Kilpisjärvi, Enontekiö" },
+    receipt: {
+      source: "Unsplash", id: "55utip-GkRQ", url: "https://unsplash.com/photos/a-man-riding-skis-down-a-snow-covered-slope-55utip-GkRQ", license: "Unsplash License", author: "Taneli Kantanen", date: "julkaistu 2023-08-22",
+      retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Ski hiking at Kilpisjärvi', paikka Kilpisjärvi, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7M4, 1/3200 s, f/2,8, ISO 50. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 7008 x 4672 (valmiiksi 3:2) katsottu isona ja 100 %: hiihtäjä on selin, kasvoja ei näy, vetovyössä pieni varustemerkin nimi. Hiihtäjä on kuvassa lähellä, ei kaukana. Ylläksen aurinkoinen rinne (Commons, CC0) oli VARATTU sivustolle laplandactivities. claim: VAPAA, varattu.",
+    },
+  },
+  'inari-talvi': {
+    place: { latin: "Jäniskoski, Juutuanjoki, Inari" },
+    receipt: {
+      source: "Unsplash", id: "OpzGtC3xhF4", url: "https://unsplash.com/photos/a-river-running-through-a-snow-covered-forest-OpzGtC3xhF4", license: "Unsplash License", author: "Mayur Arvind", date: "julkaistu 2023-11-23",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Suspension bridge over the Jäniskoski rapids, reachable by the Juutua ...', paikka Inari, Finland, kamera DJI FC3682, 1/500 s, f/1,7, ISO 100. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 4000 x 3000 katsottu isona: vasemmassa reunassa katoksen vieressä kaksi pientä ihmishahmoa, ei tunnistettavissa, ei kilpiä eikä kylttejä. claim: VAPAA, varattu.",
     },
   },
 }

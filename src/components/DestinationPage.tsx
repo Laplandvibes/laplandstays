@@ -742,7 +742,7 @@ export default function DestinationPage(p: DestinationPageProps) {
             ))}
           </div>
           {muutKohteet.length > 0 && (
-            <div className="st-ruudut st-ruudut--sivut mt-3 sm:mt-5">
+            <div className={`st-ruudut st-ruudut--sivut mt-3 sm:mt-5${muutKohteet.length === 3 ? ' st-ruudut--kolme' : ''}`}>
               {muutKohteet.map((d) => <Link key={d.slug} to={to(`/destinations/${d.slug}`)}><span>{d.label}</span><Nuoli /></Link>)}
             </div>
           )}
