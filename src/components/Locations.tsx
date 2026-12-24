@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { HOTEL_SEARCH_FOR } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
@@ -63,7 +64,7 @@ export default function Locations({ placement }: { placement?: FeaturedPlacement
           const slug = SLUGS[i]
           return (
             <article key={slug} className="ev-kortti st-kohdekortti">
-              <div className="ev-kortti-kuva">
+              <div className="ev-kortti-kuva" style={{ '--kapea': KUVAT[i].kapea } as CSSProperties}>
                 <img src={KUVAT[i].src} srcSet={KUVAT[i].srcSet} sizes="(max-width: 639px) 120px, (max-width: 1023px) 50vw, 360px" alt={kohde.name} loading="lazy" decoding="async" />
                 <KuvanTekija src={KUVAT[i].src} />
               </div>

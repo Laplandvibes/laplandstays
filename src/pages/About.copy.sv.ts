@@ -2,7 +2,7 @@ import type { PageCopy } from './About.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Om LaplandStays, oberoende boendeguide för finska Lappland",
+    "title": "Om LaplandStays. Oberoende boendeguide för finska Lappland",
     "description": "Oberoende boendeguide för finska Lappland, namngivna boenden, inga egna nattpriser och tydlig transparens om affiliatelänkar."
   },
   "ui": {

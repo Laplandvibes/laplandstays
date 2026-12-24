@@ -10,7 +10,6 @@ import type { CabinAreaPageCopy, CabinAreaSlug } from './CabinArea.copy.types'
 import enCopy from './CabinArea.copy.en'
 import REFS from '../data/cabins/refs.json'
 import MokkiKortti from '../components/MokkiKortti'
-import { isSummerSeason } from '../lib/seasonal'
 import { YLAKUVAT, type YlakuvaTunnus } from '../data/kuvat'
 import { kuvanPaikka } from '../data/photoCredits'
 import { Nuoli, Osio, OsionOtsikko, Ylaosa } from '../components/osat/osat'
@@ -76,9 +75,9 @@ const DESTINATION: Partial<Record<CabinAreaSlug, string>> = {
   inari: '/destinations/inari', ruka: '/destinations/ruka', 'pyha-luosto': '/destinations/pyha-luosto',
 }
 
-/** Alueen oma yläkuva (data/kuvat.ts). */
+/** Alueen oma yläkuva (data/kuvat.ts). Mökkisivulla on mökkikuva ja kohdesivulla maisema, joten sama kuva ei toistu (SAANNOT 135). */
 const YLAKUVA: Record<CabinAreaSlug, YlakuvaTunnus> = {
-  levi: isSummerSeason() ? 'levi-kesa' : 'levi-talvi', yllas: 'yllas', ruka: 'ruka', saariselka: 'saariselka', 'pyha-luosto': 'pyha-luosto', rovaniemi: 'rovaniemi', inari: 'inari',
+  levi: 'mokit-levi', yllas: 'mokit-yllas', ruka: 'mokit-ruka', saariselka: 'mokit-saariselka', 'pyha-luosto': 'mokit-pyha-luosto', rovaniemi: 'mokit-rovaniemi', inari: 'mokit-inari',
   enontekio: 'alue-enontekio', utsjoki: 'alue-utsjoki', muonio: 'alue-muonio', kittila: 'alue-kittila', sodankyla: 'alue-sodankyla', salla: 'alue-salla',
   kemijarvi: 'alue-kemijarvi', posio: 'alue-posio', pello: 'alue-pello',
 }

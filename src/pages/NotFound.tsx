@@ -13,7 +13,7 @@ export default function NotFound() {
   // page's <main>. Without it the 404 route shipped two nested landmarks --
   // measured from the rendered DOM 2026-08-13, invisible to grep.
   // Verkoston yhteinen osa valkoisessa kortissa, yläpuolella sivuston oma kuva (tyylit ls.css .st-eksynyt).
-  const kuva = YLAKUVAT.majoitustyypit
+  const kuva = YLAKUVAT.eksynyt
   return (
     <div className="st-eksynyt">
       <div className="st-osakuva">

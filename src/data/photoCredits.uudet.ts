@@ -198,11 +198,11 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'tyyppi-rantamokki': {
-    place: { latin: "Ylläsjärvi, Kolari" },
+    place: { latin: "Oulangan kansallispuisto, Kuusamo" },
     receipt: {
-      source: "Unsplash", id: "GnIGPt3sCR0", url: "https://unsplash.com/photos/brown-wooden-house-on-snow-covered-ground-during-daytime-GnIGPt3sCR0", license: "Unsplash License", author: "Tania Malréchauffé", date: "julkaistu 2020-01-28",
-      retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
-      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'Ylläsjärvi', paikka Ylläsjärvi, kamera Canon EOS Rebel T3i, 1/320 s, f/3,5, ISO 200. Alkuperäinen 3456 x 2304 (valmiiksi 3:2) katsottu isona: ei ihmisiä eikä kylttejä. Järvi näkyy vain kapeana kaistana oikeassa reunassa, joten rantaa ei voi todistaa pelkästä kuvasta. claim: VAPAA, varattu.",
+      source: "Unsplash", id: "vYpiHdqzMhg", url: "https://unsplash.com/photos/snowy-forest-with-a-cabin-by-a-frozen-lake-vYpiHdqzMhg", license: "Unsplash License", author: "Himmel S", date: "julkaistu 2026-02-05",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'A small cabin with forest and a lake in winter Lapland.', paikka Oulanka National Park, Kuusamo, Finland, kamera Sony ILCE-7RM4A, 1/160 s, f/7,1, ISO 800. Julkaistu 2026, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 9504 x 6336 katsottu isona ja 100 %: ei ihmisiä eikä kylttejä. Vaihdettu 24.12. klo 21.36: entinen kuva (Ylläsjärven punainen talo) siirtyi yläkuvaksi mokit-yllas, jotta sama kuva ei toistu. claim: VAPAA, varattu.",
     },
   },
   'tyyppi-rinne': {
@@ -230,11 +230,11 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'muisto-hiljaisuus': {
-    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
+    place: { latin: "Saariselkä, Inari" },
     receipt: {
-      source: "Unsplash", id: "UgUPOVcMSXM", url: "https://unsplash.com/photos/an-aerial-view-of-a-parking-lot-at-night-UgUPOVcMSXM", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
-      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
-      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Levi, Kittilä, avainsanat levi ja drone, kamera Hasselblad L2D-20c, 1/15 s, f/2,8, ISO 400. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5272 x 3948 katsottu isona: pihoilla muutama auto ylhäältä, kilvet eivät näy, ei tunnistettavia ihmisiä. Sama kuvaaja kuin levi-talvi, eri kohde. claim: VAPAA, varattu.",
+      source: "Unsplash", id: "TCMrNdd-MxQ", url: "https://unsplash.com/photos/snow-covered-trees-and-landscape-under-a-purple-blue-sky-TCMrNdd-MxQ", license: "Unsplash License", author: "Himmel S", date: "julkaistu 2026-05-19",
+      retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Snow-laden trees stand silently beneath a soft Arctic twilight in a frozen winter land.', paikka Saariselkä, Finland, kamera Sony ILCE-7RM4A, 1/100 s, f/8, ISO 800. Julkaistu 2026, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 9504 x 6336 (valmiiksi 3:2) katsottu isona: ei ihmisiä eikä kylttejä. Vaihdettu 24.12. klo 21.38: entinen kuva (Levin mökit ylhäältä) siirtyi yläkuvaksi mokit-levi, jotta sama kuva ei toistu. claim: VAPAA, varattu.",
     },
   },
   'muisto-sauna': {
@@ -347,6 +347,95 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Unsplash", id: "249eztzqpog", url: "https://unsplash.com/photos/a-person-riding-a-snow-bike-on-a-snowy-surface-249eztzqpog", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2023-01-02",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Riding a Fatbike on winter trails in Lapland.', paikka Saariselkä, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7M3, 1/400 s, f/2,8, ISO 100. Julkaistu 2.1.2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5916 x 3328 katsottu isona ja 100 %: pyöräilijän kasvot näkyvät alkuperäisessä, joten hänet on rajattu kokonaan pois. claim: VAPAA, varattu.",
+    },
+  },
+  'alue-salla': {
+    place: { latin: "Kylmähede, Salla" },
+    receipt: {
+      source: "Wikimedia Commons", id: "Kylmäheteen tuvan viereinen suolampi Sallassa.JPG", url: "https://commons.wikimedia.org/wiki/File:Kylm%C3%A4heteen_tuvan_viereinen_suolampi_Sallassa.JPG", license: "Public domain", author: "MKFI", date: "2023-09-05",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Commonsin rajapinnasta luettu 24.12.2026: tekijä MKFI on luovuttanut oman kuvansa public domainiin (PD-self), kuvattu 5.9.2023 klo 17.59, kuvaus 'Swamp pond next to Kylmähede hiking camp in Salla.', luokat Nature of Salla ja Lakes of Lapland, Finland, kamera Canon EOS 80D. Alkuperäinen 6000 x 4000 katsottu isona: ei ihmisiä eikä kylttejä. Kuva on alkusyksyltä, ei talvelta: Sallan vapaat talvikuvat ovat jo laplandvibes- ja laplandskiresorts-sivustoilla. claim: VAPAA, varattu.",
+    },
+  },
+  'alue-posio-talvi': {
+    credit: { author: "Ninara", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49651957241.jpg" },
+    place: { latin: "Riisitunturi, Posio" },
+    receipt: {
+      source: "Wikimedia Commons", id: "Riisitunturi, Finland - 49651957241.jpg", url: "https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49651957241.jpg", license: "CC BY 2.0", author: "Ninara", date: "2020-02-20",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Commonsin rajapinnasta luettu 24.12.2026: CC BY 2.0, tekijä Ninara, kuvattu 20.2.2020 klo 16.00, kuvaus 'Posio, Lapland', luokat Riisitunturi National Park ja February 2020 in Lapland, Finland, Flickr-lisenssi tarkistettu (FlickreviewR 2), kamera Canon EOS 5D Mark IV. Alkuperäinen 4939 x 3036 katsottu isona: ei ihmisiä eikä kylttejä. Hubissa on saman kuvaajan muita Riisitunturin kuvia, tämä näkymä ei ole muualla. claim: VAPAA, varattu.",
+    },
+  },
+  'ruka-talvi': {
+    place: { latin: "Rukatunturi, Kuusamo" },
+    receipt: {
+      source: "Unsplash", id: "J9xcr74KCj4", url: "https://unsplash.com/photos/snow-covered-trees-illuminated-by-soft-sunrise-light-J9xcr74KCj4", license: "Unsplash License", author: "Wolfgang Hasselmann", date: "julkaistu 2026-02-16",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus kertoo talvisesta Suomesta, 27 asteen pakkasesta ja auringonlaskusta, paikka Rukatunturi, Kuusamo, kamera Sony ILCE-7M4, 1/125 s, f/5,6, ISO 100. Julkaistu 2026, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6924 x 4616 katsottu isona: ei ihmisiä eikä kylttejä. claim: VAPAA, varattu.",
+    },
+  },
+  'mokit-levi': {
+    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
+    receipt: {
+      source: "Unsplash", id: "UgUPOVcMSXM", url: "https://unsplash.com/photos/an-aerial-view-of-a-parking-lot-at-night-UgUPOVcMSXM", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Levi, Kittilä, avainsanat levi ja drone, kamera Hasselblad L2D-20c, 1/15 s, f/2,8, ISO 400. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5272 x 3948 katsottu isona: pihoilla muutama auto ylhäältä, kilvet eivät näy, ei tunnistettavia ihmisiä. Oli ensin kortissa muisto-hiljaisuus, joka sai uuden kuvan. claim: varattu laplandstaysille 24.12.2026.",
+    },
+  },
+  'mokit-yllas': {
+    place: { latin: "Ylläsjärvi, Kolari" },
+    receipt: {
+      source: "Unsplash", id: "GnIGPt3sCR0", url: "https://unsplash.com/photos/brown-wooden-house-on-snow-covered-ground-during-daytime-GnIGPt3sCR0", license: "Unsplash License", author: "Tania Malréchauffé", date: "julkaistu 2020-01-28",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'Ylläsjärvi', paikka Ylläsjärvi, kamera Canon EOS Rebel T3i, 1/320 s, f/3,5, ISO 200. Alkuperäinen 3456 x 2304 katsottu isona: ei ihmisiä eikä kylttejä. Talo on kuvan vasemmassa puoliskossa, valaistu ikkuna lähellä keskikohtaa. Oli ensin kortissa tyyppi-rantamokki, joka sai uuden kuvan. Äkäslompolon punaiset talot (Pexels 17648895) ja Ylläsjärven ilmakuva (Pexels 19896963) olivat VARATTU sivustolle stayinlapland. claim: varattu laplandstaysille 24.12.2026.",
+    },
+  },
+  'mokit-ruka': {
+    place: { latin: "Oulangan kansallispuisto, Kuusamo" },
+    receipt: {
+      source: "Unsplash", id: "mFRlF0eFBWQ", url: "https://unsplash.com/photos/small-wooden-cabin-on-snowy-cliff-overlooking-river-mFRlF0eFBWQ", license: "Unsplash License", author: "Himmel S", date: "julkaistu 2026-02-05",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'A small wooden cabin by a river in a winter forest in Lapland.', paikka Oulanka National Park, Kuusamo, Finland, kamera Sony ILCE-7RM4A, 1/125 s, f/5, ISO 800. Julkaistu 2026, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 8623 x 5749 katsottu isona: ei ihmisiä eikä kylttejä. Rakennus on kansallispuiston vanha rakennus, ei vuokramökki. claim: VAPAA, varattu.",
+    },
+  },
+  'mokit-saariselka': {
+    place: { latin: "Suomunruoktu, Urho Kekkosen kansallispuisto, Saariselän seutu" },
+    receipt: {
+      source: "Unsplash", id: "i4sLkFU0MFQ", url: "https://unsplash.com/photos/a-log-cabin-in-the-middle-of-a-snowy-forest-i4sLkFU0MFQ", license: "Unsplash License", author: "Harri P", date: "julkaistu 2023-01-29",
+      retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Suomunruoktu old cottage.', paikka Urho Kekkonen National Park Customer Service Kiehinen, Saariselkä, Finland, kuvaaja asuu Suomessa, kamera Apple iPhone 12 Pro, 1/25 s, f/1,6, ISO 1000. Julkaistu 29.1.2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 4032 x 2268 (valmiiksi 16:9) katsottu isona: ei ihmisiä eikä kylttejä. Rakennus on kansallispuiston vanha tupa, ei vuokramökki. claim: VAPAA, varattu.",
+    },
+  },
+  'mokit-pyha-luosto': {
+    place: { latin: "Kierinki, Sodankylä" },
+    receipt: {
+      source: "Unsplash", id: "rwsI-UleTxo", url: "https://unsplash.com/photos/a-small-red-house-with-a-porch-and-a-door-in-the-snow-rwsI-UleTxo", license: "Unsplash License", author: "Roman Protsyshyn", date: "julkaistu 2022-02-16",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, paikka Kierinki, Finland (67.269, 25.531; kylä Sodankylän kunnassa), avainsanat cottage, cabin ja finland, kamera Nikon D3200, 1/25 s, f/3,5, ISO 200. Alkuperäinen 6016 x 4000 katsottu isona: vasemmassa reunassa osa autosta, kilpi ei näy, ei ihmisiä. Talo on kuvan vasemmassa puoliskossa. claim: VAPAA, varattu.",
+    },
+  },
+  'mokit-rovaniemi': {
+    place: { latin: "Rovaniemi" },
+    receipt: {
+      source: "Unsplash", id: "mK3r6olsK08", url: "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08", license: "Unsplash License", author: "Roman Protsyshyn", date: "julkaistu 2022-02-16",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, paikka Rovaniemi, Finland, kamera Nikon D3200, 1/60 s, f/4, ISO 100. Alkuperäinen 6016 x 4000 katsottu isona ja 100 %: mökeissä numerot, yhdessä pieni pysäköintimerkki, ei yrityskylttiä, ei ihmisiä. Mökkikylän nimeä kuvaaja ei kerro. claim: VAPAA, varattu.",
+    },
+  },
+  'mokit-inari': {
+    place: { latin: "Ravadasjärvi, Lemmenjoen kansallispuisto, Inari" },
+    receipt: {
+      source: "Unsplash", id: "ADCCMKJotHE", url: "https://unsplash.com/photos/a-sign-in-the-snow-near-a-cabin-ADCCMKJotHE", license: "Unsplash License", author: "Harri P", date: "julkaistu 2023-03-07",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Ravadasjärvi open hut', paikka Lemmenjoki National Park, Inari, Finland, kuvaaja asuu Suomessa, kamera Fujifilm X100V, 1/950 s, f/2,8, ISO 160. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6240 x 3512 katsottu isona: Ravadasjärven nimikyltti rajattu pois otsikon alta, ei ihmisiä. Rakennus on autiotupa, ei vuokramökki. Kuun valaisema mökki (ekjJc8b92Vk) oli VARATTU sivustolle laplandchristmas. claim: VAPAA, varattu.",
+    },
+  },
+  'eksynyt': {
+    place: { latin: "Hetta–Pallas-reitti, Lappi" },
+    receipt: {
+      source: "Unsplash", id: "GHFMGTA4K1g", url: "https://unsplash.com/photos/a-pole-with-many-signs-on-it-in-the-snow-GHFMGTA4K1g", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2022-02-03",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'Sign post along the Hetta-Pallas Trail.', paikka Hetta - Pallas Trail, Finland, kamera Sony ILCE-6500, 1/320 s, f/11, ISO 100. Alkuperäinen 6000 x 4000 katsottu isona: viitoissa reitin tupien nimiä ja kilometrejä, ei yrityskylttejä, ei ihmisiä. claim: VAPAA, varattu.",
     },
   },
 }

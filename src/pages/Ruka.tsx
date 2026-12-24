@@ -229,7 +229,7 @@ Mit der Bahn nehmen Sie den Nachtzug von Helsinki nach Kemijärvi und den Anschl
     airport: 'Abholung am Flughafen Kuusamo (KAO)',
     blurb: '30 Min. nach Ruka · der Flughafen für Ruka und Oulanka',
   },
-  heroH1: 'Ruka, Finnland. Unterkünfte im Skigebiet und rund um Kuusamo',
+  heroH1: 'Unterkünfte in Ruka',
   seoTitle: 'Ruka, Finnland. Unterkünfte im Skigebiet und rund um Kuusamo',
   seoDescription: 'Unterkunft in Ruka, Finnland, an den Pisten und rund um Kuusamo. Apartments im autofreien Dorf, Ski-in/Ski-out-Hotel, Gutshaus am See, Hütten und die Anreise.',
 }
@@ -379,7 +379,7 @@ Med tåg tar du nattåget från Helsingfors till Kemijärvi och anslutningsbusse
     airport: 'Upphämtning på Kuusamo flygplats (KAO)',
     blurb: '30 min till Ruka · flygplatsen för Ruka och Oulanka',
   },
-  heroH1: 'Ruka, Finland. Hotell, lägenheter och stugor i skidorten',
+  heroH1: 'Boende i Ruka',
   seoTitle: 'Ruka, Finland. Hotell, lägenheter och stugor i skidorten',
   seoDescription: 'Boende i Ruka i Finland, vid backarna och runt Kuusamo. Lägenheter i den bilfria byn, ski in-hotell, herrgård vid sjön, stugor och hur du tar dig dit.',
 }
@@ -454,7 +454,7 @@ Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús 
     airport: 'Recogida en el aeropuerto de Kuusamo (KAO)',
     blurb: '30 min hasta Ruka · el aeropuerto de Ruka y Oulanka',
   },
-  heroH1: 'Ruka, Finlandia. Hoteles, apartamentos y cabañas en Kuusamo',
+  heroH1: 'Alojamiento en Ruka',
   seoTitle: 'Ruka, Finlandia. Hoteles, apartamentos y cabañas en Kuusamo',
   seoDescription: 'Alojamiento en Ruka y Kuusamo. Apartamentos en el pueblo sin coches, un hotel a pie de pista, una casa señorial junto a un lago, cabañas y cómo llegar.',
 }
@@ -529,7 +529,7 @@ De trem, pegue o trem noturno de Helsinque a Kemijärvi e o ônibus de conexão 
     airport: 'Retirada no Aeroporto de Kuusamo (KAO)',
     blurb: '30 min até Ruka · o aeroporto para Ruka e Oulanka',
   },
-  heroH1: 'Kuusamo e Ruka',
+  heroH1: 'Onde ficar em Kuusamo e Ruka',
   seoTitle: 'Kuusamo e Ruka, Finlândia. Hotéis, apartamentos e cabanas',
   seoDescription: 'Hospedagem em Ruka e Kuusamo, na Finlândia. Apartamentos no vilarejo sem carros, hotel ski-in, um solar à beira do lago, cabanas e como chegar.',
 }
@@ -679,7 +679,7 @@ En train, prenez le train de nuit d’Helsinki à Kemijärvi, puis le bus en cor
     airport: 'Prise en charge à l’aéroport de Kuusamo (KAO)',
     blurb: '30 min jusqu’à Ruka · l’aéroport de Ruka et d’Oulanka',
   },
-  heroH1: 'Ruka, Finlande. Où loger ? Hôtels, appartements, chalets',
+  heroH1: 'Où loger à Ruka',
   seoTitle: 'Ruka, Finlande. Où loger ? Hôtels, appartements, chalets',
   seoDescription: 'Ruka, Finlande. Appartements dans le village sans voitures, hôtel skis aux pieds, manoir au bord d’un lac, chalets autour de Kuusamo et comment y aller.',
 }
@@ -754,7 +754,7 @@ In treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenz
     airport: "Ritiro all'aeroporto di Kuusamo (KAO)",
     blurb: "30 min fino a Ruka · l'aeroporto per Ruka e Oulanka",
   },
-  heroH1: 'Ruka, Finlandia. Hotel, appartamenti e chalet a Kuusamo',
+  heroH1: 'Dove dormire a Ruka',
   seoTitle: 'Ruka, Finlandia. Hotel, appartamenti e chalet a Kuusamo',
   seoDescription: 'Ruka, Finlandia. Alloggi sulle piste e a Kuusamo. Appartamenti nel villaggio senza auto, hotel ski-in/ski-out, casa padronale sul lago, chalet e come arrivare.',
 }
@@ -829,7 +829,7 @@ Per trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende 
     airport: 'Ophalen op luchthaven Kuusamo (KAO)',
     blurb: '30 min naar Ruka · de luchthaven voor Ruka en Oulanka',
   },
-  heroH1: 'Ruka, Finland. Hotels, appartementen en huisjes in Kuusamo',
+  heroH1: 'Overnachten in Ruka',
   seoTitle: 'Ruka, Finland. Hotels, appartementen en huisjes in Kuusamo',
   seoDescription: 'Ruka, Finland. Appartementen in het autovrije dorp bij het skigebied, een ski-in-hotel, een landhuis aan een meer en huisjes rond Kuusamo, en hoe u er komt.',
 }
@@ -904,7 +904,7 @@ Karhunkierros步道的健行季從5月底到10月；7月和有秋色可賞的9�
     airport: '庫薩莫機場（KAO）取車',
     blurb: '到魯卡30分鐘 · 前往魯卡與Oulanka的機場',
   },
-  heroH1: '魯卡住宿，芬蘭庫薩莫的飯店、公寓與木屋',
+  heroH1: '魯卡住宿',
   seoTitle: '魯卡住宿，芬蘭庫薩莫的飯店、公寓與木屋',
   seoDescription: '芬蘭魯卡住宿指南。庫薩莫無車滑雪村裡緊鄰雪道的公寓、可直接滑雪進出的飯店、湖畔莊園與度假木屋，以及前往魯卡的交通方式。',
 }

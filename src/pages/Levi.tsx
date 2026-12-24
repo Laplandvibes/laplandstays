@@ -723,7 +723,7 @@ const zhCN: DestinationBody = {
     { day: '03', title: '哈士奇探險 + 村中晚餐', body: '上午前往哈士奇農場探險（提前兩週預訂）。下午漫步村中。Kammi-Bar吃馴鹿，Saamen Kammi品傳統菜。晴朗的夜晚，可從萊維山頂觀賞極光。' },
     { day: '04', title: '極光小屋夜 · 悠閒一日', body: '向北驅車15分鐘，最後一晚入住玻璃屋。悠閒早晨，桑拿，仰望天空。次日儘早搭機返程。' },
   ],
-  heroH1: '萊維住宿，飯店、小木屋與極光玻璃屋',
+  heroH1: '萊維住宿',
   seoTitle: '萊維住宿，飯店、小木屋與極光玻璃屋',
   seoDescription: '拉普蘭萊維住宿指南。山上的Levin Iglut玻璃屋（旺季需提前10–12個月預訂）、村裡的Lapland Hotels與滑入式木屋。距基蒂萊機場15分鐘。',
 }

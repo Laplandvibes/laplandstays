@@ -1,3 +1,4 @@
+import { useMemo } from 'react'
 import { trackAffiliateClick } from '../lib/analytics'
 import { buildAffiliateUrl } from '../lib/affiliate'
 import { buildTripFlightUrl } from '../lib/tripcom'
@@ -43,7 +44,20 @@ const HOTEL_MUNICIPALITIES = [
   'Inari', 'Sodankylä', 'Kittilä', 'Kolari', 'Muonio', 'Enontekiö', 'Utsjoki',
   'Kemijärvi', 'Salla', 'Posio', 'Ranua', 'Pello', 'Ylitornio', 'Tornio',
   'Kemi', 'Keminmaa', 'Tervola', 'Simo', 'Savukoski', 'Pelkosenniemi',
-].map((name) => ({ label: name, value: `${name}, Finland` }))
+]
+/** Paikat, joista varauskumppani ei löydä majoitusta: haku avaa lähimmän paikan, jossa sitä on, ja valinnan nimi kertoo sen (SAANNOT 135).
+ *  Mitattu 24.12.2026 Sembosta kolmelta viikolta (tammi, maalis, heinä): Torniossa ja Tervolassa ei ollut talvella yhtään vapaata
+ *  kohdetta, eikä Simolla ja Savukoskella ole Sembossa omaa aluetta. Trip.comin haussa ovat Tornio ja muut paitsi Tervola, Simo ja Savukoski. */
+const LAHIN: Record<string, string> = { Tervola: 'Kemi', Simo: 'Kemi', Savukoski: 'Pelkosenniemi' }
+const LAHIN_SEMBO: Record<string, string> = { ...LAHIN, Tornio: 'Kemi' }
+/** Kielet, joilla hotellihaku voi avautua Semboon (sama jako kuin Workerissa, SEMBO_MARKETS). */
+const SEMBO_KIELET: readonly Lang[] = ['fi', 'sv', 'de', 'en']
+const kunnatFor = (lang: Lang) => HOTEL_MUNICIPALITIES.map((nimi) => {
+  const lahin = (SEMBO_KIELET.includes(lang) ? LAHIN_SEMBO : LAHIN)[nimi]
+  return { label: lahin ? `${nimi} (${lahin})` : nimi, value: `${lahin ?? nimi}, Finland` }
+})
+/** Koko Lapin vaihtoehdon tunnus. Muiden tunnus on valinnan nimi: kahdella valinnalla voi olla sama hakupaikka, eikä valittu nimi saa vaihtua. */
+const KOKO_LAPPI = 'lappi'
 
 // Car rental: DiscoverCars (Vesa 29.11.2026, every car-rental button; EconomyBookings
 // stays only on social posts). The Worker opens DiscoverCars' page of one airport
@@ -132,7 +146,8 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
   const lang = useLang()
   const wc = useCopy<Copy>(enCopy, loaders, cache)
 
-  const [hotelDest, setHotelDest] = useValinta('haku-kohde', () => HOTEL_RESORTS[0].value)
+  const [hotelDest, setHotelDest] = useValinta('haku-kohde', () => KOKO_LAPPI)
+  const kunnat = useMemo(() => kunnatFor(lang), [lang])
   const [flightDest, setFlightDest] = useValinta('haku-lento', () => FLIGHT_DESTINATIONS[0].iata)
   const [carLocation, setCarLocation] = useValinta('haku-auto', () => CAR_AIRPORTS[0].id)
   const tanaan = isoDay(new Date())
@@ -144,7 +159,8 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
     let partner = ''
     let type = ''
     if (activeTab === 'hotels') {
-      url = buildHotelsUrl(hotelDest, hakupaivat.checkin, hakupaivat.checkout, hakupaivat.adults, lang)
+      const paikka = [...HOTEL_RESORTS, ...kunnat].find((d) => d.label === hotelDest)?.value ?? HOTEL_RESORTS[0].value
+      url = buildHotelsUrl(paikka, hakupaivat.checkin, hakupaivat.checkout, hakupaivat.adults, lang)
       partner = 'lodging'
       type = 'accommodation'
     } else if (activeTab === 'flights') {
@@ -200,12 +216,12 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
           <div className="st-kentat">
             <Kentta nimi={wc.destination} valitsin>
               <select value={hotelDest} onChange={(e) => setHotelDest(e.target.value)}>
-                <option value={HOTEL_RESORTS[0].value}>{wc.destOptions.all}</option>
+                <option value={KOKO_LAPPI}>{wc.destOptions.all}</option>
                 <optgroup label={wc.groups.resorts}>
-                  {HOTEL_RESORTS.map((d) => <option key={d.label} value={d.value}>{d.label}</option>)}
+                  {HOTEL_RESORTS.map((d) => <option key={d.label}>{d.label}</option>)}
                 </optgroup>
                 <optgroup label={wc.groups.municipalities}>
-                  {HOTEL_MUNICIPALITIES.map((d) => <option key={d.label} value={d.value}>{d.label}</option>)}
+                  {kunnat.map((d) => <option key={d.label}>{d.label}</option>)}
                 </optgroup>
               </select>
             </Kentta>

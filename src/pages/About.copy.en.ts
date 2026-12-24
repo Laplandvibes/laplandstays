@@ -2,7 +2,7 @@ import type { PageCopy } from './About.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "About LaplandStays, Independent Finnish Lapland Stays Guide",
+    "title": "About LaplandStays. Independent Finnish Lapland Stays Guide",
     "description": "Independent Finnish Lapland accommodation guide, named properties, no nightly rates of our own, and clear affiliate transparency."
   },
   "ui": {

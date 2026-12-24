@@ -24,4 +24,6 @@
 .nw .nw-stats-src { margin: 14px 0 0; font-size: 15px; line-height: 1.45; color: #334155; }
 @media (min-width: 700px) { .nw .nw-stats { padding: 26px 28px; } .nw .nw-stats-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; } .nw .nw-stat + .nw-stat { padding: 0 0 0 22px; border-top: 0; border-left: 1px solid #C3D4E8; } }
 /* Väliotsikon ja otsikon viimeinen sana ei jää yksin omalle rivilleen. */
-.nw :is(h1, h2, h3) { text-wrap: balance; }
+.nw.nw.nw :is(h1, h2, h3) { text-wrap: balance; }
+/* Romaanisten kielten ja hollannin pitkät otsikot mahtuvat puhelimella enintään neljälle riville (sama koko kuin saksassa). */
+@media (max-width: 639.98px) { .nwa.nwa h1.nwa-otsikko:is(:lang(es), :lang(pt), :lang(fr), :lang(it), :lang(nl)) { font-size: 32px; } }

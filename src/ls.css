@@ -45,6 +45,11 @@
   .st-haku .st-kentat--1 { grid-template-columns: minmax(0, 460px); }
   .st-haku-ala { grid-template-columns: auto auto; justify-content: space-between; gap: 32px; }
 }
+/* Pienellä kannettavalla kentät täyttävät rivin ja nappi on omalla rivillään, joten päivämäärä näkyy kokonaan. */
+@media (min-width: 1024px) and (max-width: 1199.98px) {
+  .st-haku .st-haku-sisus { grid-template-columns: minmax(0, 1fr); }
+  .st-haku .st-haku-nappi { justify-self: start; min-width: 320px; }
+}
 .st-haku-osio { position: relative; padding-block: 4px 20px; background: var(--ev-jaa); }
 @media (min-width: 1024px) and (max-width: 1679.98px) {
   /* Hakukortti näkyy ensimmäisessä ruudussa: yläosa on matalampi ja kortti nousee kuvan häipyvän alareunan päälle. */
@@ -153,6 +158,7 @@
 @media (max-width: 639.98px) {
   .st-kohdekortit .ev-kortti { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
   .st-kohdekortit .ev-kortti-kuva { aspect-ratio: auto; }
+  .st-kohdekortit .ev-kortti-kuva img { object-position: var(--kapea, 50% 50%); }
   .st-kohdekortit .ev-kortti-teksti { padding: 14px 14px 12px; }
   .st-kohdekortit :is(.st-kohdekuvaus, .st-merkit) { display: none; }
   .st-kohdekortit .st-napit { gap: 2px; padding-top: 4px; }
@@ -416,7 +422,7 @@
 
 /* ── Kuvakatsauksen korjaukset 24.12.2026 ── */
 /* Otsikko pysyy yhdellä rivillä, kun se mahtuu. Kahdella rivillä viimeinen sana ei jää yksin. */
-@media (min-width: 1024px) { .ev-ots h2 { text-wrap: pretty; } }
+@media (min-width: 1024px) { .ev-ots h2 { text-wrap: balance; } }
 .st-kehotus--paneeli h3 { text-wrap: balance; }
 .st-kaari--haku .st-mokit-otsake .ev-h2 { font-size: clamp(30px, 22.5px + 1.95vw, 60px); }
 .st-alueet + .st-tunnusluvut-ajat { text-align: left; }
@@ -504,3 +510,8 @@
 .st-eksynyt a:hover { background: #EAF2FB; }
 .st-eksynyt a[style] { border-color: transparent; color: #fff; }
 @media (min-width: 640px) { .st-eksynyt > div:not(.st-osakuva) > div { padding: 44px 48px 46px; } }
+
+/* Mainospaikka, jossa ei ole nyt mitään näytettävää, ei jätä tyhjää osiota. */
+:is(.ev-osio:has(> .ev-sisus.st-ads:empty), .ev-osio.st-ads:has(> .ev-sisus:empty)) { display: none; }
+/* Japanin pikkutekstit ja tietorivit katkeavat fraasien välistä kuten otsikot. */
+html:lang(ja) :is(small, dt, dd, .st-kausi, .st-pieni, .ev-ots-johdanto) { word-break: auto-phrase; line-break: strict; }

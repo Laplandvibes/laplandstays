@@ -203,7 +203,7 @@ const copy: CabinAreaPageCopy = {
         title: 'Vakantiehuisjes huren in Pello via Lomarengas',
         description: 'Huurhuisjes van Lomarengas in Pello, met per huisje de afstand tot het dorp Pello, het aantal personen, de slaapkamers en de oppervlakte.',
       },
-      h1: 'Vakantiehuisjes huren in Pello via Lomarengas',
+      h1: 'Vakantiehuisjes in Pello',
       intro: 'Lomarengas biedt {count} huurhuisjes aan in Pello. Pello ligt aan de rivier de Tornionjoki, op de grens met Zweden. Bij elk huisje hieronder ziet u de afstand tot het dorp Pello, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; de weekprijs en de vrije weken staan op Lomarengas.',
     },
   },

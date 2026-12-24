@@ -340,7 +340,7 @@ export default function Igloos() {
                 <img src="/images/partners/lomarengas.png" alt="Lomarengas" width={472} height={150} loading="lazy" decoding="async" className="st-kumppanilogo" />
               </div>
             </div>
-            <OsaKuva kuva={korttikuva('tyyppi-rantamokki')} alt="Punainen mökki lumen keskellä Ylläsjärvellä" />
+            <OsaKuva kuva={korttikuva('tyyppi-rantamokki')} alt="Hirsimökki mäntyjen keskellä lumisen järven rannalla Kuusamossa, laituri ja vene lumen alla" />
           </div>
         </Osio>
 

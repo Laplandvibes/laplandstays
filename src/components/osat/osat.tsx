@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { CSSProperties, ReactNode } from 'react';
 import { johdantoPitka } from '../../shared/uusiIlme/johdanto';
-import { YLAKUVAT, type Korttikuva, type YlakuvaTunnus } from '../../data/kuvat';
+import { YLAKUVAT, type Korttikuva, type Ylakuva, type YlakuvaTunnus } from '../../data/kuvat';
 import { KuvanTekija } from '../KuvienTekijat';
 import { sido, sidoLuvut, taustat, toistaa, type Vari } from './apu';
 
@@ -72,7 +72,7 @@ export function Kysymykset({ items }: { items: readonly { q: string; a: ReactNod
 export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, johdanto, children }: {
   etusivu?: boolean; kuva: YlakuvaTunnus; alt?: string; sijainti?: string; murut?: ReactNode; ylarivi?: ReactNode; otsikko: ReactNode; johdanto?: ReactNode; children?: ReactNode;
 }) {
-  const k = YLAKUVAT[kuva] as { src: string; webp: string; avif?: string; puhelin?: string };
+  const k = YLAKUVAT[kuva] as Ylakuva;
   // Pitkälle johdannolle leveämpi palsta. Kiinan, japanin ja korean merkki vie kahden kirjaimen tilan.
   const pitka = typeof johdanto === 'string' && johdanto.length + (johdanto.match(/[\u3000-\u9fff\uac00-\ud7af]/g)?.length ?? 0) > 150;
   return (
@@ -81,7 +81,7 @@ export function Ylaosa({ etusivu, kuva, alt, sijainti, murut, ylarivi, otsikko, 
         <picture>
           {k.puhelin && <source media="(max-width: 639.98px)" srcSet={k.puhelin} type="image/webp" />}
           {k.avif && <source srcSet={k.avif} sizes="100vw" type="image/avif" />}
-          <img src={k.src} srcSet={k.webp} sizes="100vw" alt={alt ?? ''} style={sijainti ? { objectPosition: sijainti } : undefined} fetchPriority="high" decoding="async" />
+          <img src={k.src} srcSet={k.webp} sizes="100vw" alt={alt ?? ''} style={sijainti ?? k.kohta ? { objectPosition: sijainti ?? k.kohta } : undefined} fetchPriority="high" decoding="async" />
         </picture>
         <KuvanTekija src={k.src} />
       </div>

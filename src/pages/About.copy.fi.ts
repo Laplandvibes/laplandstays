@@ -2,7 +2,7 @@ import type { PageCopy } from './About.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Tietoa LaplandStaysistä, Riippumaton Lapin majoitusopas",
+    "title": "Tietoa LaplandStaysistä. Riippumaton Lapin majoitusopas",
     "description": "Riippumaton Suomen Lapin majoitusopas, nimetyt kohteet, ei omia yöhintoja ja avoin kumppanuusläpinäkyvyys."
   },
   "ui": {
