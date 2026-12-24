@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Lappland-Unterkünfte nach Preis',
   heading: 'Von teuer bis günstig',
-  lead: 'Polarlichter, die über das Glasdach ziehen, eine bereits eingeheizte Sauna und beim Frühstück ein verschneiter, ganz stiller Wald vor dem Fenster. Fünf Arten von Lappland-Nacht, geordnet vom Einmaligen bis zum Alltäglichen, mit den Unterkünften hinter jeder Stufe. Was eine Nacht kostet, schwankt mit Saison und Woche, deshalb kommt der Preis von der Buchungsseite, für Ihre eigenen Daten.',
+  lead: 'Polarlichter, die über das Glasdach ziehen, eine bereits eingeheizte Sauna und beim Frühstück ein verschneiter, ganz stiller Wald vor dem Fenster. Fünf Arten von Lappland-Nächten, geordnet vom Einmaligen bis zum Alltäglichen, mit den passenden Unterkünften. Was eine Nacht kostet, schwankt mit Saison und Woche, deshalb sehen Sie den Preis auf der Buchungsseite, für Ihre Reisedaten.',
   scale: { low: 'Günstiger', high: 'Teurer' },
   tiers: [
     {
@@ -13,9 +13,9 @@ const copy: PriceGuideCopy = {
       ctaLabel: 'Glasiglus finden',
     },
     {
-      name: 'Aurora- & Polarlicht-Hütten',
+      name: 'Polarlicht-Hütten',
       examples: ['Apukka Resort', 'Arctic TreeHouse Hotel', 'Arctic SnowHotel & Glass Igloos'],
-      ctaLabel: 'Aurora-Hütten finden',
+      ctaLabel: 'Polarlicht-Hütten finden',
     },
     {
       name: 'Schnee- & Eishotels',

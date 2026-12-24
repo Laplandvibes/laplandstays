@@ -36,7 +36,7 @@ const copy: Copy = {
     planActivities: "Aktiviteter",
     planSkiResorts: "Skidorter",
     planTransfers: "Transfer",
-    planCarRental: "Bilhyra",
+    planCarRental: "Hyrbil",
   }
 
 export default copy

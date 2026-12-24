@@ -2,7 +2,7 @@ import type { Copy } from './AmenitiesShowcase.copy.types'
 
 const copy: Copy = {
     eyebrow: 'Was zur Unterkunft gehört',
-    h2: 'Sechs Dinge, die die Reise entscheiden',
+    h2: 'Sechs Dinge, die über die Reise entscheiden',
     lead: 'Nutzen Sie diese als Suchkriterien, nicht als Wunschliste. Zu jedem Punkt sagen wir, in welchen Unterkunftstypen das Merkmal Standard ist, und wer es klar zusagt.',
     lookForLabel: 'Zu finden in',
     cta: 'Freie Unterkünfte ansehen',
@@ -29,7 +29,7 @@ const copy: Copy = {
       {
         title: 'Eigene Küche',
         body: 'Backofen, Kochfeld, Kühlschrank und oft eine Spülmaschine. Bringen Sie Kaffee und Grundzutaten mit, den Rest kaufen Sie im Dorfladen.',
-        lookForIn: 'Hütten- und Chalet-Vermietungen. Hotels und Glasiglus haben meist keine Küche, wählen Sie ein Hotel, wenn Sie Restaurant-Frühstück möchten.',
+        lookForIn: 'Miethütten und Chalets. Hotels und Glasiglus haben meist keine Küche. Buchen Sie ein Hotel, wenn Sie im Restaurant frühstücken möchten.',
         exampleNames: ['Seehütten', 'Pisten-Apartments'],
       },
       {

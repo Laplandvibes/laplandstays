@@ -22,7 +22,7 @@ export const en = {
         name: 'Levi',
         tagline: 'The heart of Lapland luxury',
         description: "One of the biggest ski resorts in Finland, with a walkable village at the foot of the fell. Levi accommodation scatters outward from Lapland Hotels apartments in the centre to ski-in chalets and glass cabins at Levin Iglut, close enough for dinner in town, far enough for dark-sky aurora viewing.",
-        highlights: ['Ski-in chalets', 'Restaurants & nightlife', 'Full safari menu'],
+        highlights: ['Ski-in chalets', 'Restaurants & nightlife', 'All kinds of safaris'],
       },
       {
         name: 'Ylläs',
@@ -34,7 +34,7 @@ export const en = {
         name: 'Saariselkä',
         tagline: 'Gateway to the Arctic',
         description: "Next to Urho Kekkonen National Park, more than 200 km north of the Arctic Circle. Kakslauttanen, Star Arctic and Muotka are here, so Saariselkä is a natural choice if you want to sleep under a glass roof.",
-        highlights: ['Glass igloo country', 'National park access', 'Deep aurora zone'],
+        highlights: ['Glass igloo country', 'National park access', 'Frequent northern lights'],
       },
       {
         name: 'Inari',

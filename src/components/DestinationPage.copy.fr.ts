@@ -26,7 +26,7 @@ const copy: Copy = {
     sampleItinerary: 'Exemple de programme',
     dayPlanH2: (n: number, name: string) => `Un programme de ${n} jours à ${name}`,
     dayPlanLead: 'La trame d\'un voyage type en saison des aurores. Ajustez selon votre niveau, ce sont des points de départ, pas des prescriptions.',
-    moreLapland: 'Plus de Laponie',
+    moreLapland: 'Encore plus de Laponie',
     otherDestinations: 'Autres destinations',
     seeStays: 'Voir les hébergements',
     finnishLapland: 'Laponie finlandaise',

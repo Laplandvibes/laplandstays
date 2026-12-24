@@ -18,9 +18,9 @@ const copy: PriceGuideCopy = {
       ctaLabel: '오로라 캐빈 찾기',
     },
     {
-      name: '스노우 호텔 & 아이스 호텔',
+      name: '스노호텔 & 아이스 호텔',
       examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
-      ctaLabel: '스노우 호텔 찾기',
+      ctaLabel: '스노호텔 찾기',
     },
     {
       name: '윌더니스 로지',

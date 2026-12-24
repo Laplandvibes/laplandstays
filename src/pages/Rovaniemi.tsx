@@ -41,20 +41,20 @@ Here you find restaurants, the Arktikum science centre and museum, and a library
     { title: 'Arktikum museum', body: "A science centre and the Provincial Museum of Lapland in the same building on the bank of the Ounasjoki. You recognise it by the 172-metre glass corridor that points north." },
     { title: 'Ranua Wildlife Park', body: "80 km to the south. The park has about 50 northern and Arctic species, including polar bears, wolverines and lynx." },
     { title: 'Ounasvaara, right next to the city', body: 'Ski slopes, cross-country tracks and a summer bike park, about 10 minutes by car from the centre. The viewpoint is also a place to watch the northern lights.' },
-    { title: 'Flight connectivity', body: 'Rovaniemi airport has the widest winter network in Lapland. In winter there are direct scheduled flights from up to 36 airports abroad, including London, Paris, Frankfurt and Vienna.' },
-    { title: 'River-side cabin belts', body: 'On the Kemijoki riverside and Ounasvaara, restaurants and shops are 15 minutes away. The darkest sky is further from the city lights.' },
+    { title: 'Flight connections', body: 'Rovaniemi airport has the widest winter network in Lapland. In winter there are direct scheduled flights from up to 36 airports abroad, including London, Paris, Frankfurt and Vienna.' },
+    { title: 'Cabins by the rivers', body: 'On the Kemijoki riverside and Ounasvaara, restaurants and shops are 15 minutes away. The darkest sky is further from the city lights.' },
   ],
   whenToGo: `You can see the northern lights from September to the end of March. November to February is the darkest and coldest time.
 Rovaniemi has no true polar night. Even around Christmas the sun is up for a couple of hours, and the day is one long blue twilight.
 In June and early July the sun does not set. That is the time for river cruises and rafting trips.`,
   howToGet: `Fly into Rovaniemi (RVN), the best-connected airport in Lapland.
-Finnish Railways runs overnight trains from Helsinki with car-carrier service direct to Rovaniemi station.
-Onward car hire is easy; the city is the logistical base for inland Lapland road trips.`,
+Finnish Railways runs overnight trains from Helsinki direct to Rovaniemi station, and you can take your car on the train.
+Rental cars are easy to find, and the city is a good starting point for road trips in inland Lapland.`,
   stayTypes: [
     'River-side log cabins on the Kemijoki and Ounasjoki, 4–8 guests, sauna, fireplace, open river views.',
-    'Glass aurora villas around Santa Claus Village, purpose-built for Arctic Circle experience with sky-view bedrooms.',
-    'Designer apartments in the city centre, walkable to restaurants, a base for day-trip safari schedules.',
-    'Ounasvaara fell-side chalets, ski-in access in winter, bike trails in summer, aurora-ready horizon five minutes from downtown.',
+    'Glass aurora villas around Santa Claus Village, with bedrooms where you can watch the sky.',
+    'Designer apartments in the city centre, within walking distance of restaurants, a good base for day safaris.',
+    'Ounasvaara fell-side chalets, ski-in access in winter, bike trails in summer, an open view for the northern lights five minutes from the centre.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'One of the biggest ski villages in Finland, 2 hours north.' },
@@ -82,9 +82,9 @@ Onward car hire is easy; the city is the logistical base for inland Lapland road
   },
   dayPlan: [
     { day: '01', title: 'Arrive · Santa Claus Village', body: 'RVN 10 km from city. Drop bags, head straight to Santa Claus Village (open year-round). Cross the Arctic Circle line, post a card. Dinner in town at Nili.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Apukka or a nearby farm for a husky safari (book ahead). Afternoon dry-suit ice-floating on Ounasjoki, surprisingly warm, completely silent. Aurora window from Ounasvaara fell.' },
+    { day: '02', title: 'Husky + ice-floating', body: 'Apukka or a nearby farm for a husky safari (book ahead). Afternoon dry-suit ice-floating on Ounasjoki, surprisingly warm, completely silent. In the evening, look for the northern lights from Ounasvaara.' },
     { day: '03', title: 'Arktikum + city culture', body: 'Half a day at Arktikum and lunch in the city. The afternoon is free, and in winter you have time for a day visit to the snow hotel at Lehtojärvi, 26 km away.' },
-    { day: '04', title: 'Slow morning · onward', body: 'Last sauna, breakfast in town. Either fly home from RVN or rent a car and drive 2 hr north to Levi for a second leg.' },
+    { day: '04', title: 'Slow morning · onward', body: 'Last sauna, breakfast in town. Either fly home from RVN or rent a car and drive 2 hr north to Levi for the second half of the trip.' },
   ],
   heroH1: 'Rovaniemi Accommodation',
   seoTitle: 'Rovaniemi Accommodation. Hotels and Cabins, Area by Area',
@@ -138,7 +138,7 @@ Vuokra-autolla pääsee jatkamaan Leville, Ylläkselle, Pyhälle ja Saariseläll
     { mode: 'plane', label: 'Rovaniemen lentokentältä (RVN)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös Lontoosta, Pariisista, Barcelonasta ja Madridista. Keskustaan on 10 km eli noin 15 minuuttia.' },
     { mode: 'bus', label: 'Lentokenttäbussi', detail: '8 € suuntaansa, keskustaan noin 15 minuuttia. Bussi on lentoja vastassa kello 9–21, muina aikoina tarvitset taksin.' },
     { mode: 'car', label: 'Taksi keskustaan', detail: 'Noin 35–42 € 1–4 hengelle. Osa hotelleista järjestää kuljetuksen, joten kysy sitä varatessasi.' },
-    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Helsingistä, oma hytti alkaen 59 €. Hinta koskee koko hyttiä, ja autopaikka maksaa alkaen 49 €.' },
+    { mode: 'train', label: 'Yöjuna Helsinki–Rovaniemi', detail: 'VR:n yöjuna Helsingistä, oma hytti alkaen 59 €. Hinta koskee koko hyttiä, ja autopaikka maksaa alkaen 49 €.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromRovaniemi,
@@ -171,27 +171,27 @@ Hier finden Sie Restaurants, das Wissenschaftszentrum und Museum Arktikum sowie 
   highlights: [
     { title: 'Weihnachtsmanndorf am Polarkreis', body: 'Eine weiße Linie zeigt, wo der Polarkreis über den Platz verläuft. Der Weihnachtsmann empfängt an jedem Tag des Jahres Besucher.' },
     { title: 'Arktikum-Museum', body: 'Ein Wissenschaftszentrum und das Provinzmuseum von Lappland in einem Gebäude am Ufer des Ounasjoki. Sie erkennen es am 172 Meter langen Glasgang, der nach Norden zeigt.' },
-    { title: 'Ranua Wildpark', body: '80 km weiter südlich. Im Park leben rund 50 nordische und arktische Tierarten, darunter Eisbären, Vielfraße und Luchse.' },
+    { title: 'Wildpark Ranua', body: '80 km weiter südlich. Im Park leben rund 50 nordische und arktische Tierarten, darunter Eisbären, Vielfraße und Luchse.' },
     { title: 'Ounasvaara, direkt neben der Stadt', body: 'Skipisten, Loipen und im Sommer ein Bikepark, etwa 10 Autominuten vom Zentrum entfernt. Vom Aussichtspunkt lassen sich auch Polarlichter beobachten.' },
     { title: 'Flugverbindungen', body: 'Der Flughafen Rovaniemi hat das größte Winterflugnetz in Lappland. Im Winter gibt es direkte Linienflüge von bis zu 36 Flughäfen im Ausland, darunter London, Paris, Frankfurt und Wien.' },
-    { title: 'Flussufer-Hüttenzonen', body: 'Am Kemijoki und auf dem Ounasvaara sind Restaurants und Geschäfte 15 Minuten entfernt. Am dunkelsten ist der Himmel weiter weg von den Lichtern der Stadt.' },
+    { title: 'Hüttengebiete an den Flüssen', body: 'Am Kemijoki und auf dem Ounasvaara sind Restaurants und Geschäfte 15 Minuten entfernt. Am dunkelsten ist der Himmel weiter weg von den Lichtern der Stadt.' },
   ],
   whenToGo: `Polarlichter können Sie von September bis Ende März sehen. Am dunkelsten und kältesten ist es von November bis Februar.
 Eine echte Polarnacht gibt es in Rovaniemi nicht. Selbst um Weihnachten steht die Sonne etwa zwei Stunden am Himmel, und der Tag ist eine einzige lange blaue Dämmerung.
 Im Juni und Anfang Juli geht die Sonne nicht unter. Das ist die Zeit für Flussfahrten und Rafting-Touren.`,
-  howToGet: `Fliegen Sie nach Rovaniemi (RVN), der bestvernetzte Flughafen Lapplands.
-Die finnischen Eisenbahnen fahren Nachtzüge aus Helsinki mit Autotransport direkt zum Bahnhof Rovaniemi.
-Weiterfahrt mit Mietwagen ist einfach; die Stadt ist die logistische Basis für Roadtrips im Inland-Lappland.`,
+  howToGet: `Fliegen Sie nach Rovaniemi (RVN), dem Flughafen mit den besten Verbindungen in Lappland.
+Die finnische Bahn fährt mit Nachtzügen und Autotransport von Helsinki direkt zum Bahnhof Rovaniemi.
+Ein Mietwagen für die Weiterfahrt ist leicht zu bekommen, und die Stadt ist ein guter Ausgangspunkt für Autoreisen ins Innere Lapplands.`,
   stayTypes: [
-    'Flussufer-Blockhütten am Kemijoki und Ounasjoki, 4–8 Gäste, Sauna, Kamin, offene Flussblicke.',
-    'Polarlicht-Glasvillen rund um das Weihnachtsmanndorf, speziell für das Polarkreis-Erlebnis mit Schlafzimmern mit Himmelsblick.',
-    'Designer-Apartments im Stadtzentrum, fußläufig zu Restaurants, Basis für Tagestour-Safari-Pläne.',
-    'Chalets am Hang des Ounasvaara, Ski-in im Winter, Bike-Trails im Sommer, polarlicht-tauglicher Horizont fünf Minuten vom Zentrum.',
+    'Blockhütten am Ufer des Kemijoki und des Ounasjoki, 4–8 Gäste, Sauna, Kamin, freier Blick auf den Fluss.',
+    'Polarlicht-Glasvillen rund um das Weihnachtsmanndorf, gebaut für das Erlebnis am Polarkreis, mit Blick aus dem Schlafzimmer in den Himmel.',
+    'Designer-Apartments im Stadtzentrum, Restaurants zu Fuß erreichbar, eine gute Basis für Safaris als Tagesausflug.',
+    'Chalets am Hang des Ounasvaara, Ski-in im Winter, Radstrecken im Sommer, freie, dunkle Sicht auf Polarlichter fünf Minuten vom Zentrum.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'Eines der größten Skidörfer Finnlands, 2 h nördlich.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Ein ruhigeres Fjäll-Ziel, 2,5 Autostunden nordwestlich.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Wildnis-Tor, 3 h weiter nördlich.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Tor zur Wildnis, 3 h weiter nördlich.' },
     { name: 'Glasiglus im Vergleich', href: '/glass-igloos', blurb: '11 Glasiglu-Resorts rund um Rovaniemi und weiter im Norden, nach Region und Flughafen.' },
     { name: 'Eis- und Schneehotels', href: '/ice-hotels', blurb: 'Das Arctic SnowHotel bei Rovaniemi und zwei weitere Orte, an denen Sie diesen Winter im Schnee schlafen können.' },
   ],
@@ -214,7 +214,7 @@ Weiterfahrt mit Mietwagen ist einfach; die Stadt ist die logistische Basis für 
   },
   dayPlan: [
     { day: '01', title: 'Ankunft · Weihnachtsmanndorf', body: 'RVN 10 km vom Zentrum. Gepäck abstellen, direkt zum Weihnachtsmanndorf (ganzjährig geöffnet). Polarkreis-Linie überqueren, Postkarte abschicken. Abendessen im Nili in der Stadt.' },
-    { day: '02', title: 'Husky + Eisfloating', body: 'Apukka oder ein nahegelegener Hof für eine Husky-Safari (vorbuchen). Nachmittags Trockenanzug-Eisfloating auf dem Ounasjoki, überraschend warm, völlig still. Polarlicht-Fenster vom Fjäll Ounasvaara.' },
+    { day: '02', title: 'Husky + Eisfloating', body: 'Apukka oder ein nahegelegener Hof für eine Husky-Safari (vorbuchen). Nachmittags Eisfloating im Trockenanzug auf dem Ounasjoki, überraschend warm, völlig still. Chance auf Polarlichter vom Fjäll Ounasvaara.' },
     { day: '03', title: 'Arktikum + Stadtkultur', body: 'Ein halber Tag im Arktikum und Mittagessen in der Stadt. Der Nachmittag ist frei, und im Winter bleibt Zeit für einen Tagesbesuch im Schneehotel in Lehtojärvi, 26 km entfernt.' },
     { day: '04', title: 'Ruhiger Morgen · Weiterreise', body: 'Letzte Sauna, Frühstück in der Stadt. Entweder von RVN heimfliegen oder einen Mietwagen nehmen und 2 h nordwärts nach Levi für eine zweite Etappe fahren.' },
   ],
@@ -232,27 +232,27 @@ const ko: DestinationBody = {
     { label: '가장 가까운 공항', value: 'RVN 10분' },
     { label: '인구', value: '약 66,000명' },
     { label: '북극권', value: '도심에서 8km' },
-    { label: '산타 빌리지', value: '연중무휴' },
+    { label: '산타클로스 마을', value: '연중무휴' },
   ],
   highlights: [
     { title: '북극권의 산타클로스 마을', body: '광장을 가로지르는 흰 선이 북극권의 위치를 보여 줍니다. 산타클로스는 일 년 내내 매일 방문객을 맞이합니다.' },
     { title: 'Arktikum 박물관', body: 'Ounasjoki 강가의 한 건물 안에 과학관과 라플란드 지역 박물관이 함께 있습니다. 북쪽을 향해 뻗은 172m 길이의 유리 회랑을 보면 알아볼 수 있습니다.' },
     { title: 'Ranua 야생동물원', body: '남쪽으로 80km 떨어져 있습니다. 북극곰, 울버린, 스라소니를 비롯해 북방과 북극의 동물 약 50종이 있습니다.' },
     { title: '도심 바로 옆의 Ounasvaara', body: '스키 슬로프와 크로스컨트리 코스, 여름 바이크 파크가 도심에서 차로 약 10분 거리에 있습니다. 전망대는 오로라를 보는 장소이기도 합니다.' },
-    { title: '항공 연결성', body: '로바니에미 공항은 라플란드에서 겨울 노선망이 가장 넓습니다. 겨울에는 런던, 파리, 프랑크푸르트, 빈을 포함해 최대 36개 해외 공항에서 정기 직항편이 들어옵니다.' },
-    { title: '강가 캐빈 벨트', body: 'Kemijoki 강변과 Ounasvaara에서는 레스토랑과 상점이 15분 거리입니다. 가장 어두운 하늘은 도시 불빛에서 더 멀리 떨어진 곳에 있습니다.' },
+    { title: '편리한 항공편', body: '로바니에미 공항은 라플란드에서 겨울 노선망이 가장 넓습니다. 겨울에는 런던, 파리, 프랑크푸르트, 빈을 포함해 최대 36개 해외 공항에서 정기 직항편이 들어옵니다.' },
+    { title: '강가의 캐빈 지역', body: 'Kemijoki 강변과 Ounasvaara에서는 레스토랑과 상점이 15분 거리입니다. 가장 어두운 하늘은 도시 불빛에서 더 멀리 떨어진 곳에 있습니다.' },
   ],
   whenToGo: `오로라는 9월부터 3월 말까지 볼 수 있습니다. 가장 어둡고 추운 시기는 11월부터 2월까지입니다.
 로바니에미에는 진정한 극야가 없습니다. 크리스마스 무렵에도 해가 두어 시간 떠 있고, 낮 내내 푸른 어스름이 이어집니다.
 6월과 7월 초에는 해가 지지 않습니다. 강 크루즈와 래프팅을 즐기는 때입니다.`,
-  howToGet: `로바니에미(RVN)로 비행하세요. 라플란드에서 가장 잘 연결된 공항입니다.
-VR이 헬싱키에서 자동차 운송 서비스가 포함된 야간 열차를 운행하며, 로바니에미 역에 바로 정차합니다.
-이후 렌터카 이동도 수월하며, 도시는 내륙 라플란드 로드트립의 물류 거점이 됩니다.`,
+  howToGet: `비행기로 로바니에미(RVN)까지 갑니다. 라플란드에서 항공 노선이 가장 잘 갖춰진 공항입니다.
+VR이 헬싱키에서 로바니에미역까지 직행하는 야간열차를 운행하며, 자동차도 함께 실을 수 있습니다.
+도착 후 렌터카를 빌리기도 쉽습니다. 로바니에미는 라플란드 내륙 자동차 여행의 거점입니다.`,
   stayTypes: [
     'Kemijoki와 Ounasjoki 강가의 통나무 캐빈. 4–8인용, 사우나, 벽난로, 트인 강 풍경.',
     '산타클로스 마을 주변의 글래스 오로라 빌라. 북극권 체험에 맞춰 설계, 하늘이 보이는 침실.',
     '도심의 디자이너 아파트. 레스토랑까지 도보, 당일치기 사파리 일정을 짜기 좋은 베이스.',
-    'Ounasvaara 봉우리 사면의 샬레. 겨울엔 스키 인, 여름엔 트레일, 도심에서 5분이면 오로라 지평선.',
+    'Ounasvaara 산비탈의 샬레. 겨울엔 스키 인, 여름엔 자전거 트레일, 도심에서 5분이면 탁 트인 밤하늘.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: '핀란드에서 손꼽히는 스키 마을, 북쪽으로 2시간.' },
@@ -275,14 +275,14 @@ VR이 헬싱키에서 자동차 운송 서비스가 포함된 야간 열차를 �
   carRental: {
     href: CARS_FOR('ko').fromRovaniemi,
     sid: 'destination_rovaniemi_cars_rvn',
-    airport: '로바니에미 공항(RVN) 픽업',
+    airport: '로바니에미 공항(RVN)에서 차량 수령',
     blurb: '도심까지 10km · 연중 렌터카 이용 가능',
   },
   dayPlan: [
     { day: '01', title: '도착 · 산타클로스 마을', body: 'RVN에서 도심까지 10km. 짐을 두고 곧장 산타클로스 마을로(연중 개방). 북극권 선을 넘어 엽서 한 장 부치고, 저녁은 도심의 Nili에서.' },
-    { day: '02', title: '허스키 + 아이스 플로팅', body: 'Apukka 또는 인근 농장에서 허스키 사파리(사전 예약). 오후는 Ounasjoki 강에서 드라이슈트 아이스 플로팅. 의외로 따뜻하고 완전히 고요합니다. Ounasvaara 봉우리에서 오로라 관측 시간대.' },
+    { day: '02', title: '허스키 + 아이스 플로팅', body: 'Apukka 또는 인근 농장에서 허스키 사파리(사전 예약). 오후에는 Ounasjoki 강에서 드라이슈트 아이스 플로팅. 의외로 따뜻하고 완전히 고요합니다. 밤에는 Ounasvaara 봉우리에서 오로라 기다리기.' },
     { day: '03', title: 'Arktikum + 도시 문화', body: 'Arktikum에서 반나절을 보내고 도심에서 점심을 먹습니다. 오후는 자유 시간이며, 겨울에는 26km 떨어진 레흐토야르비(Lehtojärvi)의 스노호텔을 구경하고 올 수 있습니다.' },
-    { day: '04', title: '느긋한 아침 · 다음 일정', body: '마지막 사우나, 도심에서 아침. RVN에서 귀국 항공편을 타거나, 렌터카로 북쪽으로 2시간 운전해 두 번째 일정의 레비로 이동.' },
+    { day: '04', title: '느긋한 아침 · 다음 일정', body: '마지막 사우나, 도심에서 아침. RVN에서 귀국 항공편을 타거나, 렌터카로 북쪽으로 2시간 운전해 여행 후반을 보낼 레비로 이동.' },
   ],
   heroH1: '로바니에미 숙소와 호텔',
   seoTitle: '로바니에미 숙소와 호텔, 지역별 안내',
@@ -290,7 +290,7 @@ VR이 헬싱키에서 자동차 운송 서비스가 포함된 야간 열차를 �
 }
 
 const fr: DestinationBody = {
-  tagline: 'La capitale de la Laponie finlandaise, le village du Père Noël et deux rivières. Tout est à proximité, et un court trajet en voiture suffit pour voir les aurores.',
+  tagline: 'La capitale de la Laponie finlandaise, le Village du Père Noël et deux rivières. Tout est à proximité, et un court trajet en voiture suffit pour voir les aurores.',
   description: `Rovaniemi est la capitale de la Laponie finlandaise et, pour la plupart des visiteurs, la première étape dans le Nord. La ville se trouve près du cercle polaire arctique, là où se rejoignent le Kemijoki et l'Ounasjoki, et compte plus de 66 000 habitants.
 
 Vous y trouvez des restaurants, l'Arktikum, à la fois centre scientifique et musée, ainsi qu'une bibliothèque et un hôtel de ville conçus par Alvar Aalto. Le Village du Père Noël se trouve sur le cercle polaire arctique, à environ 8 km du centre, et des chalets sont à une courte distance en voiture. Si vous voulez réunir les aurores, la nature sauvage et des vols pratiques dans un même voyage, Rovaniemi est une bonne base.`,
@@ -305,20 +305,20 @@ Vous y trouvez des restaurants, l'Arktikum, à la fois centre scientifique et mu
     { title: 'Musée Arktikum', body: 'Un centre scientifique et le musée provincial de Laponie dans un même bâtiment, au bord de l\'Ounasjoki. Vous le reconnaissez à son couloir de verre de 172 mètres, qui pointe vers le nord.' },
     { title: 'Parc animalier de Ranua', body: 'À 80 km au sud. Le parc abrite environ 50 espèces nordiques et arctiques, dont des ours polaires, des gloutons et des lynx.' },
     { title: 'Ounasvaara, juste à côté de la ville', body: 'Des pistes de ski, des pistes de fond et, en été, un bike park, à environ 10 minutes en voiture du centre. Le belvédère est aussi un endroit où l\'on vient regarder les aurores.' },
-    { title: 'Connexions aériennes', body: 'L\'aéroport de Rovaniemi a le plus vaste réseau hivernal de Laponie. En hiver, jusqu\'à 36 aéroports étrangers proposent des vols réguliers directs, dont Londres, Paris, Francfort et Vienne.' },
-    { title: 'Ceintures de chalets en bord de rivière', body: 'Au bord du Kemijoki et à Ounasvaara, restaurants et commerces sont à 15 minutes. Pour le ciel le plus noir, il faut s\'éloigner davantage des lumières de la ville.' },
+    { title: 'Liaisons aériennes', body: 'L\'aéroport de Rovaniemi a le plus vaste réseau hivernal de Laponie. En hiver, jusqu\'à 36 aéroports étrangers proposent des vols réguliers directs, dont Londres, Paris, Francfort et Vienne.' },
+    { title: 'Chalets en bord de rivière', body: 'Au bord du Kemijoki et à Ounasvaara, restaurants et commerces sont à 15 minutes. Pour le ciel le plus noir, il faut s\'éloigner davantage des lumières de la ville.' },
   ],
   whenToGo: `Vous pouvez voir des aurores de septembre à fin mars. La période la plus sombre et la plus froide va de novembre à février.
 Rovaniemi ne connaît pas de vraie nuit polaire. Même autour de Noël, le soleil se lève pour environ deux heures, et la journée n'est qu'un long crépuscule bleu.
 En juin et début juillet, le soleil ne se couche pas. C'est le moment des croisières sur la rivière et des sorties en rafting.`,
-  howToGet: `Vol vers Rovaniemi (RVN), l\'aéroport le mieux connecté de Laponie.
-Les chemins de fer finlandais assurent des trains de nuit depuis Helsinki avec service auto-train direct jusqu\'à la gare de Rovaniemi.
-La location de voiture est simple ; la ville est la base logistique des road trips à l\'intérieur de la Laponie.`,
+  howToGet: `Vol vers Rovaniemi (RVN), l'aéroport le mieux desservi de Laponie.
+Les chemins de fer finlandais assurent des trains de nuit depuis Helsinki avec service auto-train direct jusqu'à la gare de Rovaniemi.
+La location de voiture est simple ; la ville est un bon point de départ pour parcourir l'intérieur de la Laponie par la route.`,
   stayTypes: [
     'Chalets en rondins en bord de rivière sur le Kemijoki et l\'Ounasjoki, 4 à 8 voyageurs, sauna, cheminée, vues ouvertes sur l\'eau.',
-    'Villas aurores en verre autour du village du Père Noël, conçues pour l\'expérience du cercle polaire arctique avec chambres tournées vers le ciel.',
-    'Appartements design en centre-ville, à pied des restaurants, base idéale pour planifier des safaris en journée.',
-    'Chalets sur les flancs d\'Ounasvaara, ski aux pieds l\'hiver, sentiers VTT l\'été, horizon aurores à cinq minutes du centre.',
+    'Villas aurores en verre autour du Village du Père Noël, conçues pour vivre le cercle polaire arctique, avec des chambres ouvertes sur le ciel.',
+    'Appartements design en centre-ville, restaurants accessibles à pied, base idéale pour des safaris à la journée.',
+    'Chalets sur les flancs d\'Ounasvaara, skis aux pieds l\'hiver, sentiers VTT l\'été, ciel dégagé pour les aurores à cinq minutes du centre.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'L’un des plus grands villages de ski de Finlande, à 2 h au nord.' },
@@ -336,7 +336,7 @@ La location de voiture est simple ; la ville est la base logistique des road tri
     { mode: 'plane', label: 'Depuis l\'aéroport de Rovaniemi (RVN)', detail: 'Vols depuis Helsinki toute l\'année et, en hiver, aussi depuis Londres, Paris, Barcelone et Madrid. Le centre est à 10 km, soit environ 15 minutes.' },
     { mode: 'bus', label: 'Bus aéroport RVN', detail: '8 € l\'aller, environ 15 minutes jusqu\'au centre. Le bus assure la correspondance avec les vols entre 9 h et 21 h. En dehors de ces heures, il vous faut un taxi.' },
     { mode: 'car', label: 'Taxi vers le centre', detail: 'Environ 35 à 42 € pour une à quatre personnes. Certains hôtels organisent le transfert, alors renseignez-vous en réservant.' },
-    { mode: 'train', label: 'Couchette Helsinki–Rovaniemi', detail: 'Train de nuit VR depuis Helsinki, votre propre cabine à partir de 59 €. Ce prix couvre toute la cabine, et une place pour la voiture coûte à partir de 49 €.' },
+    { mode: 'train', label: 'Train de nuit Helsinki–Rovaniemi', detail: 'Train de nuit VR depuis Helsinki, votre propre cabine à partir de 59 €. Ce prix couvre toute la cabine, et une place pour la voiture coûte à partir de 49 €.' },
   ],
   carRental: {
     href: CARS_FOR('fr').fromRovaniemi,
@@ -345,9 +345,9 @@ La location de voiture est simple ; la ville est la base logistique des road tri
     blurb: '10 km jusqu\'à la ville · voitures disponibles toute l\'année',
   },
   dayPlan: [
-    { day: '01', title: 'Arrivée · village du Père Noël', body: 'RVN à 10 km de la ville. Dépose des bagages, cap sur le village du Père Noël (ouvert toute l\'année). Franchissement de la ligne du cercle polaire arctique, carte postale. Dîner au Nili en ville.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Apukka ou une ferme voisine pour un safari en traîneau de huskies (à réserver). Après-midi en combinaison étanche pour le flottage sur la glace de l\'Ounasjoki, étonnamment chaud, complètement silencieux. Fenêtre aurores depuis le fjäll Ounasvaara.' },
-    { day: '03', title: 'Arktikum + culture urbaine', body: 'Une demi-journée à l\'Arktikum et un déjeuner en ville. L\'après-midi est libre et, en hiver, vous avez le temps d\'une visite de jour à l\'hôtel de neige de Lehtojärvi, à 26 km.' },
+    { day: '01', title: 'Arrivée · Village du Père Noël', body: 'RVN à 10 km de la ville. Dépose des bagages, cap sur le Village du Père Noël (ouvert toute l\'année). Franchissement de la ligne du cercle polaire arctique, carte postale. Dîner au Nili en ville.' },
+    { day: '02', title: 'Husky + ice-floating', body: 'Apukka ou une ferme voisine pour un safari en traîneau de huskies (à réserver). L\'après-midi, flottaison en combinaison étanche dans l\'eau glacée de l\'Ounasjoki, étonnamment au chaud et dans un silence total. Le soir, guettez les aurores depuis le fjäll Ounasvaara.' },
+    { day: '03', title: 'Arktikum + culture en ville', body: 'Une demi-journée à l\'Arktikum et un déjeuner en ville. L\'après-midi est libre et, en hiver, vous avez le temps d\'une visite de jour à l\'hôtel de neige de Lehtojärvi, à 26 km.' },
     { day: '04', title: 'Matinée tranquille · suite du voyage', body: 'Dernier sauna, petit-déjeuner en ville. Vol retour depuis RVN ou location de voiture et 2 h de route au nord vers Levi pour une seconde étape.' },
   ],
   heroH1: 'Hôtels à Rovaniemi',
@@ -356,7 +356,7 @@ La location de voiture est simple ; la ville est la base logistique des road tri
 }
 
 const it: DestinationBody = {
-  tagline: 'La capitale della Lapponia finlandese, il villaggio di Babbo Natale e due fiumi. I servizi sono vicini, e per l\'aurora basta un breve tragitto in auto.',
+  tagline: 'La capitale della Lapponia finlandese, il Villaggio di Babbo Natale e due fiumi. I servizi sono vicini, e per l\'aurora basta un breve tragitto in auto.',
   description: `Rovaniemi è la capitale della Lapponia finlandese e, per la maggior parte dei visitatori, la prima tappa al nord. La città si trova vicino al Circolo Polare, dove confluiscono i fiumi Kemijoki e Ounasjoki, e ha più di 66.000 abitanti.
 
 Qui ci sono ristoranti, il centro scientifico e museo Arktikum, una biblioteca e un municipio progettati da Alvar Aalto. Il Villaggio di Babbo Natale è sul Circolo Polare, a circa 8 km dal centro, e gli chalet sono a breve distanza in auto. Se vuole l'aurora, la natura selvaggia e voli comodi nello stesso viaggio, Rovaniemi è una buona base.`,
@@ -371,20 +371,20 @@ Qui ci sono ristoranti, il centro scientifico e museo Arktikum, una biblioteca e
     { title: 'Museo Arktikum', body: 'Un centro scientifico e il Museo provinciale della Lapponia nello stesso edificio, sulla riva dell\'Ounasjoki. Si riconosce dal corridoio di vetro di 172 metri che punta a nord.' },
     { title: 'Parco faunistico di Ranua', body: 'A 80 km verso sud. Il parco ospita circa 50 specie boreali e artiche, tra cui orsi polari, ghiottoni e linci.' },
     { title: 'Ounasvaara, proprio accanto alla città', body: 'Piste da discesa, piste da fondo e in estate un bike park, a circa 10 minuti d\'auto dal centro. Dal punto panoramico si guarda anche l\'aurora.' },
-    { title: 'Connessioni aeree', body: 'L\'aeroporto di Rovaniemi ha la rete invernale più ampia della Lapponia. In inverno ci sono voli di linea diretti da un massimo di 36 aeroporti esteri, tra cui Londra, Parigi, Francoforte e Vienna.' },
-    { title: 'Cinture di chalet lungo i fiumi', body: 'Lungo il Kemijoki e a Ounasvaara, ristoranti e negozi sono a 15 minuti. Per il cielo più buio bisogna allontanarsi dalle luci della città.' },
+    { title: 'Collegamenti aerei', body: 'L\'aeroporto di Rovaniemi ha la rete invernale più ampia della Lapponia. In inverno ci sono voli di linea diretti da un massimo di 36 aeroporti esteri, tra cui Londra, Parigi, Francoforte e Vienna.' },
+    { title: 'Chalet lungo i fiumi', body: 'Lungo il Kemijoki e a Ounasvaara, ristoranti e negozi sono a 15 minuti. Per il cielo più buio bisogna allontanarsi dalle luci della città.' },
   ],
   whenToGo: `L'aurora si può vedere da settembre a fine marzo. Il periodo più buio e più freddo va da novembre a febbraio.
 Rovaniemi non ha una vera notte polare. Anche intorno a Natale il sole sorge per un paio d'ore, e la giornata è un unico lungo crepuscolo blu.
 A giugno e a inizio luglio il sole non tramonta. È il momento delle crociere sul fiume e delle uscite in rafting.`,
-  howToGet: `Voli per Rovaniemi (RVN), l\'aeroporto meglio connesso della Lapponia.
-Le ferrovie finlandesi corrono treni notturni da Helsinki con servizio auto al seguito direttamente alla stazione di Rovaniemi.
-Il noleggio auto è semplice; la città è la base logistica per road trip nell\'interno della Lapponia.`,
+  howToGet: `Voli per Rovaniemi (RVN), l'aeroporto meglio collegato della Lapponia.
+Le ferrovie finlandesi offrono treni notturni da Helsinki con servizio auto al seguito fino alla stazione di Rovaniemi.
+Il noleggio auto è semplice; la città è una buona base per girare in auto l'interno della Lapponia.`,
   stayTypes: [
     'Chalet in tronchi sulle rive di Kemijoki e Ounasjoki, 4–8 ospiti, sauna, camino, viste aperte sul fiume.',
-    'Ville aurora in vetro intorno al villaggio di Babbo Natale, pensate per l\'esperienza del Circolo Polare con camere rivolte al cielo.',
+    'Ville aurora in vetro intorno al Villaggio di Babbo Natale, pensate per vivere il Circolo Polare, con camere affacciate sul cielo.',
     'Appartamenti di design in centro città, ristoranti a piedi, base ideale per itinerari safari in giornata.',
-    'Chalet sui versanti di Ounasvaara, ski-in in inverno, sentieri in estate, orizzonte aurorale a cinque minuti dal centro.',
+    'Chalet sui versanti di Ounasvaara, piste davanti alla porta in inverno, sentieri per bici in estate, cielo aperto per l\'aurora a cinque minuti dal centro.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'Uno dei più grandi paesi sciistici della Finlandia, a 2 ore verso nord.' },
@@ -402,7 +402,7 @@ Il noleggio auto è semplice; la città è la base logistica per road trip nell\
     { mode: 'plane', label: 'Dall\'aeroporto di Rovaniemi (RVN)', detail: 'Voli da Helsinki tutto l\'anno, in inverno anche da Londra, Parigi, Barcellona e Madrid. Il centro è a 10 km, circa 15 minuti.' },
     { mode: 'bus', label: 'Bus aeroporto RVN', detail: '8 € sola andata, circa 15 minuti fino al centro. Il bus attende i voli tra le 9 e le 21. In altri orari serve un taxi.' },
     { mode: 'car', label: 'Taxi al centro', detail: 'Circa 35–42 €, da una a quattro persone. Alcuni hotel organizzano il transfer, quindi lo chieda quando prenota.' },
-    { mode: 'train', label: 'Vagone letto Helsinki–Rovaniemi', detail: 'Treno notturno VR da Helsinki, cabina privata da 59 €. Il prezzo vale per tutta la cabina, e il posto per l\'auto parte da 49 €.' },
+    { mode: 'train', label: 'Treno notturno Helsinki–Rovaniemi', detail: 'Treno notturno VR da Helsinki, cabina privata da 59 €. Il prezzo vale per tutta la cabina, e il posto per l\'auto parte da 49 €.' },
   ],
   carRental: {
     href: CARS_FOR('it').fromRovaniemi,
@@ -411,10 +411,10 @@ Il noleggio auto è semplice; la città è la base logistica per road trip nell\
     blurb: '10 km fino in città · auto disponibili tutto l\'anno',
   },
   dayPlan: [
-    { day: '01', title: 'Arrivo · villaggio di Babbo Natale', body: 'RVN a 10 km dal centro. Lascia i bagagli e via subito al villaggio di Babbo Natale (aperto tutto l\'anno). Attraversa la linea del Circolo Polare, spedisci una cartolina. Cena al Nili in centro.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Apukka o una fattoria vicina per un safari con husky (prenoti in anticipo). Pomeriggio in muta stagna per il floating sul ghiaccio dell\'Ounasjoki, sorprendentemente caldo, totalmente silenzioso. Finestra aurora dal fjäll Ounasvaara.' },
+    { day: '01', title: 'Arrivo · Villaggio di Babbo Natale', body: 'RVN a 10 km dal centro. Lasci i bagagli e vada subito al Villaggio di Babbo Natale (aperto tutto l\'anno). Attraversi la linea del Circolo Polare e spedisca una cartolina. Cena al Nili in centro.' },
+    { day: '02', title: 'Husky + ice-floating', body: 'Apukka o una fattoria vicina per un safari con husky (prenoti in anticipo). Nel pomeriggio, galleggiamento in muta stagna nell\'acqua gelida dell\'Ounasjoki, sorprendentemente caldo e totalmente silenzioso. La sera, caccia all\'aurora dal fjäll Ounasvaara.' },
     { day: '03', title: 'Arktikum + cultura cittadina', body: 'Mezza giornata all\'Arktikum e pranzo in città. Il pomeriggio è libero, e in inverno c\'è tempo per una visita all\'hotel di neve di Lehtojärvi, a 26 km.' },
-    { day: '04', title: 'Mattina lenta · prosecuzione', body: 'Ultima sauna, colazione in centro. Volo da RVN per il ritorno, oppure auto a noleggio e 2 ore di guida a nord verso Levi per una seconda tappa.' },
+    { day: '04', title: 'Mattinata tranquilla · si riparte', body: 'Ultima sauna, colazione in centro. Volo da RVN per il ritorno, oppure auto a noleggio e 2 ore di guida a nord verso Levi per una seconda tappa.' },
   ],
   heroH1: 'Hotel a Rovaniemi',
   seoTitle: 'Hotel a Rovaniemi. Dove dormire, zona per zona',
@@ -423,9 +423,9 @@ Il noleggio auto è semplice; la città è la base logistica per road trip nell\
 
 const nl: DestinationBody = {
   tagline: 'De hoofdstad van Fins Lapland, het Kerstmandorp en twee rivieren. Alles is dichtbij, en voor het noorderlicht is een korte autorit genoeg.',
-  description: `Rovaniemi is de hoofdstad van Fins Lapland en voor de meeste bezoekers de eerste stop in het noorden. De stad ligt dicht bij de Poolcirkel, waar de rivieren Kemijoki en Ounasjoki samenkomen, en telt meer dan 66.000 inwoners.
+  description: `Rovaniemi is de hoofdstad van Fins Lapland en voor de meeste bezoekers de eerste stop in het noorden. De stad ligt dicht bij de poolcirkel, waar de rivieren Kemijoki en Ounasjoki samenkomen, en telt meer dan 66.000 inwoners.
 
-Hier vindt u restaurants, het wetenschapscentrum en museum Arktikum, en een bibliotheek en stadhuis van de hand van Alvar Aalto. Het Kerstmandorp ligt op de Poolcirkel, ongeveer 8 km van het centrum, en de huisjes zijn maar een korte rit verderop. Wilt u noorderlicht, wildernis en makkelijke vluchten in één reis combineren, dan is Rovaniemi een goede uitvalsbasis.`,
+Hier vindt u restaurants, het wetenschapscentrum en museum Arktikum, en een bibliotheek en stadhuis van de hand van Alvar Aalto. Het Kerstmandorp ligt op de poolcirkel, ongeveer 8 km van het centrum, en de huisjes zijn maar een korte rit verderop. Wilt u noorderlicht, wildernis en makkelijke vluchten in één reis combineren, dan is Rovaniemi een goede uitvalsbasis.`,
   facts: [
     { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'RVN 10 min' },
     { label: 'Inwoners', value: '~66.000' },
@@ -433,24 +433,24 @@ Hier vindt u restaurants, het wetenschapscentrum en museum Arktikum, en een bibl
     { label: 'Kerstman\u00ADdorp', value: 'Heel jaar open' },
   ],
   highlights: [
-    { title: 'Kerstmandorp op de Poolcirkel', body: 'Een witte lijn laat zien waar de Poolcirkel het plein kruist. De Kerstman ontvangt elke dag van het jaar bezoekers.' },
+    { title: 'Kerstmandorp op de poolcirkel', body: 'Een witte lijn laat zien waar de poolcirkel het plein kruist. De Kerstman ontvangt elke dag van het jaar bezoekers.' },
     { title: 'Arktikum-museum', body: 'Een wetenschapscentrum en het provinciaal museum van Lapland in hetzelfde gebouw aan de oever van de Ounasjoki. U herkent het aan de 172 meter lange glazen gang die naar het noorden wijst.' },
     { title: 'Ranua-wildpark', body: '80 km naar het zuiden. Het park heeft ongeveer 50 noordelijke en arctische diersoorten, waaronder ijsberen, veelvraten en lynxen.' },
     { title: 'Ounasvaara, vlak naast de stad', body: 'Skipistes, loipes en in de zomer een bikepark, ongeveer 10 minuten rijden van het centrum. Het uitkijkpunt is ook een plek om naar het noorderlicht te kijken.' },
     { title: 'Vluchtverbindingen', body: 'De luchthaven van Rovaniemi heeft het grootste winternetwerk van Lapland. In de winter zijn er rechtstreekse lijnvluchten vanaf maximaal 36 buitenlandse luchthavens, waaronder Londen, Parijs, Frankfurt en Wenen.' },
-    { title: 'Cabin-zones langs de rivier', body: 'Langs de Kemijoki en op Ounasvaara bent u in 15 minuten bij restaurants en winkels. De donkerste hemel vindt u verder weg van de stadslichten.' },
+    { title: 'Huisjes langs de rivier', body: 'Langs de Kemijoki en op Ounasvaara bent u in 15 minuten bij restaurants en winkels. De donkerste hemel vindt u verder weg van de stadslichten.' },
   ],
   whenToGo: `Het noorderlicht is te zien van september tot eind maart. De donkerste en koudste tijd is november tot en met februari.
 Een echte poolnacht kent Rovaniemi niet. Zelfs rond Kerst komt de zon een uur of twee op, en de dag is één lange blauwe schemering.
 In juni en begin juli gaat de zon niet onder. Dat is de tijd voor boottochten op de rivier en raften.`,
-  howToGet: `Vlieg naar Rovaniemi (RVN), de best verbonden luchthaven van Lapland.
-De Finse spoorwegen rijden nachttreinen vanuit Helsinki met autorailservice tot aan station Rovaniemi.
-Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis voor roadtrips door binnenland-Lapland.`,
+  howToGet: `Vlieg naar Rovaniemi (RVN), de luchthaven met de meeste verbindingen in Lapland.
+Met de nachttrein van de Finse spoorwegen reist u vanuit Helsinki rechtstreeks naar station Rovaniemi, en uw auto kan mee.
+Doorrijden met een huurauto is eenvoudig; de stad is de uitvalsbasis voor roadtrips door het binnenland van Lapland.`,
   stayTypes: [
-    'Houten hutten aan de Kemijoki en Ounasjoki, 4–8 gasten, sauna, open haard, vrij riviergezicht.',
-    'Glazen noorderlichtvilla\'s rond het Kerstmandorp, gebouwd voor de Poolcirkelervaring, met slaapkamers gericht op de hemel.',
+    'Blokhutten aan de Kemijoki en Ounasjoki, 4–8 gasten, sauna, open haard, vrij uitzicht op de rivier.',
+    'Glazen noorderlichtvilla\'s rond het Kerstmandorp, speciaal gebouwd voor een verblijf op de poolcirkel, met slaapkamers met zicht op de hemel.',
     'Designer-appartementen in het centrum, restaurants op loopafstand, basis voor dagsafari\'s.',
-    'Chalets op de hellingen van Ounasvaara, ski-in in de winter, paden in de zomer, noorderlichthorizon vijf minuten van het centrum.',
+    'Chalets op de hellingen van Ounasvaara, ski-in in de winter, fietspaden in de zomer, open zicht op het noorderlicht op vijf minuten van het centrum.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'Een van de grootste skidorpen van Finland, 2 uur noordelijker.' },
@@ -462,13 +462,13 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
   anchorIntro: hotelsNl.intro,
   anchorGroups: hotelGroups(hotelsNl),
   anchorProperties: [
-    { name: 'Alle Rovaniemi-accommodaties', href: HOTEL_SEARCH_FOR('nl').rovaniemi, sid: 'destination_rovaniemi_all_search', note: 'Bekijk elk hotel en elke hut in Rovaniemi op Trip.com.' },
+    { name: 'Alle Rovaniemi-accommodaties', href: HOTEL_SEARCH_FOR('nl').rovaniemi, sid: 'destination_rovaniemi_all_search', note: 'Bekijk hotels en huisjes in Rovaniemi op Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Rovaniemi (RVN)', detail: 'Het hele jaar vluchten vanuit Helsinki, in de winter ook vanuit Londen, Parijs, Barcelona en Madrid. Het centrum ligt op 10 km, ongeveer 15 minuten.' },
     { mode: 'bus', label: 'RVN-luchthavenbus', detail: '€ 8 enkele reis, ongeveer 15 minuten naar het centrum. De bus sluit aan op vluchten tussen 9 en 21 uur. Op andere tijden hebt u een taxi nodig.' },
     { mode: 'car', label: 'Taxi naar centrum', detail: 'Ongeveer € 35–42 voor één tot vier personen. Sommige hotels regelen een transfer, dus vraag ernaar als u boekt.' },
-    { mode: 'train', label: 'Slaaprijtuig Helsinki–Rovaniemi', detail: 'Nachttrein van VR vanuit Helsinki, een eigen slaapcabine vanaf € 59. Die prijs geldt voor de hele cabine, en een plek voor de auto is er vanaf € 49.' },
+    { mode: 'train', label: 'Nachttrein Helsinki–Rovaniemi', detail: 'Nachttrein van VR vanuit Helsinki, een eigen slaapcabine vanaf € 59. Die prijs geldt voor de hele cabine, en een plek voor de auto is er vanaf € 49.' },
   ],
   carRental: {
     href: CARS_FOR('nl').fromRovaniemi,
@@ -477,8 +477,8 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
     blurb: '10 km naar de stad · het hele jaar auto\'s beschikbaar',
   },
   dayPlan: [
-    { day: '01', title: 'Aankomst · Kerstmandorp', body: 'RVN 10 km van het centrum. Tassen wegzetten en direct door naar het Kerstmandorp (heel jaar open). Steek de Poolcirkellijn over, stuur een kaart. Diner in de stad bij Nili.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Apukka of een nabij bedrijf voor een husky-safari (vooraf boeken). \'s Middags droogpak-floating op de Ounasjoki, verrassend warm, volledig stil. Noorderlichtvenster vanaf het Ounasvaara-fjäll.' },
+    { day: '01', title: 'Aankomst · Kerstmandorp', body: 'RVN 10 km van het centrum. Tassen wegzetten en direct door naar het Kerstmandorp (heel jaar open). Steek de poolcirkel over, stuur een kaart. Diner in de stad bij Nili.' },
+    { day: '02', title: 'Husky + ice-floating', body: 'Naar Apukka of een boerderij in de buurt voor een huskysafari (vooraf boeken). \'s Middags drijven in een droogpak op de Ounasjoki, verrassend warm, volledig stil. Kans op noorderlicht vanaf de fjäll Ounasvaara.' },
     { day: '03', title: 'Arktikum + stadscultuur', body: 'Een halve dag Arktikum en lunch in de stad. De middag is vrij, en in de winter hebt u tijd voor een dagbezoek aan het sneeuwhotel in Lehtojärvi, 26 km verderop.' },
     { day: '04', title: 'Rustige ochtend · verder', body: 'Laatste sauna, ontbijt in de stad. Naar huis vanaf RVN of een huurauto nemen en 2 uur noordwaarts rijden naar Levi voor een tweede etappe.' },
   ],
@@ -488,7 +488,7 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
 }
 
 const ja: DestinationBody = {
-  tagline: 'フィンランド領ラップランドの首府、サンタクロース村、そして2本の川。お店やレストランが近く、少し車を走らせればオーロラも狙えます。',
+  tagline: 'フィンランド・ラップランドの中心都市、サンタクロース村、そして2本の川。お店やレストランが近く、少し車を走らせればオーロラも狙えます。',
   description: `ロヴァニエミはフィンランド・ラップランドの中心都市で、大半の旅行者が北で最初に立ち寄る街です。北極圏の境界線に近く、ケミ川とオウナス川が合流する場所にあり、人口は66,000人を超えます。
 
 街にはレストランのほか、科学センターと博物館を兼ねたArktikum、アルヴァ・アアルトが設計した図書館と市庁舎があります。サンタクロース村は中心部から約8km、北極圏の境界線上にあり、キャビンへも車ですぐです。オーロラと原野、便利なフライトを一つの旅に求めるなら、ロヴァニエミは良い拠点です。`,
@@ -496,34 +496,34 @@ const ja: DestinationBody = {
     { label: '最寄り空港', value: 'RVN 10分' },
     { label: '人口', value: '約66,000' },
     { label: '北極圏', value: '中心部から8km' },
-    { label: 'サンタ村', value: '通年営業' },
+    { label: 'サンタクロース村', value: '通年営業' },
   ],
   highlights: [
     { title: '北極圏のサンタクロース村', body: '広場に引かれた白い線が、北極圏の境界を示しています。サンタクロースは一年を通して毎日、訪れる人を迎えてくれます。' },
     { title: 'Arktikum博物館', body: 'オウナス川のほとりに建つ一つの建物に、科学センターとラップランド郷土博物館が入っています。北を指して伸びる172mのガラスの回廊が目印です。' },
     { title: 'Ranua野生動物公園', body: '南へ80km。北方と北極圏の動物が約50種いて、ホッキョクグマ、クズリ、オオヤマネコも見られます。' },
     { title: '街のすぐそばのオウナスヴァーラ', body: 'ゲレンデ、クロスカントリーコース、夏のバイクパークが、中心部から車で約10分のところにあります。展望スポットはオーロラ観賞の場所でもあります。' },
-    { title: '便利な空路接続', body: 'ロヴァニエミ空港の冬の路線網は、ラップランドで最も充実しています。冬はロンドン、パリ、フランクフルト、ウィーンなど、国外の最大36空港から直行の定期便があります。' },
-    { title: '川辺のキャビンベルト', body: 'ケミ川沿いやオウナスヴァーラに泊まれば、レストランや店まで15分です。夜空が最も暗いのは、街の明かりからもっと離れた場所です。' },
+    { title: '便利な航空アクセス', body: 'ロヴァニエミ空港の冬の路線網は、ラップランドで最も充実しています。冬はロンドン、パリ、フランクフルト、ウィーンなど、国外の最大36空港から直行の定期便があります。' },
+    { title: '川沿いのキャビンエリア', body: 'ケミ川沿いやオウナスヴァーラに泊まれば、レストランや店まで15分です。夜空が最も暗いのは、街の明かりからもっと離れた場所です。' },
   ],
   whenToGo: `オーロラは9月から3月末まで見られます。最も暗く、最も寒いのは11月から2月です。
 ロヴァニエミに本当の極夜はありません。クリスマスの頃でも太陽は2時間ほど昇り、昼の間は青い薄明が長く続きます。
 6月と7月初めは太陽が沈みません。リバークルーズやラフティングはこの時期に楽しめます。`,
-  howToGet: `ロヴァニエミ（RVN）へ。ラップランドで最も路線網が充実した空港。
-フィンランド国鉄はヘルシンキからの夜行列車を運行し、車両運搬車サービスでロヴァニエミ駅まで直行します。
-レンタカーも容易。市は内陸ラップランドのロードトリップの拠点です。`,
+  howToGet: `飛行機でロヴァニエミ（RVN）へ。ラップランドで最も路線網が充実した空港です。
+フィンランド国鉄がヘルシンキからロヴァニエミ駅まで直通の夜行列車を運行しており、車も一緒に運べます。
+現地でのレンタカーも簡単です。ロヴァニエミは内陸ラップランドを巡るドライブ旅行の拠点になります。`,
   stayTypes: [
-    'ケミ川・オウナス川沿いのログキャビン。4〜8名、サウナ、暖炉、開けた川景。',
+    'ケミ川・オウナス川沿いのログキャビン。4〜8名、サウナと暖炉付き。川の眺めが開けています。',
     'サンタクロース村周辺のオーロラ・ガラスヴィラ。北極圏体験のために作られた、空の見える寝室付き。',
     '市中心部のデザイナーアパートメント。レストランまで徒歩、日帰りサファリの拠点に最適。',
-    'オウナスヴァーラ山麓のシャレー。冬はスキーイン、夏はバイクトレイル、ダウンタウンから5分で開けた空。',
+    'オウナスヴァーラ山麓のシャレー。冬はスキーイン、夏は自転車トレイル、中心部から5分で開けた夜空。',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'フィンランド有数のスキー村、北へ2時間。' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'より静かなフェルのリゾート。北西へ車で2時間半。' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '原野への入り口、さらに北へ3時間。' },
     // ja-only: /ja/glass-igloos on olemassa vain ja-lokaalissa (GlassIgloos.tsx)
-    { name: 'ガラスイグルー比較', href: '/glass-igloos', blurb: 'ロヴァニエミ周辺と北のイグルー11施設を料金と場所で比較。' },
+    { name: 'ガラスイグルー比較', href: '/glass-igloos', blurb: 'ロヴァニエミ周辺とさらに北のガラスイグルー11施設を、エリアと空港別に紹介。' },
     { name: 'アイスホテル・雪のホテル', href: '/ice-hotels', blurb: 'ロヴァニエミ近郊のArctic SnowHotelと、この冬に雪の中で眠れるほかの二か所。' },
   ],
   anchorIntro: hotelsJa.intro,
@@ -535,7 +535,7 @@ const ja: DestinationBody = {
     { mode: 'plane', label: 'ロヴァニエミ空港（RVN）から', detail: 'ヘルシンキからは通年、冬はロンドン、パリ、バルセロナ、マドリードからも便があります。中心部までは10km、約15分です。' },
     { mode: 'bus', label: 'RVN空港バス', detail: '片道8ユーロ、中心部まで約15分。バスは9:00〜21:00のフライトに合わせて運行します。それ以外の時間はタクシーを利用してください。' },
     { mode: 'car', label: 'タクシーで中心部へ', detail: '1〜4人で約35〜42ユーロ。送迎を手配するホテルもあるので、予約時に聞いてみてください。' },
-    { mode: 'train', label: 'ヘルシンキ〜ロヴァニエミ寝台', detail: 'フィンランド国鉄（VR）のヘルシンキ発の夜行列車で、個室は59ユーロから。料金は1室まるごとの金額で、車の積載は49ユーロからです。' },
+    { mode: 'train', label: 'ヘルシンキ〜ロヴァニエミ夜行列車', detail: 'フィンランド国鉄（VR）のヘルシンキ発の夜行列車で、個室は59ユーロから。料金は1室まるごとの金額で、車の積載は49ユーロからです。' },
   ],
   carRental: {
     href: CARS_FOR('ja').fromRovaniemi,
@@ -544,10 +544,10 @@ const ja: DestinationBody = {
     blurb: '市街まで10km · 通年利用可',
   },
   dayPlan: [
-    { day: '01', title: '到着・サンタクロース村', body: 'RVNから市中心まで10km。荷物を置いて、まっすぐサンタクロース村へ（通年営業）。北極圏線を越え、絵葉書を出します。Niliで市内ディナー。' },
-    { day: '02', title: 'ハスキー&アイスフロート', body: 'ApukkaまたはMENZIES近郊でハスキーサファリ（事前予約推奨）。午後はオウナス川でドライスーツのアイスフロート。思いのほか暖かく、完全な静寂。オウナスヴァーラ山でオーロラ・ウィンドウを。' },
-    { day: '03', title: 'Arktikum+市の文化', body: 'Arktikumで半日過ごし、街で昼食をとります。午後は自由時間です。冬なら、26km離れたレヒトヤルヴィの雪のホテルを日帰りで見学する時間もあります。' },
-    { day: '04', title: 'ゆっくり朝・移動', body: '最後のサウナ、市内で朝食。RVNから帰国するか、レンタカーで2時間北のLeviに移って第2レグへ。' },
+    { day: '01', title: '到着・サンタクロース村', body: 'RVNから市中心まで10km。荷物を置いて、まっすぐサンタクロース村へ（通年営業）。北極圏線を越え、絵葉書を出します。夕食は市内のNiliで。' },
+    { day: '02', title: 'ハスキー&アイスフローティング', body: 'Apukkaまたは近くの農場でハスキーサファリ（事前予約推奨）。午後はオウナス川でドライスーツを着てアイスフローティング。思いのほか暖かく、完全な静寂。夜はオウナスヴァーラ山でオーロラ待ち。' },
+    { day: '03', title: 'Arktikumと街の文化', body: 'Arktikumで半日過ごし、街で昼食をとります。午後は自由時間です。冬なら、26km離れたレヒトヤルヴィの雪のホテルを日帰りで見学する時間もあります。' },
+    { day: '04', title: 'ゆっくりした朝・移動', body: '最後のサウナ、市内で朝食。RVNから帰国するか、レンタカーで2時間北のレヴィへ向かい、旅の後半を過ごします。' },
   ],
   heroH1: 'ロヴァニエミのホテル',
   seoTitle: 'ロヴァニエミのホテル｜エリア別に選ぶ宿泊先',
@@ -566,27 +566,27 @@ Aquí encontrará restaurantes, el centro de ciencia y museo Arktikum, y una bib
     { label: 'Aeropuerto más cercano', value: 'RVN 10 min' },
     { label: 'Población', value: '~66.000' },
     { label: 'Círculo Polar Ártico', value: 'A 8 km del centro' },
-    { label: 'Pueblo de Santa', value: 'Abierto todo el año' },
+    { label: 'Pueblo de Papá Noel', value: 'Abierto todo el año' },
   ],
   highlights: [
     { title: 'Pueblo de Papá Noel sobre el Círculo Polar Ártico', body: 'Una línea blanca marca por dónde cruza la plaza el Círculo Polar Ártico. Papá Noel recibe visitas todos los días del año.' },
     { title: 'Museo Arktikum', body: 'Un centro de ciencia y el Museo Provincial de Laponia en el mismo edificio, a orillas del Ounasjoki. Se reconoce por el corredor de cristal de 172 metros que apunta al norte.' },
     { title: 'Parque de fauna Ranua', body: 'A 80 km al sur. El parque tiene unas 50 especies boreales y árticas, entre ellas osos polares, glotones y linces.' },
     { title: 'Ounasvaara, justo al lado de la ciudad', body: 'Pistas de descenso, pistas de fondo y, en verano, un bike park, a unos 10 minutos en coche del centro. Desde el mirador también se ven auroras.' },
-    { title: 'Conectividad aérea', body: 'El aeropuerto de Rovaniemi tiene la red de invierno más amplia de Laponia. En invierno recibe vuelos regulares directos de hasta 36 aeropuertos extranjeros, entre ellos los de Londres, París, Frankfurt y Viena.' },
-    { title: 'Cinturones de cabañas junto al río', body: 'A orillas del Kemijoki y en Ounasvaara, los restaurantes y las tiendas están a 15 minutos. Para el cielo más oscuro hay que alejarse de las luces de la ciudad.' },
+    { title: 'Conexiones aéreas', body: 'El aeropuerto de Rovaniemi tiene la red de invierno más amplia de Laponia. En invierno recibe vuelos regulares directos de hasta 36 aeropuertos extranjeros, entre ellos los de Londres, París, Frankfurt y Viena.' },
+    { title: 'Zonas de cabañas junto al río', body: 'A orillas del Kemijoki y en Ounasvaara, los restaurantes y las tiendas están a 15 minutos. Para el cielo más oscuro hay que alejarse de las luces de la ciudad.' },
   ],
   whenToGo: `Las auroras se ven de septiembre a finales de marzo. La época más oscura y fría va de noviembre a febrero.
 Rovaniemi no tiene una verdadera noche polar. Incluso en torno a Navidad el sol sale un par de horas, y el día es un largo crepúsculo azul.
 En junio y a principios de julio el sol no se pone. Es la época de los cruceros por el río y de las salidas de rafting.`,
   howToGet: `Vuele a Rovaniemi (RVN), el aeropuerto mejor conectado de Laponia.
 Los ferrocarriles finlandeses operan trenes nocturnos desde Helsinki con servicio de transporte de coches directo a la estación de Rovaniemi.
-El alquiler de coche es sencillo; la ciudad es la base logística para road trips por la Laponia interior.`,
+El alquiler de coche es sencillo; la ciudad es un buen punto de partida para viajes en coche por el interior de Laponia.`,
   stayTypes: [
-    'Cabañas de troncos junto al río en Kemijoki y Ounasjoki, 4–8 huéspedes, sauna, chimenea, vistas abiertas del río.',
-    'Villas aurora de cristal en torno al Pueblo de Papá Noel, construidas a propósito para la experiencia del Círculo Polar Ártico, con dormitorios con vista al cielo.',
-    'Apartamentos de diseño en el centro, restaurantes a pie, base para programas de safari por el día.',
-    'Chalets a los pies del fjäll Ounasvaara, ski-in en invierno, sendas de bici en verano, horizonte apto para aurora a cinco minutos del centro.',
+    'Cabañas de troncos a orillas de los ríos Kemijoki y Ounasjoki, 4–8 huéspedes, sauna, chimenea, vistas abiertas al río.',
+    'Villas de cristal para ver auroras en torno al Pueblo de Papá Noel, pensadas para vivir el Círculo Polar Ártico, con dormitorios con vistas al cielo.',
+    'Apartamentos de diseño en el centro, restaurantes a pie, base para safaris de un día.',
+    'Chalets en la ladera del fjäll Ounasvaara, a pie de pista en invierno, con sendas de bici en verano y horizonte abierto para ver auroras a cinco minutos del centro.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'Uno de los mayores pueblos de esquí de Finlandia, 2 h al norte.' },
@@ -604,7 +604,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
     { mode: 'plane', label: 'Desde el aeropuerto de Rovaniemi (RVN)', detail: 'Vuelos desde Helsinki todo el año y, en invierno, también desde Londres, París, Barcelona y Madrid. El centro está a 10 km, unos 15 minutos.' },
     { mode: 'bus', label: 'Autobús del aeropuerto RVN', detail: '8 € por trayecto, unos 15 minutos hasta el centro. El autobús espera a los vuelos entre las 9:00 y las 21:00. A otras horas necesitará un taxi.' },
     { mode: 'car', label: 'Taxi al centro', detail: 'Unos 35–42 €, de una a cuatro personas. Algunos hoteles organizan el traslado, así que pregunte al reservar.' },
-    { mode: 'train', label: 'Coche cama Helsinki–Rovaniemi', detail: 'Tren nocturno de VR desde Helsinki, cabina privada desde 59 €. El precio es por la cabina entera, y la plaza para el coche cuesta a partir de 49 €.' },
+    { mode: 'train', label: 'Tren nocturno Helsinki–Rovaniemi', detail: 'Tren nocturno de VR desde Helsinki, cabina privada desde 59 €. El precio es por la cabina entera, y la plaza para el coche cuesta a partir de 49 €.' },
   ],
   carRental: {
     href: CARS_FOR('es').fromRovaniemi,
@@ -614,8 +614,8 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
   },
   dayPlan: [
     { day: '01', title: 'Llegada · Pueblo de Papá Noel', body: 'RVN a 10 km del centro. Dejar maletas y al Pueblo de Papá Noel (abierto todo el año). Cruzar el Círculo Polar Ártico y mandar una postal. Cena en Nili.' },
-    { day: '02', title: 'Husky + flotación en hielo', body: 'Apukka o granja cercana para safari de huskys (reservar con antelación). Por la tarde, flotación en traje seco por el Ounasjoki, sorprendentemente cálido, completamente silencioso. Ventana de aurora desde el fjäll Ounasvaara.' },
-    { day: '03', title: 'Arktikum + cultura urbana', body: 'Medio día en Arktikum y comida en la ciudad. La tarde queda libre y, en invierno, da tiempo a visitar el hotel de nieve de Lehtojärvi, a 26 km.' },
+    { day: '02', title: 'Husky + flotación en hielo', body: 'Apukka o granja cercana para safari de huskys (reservar con antelación). Por la tarde, flotación en traje seco por el Ounasjoki, sorprendentemente cálido, completamente silencioso. Por la noche, auroras desde el fjäll Ounasvaara.' },
+    { day: '03', title: 'Arktikum + cultura en la ciudad', body: 'Medio día en Arktikum y comida en la ciudad. La tarde queda libre y, en invierno, da tiempo a visitar el hotel de nieve de Lehtojärvi, a 26 km.' },
     { day: '04', title: 'Mañana tranquila · siguiente parada', body: 'Última sauna, desayuno en la ciudad. Volar de vuelta desde RVN o alquilar coche y conducir 2 h al norte hasta Levi para una segunda etapa.' },
   ],
   guide: {
@@ -626,17 +626,17 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
       {
         h3: 'Qué es un mökki (y en qué se diferencia de un iglú de cristal)',
         paras: [
-          'En Finlandia, la palabra para cabaña es mökki: una construcción independiente, casi siempre de madera, pensada para alojarse por cuenta propia, con cocina, chimenea o estufa y, muy a menudo, sauna propia. Es alojamiento, no producto de experiencia: se paga por metros, equipamiento y ubicación.',
+          'En Finlandia, la palabra para cabaña es mökki, una construcción independiente, casi siempre de madera, pensada para alojarse por cuenta propia, con cocina, chimenea o estufa y, muy a menudo, sauna propia. Es un alojamiento, no una actividad turística, y se paga por metros, equipamiento y ubicación.',
           'Un iglú de cristal es lo contrario, una habitación con techo de cristal que se vende como experiencia de una o dos noches. Se paga por ver el cielo desde la cama y tiene servicios de hotel. Entre ambos quedan los chalets y villas con servicio hotelero. Si busca una semana con cocina y sauna, busque un mökki. Si busca una noche mirando el cielo desde la cama, eso es otra categoría y otro presupuesto.',
         ],
         links: [
           { label: 'Tipos de alojamiento en Laponia', href: '/property-types' },
           { label: 'Cabañas en Levi, Ylläs, Ruka y Saariselkä', href: '/cabins' },
-          { label: 'Las cabañas de cristal, aclaradas por categorías', href: 'https://laplandvibes.com/es/blog/lapland-glass-cabin-categories/', external: true },
+          { label: 'Las cabañas de cristal, explicadas por categorías', href: 'https://laplandvibes.com/es/blog/lapland-glass-cabin-categories/', external: true },
         ],
       },
       {
-        h3: 'Las cuatro zonas: centro, Ounasvaara, Pueblo de Papá Noel y los cinturones de río',
+        h3: 'Las cuatro zonas: centro, Ounasvaara, Pueblo de Papá Noel y las orillas de los ríos',
         paras: [
           'La elección de zona decide más que la elección de cabaña: fija cuánto conducirá, qué cielo verá por la noche y si la cena es un paseo o un trayecto. Rovaniemi se reparte, a efectos de alojamiento, en cuatro zonas:',
         ],
@@ -646,7 +646,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
             ['Centro', 'Todo a pie', 'No', 'Restaurantes y servicios al lado; más apartamentos que cabañas propiamente dichas'],
             ['Ounasvaara', '~10 min en coche del centro', 'Útil, no imprescindible', 'Pistas, sendas y horizonte de auroras casi dentro de la ciudad'],
             ['Pueblo de Papá Noel', '8 km al norte del centro', 'No imprescindible: bus urbano 8 todo el año', 'Familias y villas de cristal junto al Círculo Polar Ártico'],
-            ['Cinturones de río y bosque', '~15 min en coche (Kemijoki / Ounasjoki)', 'Sí, en la práctica', 'Cabañas clásicas con sauna y cielo oscuro para auroras'],
+            ['Orillas de los ríos y bosque', '~15 min en coche (Kemijoki / Ounasjoki)', 'Sí, en la práctica', 'Cabañas clásicas con sauna y cielo oscuro para auroras'],
           ],
           note: 'Distancia y bus del Pueblo de Papá Noel: santaclausvillage.info ("8 km al norte del centro"; bus 8 todo el año), comprobado el 15.8.2026. Resto: datos publicados de este sitio. En invierno cuente los trayectos en tiempo, no en kilómetros.',
         },
@@ -655,7 +655,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
         h3: '¿Hace falta coche? Distancias y transporte zona por zona',
         paras: [
           'Depende de la zona, y la tabla de arriba es la respuesta corta. La larga es esta. El aeropuerto (RVN) está a 10 km del centro, con autobús de enlace (8 € por trayecto, 15 min) y taxis por unos 35–42 €. Al Pueblo de Papá Noel llega el autobús urbano 8 durante todo el año. Con base en el centro o junto al Pueblo, el día a día se resuelve sin coche.',
-          'La cuenta cambia en los cinturones de río y bosque: allí la cabaña se elige precisamente por estar lejos de las luces, y eso significa conducir, al supermercado, a los safaris, a cualquier cena que no cocine usted. Si su cabaña está a más de un cuarto de hora del centro, alquile coche desde el aeropuerto y confirme con el propietario que el acceso se mantiene despejado de nieve.',
+          'La cuenta cambia junto a los ríos y en el bosque. Allí la cabaña se elige precisamente por estar lejos de las luces, y eso significa conducir, al supermercado, a los safaris, a cualquier cena que no cocine usted. Si su cabaña está a más de un cuarto de hora del centro, alquile coche desde el aeropuerto y confirme con el propietario que el acceso se mantiene despejado de nieve.',
         ],
         links: [{ label: 'Transporte en Laponia: cómo moverse', href: '/transport' }],
         cta: {
@@ -676,8 +676,8 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
       {
         h3: 'Orientación al norte: cuándo una cabaña sirve para ver auroras',
         paras: [
-          'Para auroras, lo primero no es la orientación sino la oscuridad: una cabaña en el cinturón de río con cielo abierto gana a cualquier ventanal dentro del resplandor urbano. Lo segundo sí es hacia dónde mira la cabaña: las auroras aparecen sobre el horizonte norte, así que ventanas o terraza hacia el norte permiten vigilar el cielo desde dentro, con la calefacción puesta.',
-          'Y una regla de honestidad: la orientación exacta y la vista libre de una cabaña concreta solo las conoce el propietario. Los buscadores no las filtran y las fotos engañan, si es su prioridad, pregúntelo directamente antes de reservar.',
+          'Para auroras, lo primero no es la orientación sino la oscuridad. Una cabaña junto al río con cielo abierto gana a cualquier ventanal dentro del resplandor urbano. Lo segundo sí es hacia dónde mira la cabaña. Las auroras aparecen sobre el horizonte norte, así que ventanas o terraza hacia el norte permiten vigilar el cielo desde dentro, con la calefacción puesta.',
+          'Y una cuestión de honestidad. La orientación exacta y la vista libre de una cabaña concreta solo las conoce el propietario. Los buscadores no las filtran y las fotos engañan. Si es su prioridad, pregúntelo directamente antes de reservar.',
         ],
         links: [
           { label: 'Auroras boreales en Laponia: cuándo y dónde', href: 'https://laplandvibes.com/es/northern-lights/', external: true },
@@ -687,10 +687,10 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
       {
         h3: 'Lo que no siempre viene incluido: pregúntelo antes',
         paras: [
-          'Ninguna de estas líneas es universal, ese es exactamente el punto: varían por propiedad, y las sorpresas de última hora se evitan con cuatro preguntas al reservar.',
+          'Nada de esto es igual en todas partes. Varía según el alojamiento, y las sorpresas de última hora se evitan con cuatro preguntas al reservar.',
         ],
         bullets: [
-          'Ropa de cama y toallas: en cabañas de alquiler pueden facturarse aparte o esperarse que las traiga.',
+          'Ropa de cama y toallas: en cabañas de alquiler pueden cobrarse aparte, o puede que tenga que traerlas usted.',
           'Leña para la estufa o la sauna: a veces incluida, a veces por saco.',
           'Ropa térmica: casi nunca la da el alojamiento. Los operadores de safaris prestan monos y botas para sus salidas, y en la ciudad se alquila equipamiento por días.',
           'Traslados: una cabaña fuera del centro rara vez incluye recogida en el aeropuerto, cuente con taxi o coche de alquiler.',
@@ -729,7 +729,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
         },
       },
     ],
-    footnote: 'Distancias y transporte comprobados el 15.8.2026 (santaclausvillage.info y datos publicados de este sitio). Los servicios concretos de cada cabaña ( sauna, orientación, extras ) son datos del anunciante: confírmelos en la página de la propiedad antes de reservar.',
+    footnote: 'Distancias y transporte comprobados el 15.8.2026 (santaclausvillage.info y datos publicados de este sitio). Los servicios concretos de cada cabaña (sauna, orientación, extras) son datos del anunciante. Confírmelos en la página del alojamiento antes de reservar.',
   },
   seoTitle: 'Alojamiento en Rovaniemi. Hoteles y cabañas por zona',
   seoDescription: 'Hoteles en Rovaniemi por zona. Centro, Ounasvaara, Pueblo de Papá Noel y complejos junto a lagos fuera de la ciudad, además de cabañas e iglús de cristal.',
@@ -751,20 +751,20 @@ Aqui você encontra restaurantes, o Arktikum, que é museu e centro de ciência,
     { title: 'Museu Arktikum', body: 'Um centro de ciência e o Museu Provincial da Lapônia no mesmo prédio, à margem do Ounasjoki. Você o reconhece pelo corredor de vidro de 172 metros que aponta para o norte.' },
     { title: 'Parque de Vida Selvagem Ranua', body: 'A 80 km ao sul. O parque tem cerca de 50 espécies do norte e do Ártico, entre elas ursos-polares, glutões e linces.' },
     { title: 'Ounasvaara, bem ao lado da cidade', body: 'Pistas de descida, pistas de cross-country e, no verão, um bike park, a cerca de 10 minutos de carro do centro. O mirante também é um lugar para ver a aurora.' },
-    { title: 'Conectividade aérea', body: 'O aeroporto de Rovaniemi tem a maior rede de voos de inverno da Lapônia. Nessa época há voos regulares diretos de até 36 aeroportos no exterior, entre eles os de Londres, Paris, Frankfurt e Viena.' },
-    { title: 'Faixas de cabanas à beira-rio', body: 'Na beira do Kemijoki e em Ounasvaara, restaurantes e lojas ficam a 15 minutos. O céu mais escuro está mais longe das luzes da cidade.' },
+    { title: 'Ligações aéreas', body: 'O aeroporto de Rovaniemi tem a maior rede de voos de inverno da Lapônia. Nessa época há voos regulares diretos de até 36 aeroportos no exterior, entre eles os de Londres, Paris, Frankfurt e Viena.' },
+    { title: 'Áreas de cabanas à beira-rio', body: 'Na beira do Kemijoki e em Ounasvaara, restaurantes e lojas ficam a 15 minutos. O céu mais escuro está mais longe das luzes da cidade.' },
   ],
   whenToGo: `A aurora pode ser vista de setembro ao fim de março. De novembro a fevereiro é a época mais escura e fria.
 Rovaniemi não tem noite polar de verdade. Mesmo perto do Natal, o sol fica umas duas horas no céu, e o dia é um longo crepúsculo azul.
 Em junho e no início de julho, o sol não se põe. É a época dos cruzeiros pelo rio e do rafting.`,
-  howToGet: `Voe até Rovaniemi (RVN), o aeroporto mais conectado da Lapônia.
+  howToGet: `Voe até Rovaniemi (RVN), o aeroporto mais bem conectado da Lapônia.
 A ferrovia finlandesa opera trens noturnos a partir de Helsinque com serviço de transporte de automóveis direto à estação de Rovaniemi.
-Aluguel de carro é tranquilo; a cidade é a base logística para road trips pelo interior da Lapônia.`,
+Alugar um carro é fácil; a cidade é um bom ponto de partida para viagens de carro pelo interior da Lapônia.`,
   stayTypes: [
     'Cabanas de tronco à beira do Kemijoki e do Ounasjoki, 4–8 hóspedes, sauna, lareira, vista aberta do rio.',
-    'Vilas aurora de vidro em torno da Vila do Papai Noel, construídas para a experiência do Círculo Polar, com quartos voltados ao céu.',
+    'Villas de vidro para ver a aurora em torno da Vila do Papai Noel, feitas para viver o Círculo Polar, com quartos com vista para o céu.',
     'Apartamentos de design no centro, restaurantes a pé, base para safáris bate-volta.',
-    'Chalés ao pé do fjäll Ounasvaara, ski-in no inverno, trilhas de bike no verão, horizonte de aurora a cinco minutos do centro.',
+    'Chalés na encosta do fjäll Ounasvaara, ao pé da pista no inverno, trilhas de bike no verão, horizonte aberto para ver a aurora a cinco minutos do centro.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'Uma das maiores vilas de esqui da Finlândia, 2 h ao norte.' },
@@ -782,7 +782,7 @@ Aluguel de carro é tranquilo; a cidade é a base logística para road trips pel
     { mode: 'plane', label: 'Do Aeroporto de Rovaniemi (RVN)', detail: 'Voos de Helsinque o ano todo e, no inverno, também de Londres, Paris, Barcelona e Madri. O centro fica a 10 km, cerca de 15 minutos.' },
     { mode: 'bus', label: 'Ônibus do aeroporto RVN', detail: '€ 8 só ida, cerca de 15 minutos até o centro. O ônibus espera os voos que chegam entre 9h e 21h. Fora desse horário, você precisa de um táxi.' },
     { mode: 'car', label: 'Táxi até o centro', detail: 'Cerca de € 35–42 para uma a quatro pessoas. Alguns hotéis organizam o traslado, então pergunte ao reservar.' },
-    { mode: 'train', label: 'Vagão-leito Helsinque–Rovaniemi', detail: 'Trem noturno da VR saindo de Helsinque, com cabine privativa a partir de € 59. O preço vale para a cabine inteira, e a vaga para o carro custa a partir de € 49.' },
+    { mode: 'train', label: 'Trem noturno Helsinque–Rovaniemi', detail: 'Trem noturno da VR saindo de Helsinque, com cabine privativa a partir de € 59. O preço vale para a cabine inteira, e a vaga para o carro custa a partir de € 49.' },
   ],
   carRental: {
     href: CARS_FOR('pt-BR').fromRovaniemi,
@@ -792,9 +792,9 @@ Aluguel de carro é tranquilo; a cidade é a base logística para road trips pel
   },
   dayPlan: [
     { day: '01', title: 'Chegada · Vila do Papai Noel', body: 'RVN a 10 km do centro. Deixe as malas e siga direto para a Vila do Papai Noel (aberta o ano todo). Atravesse a linha do Círculo Polar, envie um cartão. Jantar na cidade no Nili.' },
-    { day: '02', title: 'Huskies + flutuação no gelo', body: 'Apukka ou fazenda próxima para safári de huskies (reserve com antecedência). À tarde, flutuação em traje seco no Ounasjoki, surpreendentemente quente, completamente silencioso. Janela de aurora a partir do fjäll Ounasvaara.' },
-    { day: '03', title: 'Arktikum + cultura urbana', body: 'Meio dia no Arktikum e almoço na cidade. A tarde é livre e, no inverno, dá tempo de visitar o hotel de neve em Lehtojärvi, a 26 km.' },
-    { day: '04', title: 'Manhã lenta · próxima etapa', body: 'Última sauna, café da manhã na cidade. Voe para casa de RVN ou alugue um carro e dirija 2 h ao norte até Levi para a segunda etapa.' },
+    { day: '02', title: 'Huskies + flutuação no gelo', body: 'Apukka ou fazenda próxima para safári de huskies (reserve com antecedência). À tarde, flutuação em traje seco no Ounasjoki, surpreendentemente quente, completamente silencioso. À noite, aurora vista do fjäll Ounasvaara.' },
+    { day: '03', title: 'Arktikum + cultura na cidade', body: 'Meio dia no Arktikum e almoço na cidade. A tarde é livre e, no inverno, dá tempo de visitar o hotel de neve em Lehtojärvi, a 26 km.' },
+    { day: '04', title: 'Manhã tranquila · próxima etapa', body: 'Última sauna, café da manhã na cidade. Voe para casa de RVN ou alugue um carro e dirija 2 h ao norte até Levi para a segunda etapa.' },
   ],
   heroH1: 'Hotéis em Rovaniemi',
   seoTitle: 'Hotéis em Rovaniemi. Onde ficar, por região',
@@ -817,20 +817,20 @@ const zhCN: DestinationBody = {
     { title: 'Arktikum博物館', body: '科學中心與拉普蘭省博物館位於同一棟建築，就在奧納斯河畔。指向北方的172公尺玻璃長廊是它最好認的標誌。' },
     { title: 'Ranua野生動物園', body: '往南80公里。園內約有50種北方和北極動物，包括北極熊、貂熊和猞猁。' },
     { title: '緊鄰市區的Ounasvaara', body: '這裡有滑雪道、越野雪道和夏季腳踏車公園，距市中心約10分鐘車程。觀景點也是欣賞極光的地方。' },
-    { title: '空中航線', body: '羅瓦涅米機場的冬季航線網是拉普蘭最廣的。冬季有來自多達36座國外機場的直飛定期航班，包括倫敦、巴黎、法蘭克福和維也納。' },
-    { title: '濱河小屋帶', body: '住在克米河畔或Ounasvaara，到餐廳和商店只要15分鐘。最暗的天空則在離城市燈光更遠的地方。' },
+    { title: '航班選擇', body: '羅瓦涅米機場的冬季航線網是拉普蘭最廣的。冬季有來自多達36座國外機場的直飛定期航班，包括倫敦、巴黎、法蘭克福和維也納。' },
+    { title: '河畔小屋區', body: '住在克米河畔或Ounasvaara，到餐廳和商店只要15分鐘。最暗的天空則在離城市燈光更遠的地方。' },
   ],
   whenToGo: `9月到3月底都看得到極光。11月至2月是最暗、最冷的時候。
 羅瓦涅米沒有真正的極夜。即使在聖誕節前後，太陽也會升起約兩小時，白天是一段漫長的藍色暮光。
 6月和7月初太陽不落，正是搭船遊河和泛舟的時節。`,
-  howToGet: `飛往羅瓦涅米(RVN)。拉普蘭航線最完善的機場。
-芬蘭國鐵開行赫爾辛基至羅瓦涅米的夜班列車，並提供轎車託運，直達羅瓦涅米站。
-此後租車便捷；該市是拉普蘭內陸自駕遊的物流基地。`,
+  howToGet: `飛往羅瓦涅米(RVN)，這是拉普蘭航線最完善的機場。
+芬蘭國鐵有從赫爾辛基直達羅瓦涅米站的夜車，並可託運汽車。
+抵達後租車很方便；這座城市是自駕暢遊拉普蘭內陸的據點。`,
   stayTypes: [
-    '克米河與奧納斯河畔的原木小屋。可住4–8人，桑拿、壁爐、開闊河景。',
-    '聖誕老人村周邊的玻璃極光別墅。為北極圈體驗量身打造，臥室設有觀天視角。',
-    '市中心的設計師公寓。步行可達餐廳，作為單日探險出發的基地。',
-    'Ounasvaara山麓木屋。冬季滑入式、夏季有腳踏車道，距市中心五分鐘即享適合極光的地平線。',
+    '克米河與奧納斯河畔的原木小屋，可住4–8人，有桑拿、壁爐與開闊河景。',
+    '聖誕老人村周邊的玻璃極光別墅，專為北極圈體驗打造，在臥室就能仰望天空。',
+    '市中心的設計師公寓，步行可達餐廳，適合當作單日活動行程的據點。',
+    'Ounasvaara山麓的木屋，冬季可滑雪直達，夏季有腳踏車道，距市中心五分鐘就有開闊視野可看極光。',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: '芬蘭數一數二的滑雪村，北行2小時。' },
@@ -848,7 +848,7 @@ const zhCN: DestinationBody = {
     { mode: 'plane', label: '從羅瓦涅米機場(RVN)出發', detail: '全年都有赫爾辛基航班，冬季還有倫敦、巴黎、巴塞隆納和馬德里航班。距市中心10公里，約15分鐘。' },
     { mode: 'bus', label: 'RVN機場巴士', detail: '單程8歐元，到市中心約15分鐘。巴士配合9:00至21:00之間的航班，其他時間需搭計程車。' },
     { mode: 'car', label: '計程車至市中心', detail: '一至四人約35–42歐元。有些飯店會安排接送，訂房時可以詢問。' },
-    { mode: 'train', label: '赫爾辛基。羅瓦涅米臥鋪', detail: '從赫爾辛基出發的芬蘭國鐵（VR）夜車，獨立臥鋪包廂59歐元起。價格涵蓋整間包廂，汽車車位49歐元起。' },
+    { mode: 'train', label: '赫爾辛基–羅瓦涅米臥鋪夜車', detail: '從赫爾辛基出發的芬蘭國鐵（VR）夜車，獨立臥鋪包廂59歐元起。價格涵蓋整間包廂，汽車車位49歐元起。' },
   ],
   carRental: {
     href: CARS_FOR('zh-CN').fromRovaniemi,
@@ -858,9 +858,9 @@ const zhCN: DestinationBody = {
   },
   dayPlan: [
     { day: '01', title: '抵達 · 聖誕老人村', body: 'RVN距市中心10公里。放下行李，直奔聖誕老人村（全年開放）。跨越北極圈線，寄出明信片。在市內Nili用晚餐。' },
-    { day: '02', title: '哈士奇 + 冰漂', body: '前往Apukka或附近農場參加哈士奇探險（提前預訂）。下午在奧納斯河進行乾衣冰漂。出奇暖和、完全寂靜。在Ounasvaara山等候極光時段。' },
+    { day: '02', title: '哈士奇 + 冰水漂浮', body: '前往Apukka或附近農場參加哈士奇雪橇之旅（提前預訂）。下午穿上防寒乾式衣，在奧納斯河的冰水中漂浮，出奇暖和、完全寂靜。晚上在Ounasvaara山等候極光。' },
     { day: '03', title: 'Arktikum + 城市文化', body: '在Arktikum待半天，然後在市區吃午餐。下午自由活動。冬季還有時間到26公里外的萊赫托耶爾維，白天參觀那裡的冰雪飯店。' },
-    { day: '04', title: '悠閒晨光 · 繼續行程', body: '最後一次桑拿、市內早餐。從RVN返航，或租車北行2小時前往Levi開啟下一段。' },
+    { day: '04', title: '悠閒晨光 · 繼續行程', body: '最後一次桑拿、市內早餐。從RVN搭機返家，或租車北行2小時前往萊維，展開後半段旅程。' },
   ],
   heroH1: '羅瓦涅米住宿',
   seoTitle: '羅瓦涅米住宿，飯店依地區整理',
@@ -876,27 +876,27 @@ Här finns restauranger, vetenskapscentret och museet Arktikum samt ett bibliote
     { label: 'Närmaste flygplats', value: 'RVN 10 min' },
     { label: 'Invånare', value: 'ca 66 000' },
     { label: 'Polcirkeln', value: '8 km från centrum' },
-    { label: 'Santa Claus Village', value: 'Öppet året runt' },
+    { label: 'Jultomtens by', value: 'Öppet året runt' },
   ],
   highlights: [
-    { title: 'Santa Claus Village på polcirkeln', body: 'En vit linje visar var polcirkeln korsar torget. Tomten tar emot besökare varje dag året runt.' },
+    { title: 'Jultomtens by på polcirkeln', body: 'En vit linje visar var polcirkeln korsar torget. Tomten tar emot besökare varje dag året runt.' },
     { title: 'Museet Arktikum', body: 'Ett vetenskapscentrum och Lapplands landskapsmuseum i samma byggnad på Ounasjokis strand. Du känner igen den på den 172 meter långa glaskorridoren som pekar mot norr.' },
     { title: 'Ranua djurpark', body: '80 km söderut. Parken har omkring 50 nordliga och arktiska djurarter, bland annat isbjörnar, järvar och lodjur.' },
     { title: 'Ounasvaara, alldeles intill staden', body: 'Skidbackar, längdspår och på sommaren en cykelpark, omkring 10 minuter med bil från centrum. Från utsiktsplatsen kan du också spana efter norrsken.' },
     { title: 'Flygförbindelser', body: 'Rovaniemi flygplats har Lapplands största linjenät på vintern. Då går det direkta reguljärflyg från upp till 36 flygplatser utomlands, bland annat London, Paris, Frankfurt och Wien.' },
-    { title: 'Stugbälten längs älven', body: 'Vid Kemijoki och på Ounasvaara har du 15 minuter till restauranger och butiker. Mörkast är himlen längre bort från stadens ljus.' },
+    { title: 'Stugområden längs älvarna', body: 'Vid Kemijoki och på Ounasvaara har du 15 minuter till restauranger och butiker. Mörkast är himlen längre bort från stadens ljus.' },
   ],
   whenToGo: `Norrsken kan du se från september till slutet av mars. Mörkast och kallast är det från november till februari.
 Rovaniemi har ingen riktig polarnatt. Även kring jul är solen uppe ett par timmar, och dagen är en enda lång blå skymning.
 I juni och början av juli går solen inte ner. Det är tiden för båtturer på älven och forsränning.`,
-  howToGet: `Flyg till Rovaniemi (RVN), Lapplands bäst förbundna flygplats.
+  howToGet: `Flyg till Rovaniemi (RVN), flygplatsen med de bästa förbindelserna i Lappland.
 Finska statsjärnvägarna kör nattåg från Helsingfors med bilvagn direkt till Rovaniemi station.
-Hyrbil för vidare färd är enkelt; staden är den logistiska basen för bilresor i Lapplands inland.`,
+Det är lätt att hyra bil för resan vidare, och staden är en bra utgångspunkt för bilresor i Lapplands inland.`,
   stayTypes: [
     'Timmerstugor vid Kemijoki och Ounasjoki, 4–8 gäster, bastu, öppen spis och fri utsikt över älven.',
-    'Norrskensvillor i glas runt Santa Claus Village, byggda för polcirkelupplevelsen, med sovrum där du ser himlen.',
-    'Designlägenheter i centrum, gångavstånd till restaurangerna, en bas för safariprogram i dagsutflyktsformat.',
-    'Stugor på Ounasvaaras sidor, ski in på vintern, cykelleder på sommaren och en horisont för norrsken fem minuter från centrum.',
+    'Norrskensvillor i glas runt Jultomtens by, byggda för polcirkelupplevelsen, med sovrum där du ser himlen.',
+    'Designlägenheter i centrum, gångavstånd till restaurangerna, en bra bas för safarier som dagsutflykter.',
+    'Stugor på Ounasvaaras sidor, ski in på vintern, cykelleder på sommaren och fri, mörk utsikt för norrsken fem minuter från centrum.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'En av Finlands största skidbyar, 2 timmar norrut.' },
@@ -914,7 +914,7 @@ Hyrbil för vidare färd är enkelt; staden är den logistiska basen för bilres
     { mode: 'plane', label: 'Från Rovaniemi flygplats (RVN)', detail: 'Flyg från Helsingfors året runt, på vintern även från London, Paris, Barcelona och Madrid. Centrum ligger 10 km bort, ungefär 15 minuter.' },
     { mode: 'bus', label: 'Flygbussen från RVN', detail: '8 € enkel resa, ungefär 15 minuter till centrum. Bussen möter flygen mellan kl. 9 och 21. Övriga tider behöver du ta taxi.' },
     { mode: 'car', label: 'Taxi till centrum', detail: 'Cirka 35–42 € för en till fyra personer. En del hotell ordnar transfer, så fråga när du bokar.' },
-    { mode: 'train', label: 'Sovvagn Helsingfors–Rovaniemi', detail: 'Nattåg med VR från Helsingfors, egen sovkupé från 59 €. Priset gäller hela kupén, och en bilplats kostar från 49 €.' },
+    { mode: 'train', label: 'Nattåg Helsingfors–Rovaniemi', detail: 'Nattåg med VR från Helsingfors, egen sovkupé från 59 €. Priset gäller hela kupén, och en bilplats kostar från 49 €.' },
   ],
   carRental: {
     href: CARS_FOR('sv').fromRovaniemi,
@@ -924,7 +924,7 @@ Hyrbil för vidare färd är enkelt; staden är den logistiska basen för bilres
   },
   dayPlan: [
     { day: '01', title: 'Ankomst · Jultomtens by', body: 'RVN ligger 10 km från staden. Lämna väskorna och åk direkt till Jultomtens by (öppet året runt). Kliv över polcirkellinjen och posta ett kort. Middag i stan på Nili.' },
-    { day: '02', title: 'Hundspann + isflytning', body: 'Apukka eller en gård i närheten för en hundspannssafari (boka i förväg). På eftermiddagen isflytning i torrdräkt på Ounasjoki, förvånansvärt varmt och helt tyst. Norrskensfönster från Ounasvaara.' },
+    { day: '02', title: 'Hundspann + isflytning', body: 'Apukka eller en gård i närheten för en hundspannssafari (boka i förväg). På eftermiddagen isflytning i torrdräkt på Ounasjoki, förvånansvärt varmt och helt tyst. Chans att se norrsken från Ounasvaara.' },
     { day: '03', title: 'Arktikum + stadens kultur', body: 'En halvdag på Arktikum och lunch i stan. Eftermiddagen är fri, och på vintern hinner du med ett dagsbesök på snöhotellet i Lehtojärvi, 26 km bort.' },
     { day: '04', title: 'Långsam morgon · vidare', body: 'Sista bastun, frukost i stan. Antingen flyger du hem från RVN eller hyr bil och kör 2 timmar norrut till Levi för en andra etapp.' },
   ],

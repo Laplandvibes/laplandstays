@@ -22,7 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Lappland-Unterkünfte · Finnland',
     h1: 'Unterkünfte in Lappland',
-    lead: 'Glasiglus unter dem Polarlicht, Polarlicht-Blockhütten im Kiefernwald mit eigener Sauna und Lappland-Hotels mitten im Dorf.',
+    lead: 'Ein Glasiglu, in dem Sie das Polarlicht vom Kissen aus sehen, eine Blockhütte mit eigener Sauna direkt am See oder ein richtiges Hotel mitten im Dorf.',
     leadSummer: 'Seehütten unter der Mitternachtssonne mit eigener Sauna, Blockhütten am Fluss in den grünen Fjälls oder ein richtiges Hotel mitten im Dorf.',
     disclosure: 'Diese Seite enthält Partnerlinks. Wenn Sie darüber buchen, erhält LaplandStays möglicherweise eine Provision ohne Mehrkosten für Sie.',
     alt: "Ein Blockhaus mit erleuchteten Fenstern, grünes Polarlicht am Sternenhimmel und ein verschneiter Hof am Rand eines Kiefernwalds",
@@ -46,7 +46,7 @@ const copy: ChromeCopy = {
     skiResorts: 'Skigebiete',
   },
   mobileStickyCta: {
-    headline: 'Geprüfte Lappland-Hütten & Iglus',
+    headline: 'Lappland-Hütten & Iglus',
     cta: 'Jetzt buchen',
   },
   newsletter: {
@@ -63,7 +63,7 @@ const copy: ChromeCopy = {
     privacyLink: 'Datenschutzerklärung',
     benefits: [
       { title: 'Polarlicht-Saison', body: 'Wann die Polarlicht-Saison ihren Höhepunkt hat, wie man die Kp-Prognose liest und welche Monate unter dem Glasdach am dunkelsten sind.' },
-      { title: 'Iglu-Buchungsfenster', body: 'Wann Kakslauttanen, Levin Iglut, Star Arctic und Aurora Village ihre Saison üblicherweise öffnen und welche Nächte zuerst vergriffen sind.' },
+      { title: 'Wann Iglus buchbar sind', body: 'Wann Kakslauttanen, Levin Iglut, Star Arctic und Aurora Village ihre Saison üblicherweise eröffnen und welche Nächte zuerst ausgebucht sind.' },
       { title: 'Planungshilfe', body: 'Wann Sie kommen sollten, was Sie zuerst buchen und was Sie getrost auslassen können, erzählt wie unter Freunden, geschrieben aus Finnland.' },
       { title: 'Partner-Empfehlungen', body: 'Wir heben die Saisonangebote unserer Partner hervor, wenn es sie gibt.' },
     ],

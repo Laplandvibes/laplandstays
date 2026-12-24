@@ -31,7 +31,7 @@ const copy: PageCopy = {
       },
       {
         title: 'Il silenzio',
-        body: "Scenda dal portico e sarà nella neve, sotto le stelle, spesso con l'aurora sopra la testa. Niente corridoi, niente hall, niente altri ospiti. Quel silenzio è esattamente il punto.",
+        body: "Scenda dal portico e sarà nella neve, sotto le stelle, spesso con l'aurora sopra la testa. Niente corridoi, niente hall, niente altri ospiti. È proprio quel silenzio che si viene a cercare.",
       },
     ],
 
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       {
         name: 'Levi',
         tagline: 'La stazione con tutti i servizi',
-        body: "La stazione sciistica più frequentata della Finlandia, con lo slalom di Coppa del Mondo ogni novembre e un paese dove ristoranti, noleggi e punti di ritrovo dei safari sono raggiungibili a piedi. Gli chalet circondano il fjäll: può scegliere tra posizioni ski-in vicino alla cabinovia e lotti più tranquilli a qualche chilometro.",
+        body: "Una delle stazioni sciistiche più frequentate della Finlandia, con lo slalom di Coppa del Mondo ogni novembre e un paese dove ristoranti, noleggi e punti di ritrovo dei safari sono raggiungibili a piedi. Gli chalet circondano il fjäll, quindi può scegliere tra posizioni sulle piste vicino alla cabinovia e zone più tranquille a qualche chilometro.",
         bullets: [
           'Ideale per: chi viene per la prima volta e gruppi che vogliono ristoranti e vita serale vicino allo chalet',
           'Servizi del paese a piedi dalle zone chalet più vicine',
@@ -72,7 +72,7 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'La stagione comincia a ottobre',
-        body: "Ruka apre a ottobre e si scia fino a maggio, una delle stagioni più lunghe della Finlandia, e il compatto villaggio ai piedi delle piste tiene tutto vicino. Sotto il fjäll, la zona dei laghi di Kuusamo è classico territorio da chalet, con il parco nazionale di Oulanka e il sentiero Karhunkierros nei dintorni per i giorni senza sci.",
+        body: "Ruka apre a ottobre e si scia fino a maggio, una delle stagioni più lunghe della Finlandia, e nel compatto villaggio ai piedi delle piste è tutto vicino. Sotto il fjäll, la zona dei laghi di Kuusamo è classico territorio da chalet, con il parco nazionale di Oulanka e il sentiero Karhunkierros nei dintorni per i giorni senza sci.",
         bullets: [
           'Ideale per: sciare a inizio e fine stagione, escursioni nella ruska autunnale, pescatori',
           "L'aeroporto di Kuusamo è a circa 30 minuti dalle piste",
@@ -103,7 +103,7 @@ const copy: PageCopy = {
       "Tipo di sauna: a legna è l'esperienza completa, elettrica quella di tutti i giorni",
       'Biancheria e pulizia finale: spesso a parte, le aggiunga prima di confrontare i totali',
       'Distanza da piste, anelli da fondo e negozio di alimentari più vicino, in chilometri e non in aggettivi',
-      'Camino e legna: di solito inclusi, ma verifichi se per Lei è importante',
+      'Camino e legna: di solito inclusi, ma lo verifichi, se per Lei è importante',
       'Accesso stradale invernale e parcheggio, soprattutto per gli chalet fuori dai paesi',
     ],
     knowTitle: 'Buono a sapersi',
@@ -120,7 +120,7 @@ const copy: PageCopy = {
     seasonLead: 'Non esiste una stagione sbagliata per un mökki, solo stagioni diverse:',
     seasons: [
       { period: 'Da dicembre a marzo', body: "Pieno inverno. A dicembre le piste da discesa e da fondo aprono man mano che la neve lo permette, e le notti sono abbastanza buie per vedere l'aurora. Gli chalet sono molto richiesti, quindi prenoti presto se vuole poter scegliere." },
-      { period: 'Aprile', body: 'Sci primaverile: giornate lunghe, neve compatta e clima da occhiali da sole in terrazza. I locali lo chiamano il segreto meglio custodito dell\'anno sciistico.' },
+      { period: 'Aprile', body: 'Sci primaverile: giornate lunghe, neve compatta e clima da occhiali da sole in terrazza. La gente del posto lo chiama il segreto meglio custodito dell\'anno sciistico.' },
       { period: 'Da giugno ad agosto', body: 'Luce estiva: escursioni, pesca e nuotate dal pontile dello chalet. Il sole di mezzanotte dura fino a metà luglio e le serate restano chiare fino ad agosto inoltrato. Gli chalet in riva al lago danno il meglio di sé.' },
       { period: 'Da settembre a ottobre', body: "La ruska, la stagione dei colori autunnali: i fjäll si tingono di rosso e oro, l'aria è tersa e le prime aurore tornano nei cieli bui." },
     ],
@@ -133,7 +133,7 @@ const copy: PageCopy = {
     showcase: {
       eyebrow: 'Chalet disponibili nelle località sciistiche',
       h2: 'Il Suo chalet, la Sua sauna, per tutta la settimana',
-      lead: 'Chalet in legno e appartamenti sulle piste con posto per tutto il gruppo. La selezione si aggiorna ogni giorno dall’offerta Lomarengas; apra un chalet per vedere le settimane libere e il prezzo della Sua settimana.',
+      lead: 'Chalet in legno e appartamenti sulle piste con posto per tutto il gruppo. La selezione si aggiorna ogni giorno dall’offerta Lomarengas; apra uno chalet per vedere le settimane libere e il prezzo della Sua settimana.',
       weekFrom: 'settimana da {price} €',
       guestsLabel: 'persone',
       bedroomsLabel: 'camere da letto',

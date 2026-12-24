@@ -84,7 +84,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Inari chez Lomarengas. Le village d’Inari, Ivalo et le reste de la commune, avec distance, capacité, chambres et surface de chaque chalet.',
       },
       h1: 'Chalets à Inari',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village d’Inari ou d’Ivalo, et {far} autres plus loin, dans la nature sauvage et les villages de la plus grande commune de Finlande par sa superficie. Le village d’Inari, au bord du lac Inari, abrite le musée sami Siida ; l’aéroport d’Ivalo est le plus septentrional de Finlande. Saariselkä a sa propre page. Chaque fiche indique la distance jusqu’au village d’Inari ou jusqu’à Ivalo, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village d’Inari ou d’Ivalo, et {far} autres plus loin, dans la nature sauvage et les villages de la plus grande commune de Finlande par sa superficie. Le village d’Inari, au bord du lac Inari, abrite le musée sámi Siida ; l’aéroport d’Ivalo est le plus septentrional de Finlande. Saariselkä a sa propre page. Chaque fiche indique la distance jusqu’au village d’Inari ou jusqu’à Ivalo, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Village d’Inari, Ivalo et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour du village d’Inari ou d’Ivalo.',

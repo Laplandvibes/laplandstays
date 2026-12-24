@@ -13,9 +13,9 @@ const copy: PriceGuideCopy = {
       ctaLabel: 'Trova igloo di vetro',
     },
     {
-      name: "Baite per l'aurora boreale",
+      name: "Chalet per l'aurora boreale",
       examples: ['Apukka Resort', 'Arctic TreeHouse Hotel', 'Arctic SnowHotel & Glass Igloos'],
-      ctaLabel: "Trova baite per l'aurora",
+      ctaLabel: "Trova chalet per l'aurora",
     },
     {
       name: 'Hotel di neve e ghiaccio',
@@ -28,9 +28,9 @@ const copy: PriceGuideCopy = {
       ctaLabel: 'Trova lodge',
     },
     {
-      name: 'Hotel e catene di baite della Lapponia',
-      examples: ['Lapland Hotels (più resort)', 'Harriniva (Muonio)'],
-      ctaLabel: 'Trova hotel e baite',
+      name: 'Hotel e catene di chalet della Lapponia',
+      examples: ['Lapland Hotels (più località)', 'Harriniva (Muonio)'],
+      ctaLabel: 'Trova hotel e chalet',
     },
   ],
   tip: {

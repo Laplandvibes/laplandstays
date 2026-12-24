@@ -62,7 +62,7 @@ const copy: PageCopy = {
     "ctaH2": "Klaar wanneer u dat bent",
     "ctaLead": "Begin met de bestemming die bij uw reis past, of vergelijk de vier soorten verblijf.",
     "ctaPrimary": "Accommodatietypes bekijken",
-    "ctaSecondary": "Wanneer te gaan"
+    "ctaSecondary": "Beste reistijd"
   }
 }
 

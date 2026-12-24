@@ -14,12 +14,12 @@ const copy: PageCopy = {
     lead: "Vos propres murs en rondins, votre propre sauna, et personne au-dessus, en dessous ou derrière la cloison.",
 
     whyEyebrow: 'Pourquoi un chalet',
-    whyH2: "Ce qu'un mökki vous offre et qu'un hôtel ne peut pas",
-    whyLead: 'Le mökki est le chalet de vacances finlandais, et il vient avec ses propres rituels. Quatre raisons pour lesquelles il bat une chambre d\'hôtel pour une semaine dans le nord :',
+    whyH2: "Ce qu'un mökki vous offre et qu'un hôtel ne peut pas vous offrir",
+    whyLead: 'Le mökki est le chalet de vacances finlandais, et il a ses propres rituels. Quatre raisons de le préférer à une chambre d\'hôtel pour une semaine dans le nord :',
     whyCards: [
       {
         title: 'Votre propre sauna',
-        body: 'La plupart des chalets de location comprennent un sauna privé, et dans les meilleurs il est chauffé au bois. Ski, sauna, dîner, veille aux aurores : voilà le rythme quotidien d\'une semaine en chalet finlandais.',
+        body: 'La plupart des chalets de location comprennent un sauna privé, et dans les meilleurs il est chauffé au bois. Ski, sauna, dîner, observation des aurores : voilà le rythme quotidien d\'une semaine en chalet finlandais.',
       },
       {
         title: 'De la place pour tout le groupe',
@@ -27,7 +27,7 @@ const copy: PageCopy = {
       },
       {
         title: 'Votre propre cuisine',
-        body: "Les prix des restaurants de station s'accumulent vite sur une semaine. Une cuisine de chalet, ce sont des petits-déjeuners tranquilles, des pique-niques pour les pistes et une grande course au supermarché du village.",
+        body: "L'addition des restaurants de station grimpe vite en une semaine. Une cuisine de chalet, ce sont des petits-déjeuners tranquilles, des pique-niques pour les pistes et un seul grand ravitaillement au supermarché du village.",
       },
       {
         title: 'Le silence',
@@ -43,12 +43,12 @@ const copy: PageCopy = {
 
     areasEyebrow: 'Les quatre classiques',
     areasH2: 'Levi, Ylläs, Ruka ou Saariselkä ?',
-    areasLead: "Les quatre offrent pistes, pistes de fond et chalets à quelques minutes en voiture d'un village. La différence, c'est l'ambiance : quelle dose de village voulez-vous devant la porte du chalet.",
+    areasLead: "Les quatre offrent des pistes de ski, des pistes de fond et des chalets à quelques minutes en voiture d'un village. La différence, c'est l'ambiance et la dose de village que vous voulez devant la porte du chalet.",
     areas: [
       {
         name: 'Levi',
         tagline: 'La station tout confort',
-        body: "La station de ski la plus fréquentée de Finlande, avec le slalom de Coupe du monde chaque novembre et un village où restaurants, boutiques de location et départs de safaris sont accessibles à pied. Les chalets entourent le fjäll : vous pouvez choisir entre un emplacement ski-in près de la télécabine et des parcelles plus calmes à quelques kilomètres.",
+        body: "L'une des stations de ski les plus fréquentées de Finlande, avec le slalom de Coupe du monde chaque novembre et un village où restaurants, boutiques de location et départs de safaris sont accessibles à pied. Les chalets entourent le fjäll, vous pouvez donc choisir entre un emplacement skis aux pieds près de la télécabine et des coins plus calmes à quelques kilomètres.",
         bullets: [
           "Idéal pour : les premières visites et les groupes qui veulent restaurants et vie nocturne près du chalet",
           'Les services du village à pied depuis les zones de chalets les plus proches',
@@ -72,7 +72,7 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'La saison commence en octobre',
-        body: "Ruka ouvre en octobre et se skie jusqu'en mai, l'une des plus longues saisons de Finlande, et son village compact au pied des pistes garde tout à portée. En contrebas du fjäll, le pays des lacs de Kuusamo est un terrain de chalets classique, avec le parc national d'Oulanka et le sentier Karhunkierros à proximité pour les jours sans ski.",
+        body: "Ruka ouvre en octobre et on y skie jusqu'en mai, l'une des plus longues saisons de Finlande, et dans son village compact au pied des pistes, tout est à portée de main. En contrebas du fjäll, le pays des lacs de Kuusamo est une région traditionnelle de chalets, avec le parc national d'Oulanka et le sentier Karhunkierros à proximité pour les jours sans ski.",
         bullets: [
           'Idéal pour : le ski en début et fin de saison, les randonnées de la ruska en automne, les pêcheurs',
           "L'aéroport de Kuusamo est à environ 30 minutes des pistes",
@@ -103,7 +103,7 @@ const copy: PageCopy = {
       "Le type de sauna : au bois, c'est l'expérience complète ; électrique, la version quotidienne",
       'Linge de lit et ménage final : souvent facturés à part, ajoutez-les avant de comparer les totaux',
       "La distance jusqu'aux pistes, aux pistes de fond et à l'épicerie la plus proche, en kilomètres et non en adjectifs",
-      "Cheminée et bois de chauffage : généralement inclus, mais confirmez si c'est important pour vous",
+      "Cheminée et bois de chauffage : généralement inclus, mais vérifiez-le si vous y tenez",
       "L'accès routier en hiver et le stationnement, surtout pour les chalets hors des villages",
     ],
     knowTitle: 'Bon à savoir',

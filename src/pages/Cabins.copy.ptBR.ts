@@ -10,7 +10,7 @@ const copy: PageCopy = {
     adNotice: 'Contém links publicitários · Parceria com a Lomarengas',
     eyebrow: 'Férias em cabana',
     h1: 'Cabanas na Lapônia',
-    heroAlt: "Uma cabana de troncos de refúgio na neve profunda sob um céu azul na região selvagem de Käsivarsi, Lapônia finlandesa",
+    heroAlt: "Uma cabana de troncos na neve profunda sob um céu azul, na região selvagem de Käsivarsi, Lapônia finlandesa",
     lead: 'Suas próprias paredes de troncos, sua própria sauna e ninguém em cima, embaixo ou do outro lado da parede.',
 
     whyEyebrow: 'Por que uma cabana',
@@ -19,19 +19,19 @@ const copy: PageCopy = {
     whyCards: [
       {
         title: 'Sua própria sauna',
-        body: 'A maioria das cabanas de aluguel inclui sauna privativa, e nas melhores ela é aquecida a lenha. Esqui, sauna, jantar e vigília da aurora: esse é o ritmo diário de uma semana de cabana finlandesa.',
+        body: 'A maioria das cabanas de aluguel inclui sauna privativa, e nas melhores ela é aquecida a lenha. Esqui, sauna, jantar e olhos no céu à espera da aurora, esse é o ritmo diário de uma semana de cabana finlandesa.',
       },
       {
         title: 'Espaço para o grupo todo',
-        body: 'As cabanas acomodam de duas a doze pessoas ou mais. Uma cozinha, uma lareira e uma conta dividida entre amigos costumam valer mais que três ou quatro quartos de hotel.',
+        body: 'As cabanas acomodam de duas a doze pessoas ou mais. Uma cozinha, uma lareira e uma conta dividida entre amigos costumam compensar mais que três ou quatro quartos de hotel.',
       },
       {
         title: 'Sua própria cozinha',
-        body: 'Os preços dos restaurantes de estação se acumulam rápido em uma semana. Uma cozinha de cabana significa cafés da manhã sem pressa, lanches para as pistas e uma grande compra no supermercado do vilarejo.',
+        body: 'Comer a semana toda nos restaurantes da estação de esqui sai caro. Com cozinha própria, você tem cafés da manhã sem pressa, lanches para levar às pistas e uma única compra grande no supermercado do vilarejo.',
       },
       {
         title: 'O silêncio',
-        body: 'Desça da varanda e você está na neve, sob as estrelas, muitas vezes com a aurora acima. Sem corredores, sem lobby, sem outros hóspedes. Esse silêncio é exatamente o objetivo.',
+        body: 'Desça da varanda e você está na neve, sob as estrelas, muitas vezes com a aurora no céu. Sem corredores, sem lobby, sem outros hóspedes. Esse silêncio é exatamente o objetivo.',
       },
     ],
 
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       {
         name: 'Levi',
         tagline: 'A estação completa',
-        body: 'A estação de esqui mais movimentada da Finlândia, com o slalom da Copa do Mundo todo novembro e um vilarejo onde restaurantes, lojas de aluguel e pontos de saída de safáris ficam a pé. As cabanas cercam o fjäll, então dá para escolher entre locais ski-in perto da gôndola e terrenos mais tranquilos a alguns quilômetros.',
+        body: 'Uma das estações de esqui mais movimentadas da Finlândia, com o slalom da Copa do Mundo todo novembro e um vilarejo onde dá para ir a pé a restaurantes, lojas de aluguel e pontos de saída de safáris. As cabanas cercam o fjäll, então dá para escolher entre as que ficam ao pé das pistas, perto da gôndola, e outras mais tranquilas a alguns quilômetros.',
         bullets: [
           'Ideal para: quem vem pela primeira vez e grupos que querem restaurantes e vida noturna perto da cabana',
           'Serviços do vilarejo a pé a partir das áreas de cabanas mais próximas',
@@ -60,7 +60,7 @@ const copy: PageCopy = {
       {
         name: 'Ylläs',
         tagline: 'A terra tranquila dos fjäll',
-        body: 'As pistas mais longas da Finlândia em um único fjäll, dois vilarejos discretos (Äkäslompolo e Ylläsjärvi) ao pé dele e o parque nacional Pallas-Yllästunturi começando na borda da rede de trilhas. A vida de cabana aqui é mais esquiar desde a porta e menos après-ski.',
+        body: 'As pistas mais longas da Finlândia em um único fjäll, dois vilarejos discretos (Äkäslompolo e Ylläsjärvi) ao pé dele e o parque nacional Pallas-Yllästunturi começando na borda da rede de trilhas. A vida de cabana aqui é mais esquiar a partir da porta e menos après-ski.',
         bullets: [
           'Ideal para: esquiadores cross-country, famílias e alérgicos a multidão',
           'Dois vilarejos significam lojas e restaurantes sem o agito de estação',
@@ -86,7 +86,7 @@ const copy: PageCopy = {
         tagline: 'A base de auroras do extremo norte',
         body: 'O mais setentrional dos quatro, a cerca de 68°N. A aurora aparece em cerca de uma a cada duas noites de céu limpo, com a mesma frequência que em Levi e Ylläs e cerca do dobro da de Kuusamo. O vilarejo é compacto, e o Parque Nacional Urho Kekkonen começa logo atrás. A leste, os fjäll seguem por dezenas de quilômetros sem uma única estrada.',
         bullets: [
-          'Ideal para: caçadores de aurora, fãs de caminhada com raquetes e natureza selvagem, segundas visitas',
+          'Ideal para: caçadores de aurora, fãs de caminhada com raquetes e natureza selvagem e quem vem pela segunda vez',
           'O aeroporto de Ivalo fica a uns 25 minutos',
           'O topo do Kaunispää e a pista de trenó mais longa da Finlândia ficam logo acima do vilarejo',
         ],
@@ -97,7 +97,7 @@ const copy: PageCopy = {
 
     practicalEyebrow: 'Antes de reservar',
     practicalH2: 'Como ler um anúncio de cabana',
-    practicalLead: 'Os anúncios de cabana finlandeses são honestos, mas econômicos nas palavras. Estes são os detalhes que valem conferir antes de fechar uma semana:',
+    practicalLead: 'Os anúncios de cabana finlandeses são honestos, mas econômicos nas palavras. Estes são os detalhes que vale a pena conferir antes de fechar uma semana:',
     checkTitle: 'Confira no anúncio',
     checkList: [
       'Tipo de sauna: a lenha é a experiência completa, elétrica é a do dia a dia',
@@ -131,7 +131,7 @@ const copy: PageCopy = {
     ctaSecondary: 'Quando ir',
 
     showcase: {
-      eyebrow: 'Cabanas disponíveis nas estações',
+      eyebrow: 'Cabanas disponíveis nas estações de esqui',
       h2: 'Sua cabana, sua sauna, a semana inteira',
       lead: 'Cabanas de troncos e apartamentos ao pé das pistas com espaço para o grupo todo. A seleção é atualizada todos os dias a partir das ofertas da Lomarengas; abra uma cabana para ver as semanas livres e o preço da sua semana.',
       weekFrom: 'semana a partir de € {price}',

@@ -1,16 +1,16 @@
 import type { Copy } from './DestinationPage.copy.types'
 
 const copy: Copy = {
-    breadcrumbHome: 'Start',
+    breadcrumbHome: 'Home',
     overviewEyebrow: 'Overzicht',
     overviewH2: (n: string) => `Waarom verblijven in ${n}`,
     seePricesIn: (n: string) => `Prijzen in ${n} bekijken`,
     highlightsEyebrow: 'Wat het bijzonder maakt',
     highlightsH2: (n: string) => `Hoogtepunten van ${n}`,
-    whenToGoEyebrow: 'Wanneer te gaan',
+    whenToGoEyebrow: 'Beste reistijd',
     whenToGoH2: (n: string) => `Beste reistijd voor ${n}`,
     seasonsH3: 'Seizoenen',
-    gettingThereEyebrow: 'Heenreis',
+    gettingThereEyebrow: 'Bereikbaarheid',
     travelH3: 'Reizen',
     staysInEyebrow: (n: string) => `Verblijven in ${n}`,
     whatToBookH2: 'Wat u kunt boeken',

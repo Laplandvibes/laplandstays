@@ -7,16 +7,16 @@ const en: DestinationBody = {
 
 The village is small, and its hotels, restaurants and ski slope are close to each other. There are also cabins and glass igloos along the road to Ivalo and on the edge of the national park. By day you can set off on a husky ride from the village, and in the evening watch the northern lights after your own sauna.`,
   facts: [
-    { label: 'UKK National Park', value: '2,550 km²' },
+    { label: 'Urho Kekkonen NP', value: '2,550 km²' },
     { label: 'Fell viewpoint', value: 'Kaunispää' },
     { label: 'Aurora nights', value: '~200/yr' },
     { label: 'Nearest airport', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'UKK National Park on your doorstep', body: "Urho Kekkonen National Park is the second largest in Finland. There are about 200 km of marked trails around Saariselkä and Kiilopää. Further out in the wilderness the trails are not marked, and you need a map and compass." },
-    { title: 'Kaunispää fell viewpoint', body: 'The fell above the village has a road and lift to the top. Clear-horizon aurora viewing and summer midnight-sun panoramas.' },
-    { title: 'Husky and reindeer kennels', body: 'Within about 20 minutes of the village there are farms that run rides of a couple of hours or half a day.' },
-    { title: 'Aurora density', body: 'At this latitude the aurora oval passes overhead more often than at more southern destinations, you see the lights far more often than further south.' },
+    { title: 'Urho Kekkonen National Park on your doorstep', body: "Urho Kekkonen National Park is the second largest in Finland. There are about 200 km of marked trails around Saariselkä and Kiilopää. Further out in the wilderness the trails are not marked, and you need a map and compass." },
+    { title: 'Kaunispää fell viewpoint', body: 'The fell above the village has a road and lift to the top. An open horizon for the northern lights, and wide views under the midnight sun in summer.' },
+    { title: 'Husky kennels and reindeer farms', body: 'Within about 20 minutes of the village there are farms that run rides of a couple of hours or half a day.' },
+    { title: 'Northern lights more often', body: 'The zone where the northern lights are most common passes over this latitude, so you see them far more often than further south.' },
     { title: 'Tankavaara gold village', body: 'A 30-minute drive south: the actual gold-prospecting heritage of Lapland, with panning courses and the Gold Museum.' },
     { title: '200 km of ski tracks', body: 'There are 200 km of maintained ski tracks around Saariselkä, Kiilopää and Kakslauttanen, so there is plenty of room.' },
   ],
@@ -24,8 +24,8 @@ The village is small, and its hotels, restaurants and ski slope are close to eac
 December to March is full winter. In December the days are short and blue, and in March the sun already shines for a long time.
 The nightless night lasts from late May to about 20 July. July and August are for hiking and canoeing, and by September the mosquitoes are gone.`,
   howToGet: `Fly into Ivalo (IVL), 25 min transfer. Daily flights from Helsinki, seasonal direct routes from UK and Central Europe.
-From Helsinki by overnight train to Rovaniemi + 3 hr drive, or direct charter flights in winter.
-Car rental recommended, the best dark-sky cabin roads are a short drive from the village core.`,
+Another option is the overnight train from Helsinki to Rovaniemi and a three-hour drive from there.
+We recommend renting a car, because the darkest places to stay are a short drive from the village.`,
   stayTypes: [
     'Glass-roofed cabins for 2–4 on the edge of the national park. There are few lights around, so the sky is dark.',
     'Log villas on the Kakslauttanen side, 6–10 guests, private sauna, wood-burning fireplace, full wilderness silence.',
@@ -34,7 +34,7 @@ Car rental recommended, the best dark-sky cabin roads are a short drive from the
   ],
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Further north on the great lake, Sámi heartland.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: "Lapland's capital, Santa Claus Village, more amenities." },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: "Lapland's capital, Santa Claus Village, more services." },
     { name: 'Levi', href: '/destinations/levi', blurb: 'A big ski village that is easy to reach.' },
     { name: 'Glass igloos compared', href: '/glass-igloos', blurb: 'From Kakslauttanen to Levi: 11 glass-igloo resorts by area and airport.' },
   ],
@@ -54,11 +54,11 @@ Car rental recommended, the best dark-sky cabin roads are a short drive from the
     href: CARS_FOR('en').fromIvalo,
     sid: 'destination_saariselka_cars_ivl',
     airport: 'Pickup at Ivalo Airport (IVL)',
-    blurb: '25 min to Saariselkä · useful for the Inari/Lake Inari side-trip',
+    blurb: '25 min to Saariselkä · useful for a side trip to Lake Inari',
   },
   dayPlan: [
-    { day: '01', title: 'Arrive · glass igloo', body: 'IVL afternoon, transfer 30 min south, check into Kakslauttanen / Star Arctic / Muotka. Sauna, dinner, aurora-alarm armed.' },
-    { day: '02', title: 'UKK national park snowshoe', body: 'Half-day guided snowshoe into Urho Kekkonen, gold-panning rivers, dwarf birch ridges. Lunch back at the property, second half free.' },
+    { day: '01', title: 'Arrive · glass igloo', body: 'IVL afternoon, transfer 30 min south, check into Kakslauttanen / Star Arctic / Muotka. Sauna, dinner, aurora alarm on.' },
+    { day: '02', title: 'Snowshoeing in Urho Kekkonen National Park', body: 'A guided half-day snowshoe trip in Urho Kekkonen National Park, past gold-panning rivers and dwarf birch ridges. Lunch back at the hotel and a free afternoon.' },
     { day: '03', title: 'Husky + reindeer day', body: 'A husky safari in the morning and a reindeer ride at a farm in the afternoon. In the evening, the sauna and a dip in the ice hole, and out to look for the northern lights if the sky is clear.' },
     { day: '04', title: 'Slow morning · drive to Inari', body: 'Last igloo morning, drive 50 min north to Lake Inari for a Sámi-culture day at Siida museum. Catch evening flight from IVL or extend by adding an Inari night.' },
   ],
@@ -114,7 +114,7 @@ Vuokra-auto on kätevä, koska pimeimmät mökkipaikat ovat lyhyen ajomatkan pä
     { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Saariselän kylään on 28 km etelään, autolla noin 25 minuuttia.' },
     { mode: 'bus', label: 'Lentokenttäbussi Ivalosta', detail: 'Saariselälle 15 €, Kakslauttaseen 19 € ja Kiilopäälle 20 € suuntaansa. Matka Saariselälle kestää noin 30 minuuttia. Bussi kulkee lentojen mukaan, eikä paikkaa tarvitse varata.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 80–90 € Saariselälle. Kakslauttasessa kuljetus sisältyy vain kalleimpaan iglutyyppiin ja Muotkassa osaan paketeista, joten tarkista asia varatessasi.' },
-    { mode: 'train', label: 'Helsinki–Rovaniemi-makuujuna', detail: 'VR:n yöjuna Rovaniemelle, oma hytti alkaen 59 €. Sieltä on bussilla 3–4 tuntia ja vuokra-autolla kolme. Hitaampi kuin lento Ivaloon.' },
+    { mode: 'train', label: 'Yöjuna Helsinki–Rovaniemi', detail: 'VR:n yöjuna Rovaniemelle, oma hytti alkaen 59 €. Sieltä on bussilla 3–4 tuntia ja vuokra-autolla kolme. Hitaampi kuin lento Ivaloon.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromIvalo,
@@ -139,29 +139,29 @@ const de: DestinationBody = {
 
 Das Dorf ist klein, und Hotels, Restaurants und Skipiste liegen nah beieinander. Hütten und Glasiglus finden Sie auch an der Straße nach Ivalo und am Rand des Nationalparks. Tagsüber können Sie vom Dorf aus zu einer Husky-Tour aufbrechen und abends, nach einem Gang in die eigene Sauna, Polarlichter beobachten.`,
   facts: [
-    { label: 'UKK-National\u00ADpark', value: '2.550 km²' },
+    { label: 'Urho-Kekkonen-Nationalpark', value: '2.550 km²' },
     { label: 'Aussichts\u00ADpunkt', value: 'Kaunispää' },
     { label: 'Polarlicht-Nächte', value: '~200/Jahr' },
     { label: 'Nächster Flughafen', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'UKK-Nationalpark vor der Tür', body: 'Der Urho-Kekkonen-Nationalpark ist der zweitgrößte in Finnland. Rund um Saariselkä und Kiilopää gibt es etwa 200 km markierte Wege. Weiter draußen in der Wildnis sind die Wege nicht markiert, dort brauchen Sie Karte und Kompass.' },
-    { title: 'Aussichtspunkt Fjäll Kaunispää', body: 'Das Fjäll oberhalb des Dorfes hat eine Straße und einen Lift zum Gipfel. Polarlicht-Beobachtung mit klarem Horizont und Sommer-Mitternachtssonnen-Panoramen.' },
+    { title: 'Urho-Kekkonen-Nationalpark vor der Tür', body: 'Der Urho-Kekkonen-Nationalpark ist der zweitgrößte in Finnland. Rund um Saariselkä und Kiilopää gibt es etwa 200 km markierte Wege. Weiter draußen in der Wildnis sind die Wege nicht markiert, dort brauchen Sie Karte und Kompass.' },
+    { title: 'Aussichtspunkt Fjäll Kaunispää', body: 'Das Fjäll oberhalb des Dorfes hat eine Straße und einen Lift zum Gipfel. Freier Horizont für Polarlichter und im Sommer ein weites Panorama unter der Mitternachtssonne.' },
     { title: 'Huskyfarmen und Rentierhöfe', body: 'Im Umkreis von etwa 20 Minuten um das Dorf liegen Farmen, die Fahrten von ein paar Stunden oder einem halben Tag anbieten.' },
-    { title: 'Polarlicht-Dichte', body: 'Auf diesem Breitengrad zieht das Polarlichtoval häufiger direkt über den Kopf als an südlicheren Reisezielen. Entsprechend öfter stehen die Chancen gut.' },
+    { title: 'Öfter Polarlichter', body: 'Auf diesem Breitengrad zieht das Polarlichtoval häufiger direkt über Sie hinweg als an südlicheren Reisezielen. Entsprechend öfter stehen die Chancen gut, Polarlichter zu sehen.' },
     { title: 'Goldgräberdorf Tankavaara', body: '30 Minuten Fahrt südlich: das echte Goldwasch-Erbe Lapplands, mit Goldwaschkursen und dem Goldmuseum.' },
     { title: '200 km Loipen', body: 'Rund um Saariselkä, Kiilopää und Kakslauttanen gibt es 200 km gepflegte Loipen, Platz ist also reichlich vorhanden.' },
   ],
   whenToGo: `Von Ende August bis Anfang April können Sie bei klarem Himmel Polarlichter sehen. Am häufigsten klar ist der Himmel im März.
 Dezember bis März ist tiefer Winter. Im Dezember sind die Tage kurz und blau, im März scheint die Sonne schon viele Stunden am Tag.
 Die Mitternachtssonne scheint von Ende Mai bis etwa zum 20. Juli. Juli und August sind die Zeit zum Wandern und Kanufahren, und im September sind die Mücken verschwunden.`,
-  howToGet: `Fliegen Sie nach Ivalo (IVL), 25 min Transfer. Tägliche Flüge aus Helsinki, saisonale Direktrouten aus dem UK und Mitteleuropa.
-Aus Helsinki Nachtzug nach Rovaniemi + 3 h Fahrt, oder direkte Charterflüge im Winter.
-Mietwagen empfohlen, die besten Dunkelhimmel-Hütten liegen eine kurze Fahrt vom Dorfkern entfernt.`,
+  howToGet: `Fliegen Sie nach Ivalo (IVL), 25 min Transfer. Tägliche Flüge ab Helsinki, saisonale Direktflüge aus Großbritannien und Mitteleuropa.
+Alternativ nehmen Sie den Nachtzug von Helsinki nach Rovaniemi und fahren von dort drei Stunden mit dem Auto.
+Mietwagen empfohlen, die besten Hütten unter dunklem Himmel liegen eine kurze Fahrt vom Dorfkern entfernt.`,
   stayTypes: [
     'Hütten mit Glasdach für 2–4 Personen am Rand des Nationalparks. Ringsum gibt es nur wenige Lichter, deshalb ist der Himmel dunkel.',
-    'Blockvillen auf der Kakslauttanen-Seite, 6–10 Gäste, eigene Sauna, Holzofen-Kamin, volle Wildnisstille.',
-    'Ski-in-Apartments im Dorf, fußläufig zu Restaurants und dem Kaunispää-Lift, gut für Familien.',
+    'Blockvillen auf der Kakslauttanen-Seite, 6–10 Gäste, eigene Sauna, Kamin mit Holzfeuer, völlige Stille der Wildnis.',
+    'Ski-in-Apartments im Dorf, Restaurants und Kaunispää-Lift zu Fuß erreichbar, gut für Familien.',
     'Größere Villen in Richtung Ivalo, mit eigenem Grundstück und mehr Abstand zu den Nachbarn.',
   ],
   siblings: [
@@ -186,11 +186,11 @@ Mietwagen empfohlen, die besten Dunkelhimmel-Hütten liegen eine kurze Fahrt vom
     href: CARS_FOR('de').fromIvalo,
     sid: 'destination_saariselka_cars_ivl',
     airport: 'Abholung am Flughafen Ivalo (IVL)',
-    blurb: '25 min nach Saariselkä · nützlich für den Inari/Inarisee-Abstecher',
+    blurb: '25 min nach Saariselkä · nützlich für den Abstecher nach Inari und zum Inarisee',
   },
   dayPlan: [
     { day: '01', title: 'Ankunft · Glasiglu', body: 'IVL am Nachmittag, Transfer 30 min südlich, Check-in in Kakslauttanen / Star Arctic / Muotka. Sauna, Abendessen, Polarlicht-Wecker aktiviert.' },
-    { day: '02', title: 'UKK-Nationalpark-Schneeschuhwanderung', body: 'Halbtägige geführte Schneeschuhwanderung in den Urho-Kekkonen-Park, Goldwasch-Flüsse, Zwergbirken-Höhenzüge. Mittag zurück im Haus, zweite Hälfte frei.' },
+    { day: '02', title: 'Schneeschuhwanderung im Urho-Kekkonen-Nationalpark', body: 'Halbtägige geführte Schneeschuhwanderung im Urho-Kekkonen-Nationalpark, vorbei an Goldwäscherflüssen und Höhenzügen mit Zwergbirken. Mittagessen zurück in der Unterkunft, zweite Tageshälfte frei.' },
     { day: '03', title: 'Husky- + Rentiertag', body: 'Morgens eine Husky-Safari, nachmittags eine Rentierfahrt auf einer Farm. Abends geht es in die Sauna und ins Eisloch. Bei klarem Himmel halten Sie danach draußen nach Polarlichtern Ausschau.' },
     { day: '04', title: 'Ruhiger Morgen · Fahrt nach Inari', body: 'Letzter Iglu-Morgen, 50 min nördlich zum Inarisee für einen Sámi-Kulturtag im Siida-Museum. Abendflug ab IVL oder mit einer Inari-Nacht verlängern.' },
   ],
@@ -200,30 +200,30 @@ Mietwagen empfohlen, die besten Dunkelhimmel-Hütten liegen eine kurze Fahrt vom
 }
 
 const ko: DestinationBody = {
-  tagline: 'Urho Kekkonen 국립공원 가장자리의 글래스 이글루와 캐빈, 크로스컨트리 스키 코스. 북극권에서 북쪽으로 200km 넘게 떨어져 있습니다.',
-  description: `사리셀카는 이나리 자치체에 속하며, 북극권에서 북쪽으로 200km 넘게 떨어져 있습니다. 숲이 끝나고 탁 트인 산지가 시작되는 곳입니다. 마을 동쪽에서는 Urho Kekkonen 국립공원이 시작되어 산과 강, 오래된 숲이 2,550km²에 걸쳐 펼쳐집니다.
+  tagline: '우르호 케코넨 국립공원 가장자리의 글래스 이글루와 캐빈, 크로스컨트리 스키 코스. 북극권에서 북쪽으로 200km 넘게 떨어져 있습니다.',
+  description: `사리셀카는 이나리 자치체에 속하며, 북극권에서 북쪽으로 200km 넘게 떨어져 있습니다. 숲이 끝나고 탁 트인 산지가 시작되는 곳입니다. 마을 동쪽에서는 우르호 케코넨 국립공원이 시작되어 산과 강, 오래된 숲이 2,550km²에 걸쳐 펼쳐집니다.
 
 마을이 작아 호텔과 레스토랑, 스키 슬로프가 서로 가깝습니다. 이발로로 가는 길가와 국립공원 가장자리에도 캐빈과 글래스 이글루가 있습니다. 낮에는 마을에서 허스키 썰매를 타러 나가고, 저녁에는 전용 사우나를 한 뒤 오로라를 볼 수 있습니다.`,
   facts: [
-    { label: 'UKK 국립공원', value: '2,550 km²' },
+    { label: '우르호 케코넨 국립공원', value: '2,550 km²' },
     { label: '전망 봉우리', value: 'Kaunispää' },
-    { label: '오로라 관측 가능 밤', value: '연 약 200일' },
+    { label: '오로라를 볼 수 있는 밤', value: '연 약 200일' },
     { label: '가장 가까운 공항', value: 'IVL 25분' },
   ],
   highlights: [
-    { title: 'UKK 국립공원이 문 앞에', body: 'Urho Kekkonen 국립공원은 핀란드에서 두 번째로 큰 국립공원입니다. 사리셀카와 Kiilopää 주변에는 표지가 있는 코스가 약 200km 있습니다. 더 깊은 야생으로 들어가면 표지가 없으므로 지도와 나침반이 필요합니다.' },
-    { title: 'Kaunispää 봉우리 전망', body: '마을 위의 봉우리에는 정상까지 도로와 리프트가 연결되어, 깨끗한 지평선의 오로라 뷰와 여름 백야 파노라마를 선사합니다.' },
-    { title: '허스키와 순록 켄넬', body: '마을에서 약 20분 이내에 두어 시간이나 반나절 동안 썰매를 탈 수 있는 농장들이 있습니다.' },
-    { title: '오로라 밀도', body: '이 위도에서는 오로라 오벌이 머리 위로 자주 지나갑니다. 더 남쪽보다 훨씬 자주 오로라를 볼 수 있습니다.' },
+    { title: '우르호 케코넨 국립공원이 바로 앞에', body: '우르호 케코넨 국립공원은 핀란드에서 두 번째로 큰 국립공원입니다. 사리셀카와 Kiilopää 주변에는 표지가 있는 코스가 약 200km 있습니다. 더 깊은 야생으로 들어가면 표지가 없으므로 지도와 나침반이 필요합니다.' },
+    { title: 'Kaunispää 봉우리 전망', body: '마을 위의 산은 도로와 리프트로 정상까지 오를 수 있습니다. 탁 트인 지평선 위의 오로라와 여름 백야의 파노라마를 볼 수 있습니다.' },
+    { title: '허스키와 순록 농장', body: '마을에서 약 20분 이내에 두어 시간이나 반나절 동안 썰매를 탈 수 있는 농장들이 있습니다.' },
+    { title: '오로라가 보이는 빈도', body: '이 위도에서는 오로라대가 머리 위로 자주 지나갑니다. 더 남쪽보다 훨씬 자주 오로라를 볼 수 있습니다.' },
     { title: '탕카바라 골드 빌리지', body: '차로 30분 남쪽: 라플란드 금광 채굴의 실제 유산이 살아 있으며, 사금 채취 체험과 황금 박물관이 함께 자리합니다.' },
     { title: '크로스컨트리 스키 코스 200km', body: '사리셀카와 Kiilopää, Kakslauttanen 일대에는 정비된 스키 코스가 200km 있어 여유롭게 탈 수 있습니다.' },
   ],
   whenToGo: `하늘이 맑으면 8월 말부터 4월 초까지 오로라를 볼 수 있습니다. 하늘이 가장 자주 맑은 달은 3월입니다.
 12월부터 3월까지는 한겨울입니다. 12월의 낮은 짧고 푸르며, 3월에는 벌써 해가 오래 떠 있습니다.
 백야는 5월 말부터 7월 20일경까지 이어집니다. 7월과 8월은 하이킹과 카누의 계절이고, 9월이면 모기가 사라집니다.`,
-  howToGet: `이발로(IVL)로 비행, 25분 트랜스퍼. 헬싱키발 매일편이 있고, 영국·중부 유럽발 시즌 직항편이 운영됩니다.
-헬싱키에서 로바니에미행 야간 열차 + 3시간 운전, 또는 겨울 직항 차터편도 가능합니다.
-다크 스카이 캐빈은 마을 중심에서 조금 떨어져 있으므로 렌터카를 권장합니다.`,
+  howToGet: `비행기로 이발로(IVL)까지 간 뒤 공항에서 차로 25분입니다. 헬싱키에서 매일 항공편이 있고, 영국·중부 유럽발 시즌 직항편도 있습니다.
+헬싱키에서 로바니에미까지 야간열차를 타고, 그곳에서 차로 3시간 가는 방법도 있습니다.
+하늘이 어두워 오로라가 잘 보이는 캐빈은 마을 중심에서 차로 조금 떨어져 있으므로 렌터카를 권장합니다.`,
   stayTypes: [
     '국립공원 가장자리에 있는 2–4인용 유리 지붕 캐빈. 주변에 불빛이 적어 하늘이 어둡습니다.',
     'Kakslauttanen 방면 통나무 빌라. 6–10인용, 전용 사우나, 장작 벽난로, 완전한 야생의 정적.',
@@ -232,7 +232,7 @@ const ko: DestinationBody = {
   ],
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: '더 북쪽 거대 호수 옆, 사미 문화의 중심지.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: '라플란드의 중심 도시이자 산타클로스 마을, 더 풍부한 인프라.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: '라플란드의 중심 도시이자 산타클로스 마을, 더 많은 편의시설.' },
     { name: 'Levi', href: '/destinations/levi', blurb: '라플란드의 큰 스키 마을로, 찾아가기 쉽습니다.' },
     { name: '글래스 이글루 비교', href: '/glass-igloos', blurb: 'Kakslauttanen부터 레비까지 글래스 이글루 숙소 11곳, 지역·공항별 비교.' },
   ],
@@ -251,18 +251,18 @@ const ko: DestinationBody = {
   carRental: {
     href: CARS_FOR('ko').fromIvalo,
     sid: 'destination_saariselka_cars_ivl',
-    airport: '이발로 공항(IVL) 픽업',
-    blurb: '사리셀카까지 25분 · 이나리·이나리 호수 사이드트립에 유용',
+    airport: '이발로 공항(IVL)에서 차량 수령',
+    blurb: '사리셀카까지 25분 · 이나리와 이나리 호수까지 다녀오기에도 편리',
   },
   dayPlan: [
-    { day: '01', title: '도착 · 글래스 이글루', body: 'IVL 오후 도착, 남쪽으로 30분 트랜스퍼, Kakslauttanen / Star Arctic / Muotka 체크인. 사우나, 저녁, 오로라 알람 활성화.' },
-    { day: '02', title: 'UKK 국립공원 스노슈', body: 'Urho Kekkonen에서 반나절 가이드 스노슈. 사금 채취 강과 키 작은 자작나무 능선. 점심은 숙소에서, 오후는 자유.' },
+    { day: '01', title: '도착 · 글래스 이글루', body: 'IVL 오후 도착, 남쪽으로 30분 트랜스퍼, Kakslauttanen / Star Arctic / Muotka 체크인. 사우나, 저녁, 오로라 알람 설정.' },
+    { day: '02', title: '우르호 케코넨 국립공원 스노슈', body: '우르호 케코넨 국립공원에서 반나절 가이드 스노슈. 사금이 나는 강과 키 작은 자작나무 능선. 점심은 숙소에서, 오후는 자유.' },
     { day: '03', title: '허스키 + 순록 데이', body: '오전에는 허스키 사파리, 오후에는 농장에서 순록 썰매를 탑니다. 저녁에는 사우나를 하고 얼음 구멍에 몸을 담근 뒤, 하늘이 맑으면 오로라를 보러 나갑니다.' },
     { day: '04', title: '느긋한 아침 · 이나리로 이동', body: '이글루에서의 마지막 아침, 북쪽으로 50분 운전해 이나리 호수와 Siida 박물관에서 사미 문화 체험. IVL에서 저녁 항공편 또는 이나리에서 하룻밤 더 연장.' },
   ],
   heroH1: '사리셀카 글래스 이글루와 숙박',
   seoTitle: '사리셀카 글래스 이글루와 숙박',
-  seoDescription: '핀란드 라플란드 사리셀카 숙박 가이드. Kakslauttanen 글래스 이글루, Kaunispää 봉우리 위의 Star Arctic, Wilderness Hotel Muotka. Urho Kekkonen 국립공원 가장자리. 전용 사우나, 다크 스카이.',
+  seoDescription: '핀란드 라플란드 사리셀카 숙박 가이드. Kakslauttanen 글래스 이글루, Kaunispää 봉우리 위의 Star Arctic, Wilderness Hotel Muotka. 우르호 케코넨 국립공원 가장자리. 전용 사우나, 다크 스카이.',
 }
 
 const fr: DestinationBody = {
@@ -271,34 +271,34 @@ const fr: DestinationBody = {
 
 Le village est petit, et ses hôtels, ses restaurants et sa piste de ski sont proches les uns des autres. On trouve aussi des chalets et des igloos de verre le long de la route d'Ivalo et en lisière du parc national. Le jour, vous pouvez partir du village pour une sortie en traîneau de huskies et, le soir, regarder les aurores après un sauna rien que pour vous.`,
   facts: [
-    { label: 'Parc national UKK', value: '2 550 km²' },
+    { label: 'Parc national Urho Kekkonen', value: '2 550 km²' },
     { label: 'Belvédère', value: 'Kaunispää' },
-    { label: 'Nuits aurores', value: '~200/an' },
+    { label: 'Nuits d\'aurores', value: '~200/an' },
     { label: 'Aéroport le plus proche', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'Le parc national UKK au pas de la porte', body: 'Le parc national Urho Kekkonen est le deuxième plus grand de Finlande. Autour de Saariselkä et de Kiilopää, il y a environ 200 km de sentiers balisés. Plus loin dans la nature sauvage, les itinéraires ne sont pas balisés et il vous faut une carte et une boussole.' },
-    { title: 'Belvédère du fjäll Kaunispää', body: 'Le fjäll au-dessus du village a une route et une remontée jusqu\'au sommet. Aurore à horizon dégagé et panoramas de soleil de minuit en été.' },
-    { title: 'Chenils de huskys et de rennes', body: 'À environ 20 minutes du village, des élevages proposent des sorties de deux heures ou d\'une demi-journée.' },
-    { title: 'Densité d\'aurores', body: 'À cette latitude, l\'ovale auroral passe plus souvent au-dessus de la tête que dans les destinations plus méridionales, on voit des aurores bien plus souvent que plus au sud.' },
-    { title: 'Village d\'orpaillage de Tankavaara', body: 'À 30 minutes au sud : l\'héritage minier de Laponie, avec stages d\'orpaillage et le Musée de l\'Or.' },
+    { title: 'Le parc national Urho Kekkonen à votre porte', body: 'Le parc national Urho Kekkonen est le deuxième plus grand de Finlande. Autour de Saariselkä et de Kiilopää, il y a environ 200 km de sentiers balisés. Plus loin dans la nature sauvage, les itinéraires ne sont pas balisés et il vous faut une carte et une boussole.' },
+    { title: 'Belvédère du fjäll Kaunispää', body: 'Une route et une remontée mènent au sommet du fjäll qui domine le village. Horizon dégagé pour observer les aurores et panoramas sous le soleil de minuit en été.' },
+    { title: 'Fermes de huskys et de rennes', body: 'À environ 20 minutes du village, des élevages proposent des sorties de deux heures ou d\'une demi-journée.' },
+    { title: 'Aurores plus fréquentes', body: 'À cette latitude, l\'ovale auroral passe plus souvent au-dessus de vos têtes que dans les destinations plus méridionales, et les aurores y sont donc bien plus fréquentes.' },
+    { title: 'Village d\'orpaillage de Tankavaara', body: 'À 30 minutes de route au sud, le véritable héritage des chercheurs d\'or de Laponie, avec stages d\'orpaillage et musée de l\'Or.' },
     { title: '200 km de pistes de fond', body: 'Le secteur de Saariselkä, Kiilopää et Kakslauttanen compte 200 km de pistes de fond entretenues, il y a donc de la place.' },
   ],
   whenToGo: `Les aurores sont visibles de fin août à début avril, quand le ciel est dégagé. C'est en mars qu'il l'est le plus souvent.
 De décembre à mars, c'est le plein hiver. En décembre, les journées sont courtes et bleutées et, en mars, le soleil brille déjà longtemps.
 Le soleil ne se couche pas de fin mai au 20 juillet environ. Juillet et août sont faits pour la randonnée et le canoë et, en septembre, les moustiques ont disparu.`,
-  howToGet: `Vol vers Ivalo (IVL), 25 min de transfert. Vols quotidiens depuis Helsinki, routes directes saisonnières depuis le Royaume-Uni et l\'Europe centrale.
-Depuis Helsinki, train de nuit jusqu\'à Rovaniemi + 3 h de route, ou vols charter directs en hiver.
-Voiture de location recommandée, les meilleurs chalets à ciel noir sont à quelques minutes du cœur du village.`,
+  howToGet: `Vol vers Ivalo (IVL), 25 min de transfert. Vols quotidiens depuis Helsinki, liaisons directes saisonnières depuis le Royaume-Uni et l'Europe centrale.
+Autre option, le train de nuit d'Helsinki à Rovaniemi, puis 3 h de route.
+Voiture de location recommandée, car les chalets au ciel le plus noir sont à quelques minutes en voiture du cœur du village.`,
   stayTypes: [
     'Des chalets à toit vitré pour 2 à 4 personnes, en lisière du parc national. Il y a peu de lumières alentour, le ciel est donc bien noir.',
-    'Villas en rondins côté Kakslauttanen, 6 à 10 voyageurs, sauna privatif, cheminée à bois, silence sauvage complet.',
-    'Appartements ski-in au village, à pied des restaurants et du télésiège de Kaunispää, parfait pour les familles.',
+    'Villas en rondins côté Kakslauttanen, 6 à 10 voyageurs, sauna privatif, cheminée à bois, silence total de la nature.',
+    'Appartements skis aux pieds au village, restaurants et remontée de Kaunispää accessibles à pied, parfaits pour les familles.',
     'Des villas plus grandes vers Ivalo, avec leur propre terrain et des voisins plus éloignés.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Plus au nord sur le grand lac, cœur du peuple sámi.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale de la Laponie, le village du Père Noël et plus de services.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Plus au nord sur le grand lac, au cœur du pays sámi.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale de la Laponie, le Village du Père Noël et plus de services.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Un grand village de ski, facile d\'accès.' },
     { name: 'Igloos de verre comparés', href: '/glass-igloos', blurb: 'De Kakslauttanen à Levi : 11 resorts à igloos de verre par région et aéroport.' },
   ],
@@ -312,7 +312,7 @@ Voiture de location recommandée, les meilleurs chalets à ciel noir sont à que
     { mode: 'plane', label: 'Depuis l\'aéroport d\'Ivalo (IVL)', detail: 'Vols depuis Helsinki toute l\'année et, en hiver, aussi depuis Londres-Gatwick et Paris, par exemple. Le village de Saariselkä est à 28 km au sud, soit environ 25 minutes en voiture.' },
     { mode: 'bus', label: 'Bus aéroport IVL', detail: 'L\'aller coûte 15 € pour Saariselkä, 19 € pour Kakslauttanen et 20 € pour Kiilopää. Le trajet jusqu\'à Saariselkä dure environ 30 minutes. Le bus circule en fonction des vols et il n\'est pas nécessaire de réserver sa place.' },
     { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: 'Environ 80 à 90 € jusqu\'à Saariselkä. À Kakslauttanen, le transfert n\'est compris qu\'avec le type d\'igloo le plus cher et, à Muotka, avec certains forfaits. Vérifiez ce point en réservant.' },
-    { mode: 'train', label: 'Couchette Helsinki–Rovaniemi', detail: 'Train de nuit VR jusqu\'à Rovaniemi, votre propre cabine à partir de 59 €. De là, comptez 3 à 4 heures en bus ou trois heures en voiture de location. C\'est plus lent que l\'avion jusqu\'à Ivalo.' },
+    { mode: 'train', label: 'Train de nuit Helsinki–Rovaniemi', detail: 'Train de nuit VR jusqu\'à Rovaniemi, votre propre cabine à partir de 59 €. De là, comptez 3 à 4 heures en bus ou trois heures en voiture de location. C\'est plus lent que l\'avion jusqu\'à Ivalo.' },
   ],
   carRental: {
     href: CARS_FOR('fr').fromIvalo,
@@ -321,8 +321,8 @@ Voiture de location recommandée, les meilleurs chalets à ciel noir sont à que
     blurb: '25 min jusqu\'à Saariselkä · utile pour l\'excursion Inari / lac Inari',
   },
   dayPlan: [
-    { day: '01', title: 'Arrivée · igloo de verre', body: 'IVL en après-midi, transfert 30 min vers le sud, check-in à Kakslauttanen / Star Arctic / Muotka. Sauna, dîner, réveil aurores armé.' },
-    { day: '02', title: 'Raquettes dans le parc UKK', body: 'Sortie raquettes guidée d\'une demi-journée dans Urho Kekkonen, rivières d\'orpailleurs, crêtes de bouleaux nains. Déjeuner de retour à l\'hébergement, après-midi libre.' },
+    { day: '01', title: 'Arrivée · igloo de verre', body: 'Arrivée à IVL dans l\'après-midi, 30 min de transfert vers le sud, enregistrement à Kakslauttanen / Star Arctic / Muotka. Sauna, dîner, réveil aurores activé.' },
+    { day: '02', title: 'Raquettes dans le parc Urho Kekkonen', body: 'Sortie raquettes guidée d\'une demi-journée dans Urho Kekkonen, rivières d\'orpailleurs, crêtes de bouleaux nains. Déjeuner de retour à l\'hébergement, après-midi libre.' },
     { day: '03', title: 'Journée husky + rennes', body: 'Safari en traîneau de huskies le matin et balade en traîneau à rennes dans une ferme l\'après-midi. Le soir, sauna et plongeon dans le trou creusé dans la glace, puis guettez les aurores si le ciel est dégagé.' },
     { day: '04', title: 'Matinée tranquille · route vers Inari', body: 'Dernière matinée en igloo, route 50 min au nord vers le lac Inari pour une journée culture sámi au musée Siida. Vol du soir depuis IVL ou prolongation avec une nuit à Inari.' },
   ],
@@ -337,16 +337,16 @@ const it: DestinationBody = {
 
 Il paese è piccolo, e hotel, ristoranti e pista da sci sono vicini tra loro. Ci sono chalet e igloo di vetro anche lungo la strada per Ivalo e ai margini del parco nazionale. Di giorno si può partire dal paese per un giro in slitta con gli husky, e la sera guardare l'aurora dopo una sauna privata.`,
   facts: [
-    { label: 'Parco nazionale UKK', value: '2.550 km²' },
+    { label: 'Parco nazionale Urho Kekkonen', value: '2.550 km²' },
     { label: 'Belvedere', value: 'Kaunispää' },
     { label: 'Notti aurorali', value: '~200/anno' },
     { label: 'Aeroporto più vicino', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'Il parco nazionale UKK alla porta', body: 'Il parco nazionale Urho Kekkonen è il secondo più grande della Finlandia. Intorno a Saariselkä e Kiilopää ci sono circa 200 km di sentieri segnalati. Più lontano, nella natura selvaggia, i sentieri non sono segnalati e servono mappa e bussola.' },
-    { title: 'Panoramica del fjäll Kaunispää', body: 'Il fjäll sopra il paese ha una strada e un impianto fino in cima. Aurora con orizzonte aperto e panorami del sole di mezzanotte in estate.' },
+    { title: 'Il parco nazionale Urho Kekkonen a due passi', body: 'Il parco nazionale Urho Kekkonen è il secondo più grande della Finlandia. Intorno a Saariselkä e Kiilopää ci sono circa 200 km di sentieri segnalati. Più lontano, nella natura selvaggia, i sentieri non sono segnalati e servono mappa e bussola.' },
+    { title: 'Belvedere del fjäll Kaunispää', body: 'Il fjäll sopra il paese ha una strada e un impianto fino in cima. Aurora con orizzonte aperto e panorami del sole di mezzanotte in estate.' },
     { title: 'Allevamenti di husky e renne', body: 'A circa 20 minuti dal paese ci sono allevamenti che propongono uscite di un paio d\'ore o di mezza giornata.' },
-    { title: 'Densità di aurore', body: 'A questa latitudine l\'ovale aurorale passa più spesso sopra la testa rispetto a destinazioni più meridionali, si vedono aurore molto più spesso che più a sud.' },
+    { title: 'Aurore più frequenti', body: 'A questa latitudine l\'ovale aurorale passa sopra la testa più spesso che nelle destinazioni più meridionali, quindi le aurore sono molto più frequenti.' },
     { title: 'Villaggio dei cercatori d\'oro di Tankavaara', body: 'A 30 min in auto verso sud: la vera eredità della corsa all\'oro in Lapponia, con corsi di setacciatura e Museo dell\'Oro.' },
     { title: '200 km di piste da fondo', body: 'Intorno a Saariselkä, Kiilopää e Kakslauttanen ci sono 200 km di piste da fondo battute, quindi lo spazio non manca.' },
   ],
@@ -354,17 +354,17 @@ Il paese è piccolo, e hotel, ristoranti e pista da sci sono vicini tra loro. Ci
 Da dicembre a marzo è pieno inverno. A dicembre le giornate sono brevi e la luce è blu, a marzo il sole splende già a lungo.
 Il sole di mezzanotte dura da fine maggio al 20 luglio circa. Luglio e agosto sono i mesi per le escursioni e la canoa, e a settembre le zanzare non ci sono più.`,
   howToGet: `Voli per Ivalo (IVL), 25 min di transfer. Voli quotidiani da Helsinki e rotte dirette stagionali da Regno Unito ed Europa centrale.
-Da Helsinki, treno notturno per Rovaniemi + 3 ore d\'auto, oppure charter diretti in inverno.
-Auto a noleggio consigliata, gli chalet con cielo più scuro distano una breve guida dal centro del paese.`,
+In alternativa, il treno notturno da Helsinki a Rovaniemi e poi 3 ore d'auto.
+Auto a noleggio consigliata, gli chalet con il cielo più buio sono a pochi minuti d'auto dal centro del paese.`,
   stayTypes: [
     'Chalet con tetto di vetro per 2–4 persone, ai margini del parco nazionale. Intorno ci sono poche luci, quindi il cielo è buio.',
-    'Ville in tronchi sul versante di Kakslauttanen, 6–10 ospiti, sauna privata, camino a legna, silenzio selvaggio completo.',
-    'Appartamenti ski-in in paese, a piedi da ristoranti e impianto di Kaunispää, ottimi per famiglie.',
+    'Ville in tronchi sul versante di Kakslauttanen, 6–10 ospiti, sauna privata, camino a legna, silenzio totale della natura.',
+    'Appartamenti sulle piste in paese, ristoranti e impianto di Kaunispää raggiungibili a piedi, ottimi per famiglie.',
     'Ville più grandi verso Ivalo, con un terreno proprio e i vicini più lontani.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Più a nord sul grande lago, cuore del popolo sámi.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale della Lapponia e il villaggio di Babbo Natale, con più servizi.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Più a nord sul grande lago, nel cuore della terra sámi.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale della Lapponia e il Villaggio di Babbo Natale, con più servizi.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Un grande paese sciistico, facile da raggiungere.' },
     { name: 'Igloo di vetro a confronto', href: '/glass-igloos', blurb: 'Da Kakslauttanen a Levi: 11 resort con igloo di vetro, per zona e aeroporto.' },
   ],
@@ -377,8 +377,8 @@ Auto a noleggio consigliata, gli chalet con cielo più scuro distano una breve g
   transport: [
     { mode: 'plane', label: 'Dall\'aeroporto di Ivalo (IVL)', detail: 'Voli da Helsinki tutto l\'anno, in inverno per esempio anche da Londra Gatwick e Parigi. Il paese di Saariselkä è a 28 km verso sud, circa 25 minuti d\'auto.' },
     { mode: 'bus', label: 'Bus aeroporto IVL', detail: '15 € per Saariselkä, 19 € per Kakslauttanen e 20 € per Kiilopää, sola andata. Fino a Saariselkä ci vogliono circa 30 minuti. Il bus segue gli orari dei voli, e non serve prenotare il posto.' },
-    { mode: 'car', label: 'Taxi o transfer pre-prenotato', detail: 'Circa 80–90 € per Saariselkä. A Kakslauttanen il transfer è compreso solo con il tipo di igloo più caro, a Muotka con alcuni pacchetti, quindi verifichi quando prenota.' },
-    { mode: 'train', label: 'Vagone letto Helsinki–Rovaniemi', detail: 'Treno notturno VR per Rovaniemi, cabina privata da 59 €. Da lì ci vogliono 3–4 ore in bus o tre ore con un\'auto a noleggio. È più lento che volare a Ivalo.' },
+    { mode: 'car', label: 'Taxi o transfer su prenotazione', detail: 'Circa 80–90 € per Saariselkä. A Kakslauttanen il transfer è compreso solo con il tipo di igloo più caro, a Muotka con alcuni pacchetti, quindi verifichi quando prenota.' },
+    { mode: 'train', label: 'Treno notturno Helsinki–Rovaniemi', detail: 'Treno notturno VR per Rovaniemi, cabina privata da 59 €. Da lì ci vogliono 3–4 ore in bus o tre ore con un\'auto a noleggio. È più lento che volare a Ivalo.' },
   ],
   carRental: {
     href: CARS_FOR('it').fromIvalo,
@@ -388,9 +388,9 @@ Auto a noleggio consigliata, gli chalet con cielo più scuro distano una breve g
   },
   dayPlan: [
     { day: '01', title: 'Arrivo · igloo di vetro', body: 'IVL nel pomeriggio, transfer 30 min verso sud, check-in a Kakslauttanen / Star Arctic / Muotka. Sauna, cena, allerta aurora attivata.' },
-    { day: '02', title: 'Ciaspolata nel parco UKK', body: 'Mezza giornata guidata in racchette da neve nel parco Urho Kekkonen, fiumi auriferi, crinali di betulle nane. Pranzo al rientro in struttura, pomeriggio libero.' },
+    { day: '02', title: 'Ciaspolata nel parco Urho Kekkonen', body: 'Mezza giornata guidata in racchette da neve nel parco Urho Kekkonen, fiumi auriferi, crinali di betulle nane. Pranzo al rientro in struttura, pomeriggio libero.' },
     { day: '03', title: 'Giornata husky + renne', body: 'Safari con gli husky al mattino e giro in slitta con le renne in un allevamento nel pomeriggio. La sera, sauna e tuffo nell\'acqua gelata, poi fuori a cercare l\'aurora se il cielo è sereno.' },
-    { day: '04', title: 'Mattina lenta · trasferimento a Inari', body: 'Ultima mattina in igloo, 50 min a nord fino al lago Inari per una giornata sámi al museo Siida. Volo serale da IVL o prolungare con una notte a Inari.' },
+    { day: '04', title: 'Mattinata tranquilla · trasferimento a Inari', body: 'Ultima mattina in igloo, 50 min a nord fino al lago Inari per una giornata sámi al museo Siida. Volo serale da IVL o prolungare con una notte a Inari.' },
   ],
   heroH1: 'Igloo di vetro e alloggi a Saariselkä',
   seoTitle: 'Igloo di vetro e alloggi a Saariselkä',
@@ -398,21 +398,21 @@ Auto a noleggio consigliata, gli chalet con cielo più scuro distano una breve g
 }
 
 const nl: DestinationBody = {
-  tagline: 'Glazen iglo\'s, huisjes en loipes aan de rand van het nationaal park Urho Kekkonen, meer dan 200 km ten noorden van de Poolcirkel.',
-  description: `Saariselkä ligt in de gemeente Inari, meer dan 200 km ten noorden van de Poolcirkel, waar het bos plaatsmaakt voor open fjäll. Aan de oostkant van het dorp begint het nationaal park Urho Kekkonen, 2.550 vierkante kilometer fjälls, rivieren en oud bos.
+  tagline: 'Glazen iglo\'s, huisjes en loipes aan de rand van het nationaal park Urho Kekkonen, meer dan 200 km ten noorden van de poolcirkel.',
+  description: `Saariselkä ligt in de gemeente Inari, meer dan 200 km ten noorden van de poolcirkel, waar het bos plaatsmaakt voor open fjäll. Aan de oostkant van het dorp begint het nationaal park Urho Kekkonen, 2.550 vierkante kilometer fjälls, rivieren en oud bos.
 
 Het dorp is klein, en de hotels, de restaurants en de skipiste liggen dicht bij elkaar. Er zijn ook huisjes en glazen iglo's langs de weg naar Ivalo en aan de rand van het nationaal park. Overdag kunt u vanuit het dorp op huskytocht, en 's avonds kijkt u na een bezoek aan uw eigen sauna naar het noorderlicht.`,
   facts: [
-    { label: 'Nationaal park UKK', value: '2.550 km²' },
+    { label: 'Nationaal park Urho Kekkonen', value: '2.550 km²' },
     { label: 'Uitzicht\u00ADpunt', value: 'Kaunispää' },
     { label: 'Noorderlicht\u00ADnachten', value: '~200/jaar' },
     { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'UKK-nationaal park bij de deur', body: 'Urho Kekkonen is het op een na grootste nationale park van Finland. Rond Saariselkä en Kiilopää ligt ongeveer 200 km aan gemarkeerde routes. Verder de wildernis in zijn de routes niet gemarkeerd en hebt u een kaart en een kompas nodig.' },
-    { title: 'Uitzichtpunt Kaunispää', body: 'Het fjäll boven het dorp heeft een weg en een lift naar de top. Noorderlicht met vrije horizon en zomerse middernachtzon-panorama\'s.' },
-    { title: 'Husky- en rendierkennels', body: 'Binnen ongeveer 20 minuten van het dorp liggen kennels die tochten van een paar uur of een halve dag aanbieden.' },
-    { title: 'Noorderlichtdichtheid', body: 'Op deze breedte trekt het noorderlicht-ovaal vaker over het hoofd dan op zuidelijker bestemmingen, u ziet het noorderlicht veel vaker dan zuidelijker.' },
+    { title: 'Nationaal park Urho Kekkonen voor de deur', body: 'Urho Kekkonen is het op een na grootste nationale park van Finland. Rond Saariselkä en Kiilopää ligt ongeveer 200 km aan gemarkeerde routes. Verder de wildernis in zijn de routes niet gemarkeerd en hebt u een kaart en een kompas nodig.' },
+    { title: 'Uitzichtpunt Kaunispää', body: 'De fjäll boven het dorp heeft een weg en een lift naar de top. Noorderlicht boven een vrije horizon en in de zomer weids uitzicht onder de middernachtzon.' },
+    { title: 'Huskykennels en rendierboerderijen', body: 'Binnen ongeveer 20 minuten van het dorp liggen kennels die tochten van een paar uur of een halve dag aanbieden.' },
+    { title: 'Vaker noorderlicht', body: 'Op deze breedtegraad trekt het noorderlichtovaal vaker recht over u heen dan op zuidelijker bestemmingen, dus u ziet het noorderlicht hier veel vaker.' },
     { title: 'Gouddorp Tankavaara', body: '30 minuten zuidwaarts: het echte goudwasverleden van Lapland, met goudwascursussen en het Goudmuseum.' },
     { title: '200 km loipes', body: 'Rond Saariselkä, Kiilopää en Kakslauttanen ligt 200 km aan onderhouden loipes, dus er is ruimte genoeg.' },
   ],
@@ -420,16 +420,16 @@ Het dorp is klein, en de hotels, de restaurants en de skipiste liggen dicht bij 
 Van december tot en met maart is het volop winter. In december zijn de dagen kort en blauw, in maart schijnt de zon al lang.
 De zon gaat niet onder van eind mei tot ongeveer 20 juli. Juli en augustus zijn voor wandelen en kanoën, en in september zijn de muggen weg.`,
   howToGet: `Vlieg naar Ivalo (IVL), 25 min transfer. Dagelijkse vluchten vanuit Helsinki en seizoensgebonden directe routes vanuit het VK en Centraal-Europa.
-Vanuit Helsinki met de nachttrein naar Rovaniemi + 3 uur rijden, of directe charters in de winter.
-Huurauto aanbevolen, de beste donkere-hemel hutten liggen op een korte rit van de dorpskern.`,
+Een andere mogelijkheid is de nachttrein van Helsinki naar Rovaniemi en daarna 3 uur rijden.
+Huurauto aanbevolen, de beste huisjes onder een donkere hemel liggen op korte rijafstand van de dorpskern.`,
   stayTypes: [
     'Huisjes met glazen dak voor 2–4 personen aan de rand van het nationaal park. Er is weinig licht in de omgeving, dus de hemel is donker.',
     'Houten villa\'s aan de Kakslauttanen-zijde, 6–10 gasten, eigen sauna, houtgestookte open haard, volledige wildernisstilte.',
-    'Ski-in appartementen in het dorp, loopafstand tot restaurants en de Kaunispää-lift, ideaal voor gezinnen.',
+    'Ski-in appartementen in het dorp, op loopafstand van restaurants en de Kaunispää-lift, ideaal voor gezinnen.',
     'Grotere villa\'s richting Ivalo, met een eigen erf en de buren op wat meer afstand.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Noordelijker aan het grote meer, hart van het Sámi-volk.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Noordelijker aan het grote meer, hart van het Sámi-gebied.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'De hoofdstad van Lapland, het Kerstmandorp, meer voorzieningen.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Een groot skidorp dat makkelijk te bereiken is.' },
     { name: 'Glazen iglo’s vergeleken', href: '/glass-igloos', blurb: 'Van Kakslauttanen tot Levi: 11 resorts met glazen iglo’s, per gebied en luchthaven.' },
@@ -444,19 +444,19 @@ Huurauto aanbevolen, de beste donkere-hemel hutten liggen op een korte rit van d
     { mode: 'plane', label: 'Vanaf luchthaven Ivalo (IVL)', detail: 'Het hele jaar vluchten vanuit Helsinki, in de winter bijvoorbeeld ook vanuit Londen Gatwick en Parijs. Het dorp Saariselkä ligt 28 km naar het zuiden, ongeveer 25 minuten met de auto.' },
     { mode: 'bus', label: 'IVL-luchthavenbus', detail: 'Een enkele reis kost € 15 naar Saariselkä, € 19 naar Kakslauttanen en € 20 naar Kiilopää. De rit naar Saariselkä duurt ongeveer 30 minuten. De bus rijdt volgens de vluchttijden en u hoeft geen plaats te reserveren.' },
     { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: 'Ongeveer € 80–90 naar Saariselkä. Bij Kakslauttanen hoort een transfer alleen bij het duurste type iglo en bij Muotka bij sommige pakketten, dus kijk dit na als u boekt.' },
-    { mode: 'train', label: 'Slaaprijtuig Helsinki–Rovaniemi', detail: 'Nachttrein van VR naar Rovaniemi, een eigen slaapcabine vanaf € 59. Daarvandaan is het 3–4 uur met de bus of drie uur met een huurauto. Dat is langzamer dan vliegen naar Ivalo.' },
+    { mode: 'train', label: 'Nachttrein Helsinki–Rovaniemi', detail: 'Nachttrein van VR naar Rovaniemi, een eigen slaapcabine vanaf € 59. Daarvandaan is het 3–4 uur met de bus of drie uur met een huurauto. Dat is langzamer dan vliegen naar Ivalo.' },
   ],
   carRental: {
     href: CARS_FOR('nl').fromIvalo,
     sid: 'destination_saariselka_cars_ivl',
     airport: 'Ophalen op luchthaven Ivalo (IVL)',
-    blurb: '25 min naar Saariselkä · handig voor de zijtrip naar Inari/Inarimeer',
+    blurb: '25 min naar Saariselkä · handig voor een uitstapje naar Inari en het Inarimeer',
   },
   dayPlan: [
-    { day: '01', title: 'Aankomst · glasiglo', body: 'IVL in de middag, transfer 30 min zuidwaarts, check-in bij Kakslauttanen / Star Arctic / Muotka. Sauna, diner, noorderlichtalarm geactiveerd.' },
-    { day: '02', title: 'UKK-park sneeuwschoenwandeling', body: 'Halve dag begeleide sneeuwschoenwandeling in Urho Kekkonen, rivieren met goudwasverleden, ruggen met dwergberk. Lunch terug in de accommodatie, tweede helft vrij.' },
-    { day: '03', title: 'Husky + rendierdag', body: '\'s Ochtends een huskysafari en \'s middags een rit met de rendierslee op een boerderij. \'s Avonds de sauna en een duik in het wak, en bij heldere hemel naar buiten voor het noorderlicht.' },
-    { day: '04', title: 'Rustige ochtend · rijden naar Inari', body: 'Laatste iglo-ochtend, 50 min noordwaarts naar het Inari-meer voor een Sámi-cultuurdag in het Siida-museum. Avondvlucht vanaf IVL of verlengen met een nacht in Inari.' },
+    { day: '01', title: 'Aankomst · glazen iglo', body: 'IVL in de middag, transfer 30 min zuidwaarts, check-in bij Kakslauttanen / Star Arctic / Muotka. Sauna, diner, noorderlichtalarm geactiveerd.' },
+    { day: '02', title: 'Sneeuwschoenwandeling in nationaal park Urho Kekkonen', body: 'Halve dag begeleide sneeuwschoenwandeling in Urho Kekkonen, rivieren met goudwasverleden, ruggen met dwergberk. Lunch terug in de accommodatie, tweede helft vrij.' },
+    { day: '03', title: 'Husky- en rendierdag', body: '\'s Ochtends een huskysafari en \'s middags een rit met de rendierslee op een boerderij. \'s Avonds de sauna en een duik in het wak, en bij heldere hemel naar buiten voor het noorderlicht.' },
+    { day: '04', title: 'Rustige ochtend · rijden naar Inari', body: 'Laatste iglo-ochtend, 50 min noordwaarts naar het Inarimeer voor een Sámi-cultuurdag in het Siida-museum. Avondvlucht vanaf IVL of verlengen met een nacht in Inari.' },
   ],
   heroH1: 'Glasiglo\'s en accommodaties in Saariselkä',
   seoTitle: "Glasiglo's en accommodaties in Saariselkä",
@@ -469,25 +469,25 @@ const ja: DestinationBody = {
 
 村は小さく、ホテル、レストラン、ゲレンデが近くに集まっています。イヴァロへ向かう道沿いと国立公園の縁にも、キャビンやガラスイグルーがあります。昼は村からハスキーぞりに出かけ、夜は専用サウナのあとでオーロラを眺められます。`,
   facts: [
-    { label: 'UKK国立公園', value: '2,550平方km' },
+    { label: 'ウルホ・ケッコネン国立公園', value: '2,550平方km' },
     { label: '展望スポット', value: 'カウニスパー山' },
-    { label: 'オーロラ観測夜', value: '年間約200日' },
+    { label: 'オーロラの見える夜', value: '年間約200日' },
     { label: '最寄り空港', value: 'IVL 25分' },
   ],
   highlights: [
-    { title: '玄関先にUKK国立公園', body: 'ウルホ・ケッコネン国立公園は、フィンランドで2番目に大きな国立公園です。サーリセルカとキーロパーの周辺には、標識のあるルートが約200kmあります。その先の原野には標識がなく、地図とコンパスが必要です。' },
+    { title: 'すぐそばにウルホ・ケッコネン国立公園', body: 'ウルホ・ケッコネン国立公園は、フィンランドで2番目に大きな国立公園です。サーリセルカとキーロパーの周辺には、標識のあるルートが約200kmあります。その先の原野には標識がなく、地図とコンパスが必要です。' },
     { title: 'カウニスパー山の展望', body: '村の上の山には道路とリフトで頂上まで上がれます。地平線が開けたオーロラ観賞と、夏の白夜のパノラマ。' },
     { title: 'ハスキーとトナカイの飼育場', body: '村から20分ほどの範囲に飼育場があり、約2時間または半日のそりツアーに参加できます。' },
-    { title: 'オーロラの濃度', body: 'この緯度ではオーロラ帯が頭上を通る頻度が南の目的地より高く、南の目的地よりはるかに頻繁にオーロラが見られます。' },
-    { title: 'タンカヴァーラ・ゴールドビレッジ', body: '南へ車で30分。ラップランド本物の金採掘の遺産、砂金採り体験コースとゴールド博物館があります。' },
+    { title: 'オーロラが見える頻度', body: 'この緯度では、南の地域に比べてオーロラ帯が頭上を通ることが多く、オーロラをはるかに頻繁に見られます。' },
+    { title: 'タンカヴァーラ・ゴールドビレッジ', body: '南へ車で30分。ラップランドの金採掘の歴史を今に伝える場所で、砂金採り体験コースとゴールド博物館があります。' },
     { title: '200kmのクロスカントリーコース', body: 'サーリセルカ、キーロパー、カクスラウッタネンの一帯には整備されたコースが200kmあり、ゆったり滑れます。' },
   ],
   whenToGo: `8月下旬から4月初めまで、空が晴れていればオーロラが見られます。晴れる日が最も多いのは3月です。
 冬本番は12月から3月です。12月の昼は短く青い光に包まれますが、3月にはもう長い時間、日が差します。
 白夜は5月下旬から7月20日ごろまで続きます。7月と8月はハイキングとカヌーの季節で、9月になると蚊もいなくなります。`,
-  howToGet: `イヴァロ（IVL）へ。送迎は25分。ヘルシンキから毎日便、冬季にはイギリスや中央ヨーロッパからの季節直行便があります。
-ヘルシンキからはロヴァニエミへの夜行列車+車で3時間、または冬季の直行チャーター便。
-レンタカー推奨。最高の暗い空のキャビン道は、村中心から少し走った先にあります。`,
+  howToGet: `飛行機でイヴァロ（IVL）へ。空港から送迎で25分です。ヘルシンキから毎日便、冬季にはイギリスや中央ヨーロッパからの季節直行便があります。
+ヘルシンキから夜行列車でロヴァニエミまで行き、そこから車で3時間という方法もあります。
+レンタカーがおすすめです。空が暗くオーロラの見やすいキャビンは、村の中心から少し走った道沿いにあります。`,
   stayTypes: [
     '国立公園の縁に建つ、2〜4名用のガラス屋根のキャビン。周囲の明かりは少なく、夜空は暗いままです。',
     'カクスラウッタネン側のログヴィラ。6〜10名、専用サウナ、薪暖炉、原野の完全な静寂。',
@@ -496,10 +496,10 @@ const ja: DestinationBody = {
   ],
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'さらに北、大湖のほとり、サーミ文化の中心。' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'ラップランドの首府、サンタクロース村、より整った設備。' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'ラップランドの中心都市。サンタクロース村があり、店や施設も充実。' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'ラップランドの大きなスキー村で、アクセスも便利です。' },
     // ja-only: /ja/glass-igloos on olemassa vain ja-lokaalissa (GlassIgloos.tsx)
-    { name: 'ガラスイグルー比較', href: '/glass-igloos', blurb: 'カクスラウッタネンからレヴィまで、11施設を料金と場所で比較。' },
+    { name: 'ガラスイグルー比較', href: '/glass-igloos', blurb: 'カクスラウッタネンからレヴィまで、11施設をエリアと空港別に紹介。' },
   ],
   anchorProperties: [
     { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'ガラスイグルーの歴史はここから始まりました。冬の宿泊は早めに予約しましょう。' },
@@ -511,19 +511,19 @@ const ja: DestinationBody = {
     { mode: 'plane', label: 'イヴァロ空港（IVL）から', detail: 'ヘルシンキからは通年、冬はロンドン（ガトウィック）やパリなどからも便があります。サーリセルカ村は南へ28km、車で約25分です。' },
     { mode: 'bus', label: 'IVL空港バス', detail: '片道でサーリセルカまで15ユーロ、カクスラウッタネンまで19ユーロ、キーロパーまで20ユーロです。サーリセルカまでは約30分。バスはフライトに合わせて運行し、座席の予約は要りません。' },
     { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: 'サーリセルカまで約80〜90ユーロ。送迎が付くのは、カクスラウッタネンでは最も高いタイプのイグルーだけ、ムオトカでは一部のパッケージだけです。予約時に確認してください。' },
-    { mode: 'train', label: 'ヘルシンキ〜ロヴァニエミ寝台', detail: 'フィンランド国鉄（VR）の夜行列車でロヴァニエミへ。個室は59ユーロからです。そこからバスで3〜4時間、レンタカーなら3時間。イヴァロへ飛ぶより時間はかかります。' },
+    { mode: 'train', label: 'ヘルシンキ〜ロヴァニエミ夜行列車', detail: 'フィンランド国鉄（VR）の夜行列車でロヴァニエミへ。個室は59ユーロからです。そこからバスで3〜4時間、レンタカーなら3時間。イヴァロへ飛ぶより時間はかかります。' },
   ],
   carRental: {
     href: CARS_FOR('ja').fromIvalo,
     sid: 'destination_saariselka_cars_ivl',
     airport: 'イヴァロ空港（IVL）で受け取り',
-    blurb: 'サーリセルカまで25分・イナリ/イナリ湖サイドトリップに便利',
+    blurb: 'サーリセルカまで25分・イナリやイナリ湖へ足を延ばすのにも便利',
   },
   dayPlan: [
-    { day: '01', title: '到着・ガラス・イグルー', body: 'IVL午後着、南へ30分送迎、Kakslauttanen / Star Arctic / Muotkaにチェックイン。サウナ、夕食、オーロラ・アラームをセット。' },
-    { day: '02', title: 'UKK国立公園のスノーシュー', body: 'ウルホ・ケッコネンへガイド付き半日スノーシュー。砂金採りの川、ドワーフバーチの尾根。昼食は宿に戻り、午後は自由時間。' },
+    { day: '01', title: '到着・ガラスイグルー', body: '午後にIVL着、南へ30分送迎、Kakslauttanen / Star Arctic / Muotkaにチェックイン。サウナ、夕食、オーロラ・アラームをセット。' },
+    { day: '02', title: 'ウルホ・ケッコネン国立公園でスノーシュー', body: 'ウルホ・ケッコネン国立公園をガイド付きで半日スノーシュー。砂金の採れる川、ヒメカンバの尾根。昼食は宿に戻り、午後は自由時間。' },
     { day: '03', title: 'ハスキー&トナカイの日', body: '午前はハスキーサファリ、午後は牧場でトナカイぞりを体験します。夜はサウナで温まって氷の穴に入り、晴れていればオーロラを探しに出かけます。' },
-    { day: '04', title: 'ゆっくり朝・イナリへドライブ', body: 'イグルーで最後の朝、北へ50分走りイナリ湖へ。Siida博物館でサーミ文化の日。夕方のIVL便で出発、またはイナリで1泊延長。' },
+    { day: '04', title: 'ゆっくりした朝・イナリへドライブ', body: 'イグルーで最後の朝、北へ50分走りイナリ湖へ。Siida博物館でサーミ文化の日。夕方のIVL便で出発、またはイナリで1泊延長。' },
   ],
   heroH1: 'サーリセルカのガラスイグルー&宿泊',
   seoTitle: 'サーリセルカのガラスイグルー&宿泊',
@@ -536,33 +536,33 @@ const es: DestinationBody = {
 
 El pueblo es pequeño, y los hoteles, los restaurantes y la pista de esquí están cerca unos de otros. También hay cabañas e iglús de cristal a lo largo de la carretera a Ivalo y al borde del parque nacional. De día puede salir del pueblo a dar un paseo en trineo de huskys y, por la noche, ver auroras después de una sauna privada.`,
   facts: [
-    { label: 'Parque Nacional UKK', value: '2.550 km²' },
+    { label: 'Parque Nacional Urho Kekkonen', value: '2.550 km²' },
     { label: 'Mirador', value: 'Kaunispää' },
     { label: 'Noches de aurora', value: '~200/año' },
     { label: 'Aeropuerto más cercano', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'Parque Nacional UKK a la puerta', body: 'El Parque Nacional Urho Kekkonen es el segundo más grande de Finlandia. Alrededor de Saariselkä y Kiilopää hay unos 200 km de senderos señalizados. Más lejos, en la naturaleza salvaje, los senderos no están señalizados y hacen falta mapa y brújula.' },
+    { title: 'El Parque Nacional Urho Kekkonen a la puerta', body: 'El Parque Nacional Urho Kekkonen es el segundo más grande de Finlandia. Alrededor de Saariselkä y Kiilopää hay unos 200 km de senderos señalizados. Más lejos, en la naturaleza salvaje, los senderos no están señalizados y hacen falta mapa y brújula.' },
     { title: 'Mirador del fjäll Kaunispää', body: 'El fjäll sobre el pueblo tiene carretera y remonte hasta la cima. Auroras con horizonte limpio y panorámicas de sol de medianoche en verano.' },
     { title: 'Granjas de huskys y renos', body: 'A unos 20 minutos del pueblo hay granjas que organizan paseos de un par de horas o de medio día.' },
-    { title: 'Densidad de auroras', body: 'A esta latitud, el óvalo auroral pasa por encima con más frecuencia que en destinos más al sur, verá auroras mucho más a menudo que más al sur.' },
-    { title: 'Aldea del oro de Tankavaara', body: 'A 30 min en coche al sur: la herencia real de búsqueda de oro de Laponia, con cursos de bateo y el Museo del Oro.' },
+    { title: 'Auroras más frecuentes', body: 'A esta latitud, el óvalo auroral pasa por encima con más frecuencia que en destinos más al sur, y por eso verá auroras mucho más a menudo.' },
+    { title: 'Aldea del oro de Tankavaara', body: 'A 30 min en coche al sur, la auténtica tradición de los buscadores de oro de Laponia, con cursos de bateo de oro y el Museo del Oro.' },
     { title: '200 km de pistas de fondo', body: 'Alrededor de Saariselkä, Kiilopää y Kakslauttanen hay 200 km de pistas de fondo preparadas, así que espacio no falta.' },
   ],
   whenToGo: `Las auroras se ven de finales de agosto a principios de abril, cuando el cielo está despejado. Marzo es el mes con más cielos despejados.
 De diciembre a marzo es pleno invierno. En diciembre los días son cortos y azules, y en marzo el sol ya brilla muchas horas.
 El sol de medianoche dura desde finales de mayo hasta el 20 de julio, aproximadamente. Julio y agosto son meses de senderismo y canoa, y en septiembre ya no hay mosquitos.`,
   howToGet: `Vuele a Ivalo (IVL), 25 min de traslado. Vuelos diarios desde Helsinki y rutas directas estacionales desde Reino Unido y Europa central.
-Desde Helsinki en tren nocturno a Rovaniemi + 3 h en coche, o vuelos chárter directos en invierno.
+Otra opción es el tren nocturno de Helsinki a Rovaniemi y, desde allí, 3 h en coche.
 Coche de alquiler recomendado, los mejores caminos a cabañas con cielo oscuro están a un breve trayecto del centro del pueblo.`,
   stayTypes: [
     'Cabañas con techo de cristal para 2–4 personas, al borde del parque nacional. Alrededor hay pocas luces, así que el cielo es oscuro.',
-    'Villas de troncos en el lado de Kakslauttanen, 6–10 huéspedes, sauna privada, chimenea de leña, silencio salvaje completo.',
-    'Apartamentos ski-in en el pueblo, restaurantes y remonte Kaunispää a pie, buenos para familias.',
+    'Villas de troncos en el lado de Kakslauttanen, 6–10 huéspedes, sauna privada, chimenea de leña, silencio total en plena naturaleza.',
+    'Apartamentos a pie de pista en el pueblo, con restaurantes y el remonte de Kaunispää a un paseo, buenos para familias.',
     'Villas más grandes hacia Ivalo, con terreno propio y los vecinos más lejos.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Más al norte sobre el gran lago, corazón sami.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Más al norte, junto al gran lago, corazón de la tierra sami.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capital de Laponia, Pueblo de Papá Noel, más servicios.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Un gran pueblo de esquí al que es fácil llegar.' },
     { name: 'Hoteles iglú comparados', href: '/glass-igloos', blurb: 'De Kakslauttanen a Levi: 11 complejos con iglús de cristal por zona y aeropuerto.' },
@@ -571,13 +571,13 @@ Coche de alquiler recomendado, los mejores caminos a cabañas con cielo oscuro e
     { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'La historia de los iglús de cristal empezó aquí. Reserve pronto las noches de invierno.' },
     { name: 'Star Arctic Hotel', propertyQuery: 'Star Arctic Hotel', sid: 'destination_saariselka_star_arctic', note: 'En el fjäll Kaunispää. Habitaciones con techo de cristal y vistas al pueblo de Saariselkä.' },
     { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_saariselka_muotka', note: 'Habitaciones, cabañas de troncos y Aurora Cabins con techo de cristal, en el bosque junto a un río. El hotel también organiza safaris.' },
-    { name: 'Todos los alojamientos de Saariselkä', href: HOTEL_SEARCH_FOR('es').saariselka, sid: 'destination_saariselka_all_search', note: 'Consulte todas las propiedades de Saariselkä en Trip.com.' },
+    { name: 'Todos los alojamientos de Saariselkä', href: HOTEL_SEARCH_FOR('es').saariselka, sid: 'destination_saariselka_all_search', note: 'Consulte todos los alojamientos de Saariselkä en Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Ivalo (IVL)', detail: 'Vuelos desde Helsinki todo el año y, en invierno, también desde Londres-Gatwick y París, por ejemplo. El pueblo de Saariselkä está a 28 km al sur, unos 25 minutos en coche.' },
     { mode: 'bus', label: 'Autobús del aeropuerto IVL', detail: '15 € a Saariselkä, 19 € a Kakslauttanen y 20 € a Kiilopää, por trayecto. Hasta Saariselkä se tardan unos 30 minutos. El autobús se adapta a los vuelos, y no hace falta reservar plaza.' },
     { mode: 'car', label: 'Taxi o traslado reservado', detail: 'Unos 80–90 € a Saariselkä. En Kakslauttanen el traslado solo está incluido con el tipo de iglú más caro, y en Muotka con algunos paquetes, así que compruébelo al reservar.' },
-    { mode: 'train', label: 'Coche cama Helsinki–Rovaniemi', detail: 'Tren nocturno de VR a Rovaniemi, cabina privada desde 59 €. Desde allí son 3–4 horas en autobús o tres horas en coche de alquiler. Es más lento que volar a Ivalo.' },
+    { mode: 'train', label: 'Tren nocturno Helsinki–Rovaniemi', detail: 'Tren nocturno de VR a Rovaniemi, cabina privada desde 59 €. Desde allí son 3–4 horas en autobús o tres horas en coche de alquiler. Es más lento que volar a Ivalo.' },
   ],
   carRental: {
     href: CARS_FOR('es').fromIvalo,
@@ -586,10 +586,10 @@ Coche de alquiler recomendado, los mejores caminos a cabañas con cielo oscuro e
     blurb: '25 min a Saariselkä · útil para la escapada a Inari/Lago Inari',
   },
   dayPlan: [
-    { day: '01', title: 'Llegada · iglú de cristal', body: 'IVL por la tarde, traslado 30 min al sur, check-in en Kakslauttanen / Star Arctic / Muotka. Sauna, cena, alarma de aurora armada.' },
-    { day: '02', title: 'Raquetas en el parque UKK', body: 'Medio día con guía en raquetas dentro de Urho Kekkonen, ríos de oro, lomas de abedul enano. Almuerzo de regreso en el hotel, segunda mitad libre.' },
+    { day: '01', title: 'Llegada · iglú de cristal', body: 'IVL por la tarde, traslado 30 min al sur, check-in en Kakslauttanen / Star Arctic / Muotka. Sauna, cena, alarma de auroras activada.' },
+    { day: '02', title: 'Raquetas en el Parque Nacional Urho Kekkonen', body: 'Medio día de excursión guiada con raquetas en Urho Kekkonen, ríos donde se busca oro, lomas de abedul enano. Almuerzo de vuelta en el alojamiento, resto del día libre.' },
     { day: '03', title: 'Día de husky + reno', body: 'Safari de huskys por la mañana y paseo en trineo de renos en una granja por la tarde. Por la noche, sauna y chapuzón en el agujero del hielo, y a buscar auroras si el cielo está despejado.' },
-    { day: '04', title: 'Mañana lenta · viaje a Inari', body: 'Última mañana en el iglú, 50 min al norte hasta el lago Inari para un día de cultura sami en el museo Siida. Tomar el vuelo de tarde desde IVL o ampliar con una noche en Inari.' },
+    { day: '04', title: 'Mañana tranquila · viaje a Inari', body: 'Última mañana en el iglú, 50 min al norte hasta el lago Inari para un día de cultura sami en el museo Siida. Tomar el vuelo de tarde desde IVL o ampliar con una noche en Inari.' },
   ],
   heroH1: 'Iglús de cristal y alojamiento en Saariselkä',
   seoTitle: 'Iglús de cristal y alojamiento en Saariselkä',
@@ -602,33 +602,33 @@ const ptBR: DestinationBody = {
 
 A vila é pequena, e os hotéis, os restaurantes e a pista de esqui ficam perto uns dos outros. Também há cabanas e iglus de vidro ao longo da estrada para Ivalo e na borda do parque nacional. De dia você pode sair da vila num trenó puxado por huskies e, à noite, ver a aurora depois de uma sauna só sua.`,
   facts: [
-    { label: 'Parque Nacional UKK', value: '2.550 km²' },
+    { label: 'Parque Nacional Urho Kekkonen', value: '2.550 km²' },
     { label: 'Mirante', value: 'Kaunispää' },
     { label: 'Noites de aurora', value: '~200/ano' },
     { label: 'Aeroporto mais próximo', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'Parque Nacional UKK na porta', body: 'O Urho Kekkonen é o segundo maior parque nacional da Finlândia. Em torno de Saariselkä e Kiilopää há cerca de 200 km de trilhas sinalizadas. Mais para dentro da natureza selvagem as trilhas não são sinalizadas, e você precisa de mapa e bússola.' },
+    { title: 'Parque Nacional Urho Kekkonen na porta', body: 'O Urho Kekkonen é o segundo maior parque nacional da Finlândia. Em torno de Saariselkä e Kiilopää há cerca de 200 km de trilhas sinalizadas. Mais para dentro da natureza selvagem as trilhas não são sinalizadas, e você precisa de mapa e bússola.' },
     { title: 'Mirante do fjäll Kaunispää', body: 'O fjäll acima da vila tem estrada e teleférico até o topo. Observação de aurora com horizonte limpo e panoramas de sol da meia-noite no verão.' },
-    { title: 'Canis de huskies e renas', body: 'Num raio de cerca de 20 minutos da vila há fazendas que oferecem passeios de umas duas horas ou de meio dia.' },
-    { title: 'Densidade de auroras', body: 'Nesta latitude, o oval auroral passa por cima com mais frequência do que em destinos mais ao sul, você vê auroras com muito mais frequência do que mais ao sul.' },
-    { title: 'Vila do ouro de Tankavaara', body: 'A 30 min de carro ao sul: a herança real da garimpagem de ouro na Lapônia, com cursos de bateia e o Museu do Ouro.' },
+    { title: 'Fazendas de huskies e renas', body: 'Num raio de cerca de 20 minutos da vila há fazendas que oferecem passeios de umas duas horas ou de meio dia.' },
+    { title: 'Auroras mais frequentes', body: 'Nesta latitude, o oval auroral passa por cima com mais frequência do que em destinos mais ao sul, e por isso você vê auroras muito mais vezes.' },
+    { title: 'Vila do ouro de Tankavaara', body: 'A 30 min de carro ao sul, a verdadeira tradição do garimpo de ouro na Lapônia, com cursos de bateia e o Museu do Ouro.' },
     { title: '200 km de pistas de cross-country', body: 'Em torno de Saariselkä, Kiilopää e Kakslauttanen há 200 km de pistas preparadas, então espaço não falta.' },
   ],
   whenToGo: `Com céu limpo, a aurora pode ser vista do fim de agosto ao início de abril. Março é o mês em que o céu fica limpo com mais frequência.
 De dezembro a março é pleno inverno. Em dezembro os dias são curtos e azulados, e em março o sol já brilha por muitas horas.
 O sol da meia-noite vai do fim de maio até por volta de 20 de julho. Julho e agosto são meses de caminhada e canoagem, e em setembro os mosquitos já se foram.`,
   howToGet: `Voe até Ivalo (IVL), 25 min de traslado. Voos diários de Helsinque e rotas diretas sazonais do Reino Unido e da Europa central.
-De Helsinque, trem noturno até Rovaniemi + 3 h de carro, ou voos charter diretos no inverno.
-Aluguel de carro recomendado, as melhores estradas para cabanas em céu escuro ficam a poucos minutos do centro da vila.`,
+Outra opção é o trem noturno de Helsinque a Rovaniemi e, de lá, 3 h de carro.
+Aluguel de carro recomendado, as melhores estradas para cabanas sob céu escuro ficam a poucos minutos do centro da vila.`,
   stayTypes: [
     'Cabanas com teto de vidro para 2–4 pessoas, na borda do parque nacional. Há poucas luzes em volta, então o céu é escuro.',
-    'Vilas de tronco no lado de Kakslauttanen, 6–10 hóspedes, sauna privativa, lareira a lenha, silêncio selvagem completo.',
-    'Apartamentos ski-in na vila, a pé até os restaurantes e ao teleférico de Kaunispää, bons para famílias.',
+    'Villas de tronco no lado de Kakslauttanen, 6–10 hóspedes, sauna privativa, lareira a lenha, silêncio total em plena natureza.',
+    'Apartamentos ao pé da pista na vila, com restaurantes e o teleférico de Kaunispää a uma curta caminhada, bons para famílias.',
     'Villas maiores na direção de Ivalo, com quintal próprio e vizinhos mais distantes.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Mais ao norte no grande lago, coração sámi.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Mais ao norte, junto ao grande lago, coração da terra sámi.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'A capital da Lapônia, Vila do Papai Noel, mais infraestrutura.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Uma grande vila de esqui, fácil de alcançar.' },
     { name: 'Iglus de vidro comparados', href: '/glass-igloos', blurb: 'Do Kakslauttanen a Levi: 11 hotéis com iglus de vidro por região e aeroporto.' },
@@ -637,13 +637,13 @@ Aluguel de carro recomendado, as melhores estradas para cabanas em céu escuro f
     { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'A história do iglu de vidro começou aqui. Reserve cedo as noites de inverno.' },
     { name: 'Star Arctic Hotel', propertyQuery: 'Star Arctic Hotel', sid: 'destination_saariselka_star_arctic', note: 'No fjäll Kaunispää, com quartos de teto de vidro e vista para a vila de Saariselkä.' },
     { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_saariselka_muotka', note: 'Quartos, cabanas de tronco e Aurora Cabins com teto de vidro, na floresta à beira de um rio. O hotel também organiza safáris.' },
-    { name: 'Todas as hospedagens de Saariselkä', href: HOTEL_SEARCH_FOR('pt-BR').saariselka, sid: 'destination_saariselka_all_search', note: 'Veja todas as propriedades de Saariselkä no Trip.com.' },
+    { name: 'Todas as hospedagens de Saariselkä', href: HOTEL_SEARCH_FOR('pt-BR').saariselka, sid: 'destination_saariselka_all_search', note: 'Veja todas as hospedagens de Saariselkä no Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Ivalo (IVL)', detail: 'Voos de Helsinque o ano todo e, no inverno, também de Londres (Gatwick) e Paris, por exemplo. A vila de Saariselkä fica 28 km ao sul, cerca de 25 minutos de carro.' },
     { mode: 'bus', label: 'Ônibus do aeroporto IVL', detail: '€ 15 até Saariselkä, € 19 até Kakslauttanen e € 20 até Kiilopää, só ida. A viagem até Saariselkä leva cerca de 30 minutos. O ônibus segue os horários dos voos, e não é preciso reservar lugar.' },
     { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: 'Cerca de € 80–90 até Saariselkä. No Kakslauttanen o traslado só vem com o tipo de iglu mais caro e, no Muotka, com alguns pacotes, então confira ao reservar.' },
-    { mode: 'train', label: 'Vagão-leito Helsinque–Rovaniemi', detail: 'Trem noturno da VR até Rovaniemi, com cabine privativa a partir de € 59. De lá são 3–4 horas de ônibus ou três horas de carro alugado. Mais demorado do que voar até Ivalo.' },
+    { mode: 'train', label: 'Trem noturno Helsinque–Rovaniemi', detail: 'Trem noturno da VR até Rovaniemi, com cabine privativa a partir de € 59. De lá são 3–4 horas de ônibus ou três horas de carro alugado. Mais demorado do que voar até Ivalo.' },
   ],
   carRental: {
     href: CARS_FOR('pt-BR').fromIvalo,
@@ -652,10 +652,10 @@ Aluguel de carro recomendado, as melhores estradas para cabanas em céu escuro f
     blurb: '25 min até Saariselkä · útil para o bate-volta a Inari/Lago Inari',
   },
   dayPlan: [
-    { day: '01', title: 'Chegada · iglu de vidro', body: 'IVL à tarde, traslado 30 min ao sul, check-in em Kakslauttanen / Star Arctic / Muotka. Sauna, jantar, alarme de aurora armado.' },
-    { day: '02', title: 'Raquetes no parque UKK', body: 'Meio dia guiado de raquetes em Urho Kekkonen, rios de ouro, cristas de bétula-anã. Almoço de volta na propriedade, segunda metade livre.' },
+    { day: '01', title: 'Chegada · iglu de vidro', body: 'IVL à tarde, traslado 30 min ao sul, check-in em Kakslauttanen / Star Arctic / Muotka. Sauna, jantar, alarme de aurora ligado.' },
+    { day: '02', title: 'Raquetes de neve no Parque Nacional Urho Kekkonen', body: 'Meio dia de caminhada guiada com raquetes de neve no Urho Kekkonen, rios de garimpo de ouro, cristas de bétula-anã. Almoço de volta na hospedagem, resto do dia livre.' },
     { day: '03', title: 'Dia de huskies + renas', body: 'Safári de huskies pela manhã e passeio de trenó com renas numa fazenda à tarde. À noite, sauna, mergulho no buraco no gelo e, se o céu estiver limpo, saída em busca da aurora.' },
-    { day: '04', title: 'Manhã lenta · estrada para Inari', body: 'Última manhã no iglu, 50 min ao norte até o Lago Inari para um dia de cultura sámi no museu Siida. Pegue o voo da noite em IVL ou acrescente uma noite em Inari.' },
+    { day: '04', title: 'Manhã tranquila · viagem até Inari', body: 'Última manhã no iglu, 50 min ao norte até o Lago Inari para um dia de cultura sámi no museu Siida. Pegue o voo da noite em IVL ou acrescente uma noite em Inari.' },
   ],
   heroH1: 'Iglus de vidro e hospedagem em Saariselkä',
   seoTitle: 'Iglus de vidro e hospedagem em Saariselkä',
@@ -668,29 +668,29 @@ const zhCN: DestinationBody = {
 
 村莊很小，飯店、餐廳和雪道彼此都很近。通往伊瓦洛的公路沿線和國家公園邊緣也有小屋與玻璃屋。白天可以從村裡出發體驗哈士奇雪橇，晚上享受完自己的桑拿，再欣賞極光。`,
   facts: [
-    { label: 'UKK國家公園', value: '2,550平方公里' },
+    { label: '烏爾霍·凱科寧國家公園', value: '2,550平方公里' },
     { label: '觀景臺', value: 'Kaunispää山' },
     { label: '極光夜', value: '約200晚/年' },
     { label: '最近機場', value: 'IVL 25分鐘' },
   ],
   highlights: [
-    { title: 'UKK國家公園近在門口', body: '烏爾霍·凱科寧國家公園是芬蘭第二大國家公園。薩利色爾卡和Kiilopää周邊約有200公里有標示的步道。更深入荒野就沒有標示了，需要地圖和指南針。' },
-    { title: 'Kaunispää山觀景臺', body: '村莊上方的山有公路與纜車直達山頂。地平線開闊的極光視野，夏季還可眺望午夜陽光全景。' },
+    { title: '烏爾霍·凱科寧國家公園就在門外', body: '烏爾霍·凱科寧國家公園是芬蘭第二大國家公園。薩利色爾卡和Kiilopää周邊約有200公里有標示的步道。更深入荒野就沒有標示了，需要地圖和指南針。' },
+    { title: 'Kaunispää山觀景臺', body: '村莊上方的山有公路與纜車直達山頂，地平線開闊，適合看極光，夏季還可眺望午夜陽光全景。' },
     { title: '哈士奇與馴鹿農場', body: '村莊約20分鐘車程內就有農場，提供約兩小時或半天的雪橇行程。' },
-    { title: '極光密度', body: '在此緯度，極光橢圓帶掠過頭頂的頻率高於更南的目的地。比更南邊的目的地更常見到極光。' },
-    { title: 'Tankavaara黃金村', body: '向南驅車30分鐘：拉普蘭真正的淘金傳承，提供淘金課程與黃金博物館。' },
+    { title: '更常看到極光', body: '在這個緯度，極光帶掠過頭頂的頻率高於更南邊的目的地，因此也更常看到極光。' },
+    { title: 'Tankavaara黃金村', body: '向南驅車30分鐘：拉普蘭真正的淘金歷史所在，有淘金課程與黃金博物館。' },
     { title: '200公里越野雪道', body: '薩利色爾卡、Kiilopää和Kakslauttanen一帶有200公里經過維護的越野雪道，滑起來空間充裕。' },
   ],
   whenToGo: `8月下旬至4月初，天空晴朗時看得到極光。3月晴朗的日子最多。
 隆冬從12月持續到3月。12月白晝短暫、天色泛藍，3月的日照時間已經很長。
 極晝從5月下旬持續到7月20日左右。7月和8月是健行和獨木舟的季節，到了9月就沒有蚊子了。`,
   howToGet: `飛往伊瓦洛(IVL)，接送25分鐘。每日有赫爾辛基航班，冬季還有來自英國與中歐的季節直飛。
-赫爾辛基出發可乘夜車至羅瓦涅米再驅車3小時，或冬季直飛包機。
-推薦租車。最佳暗空小屋的道路距村中心僅短程車程。`,
+也可以從赫爾辛基搭夜車到羅瓦涅米，再開車3小時。
+建議租車，夜空最暗的小屋距村中心只有一小段車程。`,
   stayTypes: [
     '國家公園邊緣的玻璃屋頂小屋，可住2–4人。周圍燈光稀少，天空夠暗。',
-    'Kakslauttanen一側的原木別墅。6–10人，私人桑拿、薪火壁爐，完全荒野般的寂靜。',
-    '村中的滑入式公寓。步行可達餐廳與Kaunispää纜車，適合家庭。',
+    'Kakslauttanen一側的原木別墅，可住6–10人，有私人桑拿與柴火壁爐，四周是荒野的全然寂靜。',
+    '村中雪道旁的公寓，步行可達餐廳與Kaunispää纜車，適合家庭。',
     '伊瓦洛方向較大的別墅，有自己的院子，與鄰居的距離也更遠。',
   ],
   siblings: [
@@ -709,7 +709,7 @@ const zhCN: DestinationBody = {
     { mode: 'plane', label: '從伊瓦洛機場(IVL)出發', detail: '全年都有赫爾辛基航班，冬季還有倫敦蓋特威克、巴黎等地的航班。往南28公里就是薩利色爾卡村，開車約25分鐘。' },
     { mode: 'bus', label: 'IVL機場巴士', detail: '單程到薩利色爾卡15歐元，到Kakslauttanen 19歐元，到Kiilopää 20歐元。到薩利色爾卡約30分鐘。巴士配合航班時間行駛，不必預約座位。' },
     { mode: 'car', label: '計程車或預訂接送', detail: '到薩利色爾卡約80–90歐元。Kakslauttanen只有最貴的玻璃屋房型包含接送，Muotka則只有部分套裝方案包含，預訂時請確認。' },
-    { mode: 'train', label: '赫爾辛基。羅瓦涅米臥鋪', detail: '搭芬蘭國鐵（VR）夜車到羅瓦涅米，獨立臥鋪包廂59歐元起。從那裡搭巴士要3–4小時，租車則要3小時。比直接飛往伊瓦洛慢。' },
+    { mode: 'train', label: '赫爾辛基–羅瓦涅米臥鋪夜車', detail: '搭芬蘭國鐵（VR）夜車到羅瓦涅米，獨立臥鋪包廂59歐元起。從那裡搭巴士要3–4小時，租車則要3小時。比直接飛往伊瓦洛慢。' },
   ],
   carRental: {
     href: CARS_FOR('zh-CN').fromIvalo,
@@ -719,9 +719,9 @@ const zhCN: DestinationBody = {
   },
   dayPlan: [
     { day: '01', title: '抵達 · 玻璃屋', body: '下午抵達IVL，南行30分鐘，入住Kakslauttanen / Star Arctic / Muotka。桑拿、晚餐，啟動極光警報。' },
-    { day: '02', title: 'UKK國家公園雪鞋健行', body: '在烏爾霍·凱科寧公園的半日嚮導雪鞋健行。淘金的河流、矮樺山脊。返回住處午餐，下午自由。' },
+    { day: '02', title: '烏爾霍·凱科寧國家公園雪鞋健行', body: '由嚮導帶領，在烏爾霍·凱科寧國家公園進行半日雪鞋健行，途經淘金河流與矮樺山脊。返回住處用午餐，下午自由活動。' },
     { day: '03', title: '哈士奇 + 馴鹿日', body: '上午參加哈士奇探險，下午到農場搭馴鹿雪橇。晚上享受桑拿，再到冰洞裡泡一下，天空晴朗就出門找極光。' },
-    { day: '04', title: '悠閒早晨 · 驅車前往伊納里', body: '冰屋最後一晨，北行50分鐘前往伊納里湖，Siida博物館度過薩米文化日。從IVL搭乘傍晚航班，或在伊納里加宿一晚。' },
+    { day: '04', title: '悠閒早晨 · 驅車前往伊納里', body: '在玻璃屋迎接最後一個早晨，北行50分鐘前往伊納里湖，在Siida博物館度過薩米文化日。從IVL搭乘傍晚航班，或在伊納里加宿一晚。' },
   ],
   heroH1: '薩利色爾卡住宿',
   seoTitle: '薩利色爾卡住宿，極光玻璃屋與荒野飯店',
@@ -734,16 +734,16 @@ const sv: DestinationBody = {
 
 Byn är liten, och hotellen, restaurangerna och skidbacken ligger nära varandra. Det finns också stugor och glasigloor längs vägen mot Ivalo och i kanten av nationalparken. På dagen kan du åka hundspann från byn, och på kvällen kan du titta på norrskenet efter en stund i egen bastu.`,
   facts: [
-    { label: 'UKK-national\u00ADpark', value: '2 550 km²' },
+    { label: 'Urho Kekkonens nationalpark', value: '2 550 km²' },
     { label: 'Utsikts\u00ADplats', value: 'Kaunispää' },
     { label: 'Norrskens\u00ADnätter', value: 'ca 200/år' },
     { label: 'Närmaste flygplats', value: 'IVL 25 min' },
   ],
   highlights: [
-    { title: 'UKK nationalpark utanför dörren', body: 'Urho Kekkonens nationalpark är den näst största i Finland. Runt Saariselkä och Kiilopää finns omkring 200 km markerade leder. Längre ut i vildmarken är lederna inte markerade, och där behöver du karta och kompass.' },
+    { title: 'Urho Kekkonens nationalpark utanför dörren', body: 'Urho Kekkonens nationalpark är den näst största i Finland. Runt Saariselkä och Kiilopää finns omkring 200 km markerade leder. Längre ut i vildmarken är lederna inte markerade, och där behöver du karta och kompass.' },
     { title: 'Utsiktsplatsen på Kaunispää', body: 'Fjället ovanför byn har både väg och lift upp till toppen. Norrsken med fri horisont och panoramavyer i midnattssol på sommaren.' },
-    { title: 'Hundgårdar och rengårdar', body: 'Inom omkring 20 minuter från byn finns gårdar som ordnar turer på ett par timmar eller en halv dag.' },
-    { title: 'Täta norrsken', body: 'På den här breddgraden passerar norrskensovalen rakt över huvudet oftare än vid destinationer längre söderut, och du ser ljusen betydligt oftare än längre ner i landet.' },
+    { title: 'Huskygårdar och rengårdar', body: 'Inom omkring 20 minuter från byn finns gårdar som ordnar turer på ett par timmar eller en halv dag.' },
+    { title: 'Oftare norrsken', body: 'På den här breddgraden passerar norrskensovalen rakt över huvudet oftare än vid destinationer längre söderut, och du ser norrsken betydligt oftare än längre ner i landet.' },
     { title: 'Guldbyn i Tankavaara', body: '30 minuters bilresa söderut: Lapplands verkliga guldgrävararv, med kurser i guldvaskning och Guldmuseet.' },
     { title: '200 km längdspår', body: 'Runt Saariselkä, Kiilopää och Kakslauttanen finns 200 km preparerade längdspår, så det är gott om plats.' },
   ],
@@ -751,17 +751,17 @@ Byn är liten, och hotellen, restaurangerna och skidbacken ligger nära varandra
 Från december till mars är det full vinter. I december är dagarna korta och blå, och i mars skiner solen redan många timmar om dagen.
 Midnattssolen varar från slutet av maj till omkring den 20 juli. Juli och augusti är tiden för vandring och kanotpaddling, och i september är myggen borta.`,
   howToGet: `Flyg till Ivalo (IVL), 25 min transfer. Daglig trafik från Helsingfors och säsongsvisa direktlinjer från Storbritannien och Centraleuropa.
-Från Helsingfors med nattåg till Rovaniemi plus 3 timmars bilresa, eller direkta charterflyg på vintern.
-Hyrbil rekommenderas: de bästa stugvägarna under mörk himmel ligger en kort bilresa från bykärnan.`,
+Ett annat alternativ är nattåget från Helsingfors till Rovaniemi och därifrån 3 timmar med bil.
+Hyrbil rekommenderas: stugorna med mörkast himmel ligger en kort bilresa från bykärnan.`,
   stayTypes: [
     'Stugor med glastak för 2–4 personer i kanten av nationalparken. Det finns få ljus runt omkring, så himlen är mörk.',
-    'Timmervillor på Kakslauttanen-sidan, 6–10 gäster, egen bastu, vedeldad brasa och total vildmarkstystnad.',
+    'Timmervillor på Kakslauttanen-sidan, 6–10 gäster, egen bastu, vedeldad eldstad och total vildmarkstystnad.',
     'Ski in-lägenheter i byn, gångavstånd till restaurangerna och liften upp till Kaunispää, bra för familjer.',
     'Större villor åt Ivalohållet, med egen tomt och längre till grannarna.',
   ],
   siblings: [
     { name: 'Inari', href: '/destinations/inari', blurb: 'Längre norrut vid den stora sjön, samiskt kärnland.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapplands huvudstad, Santa Claus Village och mer service.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'Lapplands huvudstad, Jultomtens by och mer service.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'En stor skidby som är lätt att ta sig till.' },
     { name: 'Glasigloor jämförda', href: '/glass-igloos', blurb: 'Från Kakslauttanen till Levi: 11 anläggningar med glasigloor, efter område och flygplats.' },
   ],
@@ -775,7 +775,7 @@ Hyrbil rekommenderas: de bästa stugvägarna under mörk himmel ligger en kort b
     { mode: 'plane', label: 'Från Ivalo flygplats (IVL)', detail: 'Flyg från Helsingfors året runt, på vintern även från till exempel London Gatwick och Paris. Saariselkä by ligger 28 km söderut, ungefär 25 minuter med bil.' },
     { mode: 'bus', label: 'Flygbussen från IVL', detail: '15 € till Saariselkä, 19 € till Kakslauttanen och 20 € till Kiilopää, enkel resa. Resan till Saariselkä tar ungefär 30 minuter. Bussen är anpassad till flygen, och du behöver inte boka plats.' },
     { mode: 'car', label: 'Taxi eller förbokad transfer', detail: 'Cirka 80–90 € till Saariselkä. På Kakslauttanen ingår transfer bara i den dyraste iglootypen och på Muotka bara i vissa paket, så kolla när du bokar.' },
-    { mode: 'train', label: 'Sovvagn Helsingfors–Rovaniemi', detail: 'Nattåg med VR till Rovaniemi, egen sovkupé från 59 €. Därifrån är det 3–4 timmar med buss eller tre timmar med hyrbil. Långsammare än att flyga till Ivalo.' },
+    { mode: 'train', label: 'Nattåg Helsingfors–Rovaniemi', detail: 'Nattåg med VR till Rovaniemi, egen sovkupé från 59 €. Därifrån är det 3–4 timmar med buss eller tre timmar med hyrbil. Långsammare än att flyga till Ivalo.' },
   ],
   carRental: {
     href: CARS_FOR('sv').fromIvalo,
@@ -785,7 +785,7 @@ Hyrbil rekommenderas: de bästa stugvägarna under mörk himmel ligger en kort b
   },
   dayPlan: [
     { day: '01', title: 'Ankomst · glasigloo', body: 'IVL på eftermiddagen, 30 min transfer söderut, checka in på Kakslauttanen, Star Arctic eller Muotka. Bastu, middag och norrskenslarmet påslaget.' },
-    { day: '02', title: 'Snöskovandring i UKK nationalpark', body: 'Guidad snöskovandring på halvdag in i Urho Kekkonens nationalpark, förbi guldvaskningsälvar och ryggar av dvärgbjörk. Lunch tillbaka på boendet, andra halvan av dagen fri.' },
+    { day: '02', title: 'Snöskovandring i Urho Kekkonens nationalpark', body: 'Guidad snöskovandring på halvdag in i Urho Kekkonens nationalpark, förbi älvar där man vaskar guld och över åsar med dvärgbjörk. Lunch tillbaka på boendet, andra halvan av dagen fri.' },
     { day: '03', title: 'Dag med hundspann och renar', body: 'Hundspannssafari på morgonen och renåkning på en gård på eftermiddagen. På kvällen bastu och ett dopp i isvaken, och sedan ut för att spana efter norrsken om himlen är klar.' },
     { day: '04', title: 'Långsam morgon · vidare till Inari', body: 'Sista morgonen i igloon, kör 50 min norrut till Inarisjön för en dag med samisk kultur på museet Siida. Ta kvällsflyget från IVL eller lägg till en natt i Inari.' },
   ],

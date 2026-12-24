@@ -15,8 +15,8 @@ const copy: Copy = {
       { title: '予約前のご相談', body: 'どの宿が合うか迷ったら、info@laplandvibes.comまでメールでお問い合わせください。通常は当日中にお返事します。' },
     ],
     seasonAnchors: [
-      { label: 'ガラスイグルー', value: '早めに予約', sub: 'カクスラウッタネン / レヴィ・イグル' },
-      { label: 'オーロラロッジ', value: '4つの目的地', sub: '' },
+      { label: 'ガラスイグルー', value: '早めに予約', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'オーロラキャビン', value: '4つの目的地', sub: '' },
       { label: 'ラップランドホテル', value: 'レヴィ · ユッラス · サーリセルカ', sub: '' },
     ],
   }

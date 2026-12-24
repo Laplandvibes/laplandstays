@@ -11,7 +11,7 @@ const copy: Copy = {
         name: 'Levi',
         tagline: 'Das Herz des Lappland-Luxus',
         description: 'Eines der größten Skizentren Finnlands mit einem Dorf am Fuß des Fjälls, in dem alles zu Fuß erreichbar ist. Die Unterkünfte in Levi reichen von Apartments der Lapland Hotels im Zentrum bis zu Chalets an der Piste und verglasten Hütten von Levin Iglut, nah genug fürs Abendessen im Ort, weit genug für Polarlichter bei dunklem Himmel.',
-        highlights: ['Pisten-Chalets', 'Restaurants & Nachtleben', 'Volles Safari-Programm'],
+        highlights: ['Pisten-Chalets', 'Restaurants & Nachtleben', 'Große Auswahl an Safaris'],
       },
       {
         name: 'Ylläs',
@@ -23,7 +23,7 @@ const copy: Copy = {
         name: 'Saariselkä',
         tagline: 'Tor zur Arktis',
         description: 'Direkt am Urho-Kekkonen-Nationalpark, mehr als 200 km nördlich des Polarkreises. Hier liegen Kakslauttanen, Star Arctic und Muotka. Saariselkä bietet sich deshalb an, wenn Sie unter einem Glasdach schlafen möchten.',
-        highlights: ['Glasiglu-Land', 'Nationalpark-Zugang', 'Tiefe Polarlichtzone'],
+        highlights: ['Glasiglu-Land', 'Nationalpark-Zugang', 'Häufige Polarlichter'],
       },
       {
         name: 'Inari',

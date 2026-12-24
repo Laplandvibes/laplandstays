@@ -81,7 +81,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalet in affitto a Inari da Lomarengas. Il paese di Inari, Ivalo e il resto del comune, con distanza, persone, camere da letto e superficie di ogni chalet.',
       },
       h1: 'Chalet a Inari',
-      intro: "Lomarengas propone {near} chalet in affitto entro 10 km dal paese di Inari o da Ivalo, e altri {far} più lontano, nella natura selvaggia e nei paesi del comune più esteso della Finlandia. Il paese di Inari sorge sulla riva del lago Inari e ospita il museo sami Siida; l'aeroporto di Ivalo è il più settentrionale della Finlandia. Saariselkä ha una pagina a sé. Ogni scheda indica la distanza dal paese di Inari o da Ivalo, il numero di persone, le camere da letto, la superficie e le stelle; il prezzo settimanale e le settimane libere si trovano su Lomarengas.",
+      intro: "Lomarengas propone {near} chalet in affitto entro 10 km dal paese di Inari o da Ivalo, e altri {far} più lontano, nella natura selvaggia e nei paesi del comune più esteso della Finlandia. Il paese di Inari sorge sulla riva del lago Inari e ospita il museo sámi Siida; l'aeroporto di Ivalo è il più settentrionale della Finlandia. Saariselkä ha una pagina a sé. Ogni scheda indica la distanza dal paese di Inari o da Ivalo, il numero di persone, le camere da letto, la superficie e le stelle; il prezzo settimanale e le settimane libere si trovano su Lomarengas.",
       split: {
         nearH2: 'Il paese di Inari, Ivalo e dintorni',
         nearNote: 'Chalet fino a 10 km dal paese di Inari o da Ivalo.',

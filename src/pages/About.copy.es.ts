@@ -59,7 +59,7 @@ const copy: PageCopy = {
         "body": "El autobús del aeropuerto cuesta 13 € desde Kittilä, 15 € desde Ivalo y 8 € desde Rovaniemi. También le contamos dónde puede llegar esquiando hasta la puerta, qué lagos miran al norte y qué meses se llenan primero."
       }
     ],
-    "ctaH2": "Listo cuando lo esté",
+    "ctaH2": "Cuando usted quiera",
     "ctaLead": "Empiece por el destino que encaje con su viaje o compare los cuatro tipos de alojamiento.",
     "ctaPrimary": "Ver tipos de alojamiento",
     "ctaSecondary": "Cuándo ir"

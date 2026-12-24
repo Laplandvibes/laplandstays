@@ -22,18 +22,18 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: '拉普蘭住宿 · 芬蘭',
     h1: '拉普蘭與羅瓦涅米住宿',
-    lead: '極光下的玻璃屋、松林中的極光小屋，以及帶私人桑拿的拉普蘭飯店。',
-    leadSummer: '午夜陽光下的湖畔小屋、蔥鬱山丘間的河畔木屋，以及帶私人桑拿的拉普蘭飯店。',
-    disclosure: '本頁面包含聯盟連結。如果您通過這些連結預訂，LaplandStays可能獲得佣金，您本人不會產生額外費用。',
+    lead: '躺在枕頭上就能看極光的玻璃屋、附私人桑拿且湖水就在門外的原木小屋，或是村裡舒適的飯店。',
+    leadSummer: '午夜陽光下附私人桑拿的湖畔小屋、蔥鬱山丘間的河畔木屋，或是村裡舒適的飯店。',
+    disclosure: '本頁面包含聯盟行銷連結。如果您透過這些連結預訂，LaplandStays可能獲得佣金，您不會產生額外費用。',
     alt: "窗內亮著燈的原木屋，星空中的綠色極光，以及松林邊白雪覆蓋的庭院",
     altSummer: '六月夜晚，伊納里綠意湖岸上的紅色小屋，左側是平靜的湖面與明亮的天空',
   },
   editorial: {
     pickLabel: '編輯推薦',
     pickReason: '本頁最高的 Google 評分',
-    ratingLine: 'Google {r} · {n} 條評價',
+    ratingLine: 'Google {r} · {n} 則評價',
     ratingAria: '在新分頁中開啟 Google 評價',
-    verifiedOn: '{d} 核實',
+    verifiedOn: '{d} 確認',
   },
   reviewedBy: {
     reviewedLabel: '審閱者',
@@ -46,7 +46,7 @@ const copy: ChromeCopy = {
     skiResorts: '滑雪勝地',
   },
   mobileStickyCta: {
-    headline: '經過核實的拉普蘭木屋與冰屋',
+    headline: '拉普蘭木屋與玻璃屋',
     cta: '立即預訂',
   },
   newsletter: {

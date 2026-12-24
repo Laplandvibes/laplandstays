@@ -20,12 +20,12 @@ export const en = {
       {
         title: 'Glass Igloos & Aurora Cabins',
         short: 'Fall asleep beneath the Northern Lights.',
-        body: 'Glass igloo Lapland at its purest: glass-roofed rooms at Kakslauttanen, Levin Iglut, Star Arctic and Aurora Village, built for travellers chasing the aurora forecast.',
+        body: 'Glass igloos at their purest: glass-roofed rooms at Kakslauttanen, Levin Iglut, Star Arctic and Aurora Village, built for travellers chasing the aurora forecast.',
       },
       {
         title: 'Lakeside Northern Lights Cabins',
         short: 'Sauna, frozen lake, silence.',
-        body: 'Classic Lapland cabin stays: waterfront log cottages with private saunas, pine forest doorsteps and unobstructed aurora horizons over still Arctic water.',
+        body: 'Classic Lapland cabin stays: waterfront log cottages with private saunas, pine forest at the door and an open sky for the northern lights over the still water.',
       },
       {
         title: 'Ski-in Chalets & Lapland Hotels',

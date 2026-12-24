@@ -30,9 +30,9 @@ const nl: RovaniemiHotelsCopy = {
       ],
     },
     {
-      title: 'Het Kerstmandorp en de Poolcirkel',
+      title: 'Het Kerstmandorp en de poolcirkel',
       items: [
-        { key: 'santaClausHolidayVillage', note: 'Op de Poolcirkel in het Kerstmandorp: huisjes, suites en glazen iglohuisjes, allemaal met een eigen sauna.' },
+        { key: 'santaClausHolidayVillage', note: 'Op de poolcirkel in het Kerstmandorp: huisjes, suites en glazen iglohuisjes, allemaal met een eigen sauna.' },
         { key: 'santasIgloosArcticCircle', note: 'Glazen iglo’s gericht op het noorden in het Kerstmandorp, elk met een noorderlichtalarm; 5 km van de luchthaven.' },
         { key: 'arcticTreeHouse', note: 'Suites met een wand helemaal van glas, op een beboste helling, 100 m van SantaPark en 2,2 km van het Kerstmandorp.' },
         { key: 'novaSkyland', note: 'Elke kamer en elk huisje heeft een eigen sauna; ongeveer 300 m van het Kerstmandorp en 5 minuten rijden van de luchthaven.' },
@@ -45,7 +45,7 @@ const nl: RovaniemiHotelsCopy = {
         { key: 'apukka', note: 'Glazen iglo’s tussen twee meren in de wildernis, 18 km van de stad; het resort heeft een eigen pendelbus naar het centrum.' },
         { key: 'arcticSnowHotel', note: 'Een sneeuw- en ijshotel vanaf 15 december en verwarmde glazen iglo’s met een 360°-glasdak, 26 km van het centrum.' },
         { key: 'invisibleForest', note: 'Suites van verspiegeld glas met een eigen sauna, een hottub buiten en een keuken, aan de Ounasjoki op minder dan 10 minuten rijden van het centrum.' },
-        { key: 'silverBirch', note: 'Slechts vijf glazen hutten, drie meter boven de grond aan de oever van een meer bij Oikarainen, verkocht als verblijf van meerdere nachten.' },
+        { key: 'silverBirch', note: 'Slechts vijf glazen huisjes, drie meter boven de grond aan de oever van een meer bij Oikarainen, te boeken voor een verblijf van meerdere nachten.' },
       ],
     },
   ],

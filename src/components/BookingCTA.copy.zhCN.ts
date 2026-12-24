@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: '檢視價格與空房',
     secondaryCta: '從萊維開始',
     bestTimeLabel: '冬季學校假期的小屋，平均提前四個月就被訂走',
-    statsLabel: '5個目的地 · 12+核實的主要住宿',
+    statsLabel: '7個目的地 · 12間以上的知名住宿',
     trust: [
       { title: '您所選日期的價格', body: '您看到的一律是預訂服務針對所選日期的價格。我們不會在這裡刊出很快過時的房價。' },
       { title: '取消條款清楚可見', body: '許多住宿可在期限前免費取消。付款前，預訂服務會顯示相關條款。' },

@@ -29,7 +29,7 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Hôtels et chaînes de chalets de Laponie',
-      examples: ['Lapland Hotels (plusieurs resorts)', 'Harriniva (Muonio)'],
+      examples: ['Lapland Hotels (plusieurs stations)', 'Harriniva (Muonio)'],
       ctaLabel: 'Trouver hôtels et chalets',
     },
   ],

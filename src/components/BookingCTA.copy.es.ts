@@ -1,7 +1,7 @@
 import type { Copy } from './BookingCTA.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Listo cuando lo esté',
+    eyebrow: 'Cuando usted quiera',
     h2: 'La aurora no espera',
     lead: 'Hay un número limitado de iglús de cristal y cabañas de aurora, y las semanas de Navidad, Año Nuevo y las vacaciones escolares de invierno se llenan primero. Consulte ahora las fechas libres.',
     primaryCta: 'Ver precios y disponibilidad',

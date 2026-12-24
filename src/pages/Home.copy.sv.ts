@@ -20,7 +20,7 @@ const copy: PageCopy = {
       },
       {
         "@type": "Question",
-        "name": "Var bor man bäst i Lappland för norrskenet?",
+        "name": "Var bor man bäst i Lappland för att se norrsken?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Ju längre norrut du åker, desto oftare syns norrskenet. I Saariselkä och Inari förekommer det omkring 200 nätter om året, och du ser det när himlen är klar. Mörkast är det utanför byarna, till exempel på Kakslauttanen, Muotka och Star Arctic nära Saariselkä eller i Nellim vid Inarisjön."
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Vilket resmål i Lappland passar bäst för förstagångsbesökare?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi är den enklaste starten: direkta vinterflyg till Kittilä, restauranger och butiker inom gångavstånd, rum och lägenheter från Lapland Hotels i centrum och ett fullt safariutbud från byn. Ylläs ger en lugnare och mer naturnära vistelse, medan Saariselkä och Inari passar bäst för resenärer som vill ha djupare vildmark och fler glasigloor."
+          "text": "Levi är den enklaste starten: direkta vinterflyg till Kittilä, restauranger och butiker inom gångavstånd, rum och lägenheter från Lapland Hotels i centrum och många olika safarier från byn. Ylläs ger en lugnare och mer naturnära vistelse, medan Saariselkä och Inari passar bäst för resenärer som vill ha djupare vildmark och fler glasigloor."
         }
       }
     ]

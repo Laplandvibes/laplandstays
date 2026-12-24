@@ -46,7 +46,7 @@ const copy: ChromeCopy = {
     skiResorts: 'Skidorter',
   },
   mobileStickyCta: {
-    headline: 'Verifierade stugor och iglor i Lappland',
+    headline: 'Stugor och igloor i Lappland',
     cta: 'Boka nu',
   },
   newsletter: {
@@ -63,9 +63,9 @@ const copy: ChromeCopy = {
     privacyLink: 'Integritetspolicy',
     benefits: [
       { title: 'Norrskenssäsongen', body: 'När säsongen är som bäst, hur du läser Kp-prognosen och vilka månader som är mörkast under glastaket.' },
-      { title: 'Bokningsfönster för igloor', body: 'När Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village brukar öppna säsongen, och vilka nätter som går först.' },
+      { title: 'När du kan boka igloor', body: 'När Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village brukar öppna säsongen, och vilka nätter som går först.' },
       { title: 'Planeringshjälp', body: 'När du ska komma, vad du ska boka först, vad du lugnt kan hoppa över, berättat som till en vän, skrivet från Finland.' },
-      { title: 'Partnerplock', body: 'Vi lyfter fram våra partners säsongserbjudanden när de finns.' },
+      { title: 'Tips från våra partner', body: 'Vi lyfter fram våra partners säsongserbjudanden när de finns.' },
     ],
   },
   footerEditorialNote: 'Drivs oberoende av det finländska företaget LaPeso Oy · senast granskad december 2026 · vi tjänar affiliateprovision på vissa bokningar, men det påverkar aldrig vilka boenden vi rekommenderar.',

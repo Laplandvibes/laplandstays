@@ -22,8 +22,8 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Alloggi in Lapponia · Finlandia',
     h1: 'Dove alloggiare in Lapponia',
-    lead: "Igloo di vetro sotto l'aurora, chalet aurora boreale tra i pini e hotel della Lapponia con sauna privata.",
-    leadSummer: "Chalet in riva al lago sotto il sole di mezzanotte, lodge lungo il fiume tra i fjäll verdi e hotel della Lapponia con sauna privata.",
+    lead: "Igloo di vetro con l'aurora vista dal cuscino, chalet in tronchi con sauna privata in riva al lago o un vero hotel in paese.",
+    leadSummer: "Chalet in riva al lago con sauna privata sotto il sole di mezzanotte, lodge lungo il fiume tra i fjäll verdi o un vero hotel in paese.",
     disclosure: 'Questa pagina contiene link di affiliazione. Se prenota tramite questi link, LaplandStays può ricevere una commissione senza costi aggiuntivi per Lei.',
     alt: "Una casa di tronchi con le finestre illuminate, aurore boreali verdi nel cielo stellato e un cortile innevato ai margini di una pineta",
     altSummer: 'Una casetta rossa su una riva verde a Inari in una notte di giugno, con il lago calmo e un cielo chiaro a sinistra',
@@ -42,11 +42,11 @@ const copy: ChromeCopy = {
     ariaLabel: 'Informazioni editoriali',
   },
   networkHub: {
-    huskySafaris: 'Safari con i husky',
+    huskySafaris: 'Safari con gli husky',
     skiResorts: 'Stazioni sciistiche',
   },
   mobileStickyCta: {
-    headline: 'Chalet & iglù in Lapponia verificati',
+    headline: 'Chalet & igloo in Lapponia',
     cta: 'Prenoti ora',
   },
   newsletter: {
@@ -55,7 +55,7 @@ const copy: ChromeCopy = {
     lead: "Solo quando c'è davvero qualcosa da raccontare: come si preannuncia la stagione, quando igloo e chalet tendono a esaurirsi e cosa conviene prenotare per primo. Lei sceglie solo i giorni e prepara i calzini di lana.",
     emailPlaceholder: 'sua@email.com',
     emailLabel: 'Indirizzo email',
-    submit: 'Ricevi la prossima e-mail',
+    submit: 'Riceva la prossima e-mail',
     submitting: 'Iscrizione…',
     success: 'Ci siamo quasi: confermi l\'iscrizione dall\'e-mail che Le abbiamo appena inviato.',
     error: 'Iscrizione non riuscita. Riprovi o scriva a info@laplandvibes.com.',
@@ -63,7 +63,7 @@ const copy: ChromeCopy = {
     privacyLink: 'Informativa sulla privacy',
     benefits: [
       { title: "Stagioni dell'aurora", body: 'Quando la stagione è al culmine, come leggere le previsioni Kp e quali mesi sono i più bui sotto un tetto di vetro.' },
-      { title: 'Finestre di prenotazione degli igloo', body: 'Quando Kakslauttanen, Levin Iglut, Star Arctic e Aurora Village aprono di solito la stagione, e quali notti si esauriscono per prime.' },
+      { title: 'Quando prenotare gli igloo', body: 'Quando Kakslauttanen, Levin Iglut, Star Arctic e Aurora Village aprono di solito la stagione, e quali notti si esauriscono per prime.' },
       { title: 'Aiuto alla pianificazione', body: 'Quando venire, cosa prenotare per primo, cosa saltare senza rimpianti, raccontato come a un amico, scritto dalla Finlandia.' },
       { title: 'Scelte dei partner', body: 'Mettiamo in evidenza le offerte stagionali dei nostri partner quando ci sono.' },
     ],

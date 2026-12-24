@@ -10,7 +10,7 @@ const copy: PageCopy = {
     "h1": "Tietoa LaplandStaysistä",
     "heroAlt": "Lumen peittämiä koivuja kultaisella talvitaivaalla Saariselällä Suomen Lapissa, alhaalla kuusia",
     "intro": "LaplandStays on majoitusopas, jollaista kaipasimme, kun ystävät kysyivät, missä Lapissa kannattaa yöpyä.",
-    "missionEyebrow": "Miksi tämä on olemassa",
+    "missionEyebrow": "Miksi teemme tätä",
     "missionH2": "Yksi rehellinen opas Lapin majoitukseen",
     "missionP1": "LaplandStays on pieni opas, joka mainitsee majoituspaikat nimeltä. Emme kirjoita sivuille yöhintoja, koska sivulle kirjoitettu hinta on viikon päästä vanha. Sen sijaan kerromme, mitkä paikat täyttyvät kuukausia etukäteen.",
     "missionP2": "Olemme opas, emme varauspalvelu. Kun siirryt varauskumppanin sivulle, teet sopimuksen sen kanssa, ja se hoitaa varauksen ja maksun. Saamme provision linkkiemme kautta tehdyistä varauksista. Se ei nosta hintaasi eikä ratkaise, mitä suosittelemme.",

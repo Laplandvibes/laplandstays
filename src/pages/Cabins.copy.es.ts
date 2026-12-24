@@ -10,7 +10,7 @@ const copy: PageCopy = {
     adNotice: 'Contiene enlaces publicitarios · Colaboración con Lomarengas',
     eyebrow: 'Vacaciones en cabaña',
     h1: 'Cabañas en Laponia',
-    heroAlt: "Una cabaña de troncos de montaña en nieve profunda bajo un cielo azul en la zona salvaje de Käsivarsi, Laponia finlandesa",
+    heroAlt: "Una cabaña de troncos rodeada de nieve profunda bajo un cielo azul, en la zona salvaje de Käsivarsi, Laponia finlandesa",
     lead: 'Sus propias paredes de troncos, su propia sauna y nadie arriba, abajo ni al otro lado de la pared.',
 
     whyEyebrow: 'Por qué una cabaña',
@@ -19,15 +19,15 @@ const copy: PageCopy = {
     whyCards: [
       {
         title: 'Su propia sauna',
-        body: 'La mayoría de las cabañas de alquiler incluye sauna privada, y en las mejores se calienta con leña. Esquí, sauna, cena y guardia de auroras: ese es el ritmo diario de una semana de cabaña finlandesa.',
+        body: 'La mayoría de las cabañas de alquiler incluye sauna privada, y en las mejores se calienta con leña. Esquí, sauna, cena y a esperar la aurora, ese es el ritmo diario de una semana de cabaña finlandesa.',
       },
       {
         title: 'Sitio para todo el grupo',
-        body: 'Las cabañas alojan desde dos hasta doce personas o más. Una cocina, una chimenea y una cuenta repartida entre amigos suele salir mejor que tres o cuatro habitaciones de hotel.',
+        body: 'Las cabañas alojan desde dos hasta doce personas o más. Una cocina, una chimenea y una cuenta repartida entre amigos suelen salir mejor que tres o cuatro habitaciones de hotel.',
       },
       {
         title: 'Su propia cocina',
-        body: 'Los precios de los restaurantes de estación se acumulan rápido en una semana. Una cocina de cabaña significa desayunos sin prisa, almuerzos para llevar a las pistas y una gran compra en el supermercado del pueblo.',
+        body: 'Comer toda la semana en los restaurantes de la estación de esquí sale caro. Con cocina propia hay desayunos sin prisa, almuerzos para llevar a las pistas y una sola compra grande en el supermercado del pueblo.',
       },
       {
         title: 'El silencio',
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       {
         name: 'Levi',
         tagline: 'La estación con todos los servicios',
-        body: 'La estación de esquí más concurrida de Finlandia, con el eslalon de la Copa del Mundo cada noviembre y un pueblo donde restaurantes, tiendas de alquiler y recogidas de safari quedan a pie. Las cabañas rodean el fjäll, así que puede elegir entre ubicaciones ski-in cerca de la góndola o parcelas más tranquilas a unos kilómetros.',
+        body: 'Una de las estaciones de esquí más concurridas de Finlandia, con el eslalon de la Copa del Mundo cada noviembre y un pueblo donde se llega a pie a restaurantes, tiendas de alquiler y puntos de recogida de safaris. Las cabañas rodean el fjäll, así que puede elegir entre las que están a pie de pista, cerca de la telecabina, y otras más tranquilas a unos kilómetros.',
         bullets: [
           'Ideal para: primeras visitas y grupos que quieren restaurantes y vida nocturna cerca de la cabaña',
           'Servicios del pueblo a pie desde las zonas de cabañas más cercanas',
@@ -59,7 +59,7 @@ const copy: PageCopy = {
       },
       {
         name: 'Ylläs',
-        tagline: 'El país tranquilo de los fjäll',
+        tagline: 'La región tranquila de los fjäll',
         body: 'Las pistas más largas de Finlandia en un solo fjäll, dos pueblos sin pretensiones (Äkäslompolo y Ylläsjärvi) a sus pies y el parque nacional Pallas-Yllästunturi empezando al borde de la red de itinerarios. La vida de cabaña aquí va más de esquiar desde la puerta y menos de après-ski.',
         bullets: [
           'Ideal para: esquiadores de fondo, familias y alérgicos a las multitudes',
@@ -72,11 +72,11 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'La temporada empieza en octubre',
-        body: 'Ruka abre en octubre y se esquía hasta mayo, una de las temporadas más largas de Finlandia, y su compacto pueblo de pistas lo mantiene todo cerca. Bajo el fjäll, la zona de lagos de Kuusamo es terreno clásico de cabañas, con el parque nacional de Oulanka y el sendero Karhunkierros cerca para los días sin esquí.',
+        body: 'Ruka abre en octubre y se esquía hasta mayo, una de las temporadas más largas de Finlandia, y en su pequeño pueblo a pie de pista todo queda cerca. Bajo el fjäll, la zona de lagos de Kuusamo es terreno clásico de cabañas, con el parque nacional de Oulanka y el sendero Karhunkierros cerca para los días sin esquí.',
         bullets: [
           'Ideal para: esquiar a principio y final de temporada, rutas de ruska en otoño y pescadores',
           'El aeropuerto de Kuusamo queda a unos 30 minutos de las pistas',
-          'Enorme oferta de cabañas a orillas de lago en el campo circundante de Kuusamo',
+          'Enorme oferta de cabañas a orillas de los lagos en los alrededores de Kuusamo',
         ],
         note: 'En rigor, Ruka está en Kuusamo, justo al sur del límite administrativo de Laponia. A la nieve no parece importarle, y a quienes alquilan cabañas tampoco.',
         cta: 'Cabañas en Ruka · Lomarengas',
@@ -108,7 +108,7 @@ const copy: PageCopy = {
     ],
     knowTitle: 'Conviene saber',
     knowList: [
-      'Un coche merece la pena para cabañas lejos de un pueblo a pie, consulte nuestra guía de transporte',
+      'El coche merece la pena si la cabaña no está a un paseo de un pueblo; consulte nuestra guía de transporte',
       'En temporada alta, las semanas de cabaña suelen ir de sábado a sábado',
       'De diciembre a marzo es temporada alta; reserve las semanas populares con muchos meses de antelación',
       'La ruska de septiembre y el sol de medianoche de junio son las gangas de la temporada tranquila',
@@ -116,7 +116,7 @@ const copy: PageCopy = {
     ],
 
     seasonEyebrow: 'El momento',
-    seasonH2: 'Cuándo hacer su semana de cabaña',
+    seasonH2: 'Cuándo pasar su semana en la cabaña',
     seasonLead: 'No hay estación mala para un mökki, solo estaciones distintas:',
     seasons: [
       { period: 'Diciembre a marzo', body: 'Pleno invierno. En diciembre las pistas de descenso y de fondo aún se van abriendo según la nieve, y las noches son lo bastante oscuras para ver auroras. Hay mucha demanda de cabañas, así que reserve pronto si quiere elegir.' },
@@ -131,7 +131,7 @@ const copy: PageCopy = {
     ctaSecondary: 'Cuándo ir',
 
     showcase: {
-      eyebrow: 'Cabañas disponibles en las estaciones',
+      eyebrow: 'Cabañas disponibles en las estaciones de esquí',
       h2: 'Su propia cabaña, su propia sauna, toda la semana',
       lead: 'Cabañas de troncos y apartamentos a pie de pista con sitio para todo el grupo. La selección se actualiza a diario desde las ofertas de Lomarengas; abra una cabaña para ver las semanas libres y el precio de su semana.',
       weekFrom: 'semana desde {price} €',

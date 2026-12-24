@@ -10,7 +10,7 @@ const copy: PageCopy = {
     "h1": "編輯政策",
     "intro": "這是LaplandStays的運作方式。您可以在此了解價格從何而來、我們如何獲得收入，以及內容有誤時怎麼處理。",
     "principlesEyebrow": "四項原則",
-    "principlesH2": "您可以期待的",
+    "principlesH2": "您可以期待什麼",
     "principles": [
       {
         "title": "價格以預訂服務為準",

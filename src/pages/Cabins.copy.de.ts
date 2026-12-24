@@ -31,13 +31,13 @@ const copy: PageCopy = {
       },
       {
         title: 'Die Stille',
-        body: 'Ein Schritt von der Veranda, und Sie stehen im Schnee, unter den Sternen, oft mit Polarlicht über dem Kopf. Keine Flure, keine Lobby, keine anderen Gäste. Genau diese Stille ist der Punkt.',
+        body: 'Ein Schritt von der Veranda, und Sie stehen im Schnee, unter den Sternen, oft mit Polarlicht über dem Kopf. Keine Flure, keine Lobby, keine anderen Gäste. Genau um diese Stille geht es.',
       },
     ],
 
     partnerEyebrow: 'Wo wir zuerst suchen',
     partnerH2: 'Hüttensuche bei Lomarengas',
-    partnerBody: 'Lomarengas ist eine finnische Ferienhaus-Agentur mit über 4 400 gelisteten Ferienunterkünften im ganzen Land, von Ski-Chalets an den Pisten von Levi bis zu Seehütten im hohen Norden. Die Inserate zeigen Fotos, genaue Lagen und wochenweise Preise, und bei jeder Hütte steht, was im Preis enthalten ist.',
+    partnerBody: 'Lomarengas ist eine finnische Ferienhaus-Agentur mit über 4.400 Ferienunterkünften im ganzen Land, von Ski-Chalets an den Pisten von Levi bis zu Seehütten im hohen Norden. Die Inserate zeigen Fotos, genaue Lagen und die Preise Woche für Woche, und bei jeder Hütte steht, was im Preis enthalten ist.',
     partnerNote: 'Die Links unten führen zu lomarengas.fi, wo Suche, Preise und Buchung über Lomarengas laufen. Wenn Sie über diese Links buchen, erhält LaplandStays eine feste Provision, ohne Mehrkosten für Sie.',
     partnerCta: 'Lappland-Hütten ansehen',
 
@@ -48,10 +48,10 @@ const copy: PageCopy = {
       {
         name: 'Levi',
         tagline: 'Das Resort mit vollem Service',
-        body: 'Finnlands meistbesuchtes Skizentrum, mit dem Weltcup-Slalom jeden November und einem Dorf, in dem Restaurants, Verleihshops und Safari-Abholungen zu Fuß erreichbar sind. Die Hütten umringen das Fjäll, Sie können also zwischen Ski-in-Lagen nahe der Gondelbahn und ruhigeren Grundstücken ein paar Kilometer weiter draußen wählen.',
+        body: 'Eines der meistbesuchten Skigebiete Finnlands, mit dem Weltcup-Slalom jeden November und einem Dorf, in dem Restaurants, Verleihshops und Safari-Treffpunkte zu Fuß erreichbar sind. Die Hütten umringen das Fjäll, Sie können also zwischen Ski-in-Lagen nahe der Gondelbahn und ruhigeren Lagen ein paar Kilometer weiter draußen wählen.',
         bullets: [
           'Ideal für: Erstbesucher und Gruppen, die Restaurants und Nachtleben nahe der Hütte möchten',
-          'Dorfservices in Gehweite der nächstgelegenen Hüttengebiete',
+          'Läden und Service im Dorf, in Gehweite der nächstgelegenen Hüttengebiete',
           'Der Flughafen Kittilä liegt etwa 15 Minuten entfernt, der kürzeste Transfer dieser vier Orte',
         ],
         note: '',
@@ -72,7 +72,7 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'Die Saison beginnt im Oktober',
-        body: 'Ruka öffnet im Oktober, und der Skibetrieb läuft bis in den Mai, eine der längsten Saisons Finnlands, und das kompakte Pistendorf hält alles beieinander. Unterhalb des Fjälls ist die Seenlandschaft von Kuusamo klassisches Hüttengelände, mit dem Nationalpark Oulanka und dem Wanderweg Karhunkierros in der Nähe für die skifreien Tage.',
+        body: 'Ruka öffnet im Oktober, und der Skibetrieb läuft bis in den Mai, eine der längsten Saisons Finnlands. Im kompakten Skidorf liegt alles nah beieinander. Unterhalb des Fjälls ist die Seenlandschaft von Kuusamo klassisches Hüttenland, mit dem Nationalpark Oulanka und dem Wanderweg Karhunkierros in der Nähe für die skifreien Tage.',
         bullets: [
           'Ideal für: Skifahren früh und spät in der Saison, Ruska-Herbstwanderungen, Angler',
           'Der Flughafen Kuusamo liegt etwa 30 Minuten von den Pisten entfernt',
@@ -111,7 +111,7 @@ const copy: PageCopy = {
       'Ein Auto lohnt sich für Hütten außerhalb der Gehweite eines Dorfes, siehe unseren Anreise-Guide',
       'Hüttenwochen laufen in der Hochsaison meist von Samstag bis Samstag',
       'Dezember bis März ist Hochsaison; buchen Sie beliebte Wochen viele Monate im Voraus',
-      'Die Ruska-Herbstfärbung im September und die Mitternachtssonne im Juni sind die Fundstücke der Nebensaison',
+      'Die Ruska-Herbstfärbung im September und die Mitternachtssonne im Juni sind die Schnäppchen der Nebensaison',
       'Bringen Sie Hausschuhe mit. Finnische Hütten sind eine schuhfreie Zone, und die Böden wissen das.',
     ],
 
@@ -121,12 +121,12 @@ const copy: PageCopy = {
     seasons: [
       { period: 'Dezember bis März', body: 'Tiefer Winter. Im Dezember öffnen Pisten und Loipen noch je nach Schneelage, und die Nächte sind dunkel genug für Polarlichter. Hütten sind stark gefragt, buchen Sie also früh, wenn Sie die Wahl haben möchten.' },
       { period: 'April', body: 'Frühjahrsski: lange Tage, fester Schnee, Sonnenbrillenwetter auf der Terrasse. Einheimische nennen es das bestgehütete Geheimnis des Skijahres.' },
-      { period: 'Juni bis August', body: 'Langes Sommerlicht: Wandern, Angeln und Schwimmen vom Hüttensteg. Die Mitternachtssonne hält bis Mitte Juli, und die Abende bleiben bis weit in den August hell. Hütten am See zeigen sich von ihrer besten Seite.' },
+      { period: 'Juni bis August', body: 'Langes Sommerlicht: Wandern, Angeln und Schwimmen vom Hüttensteg. Die Mitternachtssonne scheint bis Mitte Juli, und die Abende bleiben bis weit in den August hell. Hütten am See zeigen sich von ihrer besten Seite.' },
       { period: 'September bis Oktober', body: 'Ruska, die herbstliche Farbsaison: Die Fjälls färben sich rot und golden, die Luft ist klar, und die ersten Polarlichter kehren an den dunklen Himmel zurück.' },
     ],
 
     ctaH2: 'Wählen Sie erst Ihr Fjäll, dann Ihre Hütte',
-    ctaLead: 'Beginnen Sie mit der Region, die zu Ihrer Gruppe passt, und vergleichen Sie dann Hütten auf den Listenseiten von Lomarengas. Gebucht wird auf lomarengas.fi.',
+    ctaLead: 'Beginnen Sie mit der Region, die zu Ihrer Gruppe passt, und vergleichen Sie dann Hütten auf den Seiten von Lomarengas. Gebucht wird auf lomarengas.fi.',
     ctaPrimary: 'Alle Hütten auf Lomarengas',
     ctaSecondary: 'Beste Reisezeit',
 

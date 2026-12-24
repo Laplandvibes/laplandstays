@@ -52,10 +52,10 @@ const copy: PageCopy = {
       },
       {
         "@type": "Question",
-        "name": "Quelle destination de Laponie convient le mieux aux primo-visiteurs ?",
+        "name": "Quelle destination de Laponie convient le mieux à un premier voyage ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi est l'introduction la plus simple : vols directs en hiver vers Kittilä, restaurants et boutiques à pied, chambres et appartements Lapland Hotels au centre et un programme complet de safaris au départ du village. Ylläs offre un séjour plus calme et plus tourné vers la nature, tandis que Saariselkä et Inari conviennent mieux aux voyageurs qui veulent une nature plus profonde et davantage d'igloos de verre."
+          "text": "Levi est l'introduction la plus simple : vols directs en hiver vers Kittilä, restaurants et boutiques à pied, chambres et appartements Lapland Hotels au centre et un programme complet de safaris au départ du village. Ylläs offre un séjour plus calme et plus tourné vers la nature, tandis que Saariselkä et Inari conviennent mieux aux voyageurs qui veulent une nature plus sauvage et davantage d'igloos de verre."
         }
       }
     ]

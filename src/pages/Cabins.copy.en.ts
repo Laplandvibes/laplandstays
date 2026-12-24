@@ -46,7 +46,7 @@ const copy = {
       {
         name: 'Levi',
         tagline: 'The full-service resort',
-        body: 'Finland’s busiest ski resort, with the World Cup slalom every November and a village where restaurants, rental shops and safari pickups are all walkable. Cabins ring the fell, so you can pick between ski-in locations near the gondola and quieter plots a few kilometres out.',
+        body: 'One of Finland’s busiest ski resorts, with the World Cup slalom every November and a village where restaurants, rental shops and safari pickups are all walkable. Cabins ring the fell, so you can pick between ski-in locations near the gondola and quieter plots a few kilometres out.',
         bullets: [
           'Best for: first-timers, groups who want restaurants and nightlife near the cabin',
           'Village services within walking distance of the closest cabin areas',

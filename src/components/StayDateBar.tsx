@@ -21,7 +21,7 @@ const COPY: Record<Lang, { aria: string; checkin: string; checkout: string; adul
   'zh-CN': { aria: '選擇日期', checkin: '入住', checkout: '退房', adults: '人數', guest: '位', guests: '位' },
   ko: { aria: '날짜 선택', checkin: '체크인', checkout: '체크아웃', adults: '인원', guest: '명', guests: '명' },
   fr: { aria: 'Choisissez vos dates', checkin: 'Arrivée', checkout: 'Départ', adults: 'Voyageurs', guest: 'voyageur', guests: 'voyageurs' },
-  it: { aria: 'Scegli le date', checkin: 'Check-in', checkout: 'Check-out', adults: 'Ospiti', guest: 'ospite', guests: 'ospiti' },
+  it: { aria: 'Scelga le date', checkin: 'Check-in', checkout: 'Check-out', adults: 'Ospiti', guest: 'ospite', guests: 'ospiti' },
   nl: { aria: 'Kies uw datums', checkin: 'Inchecken', checkout: 'Uitchecken', adults: 'Gasten', guest: 'gast', guests: 'gasten' },
   sv: { aria: 'Välj datum', checkin: 'Incheckning', checkout: 'Utcheckning', adults: 'Gäster', guest: 'gäst', guests: 'gäster' },
 }

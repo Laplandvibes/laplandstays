@@ -23,11 +23,11 @@ const copy: PageCopy = {
       },
       {
         title: 'Tilaa koko porukalle',
-        body: 'Mökeissä nukkuu kahdesta kahteentoista henkeen tai enemmänkin. Yksi keittiö, yksi takka ja yksi lasku jaettuna porukalla voittaa yleensä kolme tai neljä hotellihuonetta.',
+        body: 'Mökkiin mahtuu kahdesta kahteentoista henkeä tai enemmänkin. Yksi keittiö, yksi takka ja porukalla jaettu lasku tulee yleensä edullisemmaksi kuin kolme tai neljä hotellihuonetta.',
       },
       {
         title: 'Oma keittiö',
-        body: 'Hiihtokeskuksen ravintolahinnat kertautuvat viikossa nopeasti. Mökin keittiö tarkoittaa rauhallisia aamiaisia, eväitä rinteeseen ja yhtä isoa kauppareissua kylän markettiin.',
+        body: 'Hiihtokeskuksen ravintoloissa syöminen käy viikossa kalliiksi. Mökin keittiössä syöt aamiaisen rauhassa ja teet eväät rinteeseen, ja yksi iso kauppareissu kylän markettiin riittää.',
       },
       {
         title: 'Hiljaisuus',
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       {
         name: 'Levi',
         tagline: 'Täyden palvelun keskus',
-        body: 'Suomen vilkkain hiihtokeskus, jossa ajetaan maailmancupin pujottelu joka marraskuu ja jonka kylässä ravintolat, välinevuokraamot ja safarinoudot ovat kävelymatkan päässä. Mökit kiertävät tunturia, joten voit valita ski-in-sijainnin gondolin läheltä tai rauhallisemman tontin muutaman kilometrin päästä.',
+        body: 'Yksi Suomen vilkkaimmista hiihtokeskuksista. Siellä ajetaan maailmancupin pujottelu joka marraskuu, ja kylän ravintolat, välinevuokraamot ja safarien lähtöpaikat ovat kävelymatkan päässä. Mökkejä on tunturin joka puolella, joten voit valita paikan gondolin läheltä, josta pääsee suksilla rinteeseen, tai rauhallisemman mökin muutaman kilometrin päästä.',
         bullets: [
           'Sopii parhaiten ensikertalaisille ja porukoille, jotka haluavat ravintolat ja menoa mökin lähelle',
           'Kylän palvelut kävelymatkan päässä lähimmiltä mökkialueilta',
@@ -63,8 +63,8 @@ const copy: PageCopy = {
         body: 'Suomen pisimmät rinteet, kaksi leppoisaa kylää (Äkäslompolo ja Ylläsjärvi) tunturin juurella ja Pallas-Yllästunturin kansallispuisto heti latujen vieressä. Täällä mökiltä lähdetään ladulle, eikä after skitä juuri ole.',
         bullets: [
           'Sopii parhaiten hiihtäjille, perheille ja kaikille, jotka karttavat ruuhkia',
-          'Kaksi kylää tarkoittaa kauppoja ja ravintoloita ilman keskuksen hälinää',
-          'Sama Kittilän kenttä kuin Levillä, siirtymä noin 50 minuuttia',
+          'Kahdessa kylässä on kauppoja ja ravintoloita ilman hiihtokeskuksen hälinää',
+          'Sama Kittilän kenttä kuin Levillä, matka noin 50 minuuttia',
         ],
         note: '',
         cta: 'Ylläksen mökit · Lomarengas',
@@ -72,7 +72,7 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'Kausi alkaa lokakuussa',
-        body: 'Ruka avaa lokakuussa ja rinteet kestävät toukokuulle, yksi Suomen pisimmistä kausista, ja tiivis rinnekylä pitää kaiken lähellä. Tunturin alapuolella Kuusamon järviseutu on klassista mökkimaastoa, ja Oulangan kansallispuisto ja Karhunkierros ovat lähellä hiihdottomia päiviä varten.',
+        body: 'Ruka avaa lokakuussa ja rinteet ovat auki toukokuulle, joten kausi on yksi Suomen pisimmistä. Rinnekylä on tiivis, ja kaikki on lähellä. Tunturin alapuolella Kuusamon järviseutu on perinteistä mökkiseutua, ja Oulangan kansallispuisto ja Karhunkierros ovat lähellä niitä päiviä varten, kun et hiihdä.',
         bullets: [
           'Sopii parhaiten alku- ja loppukauden laskijoille, ruskaretkille ja kalastajille',
           'Kuusamon kenttä on noin 30 minuutin päässä rinteistä',
@@ -97,7 +97,7 @@ const copy: PageCopy = {
 
     practicalEyebrow: 'Ennen varausta',
     practicalH2: 'Näin luet mökki-ilmoitusta',
-    practicalLead: 'Suomalaiset mökki-ilmoitukset ovat rehellisiä mutta niukkasanaisia. Nämä kannattaa tarkistaa ennen kuin sitoudut viikkoon:',
+    practicalLead: 'Suomalaiset mökki-ilmoitukset ovat rehellisiä mutta niukkasanaisia. Nämä kannattaa tarkistaa ennen kuin varaat viikon:',
     checkTitle: 'Tarkista ilmoituksesta',
     checkList: [
       'Saunan tyyppi. Puukiuas antaa pehmeät löylyt, sähkökiuas on helpompi',
@@ -108,7 +108,7 @@ const copy: PageCopy = {
     ],
     knowTitle: 'Hyvä tietää',
     knowList: [
-      'Auto kannattaa, jos mökki ei ole kävelymatkan päässä kylästä, katso saapumisoppaamme',
+      'Auto kannattaa, jos mökki ei ole kävelymatkan päässä kylästä, lue lisää Saapuminen-sivulta',
       'Mökkiviikot kulkevat sesongilla yleensä lauantaista lauantaihin',
       'Joulukuusta maaliskuuhun on huippusesonki. Varaa suositut viikot monta kuukautta etukäteen',
       'Syyskuun ruska ja kesäkuun yötön yö ovat hiljaisen kauden parhaat ajat',

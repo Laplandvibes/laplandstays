@@ -59,7 +59,7 @@ const copy: PageCopy = {
         "body": "Flygbussen kostar 13 € från Kittilä, 15 € från Ivalo och 8 € från Rovaniemi. Vi berättar också var du kan åka skidor ända till dörren, vilka sjöar som ligger öppna mot norr och vilka månader som fylls först."
       }
     ],
-    "ctaH2": "Redo när du är",
+    "ctaH2": "När du är redo",
     "ctaLead": "Börja med resmålet som passar din resa, eller jämför de fyra boendetyperna.",
     "ctaPrimary": "Bläddra bland boendetyper",
     "ctaSecondary": "När du ska åka"

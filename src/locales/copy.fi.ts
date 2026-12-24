@@ -63,9 +63,9 @@ const copy: ChromeCopy = {
     privacyLink: 'Tietosuojaseloste',
     benefits: [
       { title: 'Revontulikaudet', body: 'Milloin revontulikausi on parhaimmillaan, miten Kp-ennustetta luetaan ja mitkä kuukaudet ovat pimeimmät lasikaton alla.' },
-      { title: 'Iglujen varausikkunat', body: 'Milloin Kakslauttanen, Levin Iglut, Star Arctic ja Aurora Village yleensä avaavat kautensa, ja mitkä yöt viedään ensimmäisenä.' },
-      { title: 'Suunnitteluapu', body: 'Milloin kannattaa tulla, mitä varata ensin ja minkä voi huoletta jättää väliin. Kerromme kuin kaverille.' },
-      { title: 'Kumppanipoiminnat', body: 'Nostamme kumppaniemme sesonkitarjouksia esiin silloin, kun niitä on.' },
+      { title: 'Iglujen varausajat', body: 'Milloin Kakslauttanen, Levin Iglut, Star Arctic ja Aurora Village yleensä aloittavat kautensa ja mitkä yöt varataan ensin.' },
+      { title: 'Apua suunnitteluun', body: 'Milloin kannattaa tulla, mitä varata ensin ja minkä voi huoletta jättää väliin. Kerromme kuin kaverille.' },
+      { title: 'Kumppanien tarjoukset', body: 'Nostamme kumppaniemme sesonkitarjouksia esiin silloin, kun niitä on.' },
     ],
   },
   footerEditorialNote: 'Riippumaton opas, ylläpitäjä LaPeso Oy · viimeksi tarkistettu joulukuussa 2026 · saamme provision joistakin varauksista, mutta se ei vaikuta siihen, mitä suosittelemme.',

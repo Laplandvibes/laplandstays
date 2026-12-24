@@ -25,7 +25,7 @@ const copy: Copy = {
     rentCarLabel: 'Mietwagen · DiscoverCars',
     sampleItinerary: 'Beispiel-Reiseplan',
     dayPlanH2: (n: number, name: string) => `Ein ${n}-Tages-Plan für ${name}`,
-    dayPlanLead: 'Die Struktur einer typischen Polarlicht-Saison-Reise. Passen Sie sie an Ihr Können an, das sind Ausgangspunkte, keine Vorschriften.',
+    dayPlanLead: 'So sieht eine typische Reise in der Polarlicht-Saison aus. Passen Sie den Plan an Ihr Können an. Er ist ein Ausgangspunkt, keine Vorschrift.',
     moreLapland: 'Mehr Lappland',
     otherDestinations: 'Andere Reiseziele',
     seeStays: 'Unterkünfte ansehen',

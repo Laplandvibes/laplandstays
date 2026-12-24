@@ -81,7 +81,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Cabañas de alquiler de Lomarengas en Inari. El pueblo de Inari, Ivalo y el resto del municipio, con distancia, capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Inari',
-      intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km del pueblo de Inari o de Ivalo, y otras {far} más alejadas, en la naturaleza salvaje y los pueblos del municipio más extenso de Finlandia. El pueblo de Inari está a orillas del lago Inari y en él se encuentra Siida, el museo sámi; el aeropuerto de Ivalo es el más septentrional de Finlandia. Saariselkä tiene su propia página. Cada ficha indica la distancia al pueblo de Inari o a Ivalo, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
+      intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km del pueblo de Inari o de Ivalo, y otras {far} más alejadas, en la naturaleza salvaje y los pueblos del municipio más extenso de Finlandia. El pueblo de Inari está a orillas del lago Inari y en él se encuentra Siida, el museo sami; el aeropuerto de Ivalo es el más septentrional de Finlandia. Saariselkä tiene su propia página. Cada ficha indica la distancia al pueblo de Inari o a Ivalo, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
       split: {
         nearH2: 'El pueblo de Inari, Ivalo y alrededores',
         nearNote: 'Cabañas a un máximo de 10 km del pueblo de Inari o de Ivalo.',

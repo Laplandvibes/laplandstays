@@ -8,14 +8,14 @@ const copy: PriceGuideCopy = {
   scale: { low: 'Goedkoper', high: 'Duurder' },
   tiers: [
     {
-      name: "Glasiglo's",
+      name: "Glazen iglo's",
       examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
-      ctaLabel: "Vind glasiglo's",
+      ctaLabel: "Vind glazen iglo's",
     },
     {
-      name: 'Noorderlichthutten',
+      name: 'Noorderlichthuisjes',
       examples: ['Apukka Resort', 'Arctic TreeHouse Hotel', 'Arctic SnowHotel & Glass Igloos'],
-      ctaLabel: 'Vind noorderlichthutten',
+      ctaLabel: 'Vind noorderlichthuisjes',
     },
     {
       name: 'Sneeuw- en ijshotels',
@@ -28,9 +28,9 @@ const copy: PriceGuideCopy = {
       ctaLabel: 'Vind wildernislodges',
     },
     {
-      name: 'Laplandse hotels en hutketens',
+      name: 'Hotel- en huisjesketens in Lapland',
       examples: ['Lapland Hotels (meerdere resorts)', 'Harriniva (Muonio)'],
-      ctaLabel: 'Vind hotels en hutten',
+      ctaLabel: 'Vind hotels en huisjes',
     },
   ],
   tip: {

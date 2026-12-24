@@ -16,7 +16,7 @@ Neither village is a large resort. Pyhä has 15 slopes and Luosto 10, each villa
     { label: 'Between the villages', value: '25 km, road 962' },
     { label: 'Highest fell', value: 'Noitatunturi 540 m' },
     { label: 'Nearest airport', value: 'RVN, ~110 km' },
-    { label: 'Slopes', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Slopes', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'Isokuru gorge and its waterfall', body: 'Isokuru, the largest gorge in the park, is 220 m deep. A 17-metre waterfall drops into Pyhänkasteenlampi, a clear pond 12 m deep. Swimming in the pond and going near the falls are both prohibited.' },
@@ -93,7 +93,7 @@ Kumpikaan kylä ei ole suuri matkailukeskus. Pyhällä on 15 rinnettä ja Luosto
     { label: 'Kylien välillä', value: '25 km, tie 962' },
     { label: 'Korkein tunturi', value: 'Noitatunturi 540 m' },
     { label: 'Lähin lentoasema', value: 'RVN, n. 110 km' },
-    { label: 'Rinteet', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Rinteet', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'Isokuru ja sen putous', body: 'Puiston suurin rotkolaakso Isokuru on 220 metriä syvä. Kirkkaaseen, 12 metriä syvään Pyhänkasteenlampeen laskee 17 metrin putous. Lammessa uiminen ja putouksen lähelle meneminen on kielletty.' },
@@ -170,7 +170,7 @@ Keines der beiden Dörfer ist ein großes Resort. Pyhä hat 15 Pisten und Luosto
     { label: 'Zwischen den Dörfern', value: '25 km, Straße 962' },
     { label: 'Höchstes Fjäll', value: 'Noitatunturi 540 m' },
     { label: 'Nächster Flughafen', value: 'RVN, ca. 110 km' },
-    { label: 'Pisten', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Pisten', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'Die Schlucht Isokuru und ihr Wasserfall', body: 'Isokuru, die größte Schlucht des Parks, ist 220 m tief. Ein 17 Meter hoher Wasserfall stürzt in den klaren, 12 m tiefen Teich Pyhänkasteenlampi; im Teich zu baden und sich dem Wasserfall zu nähern ist verboten.' },
@@ -244,14 +244,14 @@ const ja: DestinationBody = {
 
 どちらの村も大きなリゾートではありません。コースはピュハに15本、ルオストに10本。ホテルはそれぞれの村に数軒で、ほかの宿はアパートメント、ログキャビン、ガラス屋根の客室です。ロヴァニエミからルオストまでは約115 kmで、冬は空港から両村へ一日四便のバスが運行しています。`,
   facts: [
-    { label: '村と村の間', value: '25 km・962号線' },
+    { label: '村と村の間', value: '25 km、962号線' },
     { label: '最も高いフェル', value: 'Noitatunturi 540 m' },
     { label: '最寄り空港', value: 'RVN 約110 km' },
-    { label: 'コース', value: 'ピュハ15本・ルオスト10本' },
+    { label: 'コース', value: 'ピュハ15本、ルオスト10本' },
   ],
   highlights: [
     { title: 'Isokuru渓谷と滝', body: '公園で最大の渓谷Isokuruは、深さ220 m。高さ17 mの滝が、深さ12 mの澄んだPyhänkasteenlampi池に落ちています。池での遊泳と滝への接近は禁止されています。' },
-    { title: 'Lampivaaraアメジスト鉱山', body: '一般の人が見学できる、世界でも数少ない宝石鉱山の一つで、ルオストから約5 km。見学者は一人ひとり自分のアメジストを掘ります。冬のツアーは2026年11月1日から2027年4月18日まで。Ukko-Luostoの駐車場から出るツアーは大人78ユーロで、自家用車の乗り入れは認められていないため、鉱山の送迎で移動します。' },
+    { title: 'Lampivaaraアメジスト鉱山', body: '一般の人が見学できる、世界でも数少ない宝石鉱山の一つで、ルオストから約5 km。見学者は一人ひとり自分のアメジストを掘ります。冬のツアーは2026年11月1日から2027年4月18日まで。Ukko-Luostoの駐車場から出るツアーは、鉱山の送迎込みで大人78ユーロです。自家用車の乗り入れは認められていません。' },
     { title: '一つの山並みに二つのスキー場', body: 'ピュハはコース15本、リフト9基、標高差280m。ルオストはコース10本、リフト4基です。シーズンは11月下旬に始まり、ピュハは5月上旬、ルオストは4月上旬まで続きます。' },
     { title: 'ルオストのオーロラアラート', body: 'ルオストには独自のオーロラセンサーがあり、無料のリアルタイムアラートを受け取れます。ルオストの山頂に設置されたカメラは、空の様子を昼夜を問わずライブ配信しています。' },
     { title: 'Ukko-Luostoの古い森', body: 'Ukko-LuostoとLampivaaraの南西側の森は一度も伐採されたことがなく、樹齢は最大400年に達します。' },
@@ -324,7 +324,7 @@ Ingen av byarna är någon stor skidort. Pyhä har 15 backar och Luosto 10. I va
     { label: 'Mellan byarna', value: '25 km, väg 962' },
     { label: 'Högsta fjället', value: 'Noitatunturi 540 m' },
     { label: 'Närmaste flygplats', value: 'RVN, ca 110 km' },
-    { label: 'Backar', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Backar', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'Ravinen Isokuru och dess vattenfall', body: 'Isokuru, parkens största ravin, är 220 m djup. Ett 17 meter högt vattenfall faller ner i den klara tjärnen Pyhänkasteenlampi, som är 12 m djup; det är förbjudet att bada i tjärnen och att närma sig fallet.' },
@@ -401,7 +401,7 @@ Ninguno de los dos pueblos es una gran estación. Pyhä tiene 15 pistas y Luosto
     { label: 'Entre los pueblos', value: '25 km, carretera 962' },
     { label: 'Fjäll más alto', value: 'Noitatunturi 540 m' },
     { label: 'Aeropuerto más cercano', value: 'RVN, ~110 km' },
-    { label: 'Pistas', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Pistas', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'El desfiladero de Isokuru y su cascada', body: 'Isokuru, el mayor desfiladero del parque, tiene 220 m de profundidad. Una cascada de 17 metros cae en el estanque de Pyhänkasteenlampi, de aguas claras y 12 m de profundidad; está prohibido bañarse en el estanque y acercarse a la cascada.' },
@@ -478,7 +478,7 @@ Nenhum dos dois é uma grande estação de esqui. Pyhä tem 15 pistas e Luosto, 
     { label: 'Entre os vilarejos', value: '25 km, rodovia 962' },
     { label: 'Fjäll mais alto', value: 'Noitatunturi 540 m' },
     { label: 'Aeroporto mais próximo', value: 'RVN, ~110 km' },
-    { label: 'Pistas', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Pistas', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'O desfiladeiro Isokuru e a sua cachoeira', body: 'O Isokuru, o maior desfiladeiro do parque, tem 220 m de profundidade. Uma cachoeira de 17 metros cai na lagoa Pyhänkasteenlampi, de água límpida e 12 m de profundidade; é proibido nadar na lagoa e se aproximar da cachoeira.' },
@@ -547,21 +547,21 @@ De carro, de Rovaniemi a Luosto são cerca de 115 km (rodovia 4 rumo ao norte e,
 }
 
 const ko: DestinationBody = {
-  tagline: '라플란드 동부에서 서로 25km 떨어진 펠 마을 두 곳. 퓌해-루오스토 국립공원의 양 끝에 있으며, 마을마다 스키 슬로프가 있습니다.',
-  description: `퓌해와 루오스토는 962번 도로를 따라 25km 떨어져 있는 작은 리조트 마을 두 곳으로, 퓌해는 펠코센니에미에, 루오스토는 소단퀼래에 속합니다. 두 마을 사이에 이어지는 35km 길이의 펠 능선은 세계에서 가장 오래된 산맥 가운데 하나가 남긴 흔적이자, 핀란드에서 가장 남쪽에 있는 큰 펠 지대입니다. 이 능선은 2005년부터 퓌해-루오스토 국립공원으로 보호되고 있으며, 이 공원은 1938년에 지정된 퓌해툰투리 국립공원을 바탕으로 만들어졌습니다.
+  tagline: '라플란드 동부에서 서로 25km 떨어진 산간 마을 두 곳. 퓌해-루오스토 국립공원의 양 끝에 있으며, 마을마다 스키 슬로프가 있습니다.',
+  description: `퓌해와 루오스토는 962번 도로를 따라 25km 떨어져 있는 작은 리조트 마을 두 곳으로, 퓌해는 펠코센니에미에, 루오스토는 소단퀼래에 속합니다. 두 마을 사이에 이어지는 35km 길이의 산줄기는 세계에서 가장 오래된 산맥 가운데 하나가 남긴 흔적이자, 핀란드에서 가장 남쪽에 있는 큰 산악 지대입니다. 이 산줄기는 2005년부터 퓌해-루오스토 국립공원으로 보호되고 있으며, 이 공원은 1938년에 지정된 퓌해툰투리 국립공원을 바탕으로 만들어졌습니다.
 
 두 마을 모두 큰 리조트는 아닙니다. 슬로프는 퓌해에 15개, 루오스토에 10개가 있고, 호텔은 마을마다 몇 곳뿐이며, 나머지는 아파트, 통나무집, 유리 지붕 객실입니다. 로바니에미에서 루오스토까지는 약 115km이고, 겨울에는 공항에서 두 마을까지 버스가 하루 네 번 다닙니다.`,
   facts: [
     { label: '마을 간 거리', value: '25km, 962번 도로' },
-    { label: '가장 높은 펠', value: 'Noitatunturi 540m' },
+    { label: '가장 높은 산', value: 'Noitatunturi 540m' },
     { label: '가장 가까운 공항', value: 'RVN, 약 110km' },
-    { label: '슬로프', value: '퓌해 15 · 루오스토 10' },
+    { label: '슬로프', value: '퓌해 15, 루오스토 10' },
   ],
   highlights: [
     { title: 'Isokuru 협곡과 폭포', body: '공원에서 가장 큰 협곡인 Isokuru는 깊이가 220m입니다. 깊이 12m의 맑은 Pyhänkasteenlampi 연못으로 17m 높이의 폭포가 떨어지며, 연못에서 수영하는 것과 폭포에 다가가는 것은 금지되어 있습니다.' },
-    { title: 'Lampivaara 자수정 광산', body: '방문객이 들어갈 수 있는 세계에서 몇 안 되는 보석 광산 가운데 하나로, 루오스토에서 약 5km 떨어져 있으며 방문객마다 자기 자수정을 직접 캡니다. 겨울 투어는 2026년 11월 1일부터 2027년 4월 18일까지 운영됩니다. Ukko-Luosto 주차장에서 출발하는 투어는 성인 요금이 78€이고, 개인 차량은 들어갈 수 없으므로 광산이 운영하는 차량으로 이동합니다.' },
-    { title: '한 펠 능선 위의 두 스키 리조트', body: '퓌해에는 슬로프 15개와 리프트 9기가 있고 표고차는 280m입니다. 루오스토에는 슬로프 10개와 리프트 4기가 있습니다. 시즌은 11월 말에 시작해 퓌해는 5월 초까지, 루오스토는 4월 초까지 이어집니다.' },
-    { title: '루오스토의 오로라 알림', body: '루오스토에는 자체 오로라 센서와 무료 실시간 알림이 있고, 루오스토 펠 정상의 카메라가 하늘을 밤낮없이 생중계합니다.' },
+    { title: 'Lampivaara 자수정 광산', body: '방문객이 들어갈 수 있는 세계에서 몇 안 되는 보석 광산 가운데 하나로, 루오스토에서 약 5km 떨어져 있으며 방문객마다 자기 자수정을 직접 캡니다. 겨울 투어는 2026년 11월 1일부터 2027년 4월 18일까지 운영됩니다. Ukko-Luosto 주차장에서 출발하는 투어는 광산 차량 이용을 포함해 성인 78€이며, 개인 차량은 들어갈 수 없습니다.' },
+    { title: '한 산줄기 위의 두 스키장', body: '퓌해에는 슬로프 15개와 리프트 9기가 있고 표고차는 280m입니다. 루오스토에는 슬로프 10개와 리프트 4기가 있습니다. 시즌은 11월 말에 시작해 퓌해는 5월 초까지, 루오스토는 4월 초까지 이어집니다.' },
+    { title: '루오스토의 오로라 알림', body: '루오스토에는 자체 오로라 센서와 무료 실시간 알림이 있고, 루오스토산 정상의 카메라가 하늘을 밤낮없이 생중계합니다.' },
     { title: 'Ukko-Luosto의 오래된 숲', body: 'Ukko-Luosto와 Lampivaara의 남서쪽 사면은 한 번도 벌채된 적이 없는 숲으로, 나무의 수령이 최대 400년에 이릅니다.' },
     { title: '가장 높은 봉우리', body: '능선에서 가장 높은 봉우리는 해발 540m의 Noitatunturi와 514m의 Ukko-Luosto입니다.' },
   ],
@@ -573,14 +573,14 @@ const ko: DestinationBody = {
 자동차로는 로바니에미에서 루오스토까지 약 115km(4번 국도로 북쪽으로 가다가 토르비넨에서 962번 도로), 케미야르비를 거쳐 퓌해까지 약 130km입니다. 두 마을 사이에도 버스가 다닙니다.`,
   stayTypes: [
     '두 마을 모두에 있는 유리 지붕 객실과 이글루. 침대에 누워 하늘을 볼 수 있습니다.',
-    '마을 중심의 펠 호텔. 슬로프와 국립공원 트레일이 가깝습니다.',
+    '마을 중심의 산악 호텔. 슬로프와 국립공원 트레일이 가깝습니다.',
     '통나무집과 아파트. 루오스토의 통나무 마을과 퓌해의 슬로프 주변에 있습니다.',
     '퓌해 기슭, 퓌해야르비 호숫가의 리조트.',
   ],
   siblings: [
     { name: 'Ruka', href: '/destinations/ruka', blurb: '라플란드 바로 남쪽, 쿠사모의 차 없는 스키 마을.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: '퓌해와 루오스토로 가는 공항, 약 115km 거리.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '더 북쪽, 우르호 케코넨 국립공원 옆의 펠 마을.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '더 북쪽, 우르호 케코넨 국립공원 옆의 산간 마을.' },
   ],
   anchorGroups: [
     {
@@ -615,7 +615,7 @@ const ko: DestinationBody = {
   carRental: {
     href: CARS_FOR('ko').fromRovaniemi,
     sid: 'destination_pyha_cars_rvn',
-    airport: '로바니에미 공항(RVN) 픽업',
+    airport: '로바니에미 공항(RVN)에서 차량 수령',
     blurb: '루오스토까지 약 115km · 퓌해까지 130km',
   },
   heroH1: '핀란드 퓌해·루오스토 숙소',
@@ -632,7 +632,7 @@ Aucun des deux villages n’est une grande station. Pyhä compte 15 pistes et L
     { label: 'Entre les villages', value: '25 km, route 962' },
     { label: 'Fjäll le plus haut', value: 'Noitatunturi 540 m' },
     { label: 'Aéroport le plus proche', value: 'RVN, ~110 km' },
-    { label: 'Pistes', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Pistes', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'La gorge d’Isokuru et sa cascade', body: 'Isokuru, la plus grande gorge du parc, est profonde de 220 m. Une cascade de 17 mètres tombe dans l’étang limpide de Pyhänkasteenlampi, profond de 12 m ; la baignade dans l’étang et l’approche de la cascade sont interdites.' },
@@ -709,7 +709,7 @@ Nessuno dei due villaggi è una grande stazione. Pyhä ha 15 piste e Luosto 10, 
     { label: 'Tra i villaggi', value: '25 km, strada 962' },
     { label: 'Fjäll più alto', value: 'Noitatunturi 540 m' },
     { label: 'Aeroporto più vicino', value: 'RVN, ~110 km' },
-    { label: 'Piste', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Piste', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'La gola di Isokuru e la sua cascata', body: 'Isokuru, la gola più grande del parco, è profonda 220 m. Una cascata di 17 metri si getta nel limpido laghetto Pyhänkasteenlampi, profondo 12 m; è vietato fare il bagno nel laghetto e avvicinarsi alla cascata.' },
@@ -786,7 +786,7 @@ Geen van beide dorpen is een groot vakantieoord. Pyhä heeft 15 pistes en Luosto
     { label: 'Tussen de dorpen', value: '25 km, weg 962' },
     { label: 'Hoogste fjäll', value: 'Noitatunturi 540 m' },
     { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'RVN, ~110 km' },
-    { label: 'Pistes', value: 'Pyhä 15 · Luosto 10' },
+    { label: 'Pistes', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
     { title: 'De kloof Isokuru en de waterval', body: 'Isokuru, de grootste kloof van het park, is 220 m diep. Een waterval van 17 meter stort in het heldere meertje Pyhänkasteenlampi, dat 12 m diep is; zwemmen in het meertje en het naderen van de waterval zijn verboden.' },
@@ -819,7 +819,7 @@ Met de auto is het van Rovaniemi naar Luosto ongeveer 115 km (weg 4 naar het noo
       items: [
         { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'In het hart van Pyhä: 46 tweepersoonskamers, vijf superiorkamers en één panoramakamer; ontbijt, sauna en fitnessruimte zijn inbegrepen.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Kamers met een glazen plafond in iglovorm midden in het skigebied, elk met een eigen ingang van buitenaf.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Een deel van de hutten heeft een glazen dak recht boven het bed; sauna, hottub en transfers vanaf de luchthaven van Rovaniemi.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Een deel van de huisjes heeft een glazen dak recht boven het bed; sauna, hottub en transfers vanaf de luchthaven van Rovaniemi.' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Aan het meer Pyhäjärvi, naast het nationaal park; in de Aamu Suites slapen één tot vier personen.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suites in het hoofdgebouw aan het meer Pyhäjärvi, verwarmd met geothermische energie uit het meer.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Hotelkamers en appartementen in zeven formaten, dicht bij de pistes en het nationaal park.' },
@@ -863,7 +863,7 @@ const zhCN: DestinationBody = {
     { label: '兩村距離', value: '25公里，962號公路' },
     { label: '最高峰', value: 'Noitatunturi，540公尺' },
     { label: '最近機場', value: 'RVN，約110公里' },
-    { label: '雪道', value: '皮哈15條 · 盧奧斯托10條' },
+    { label: '雪道', value: '皮哈15條，盧奧斯托10條' },
   ],
   highlights: [
     { title: 'Isokuru峽谷與瀑布', body: '公園內最大的峽谷Isokuru深220公尺。一道17公尺高的瀑布落入清澈的Pyhänkasteenlampi池，池深12公尺；禁止在池中游泳，也禁止靠近瀑布。' },

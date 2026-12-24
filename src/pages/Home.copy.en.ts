@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Which Lapland destination is best for first-time visitors?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi is the easiest introduction: direct winter flights to Kittilä, restaurants and shops within walking distance, Lapland Hotels rooms and apartments in the centre, and a full menu of safaris from the village. Ylläs offers a quieter, more nature-forward stay, while Saariselkä and Inari are best for travellers who want deeper wilderness and more glass-igloo inventory."
+          "text": "Levi is the easiest place to start. In winter there are direct flights to Kittilä, restaurants and shops are within walking distance, Lapland Hotels has rooms and apartments in the centre, and many kinds of safaris leave from the village. Ylläs is quieter and closer to nature, while Saariselkä and Inari are best for travellers who want deeper wilderness and a wider choice of glass igloos."
         }
       }
     ]

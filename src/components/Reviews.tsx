@@ -52,7 +52,7 @@ const COPY = {
   ja: {
     eyebrow: '訪れる理由',
     h2: '旅行者が覚えている3つのこと',
-    lead: 'ハスキー、スキー、トナカイ、グルメ料理。他に何を計画しても、お客様が真っ先に家族に書き送るのはこの3つです。',
+    lead: 'ハスキー、スキー、トナカイ、グルメ料理と、ほかに何を計画しても、旅行者が真っ先に家族に伝えるのは次の3つです。',
     items: [
       {
         tag: '静けさ',
@@ -67,7 +67,7 @@ const COPY = {
       {
         tag: '空',
         headline: 'オーロラ通知とガラス天井。',
-        body: '深夜、アラームがそっと鳴ります。羽毛布団を顎まで引き上げ、ベッドの真上のガラス越しに緑の光が揺らめくのを眺める。9月から4月まで、北極の空は滞在の一部です。適切な客室なら、寒さの中へ出ることなくその光に出会えます。',
+        body: '深夜、アラームがそっと鳴ります。羽毛布団を顎まで引き上げ、ベッドの真上のガラス越しに緑の光が揺らめくのを眺める。9月から4月まで、北極圏の空は滞在の一部です。適切な客室なら、寒さの中へ出ることなくその光に出会えます。',
       },
     ],
   },
@@ -84,21 +84,21 @@ const COPY = {
   'pt-BR': {
     eyebrow: 'O motivo da viagem',
     h2: 'As três coisas que os viajantes lembram',
-    lead: 'Não importa o que mais você planeje, huskies, esqui, renas, alta gastronomia, essas são as coisas que os hóspedes contam primeiro ao voltar pra casa.',
+    lead: 'Não importa o que mais você planeje, huskies, esqui, renas, alta gastronomia, essas são as coisas que os hóspedes contam primeiro ao voltar para casa.',
     items: [
       { tag: 'O silêncio', headline: 'Sem zunido. Sem trânsito. Sem vizinho.', body: 'Você sai no terraço à noite e o mundo para. A neve range sob os pés, longe de qualquer poste o céu fica coalhado de estrelas, e o silêncio é tão completo que os ouvidos zumbem. Na primeira noite quase assusta. Na terceira, você não vai querer devolver.' },
-      { tag: 'O calor', headline: 'Uma sauna, toda noite.', body: 'Você entra do frio e o fogão da sauna já está aceso. O vapor sobe, a neve brilha do lado de fora da janela e o dia derrete dos seus ombros. Aqui a sauna privativa é padrão, não um upsell de luxo, e na segunda noite você já organiza o dia inteiro em volta dela.' },
+      { tag: 'O calor', headline: 'Uma sauna, toda noite.', body: 'Você entra do frio e o forno da sauna já está aceso. O vapor sobe, a neve brilha do lado de fora da janela e o dia derrete dos seus ombros. Aqui a sauna privativa é padrão, não um extra de luxo, e na segunda noite você já organiza o dia inteiro em volta dela.' },
       { tag: 'O céu', headline: 'Alertas de aurora e tetos de vidro.', body: 'Um alerta toca de madrugada. Você puxa o edredom até o queixo e assiste à luz verde ondulando pelo teto de vidro, bem em cima da cama. De setembro a abril o céu ártico faz parte da estadia, e no quarto certo você nem precisa sair no frio para ver.' },
     ],
   },
   'zh-CN': {
     eyebrow: '您為何而來',
     h2: '旅行者記住的3件事',
-    lead: '無論您計劃什麼。哈士奇、滑雪、馴鹿、精緻餐飲。這些是客人回到家裡首先要說起的事。',
+    lead: '無論您還安排了什麼，哈士奇、滑雪、馴鹿或精緻餐飲，這些才是客人回家後最先說起的事。',
     items: [
       { tag: '寂靜', headline: '沒有嗡鳴。沒有車流。沒有鄰居。', body: '入夜後走上露臺，世界彷彿靜止。腳下積雪咯吱作響，遠離路燈的夜空綴滿星星。寂靜完整得讓耳朵嗡嗡作響。第一晚幾乎會被它嚇到；到第三晚，您已捨不得放手。' },
-      { tag: '溫暖', headline: '每個晚上，都有桑拿。', body: '從嚴寒中回到屋裡，爐子已經燒得通紅。蒸汽升騰，窗外雪光閃爍，一天的寒意從肩頭融化。在這裡，私人桑拿是標配而非奢華加價項。到第二個晚上，您會發現自己開始圍繞它安排一整天。' },
-      { tag: '天空', headline: '極光叫醒與玻璃天花板。', body: '深夜，提醒輕輕響起。您把被子拉到下巴，看著綠光在床頂的玻璃上流轉。從9月到4月，北極天空就是住宿的一部分。選對房間，您甚至不必走進寒夜就能看到它。' },
+      { tag: '溫暖', headline: '每個晚上，都有桑拿。', body: '從嚴寒中回到屋裡，爐子已經燒得通紅。蒸汽升騰，窗外雪光閃爍，一天的寒意從肩頭融化。在這裡，私人桑拿是標準配備，不是要加價的奢華選項。到第二個晚上，您會發現自己開始以它為中心安排一整天。' },
+      { tag: '天空', headline: '極光提醒與玻璃天花板。', body: '深夜，提醒輕輕響起。您把被子拉到下巴，看著綠光在床頂的玻璃上流轉。從9月到4月，北極天空就是住宿的一部分。選對房間，您甚至不必走進寒夜就能看到它。' },
     ],
   },
   de: {
@@ -130,7 +130,7 @@ const COPY = {
     items: [
       { tag: '고요함', headline: '소음 없음. 차량 없음. 이웃 없음.', body: '해가 진 뒤 테라스에 나서면 세상이 멈춥니다. 발밑에서 눈이 뽀드득거리고, 가로등에서 멀리 떨어진 하늘엔 별이 가득합니다. 귀가 울릴 만큼 완전한 고요. 첫날 밤엔 살짝 놀라지만, 사흘째엔 놓아주고 싶지 않아집니다.' },
       { tag: '온기', headline: '매일 밤, 사우나.', body: '추위 속에서 돌아오면 사우나 스토브는 이미 달궈져 있습니다. 김이 피어오르고, 창밖엔 눈이 반짝이고, 하루의 추위가 어깨에서 녹아내립니다. 여기선 전용 사우나가 기본 사양이지 사치 옵션이 아닙니다. 이틀째 저녁이면 하루 일정을 사우나에 맞춰 짜고 있는 자신을 발견하게 됩니다.' },
-      { tag: '하늘', headline: '오로라 알람과 유리 천장.', body: '한밤중에 알림이 울립니다. 이불을 턱까지 끌어올린 채, 침대 바로 위 유리 천장 너머로 초록빛이 일렁이는 걸 바라봅니다. 9월부터 4월까지 북극 하늘은 숙박의 일부입니다. 알맞은 객실이라면 추위 속으로 나가지 않아도 그 빛을 만날 수 있습니다.' },
+      { tag: '하늘', headline: '오로라 알람과 유리 천장.', body: '한밤중에 알림이 울립니다. 이불을 턱까지 끌어올린 채, 침대 바로 위 유리 천장 너머로 초록빛이 일렁이는 걸 바라봅니다. 9월부터 4월까지 북극권 하늘은 숙박의 일부입니다. 알맞은 객실이라면 추위 속으로 나가지 않아도 그 빛을 만날 수 있습니다.' },
     ],
   },
   fr: {
@@ -146,7 +146,7 @@ const COPY = {
   it: {
     eyebrow: 'Ciò per cui si parte',
     h2: 'Le tre cose che i viaggiatori ricordano',
-    lead: "Qualsiasi altra cosa abbiate in programma, husky, sci, renne, alta cucina, questi sono i ricordi che gli ospiti raccontano per primi al ritorno.",
+    lead: "Qualsiasi altra cosa abbia in programma, husky, sci, renne, alta cucina, questi sono i ricordi che gli ospiti raccontano per primi al ritorno.",
     items: [
       { tag: 'Il silenzio', headline: 'Niente ronzio. Niente traffico. Niente vicini.', body: 'Esce sulla terrazza dopo il tramonto e il mondo si ferma. La neve scricchiola sotto i passi, lontano da ogni lampione il cielo è gremito di stelle, e il silenzio è così completo che le orecchie ronzano. La prima sera quasi spaventa. Alla terza, non vorrà più restituirlo.' },
       { tag: 'Il calore', headline: 'Una sauna, ogni sera.', body: "Rientra dal freddo e la stufa è già accesa. Il vapore sale, la neve brilla oltre la finestra e la giornata si scioglie dalle spalle. Qui la sauna privata è lo standard, non un extra di lusso, e dalla seconda sera l'intera giornata si organizza attorno a quel momento." },
@@ -159,8 +159,8 @@ const COPY = {
     lead: 'Wat u ook plant, husky\'s, skiën, rendieren, fine dining, dit zijn de dingen waar gasten als eerste over schrijven.',
     items: [
       { tag: 'De stilte', headline: 'Geen gezoem. Geen verkeer. Geen buren.', body: 'U stapt na zonsondergang het terras op en de wereld staat stil. Sneeuw knerpt onder uw voeten, ver van elke straatlantaarn staat de hemel vol sterren, en de stilte is zo volkomen dat uw oren suizen. De eerste avond schrikt u er bijna van. De derde avond wilt u haar niet meer kwijt.' },
-      { tag: 'De warmte', headline: 'Een sauna, iedere avond.', body: 'U komt uit de kou naar binnen en de kachel gloeit al. De stoom stijgt op, achter het raam glinstert de sneeuw en de dag smelt van uw schouders. Een privésauna is hier standaard, geen luxe-upsell, en vanaf de tweede avond plant u de hele dag eromheen.' },
-      { tag: 'De hemel', headline: 'Aurora-wekkers en glazen plafonds.', body: 'Een melding zoemt midden in de nacht. U trekt het dekbed tot uw kin en kijkt hoe groen licht over het glazen plafond golft, recht boven het bed. Van september tot april hoort de arctische hemel bij het verblijf, en in de juiste kamer hoeft u er niet eens voor de kou in.' },
+      { tag: 'De warmte', headline: 'Een sauna, iedere avond.', body: 'U komt uit de kou naar binnen en de kachel gloeit al. De stoom stijgt op, achter het raam glinstert de sneeuw en de dag smelt van uw schouders. Een privésauna is hier standaard, geen duur extraatje, en vanaf de tweede avond plant u de hele dag eromheen.' },
+      { tag: 'De hemel', headline: 'Noorderlichtwekkers en glazen plafonds.', body: 'Een melding zoemt midden in de nacht. U trekt het dekbed tot uw kin en kijkt hoe groen licht over het glazen plafond golft, recht boven het bed. Van september tot april hoort de arctische hemel bij het verblijf, en in de juiste kamer hoeft u er niet eens voor de kou in.' },
     ],
   },
   sv: {

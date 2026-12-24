@@ -1,15 +1,15 @@
 import type { Copy } from './PropertyTypes.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Kollektionen',
+    eyebrow: 'Samlingen',
     h2: 'Fyra typer av boende i Lappland',
-    lead: 'Glasigloor, norrskensstugor, ski-in-chalet eller designade vildmarkslodger. Välj den natt du kom för. Aktuella priser och tillgänglighet för dina datum kommer direkt från våra bokningspartner.',
+    lead: 'Glasigloor, norrskensstugor, ski-in-stugor eller designade vildmarkslodger. Välj den sorts natt du kom för. Aktuella priser och tillgänglighet för dina datum kommer direkt från våra bokningspartner.',
     checkAvailability: 'Se tillgänglighet',
     types: [
       {
         title: 'Glasigloor och norrskensstugor',
         short: 'Somna under norrskenet.',
-        body: 'Glasigloo i Lappland när det är som renast: rum med glastak på Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village, byggda för resenärer som följer norrskensprognosen.',
+        body: 'Glasigloor i Lappland i sin renaste form: rum med glastak på Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village, byggda för resenärer som följer norrskensprognosen.',
       },
       {
         title: 'Norrskensstugor vid sjön',
@@ -17,7 +17,7 @@ const copy: Copy = {
         body: 'Klassiskt stugboende i Lappland: timmerstugor vid vattnet med egen bastu, tallskog utanför dörren och fri sikt mot norrskenet över stilla arktiskt vatten.',
       },
       {
-        title: 'Ski-in-chalet och Lapplandshotell',
+        title: 'Ski-in-stugor och Lapplandshotell',
         short: 'Vakna vid backen.',
         body: 'Stugor och lägenheter vid skidorterna Levi, Ylläs och Pyhä. Från en del åker du skidor direkt ut i backen, och restauranger finns nära.',
       },

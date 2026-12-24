@@ -22,8 +22,8 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Hébergement en Laponie · Finlande',
     h1: 'Logements en Laponie',
-    lead: "Igloos de verre sous l'aurore, chalets aux aurores boréales dans la pinède et hôtels de Laponie avec sauna privé.",
-    leadSummer: "Chalets au bord du lac sous le soleil de minuit, lodges en bord de rivière dans les fjälls verdoyants et hôtels de Laponie avec sauna privé.",
+    lead: "Igloo de verre avec vue sur l'aurore depuis l'oreiller, chalet en rondins avec sauna privé au bord du lac, ou véritable hôtel au village.",
+    leadSummer: "Chalet au bord du lac avec sauna privé sous le soleil de minuit, lodge en bord de rivière dans les fjälls verdoyants, ou véritable hôtel au village.",
     disclosure: "Cette page contient des liens d'affiliation. Si vous réservez via ces liens, LaplandStays peut percevoir une commission sans coût supplémentaire pour vous.",
     alt: "Une maison en rondins aux fenêtres éclairées, des aurores boréales vertes dans un ciel étoilé et une cour enneigée en lisière d’une pinède",
     altSummer: 'Une maisonnette rouge sur une rive verte à Inari, par une nuit de juin, avec le lac calme et un ciel clair à gauche',
@@ -42,11 +42,11 @@ const copy: ChromeCopy = {
     ariaLabel: 'Mentions éditoriales',
   },
   networkHub: {
-    huskySafaris: 'Safaris en huskies',
+    huskySafaris: 'Safaris en traîneau à chiens',
     skiResorts: 'Stations de ski',
   },
   mobileStickyCta: {
-    headline: 'Chalets & igloos de Laponie vérifiés',
+    headline: 'Chalets & igloos de Laponie',
     cta: 'Réserver',
   },
   newsletter: {
@@ -63,7 +63,7 @@ const copy: ChromeCopy = {
     privacyLink: 'Politique de confidentialité',
     benefits: [
       { title: 'Saisons des aurores', body: 'Quand la saison bat son plein, comment lire les prévisions Kp et quels mois sont les plus sombres sous un toit de verre.' },
-      { title: 'Fenêtres de réservation des igloos', body: 'Quand Kakslauttanen, Levin Iglut, Star Arctic et Aurora Village ouvrent généralement leur saison, et quelles nuits partent en premier.' },
+      { title: 'Quand réserver un igloo', body: 'Quand Kakslauttanen, Levin Iglut, Star Arctic et Aurora Village ouvrent généralement leur saison, et quelles nuits partent en premier.' },
       { title: 'Aide à la planification', body: 'Quand venir, quoi réserver en premier, quoi laisser de côté sans regret, raconté comme à un ami, écrit depuis la Finlande.' },
       { title: 'Sélection partenaires', body: 'Nous mettons en avant les offres de saison de nos partenaires quand il y en a.' },
     ],

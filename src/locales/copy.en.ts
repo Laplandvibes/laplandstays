@@ -46,7 +46,7 @@ const copy: ChromeCopy = {
     skiResorts: 'Ski Resorts',
   },
   mobileStickyCta: {
-    headline: 'Verified Lapland cabins & igloos',
+    headline: 'Lapland cabins & igloos',
     cta: 'Book now',
   },
   newsletter: {
@@ -63,7 +63,7 @@ const copy: ChromeCopy = {
     privacyLink: 'Privacy Policy',
     benefits: [
       { title: 'Aurora seasons', body: 'When the aurora season peaks, how to read the Kp forecast, and which months are darkest above a glass roof.' },
-      { title: 'Igloo booking windows', body: 'When Kakslauttanen, Levin Iglut, Star Arctic and Aurora Village usually open their seasons, and which nights sell out first.' },
+      { title: 'When igloos open for booking', body: 'When Kakslauttanen, Levin Iglut, Star Arctic and Aurora Village usually open their seasons, and which nights sell out first.' },
       { title: 'Planning help', body: 'When to come, what to book first, what you can happily skip. Told the way we would tell a friend, written from Finland.' },
       { title: 'Partner picks', body: "We highlight our partners' seasonal offers when they are around." },
     ],

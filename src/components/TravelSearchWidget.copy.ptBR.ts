@@ -13,7 +13,7 @@ const copy: Copy = {
     tabs: { hotels: 'Hotéis e cabanas', flights: 'Voos', cars: 'Aluguel de carros' },
     searchHotels: 'Buscar hotéis e cabanas',
     searchFlights: 'Buscar voos',
-    compareCars: 'Comparar aluguéis',
+    compareCars: 'Comparar aluguel de carros',
     poweredBy: (provider: string) => `Fornecido por ${provider}, você reserva com segurança na plataforma deles`,
     guestSingular: 'hóspede',
     guestPlural: 'hóspedes',

@@ -27,7 +27,7 @@ const copy: PageCopy = {
       },
       {
         title: 'Ditt eget kök',
-        body: 'Restaurangpriserna i skidorten hinner bli många på en vecka. Ett stugkök betyder lugna frukostar, matsäck till backen och ett stort inköp i byns mataffär.',
+        body: 'Att äta på restaurang i skidorten blir snabbt dyrt på en vecka. Ett stugkök betyder lugna frukostar, matsäck till backen och ett stort inköp i byns mataffär.',
       },
       {
         title: 'Tystnaden',
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       {
         name: 'Levi',
         tagline: 'Fullserviceorten',
-        body: 'Finlands livligaste skidort, med världscupslalom varje november och en by där restauranger, uthyrningsbutiker och safariupphämtningar ligger på gångavstånd. Stugorna ringar in fjället, så du kan välja mellan ski-in-lägen nära gondolen och lugnare tomter några kilometer bort.',
+        body: 'En av Finlands livligaste skidorter, med världscupslalom varje november och en by där restauranger, uthyrningsbutiker och safariernas upphämtningsplatser ligger på gångavstånd. Stugorna ringar in fjället, så du kan välja mellan ski-in-lägen nära gondolen och lugnare tomter några kilometer bort.',
         bullets: [
           'Bäst för: förstagångsbesökare och gäng som vill ha restauranger och nattliv nära stugan',
           'Byns service på gångavstånd från de närmaste stugområdena',
@@ -72,9 +72,9 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'Säsongen börjar i oktober',
-        body: 'Ruka öppnar i oktober och backarna håller in i maj, en av Finlands längsta säsonger, och den kompakta backbyn håller allt nära. Nedanför fjället är Kuusamos sjölandskap klassisk stugterräng, med nationalparken Oulanka och vandringsleden Karhunkierros i närheten för dagarna utan skidor.',
+        body: 'Ruka öppnar i oktober och backarna håller öppet in i maj, en av Finlands längsta säsonger, och i den kompakta skidbyn ligger allt nära. Nedanför fjället är Kuusamos sjölandskap klassisk stugterräng, med nationalparken Oulanka och vandringsleden Karhunkierros i närheten för dagarna utan skidor.',
         bullets: [
-          'Bäst för: skidåkning tidig och sen säsong, ruska-vandringar om hösten och fiskare',
+          'Bäst för: skidåkning tidigt och sent på säsongen, ruska-vandringar om hösten och sportfiskare',
           'Kuusamo flygplats ligger cirka 30 minuter från backarna',
           'Enormt utbud av sjönära stugor på landsbygden runt Kuusamo',
         ],
@@ -126,7 +126,7 @@ const copy: PageCopy = {
     ],
 
     ctaH2: 'Välj fjäll först, sedan stuga',
-    ctaLead: 'Börja med regionen som passar ditt sällskap och jämför sedan stugor på Lomarengas listsidor. Bokningen sker på lomarengas.fi.',
+    ctaLead: 'Börja med regionen som passar ditt sällskap och jämför sedan stugorna på Lomarengas sidor. Bokningen sker på lomarengas.fi.',
     ctaPrimary: 'Alla stugor på Lomarengas',
     ctaSecondary: 'När du ska åka',
 

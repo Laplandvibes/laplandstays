@@ -62,7 +62,7 @@ const copy: PageCopy = {
     "ctaH2": "隨時為您準備好",
     "ctaLead": "從適合您行程的目的地開始，或比較四種住宿類型。",
     "ctaPrimary": "瀏覽住宿類型",
-    "ctaSecondary": "何時出行"
+    "ctaSecondary": "何時前往"
   }
 }
 

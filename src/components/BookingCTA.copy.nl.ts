@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Prijzen en beschikbaarheid bekijken',
     secondaryCta: 'Begin met Levi',
     bestTimeLabel: 'Huisjes voor de voorjaarsvakantie worden gemiddeld vier maanden vooruit geboekt',
-    statsLabel: '7 bestemmingen · meer dan 12 genoemde accommodaties',
+    statsLabel: '7 bestemmingen · meer dan 12 bekende accommodaties',
     trust: [
       { title: 'De prijs voor uw data', body: 'U ziet altijd de prijs van de boekingsdienst voor de data die u kiest. We zetten hier geen prijzen neer die verouderen.' },
       { title: 'Voorwaarden vooraf', body: 'Veel accommodaties kunt u tot een bepaalde datum gratis annuleren. De boekingsdienst toont de voorwaarden voordat u betaalt.' },
@@ -15,8 +15,8 @@ const copy: Copy = {
       { title: 'Vraag het voor u boekt', body: 'Twijfelt u welke accommodatie bij u past? Mail naar info@laplandvibes.com. We antwoorden meestal dezelfde dag.' },
     ],
     seasonAnchors: [
-      { label: 'Glasiglo\'s', value: 'Boek op tijd', sub: 'Kakslauttanen / Levin Iglut' },
-      { label: 'Noorderlichtcabins', value: '4 bestemmingen', sub: '' },
+      { label: 'Glazen iglo\'s', value: 'Boek op tijd', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Noorderlichthuisjes', value: '4 bestemmingen', sub: '' },
       { label: 'Lapland-hotels', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],
   }

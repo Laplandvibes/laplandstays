@@ -22,8 +22,8 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: '라플란드 숙박 · 핀란드',
     h1: '라플란드 숙소',
-    lead: '오로라 아래의 글래스 이글루, 소나무 숲 속의 노던라이트 캐빈, 그리고 전용 사우나가 있는 라플란드 호텔.',
-    leadSummer: '백야의 태양 아래 호숫가 캐빈, 푸른 구릉의 강가 로지, 그리고 전용 사우나가 있는 라플란드 호텔.',
+    lead: '베개를 베고 오로라를 바라보는 글래스 이글루, 전용 사우나가 있고 바로 앞이 호수인 통나무 캐빈, 또는 마을의 제대로 된 호텔.',
+    leadSummer: '백야의 태양 아래 전용 사우나가 있는 호숫가 캐빈, 푸른 산자락의 강가 로지, 또는 마을의 제대로 된 호텔.',
     disclosure: '이 페이지에는 제휴 링크가 포함되어 있습니다. 이 링크를 통해 예약하시면 귀하에게 추가 비용이 발생하지 않으며, LaplandStays가 수수료를 받습니다.',
     alt: "창문에 불이 켜진 통나무집, 별이 빛나는 하늘에 펼쳐진 초록빛 오로라, 소나무 숲 가장자리의 눈 덮인 마당",
     altSummer: '6월 밤 이나리의 푸른 호숫가 언덕에 선 빨간 오두막, 왼쪽으로 잔잔한 호수와 밝은 하늘',
@@ -46,7 +46,7 @@ const copy: ChromeCopy = {
     skiResorts: '스키 리조트',
   },
   mobileStickyCta: {
-    headline: '검증된 라플란드 캐빈과 이글루',
+    headline: '라플란드 캐빈과 이글루',
     cta: '지금 예약',
   },
   newsletter: {
@@ -62,8 +62,8 @@ const copy: ChromeCopy = {
     footnote: '정말 전할 만한 소식이 있을 때만 보냅니다. 한 번 클릭으로 구독 해지.',
     privacyLink: '개인정보 처리방침',
     benefits: [
-      { title: '오로라 시즌', body: '시즌이 언제 절정인지, Kp 예보를 읽는 법, 유리 천장 아래 가장 어두운 달은 언제인지.' },
-      { title: '이글루 예약 시기', body: 'Kakslauttanen, Levin Iglut, Star Arctic, Aurora Village이 보통 언제 시즌을 여는지, 어떤 밤부터 마감되는지.' },
+      { title: '오로라 시즌', body: '시즌이 언제 절정인지, Kp 예보를 읽는 법, 유리 천장 위 하늘이 가장 어두운 달은 언제인지.' },
+      { title: '이글루 예약 시기', body: 'Kakslauttanen, Levin Iglut, Star Arctic, Aurora Village가 보통 언제 시즌을 여는지, 어떤 밤부터 마감되는지.' },
       { title: '계획 도움', body: '언제 와야 할지, 무엇을 먼저 예약할지, 무엇은 과감히 건너뛰어도 되는지. 친구에게 말하듯, 핀란드에서 전합니다.' },
       { title: '파트너 추천', body: '파트너의 시즌 특가가 있을 때 골라서 소개해 드립니다.' },
     ],

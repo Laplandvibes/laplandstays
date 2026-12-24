@@ -11,23 +11,23 @@ const copy: PageCopy = {
     eyebrow: 'Huisjesvakantie',
     h1: 'Vakantiehuisjes in Lapland',
     heroAlt: "Een blokhut in de wildernis in diepe sneeuw onder een blauwe hemel in de Käsivarsi-wildernis, Fins Lapland",
-    lead: 'Uw eigen blokhutwanden, uw eigen sauna en niemand boven, onder of achter de muur.',
+    lead: 'Uw eigen houten muren, uw eigen sauna en niemand boven u, onder u of achter de muur.',
 
     whyEyebrow: 'Waarom een huisje',
     whyH2: 'Wat een mökki u geeft en een hotel niet kan',
-    whyLead: 'Een mökki is het Finse vakantiehuisje, en het komt met zijn eigen rituelen. Vier redenen waarom het een hotelkamer verslaat voor een week in het noorden:',
+    whyLead: 'Een mökki is het Finse vakantiehuisje, en daar horen eigen rituelen bij. Vier redenen waarom het voor een week in het noorden beter is dan een hotelkamer:',
     whyCards: [
       {
         title: 'Uw eigen sauna',
-        body: 'De meeste huurhuisjes hebben een eigen sauna, en in de betere wordt die met hout gestookt. Skiën, sauna, avondeten, noorderlichtwacht: dat is het dagritme van een Finse huisjesweek.',
+        body: 'De meeste huurhuisjes hebben een eigen sauna, en in de betere wordt die met hout gestookt. Skiën, sauna, avondeten, noorderlicht kijken: dat is het dagritme van een Finse huisjesweek.',
       },
       {
         title: 'Ruimte voor de hele groep',
-        body: 'Huisjes slapen van twee tot twaalf personen of meer. Eén keuken, één open haard en één rekening gedeeld met vrienden verslaat meestal drie of vier hotelkamers.',
+        body: 'Er zijn huisjes voor twee tot twaalf personen of meer. Samen met vrienden één keuken, één open haard en één rekening delen is meestal prettiger dan drie of vier hotelkamers.',
       },
       {
         title: 'Uw eigen keuken',
-        body: 'Restaurantprijzen in het skidorp tellen in een week snel op. Een huisjeskeuken betekent rustige ontbijten, lunchpakketten voor de piste en één grote boodschappenronde in de dorpssupermarkt.',
+        body: 'Restaurantprijzen in het skidorp lopen in een week snel op. Een huisjeskeuken betekent rustige ontbijten, lunchpakketten voor de piste en één grote boodschappenronde in de dorpssupermarkt.',
       },
       {
         title: 'De stilte',
@@ -43,12 +43,12 @@ const copy: PageCopy = {
 
     areasEyebrow: 'De vier klassiekers',
     areasH2: 'Levi, Ylläs, Ruka of Saariselkä?',
-    areasLead: 'Alle vier bieden pistes, loipes en huisjes op korte rijafstand van een dorp. Het verschil zit in de sfeer: hoeveel dorp u buiten de huisjesdeur wilt.',
+    areasLead: 'Alle vier bieden pistes, loipes en huisjes op korte rijafstand van een dorp. Het verschil zit in de sfeer: hoeveel dorp u voor de deur van uw huisje wilt.',
     areas: [
       {
         name: 'Levi',
         tagline: 'Het full-service resort',
-        body: 'Het drukste skigebied van Finland, met elke november de wereldbekerslalom en een dorp waar restaurants, verhuurwinkels en safari-ophaalpunten op loopafstand liggen. De huisjes omringen de fjäll, dus u kunt kiezen tussen ski-in-locaties bij de gondel en rustigere kavels een paar kilometer verderop.',
+        body: 'Een van de drukste skigebieden van Finland, met elke november de wereldbekerslalom en een dorp waar restaurants, skiverhuur en safari-ophaalpunten op loopafstand liggen. De huisjes liggen rond de fjäll, dus u kunt kiezen tussen ski-in-locaties bij de gondel en rustigere plekken een paar kilometer verderop.',
         bullets: [
           'Ideaal voor: eerste bezoekers en groepen die restaurants en nachtleven dicht bij het huisje willen',
           'Dorpsvoorzieningen op loopafstand van de dichtstbijzijnde huisjesgebieden',
@@ -86,7 +86,7 @@ const copy: PageCopy = {
         tagline: 'De noorderlichtbasis van het hoge noorden',
         body: 'De noordelijkste van de vier, op ongeveer 68°N. Het noorderlicht verschijnt er in ongeveer een op de twee heldere nachten, even vaak als in Levi en Ylläs en ongeveer twee keer zo vaak als in Kuusamo. Het dorp is compact, en het nationaal park Urho Kekkonen begint er meteen achter. Naar het oosten gaan de fjälls tientallen kilometers door zonder één weg.',
         bullets: [
-          'Ideaal voor: noorderlichtjagers, sneeuwschoen- en wildernisliefhebbers, tweede bezoeken',
+          'Ideaal voor: noorderlichtjagers, sneeuwschoen- en wildernisliefhebbers en wie hier voor de tweede keer komt',
           'De luchthaven van Ivalo ligt op zo’n 25 minuten',
           'De top van Kaunispää en de langste sleebaan van Finland liggen direct boven het dorp',
         ],
@@ -97,13 +97,13 @@ const copy: PageCopy = {
 
     practicalEyebrow: 'Voordat u boekt',
     practicalH2: 'Zo leest u een huisjesadvertentie',
-    practicalLead: 'Finse huisjesadvertenties zijn eerlijk maar karig. Dit zijn de details die u wilt controleren voordat u zich aan een week verbindt:',
+    practicalLead: 'Finse huisjesadvertenties zijn eerlijk maar karig. Dit zijn de details die u het best controleert voordat u een week vastlegt:',
     checkTitle: 'Controleer in de advertentie',
     checkList: [
       'Saunatype: houtgestookt is de volle ervaring, elektrisch de alledaagse',
       'Beddengoed en eindschoonmaak: vaak apart geprijsd, tel ze mee voordat u totalen vergelijkt',
       'Afstand tot pistes, loipes en de dichtstbijzijnde supermarkt, in kilometers en niet in adjectieven',
-      'Open haard en brandhout: meestal inbegrepen, maar bevestig het als het u uitmaakt',
+      'Open haard en brandhout: meestal inbegrepen, maar vraag het na als het voor u belangrijk is',
       'Winterse bereikbaarheid en parkeren, vooral bij huisjes buiten de dorpen',
     ],
     knowTitle: 'Goed om te weten',
@@ -126,14 +126,14 @@ const copy: PageCopy = {
     ],
 
     ctaH2: 'Kies eerst uw fjäll, dan uw huisje',
-    ctaLead: 'Begin bij de regio die bij uw groep past en vergelijk daarna huisjes op de lijstpagina’s van Lomarengas. Boeken gebeurt op lomarengas.fi.',
+    ctaLead: 'Begin bij de regio die bij uw groep past en vergelijk daarna huisjes op de overzichtspagina’s van Lomarengas. Boeken gebeurt op lomarengas.fi.',
     ctaPrimary: 'Alle huisjes op Lomarengas',
-    ctaSecondary: 'Wanneer te gaan',
+    ctaSecondary: 'Beste reistijd',
 
     showcase: {
       eyebrow: 'Vrije huisjes in de skigebieden',
       h2: 'Uw eigen huisje, uw eigen sauna, de hele week',
-      lead: 'Blokhutten en appartementen aan de piste met ruimte voor de hele groep. De selectie wordt dagelijks bijgewerkt uit het Lomarengas-aanbod; open een hut om de vrije weken en de prijs voor uw week te zien.',
+      lead: 'Blokhutten en appartementen aan de piste met ruimte voor de hele groep. De selectie wordt dagelijks bijgewerkt uit het Lomarengas-aanbod; open een huisje om de vrije weken en de prijs voor uw week te zien.',
       weekFrom: 'week vanaf € {price}',
       guestsLabel: 'personen',
       bedroomsLabel: 'slaapkamers',
