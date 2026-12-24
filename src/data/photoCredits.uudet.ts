@@ -5,6 +5,14 @@ import type { PhotoEntry } from './photoCredits'
  * Omat kuvat ja vapaan lisenssin kuvat, ei tekoälykuvia. Näkyvä luettelo on alaosassa (components/KuvienTekijat.tsx).
  */
 export const UUDET_KUVAT: Record<string, PhotoEntry> = {
+  'levi-talvi': {
+    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
+    receipt: {
+      source: "Unsplash", id: "FR5oNZ1aJVI", url: "https://unsplash.com/photos/a-forest-covered-in-snow-next-to-a-mountain-FR5oNZ1aJVI", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan merkitsemä paikka Levi, Kittilä, avainsanat levi ja drone, kamera Hasselblad L2D-20c, 1/400 s, f/2,8, ISO 100. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5272 x 3948 katsottu isona ja 100 %: rinteet, hissit ja yksi mökki, laskettelijat vain pisteinä, ei kasvoja, kilpiä eikä kylttejä. claim: VAPAA, varattu.",
+    },
+  },
   'levi-kesa': {
     partnerCredit: 'LaplandVibes',
     place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
@@ -14,6 +22,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Katsottu isona ja valmiina: terävä, horisontti suora, ei ihmisiä, kylttejä eikä kilpiä. claim check VAPAA ja VARATTU 24.12.2026. Lähin käytetty ruutu 20260720_165254 on 2 min 29 s aiemmin.",
     },
   },
+  'alue-enontekio': {
+    place: { latin: "Kuohkimajärvi, Kilpisjärvi, Enontekiö" },
+    receipt: {
+      source: "Unsplash", id: "ZuR0IkHqjko", url: "https://unsplash.com/photos/a-lone-tree-in-the-middle-of-a-snowy-field-ZuR0IkHqjko", license: "Unsplash License", author: "Harri P", date: "julkaistu 2023-05-08",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Lonely tree in tundra.', paikka Kuohkimajärvi Open Wilderness Hut, Enontekiö, Finland (69.0603, 20.5572), kuvaaja asuu Suomessa, kamera Fujifilm X100V, 1/480 s, f/2,8, ISO 160. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6240 x 4160 katsottu isona: ei ihmisiä, rakennuksia eikä kylttejä. Valo on pilvinen ja sinertävä. claim: VAPAA, varattu.",
+    },
+  },
   'alue-utsjoki': {
     partnerCredit: 'LaplandVibes',
     place: { latin: "Tenojoen varsi, tie 970, Utsjoki" },
@@ -21,6 +37,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "LaplandVibes (oma kuva)", id: "own:20261013_135316", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-13",
       retrieved: '2026-12-24', priceEur: 0, changes: "Koko ruutu 16:9 (4000x2250), pienennykset 2560/1920/768; puhelin 960x837 keskeltä. Ei sävymuutoksia, EXIF pois.",
       checks: "Katsottu isona ja valmiina: terävä, horisontti suora, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä. Vastaranta on Norjan puolella, todennäköisesti myös lumihuippu.",
+    },
+  },
+  'alue-muonio': {
+    place: { latin: "Olos, Muonio" },
+    receipt: {
+      source: "Unsplash", id: "V3gicYepyLw", url: "https://unsplash.com/photos/winter-sunset-over-a-snowy-landscape-V3gicYepyLw", license: "Unsplash License", author: "Oscar Brouchot", date: "julkaistu 2025-03-19",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Lever de soleil en Laponie Finlandaise' (auringonnousu Suomen Lapissa), paikka Oloshotellintie, 99300 Muonio, Finland, kamera Nikon Z 6, 1/60 s, f/14, ISO 200. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6048 x 4024 katsottu isona: ei ihmisiä, rakennuksia eikä kylttejä. claim: VAPAA, varattu.",
     },
   },
   'alue-kittila': {
@@ -39,6 +63,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "LaplandVibes (oma kuva)", id: "own:20261011_161256", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-11",
       retrieved: '2026-12-24', priceEur: 0, changes: "Kierto -0,35 astetta, rajaus 3080x1732 (16:9), puukaide rajattu pois; pienennykset 2560/1920/768; puhelin 960x837 oikealta (px 0.8). Ei sävymuutoksia, EXIF pois.",
       checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±2 min sisällä. PAIKAT.tsv:n varmuus tieosuudelle on keskitaso, mutta koko osuus on Sodankylän kuntaa (13 min ennen Vuotson kylttikuvaa 162550). Järven nimeä ei ole varmistettu, joten sitä ei nimetä. 2560 px:n versio on täydessä koossa hieman pehmeä (digitaalinen zoom 1,59).",
+    },
+  },
+  'alue-salla': {
+    place: { latin: "Kylmähede, Salla" },
+    receipt: {
+      source: "Wikimedia Commons", id: "Kylmäheteen tuvan viereinen suolampi Sallassa.JPG", url: "https://commons.wikimedia.org/wiki/File:Kylm%C3%A4heteen_tuvan_viereinen_suolampi_Sallassa.JPG", license: "Public domain", author: "MKFI", date: "2023-09-05",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Commonsin rajapinnasta luettu 24.12.2026: tekijä MKFI on luovuttanut oman kuvansa public domainiin (PD-self), kuvattu 5.9.2023 klo 17.59, kuvaus 'Swamp pond next to Kylmähede hiking camp in Salla.', luokat Nature of Salla ja Lakes of Lapland, Finland, kamera Canon EOS 80D. Alkuperäinen 6000 x 4000 katsottu isona: ei ihmisiä eikä kylttejä. Kuva on alkusyksyltä, ei talvelta: Sallan vapaat talvikuvat ovat jo laplandvibes- ja laplandskiresorts-sivustoilla. claim: VAPAA, varattu.",
     },
   },
   'alue-kemijarvi': {
@@ -113,12 +145,11 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'kausi-ruska': {
-    partnerCredit: 'LaplandVibes',
-    place: { latin: "Kaamanen, Inari" },
+    place: { latin: "Saana, Enontekiö" },
     receipt: {
-      source: "LaplandVibes (oma kuva)", id: "own:20261012_162439", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-12",
-      retrieved: '2026-12-24', priceEur: 0, changes: "Rajaus 3378x2252 (3:2), x 0.48; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois. 1200 px:n tiedosto on 199 kt eli yli skriptin 170 kt:n tavoitteen (paljon yksityiskohtia).",
-      checks: "Katsottu isona ja valmiina: terävä, ei ihmisiä, kylttejä eikä roskia. claim check VAPAA ja VARATTU 24.12.2026. Lähin käytetty ruutu 20261012_162740 on 3 min 1 s myöhemmin (lapland.blog, sama järvi avoimelta rannalta, eri näkymä). Keltainen väri on ilta-aurinkoa männyissä, ei ruskalehtiä: kirjoita 'syksy', ei 'ruska kuvassa'.",
+      source: "Unsplash", id: "8hdJ32q-V5A", url: "https://unsplash.com/photos/red-flower-field-under-blue-sky-during-daytime-8hdJ32q-V5A", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2021-09-10",
+      retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu 10.9.2021, kuvaajan oma kuvaus 'Saana and blueberries in autumn.', paikka Enontekiö, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7RM4, 1/4000 s, f/1,8, ISO 100. Alkuperäinen 9504 x 6336 (valmiiksi 3:2) katsottu isona: ei ihmisiä eikä kylttejä. Korvaa oman kuvan own:20261012_162439, vanhat webp-tiedostot tallessa kansiossa haku/vanhat-omat/. claim: VAPAA, varattu.",
     },
   },
   'kausi-keskiyo': {
@@ -172,30 +203,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Wikimedia Commons", id: "Inari, Finland - panoramio (9).jpg", url: "https://commons.wikimedia.org/wiki/File:Inari,_Finland_-_panoramio_(9).jpg", license: "CC BY 3.0", author: "Tevfik Teker", date: "2013-06-13",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Commonsin rajapinnasta luettu 24.12.2026: CC BY 3.0, tekijä Tevfik Teker, kuvattu 13.6.2013, kuvaus 'Inari, Finland', luokat Inari (village) ja Buildings in Inari, koordinaatit 68.9077, 27.0288, lisenssi tarkistettu Panoramiosta (Panoramio upload bot, 24.2.2017). Kamera Canon EOS 400D, 1/200 s, f/9, ISO 400, kameran kello 01.43. Tiedosto sama kuin Commonsissa (sha1 täsmää). Alkuperäinen 3888 x 2592 katsottu isona ja 100 %: ei ihmisiä, ei kylttejä eikä tunnuksia. Vaihdettu 24.12. klo 22: ensin valittu 'The Red Wooden House Near Lake of Inari - panoramio.jpg' (klo 00.48) on 64 sekunnin päässä apin /events/inariviikot-kuvasta 'Lake Inari - panoramio (10).jpg', sama talo ja sama ranta, eli sisarruutu. Tässä kuvassa on sama rakennus läheltä, eri suunnasta ja 54 minuuttia myöhemmin. Rakennus on yksityinen, sen käyttöä vuokramökkinä ei tiedetä. Jakokuvana tekijä ja lisenssi pitää näkyä sivuston kuvatiedoissa. claim: VAPAA, varattu.",
-    },
-  },
-  'levi-talvi': {
-    place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
-    receipt: {
-      source: "Unsplash", id: "FR5oNZ1aJVI", url: "https://unsplash.com/photos/a-forest-covered-in-snow-next-to-a-mountain-FR5oNZ1aJVI", license: "Unsplash License", author: "Janosch Jost", date: "julkaistu 2025-01-29",
-      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
-      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan merkitsemä paikka Levi, Kittilä, avainsanat levi ja drone, kamera Hasselblad L2D-20c, 1/400 s, f/2,8, ISO 100. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5272 x 3948 katsottu isona ja 100 %: rinteet, hissit ja yksi mökki, laskettelijat vain pisteinä, ei kasvoja, kilpiä eikä kylttejä. claim: VAPAA, varattu.",
-    },
-  },
-  'alue-muonio': {
-    place: { latin: "Olos, Muonio" },
-    receipt: {
-      source: "Unsplash", id: "V3gicYepyLw", url: "https://unsplash.com/photos/winter-sunset-over-a-snowy-landscape-V3gicYepyLw", license: "Unsplash License", author: "Oscar Brouchot", date: "julkaistu 2025-03-19",
-      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
-      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Lever de soleil en Laponie Finlandaise' (auringonnousu Suomen Lapissa), paikka Oloshotellintie, 99300 Muonio, Finland, kamera Nikon Z 6, 1/60 s, f/14, ISO 200. Julkaistu 2025, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6048 x 4024 katsottu isona: ei ihmisiä, rakennuksia eikä kylttejä. claim: VAPAA, varattu.",
-    },
-  },
-  'alue-enontekio': {
-    place: { latin: "Kuohkimajärvi, Kilpisjärvi, Enontekiö" },
-    receipt: {
-      source: "Unsplash", id: "ZuR0IkHqjko", url: "https://unsplash.com/photos/a-lone-tree-in-the-middle-of-a-snowy-field-ZuR0IkHqjko", license: "Unsplash License", author: "Harri P", date: "julkaistu 2023-05-08",
-      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
-      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Lonely tree in tundra.', paikka Kuohkimajärvi Open Wilderness Hut, Enontekiö, Finland (69.0603, 20.5572), kuvaaja asuu Suomessa, kamera Fujifilm X100V, 1/480 s, f/2,8, ISO 160. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6240 x 4160 katsottu isona: ei ihmisiä, rakennuksia eikä kylttejä. Valo on pilvinen ja sinertävä. claim: VAPAA, varattu.",
     },
   },
   'tyyppi-iglu': {
@@ -358,14 +365,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Riding a Fatbike on winter trails in Lapland.', paikka Saariselkä, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7M3, 1/400 s, f/2,8, ISO 100. Julkaistu 2.1.2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 5916 x 3328 katsottu isona ja 100 %: pyöräilijän kasvot näkyvät alkuperäisessä, joten hänet on rajattu kokonaan pois. claim: VAPAA, varattu.",
     },
   },
-  'alue-salla': {
-    place: { latin: "Kylmähede, Salla" },
-    receipt: {
-      source: "Wikimedia Commons", id: "Kylmäheteen tuvan viereinen suolampi Sallassa.JPG", url: "https://commons.wikimedia.org/wiki/File:Kylm%C3%A4heteen_tuvan_viereinen_suolampi_Sallassa.JPG", license: "Public domain", author: "MKFI", date: "2023-09-05",
-      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
-      checks: "Commonsin rajapinnasta luettu 24.12.2026: tekijä MKFI on luovuttanut oman kuvansa public domainiin (PD-self), kuvattu 5.9.2023 klo 17.59, kuvaus 'Swamp pond next to Kylmähede hiking camp in Salla.', luokat Nature of Salla ja Lakes of Lapland, Finland, kamera Canon EOS 80D. Alkuperäinen 6000 x 4000 katsottu isona: ei ihmisiä eikä kylttejä. Kuva on alkusyksyltä, ei talvelta: Sallan vapaat talvikuvat ovat jo laplandvibes- ja laplandskiresorts-sivustoilla. claim: VAPAA, varattu.",
-    },
-  },
   'alue-posio-talvi': {
     credit: { author: "Ninara", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49651957241.jpg" },
     place: { latin: "Riisitunturi, Posio" },
@@ -445,14 +444,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Unsplash", id: "GHFMGTA4K1g", url: "https://unsplash.com/photos/a-pole-with-many-signs-on-it-in-the-snow-GHFMGTA4K1g", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2022-02-03",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu ennen vuotta 2023, kuvaajan oma kuvaus 'Sign post along the Hetta-Pallas Trail.', paikka Hetta - Pallas Trail, Finland, kamera Sony ILCE-6500, 1/320 s, f/11, ISO 100. Alkuperäinen 6000 x 4000 katsottu isona: viitoissa reitin tupien nimiä ja kilometrejä, ei yrityskylttejä, ei ihmisiä. claim: VAPAA, varattu.",
-    },
-  },
-  'kausi-ruska': {
-    place: { latin: "Saana, Enontekiö" },
-    receipt: {
-      source: "Unsplash", id: "8hdJ32q-V5A", url: "https://unsplash.com/photos/red-flower-field-under-blue-sky-during-daytime-8hdJ32q-V5A", license: "Unsplash License", author: "Hendrik Morkel", date: "julkaistu 2021-09-10",
-      retrieved: '2026-12-24', priceEur: 0, changes: "pienennetty",
-      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu 10.9.2021, kuvaajan oma kuvaus 'Saana and blueberries in autumn.', paikka Enontekiö, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7RM4, 1/4000 s, f/1,8, ISO 100. Alkuperäinen 9504 x 6336 (valmiiksi 3:2) katsottu isona: ei ihmisiä eikä kylttejä. Korvaa oman kuvan own:20261012_162439, vanhat webp-tiedostot tallessa kansiossa haku/vanhat-omat/. claim: VAPAA, varattu.",
     },
   },
 }
