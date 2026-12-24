@@ -18,7 +18,7 @@ export const en = {
     primaryCta: 'See prices & availability',
     secondaryCta: 'Start with Levi',
     bestTimeLabel: 'Cabins for the winter school holidays are booked four months ahead on average',
-    statsLabel: '5 destinations · 12+ verified anchor properties',
+    statsLabel: '7 destinations · 12+ named places to stay',
     trust: [
       { title: 'The price for your dates', body: 'You always see the price from the booking service for the dates you pick. We do not print rates here that go out of date.' },
       { title: 'Cancellation terms up front', body: 'Many places let you cancel for free until a set date. The booking service shows the terms before you pay.' },

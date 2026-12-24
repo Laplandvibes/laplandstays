@@ -44,7 +44,7 @@ const copy: PageCopy = {
       { m: 'Mayo', daylight: '17 → 21 h', aurora: 'Prácticamente ninguna', snow: 'Derretida a mitad de mes, más tarde en los fjäll', vibe: 'Entre temporadas, se funde la última nieve', bookingNote: 'Mes más tranquilo del año' },
       { m: 'Junio', daylight: '24 h sol de medianoche', aurora: 'Imposible (el sol no se pone)', snow: 'Solo en las cimas de los fjäll', vibe: 'Sol de medianoche, senderismo y pesca', bookingNote: 'Disponibilidad abierta hasta la semana del solsticio' },
       { m: 'Julio', daylight: '24 h y luego 19 h', aurora: 'Imposible', snow: 'Ninguna', vibe: 'Pleno verano, mosquitos en el interior, lagos para bañarse', bookingNote: 'Los viajeros nacionales finlandeses llenan las cabañas' },
-      { m: 'Agosto', daylight: '19 → 15 h', aurora: 'Última semana, vuelven las primeras ventanas', snow: 'Ninguna', vibe: 'Final del verano, ruska empezando a fin de mes', bookingNote: 'Inventario abierto, última calma antes de la temporada de aurora' },
+      { m: 'Agosto', daylight: '19 → 15 h', aurora: 'Última semana, vuelven las primeras ventanas', snow: 'Ninguna', vibe: 'Final del verano, ruska empezando a fin de mes', bookingNote: 'Hay sitio, calma antes de la temporada de auroras' },
     ],
     seasonCards: [
       { title: 'Pico de aurora, nov a mar', body: 'La época más oscura y más fría. A la latitud de Levi, Ylläs y Saariselkä, las auroras aparecen más o menos en una de cada dos noches despejadas. Reserve pronto el iglú de cristal, sobre todo para Navidad y Año Nuevo.' },

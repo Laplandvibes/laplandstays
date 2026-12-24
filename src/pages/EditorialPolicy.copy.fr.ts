@@ -2,7 +2,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Charte éditoriale. D’où viennent les prix et les infos",
+    "title": "Charte éditoriale. D’où viennent prix et informations",
     "description": "Les prix viennent des services de réservation et des hébergements, jamais de nous. Découvrez nos sources, notre commission et la correction des erreurs."
   },
   "ui": {

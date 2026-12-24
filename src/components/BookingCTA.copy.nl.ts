@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Prijzen en beschikbaarheid bekijken',
     secondaryCta: 'Begin met Levi',
     bestTimeLabel: 'Huisjes voor de voorjaarsvakantie worden gemiddeld vier maanden vooruit geboekt',
-    statsLabel: '5 bestemmingen · 12+ geverifieerde anker-accommodaties',
+    statsLabel: '7 bestemmingen · meer dan 12 genoemde accommodaties',
     trust: [
       { title: 'De prijs voor uw data', body: 'U ziet altijd de prijs van de boekingsdienst voor de data die u kiest. We zetten hier geen prijzen neer die verouderen.' },
       { title: 'Voorwaarden vooraf', body: 'Veel accommodaties kunt u tot een bepaalde datum gratis annuleren. De boekingsdienst toont de voorwaarden voordat u betaalt.' },

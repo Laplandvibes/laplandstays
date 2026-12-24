@@ -17,7 +17,7 @@ const copy: Copy = {
     findCabinH3: (n: string) => `Hitta boende i ${n}`,
     findCabinLead: 'Jämför priser och tillgänglighet för dina datum.',
     checkAvailability: 'Kontrollera tillgänglighet',
-    anchorEyebrow: 'Ankarboenden',
+    anchorEyebrow: 'Boenden',
     whereToStayH2: (n: string) => `Var du bor i ${n}`,
     anchorLead: 'Varje namn öppnar boendets sida hos vår bokningspartner, med priser för dina datum.',
     gettingThereH2: (n: string) => `Så tar du dig till ${n}`,

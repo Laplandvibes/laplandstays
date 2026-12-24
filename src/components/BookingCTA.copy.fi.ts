@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Katso hinnat ja saatavuus',
     secondaryCta: 'Aloita Leviltä',
     bestTimeLabel: 'Hiihtolomaviikkojen mökit varataan keskimäärin neljä kuukautta etukäteen',
-    statsLabel: '5 kohdetta · yli 12 tarkistettua ankkurikohdetta',
+    statsLabel: '7 kohdetta · yli 12 nimettyä majoituspaikkaa',
     trust: [
       { title: 'Hinta omille päivillesi', body: 'Näet hinnan aina varauspalvelusta valitsemillesi päiville. Emme kirjoita tänne hintoja, jotka vanhenevat.' },
       { title: 'Peruutusehdot näkyvissä', body: 'Monessa kohteessa voi peruuttaa maksutta määräpäivään asti. Ehdot näkyvät varauspalvelussa ennen maksua.' },

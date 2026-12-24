@@ -15,7 +15,7 @@ import enCopy from './WhenToGo.copy.en'
 import { korttikuva } from '../data/kuvat'
 import { KuvanTekija } from '../components/KuvienTekijat'
 import { Nuoli, Osio, Pari, Vertailu, Vinkki, Ylaosa } from '../components/osat/osat'
-import { pilkuin, sido } from '../components/osat/apu'
+import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -132,7 +132,7 @@ export default function WhenToGo() {
                 <li key={b}><strong>{ui.bulletStrong[i]}</strong>{b.startsWith(ui.bulletStrong[i]) ? b.slice(ui.bulletStrong[i].length) : `, ${b}`}</li>
               ))}
             </ul>
-            <Vinkki>{ui.catch}</Vinkki>
+            <Vinkki>{sidoLuvut(ui.catch)}</Vinkki>
           </div>
         </Osio>
 

@@ -2,12 +2,12 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Codice editoriale. Da dove arrivano prezzi e dati",
+    "title": "Politica editoriale. Da dove arrivano prezzi e dati",
     "description": "I prezzi arrivano dai servizi di prenotazione e dalle strutture, non da noi. Scopra le fonti, come guadagniamo la commissione e come correggiamo gli errori."
   },
   "ui": {
     "eyebrow": "Redazione",
-    "h1": "Codice editoriale",
+    "h1": "Politica editoriale",
     "intro": "Ecco come lavora LaplandStays. Qui vede da dove arrivano i prezzi, come guadagniamo e che cosa succede quando qualcosa è sbagliato.",
     "principlesEyebrow": "Quattro principi",
     "principlesH2": "Cosa può aspettarsi",

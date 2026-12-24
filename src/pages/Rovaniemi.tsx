@@ -26,7 +26,7 @@ const hotelGroups = (copy: RovaniemiHotelsCopy) =>
   }))
 
 const en: DestinationBody = {
-  tagline: 'The capital of Finnish Lapland, Santa Claus Village, two rivers, and direct aurora access from a full-service city.',
+  tagline: 'The capital of Finnish Lapland, Santa Claus Village and two rivers. Services are close, and the northern lights are a short drive away.',
   description: `Rovaniemi is the capital of Finnish Lapland and the first stop in the north for most visitors. The city lies close to the Arctic Circle, where the Kemijoki and Ounasjoki rivers meet, and has more than 66,000 residents.
 
 Here you find restaurants, the Arktikum science centre and museum, and a library and city hall designed by Alvar Aalto. Santa Claus Village is on the Arctic Circle, about 8 km from the centre, and cabins are a short drive away. If you want the northern lights, wilderness and easy flights on the same trip, Rovaniemi is a good base.`,
@@ -158,7 +158,7 @@ Vuokra-autolla pääsee jatkamaan Leville, Ylläkselle, Pyhälle ja Saariseläll
 }
 
 const de: DestinationBody = {
-  tagline: 'Die Hauptstadt von Finnisch-Lappland, Weihnachtsmanndorf, zwei Flüsse und direkter Polarlicht-Zugang aus einer Vollservice-Stadt.',
+  tagline: 'Die Hauptstadt von Finnisch-Lappland, das Weihnachtsmanndorf und zwei Flüsse. Alles ist nah, und für Polarlichter genügt eine kurze Autofahrt.',
   description: `Rovaniemi ist die Hauptstadt von Finnisch-Lappland und für die meisten Reisenden die erste Station im Norden. Die Stadt liegt nahe am Polarkreis, wo Kemijoki und Ounasjoki zusammenfließen, und hat mehr als 66.000 Einwohner.
 
 Hier finden Sie Restaurants, das Wissenschaftszentrum und Museum Arktikum sowie eine Bibliothek und ein Rathaus nach Entwürfen von Alvar Aalto. Das Weihnachtsmanndorf liegt am Polarkreis, etwa 8 km vom Zentrum, und Hütten erreichen Sie nach kurzer Fahrt. Wenn Sie auf einer Reise Polarlichter, Wildnis und bequeme Flüge möchten, ist Rovaniemi eine gute Basis.`,
@@ -224,7 +224,7 @@ Weiterfahrt mit Mietwagen ist einfach; die Stadt ist die logistische Basis für 
 }
 
 const ko: DestinationBody = {
-  tagline: '핀란드 라플란드의 중심 도시. 산타클로스 마을, 두 강줄기, 그리고 풀서비스 도시에서 곧장 닿는 오로라.',
+  tagline: '핀란드 라플란드의 중심 도시로, 산타클로스 마을과 두 강이 있습니다. 편의시설이 가깝고, 차로 조금만 나가면 오로라를 볼 수 있습니다.',
   description: `로바니에미는 핀란드 라플란드의 중심 도시로, 대부분의 여행자가 북쪽에서 가장 먼저 들르는 곳입니다. 북극권 가까이, Kemijoki 강과 Ounasjoki 강이 만나는 곳에 자리하며 인구는 66,000명이 넘습니다.
 
 이곳에는 레스토랑, 과학관이자 박물관인 Arktikum, 알바 알토가 설계한 도서관과 시청이 있습니다. 산타클로스 마을은 도심에서 약 8km 떨어진 북극권 선 위에 있고, 캐빈은 차로 조금만 가면 나옵니다. 오로라와 야생의 자연, 편리한 항공편을 한 번의 여행에서 모두 원한다면 로바니에미가 좋은 거점입니다.`,
@@ -290,7 +290,7 @@ VR이 헬싱키에서 자동차 운송 서비스가 포함된 야간 열차를 �
 }
 
 const fr: DestinationBody = {
-  tagline: 'La capitale de la Laponie finlandaise, village du Père Noël, deux rivières et accès direct aux aurores depuis une ville full-service.',
+  tagline: 'La capitale de la Laponie finlandaise, le village du Père Noël et deux rivières. Tout est à proximité, et un court trajet en voiture suffit pour voir les aurores.',
   description: `Rovaniemi est la capitale de la Laponie finlandaise et, pour la plupart des visiteurs, la première étape dans le Nord. La ville se trouve près du cercle polaire arctique, là où se rejoignent le Kemijoki et l'Ounasjoki, et compte plus de 66 000 habitants.
 
 Vous y trouvez des restaurants, l'Arktikum, à la fois centre scientifique et musée, ainsi qu'une bibliothèque et un hôtel de ville conçus par Alvar Aalto. Le Village du Père Noël se trouve sur le cercle polaire arctique, à environ 8 km du centre, et des chalets sont à une courte distance en voiture. Si vous voulez réunir les aurores, la nature sauvage et des vols pratiques dans un même voyage, Rovaniemi est une bonne base.`,
@@ -356,7 +356,7 @@ La location de voiture est simple ; la ville est la base logistique des road tri
 }
 
 const it: DestinationBody = {
-  tagline: 'La capitale della Lapponia finlandese, villaggio di Babbo Natale, due fiumi e aurora a portata di mano da una città a servizio completo.',
+  tagline: 'La capitale della Lapponia finlandese, il villaggio di Babbo Natale e due fiumi. I servizi sono vicini, e per l\'aurora basta un breve tragitto in auto.',
   description: `Rovaniemi è la capitale della Lapponia finlandese e, per la maggior parte dei visitatori, la prima tappa al nord. La città si trova vicino al Circolo Polare, dove confluiscono i fiumi Kemijoki e Ounasjoki, e ha più di 66.000 abitanti.
 
 Qui ci sono ristoranti, il centro scientifico e museo Arktikum, una biblioteca e un municipio progettati da Alvar Aalto. Il Villaggio di Babbo Natale è sul Circolo Polare, a circa 8 km dal centro, e gli chalet sono a breve distanza in auto. Se vuole l'aurora, la natura selvaggia e voli comodi nello stesso viaggio, Rovaniemi è una buona base.`,
@@ -422,7 +422,7 @@ Il noleggio auto è semplice; la città è la base logistica per road trip nell\
 }
 
 const nl: DestinationBody = {
-  tagline: 'De hoofdstad van Fins Lapland, Kerstmandorp, twee rivieren en directe noorderlichttoegang vanuit een volwaardige stad.',
+  tagline: 'De hoofdstad van Fins Lapland, het Kerstmandorp en twee rivieren. Alles is dichtbij, en voor het noorderlicht is een korte autorit genoeg.',
   description: `Rovaniemi is de hoofdstad van Fins Lapland en voor de meeste bezoekers de eerste stop in het noorden. De stad ligt dicht bij de Poolcirkel, waar de rivieren Kemijoki en Ounasjoki samenkomen, en telt meer dan 66.000 inwoners.
 
 Hier vindt u restaurants, het wetenschapscentrum en museum Arktikum, en een bibliotheek en stadhuis van de hand van Alvar Aalto. Het Kerstmandorp ligt op de Poolcirkel, ongeveer 8 km van het centrum, en de huisjes zijn maar een korte rit verderop. Wilt u noorderlicht, wildernis en makkelijke vluchten in één reis combineren, dan is Rovaniemi een goede uitvalsbasis.`,
@@ -488,7 +488,7 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
 }
 
 const ja: DestinationBody = {
-  tagline: 'フィンランド領ラップランドの首府。サンタクロース村、2本の川、そしてフル機能の都市からそのままオーロラへ。',
+  tagline: 'フィンランド領ラップランドの首府、サンタクロース村、そして2本の川。お店やレストランが近く、少し車を走らせればオーロラも狙えます。',
   description: `ロヴァニエミはフィンランド領ラップランドの首府で、大半の旅行者が北で最初に立ち寄る街です。北極圏の境界線に近く、ケミ川とオウナス川が合流する場所にあり、人口は66,000人を超えます。
 
 街にはレストランのほか、科学センターと博物館を兼ねたArktikum、アルヴァ・アアルトが設計した図書館と市庁舎があります。サンタクロース村は中心部から約8km、北極圏の境界線上にあり、キャビンへも車ですぐです。オーロラと原野、便利なフライトを一つの旅に求めるなら、ロヴァニエミは良い拠点です。`,
@@ -736,7 +736,7 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
 }
 
 const ptBR: DestinationBody = {
-  tagline: 'A capital da Lapônia finlandesa, Vila do Papai Noel, dois rios e acesso direto à aurora a partir de uma cidade com toda a infraestrutura.',
+  tagline: 'A capital da Lapônia finlandesa, a Vila do Papai Noel e dois rios. Os serviços ficam perto, e para ver a aurora basta um trajeto curto de carro.',
   description: `Rovaniemi é a capital da Lapônia finlandesa e, para a maioria dos visitantes, a primeira parada no norte. A cidade fica perto do Círculo Polar Ártico, onde os rios Kemijoki e Ounasjoki se encontram, e tem mais de 66.000 habitantes.
 
 Aqui você encontra restaurantes, o Arktikum, que é museu e centro de ciência, e uma biblioteca e uma prefeitura projetadas por Alvar Aalto. A Vila do Papai Noel fica sobre o Círculo Polar, a cerca de 8 km do centro, e há cabanas a poucos minutos de carro. Se você quer aurora, natureza selvagem e voos práticos na mesma viagem, Rovaniemi é uma boa base.`,
@@ -802,10 +802,10 @@ Aluguel de carro é tranquilo; a cidade é a base logística para road trips pel
 }
 
 const zhCN: DestinationBody = {
-  tagline: '芬蘭拉普蘭首府。聖誕老人村、兩條河流，以及在功能齊全的城市裡直通極光的便利。',
+  tagline: '芬蘭拉普蘭的首府，有聖誕老人村和兩條河流。生活機能完善，開車不遠就能看極光。',
   description: `羅瓦涅米是芬蘭拉普蘭的首府，也是多數旅客在北方的第一站。城市鄰近北極圈，位於克米河與奧納斯河交匯處，居民超過66,000人。
 
-這裡有餐廳、Arktikum科學中心與博物館，以及阿爾瓦·阿爾托設計的圖書館和市政廳。聖誕老人村就在北極圈上，距市中心約8公里，開車不久就能到小屋。如果想在同一趟旅程中兼顧極光、荒野和方便的航班，羅瓦涅米是很好的據點。`,
+這裡有餐廳、結合科學中心與博物館的Arktikum，以及阿爾瓦·阿爾托設計的圖書館和市政廳。聖誕老人村就在北極圈上，距市中心約8公里，開車不久就能到小屋。如果想在同一趟旅程中兼顧極光、荒野和方便的航班，羅瓦涅米是很好的據點。`,
   facts: [
     { label: '最近機場', value: 'RVN 10分鐘' },
     { label: '人口', value: '約66,000' },
@@ -854,7 +854,7 @@ const zhCN: DestinationBody = {
     href: CARS_FOR('zh-CN').fromRovaniemi,
     sid: 'destination_rovaniemi_cars_rvn',
     airport: '羅瓦涅米機場(RVN)取車',
-    blurb: '距市區10公里 · 全年可租',
+    blurb: '距市區10公里 · 全年可租車',
   },
   dayPlan: [
     { day: '01', title: '抵達 · 聖誕老人村', body: 'RVN距市中心10公里。放下行李，直奔聖誕老人村（全年開放）。跨越北極圈線，寄出明信片。在市內Nili用晚餐。' },
@@ -868,7 +868,7 @@ const zhCN: DestinationBody = {
 }
 
 const sv: DestinationBody = {
-  tagline: 'Finska Lapplands huvudstad: Santa Claus Village, två älvar och norrsken inom räckhåll från en stad med all service.',
+  tagline: 'Finska Lapplands huvudstad, Santa Claus Village och två älvar. Allt finns nära, och för norrskenet räcker det med en kort bilresa.',
   description: `Rovaniemi är finska Lapplands huvudstad och det första stoppet i norr för de flesta besökare. Staden ligger nära polcirkeln, där älvarna Kemijoki och Ounasjoki möts, och har över 66 000 invånare.
 
 Här finns restauranger, vetenskapscentret och museet Arktikum samt ett bibliotek och ett stadshus ritade av Alvar Aalto. Santa Claus Village ligger på polcirkeln, omkring 8 km från centrum, och till stugorna är det en kort bilresa. Vill du ha norrsken, vildmark och smidiga flygförbindelser på samma resa är Rovaniemi en bra bas.`,

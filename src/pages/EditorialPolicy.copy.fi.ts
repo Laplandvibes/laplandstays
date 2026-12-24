@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Toimituspolitiikka. Mistä hinnat ja tiedot tulevat",
-    "description": "Hinnat tulevat varauspalveluista ja majoituspaikoilta, omia yöhintoja emme kirjoita. Lue, miten saamme provision ja miten korjaamme virheet."
+    "description": "Hinnat tulevat varauspalveluista ja majoituspaikoilta, emmekä kirjoita omia yöhintoja. Lue, miten saamme provision ja miten korjaamme virheet."
   },
   "ui": {
     "eyebrow": "Toimitus",

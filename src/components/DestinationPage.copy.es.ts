@@ -17,7 +17,7 @@ const copy: Copy = {
     findCabinH3: (n: string) => `Encuentre alojamiento en ${n}`,
     findCabinLead: 'Compare precios y disponibilidad para sus fechas.',
     checkAvailability: 'Ver disponibilidad',
-    anchorEyebrow: 'Alojamientos ancla',
+    anchorEyebrow: 'Alojamientos',
     whereToStayH2: (n: string) => `Dónde alojarse en ${n}`,
     anchorLead: 'Cada nombre abre la ficha del alojamiento en la web de nuestro socio de reservas, con los precios para sus fechas.',
     gettingThereH2: (n: string) => `Cómo llegar a ${n}`,

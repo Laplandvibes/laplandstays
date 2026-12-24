@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Se priser och tillgänglighet',
     secondaryCta: 'Börja med Levi',
     bestTimeLabel: 'Stugor till sportloven bokas i snitt fyra månader i förväg',
-    statsLabel: '5 destinationer · 12+ verifierade ankarboenden',
+    statsLabel: '7 resmål · över 12 namngivna boenden',
     trust: [
       { title: 'Priset för dina datum', body: 'Du ser alltid bokningstjänstens pris för de datum du väljer. Vi skriver inga priser här som blir gamla.' },
       { title: 'Avbokningsvillkor i förväg', body: 'Många boenden kan avbokas gratis fram till ett visst datum. Bokningstjänsten visar villkoren innan du betalar.' },

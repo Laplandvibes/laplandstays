@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Voir prix et disponibilités',
     secondaryCta: 'Commencer par Levi',
     bestTimeLabel: 'Les chalets des vacances scolaires d\'hiver se réservent en moyenne quatre mois à l\'avance',
-    statsLabel: '5 destinations · plus de 12 hébergements piliers vérifiés',
+    statsLabel: '7 destinations · plus de 12 adresses citées',
     trust: [
       { title: 'Le prix pour vos dates', body: "Vous voyez toujours le prix du service de réservation pour les dates choisies. Nous n'affichons pas ici de tarifs vite périmés." },
       { title: "Conditions d'annulation visibles", body: "Dans beaucoup d'établissements, l'annulation est gratuite jusqu'à une date limite. Le service de réservation affiche les conditions avant le paiement." },

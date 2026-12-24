@@ -188,7 +188,7 @@ export default function Transport() {
             <div className="st-paneeli">
               <h3 className="st-valiotsikko mt-0">{ui.noTitle}</h3>
               <ul className="st-pallot st-pallot--sini">{ui.noList.map((l) => <li key={l}>{l}</li>)}</ul>
-              <Vinkki>{ui.studdedTip}</Vinkki>
+              <Vinkki>{sidoLuvut(ui.studdedTip)}</Vinkki>
             </div>
           </div>
         </Osio>

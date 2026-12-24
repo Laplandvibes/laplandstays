@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Preise & Verfügbarkeit ansehen',
     secondaryCta: 'Mit Levi beginnen',
     bestTimeLabel: 'Hütten für die Winterferien werden im Schnitt vier Monate im Voraus gebucht',
-    statsLabel: '5 Reiseziele · 12+ geprüfte Anker-Unterkünfte',
+    statsLabel: '7 Reiseziele · über 12 genannte Unterkünfte',
     trust: [
       { title: 'Der Preis für Ihre Daten', body: 'Sie sehen immer den Preis des Buchungsdienstes für Ihre gewählten Daten. Wir nennen hier keine Preise, die schnell veralten.' },
       { title: 'Stornobedingungen vorab', body: 'Viele Häuser lassen sich bis zu einem Stichtag kostenlos stornieren. Der Buchungsdienst zeigt die Bedingungen vor der Zahlung.' },

@@ -60,7 +60,7 @@ You can also take the night train from Helsinki to Kolari, about an hour from Le
   dayPlan: [
     { day: '01', title: 'Arrive · settle · short ski', body: 'Land at KTT mid-afternoon, transfer to village, pick up rentals at Zero Point. One easy run before sunset to test gear and legs.' },
     { day: '02', title: 'Full ski day · evening sauna', body: 'The lifts open at 09:30. Lunch at Tuikku on top of Levi, down by 15:00 and the sauna at the cabin. Set a northern lights alert before you go to bed.' },
-    { day: '03', title: 'Husky safari + village dinner', body: 'A husky safari in the morning, so book it well in advance. The afternoon in the village and reindeer for dinner at Restaurant Ämmilä. On a clear night, watch for the northern lights from the top of Levi.' },
+    { day: '03', title: 'Husky safari + village dinner', body: 'Start with a husky safari, booked well in advance. Spend the afternoon in the village and have reindeer for dinner at Restaurant Ämmilä. On a clear night, watch for the northern lights from the top of Levi.' },
     { day: '04', title: 'Aurora cabin night · gentle day', body: 'Drive 15 minutes to Utsuvaara and spend the last night in a glass igloo. Sauna and rest during the day, then an early flight home the next morning.' },
   ],
   heroH1: 'Levi Accommodation',
@@ -484,9 +484,9 @@ const ja: DestinationBody = {
     { title: 'ワールドカップ・スラロームの開幕', body: 'FISアルパインスキー・ワールドカップのスラロームは、Levi Blackのコースでシーズンの幕を開けます。大会の週は宿の需要が高まるので、早めに予約しましょう。' },
   ],
   whenToGo: `ハイシーズンは12月から3月で、夜はオーロラを見るのに十分な暗さです。ゲレンデは保存しておいた雪を使って10月から順次オープンし、ハスキーサファリは自然の雪が十分に積もると始まります。
-8月下旬から10月は、ルスカ（紅葉）とシーズン最初のオーロラを、混雑を避けて楽しめます。
+8月下旬から10月は、混雑を避けながら、ルスカ（紅葉）とシーズン最初のオーロラを楽しめます。
 太陽が沈まない5月下旬から7月中旬は、キャビンで過ごす休暇もまったく違ったものになります。`,
-  howToGet: `キッティラ（KTT）へ飛びます。ヘルシンキからは通年、冬はロンドン、パリ、アムステルダム、フランクフルト、チューリッヒからも直行便があります。
+  howToGet: `飛行機でキッティラ（KTT）へ向かいます。ヘルシンキからは通年、冬はロンドン、パリ、アムステルダム、フランクフルト、チューリッヒからも直行便があります。
 レヴィ村は空港から15kmです。バス、タクシー、レンタカーで行けます。
 ヘルシンキから夜行列車でコラリまで行く方法もあります。コラリからレヴィまでは約1時間です。`,
   stayTypes: [
@@ -707,9 +707,9 @@ const zhCN: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '全年都有航班從赫爾辛基飛來，冬季還可從倫敦、巴黎、阿姆斯特丹、法蘭克福和蘇黎世直飛。距萊維村15公里，約15分鐘。' },
-    { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元，約25分鐘。每班定期航班抵達後，巴士才會發車。' },
-    { mode: 'car', label: '計程車或預訂接送', detail: '到村裡約55–90歐元，各家公司價格不同。可以向住宿詢問是否包含接送。' },
-    { mode: 'train', label: '至Kolari的夜班列車', detail: '芬蘭國鐵（VR）的夜車以整間臥鋪包廂出售，59歐元起。從Kolari到萊維約1小時。冬季搭火車前往，是很美的旅行方式。' },
+    { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元，約25分鐘。每班定期航班抵達後都有巴士發車。' },
+    { mode: 'car', label: '計程車或預訂接送', detail: '到村裡約55–90歐元，各家公司價格不同。請向住宿業者確認是否包含接送。' },
+    { mode: 'train', label: '至Kolari的夜班列車', detail: '芬蘭國鐵（VR）夜車的臥鋪包廂以整間出售，59歐元起。從Kolari到萊維約1小時。冬季搭火車前往，是很美的旅行方式。' },
   ],
   carRental: {
     href: CARS_FOR('zh-CN').fromKittila,

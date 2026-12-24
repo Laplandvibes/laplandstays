@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "編輯政策，價格與資訊來源",
-    "description": "價格來自預訂服務與住宿業者，我們不刊登自訂的每晚房價。這裡說明資訊來源、佣金如何運作，以及發現錯誤時我們如何更正。"
+    "description": "價格來自預訂服務與住宿業者，我們不刊登自己的每晚房價。這裡說明資訊來源、佣金如何運作，以及發現錯誤時我們如何更正。"
   },
   "ui": {
     "eyebrow": "編輯",

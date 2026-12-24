@@ -2,12 +2,12 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Redactionele code. Waar prijzen en gegevens vandaan komen",
+    "title": "Redactioneel beleid. Waar prijzen en gegevens vandaan komen",
     "description": "Prijzen komen van de boekingsdiensten en de accommodaties, nooit van ons. Lees hoe wij commissie verdienen en hoe wij fouten herstellen."
   },
   "ui": {
     "eyebrow": "Redactie",
-    "h1": "Redactionele code",
+    "h1": "Redactioneel beleid",
     "intro": "Zo werkt LaplandStays. Hier ziet u waar de prijzen vandaan komen, hoe we onze inkomsten krijgen en wat er gebeurt als er iets niet klopt.",
     "principlesEyebrow": "Vier principes",
     "principlesH2": "Wat u mag verwachten",

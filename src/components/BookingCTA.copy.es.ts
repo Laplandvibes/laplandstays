@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Ver precios y disponibilidad',
     secondaryCta: 'Empezar por Levi',
     bestTimeLabel: 'Las cabañas para las vacaciones escolares de invierno se reservan, de media, cuatro meses antes',
-    statsLabel: '5 destinos · 12+ alojamientos ancla verificados',
+    statsLabel: '7 destinos · más de 12 alojamientos citados',
     trust: [
       { title: 'El precio para sus fechas', body: 'Siempre ve el precio del servicio de reservas para las fechas que elige. Aquí no publicamos precios que se quedan anticuados.' },
       { title: 'Condiciones de cancelación claras', body: 'En muchos alojamientos puede cancelar gratis hasta una fecha límite. El servicio de reservas muestra las condiciones antes del pago.' },

@@ -30,7 +30,7 @@ const articleJsonLd = {
   '@type': 'Article',
   headline: 'Property Types in Finnish Lapland, Aurora Villas, Log Cabins, Ski Chalets, Designer Lodges',
   description:
-    'A guide to the four main accommodation categories in Finnish Lapland: which properties anchor each category, what they cost, and which one suits your trip.',
+    'A guide to the four main types of accommodation in Finnish Lapland, with examples of each type and help in choosing the right one for your trip.',
   author: {
     '@type': 'Person',
     name: 'Vesa Pesola',

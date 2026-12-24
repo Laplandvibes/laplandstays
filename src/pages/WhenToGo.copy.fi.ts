@@ -49,7 +49,7 @@ const copy: PageCopy = {
     seasonCards: [
       { title: 'Revontulet marraskuusta maaliskuuhun', body: 'Pimeintä ja kylmintä. Levin, Ylläksen ja Saariselän korkeudella revontulia näkyy noin joka toisena selkeänä yönä. Varaa lasi-iglu ajoissa, etenkin jouluksi ja uudeksivuodeksi.' },
       { title: 'Hiihtokausi joulukuusta huhtikuuhun', body: 'Levillä lasketaan maailmancupin pujottelu jo marraskuussa. Joulukuusta maaliskuuhun rinteissä ja laduilla on lunta, ja pääsiäisenä kausi on vielä käynnissä. Huhtikuussa lumi sulaa etelästä alkaen, mutta pohjoisen tuntureilla se pysyy.' },
-      { title: 'Keskiyön aurinko toukokuun lopusta heinäkuuhun', body: 'Rovaniemellä aurinko ei laske noin 7.6.–5.7. ja Levillä noin 28.5.–15.7. Revontulia ei silloin näe, mutta mökeissä on tilaa ja hinnat ovat talvea edullisemmat.' },
+      { title: 'Keskiyön aurinko touko–heinäkuussa', body: 'Rovaniemellä aurinko ei laske noin 7.6.–5.7. ja Levillä noin 28.5.–15.7. Revontulia ei silloin näe, mutta mökeissä on tilaa ja hinnat ovat talvea edullisemmat.' },
       { title: 'Ruska elokuun lopusta lokakuun alkuun', body: 'Koivut ja pihlajat muuttuvat keltaisiksi ja punaisiksi. Syyskuussa yöt pimenevät ja revontulet palaavat. Hinnat ovat vielä maltilliset.' },
     ],
   },

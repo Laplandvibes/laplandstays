@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Política editorial. De dónde vienen precios y datos",
-    "description": "Los precios vienen de los servicios de reserva y los alojamientos, no publicamos tarifas propias. Vea cómo ganamos comisión y cómo corregimos errores."
+    "description": "Los precios vienen de los servicios de reserva y los alojamientos, y no publicamos tarifas propias. Vea cómo ganamos comisión y cómo corregimos errores."
   },
   "ui": {
     "eyebrow": "Editorial",

@@ -28,7 +28,7 @@ export const en = {
     findCabinH3: (n: string) => `Find accommodation in ${n}`,
     findCabinLead: 'Compare prices and availability for your dates.',
     checkAvailability: 'Check availability',
-    anchorEyebrow: 'Anchor properties',
+    anchorEyebrow: 'Places to stay',
     whereToStayH2: (n: string) => `Where to stay in ${n}`,
     anchorLead: 'Each name opens the property\'s own page at our booking partner, with prices for your dates.',
     gettingThereH2: (n: string) => `How to get to ${n}`,

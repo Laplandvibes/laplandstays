@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Vedi prezzi e disponibilità',
     secondaryCta: 'Cominciare da Levi',
     bestTimeLabel: 'Gli chalet per le vacanze scolastiche invernali si prenotano in media quattro mesi prima',
-    statsLabel: '5 mete · oltre 12 strutture-ancora verificate',
+    statsLabel: '7 mete · oltre 12 strutture citate',
     trust: [
       { title: 'Il prezzo per le sue date', body: 'Vede sempre il prezzo del servizio di prenotazione per le date scelte. Qui non pubblichiamo tariffe che invecchiano.' },
       { title: 'Condizioni di cancellazione chiare', body: 'In molte strutture può cancellare gratis fino a una data limite. Il servizio di prenotazione mostra le condizioni prima del pagamento.' },

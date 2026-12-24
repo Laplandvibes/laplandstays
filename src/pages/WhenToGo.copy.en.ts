@@ -42,7 +42,7 @@ const copy = {
       { m: 'May', daylight: '17 → 21 h', aurora: 'Effectively none', snow: 'Melts by mid-month, later on the fells', vibe: 'In-between season, the last snow melts', bookingNote: 'Quietest month of the year' },
       { m: 'June', daylight: '24 h midnight sun', aurora: 'Impossible (sun never sets)', snow: 'Only on the fell tops', vibe: 'Midnight sun, hiking and fishing', bookingNote: 'Open availability until midsummer week' },
       { m: 'July', daylight: '24 h then 19 h', aurora: 'Impossible', snow: 'None', vibe: 'Peak summer, mosquitoes inland, beach lakes', bookingNote: 'Domestic Finnish travellers fill cabins' },
-      { m: 'August', daylight: '19 → 15 h', aurora: 'Last week, first windows return', snow: 'None', vibe: 'Late summer, ruska starting late month', bookingNote: 'Open inventory, last calm before aurora season' },
+      { m: 'August', daylight: '19 → 15 h', aurora: 'Last week, first windows return', snow: 'None', vibe: 'Late summer, ruska starting late month', bookingNote: 'Plenty of room, quiet before the northern lights season' },
     ],
     seasonCards: [
       { title: 'Peak aurora, Nov to Mar', body: 'The darkest and coldest time. At the latitude of Levi, Ylläs and Saariselkä the northern lights appear on about every second clear night. Book a glass igloo early, especially for Christmas and New Year.' },

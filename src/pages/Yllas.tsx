@@ -21,7 +21,7 @@ Two small villages, Ylläsjärvi on the south side and Äkäslompolo on the nort
     { title: 'Summer fell hiking', body: 'The hiking trail between Ylläs and Pallas is about 70 km long. It climbs three fells and crosses wide forests in between. In July it is light all night, and in September you see the autumn colours and the northern lights.' },
   ],
   whenToGo: `December to March is full winter. There is plenty of snow, and the northern lights show on clear nights.
-Early April is spring winter. The days are long, the snow is bright and the slopes are still in good condition.
+In early April it is still winter, but with spring sunshine. The days are long, the snow is bright and the slopes are still in good condition.
 September brings the autumn colours. From early summer to mid-July the sun does not set, and you can hike on the fells through the night.`,
   howToGet: `Fly into Kittilä (KTT). From the airport it is about 35 minutes to Ylläsjärvi and about 50 minutes to Äkäslompolo.
 Rovaniemi airport (RVN) also works, about 175 km or two and a half hours by car.
@@ -485,7 +485,7 @@ const ja: DestinationBody = {
   whenToGo: `12月から3月は冬本番です。雪は十分にあり、晴れた夜にはオーロラが見えます。
 4月初めは「kevättalvi（春の冬）」と呼ばれる季節です。日が長く、雪はまぶしく、ゲレンデの状態もまだ良好です。
 9月にはルスカの紅葉が見られます。初夏から7月中旬までは太陽が沈まず、夜通しフェルを歩くこともできます。`,
-  howToGet: `キッティラ（KTT）へ飛びます。空港からユッラスヤルヴィまでは約35分、アカスロンポロまでは約50分です。
+  howToGet: `空路ならキッティラ（KTT）へ。空港からユッラスヤルヴィまでは約35分、アカスロンポロまでは約50分です。
 ロヴァニエミ空港（RVN）も利用できます。車で約175km、2時間半の道のりです。
 鉄道の駅はコラリにあり、40分の距離です。ヘルシンキからの夜行列車には、車も載せられます。`,
   stayTypes: [
@@ -662,7 +662,7 @@ A estação ferroviária de Kolari fica a 40 minutos. O trem noturno de Helsinqu
 }
 
 const zhCN: DestinationBody = {
-  tagline: '芬蘭最長的雪道、兩座小村莊，還有靜謐森林中的小屋。於拉斯適合到拉普蘭尋求寧靜的人。',
+  tagline: '芬蘭最長的雪道、兩座小村莊，還有靜謐森林中的小屋。如果您來拉普蘭是為了尋求寧靜，於拉斯很適合您。',
   description: `於拉斯的垂直落差為464公尺，是芬蘭所有滑雪度假區中最大的，全國最長的下山雪道也在這裡。它位於科拉里境內，在北極圈以北約115公里，緊鄰帕拉斯-於拉斯通圖里國家公園。
 
 兩座小村莊。南面的於拉斯耶爾維和北面的阿卡斯隆波洛。分別坐落在山的兩端。這裡沒有單一的度假村中心：高檔小屋散佈於森林與湖畔之間，使於拉斯贏得了比萊維更安靜、更親近自然的口碑。`,
@@ -685,7 +685,7 @@ const zhCN: DestinationBody = {
 9月可以看到ruska秋色。從初夏到7月中旬太陽不落，整夜都能在山上健行。`,
   howToGet: `搭機前往基蒂萊（KTT）。從機場到於拉斯耶爾維約35分鐘，到阿卡斯隆波洛約50分鐘。
 羅瓦涅米機場（RVN）也可以考慮，開車約175公里，需要兩個半小時。
-科拉里火車站距離40分鐘車程。從赫爾辛基出發的夜車也能託運汽車。`,
+科拉里火車站在40分鐘車程外。從赫爾辛基出發的夜車也能託運汽車。`,
   stayTypes: [
     '山間林坡上的原木小屋。可住4–8人，柴燒桑拿、壁爐，常配熱水浴缸。',
     '阿卡斯隆波洛與Kesänkijärvi湖畔的別墅。私人湖岸，冬季備有冰洞游泳。',
@@ -707,7 +707,7 @@ const zhCN: DestinationBody = {
   transport: [
     { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '與萊維共用同一座機場。到阿卡斯隆波洛50公里，約50分鐘。到於拉斯耶爾維35公里，約35分鐘。' },
     { mode: 'bus', label: '至於拉斯的KTT機場巴士', detail: '單程22–26歐元 · 50分鐘 · 銜接冬季航班。' },
-    { mode: 'train', label: '至科拉里的夜班列車', detail: '芬蘭國鐵（VR）的夜車以整間臥鋪包廂出售，59歐元起。從科拉里到於拉斯35公里，可搭巴士或計程車。' },
+    { mode: 'train', label: '至科拉里的夜班列車', detail: '芬蘭國鐵（VR）夜車的臥鋪包廂以整間出售，59歐元起。從科拉里到於拉斯35公里，可搭巴士或計程車。' },
     { mode: 'car', label: 'KTT計程車', detail: '到於拉斯耶爾維約100–120歐元，到阿卡斯隆波洛約140–150歐元。一至四人價格相同。' },
   ],
   carRental: {

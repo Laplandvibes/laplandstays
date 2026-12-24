@@ -7,7 +7,7 @@ const copy: Copy = {
     primaryCta: 'Ver preços e disponibilidade',
     secondaryCta: 'Começar por Levi',
     bestTimeLabel: 'As cabanas para as férias escolares de inverno são reservadas, em média, quatro meses antes',
-    statsLabel: '5 destinos · 12+ hospedagens-âncora verificadas',
+    statsLabel: '7 destinos · mais de 12 hospedagens citadas',
     trust: [
       { title: 'O preço para as suas datas', body: 'Você sempre vê o preço do serviço de reservas para as datas que escolher. Não publicamos aqui preços que ficam desatualizados.' },
       { title: 'Regras de cancelamento claras', body: 'Em muitas hospedagens dá para cancelar grátis até uma data limite. O serviço de reservas mostra as regras antes do pagamento.' },
