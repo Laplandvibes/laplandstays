@@ -37,7 +37,7 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Waar wij eerst zoeken',
     partnerH2: 'Huisjes zoeken bij Lomarengas',
-    partnerBody: 'Lomarengas is een Finse verhuurorganisatie met meer dan 8.000 vakantiehuizen door het hele land, van skichalets bij de pistes van Levi tot huisjes aan een meer in het hoge noorden. De advertenties tonen foto’s, exacte locaties en prijzen per week, en bij elk huisje staat wat is inbegrepen.',
+    partnerBody: 'Lomarengas is een Finse verhuurorganisatie met meer dan 4.400 vakantiehuizen door het hele land, van skichalets bij de pistes van Levi tot huisjes aan een meer in het hoge noorden. De advertenties tonen foto’s, exacte locaties en prijzen per week, en bij elk huisje staat wat is inbegrepen.',
     partnerNote: 'De links hieronder leiden naar lomarengas.fi, waar het zoeken, de prijzen en de boeking via Lomarengas lopen. Boekt u via deze links, dan ontvangt LaplandStays een vaste commissie zonder extra kosten voor u.',
     partnerCta: 'Bekijk Lapland-huisjes',
 
@@ -52,7 +52,7 @@ const copy: PageCopy = {
         bullets: [
           'Ideaal voor: eerste bezoekers en groepen die restaurants en nachtleven dicht bij het huisje willen',
           'Dorpsvoorzieningen op loopafstand van de dichtstbijzijnde huisjesgebieden',
-          'De luchthaven van Kittilä ligt op zo’n 15 minuten, de makkelijkste transfer van Lapland',
+          'De luchthaven van Kittilä ligt op zo’n 15 minuten, de kortste transfer van deze vier',
         ],
         note: '',
         cta: 'Levi-huisjes · Lomarengas',
@@ -71,11 +71,11 @@ const copy: PageCopy = {
       },
       {
         name: 'Ruka',
-        tagline: 'Het werkpaard van het vroege seizoen',
+        tagline: 'Het seizoen begint in oktober',
         body: 'Ruka opent in oktober en er wordt geskied tot in mei, een van de langste seizoenen van Finland, en het compacte pistedorp houdt alles dichtbij. Onder de fjäll is het merengebied van Kuusamo klassiek huisjesterrein, met het nationaal park Oulanka en het wandelpad Karhunkierros in de buurt voor de dagen zonder ski’s.',
         bullets: [
           'Ideaal voor: skiën vroeg en laat in het seizoen, ruska-herfstwandelingen en vissers',
-          'De luchthaven van Kuusamo ligt op zo’n 25 minuten van de pistes',
+          'De luchthaven van Kuusamo ligt op zo’n 30 minuten van de pistes',
           'Enorme keuze aan huisjes aan het water op het platteland rond Kuusamo',
         ],
         note: 'Strikt genomen ligt Ruka in Kuusamo, net ten zuiden van de administratieve grens van Lapland. De sneeuw lijkt het niets uit te maken, en de huisjeshuurders ook niet.',
@@ -84,10 +84,10 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'De noorderlichtbasis van het hoge noorden',
-        body: 'De noordelijkste van de grote vier, op ongeveer 68°N, waarmee u onder het noorderlichtovaal zit: in een heldere nacht zijn de kansen hier simpelweg beter. Het dorp is compact, het nationaal park Urho Kekkonen begint erachter en de fjälls rollen honderd kilometer naar het oosten zonder iets door mensen gebouwd in zicht.',
+        body: 'De noordelijkste van de vier, op ongeveer 68°N. Het noorderlicht verschijnt er in ongeveer een op de twee heldere nachten, even vaak als in Levi en Ylläs en ongeveer twee keer zo vaak als in Kuusamo. Het dorp is compact, en het nationaal park Urho Kekkonen begint er meteen achter. Naar het oosten gaan de fjälls tientallen kilometers door zonder één weg.',
         bullets: [
           'Ideaal voor: noorderlichtjagers, sneeuwschoen- en wildernisliefhebbers, tweede bezoeken',
-          'De luchthaven van Ivalo ligt op zo’n 30 minuten',
+          'De luchthaven van Ivalo ligt op zo’n 25 minuten',
           'De top van Kaunispää en de langste sleebaan van Finland liggen direct boven het dorp',
         ],
         note: '',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Wanneer u uw huisjesweek plant',
     seasonLead: 'Er is geen verkeerd seizoen voor een mökki, alleen verschillende:',
     seasons: [
-      { period: 'December tot maart', body: 'Volle winter: pistes open, loipes gespoord en het noorderlichtseizoen op zijn hoogtepunt. De grootste vraag naar huisjes, dus hoe eerder u boekt, hoe beter de keuze.' },
+      { period: 'December tot maart', body: 'Volop winter. In december gaan pistes en loipes nog open, afhankelijk van de sneeuw, en de nachten zijn donker voor het noorderlicht. Huisjes zijn erg gewild, dus boek vroeg als u keuze wilt hebben.' },
       { period: 'April', body: 'Voorjaarsskiën: lange dagen, stevige sneeuw en zonnebrilweer op het terras. De lokale bevolking noemt het het best bewaarde geheim van het skijaar.' },
       { period: 'Juni tot augustus', body: 'Zomerlicht: wandelen, vissen en zwemmen vanaf de steiger van het huisje. De middernachtzon duurt tot half juli en de avonden blijven tot ver in augustus licht. Huisjes aan het meer zijn op hun best.' },
       { period: 'September tot oktober', body: 'Ruska, het herfstkleurenseizoen: de fjälls kleuren rood en goud, de lucht is scherp en het eerste noorderlicht keert terug aan de donkere hemel.' },
@@ -134,7 +134,7 @@ const copy: PageCopy = {
       eyebrow: 'Vrije huisjes in de skigebieden',
       h2: 'Uw eigen huisje, uw eigen sauna, de hele week',
       lead: 'Blokhutten en appartementen aan de piste met ruimte voor de hele groep. De selectie wordt dagelijks bijgewerkt uit het Lomarengas-aanbod; open een hut om de vrije weken en de prijs voor uw week te zien.',
-      weekFrom: 'week vanaf {price} €',
+      weekFrom: 'week vanaf € {price}',
       guestsLabel: 'personen',
       bedroomsLabel: 'slaapkamers',
       sizeLabel: 'oppervlakte',

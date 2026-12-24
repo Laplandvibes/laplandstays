@@ -82,6 +82,15 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Katsottu isona ja valmiina: horisontti suora, ei ihmisiä eikä kylttejä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±10 min sisällä. Sama laituri näkyy kausi-keskiyo-kortissa (eri aika ja valo).",
     },
   },
+  'alue-kemijarvi-talvi': {
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Kemijärvi" },
+    receipt: {
+      source: "LaplandVibes (oma kuva)", id: "own:IMG_5399", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-16",
+      retrieved: '2026-12-24', priceEur: 0, changes: "Rajaus 16:9 (y 0,125-0,875), puhelin 960x837; koot 2560, 1920, 768 ja puhelin. Ei sävymuutoksia, EXIF pois.",
+      checks: "Lisätty 24.12.2026 vapaiden kuvien haun yhteydessä, koska vapaata talvikuvaa Kemijärveltä ei löytynyt. Lähde Juuson kuvarekisteristä (JUUSO-KUVAKAYTTO.md): otettu 16.10.2026 klo 22.07, paikka kansion mukaan Kemijärvi, täysi käyttöoikeus, rekisterissä käyttämätön. Katsottu isona ja 100 %: ei ihmisiä, ei luettavia kylttejä; yökuva puhelimella, joten valot ovat hieman pehmeitä ja taivas rakeinen. Saman illan IMG_5392 (klo 21.57) on apin etusivulla, eri näkymä ja 10 minuuttia aiemmin. EI LUNTA: avain on talvi, mutta kuva on lokakuulta, joten älä kirjoita talvea tai lunta. claim check VAPAA ja VARATTU 24.12.2026. JUUSO-KUVAKAYTTO.md:n riviä en ole merkinnyt.",
+    },
+  },
   'alue-posio': {
     partnerCredit: 'LaplandVibes',
     place: { latin: "Livojärvi, Posio" },
@@ -186,6 +195,14 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "LaplandVibes (oma kuva)", id: "own:20261012_192815", url: "", license: "oma", author: "LaplandVibes", date: "2026-10-12",
       retrieved: '2026-12-24', priceEur: 0, changes: "Rajaus 2900x1933 (3:2), x 700-3600, y 319-2252; koot 1200x800 ja 400x267. Ei sävymuutoksia, EXIF pois.",
       checks: "Katsottu isona ja valmiina: siisti, ei ihmisiä eikä kylttejä. claim check VAPAA ja VARATTU 24.12.2026. Ei käytettyjä ruutuja ±15 min sisällä. Kuva on kumppanimme Visit Inarin mökistä: älä liitä sitä toisen majoituksen tietoihin.",
+    },
+  },
+  'mukavuus-palju': {
+    place: { latin: "Karjalohja, Lohja (ei Lappi)" },
+    receipt: {
+      source: "Unsplash", id: "DMV8OT6YzQM", url: "https://unsplash.com/photos/a-small-cabin-with-a-hot-tub-in-the-snow-DMV8OT6YzQM", license: "Unsplash License", author: "Artturi Jalli", date: "julkaistu 2022-03-12",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu 12.3.2022, kuvaajan oma kuvaus 'Traditional beautiful rental cottage, Villa Valosa in Finland', paikka Karjalohja, Suomi (60.24, 23.72), kuvaaja asuu Suomessa, kamera iPhone 12 mini. Kuva on Etelä-Suomesta, ei Lapista: kortissa tai kuvatekstissä ei saa väittää Lappia eikä tiettyä majoituskohdetta. Alkuperäinen 4032 x 3024 katsottu isona ja 100 %: ikkunan takana kaksi pientä hahmoa, kasvot eivät erotu, auton kilpeä ei näy. Polttopuusäkki ja laidat rajattu pois. Omaa kuvaa ei ollut (LUETTELO-OMAT: puuttuu). claim: VAPAA, varattu.",
     },
   },
   'iglut-hero': {
@@ -301,14 +318,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), kuvaajan oma kuvaus 'Bike to ski trip in Ylläs area, Finland', paikka Ylläsjärvi, Finland, kuvaaja asuu Suomessa, kamera Sony ILCE-7M4, 1/1600 s, f/4,5, ISO 50. Julkaistu 2023, mutta kamera- ja paikkatiedot ovat sivulla. Alkuperäinen 6544 x 4363 katsottu isona ja 100 %: etualan hiihtäjä (kasvot osin näkyvissä) ja kaksi muuta hiihtäjää on rajattu kokonaan pois. Tunturin nimeä kuvaaja ei kerro. claim: VAPAA, varattu.",
     },
   },
-  'rovaniemi-joulupukki': {
-    place: { latin: "Joulupukin Pajakylä, napapiiri, Rovaniemi" },
-    receipt: {
-      source: "Unsplash", id: "h0dtzZLRJBs", url: "https://unsplash.com/photos/brown-wooden-bench-on-snow-covered-ground-h0dtzZLRJBs", license: "Unsplash License", author: "66 north", date: "julkaistu 2020-05-09",
-      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
-      checks: "Tietokoneen yläkuva (768, 1920 ja 2560), SAMA valokuva kuin avaimella rovaniemi-pajakyla, josta käytetään vain puhelinversiota: kaksi rajausta samasta kuvasta samalle paikalle, ei kahta eri käyttöä. Rajaus x 0,452-1,0, y 0,205-0,667 (3420 x 1923 px): iso mökki on kokonaan pois, vasempaan reunaan jää vain puunrunko. Pieni mökki on kuvan yläosassa kohdassa x noin 38-51 %, lyhdyt alareunassa vasemmalla ja keskellä, oikealla puolella on lumista metsää ja riukuaitaa, ei rakennusta. Pieni mökki ei ole valaistu. Kuvan tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), paikka Napapiiri, Rovaniemi, Finland (66.5440, 25.8443), kamera Canon EOS 6D Mark II. Vapaata kuvaa, jossa Pajakylän rakennus olisi oikealla puoliskolla, ei löytynyt: omat talvikuvat 30.11.2026 ovat enintään 1600 px leveitä ja videot 576 px, ja vapaat päärakennuskuvat ovat VARATTU muille sivustoille. claim: varattu avaimen rovaniemi-pajakyla yhteydessä.",
-    },
-  },
   'rovaniemi-pajakyla': {
     place: { latin: "Joulupukin Pajakylä, napapiiri, Rovaniemi" },
     receipt: {
@@ -388,6 +397,23 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       source: "Wikimedia Commons", id: "Riisitunturi, Finland - 49651957241.jpg", url: "https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49651957241.jpg", license: "CC BY 2.0", author: "Ninara", date: "2020-02-20",
       retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
       checks: "Commonsin rajapinnasta luettu 24.12.2026: CC BY 2.0, tekijä Ninara, kuvattu 20.2.2020 klo 16.00, kuvaus 'Posio, Lapland', luokat Riisitunturi National Park ja February 2020 in Lapland, Finland, Flickr-lisenssi tarkistettu (FlickreviewR 2), kamera Canon EOS 5D Mark IV. Alkuperäinen 4939 x 3036 katsottu isona: ei ihmisiä eikä kylttejä. Hubissa on saman kuvaajan muita Riisitunturin kuvia, tämä näkymä ei ole muualla. claim: VAPAA, varattu.",
+    },
+  },
+  'alue-kittila-talvi': {
+    credit: { author: "Juha Kinnunen", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Lainio_tunturi_(49687498277).jpg" },
+    place: { latin: "Lainiotunturi, Kittilä" },
+    receipt: {
+      source: "Wikimedia Commons", id: "Lainio tunturi (49687498277).jpg", url: "https://commons.wikimedia.org/wiki/File:Lainio_tunturi_(49687498277).jpg", license: "CC BY 2.0", author: "Juha Kinnunen", date: "2020-03-20",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Commonsin rajapinnasta luettu 24.12.2026: CC BY 2.0, tekijä Juha Kinnunen, kuvattu 20.3.2020 klo 14.12, kuvaajan nimi kuvalle 'Lainio tunturi', luokka Lainiotunturi, Flickr-lisenssi tarkistettu (FlickreviewR 2), kamera Nikon D750. Tiedosto sama kuin Commonsissa (sha1 täsmää). Kunta: Lainiotunturin huippu (67.642, 24.293) on OpenStreetMapin mukaan Kittilän kunnassa, tunturin rinne ulottuu myös Muonion puolelle. Kuvauspaikkaa ei ole kerrottu, se voi olla Kolarin puolella. Alkuperäinen panoraama 20946 x 5890 purettu puolikokona, siitä rajattu 16:9-osa (noin x 0,205-0,70), katsottu isona ja 100 %: erittäin terävä, ei ihmisiä, ei kylttejä. claim: VAPAA, varattu.",
+    },
+  },
+  'alue-sodankyla-talvi': {
+    place: { latin: "Sodankylä" },
+    receipt: {
+      source: "Unsplash", id: "5cBwhll98Nk", url: "https://unsplash.com/photos/green-trees-covered-with-snow-under-blue-sky-during-night-time-5cBwhll98Nk", license: "Unsplash License", author: "Stas Haas", date: "julkaistu 2020-02-12",
+      retrieved: '2026-12-24', priceEur: 0, changes: "rajattu ja pienennetty",
+      checks: "Unsplashin kuvasivun tiedot luettu 24.12.2026: ilmainen kuva (ei Plus), julkaistu 12.2.2020, kuvaajan oma kuvaus ja paikka 'Sodankylä, Finnland' (67.416, 26.589, kunnan keskipiste), kamera Canon EOS 6D, 30 s, f/3,5, ISO 100. Tarkempaa paikkaa kunnan sisällä ei ole kerrottu, joten kylää tai tunturia ei saa nimetä. Alkuperäinen 5472 x 3648 katsottu isona ja 100 %: ei ihmisiä eikä kylttejä, etualan lumi on epätarkka. Rakennuksen käyttöä ei tiedetä. claim: VAPAA, varattu.",
     },
   },
   'ruka-talvi': {

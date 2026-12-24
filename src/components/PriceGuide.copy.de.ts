@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: 'Glasiglus',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: 'Glasiglus finden',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Schnee- & Eishotels',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Schneehotels finden',
     },
     {
       name: 'Wildnis-Lodges',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: 'Wildnis-Lodges finden',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: 'Buchungstipp.',
-    pre: 'Glasiglus in Kakslauttanen und Levin Iglut sind für die Polarlicht-Hauptsaison (November – März) ',
-    strong: '8–12 Monate im Voraus',
-    post: ' ausgebucht. Wenn eines davon der Anker Ihrer Reise ist, reservieren Sie es zuerst und planen Sie den Rest der Reise um dieses Datum herum.',
+    pre: 'Die beliebtesten Wochen in Kakslauttanen und bei Levin Iglut ',
+    strong: 'sind zuerst ausgebucht',
+    post: '. Wenn Sie im Winter in einem Iglu schlafen möchten, buchen Sie es vor dem Rest der Reise.',
   },
 }
 

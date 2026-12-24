@@ -9,7 +9,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Levi cabins and holiday homes on one page. Log cabins, ski-in apartments and villas in Sirkka and Kittilä with guests, bedrooms and size.',
       },
       h1: 'Levi cabins',
-      intro: 'Lomarengas lists {count} rental cabins around Levi, from Sirkka village to Kittilä: log cabins on the fell slopes, ski-in apartments next to the lifts and large villas for a whole group. Every card shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
+      intro: 'Lomarengas lists {count} rental cabins around Levi, from Sirkka village to Kittilä, with log cabins on the fell slopes, ski-in apartments next to the lifts and large villas for a whole group. Every card shows guests, bedrooms, size and star rating. The weekly price and free weeks are on Lomarengas.',
     },
     yllas: {
       seo: {
@@ -17,7 +17,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Ylläs cabins and holiday homes. Log cabins, lakeside cabins and ski-in apartments in Äkäslompolo and Ylläsjärvi with guests, bedrooms and size.',
       },
       h1: 'Ylläs cabins',
-      intro: 'Lomarengas lists {count} rental cabins around Ylläs and its two villages: Äkäslompolo on the north side of the fell and Ylläsjärvi by the southern slopes. Log cabins on forest slopes, lakeside cabins and ski-in apartments. Every card shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
+      intro: 'Lomarengas lists {count} rental cabins around Ylläs and its two villages, Äkäslompolo on the north side of the fell and Ylläsjärvi by the southern slopes. There are log cabins on forest slopes, lakeside cabins and ski-in apartments. Every card shows guests, bedrooms, size and star rating. The weekly price and free weeks are on Lomarengas.',
       split: {
         nearH2: 'In and around Äkäslompolo and Ylläsjärvi',
         nearNote: 'Cabins up to 10 km from Äkäslompolo or Ylläsjärvi.',
@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Saariselkä cabins and holiday homes. Log cabins and apartments around the village and towards Kakslauttanen with guests, bedrooms and size.',
       },
       h1: 'Saariselkä cabins',
-      intro: 'Lomarengas lists {count} rental cabins around Saariselkä and Kaunispää, on the edge of Urho Kekkonen National Park. It is the northernmost of the four ski resorts, so the aurora nights are darkest here. Every card shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
+      intro: 'Lomarengas lists {count} rental cabins around Saariselkä and Kaunispää, on the edge of Urho Kekkonen National Park. It is the northernmost of the four ski resorts, so the aurora nights are darkest here. Every card shows guests, bedrooms, size and star rating. The weekly price and free weeks are on Lomarengas.',
       split: {
         nearH2: 'In and around Saariselkä',
         nearNote: 'Cabins in Saariselkä village and up to 10 km from it.',
@@ -59,7 +59,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Pyhätunturi and Luosto cabins and holiday homes in Pelkosenniemi, Sodankylä and Kemijärvi with guests, bedrooms and size. Booking on Lomarengas.',
       },
       h1: 'Pyhä and Luosto cabins',
-      intro: 'Lomarengas lists {count} rental cabins between the two fells of Pyhä and Luosto, next to Pyhä-Luosto National Park. A quieter alternative to Levi and Ruka, and under two hours from Rovaniemi airport. Every card shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
+      intro: 'Lomarengas lists {count} rental cabins between the two fells of Pyhä and Luosto, next to Pyhä-Luosto National Park. It is a quieter alternative to Levi and Ruka, and under two hours from Rovaniemi airport. Every card shows guests, bedrooms, size and star rating. The weekly price and free weeks are on Lomarengas.',
     },
     rovaniemi: {
       seo: {

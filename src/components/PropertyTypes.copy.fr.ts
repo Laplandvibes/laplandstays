@@ -19,12 +19,12 @@ const copy: Copy = {
       {
         title: 'Chalets ski-in & hôtels de Laponie',
         short: 'Réveillez-vous sur la piste.',
-        body: "Chalets ski-in et appartements Lapland Hotels à Levi, Ylläs et Pyhä, sortez, chaussez vos skis, partez. Restaurants à pied, safaris au départ de l'hôtel.",
+        body: "Chalets et appartements dans les stations de ski de Levi, Ylläs et Pyhä. Depuis certains, vous rejoignez la piste skis aux pieds, et les restaurants sont tout près.",
       },
       {
         title: 'Cabanes arctiques & lodges design',
         short: 'Luxe discret en pleine nature.',
-        body: "Hébergement de luxe en Laponie avec une vraie conviction architecturale, Arctic TreeHouse Hotel, Muotka Wilderness Lodge et Nellim. Lignes épurées, bois chaleureux, vues panoramiques sur les fjälls.",
+        body: "Arctic TreeHouse Hotel, Wilderness Hotel Muotka et Wilderness Hotel Nellim ont été conçus en fonction du paysage. Beaucoup de bois, de grandes fenêtres et la forêt tout autour.",
       },
     ],
   }

@@ -19,12 +19,12 @@ const copy: Copy = {
       {
         title: '스키 인 샬레 & 라플란드 호텔',
         short: '슬로프 옆에서 깨어나세요.',
-        body: 'Levi, Ylläs, Pyhä의 스키 인 샬레와 Lapland Hotels 아파트먼트. 문을 열고 클릭, 출발. 도보 거리의 레스토랑, 문 앞까지 오는 사파리 픽업.',
+        body: '레비, 윌래스, 퓌해 스키장의 캐빈과 아파트입니다. 일부 숙소에서는 스키를 신고 바로 슬로프로 나갈 수 있고, 레스토랑도 가깝습니다.',
       },
       {
         title: '북극 트리하우스 & 디자이너 로지',
         short: '광야 속 조용한 럭셔리.',
-        body: '건축적 신념을 갖춘 라플란드 럭셔리 숙소. Arctic TreeHouse Hotel, Muotka Wilderness Lodge, Nellim. 깔끔한 선, 따뜻한 나무, 봉우리 파노라마 전망.',
+        body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka, Wilderness Hotel Nellim은 풍경을 살려 설계한 숙소입니다. 나무를 넉넉히 쓰고, 창은 크고, 주변은 숲입니다.',
       },
     ],
   }

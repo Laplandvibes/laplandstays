@@ -3,10 +3,10 @@ import type { Copy } from './BookingCTA.copy.types'
 const copy: Copy = {
     eyebrow: 'Klaar wanneer u dat bent',
     h2: 'Het noorderlicht wacht niet',
-    lead: 'Glasiglo\'s in Kakslauttanen en Levin Iglut zijn 8–12 maanden van tevoren volgeboekt. Noorderlichtcabins lopen vier tot zes maanden vóór de seizoenspiek vol. Begin nu met zoeken en zet uw data vast op een platform dat u al vertrouwt.',
+    lead: 'Er is een beperkt aantal glazen iglo\'s en noorderlichthuisjes, en de weken rond Kerst, Nieuwjaar en de voorjaarsvakantie raken het eerst vol. Bekijk nu de vrije data.',
     primaryCta: 'Prijzen en beschikbaarheid bekijken',
     secondaryCta: 'Begin met Levi',
-    bestTimeLabel: 'Beste boekmoment: late zomer voor de volgende winter',
+    bestTimeLabel: 'Huisjes voor de voorjaarsvakantie worden gemiddeld vier maanden vooruit geboekt',
     statsLabel: '5 bestemmingen · 12+ geverifieerde anker-accommodaties',
     trust: [
       { title: 'De prijs voor uw data', body: 'U ziet altijd de prijs van de boekingsdienst voor de data die u kiest. We zetten hier geen prijzen neer die verouderen.' },
@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Vraag het voor u boekt', body: 'Twijfelt u welke accommodatie bij u past? Mail naar info@laplandvibes.com. We antwoorden meestal dezelfde dag.' },
     ],
     seasonAnchors: [
-      { label: 'Glasiglo\'s', value: '8–12 mnd. vooruit boeken', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Glasiglo\'s', value: 'Boek op tijd', sub: 'Kakslauttanen / Levin Iglut' },
       { label: 'Noorderlichtcabins', value: '4 bestemmingen', sub: '' },
       { label: 'Lapland-hotels', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

@@ -2,27 +2,27 @@ import DestinationPage, { type DestinationBody } from '../components/Destination
 import { HOTEL_SEARCH_FOR, CARS_FOR } from '../lib/affiliate'
 
 const en: DestinationBody = {
-  tagline: "Sámi capital, Finland's third-largest lake, and the most remote cabins in Finnish Lapland.",
-  description: `Inari is the capital of Finnish Sámi culture and the largest municipality in Finland by area. Lake Inari, Inarijärvi, is 1,040 km² dotted with 3,000 islands, the third-largest lake in the country and one of the clearest bodies of water in Europe.
+  tagline: "The heart of Sámi culture, one of Finland’s largest lakes, and cabins with no neighbours in sight.",
+  description: `Inari is the centre of Sámi culture in Finland and the country’s largest municipality by area. Lake Inari is one of Finland’s largest lakes. It covers 1,083 square kilometres and has more than 3,300 islands.
 
-This is the deep north. Cabins here are genuinely remote: a ten-minute drive from the village can put you on a shore with no other lights visible for 180° of horizon. The Siida museum in Inari village anchors Sámi heritage, and the surrounding wilderness reaches into the tundra plateaus of the Utsjoki border.`,
+The cabins are genuinely remote. A ten-minute drive from the village can take you to a shore where you do not see a single light. The Sámi museum Siida is in the village, and to the north the landscape opens into treeless fell towards Utsjoki.`,
   facts: [
-    { label: 'Lake size', value: '1,040 km²' },
-    { label: 'Islands in Lake Inari', value: '3,000' },
+    { label: 'Lake size', value: '1,083 km²' },
+    { label: 'Islands in Lake Inari', value: '3,318' },
     { label: 'Sámi museum', value: 'Siida' },
     { label: 'Nearest airport', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Lake Inari exclusivity', body: 'Properties on the lake shore are far apart by design. Private docks, ice-fishing holes in winter, summer boat cruises past the sacred island Ukonkivi (landings are no longer permitted).' },
-    { title: 'Siida Sámi museum and nature centre', body: 'One of the best introductions to Sámi culture in the Nordic countries, indigenous history, language and the ecology of Sápmi, all in one building.' },
-    { title: 'Aurora over open water', body: 'The lake shore gives a rare 180° unobstructed sky. In winter, aurora reflections on the frozen surface make viewing unusually dramatic.' },
+    { title: 'Your own shore on Lake Inari', body: 'The cabins and hotels on the shore are far apart. In winter you fish through the ice, and in summer boats take you past the sacred island of Ukonkivi. Landing on the island is no longer allowed.' },
+    { title: 'Siida Sámi museum and nature centre', body: 'European Museum of the Year 2024. Under one roof you learn about Sámi history, languages and northern nature.' },
+    { title: 'Northern lights above the lake', body: 'From the shore you see the sky from one horizon to the other. In autumn the northern lights reflect in the water, and in winter they light up the ice.' },
     { title: 'Sámi food traditions', body: 'Local kitchens serve poronkäristys (sautéed reindeer), cold-smoked Arctic char, cloudberry desserts, ingredients from the land around you.' },
-    { title: 'Tundra fjäll hiking', body: 'North of Inari the treeline thins into open Lapland fell. Summer hiking across Kevo and Utsjoki is as remote as Europe gets.' },
-    { title: 'Winter husky and snowmobile access', body: 'Kennels around Inari run lake-ice sled routes on frozen Inarijärvi, wide open, no trees, unusually fast and silent.' },
+    { title: 'Hiking on the open fells', body: 'North of Inari the forest thins out into open fell. On the trails of Kevo and Utsjoki you can have the landscape to yourself even in summer.' },
+    { title: 'Winter husky and snowmobile access', body: 'In winter there are husky and snowmobile trips out on the ice of Lake Inari. Out in the open you can see a long way.' },
   ],
-  whenToGo: `Late September – early April is aurora season; at this latitude the aurora oval regularly sits directly overhead.
-Late May – late July is midnight sun: the sun never sets for roughly two months.
-Early September brings the short, intense ruska (autumn colour), reds and oranges across the fjäll.`,
+  whenToGo: `You can see the northern lights from late August to early April. On a clear night they are often straight overhead.
+From late May to late July the sun does not set at all.
+In early September the fells turn red and orange with the autumn colours.`,
   howToGet: `Fly into Ivalo (IVL), 40 min transfer. Direct Helsinki – Ivalo daily, seasonal charter routes from UK and Central Europe.
 Rent a car, the best cabins are on lake-shore side-roads and require private transport.
 For extended wilderness trips, the road continues to Utsjoki and the Norwegian border.`,
@@ -30,7 +30,7 @@ For extended wilderness trips, the road continues to Utsjoki and the Norwegian b
     'Lakeside log cabins on Inarijärvi, 4–6 guests, private shore, wood-fired sauna, ice-fishing gear.',
     'Remote wilderness villas, off-grid-feel with full comfort, hours of untouched forest in every direction.',
     'Sámi-family-run cabins, small, personal, often with reindeer-herding heritage and on-site storytelling.',
-    'Aurora glass retreats north of Inari village, designed specifically for sky viewing at high latitude.',
+    'Glass-roofed rooms and cabins around Inari and Ivalo. You watch the sky from your bed.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Gateway to UKK wilderness, 50 min south.' },
@@ -39,14 +39,14 @@ For extended wilderness trips, the road continues to Utsjoki and the Norwegian b
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'On the quiet eastern shore of Lake Inari, far from village lights. Fishing, saunas and aurora trips out on the lake ice.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '20 min from Ivalo airport, glass-roofed cabins, aurora wake-up service.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Architect-designed all-suite lodge between Inari and Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '15 minutes from Ivalo airport. Glass-roofed cabins, with northern lights alerts through an app.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'South of Saariselkä, about 45 minutes from Ivalo airport. Rooms, log cabins and glass-roofed Aurora Cabins.' },
     { name: 'All Inari accommodation', href: HOTEL_SEARCH_FOR('en').inari, sid: 'destination_inari_all_search', note: 'Browse Inari properties on Sembo or Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'From Ivalo Airport (IVL)', detail: 'Direct flights from Helsinki year-round; seasonal winter routes from e.g. London Gatwick and Paris. 50 km / 40 min north to Inari village.' },
     { mode: 'bus', label: 'Airport transfer to Inari', detail: 'Pre-booked charter or taxi from IVL (~40 min). The walk-on airport bus only runs towards Saariselkä.' },
-    { mode: 'car', label: 'Taxi or pre-booked transfer', detail: '€60–80 from IVL to Inari village. Most premium properties offer private transfer.' },
+    { mode: 'car', label: 'Taxi or pre-booked transfer', detail: 'About €130–140 from Ivalo airport to Inari village. A shared transfer is cheaper for one person, but you need to book it in advance.' },
     { mode: 'car', label: 'Drive from Saariselkä', detail: '50 min along E75. Easy day-trip if your base is Saariselkä, many travellers split nights.' },
   ],
   carRental: {
@@ -57,8 +57,8 @@ For extended wilderness trips, the road continues to Utsjoki and the Norwegian b
   },
   dayPlan: [
     { day: '01', title: 'Land · lakeside cabin', body: 'IVL midday flight, drive north to Inari village or further to Nellim. Settle, sauna, lake-edge walk. The Inari quiet sets in by hour two.' },
-    { day: '02', title: 'Sámi culture · Siida museum', body: 'Morning at Siida (the indigenous Sámi museum, the most complete Sámi collection in the Nordics). Lunch in Inari village. Afternoon ice-fishing or a guided forest walk.' },
-    { day: '03', title: 'Lake Inari by snowmobile', body: 'Head out onto frozen Inarijärvi by snowmobile with a guide, open ice with the sacred island Ukonkivi on the horizon (the island itself is off-limits). Dark by 14:30 in winter, back at the cabin for the long aurora window.' },
+    { day: '02', title: 'Sámi culture · Siida museum', body: 'The morning at the Sámi museum Siida and lunch in Inari village. In the afternoon, ice fishing or a guided walk in the forest.' },
+    { day: '03', title: 'Lake Inari by snowmobile', body: 'Head out onto the lake ice with a guide. The sacred island of Ukonkivi is on the horizon, but nobody lands there. In midwinter it gets dark in the afternoon, so you are back at the cabin in good time for the northern lights.' },
     { day: '04', title: 'Slow departure', body: 'Reindeer farm visit, last sauna, drive back to IVL. Extend by 2 days if you can, Inari rewards slow.' },
   ],
   heroH1: 'Inari Accommodation',
@@ -67,19 +67,19 @@ For extended wilderness trips, the road continues to Utsjoki and the Norwegian b
 }
 
 const fi: DestinationBody = {
-  tagline: 'Saamelaiskulttuurin keskus, Suomen kolmanneksi suurin järvi ja mökkejä, joista ei näy naapuria.',
-  description: `Inari on saamelaiskulttuurin keskus ja pinta-alaltaan Suomen suurin kunta. Inarijärvi on Suomen kolmanneksi suurin järvi, 1 040 neliökilometriä, ja siinä on yli 3 000 saarta.
+  tagline: 'Saamelaiskulttuurin keskus, yksi Suomen suurimmista järvistä ja mökkejä, joista ei näy naapuria.',
+  description: `Inari on saamelaiskulttuurin keskus ja pinta-alaltaan Suomen suurin kunta. Inarijärvi on yksi Suomen suurimmista järvistä. Sen pinta-ala on 1 083 neliökilometriä, ja siinä on yli 3 300 saarta.
 
-Mökit ovat aidosti syrjässä. Kymmenen minuutin ajon päässä kylästä voi olla ranta, jolta ei näy yhtään valoa. Kylässä on saamelaismuseo Siida, ja pohjoisessa maisema vaihtuu avotunturiksi Utsjoen suuntaan.`,
+Mökit ovat oikeasti syrjässä. Kymmenen minuutin ajon päässä kylästä voi olla ranta, jolta ei näy yhtään valoa. Kylässä on saamelaismuseo Siida, ja pohjoisessa maisema vaihtuu avotunturiksi Utsjoen suuntaan.`,
   facts: [
-    { label: 'Järven koko', value: '1 040 km²' },
-    { label: 'Saaria Inari\u00ADjärvessä', value: '3 000' },
+    { label: 'Järven koko', value: '1 083 km²' },
+    { label: 'Saaria Inari\u00ADjärvessä', value: '3 318' },
     { label: 'Saamelais\u00ADmuseo', value: 'Siida' },
     { label: 'Lähin lentokenttä', value: 'IVL 40 min' },
   ],
   highlights: [
     { title: 'Oma ranta Inarijärvellä', body: 'Rannan mökit ja hotellit ovat kaukana toisistaan. Talvella kalastetaan avannosta, kesällä järvelle lähdetään veneellä pyhän Ukonkiven ohi. Saarelle ei enää nousta maihin.' },
-    { title: 'Saamelaismuseo ja luontokeskus Siida', body: 'Hyvä paikka aloittaa. Samassa talossa kerrotaan saamelaisten historiasta, kielistä ja pohjoisen luonnosta.' },
+    { title: 'Saamelaismuseo ja luontokeskus Siida', body: 'Euroopan vuoden museo 2024. Samassa talossa kerrotaan saamelaisten historiasta, kielistä ja pohjoisen luonnosta.' },
     { title: 'Revontulet järven yllä', body: 'Järven rannalta näkee taivaan laidasta laitaan. Syksyllä revontulet heijastuvat vedestä, talvella ne valaisevat jään.' },
     { title: 'Saamelaista ruokaa', body: 'Poronkäristystä, savustettua nieriää ja hillaa jälkiruoaksi. Raaka-aineet tulevat läheltä.' },
     { title: 'Vaellusta avotunturissa', body: 'Inarista pohjoiseen metsä harvenee ja muuttuu avotunturiksi. Kevon ja Utsjoen reiteillä saa olla kesälläkin omissa oloissaan.' },
@@ -90,7 +90,7 @@ Toukokuun lopusta heinäkuun loppupuolelle aurinko ei laske lainkaan.
 Syyskuun alussa on ruska, ja tunturit ovat punaisia ja oransseja.`,
   howToGet: `Lennä Ivaloon (IVL). Kentältä Inarin kylään on noin 40 minuuttia. Helsingistä lennetään joka päivä, talvella myös suoraan Britanniasta ja Keski-Euroopasta.
 Vuokra-auto on Inarissa lähes välttämätön, koska mökit ovat järven rannalla sivuteiden päässä.
-Pohjoisempaan pääsee samaa tietä Utsjoelle ja Norjan rajalle.`,
+Samaa tietä pääsee pohjoiseen Utsjoelle ja Norjan rajalle.`,
   stayTypes: [
     'Rantamökit Inarijärvellä 4–6 hengelle. Oma ranta, puusauna ja talvella pilkkipaikka.',
     'Erämaahuvilat kaukana kylistä. Metsää joka suuntaan, mukavuuksista tinkimättä.',
@@ -104,14 +104,14 @@ Pohjoisempaan pääsee samaa tietä Utsjoelle ja Norjan rajalle.`,
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Inarijärven itärannalla, kaukana kylien valoista. Kalastusta, sauna ja revontuliretkiä järven jäälle.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '20 minuutin päässä Ivalon lentokentältä. Lasikattoisia mökkejä ja revontuliherätys.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Sviittejä arkkitehtien suunnittelemassa talossa Inarin ja Saariselän välillä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '15 minuutin päässä Ivalon lentokentältä. Lasikattoisia mökkejä, ja tieto revontulista tulee sovellukseen.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Saariselän eteläpuolella, noin 45 minuuttia Ivalon kentältä. Huoneita, hirsimökkejä ja lasikattoisia Aurora Cabineja.' },
     { name: 'Kaikki Inarin majoitukset', href: HOTEL_SEARCH_FOR('fi').inari, sid: 'destination_inari_all_search', note: 'Selaa kaikkia Inarin hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
     { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Inarin kylään on 50 km pohjoiseen eli 40 minuuttia.' },
     { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Varaa kuljetus tai taksi etukäteen, matka kestää noin 40 minuuttia. Kenttäbussi ajaa vain Saariselälle.' },
-    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '60–80 € Ivalon kentältä Inarin kylälle. Useimmat premium-kohteet tarjoavat yksityiskuljetuksen.' },
+    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 130–140 € Ivalon kentältä Inarin kylään. Yhteiskuljetus on yhdelle halvempi, mutta se pitää varata etukäteen.' },
     { mode: 'car', label: 'Ajo Saariselältä', detail: 'Noin 50 minuuttia E75-tietä. Inariin voi tehdä päiväretken Saariselältä, tai yöt voi jakaa kahteen paikkaan.' },
   ],
   carRental: {
@@ -132,27 +132,27 @@ Pohjoisempaan pääsee samaa tietä Utsjoelle ja Norjan rajalle.`,
 }
 
 const de: DestinationBody = {
-  tagline: 'Hauptstadt der Sámi, Finnlands drittgrößter See und die abgelegensten Hütten in Finnisch-Lappland.',
-  description: `Inari ist die Hauptstadt der finnischen Sámi-Kultur und flächenmäßig die größte Gemeinde Finnlands. Der Inarisee, Inarijärvi, ist 1.040 km² groß, übersät mit 3.000 Inseln, der drittgrößte See des Landes und eines der klarsten Gewässer Europas.
+  tagline: 'Das Herz der Sámi-Kultur, einer der größten Seen Finnlands und Hütten ohne Nachbarn in Sicht.',
+  description: `Inari ist das Zentrum der Sámi-Kultur in Finnland und flächenmäßig die größte Gemeinde des Landes. Der Inarisee zählt zu den größten Seen Finnlands. Er ist 1.083 Quadratkilometer groß und hat mehr als 3.300 Inseln.
 
-Das ist der tiefe Norden. Hütten hier sind wirklich abgelegen: Eine zehnminütige Fahrt aus dem Dorf kann Sie an ein Ufer bringen, an dem 180° des Horizonts keine anderen Lichter zeigen. Das SIIDA-Museum im Dorf Inari verankert das Sámi-Erbe, und die umliegende Wildnis erstreckt sich bis in die Tundra-Hochebenen an der Grenze zu Utsjoki.`,
+Die Hütten liegen wirklich abgeschieden. Zehn Autominuten vom Dorf können Sie an einem Ufer stehen, an dem kein einziges Licht zu sehen ist. Im Dorf befindet sich das Sámi-Museum Siida, und nach Norden geht die Landschaft Richtung Utsjoki in baumloses Fjäll über.`,
   facts: [
-    { label: 'Seegröße', value: '1.040 km²' },
-    { label: 'Inseln im Inarisee', value: '3.000' },
+    { label: 'Seegröße', value: '1.083 km²' },
+    { label: 'Inseln im Inarisee', value: '3.318' },
     { label: 'Sámi-Museum', value: 'Siida' },
     { label: 'Nächster Flughafen', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Exklusivität am Inarisee', body: 'Unterkünfte am See-Ufer liegen bewusst weit auseinander. Private Stege, Eislöcher im Winter, im Sommer Bootsfahrten vorbei an der heiligen Insel Ukonkivi (Anlandungen sind nicht mehr erlaubt).' },
-    { title: 'SIIDA Sámi-Museum und Naturzentrum', body: 'Die beste Einführung in die Sámi-Kultur in den nordischen Ländern, indigene Geschichte, Sprache und die Ökologie Sápmis, alles in einem Gebäude.' },
-    { title: 'Polarlicht über offenem Wasser', body: 'Das Seeufer bietet einen seltenen 180°-Blick ohne Hindernisse. Im Winter machen Polarlicht-Reflexionen auf der gefrorenen Fläche die Beobachtung außergewöhnlich dramatisch.' },
+    { title: 'Ein eigenes Ufer am Inarisee', body: 'Die Hütten und Hotels am Ufer liegen weit auseinander. Im Winter angeln Sie durch das Eis, im Sommer fahren Boote an der heiligen Insel Ukonkivi vorbei. Die Insel darf nicht mehr betreten werden.' },
+    { title: 'SIIDA Sámi-Museum und Naturzentrum', body: 'Europäisches Museum des Jahres 2024. Unter einem Dach erfahren Sie mehr über die Geschichte und die Sprachen der Sámi und über die Natur des Nordens.' },
+    { title: 'Polarlichter über dem See', body: 'Vom Ufer aus sehen Sie den Himmel von Horizont zu Horizont. Im Herbst spiegeln sich die Polarlichter im Wasser, im Winter erhellen sie das Eis.' },
     { title: 'Sámi-Esstraditionen', body: 'Lokale Küchen servieren poronkäristys (geschmortes Rentier), kaltgeräucherten Saibling, Moltebeer-Desserts, Zutaten aus dem Land um Sie herum.' },
-    { title: 'Tundra-Fjäll-Wandern', body: 'Nördlich von Inari lichtet sich die Baumgrenze zur offenen Lappland-Fjäll-Landschaft. Sommer-Wandern in Kevo und Utsjoki ist so abgelegen, wie Europa es zulässt.' },
-    { title: 'Winter-Husky- und Schneemobil-Zugang', body: 'Huskyfarmen rund um Inari bieten Schlittenrouten über das Eis des Inarijärvi, weit offen, keine Bäume, ungewöhnlich schnell und still.' },
+    { title: 'Wandern im offenen Fjäll', body: 'Nördlich von Inari lichtet sich der Wald und geht in offenes Fjäll über. Auf den Wegen von Kevo und Utsjoki können Sie die Landschaft selbst im Sommer für sich allein haben.' },
+    { title: 'Winter-Husky- und Schneemobil-Zugang', body: 'Im Winter führen Husky- und Schneemobiltouren hinaus auf das Eis des Inarisees. Draußen auf der offenen Fläche sehen Sie weit.' },
   ],
-  whenToGo: `Ende September – Anfang April ist Polarlicht-Saison; auf dieser Breite liegt das Polarlichtoval regelmäßig direkt über dem Kopf.
-Mitte Juni – Ende Juli ist Mitternachtssonne: Die Sonne geht rund sechs Wochen lang nicht unter.
-Mitte August bringt die kurze, intensive Ruska (Herbstfarben), Rot und Orange über das Fjäll.`,
+  whenToGo: `Polarlichter sehen Sie von Ende August bis Anfang April. In klaren Nächten stehen sie oft direkt über Ihnen.
+Von Ende Mai bis Ende Juli geht die Sonne überhaupt nicht unter.
+Anfang September färben sich die Fjälls herbstlich rot und orange.`,
   howToGet: `Fliegen Sie nach Ivalo (IVL), 40 min Transfer. Direkt Helsinki – Ivalo täglich, saisonale Charterrouten aus dem UK und Mitteleuropa.
 Mietwagen, die besten Hütten liegen an Seitenstraßen am Seeufer und brauchen einen privaten Wagen.
 Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur norwegischen Grenze.`,
@@ -160,7 +160,7 @@ Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur no
     'Blockhütten am Ufer des Inarijärvi, 4–6 Gäste, privates Ufer, holzbeheizte Sauna, Eisfischer-Ausrüstung.',
     'Abgelegene Wildnis-Villen, Off-grid-Gefühl mit vollem Komfort, in jede Richtung Stunden unberührter Wald.',
     'Von Sámi-Familien geführte Hütten, klein, persönlich, oft mit Rentierhirten-Erbe und vor Ort erzählten Geschichten.',
-    'Polarlicht-Glas-Refugien nördlich von Inari, speziell für die Himmelsbeobachtung auf hoher Breite gebaut.',
+    'Zimmer und Hütten mit Glasdach rund um Inari und Ivalo. Den Himmel beobachten Sie vom Bett aus.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Tor zur UKK-Wildnis, 50 min südlich.' },
@@ -169,14 +169,14 @@ Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur no
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Am stillen Ostufer des Inarisees, fern der Dorflichter. Angeln, Saunen und Polarlicht-Touren auf dem Seeeis.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '20 min vom Flughafen Ivalo, Hütten mit Glasdach, Polarlicht-Weckdienst.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Architektonisch gestaltete Suiten-Lodge zwischen Inari und Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '15 Minuten vom Flughafen Ivalo. Hütten mit Glasdach und Polarlicht-Alarm per App.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Südlich von Saariselkä, etwa 45 Minuten vom Flughafen Ivalo. Zimmer, Blockhütten und Aurora Cabins mit Glasdach.' },
     { name: 'Alle Inari-Unterkünfte', href: HOTEL_SEARCH_FOR('de').inari, sid: 'destination_inari_all_search', note: 'Stöbern Sie in den Inari-Unterkünften bei Sembo.' },
   ],
   transport: [
     { mode: 'plane', label: 'Ab Flughafen Ivalo (IVL)', detail: 'Direktflüge ab Helsinki ganzjährig; im Winter Saisonrouten u. a. ab London-Gatwick und Paris. 50 km / 40 min nordwärts ins Dorf Inari.' },
     { mode: 'bus', label: 'Flughafentransfer nach Inari', detail: 'Vorab gebuchter Transfer oder Taxi ab IVL (~40 min). Der Flughafenbus ohne Reservierung fährt nur Richtung Saariselkä.' },
-    { mode: 'car', label: 'Taxi oder vorgebuchter Transfer', detail: '60–80 € von IVL ins Dorf Inari. Die meisten Premium-Unterkünfte bieten privaten Transfer.' },
+    { mode: 'car', label: 'Taxi oder vorgebuchter Transfer', detail: 'Etwa 130–140 € vom Flughafen Ivalo ins Dorf Inari. Für eine Person ist ein Sammeltransfer günstiger, Sie müssen ihn aber im Voraus buchen.' },
     { mode: 'car', label: 'Anfahrt aus Saariselkä', detail: '50 min auf der E75. Leichter Tagesausflug, wenn Saariselkä Ihre Basis ist, viele Reisende teilen die Nächte.' },
   ],
   carRental: {
@@ -187,8 +187,8 @@ Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur no
   },
   dayPlan: [
     { day: '01', title: 'Landung · Seehütte', body: 'IVL-Mittagsflug, Fahrt nordwärts ins Dorf Inari oder weiter nach Nellim. Einrichten, Sauna, Spaziergang am Ufer. Die Inari-Stille setzt nach zwei Stunden ein.' },
-    { day: '02', title: 'Sámi-Kultur · Siida-Museum', body: 'Vormittag im Siida (das indigene Sámi-Museum, die umfassendste Sámi-Sammlung der nordischen Länder). Mittag im Dorf Inari. Nachmittags Eisfischen oder geführter Waldspaziergang.' },
-    { day: '03', title: 'Inarisee per Schneemobil', body: 'Geführte Schneemobiltour über das Eis des Inarisees, mit Blick auf die heilige Insel Ukonkivi (die Insel selbst darf nicht betreten werden). Dunkelheit ab 14:30 im Winter, zurück in der Hütte für das lange Polarlicht-Fenster.' },
+    { day: '02', title: 'Sámi-Kultur · Siida-Museum', body: 'Den Vormittag verbringen Sie im Sámi-Museum Siida, zu Mittag essen Sie im Dorf Inari. Nachmittags geht es zum Eisangeln oder auf einen geführten Spaziergang im Wald.' },
+    { day: '03', title: 'Inarisee per Schneemobil', body: 'Mit einem Guide geht es hinaus auf das Eis des Sees. Am Horizont liegt die heilige Insel Ukonkivi, betreten wird sie nicht. Mitten im Winter wird es schon am Nachmittag dunkel, Sie sind also rechtzeitig für die Polarlichter zurück in der Hütte.' },
     { day: '04', title: 'Ruhige Abreise', body: 'Besuch einer Rentierfarm, letzte Sauna, Rückfahrt nach IVL. Verlängern Sie um 2 Tage, wenn möglich, Inari belohnt Entschleunigung.' },
   ],
   heroH1: 'Inari-Unterkünfte',
@@ -197,27 +197,27 @@ Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur no
 }
 
 const ko: DestinationBody = {
-  tagline: '사미 문화의 중심, 핀란드에서 세 번째로 큰 호수, 그리고 핀란드 라플란드에서 가장 외딴 캐빈.',
-  description: `이나리는 핀란드 사미 문화의 중심지이자 면적 기준 핀란드에서 가장 큰 자치체입니다. 이나리 호수(Inarijärvi)는 1,040km² 면적에 3,000개의 섬이 흩어진 핀란드 제3의 호수로, 유럽에서 가장 맑은 수역 중 하나로 꼽힙니다.
+  tagline: '사미 문화의 중심지, 핀란드에서 손꼽히게 큰 호수, 이웃이 보이지 않는 캐빈.',
+  description: `이나리는 핀란드 사미 문화의 중심지이자 면적 기준으로 핀란드에서 가장 큰 자치체입니다. 이나리 호수는 핀란드에서 손꼽히게 큰 호수로, 면적이 1,083km²이고 섬이 3,300개가 넘습니다.
 
-이곳은 깊은 북쪽입니다. 캐빈들은 진정한 의미로 외져 있습니다. 마을에서 차로 10분만 달려도 180° 지평선 전체에 다른 불빛이라곤 보이지 않는 호반에 닿을 수 있습니다. 이나리 마을의 SIIDA 박물관이 사미의 유산을 단단히 지키며, 주변 야생은 Utsjoki 국경의 툰드라 고원까지 이어집니다.`,
+이곳의 캐빈은 정말로 외딴곳에 있습니다. 마을에서 차로 10분만 가도 불빛 하나 보이지 않는 호숫가에 닿기도 합니다. 마을에는 사미 박물관 Siida가 있고, 북쪽의 Utsjoki 방면으로는 나무 없는 산지가 탁 트여 있습니다.`,
   facts: [
-    { label: '호수 면적', value: '1,040 km²' },
-    { label: '이나리 호수의 섬', value: '3,000개' },
+    { label: '호수 면적', value: '1,083 km²' },
+    { label: '이나리 호수의 섬', value: '3,318개' },
     { label: '사미 박물관', value: 'Siida' },
     { label: '가장 가까운 공항', value: 'IVL 40분' },
   ],
   highlights: [
-    { title: '이나리 호수의 독점성', body: '호반의 숙소는 의도적으로 멀찍이 떨어져 있습니다. 전용 부두, 겨울철 얼음 낚시 구멍, 여름에는 신성한 우코 섬(Ukonkivi) 옆을 지나는 보트 크루즈를 즐길 수 있습니다(섬 상륙은 더 이상 허용되지 않습니다).' },
-    { title: 'SIIDA 사미 박물관과 자연센터', body: '북유럽에서 사미 문화를 만나는 최고의 입문지. 원주민의 역사, 언어, Sápmi의 생태가 한 건물 안에 모여 있습니다.' },
-    { title: '열린 수면 위의 오로라', body: '호반은 180° 시야가 막힘 없이 트인 드문 장소입니다. 겨울에는 얼어붙은 수면에 반사되는 오로라가 관측을 더욱 극적으로 만듭니다.' },
+    { title: '이나리 호수, 나만의 호숫가', body: '호숫가의 캐빈과 호텔은 서로 멀리 떨어져 있습니다. 겨울에는 얼음낚시를 하고, 여름에는 배를 타고 신성한 우코 섬(Ukonkivi) 옆을 지납니다. 섬에 내리는 것은 더 이상 허용되지 않습니다.' },
+    { title: 'SIIDA 사미 박물관과 자연센터', body: '2024년 ‘올해의 유럽 박물관’입니다. 한 건물 안에서 사미의 역사와 언어, 북쪽의 자연을 알아볼 수 있습니다.' },
+    { title: '호수 위의 오로라', body: '호숫가에서는 지평선 끝에서 끝까지 하늘이 보입니다. 가을에는 오로라가 물에 비치고, 겨울에는 얼음을 환하게 밝힙니다.' },
     { title: '사미 식문화 전통', body: 'poronkäristys(볶은 순록), 차갑게 훈제한 북극 곤들매기, 클라우드베리 디저트 등. 주변 자연에서 얻은 재료가 그대로 식탁에 오릅니다.' },
-    { title: '툰드라 산악 트레킹', body: '이나리 북쪽으로는 수목한계선이 옅어지며 라플란드 봉우리 지대가 펼쳐집니다. Kevo와 Utsjoki를 가로지르는 여름 트레킹은 유럽에서 가장 외딴 영역에 가깝습니다.' },
-    { title: '겨울 허스키와 스노모빌 접근성', body: '이나리 인근 켄넬들은 얼어붙은 Inarijärvi 위로 호수 빙판 썰매 코스를 운영합니다. 광활하고 나무 없는 평원에서 유난히 빠르고 고요합니다.' },
+    { title: '탁 트인 산지 하이킹', body: '이나리 북쪽으로 가면 숲이 점점 성글어지다가 탁 트인 산지로 바뀝니다. Kevo와 Utsjoki의 트레일에서는 여름에도 풍경을 독차지할 수 있습니다.' },
+    { title: '겨울 허스키와 스노모빌 접근성', body: '겨울에는 이나리 호수의 얼음 위를 달리는 허스키 썰매와 스노모빌 투어가 있습니다. 사방이 트여 있어 멀리까지 보입니다.' },
   ],
-  whenToGo: `9월 말–4월 초가 오로라 시즌입니다. 이 위도에서는 오로라 오벌이 정수리 위에 자주 머무릅니다.
-6월 중순–7월 말은 백야 시기로, 약 6주 동안 해가 지지 않습니다.
-8월 중순에는 짧고 강렬한 ruska(가을 단풍). 산자락 전체가 붉은빛과 주황빛으로 물듭니다.`,
+  whenToGo: `오로라는 8월 말부터 4월 초까지 볼 수 있습니다. 맑은 밤에는 머리 바로 위에 나타날 때가 많습니다.
+5월 말부터 7월 말까지는 해가 전혀 지지 않습니다.
+9월 초에는 단풍이 들어 산이 붉은빛과 주황빛으로 물듭니다.`,
   howToGet: `이발로(IVL)로 비행, 40분 트랜스퍼. 헬싱키–이발로 매일 직항, 영국·중부 유럽발 시즌 차터편이 있습니다.
 렌터카를 권장합니다. 가장 좋은 캐빈은 호반의 좁은 길 끝에 있어 개인 차량이 필요합니다.
 더 긴 야생 여행을 원하시면 도로는 Utsjoki와 노르웨이 국경까지 이어집니다.`,
@@ -225,23 +225,23 @@ const ko: DestinationBody = {
     'Inarijärvi 호숫가의 통나무 캐빈. 4–6인용, 전용 호반, 장작 사우나, 얼음 낚시 장비.',
     '깊숙한 윌더니스 빌라. 오프그리드 감성에 완벽한 편의, 사방으로 손길 닿지 않은 숲이 몇 시간 거리.',
     '사미 가족이 운영하는 캐빈. 작고 따뜻하며, 종종 순록 사육 유산과 직접 들려주는 이야기가 함께합니다.',
-    '이나리 마을 북쪽의 오로라 글래스 리트리트. 고위도에서 하늘을 바라보기 위해 특별히 설계되었습니다.',
+    '이나리와 이발로 주변의 유리 지붕 객실과 캐빈. 침대에 누워 하늘을 봅니다.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'UKK 야생으로 향하는 관문, 남쪽으로 50분.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: '라플란드의 중심 도시이자 주요 입국 거점.' },
-    { name: 'Levi', href: '/destinations/levi', blurb: '도보 거리의 마을 중심을 갖춘 큰 스키 마을.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: '중심부를 걸어서 다닐 수 있는 큰 스키 마을.' },
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: '이나리 호수 동쪽 기슭, 마을 불빛에서 멀리. 낚시, 사우나, 호수 얼음 위 오로라 투어.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '이발로 공항에서 20분. 유리 천장 캐빈과 오로라 모닝콜 서비스.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: '이나리와 사리셀카 사이에 자리한 건축가 설계 전 객실 스위트 로지.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '이발로 공항에서 15분 거리입니다. 유리 지붕 캐빈이 있고, 오로라 알림은 앱으로 받습니다.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: '사리셀카 남쪽, 이발로 공항에서 약 45분 거리입니다. 객실과 통나무 캐빈, 유리 지붕을 얹은 Aurora Cabin이 있습니다.' },
     { name: '이나리 전체 숙소', href: HOTEL_SEARCH_FOR('ko').inari, sid: 'destination_inari_all_search', note: 'Trip.com에서 이나리의 모든 숙소를 둘러보세요.' },
   ],
   transport: [
     { mode: 'plane', label: '이발로 공항(IVL)에서', detail: '헬싱키발 직항은 연중 운항, 겨울에는 런던 개트윅·파리 등 시즌 노선. 이나리 마을까지 북쪽으로 50km / 40분.' },
     { mode: 'bus', label: '이나리행 공항 교통', detail: 'IVL에서 사전 예약 셔틀 또는 택시(약 40분). 예약 없이 타는 공항버스는 사리셀카 방면만 운행합니다.' },
-    { mode: 'car', label: '택시 또는 사전 예약 트랜스퍼', detail: 'IVL에서 이나리 마을까지 60–80€. 대부분의 프리미엄 숙소는 프라이빗 트랜스퍼를 제공합니다.' },
+    { mode: 'car', label: '택시 또는 사전 예약 트랜스퍼', detail: '이발로 공항에서 이나리 마을까지 약 130–140€입니다. 혼자라면 합승 트랜스퍼가 더 저렴하지만 미리 예약해야 합니다.' },
     { mode: 'car', label: '사리셀카에서 차로', detail: 'E75 도로로 50분. 사리셀카가 베이스라면 손쉬운 당일치기. 많은 여행자가 두 곳에 나누어 묵습니다.' },
   ],
   carRental: {
@@ -252,8 +252,8 @@ const ko: DestinationBody = {
   },
   dayPlan: [
     { day: '01', title: '도착 · 호숫가 캐빈', body: 'IVL 정오 항공편, 북쪽으로 운전해 이나리 마을 또는 Nellim까지. 짐 정리, 사우나, 호반 산책. 두 시간이면 이나리의 고요가 몸에 스며듭니다.' },
-    { day: '02', title: '사미 문화 · Siida 박물관', body: '오전 Siida에서 시간 보내기(사미 토착 박물관, 북유럽에서 가장 충실한 사미 컬렉션). 이나리 마을에서 점심. 오후는 얼음 낚시 또는 가이드 숲 산책.' },
-    { day: '03', title: '이나리 호수 스노모빌 투어', body: '가이드와 함께 스노모빌로 얼어붙은 호수 위를 달립니다. 신성한 우코 섬이 수평선 위로 보입니다(섬에는 오르지 않습니다). 겨울에는 14:30이면 어두워지므로 캐빈으로 돌아와 긴 오로라 관측 시간대를 누리세요.' },
+    { day: '02', title: '사미 문화 · Siida 박물관', body: '오전에는 사미 박물관 Siida를 둘러보고 이나리 마을에서 점심을 먹습니다. 오후에는 얼음낚시를 하거나 가이드와 함께 숲을 걷습니다.' },
+    { day: '03', title: '이나리 호수 스노모빌 투어', body: '가이드와 함께 얼어붙은 호수 위로 나갑니다. 지평선에 신성한 우코 섬(Ukonkivi)이 보이지만 섬에는 아무도 오르지 않습니다. 한겨울에는 오후면 어두워지므로, 캐빈으로 돌아와 여유 있게 오로라를 기다릴 수 있습니다.' },
     { day: '04', title: '느긋한 출발', body: '순록 농장 방문, 마지막 사우나, IVL로 귀로. 가능하면 이틀 더 머무세요. 이나리는 천천히 보는 분께 보답합니다.' },
   ],
   heroH1: '이나리 숙박',
@@ -262,27 +262,27 @@ const ko: DestinationBody = {
 }
 
 const fr: DestinationBody = {
-  tagline: "Capitale sámi, troisième plus grand lac de Finlande et les chalets les plus reculés de Laponie finlandaise.",
-  description: `Inari est la capitale de la culture sámi finlandaise et la commune la plus vaste du pays. Le lac Inari, Inarijärvi, couvre 1 040 km² parsemés de 3 000 îles, troisième lac du pays et l'une des étendues d'eau les plus pures d'Europe.
+  tagline: "Le cœur de la culture sámi, l'un des plus grands lacs de Finlande et des chalets sans voisin en vue.",
+  description: `Inari est le centre de la culture sámi en Finlande et la plus vaste commune du pays. Le lac Inari est l'un des plus grands lacs de Finlande. Il s'étend sur 1 083 kilomètres carrés et compte plus de 3 300 îles.
 
-C'est le grand Nord. Les chalets y sont réellement reculés : dix minutes de voiture depuis le village suffisent pour atteindre une rive où, sur 180° d'horizon, aucune autre lumière ne brille. Le musée SIIDA au village d'Inari ancre l'héritage sámi, et la nature autour s'étire jusqu'aux plateaux de toundra de la frontière d'Utsjoki.`,
+Les chalets sont vraiment isolés. À dix minutes de voiture du village, vous pouvez vous retrouver sur une rive d'où l'on ne voit pas une seule lumière. Le musée sámi Siida est au village et, vers le nord, le paysage s'ouvre sur des fjälls sans arbres en direction d'Utsjoki.`,
   facts: [
-    { label: 'Surface du lac', value: '1 040 km²' },
-    { label: 'Îles du lac Inari', value: '3 000' },
+    { label: 'Surface du lac', value: '1 083 km²' },
+    { label: 'Îles du lac Inari', value: '3 318' },
     { label: 'Musée sámi', value: 'Siida' },
     { label: 'Aéroport le plus proche', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Exclusivité du lac Inari', body: 'Les hébergements sur la rive sont voulus éloignés les uns des autres. Pontons privés, trous de pêche sur glace en hiver, en été, croisières en bateau longeant l\'île sacrée d\'Ukonkivi (le débarquement n\'y est plus autorisé).' },
-    { title: 'Musée et centre nature SIIDA', body: 'La meilleure introduction à la culture sámi des pays nordiques, histoire indigène, langue et écologie du Sápmi, le tout dans un même bâtiment.' },
-    { title: 'Aurores au-dessus du grand large', body: 'La rive du lac offre 180° de ciel sans obstacle, rare. En hiver, les reflets aurores sur la glace rendent l\'observation singulièrement spectaculaire.' },
+    { title: 'Une rive rien qu\'à vous sur le lac Inari', body: 'Les chalets et les hôtels de la rive sont éloignés les uns des autres. En hiver, on pêche à travers la glace et, en été, des bateaux longent l\'île sacrée d\'Ukonkivi. Il n\'est plus permis d\'y débarquer.' },
+    { title: 'Musée et centre nature SIIDA', body: 'Musée européen de l\'année 2024. Sous un même toit, vous découvrez l\'histoire et les langues des Sámi ainsi que la nature du Nord.' },
+    { title: 'Aurores au-dessus du lac', body: 'Depuis la rive, vous voyez le ciel d\'un horizon à l\'autre. En automne, les aurores se reflètent dans l\'eau et, en hiver, elles illuminent la glace.' },
     { title: 'Traditions culinaires sámi', body: 'Les cuisines locales proposent du poronkäristys (renne sauté), de l\'omble chevalier fumé à froid, des desserts à la mûre arctique, les ingrédients sortent du paysage qui vous entoure.' },
-    { title: 'Randonnée sur les fjälls de toundra', body: 'Au nord d\'Inari, la limite des arbres s\'efface vers le fjäll ouvert. Les randonnées d\'été à Kevo et Utsjoki touchent à ce que l\'Europe offre de plus reculé.' },
-    { title: 'Accès huskys et motoneige en hiver', body: 'Les chenils autour d\'Inari exploitent des itinéraires sur la glace de l\'Inarijärvi, grand ouvert, sans arbres, étonnamment rapide et silencieux.' },
+    { title: 'Randonnée sur les fjälls ouverts', body: 'Au nord d\'Inari, la forêt s\'éclaircit et laisse place au fjäll ouvert. Sur les sentiers de Kevo et d\'Utsjoki, vous pouvez avoir le paysage pour vous, même en été.' },
+    { title: 'Accès huskys et motoneige en hiver', body: 'En hiver, des sorties en traîneau de huskies et en motoneige partent sur la glace du lac Inari. Dans cet espace ouvert, la vue porte loin.' },
   ],
-  whenToGo: `Fin septembre à début avril, c\'est la saison des aurores ; à cette latitude, l\'ovale auroral passe régulièrement à la verticale.
-Mi-juin à fin juillet, c\'est le soleil de minuit : il ne se couche pas pendant environ six semaines.
-Mi-août apporte la ruska, brève et intense, rouges et orangés sur les fjälls.`,
+  whenToGo: `Vous pouvez voir des aurores de fin août à début avril. Par nuit claire, elles sont souvent juste au-dessus de votre tête.
+De fin mai à fin juillet, le soleil ne se couche pas du tout.
+Début septembre, l'automne colore les fjälls de rouge et d'orange.`,
   howToGet: `Vol vers Ivalo (IVL), 40 min de transfert. Direct Helsinki – Ivalo quotidien, routes charter saisonnières depuis le Royaume-Uni et l\'Europe centrale.
 Voiture de location, les meilleurs chalets se trouvent sur des chemins latéraux au bord du lac et exigent un véhicule.
 Pour une virée plus longue dans la nature, la route continue jusqu\'à Utsjoki et la frontière norvégienne.`,
@@ -290,7 +290,7 @@ Pour une virée plus longue dans la nature, la route continue jusqu\'à Utsjoki 
     'Chalets en rondins au bord de l\'Inarijärvi, 4 à 6 voyageurs, rive privée, sauna au bois, équipement de pêche sur glace.',
     'Villas isolées en pleine nature, sensation off-grid avec confort complet, des heures de forêt vierge dans toutes les directions.',
     'Chalets tenus par des familles sámi, petits, personnels, souvent porteurs d\'un héritage d\'élevage de rennes et de récits sur place.',
-    'Refuges en verre aurores au nord d\'Inari, conçus spécifiquement pour observer le ciel à haute latitude.',
+    'Des chambres et des chalets à toit vitré autour d\'Inari et d\'Ivalo. Vous regardez le ciel depuis votre lit.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porte de la nature UKK, à 50 min au sud.' },
@@ -299,14 +299,14 @@ Pour une virée plus longue dans la nature, la route continue jusqu\'à Utsjoki 
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Sur la rive est du lac Inari, loin des lumières des villages. Pêche, saunas et sorties aurores sur le lac gelé.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'À 20 min de l\'aéroport d\'Ivalo, chalets à toit de verre, service de réveil aurores.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Lodge signé tout-suites entre Inari et Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'À 15 minutes de l\'aéroport d\'Ivalo. Des chalets à toit vitré, avec des alertes aurores via une application.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Au sud de Saariselkä, à environ 45 minutes de l\'aéroport d\'Ivalo. Des chambres, des chalets en rondins et des Aurora Cabins à toit vitré.' },
     { name: 'Tous les hébergements d\'Inari', href: HOTEL_SEARCH_FOR('fr').inari, sid: 'destination_inari_all_search', note: 'Parcourez chaque adresse d\'Inari sur Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: "Depuis l'aéroport d'Ivalo (IVL)", detail: 'Vols directs depuis Helsinki toute l\'année ; en hiver, liaisons saisonnières depuis Londres-Gatwick et Paris notamment. 50 km / 40 min vers le nord jusqu\'au village d\'Inari.' },
     { mode: 'bus', label: 'Transfert aéroport vers Inari', detail: 'Navette à réserver ou taxi depuis IVL (~40 min). Le bus sans réservation ne dessert que la direction de Saariselkä.' },
-    { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: '60 à 80 € depuis IVL jusqu\'au village d\'Inari. La plupart des adresses premium incluent un transfert privé.' },
+    { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: 'Environ 130 à 140 € de l\'aéroport d\'Ivalo au village d\'Inari. Pour une personne seule, un transfert partagé revient moins cher, mais il faut le réserver à l\'avance.' },
     { mode: 'car', label: 'Route depuis Saariselkä', detail: '50 min par la E75. Excursion facile si Saariselkä sert de base, beaucoup de voyageurs partagent les nuits.' },
   ],
   carRental: {
@@ -317,8 +317,8 @@ Pour une virée plus longue dans la nature, la route continue jusqu\'à Utsjoki 
   },
   dayPlan: [
     { day: '01', title: 'Atterrissage · chalet au bord du lac', body: 'Vol IVL en début d\'après-midi, route vers le nord jusqu\'au village d\'Inari ou plus loin vers Nellim. Installation, sauna, marche au bord de l\'eau. Le silence d\'Inari s\'installe au bout de deux heures.' },
-    { day: '02', title: 'Culture sámi · musée Siida', body: 'Matinée au Siida (musée sámi indigène, la collection sámi la plus complète des pays nordiques). Déjeuner au village d\'Inari. Après-midi pêche sur glace ou balade guidée en forêt.' },
-    { day: '03', title: 'Motoneige sur le lac Inari', body: 'Sortie guidée en motoneige sur le lac gelé, avec vue sur l\'île sacrée d\'Ukonkivi (on n\'y débarque pas). Nuit dès 14h30 en hiver, retour au chalet pour la longue fenêtre aurores.' },
+    { day: '02', title: 'Culture sámi · musée Siida', body: 'La matinée au musée sámi Siida, puis le déjeuner au village d\'Inari. L\'après-midi, pêche sur glace ou balade guidée en forêt.' },
+    { day: '03', title: 'Motoneige sur le lac Inari', body: 'Partez avec un guide sur la glace du lac. L\'île sacrée d\'Ukonkivi se dessine à l\'horizon, mais personne n\'y débarque. En plein hiver, la nuit tombe dès l\'après-midi et vous êtes de retour au chalet bien à temps pour les aurores.' },
     { day: '04', title: 'Départ tranquille', body: 'Visite d\'une ferme à rennes, dernier sauna, route retour vers IVL. Prolongez de deux jours si possible, Inari récompense la lenteur.' },
   ],
   heroH1: 'Hébergements à Inari',
@@ -327,27 +327,27 @@ Pour une virée plus longue dans la nature, la route continue jusqu\'à Utsjoki 
 }
 
 const it: DestinationBody = {
-  tagline: 'Capitale sámi, terzo lago più grande della Finlandia e gli chalet più remoti della Lapponia finlandese.',
-  description: `Inari è la capitale della cultura sámi finlandese ed è il comune più esteso del Paese per superficie. Il lago Inari, Inarijärvi, copre 1.040 km² punteggiati da 3.000 isole, terzo lago della Finlandia e uno degli specchi d\'acqua più puri d\'Europa.
+  tagline: 'Il cuore della cultura sámi, uno dei laghi più grandi della Finlandia e chalet senza vicini in vista.',
+  description: `Inari è il centro della cultura sámi in Finlandia e il comune più esteso del Paese. Il lago Inari è uno dei più grandi della Finlandia. Copre 1.083 chilometri quadrati e conta più di 3.300 isole.
 
-Questo è il profondo Nord. Gli chalet sono davvero isolati: dieci minuti d\'auto dal paese La portano su una sponda dove, su 180° di orizzonte, non si vede nessun\'altra luce. Il museo SIIDA, in paese, custodisce l\'eredità sámi e la natura circostante si spinge fino agli altipiani di tundra al confine con Utsjoki.`,
+Gli chalet sono davvero isolati. A dieci minuti d'auto dal paese si può arrivare a una riva da cui non si vede nemmeno una luce. In paese c'è il museo sámi Siida, e a nord il paesaggio si apre in fjäll senza alberi, verso Utsjoki.`,
   facts: [
-    { label: 'Superficie del lago', value: '1.040 km²' },
-    { label: 'Isole del lago Inari', value: '3.000' },
+    { label: 'Superficie del lago', value: '1.083 km²' },
+    { label: 'Isole del lago Inari', value: '3.318' },
     { label: 'Museo sámi', value: 'Siida' },
     { label: 'Aeroporto più vicino', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Esclusività del lago Inari', body: 'Le strutture sulla riva sono volutamente distanti. Pontili privati, fori per la pesca sul ghiaccio in inverno, in estate crociere in barca lungo l\'isola sacra di Ukonkivi (lo sbarco non è più consentito).' },
-    { title: 'Museo e centro natura SIIDA', body: 'La migliore introduzione alla cultura sámi nei Paesi nordici, storia indigena, lingua ed ecologia del Sápmi, in un solo edificio.' },
-    { title: 'Aurora su acqua aperta', body: 'La sponda del lago offre una rara fascia di 180° senza ostacoli. In inverno i riflessi dell\'aurora sul ghiaccio rendono l\'osservazione inusualmente teatrale.' },
+    { title: 'Una riva tutta per sé sul lago Inari', body: 'Chalet e hotel sulla riva sono lontani gli uni dagli altri. In inverno si pesca nel ghiaccio, in estate le barche passano accanto all\'isola sacra di Ukonkivi. Sbarcare sull\'isola non è più permesso.' },
+    { title: 'Museo e centro natura SIIDA', body: 'Museo europeo dell\'anno 2024. Sotto lo stesso tetto si scoprono la storia e le lingue sámi e la natura del nord.' },
+    { title: 'L\'aurora sopra il lago', body: 'Dalla riva si vede il cielo da un orizzonte all\'altro. In autunno l\'aurora si riflette nell\'acqua, in inverno illumina il ghiaccio.' },
     { title: 'Tradizioni gastronomiche sámi', body: 'Le cucine locali servono poronkäristys (renna saltata), salmerino affumicato a freddo, dolci alla mora artica, ingredienti dal territorio intorno a Lei.' },
-    { title: 'Trekking sui fjäll della tundra', body: 'A nord di Inari il limite del bosco si dirada nei fjäll aperti della Lapponia. I trekking estivi attraverso Kevo e Utsjoki sono fra i più remoti d\'Europa.' },
-    { title: 'Husky e motoslitta in inverno', body: 'Gli allevamenti attorno a Inari propongono percorsi su slitta sul ghiaccio dell\'Inarijärvi, distesa aperta, niente alberi, sorprendentemente rapidi e silenziosi.' },
+    { title: 'Escursioni sui fjäll aperti', body: 'A nord di Inari la foresta si dirada e diventa fjäll aperto. Sui sentieri di Kevo e di Utsjoki si può avere il paesaggio tutto per sé anche in estate.' },
+    { title: 'Husky e motoslitta in inverno', body: 'In inverno si organizzano uscite con gli husky e in motoslitta sul ghiaccio del lago Inari. In quello spazio aperto si vede lontano.' },
   ],
-  whenToGo: `Fine settembre–inizio aprile è la stagione delle aurore; a questa latitudine l\'ovale aurorale si trova spesso direttamente sopra la testa.
-Metà giugno–fine luglio è sole di mezzanotte: per circa sei settimane il sole non tramonta.
-Metà agosto porta la ruska, breve e intensa, rossi e arancioni sui fjäll.`,
+  whenToGo: `L'aurora si può vedere da fine agosto a inizio aprile. Nelle notti serene è spesso proprio sopra la testa.
+Da fine maggio a fine luglio il sole non tramonta mai.
+A inizio settembre i fjäll si tingono di rosso e arancione con i colori dell'autunno.`,
   howToGet: `Voli per Ivalo (IVL), 40 min di transfer. Diretto Helsinki–Ivalo ogni giorno, rotte charter stagionali da Regno Unito ed Europa centrale.
 Auto a noleggio, gli chalet migliori si trovano su strade laterali in riva al lago e richiedono mezzi propri.
 Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al confine norvegese.`,
@@ -355,7 +355,7 @@ Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al conf
     'Chalet in tronchi sulla riva dell\'Inarijärvi, 4–6 ospiti, riva privata, sauna a legna, attrezzatura per la pesca sul ghiaccio.',
     'Ville isolate nella natura, atmosfera off-grid con comfort pieno, ore di foresta intatta in ogni direzione.',
     'Chalet gestiti da famiglie sámi, piccoli, personali, spesso legati alla pastorizia delle renne e a racconti in casa.',
-    'Rifugi in vetro per l\'aurora a nord del paese di Inari, pensati per osservare il cielo ad alta latitudine.',
+    'Camere e chalet con tetto di vetro intorno a Inari e Ivalo. Il cielo si guarda dal letto.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porta verso la natura UKK, a 50 min verso sud.' },
@@ -364,14 +364,14 @@ Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al conf
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Sulla riva orientale del lago Inari, lontano dalle luci dei paesi. Pesca, saune e uscite per l\'aurora sul lago ghiacciato.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'A 20 min dall\'aeroporto di Ivalo, chalet con tetto di vetro, sveglia dedicata all\'aurora.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Lodge firmato, solo suite, tra Inari e Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'A 15 minuti dall\'aeroporto di Ivalo. Chalet con tetto di vetro e avvisi per l\'aurora tramite app.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'A sud di Saariselkä, a circa 45 minuti dall\'aeroporto di Ivalo. Camere, chalet in tronchi e Aurora Cabins con tetto di vetro.' },
     { name: 'Tutti gli alloggi di Inari', href: HOTEL_SEARCH_FOR('it').inari, sid: 'destination_inari_all_search', note: 'Esplori ogni struttura di Inari su Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Dall\'aeroporto di Ivalo (IVL)', detail: 'Voli diretti da Helsinki tutto l\'anno; in inverno rotte stagionali ad es. da Londra Gatwick e Parigi. 50 km / 40 min verso nord fino al paese di Inari.' },
     { mode: 'bus', label: 'Transfer aeroporto–Inari', detail: 'Navetta su prenotazione o taxi da IVL (~40 min). Il bus senza prenotazione serve solo la direzione di Saariselkä.' },
-    { mode: 'car', label: 'Taxi o transfer pre-prenotato', detail: '60–80 € da IVL fino al paese di Inari. La maggior parte delle strutture premium offre il transfer privato.' },
+    { mode: 'car', label: 'Taxi o transfer pre-prenotato', detail: 'Circa 130–140 € dall\'aeroporto di Ivalo al paese di Inari. Per una persona sola il transfer condiviso costa meno, ma va prenotato in anticipo.' },
     { mode: 'car', label: 'Auto da Saariselkä', detail: '50 min lungo la E75. Gita semplice se la base è Saariselkä, molti viaggiatori dividono le notti.' },
   ],
   carRental: {
@@ -382,8 +382,8 @@ Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al conf
   },
   dayPlan: [
     { day: '01', title: 'Atterraggio · chalet sul lago', body: 'Volo IVL a metà giornata, auto verso nord fino al paese di Inari o oltre, a Nellim. Sistemazione, sauna, passeggiata sulla riva. Dopo due ore il silenzio di Inari fa il Suo lavoro.' },
-    { day: '02', title: 'Cultura sámi · museo Siida', body: 'Mattina al Siida (museo sámi indigeno, la collezione sámi più completa dei Paesi nordici). Pranzo in paese. Pomeriggio sul ghiaccio per la pesca o passeggiata guidata nel bosco.' },
-    { day: '03', title: 'In motoslitta sul lago Inari', body: 'Escursione guidata in motoslitta sul ghiaccio del lago, con vista sull\'isola sacra di Ukonkivi (senza sbarcare sull\'isola). In inverno è buio dalle 14:30, ritorno in chalet per la lunga finestra dell\'aurora.' },
+    { day: '02', title: 'Cultura sámi · museo Siida', body: 'Mattina al museo sámi Siida e pranzo nel paese di Inari. Nel pomeriggio, pesca nel ghiaccio o una passeggiata guidata nel bosco.' },
+    { day: '03', title: 'In motoslitta sul lago Inari', body: 'Si esce sul ghiaccio del lago con una guida. L\'isola sacra di Ukonkivi si vede all\'orizzonte, ma nessuno ci sbarca. In pieno inverno fa buio già nel pomeriggio, così si torna allo chalet in tempo per l\'aurora.' },
     { day: '04', title: 'Partenza lenta', body: 'Visita a una fattoria di renne, ultima sauna, ritorno verso IVL. Se può, prolunghi di due giorni, Inari premia la lentezza.' },
   ],
   heroH1: 'Alloggi a Inari',
@@ -392,27 +392,27 @@ Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al conf
 }
 
 const nl: DestinationBody = {
-  tagline: 'Sámi-hoofdstad, het op twee na grootste meer van Finland en de meest afgelegen hutten van Fins Lapland.',
-  description: `Inari is de hoofdstad van de Finse Sámi-cultuur en in oppervlakte de grootste gemeente van Finland. Het Inari-meer (Inarijärvi) beslaat 1.040 km² met 3.000 eilanden, het op twee na grootste meer van het land en een van de helderste wateren van Europa.
+  tagline: 'Het hart van de Sámi-cultuur, een van de grootste meren van Finland en huisjes zonder buren in zicht.',
+  description: `Inari is het centrum van de Sámi-cultuur in Finland en qua oppervlakte de grootste gemeente van het land. Het Inarimeer is een van de grootste meren van Finland. Het beslaat 1.083 vierkante kilometer en telt meer dan 3.300 eilanden.
 
-Dit is het diepe noorden. Hutten liggen hier oprecht afgelegen: tien minuten rijden vanaf het dorp brengt u op een oever waar 180° horizon geen ander licht laat zien. Het SIIDA-museum in het dorp Inari verankert het Sámi-erfgoed, en de wildernis eromheen reikt tot de toendrahoogvlaktes bij de grens van Utsjoki.`,
+De huisjes liggen echt afgelegen. Op tien minuten rijden van het dorp kunt u al op een oever staan waar geen enkel licht te zien is. Het Sámi-museum Siida staat in het dorp, en naar het noorden gaat het landschap richting Utsjoki over in boomloze fjäll.`,
   facts: [
-    { label: 'Oppervlakte van het meer', value: '1.040 km²' },
-    { label: 'Eilanden in het Inarimeer', value: '3.000' },
+    { label: 'Oppervlakte van het meer', value: '1.083 km²' },
+    { label: 'Eilanden in het Inarimeer', value: '3.318' },
     { label: 'Sámi-museum', value: 'Siida' },
     { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Exclusiviteit van het Inari-meer', body: 'Accommodaties aan de oever liggen bewust ver uit elkaar. Eigen steigers, ijsvisgaten in de winter, in de zomer boottochten langs het heilige eiland Ukonkivi (aan land gaan is niet meer toegestaan).' },
-    { title: 'SIIDA Sámi-museum en natuurcentrum', body: 'Een van de beste inleidingen tot de Sámi-cultuur in de Noord-Europese landen, inheemse geschiedenis, taal en ecologie van Sápmi, alles in één gebouw.' },
-    { title: 'Noorderlicht boven open water', body: 'De meeroever biedt 180° onbelemmerde hemel, zeldzaam. \'s Winters maken noorderlichtspiegelingen op het ijs de waarneming buitengewoon dramatisch.' },
+    { title: 'Uw eigen oever aan het Inarimeer', body: 'De huisjes en hotels aan de oever liggen ver van elkaar. In de winter vist u door het ijs, in de zomer varen er boten langs het heilige eiland Ukonkivi. Aan land gaan mag daar niet meer.' },
+    { title: 'SIIDA Sámi-museum en natuurcentrum', body: 'Europees Museum van het Jaar 2024. Onder één dak leert u over de geschiedenis en de talen van de Sámi en over de natuur van het noorden.' },
+    { title: 'Noorderlicht boven het meer', body: 'Vanaf de oever ziet u de hemel van horizon tot horizon. In de herfst weerspiegelt het noorderlicht in het water, in de winter licht het ijs erdoor op.' },
     { title: 'Sámi-eettradities', body: 'Lokale keukens serveren poronkäristys (gebakken rendier), koudgerookte beekridder, kruipbraamdesserts, ingrediënten uit het land om u heen.' },
-    { title: 'Wandelen op toendra-fjäll', body: 'Ten noorden van Inari dunt de boomgrens uit tot open Laplands fjäll. Zomerwandelingen door Kevo en Utsjoki zijn zo afgelegen als Europa toelaat.' },
-    { title: 'Husky\'s en sneeuwscooter in de winter', body: 'Kennels rondom Inari verzorgen sledetochten over het ijs van de Inarijärvi, open vlakte, geen bomen, ongebruikelijk snel en stil.' },
+    { title: 'Wandelen op de open fjälls', body: 'Ten noorden van Inari wordt het bos dunner en gaat het over in open fjäll. Op de routes van Kevo en Utsjoki kunt u het landschap zelfs in de zomer voor uzelf hebben.' },
+    { title: 'Husky\'s en sneeuwscooter in de winter', body: 'In de winter gaan husky- en sneeuwscootertochten het ijs van het Inarimeer op. Op die open vlakte kunt u ver kijken.' },
   ],
-  whenToGo: `Eind september–begin april is noorderlichtseizoen; op deze breedte staat het noorderlicht-ovaal regelmatig recht boven u.
-Half juni–eind juli is middernachtzon: zes weken lang gaat de zon niet onder.
-Half augustus brengt de korte, intense ruska, rood en oranje over de fjälls.`,
+  whenToGo: `Van eind augustus tot begin april kunt u het noorderlicht zien. In een heldere nacht staat het vaak recht boven u.
+Tussen eind mei en eind juli gaat de zon helemaal niet onder.
+Begin september kleurt de herfst de fjälls rood en oranje.`,
   howToGet: `Vlieg naar Ivalo (IVL), 40 min transfer. Directe Helsinki–Ivalo dagelijks, seizoensgebonden charters vanuit het VK en Centraal-Europa.
 Huur een auto, de mooiste hutten liggen op zijwegen aan de oever en vragen om eigen vervoer.
 Voor langere wildernisritten gaat de weg verder naar Utsjoki en de Noorse grens.`,
@@ -420,7 +420,7 @@ Voor langere wildernisritten gaat de weg verder naar Utsjoki en de Noorse grens.
     'Houten hutten aan de Inarijärvi, 4–6 gasten, privé-oever, houtgestookte sauna, ijsvistuig.',
     'Afgelegen wildernis-villa\'s, off-grid gevoel met volledig comfort, uren ongerept bos in elke richting.',
     'Hutten van Sámi-families, klein, persoonlijk, vaak met rendierherderserfgoed en verhalen ter plekke.',
-    'Noorderlichtglasretreats ten noorden van Inari, speciaal ontworpen om de hemel op hoge breedte te bekijken.',
+    'Kamers en huisjes met glazen dak rond Inari en Ivalo. U kijkt vanuit bed naar de hemel.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Poort naar de UKK-wildernis, 50 min zuidwaarts.' },
@@ -429,14 +429,14 @@ Voor langere wildernisritten gaat de weg verder naar Utsjoki en de Noorse grens.
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Aan de stille oostoever van het Inari-meer, ver van dorpslichten. Vissen, sauna\'s en noorderlichttochten op het meerijs.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '20 min van luchthaven Ivalo, hutten met glazen dak, noorderlichtwekservice.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Door architecten ontworpen all-suite lodge tussen Inari en Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '15 minuten van de luchthaven van Ivalo. Huisjes met glazen dak en noorderlichtmeldingen via een app.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Ten zuiden van Saariselkä, ongeveer 45 minuten van de luchthaven van Ivalo. Kamers, blokhutten en Aurora Cabins met glazen dak.' },
     { name: 'Alle Inari-accommodaties', href: HOTEL_SEARCH_FOR('nl').inari, sid: 'destination_inari_all_search', note: 'Bekijk elke Inari-accommodatie op Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Ivalo (IVL)', detail: 'Directe vluchten vanaf Helsinki het hele jaar; in de winter seizoensroutes vanaf o.a. Londen Gatwick en Parijs. 50 km / 40 min noordwaarts naar het dorp Inari.' },
     { mode: 'bus', label: 'Luchthaventransfer naar Inari', detail: 'Vooraf geboekte shuttle of taxi vanaf IVL (~40 min). De bus zonder reservering rijdt alleen richting Saariselkä.' },
-    { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: '€60–80 van IVL naar het dorp Inari. De meeste premium adressen bieden privétransfer.' },
+    { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: 'Ongeveer € 130–140 van de luchthaven van Ivalo naar het dorp Inari. Voor één persoon is een gedeelde transfer goedkoper, maar die moet u vooraf boeken.' },
     { mode: 'car', label: 'Rijden vanuit Saariselkä', detail: '50 min via de E75. Eenvoudige dagtrip als Saariselkä uw uitvalsbasis is, veel reizigers verdelen de nachten.' },
   ],
   carRental: {
@@ -447,8 +447,8 @@ Voor langere wildernisritten gaat de weg verder naar Utsjoki en de Noorse grens.
   },
   dayPlan: [
     { day: '01', title: 'Landing · hut aan het meer', body: 'IVL-vlucht rond het middaguur, noordwaarts naar het dorp Inari of door naar Nellim. Installeren, sauna, wandeling langs het water. Na twee uur is de Inari-stilte tot u doorgedrongen.' },
-    { day: '02', title: 'Sámi-cultuur · Siida-museum', body: 'Ochtend in Siida (het inheemse Sámi-museum, de meest complete Sámi-collectie van Noord-Europa). Lunch in het dorp Inari. Middag ijsvissen of een begeleide boswandeling.' },
-    { day: '03', title: 'Sneeuwscootertocht op het Inari-meer', body: 'Met gids per sneeuwscooter het bevroren meer op, met zicht op het heilige eiland Ukonkivi (het eiland zelf betreedt u niet). \'s Winters al donker om 14:30, terug in de hut voor het lange noorderlichtvenster.' },
+    { day: '02', title: 'Sámi-cultuur · Siida-museum', body: 'De ochtend in het Sámi-museum Siida en lunch in het dorp Inari. \'s Middags ijsvissen of een boswandeling met gids.' },
+    { day: '03', title: 'Sneeuwscootertocht op het Inari-meer', body: 'Ga met een gids het ijs van het meer op. Het heilige eiland Ukonkivi ligt aan de horizon, maar niemand gaat daar aan land. Midden in de winter wordt het \'s middags al donker, dus u bent ruim op tijd terug in het huisje voor het noorderlicht.' },
     { day: '04', title: 'Rustige vertrekdag', body: 'Bezoek rendierboerderij, laatste sauna, terug naar IVL. Verleng zo mogelijk met twee dagen, Inari beloont traagheid.' },
   ],
   heroH1: 'Inari-accommodatie',
@@ -457,27 +457,27 @@ Voor langere wildernisritten gaat de weg verder naar Utsjoki en de Noorse grens.
 }
 
 const ja: DestinationBody = {
-  tagline: 'サーミ文化の中心、フィンランドで3番目に大きな湖、そしてフィンランド領ラップランドでもっとも辺鄙なキャビン。',
-  description: `イナリはフィンランドのサーミ文化の中心地であり、面積では同国最大の自治体です。イナリ湖(Inarijärvi)は1,040平方km、3,000の島々が点在し、国内3番目に大きく、ヨーロッパでも有数の澄んだ湖です。
+  tagline: 'サーミ文化の中心地、フィンランド有数の大きな湖、そして隣家が見えないキャビン。',
+  description: `イナリはフィンランドのサーミ文化の中心地で、面積では国内最大の自治体です。イナリ湖は国内でも有数の大きな湖で、面積は1,083平方km、島の数は3,300を超えます。
 
-ここは深北です。キャビンは文字どおりの僻地に建ち、村から車で10分も走れば、180度の地平線に他の灯りひとつ見えない湖岸に立てます。イナリ村のSIIDA博物館がサーミの伝統を支え、周囲の原野はウツヨキ国境のツンドラ台地へとつながっています。`,
+キャビンは本当に人里離れた場所にあります。村から車で10分走るだけで、明かりがひとつも見えない湖岸に出られることもあります。村にはサーミ博物館Siidaがあり、北のウツヨキ方面へ向かうと、木のないフェルの風景が開けます。`,
   facts: [
-    { label: '湖の面積', value: '1,040平方km' },
-    { label: 'イナリ湖の島', value: '3,000島' },
+    { label: '湖の面積', value: '1,083平方km' },
+    { label: 'イナリ湖の島', value: '3,318島' },
     { label: 'サーミ博物館', value: 'Siida' },
     { label: '最寄り空港', value: 'IVL 40分' },
   ],
   highlights: [
-    { title: 'イナリ湖の独占感', body: '湖畔の宿は意図的に離して配置されています。プライベート桟橋、冬はアイスフィッシング、夏は聖なるウコンキヴィ島のそばを巡るボートクルーズが楽しめます（島への上陸は現在認められていません）。' },
-    { title: 'SIIDAサーミ博物館・自然センター', body: '北欧諸国でもっともすぐれたサーミ文化への入り口。先住民の歴史、言語、サープミの生態系がひとつの建物に集約されています。' },
-    { title: '湖面に広がるオーロラ', body: '湖岸からは180度の遮るもののない空が望めます。冬は凍った湖面に映るオーロラがとくに劇的です。' },
+    { title: 'イナリ湖に自分だけの岸辺', body: '湖岸のキャビンやホテルは、互いに遠く離れています。冬は氷に穴を開けて釣りをし、夏は船で聖なる島ウコンキヴィのそばを通ります。島への上陸は、今は認められていません。' },
+    { title: 'SIIDAサーミ博物館・自然センター', body: '2024年に欧州年間最優秀博物館賞を受賞しました。サーミの歴史と言語、北の自然を一つの建物で学べます。' },
+    { title: '湖の上に広がるオーロラ', body: '湖岸からは、地平線の端から端まで空を見渡せます。秋のオーロラは水面に映り、冬のオーロラは氷を照らします。' },
     { title: 'サーミの食文化', body: '地元の厨房はポロンカリスティス（炒めトナカイ）、コールドスモークの北極イワナ、クラウドベリーのデザートを供します。周囲の大地から採れた素材です。' },
-    { title: 'ツンドラの山岳ハイキング', body: 'イナリの北で樹林は薄まり、開けたラップランドの山岳へと続きます。ケヴォとウツヨキを横断する夏のハイキングは、ヨーロッパで最も遠く感じられます。' },
-    { title: '冬のハスキー&スノーモービル', body: 'イナリ周辺の犬舎は凍ったイナリ湖の氷上をそりで巡るルートを運行します。広々として木がなく、速く、静かです。' },
+    { title: '開けたフェルのハイキング', body: 'イナリから北へ行くと、森はまばらになり、開けたフェルへと変わります。ケヴォやウツヨキのトレイルでは、夏でも景色を独り占めできることがあります。' },
+    { title: '冬のハスキー&スノーモービル', body: '冬は、犬ぞりやスノーモービルでイナリ湖の氷上に出るツアーがあります。さえぎるものがなく、遠くまで見渡せます。' },
   ],
-  whenToGo: `9月下旬〜4月初旬がオーロラ・シーズン。この緯度ではオーロラ帯がしばしば真上に位置します。
-6月中旬〜7月下旬は白夜：およそ6週間、太陽は沈みません。
-8月中旬には短く濃密なルスカ（紅葉）が訪れ、山岳一面が赤と橙に染まります。`,
+  whenToGo: `オーロラは8月下旬から4月初めまで見られます。晴れた夜には、頭の真上に現れることもよくあります。
+5月下旬から7月下旬までは、太陽がまったく沈みません。
+9月初めにはルスカ（紅葉）が訪れ、フェルが赤やオレンジに染まります。`,
   howToGet: `イヴァロ（IVL）へ。送迎は40分。ヘルシンキ〜イヴァロは毎日運航、冬季には英国・中央ヨーロッパからの季節チャーター便があります。
 レンタカーを。最高のキャビンは湖畔の側道沿いにあり、自前の移動手段が必要です。
 原野へのロングトリップでは、道路はウツヨキとノルウェー国境まで続きます。`,
@@ -485,7 +485,7 @@ const ja: DestinationBody = {
     'イナリ湖畔のログキャビン。4〜6名、専用の湖岸、薪サウナ、氷釣り装備付き。',
     '遠隔のウィルダネスヴィラ。オフグリッド感と完全な快適性。どの方角を見ても、何時間分もの手つかずの森。',
     'サーミ家族経営のキャビン。小ぶりで個人的、しばしばトナカイ放牧の伝統と現地の語りが付随します。',
-    'イナリ村北のオーロラ・グラスリトリート。高緯度での空の観賞専用に設計されています。',
+    'イナリとイヴァロの周辺にある、ガラス屋根の客室とキャビン。ベッドから空を眺められます。',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '南へ50分、UKK原野への玄関口。' },
@@ -494,14 +494,14 @@ const ja: DestinationBody = {
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'イナリ湖の静かな東岸、集落の明かりから離れて。釣り、サウナ、氷上のオーロラツアー。' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'イヴァロ空港から20分。ガラス屋根のキャビン、オーロラ・ウェイクアップサービス。' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'イナリとサーリセルカの間にある、建築家設計のオールスイートロッジ。' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'イヴァロ空港から15分。ガラス屋根のキャビンがあり、オーロラが出るとアプリで知らせてくれます。' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'サーリセルカの南にあり、イヴァロ空港から約45分。客室、ログキャビン、ガラス屋根のAurora Cabinsがあります。' },
     { name: 'イナリのすべての宿泊施設', href: HOTEL_SEARCH_FOR('ja').inari, sid: 'destination_inari_all_search', note: 'Trip.comでイナリの全宿を閲覧できます。' },
   ],
   transport: [
     { mode: 'plane', label: 'イヴァロ空港（IVL）から', detail: 'ヘルシンキからは通年直行便。冬季はロンドン（ガトウィック）やパリなどから季節便。北へ50km / 40分でイナリ村。' },
     { mode: 'bus', label: 'イナリへの空港送迎', detail: 'IVLから要予約シャトルまたはタクシー（約40分）。予約不要の空港バスはサーリセルカ方面のみ。' },
-    { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: 'IVLからイナリ村まで60〜80ユーロ。多くの上級宿は専用送迎を用意しています。' },
+    { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: 'イヴァロ空港からイナリ村まで約130〜140ユーロ。一人なら乗り合いの送迎のほうが安く済みますが、事前の予約が必要です。' },
     { mode: 'car', label: 'サーリセルカからの運転', detail: 'E75を50分。サーリセルカ拠点なら気軽な日帰り。多くの旅行者は両所で宿泊を分けます。' },
   ],
   carRental: {
@@ -512,8 +512,8 @@ const ja: DestinationBody = {
   },
   dayPlan: [
     { day: '01', title: '到着・湖畔キャビン', body: 'IVL昼便、北へ走りイナリ村またはネリムへ。落ち着き、サウナ、湖岸を散策。2時間目にはイナリの静けさが身体に染みます。' },
-    { day: '02', title: 'サーミ文化・Siida博物館', body: '午前はSiida（サーミの先住民博物館。北欧でもっとも充実したサーミ・コレクション）。昼はイナリ村で。午後は氷釣りまたはガイド付きの森歩き。' },
-    { day: '03', title: 'イナリ湖のスノーモービル', body: 'ガイド付きスノーモービルで凍ったイナリ湖の氷上へ。聖なるウコンキヴィ島を遠くに望みます（島への上陸はできません）。冬は14:30には暗くなります。キャビンに戻り、長いオーロラ・ウィンドウへ。' },
+    { day: '02', title: 'サーミ文化・Siida博物館', body: '午前はサーミ博物館Siidaを見学し、イナリ村で昼食をとります。午後は氷釣りか、ガイドと歩く森の散策へ。' },
+    { day: '03', title: 'イナリ湖のスノーモービル', body: 'ガイドと一緒に、凍った湖の上へ出かけます。聖なる島ウコンキヴィが遠くに見えますが、島には上陸しません。真冬は午後のうちに暗くなるので、余裕をもってキャビンに戻り、オーロラを待てます。' },
     { day: '04', title: 'ゆっくり出発', body: 'トナカイ農場訪問、最後のサウナ、IVLへ運転。可能なら2日延ばしてください。イナリはゆっくり過ごすほど報われます。' },
   ],
   heroH1: 'イナリの宿泊',
@@ -522,27 +522,27 @@ const ja: DestinationBody = {
 }
 
 const es: DestinationBody = {
-  tagline: 'Capital sami, el tercer lago más grande de Finlandia y las cabañas más remotas de la Laponia finlandesa.',
-  description: `Inari es la capital de la cultura sami finlandesa y el mayor municipio de Finlandia por superficie. El lago Inari, Inarijärvi, tiene 1.040 km² salpicados con 3.000 islas, es el tercer lago más grande del país y una de las masas de agua más cristalinas de Europa.
+  tagline: 'El corazón de la cultura sami, uno de los lagos más grandes de Finlandia y cabañas sin vecinos a la vista.',
+  description: `Inari es el centro de la cultura sami en Finlandia y el municipio más extenso del país. El lago Inari es uno de los más grandes de Finlandia. Ocupa 1.083 kilómetros cuadrados y tiene más de 3.300 islas.
 
-Esto es el norte profundo. Las cabañas aquí son genuinamente remotas: diez minutos en coche desde el pueblo le pueden dejar en una orilla sin ninguna otra luz visible en 180° de horizonte. El museo SIIDA en el pueblo de Inari ancla el patrimonio sami, y la naturaleza circundante se adentra en las mesetas de tundra de la frontera de Utsjoki.`,
+Las cabañas están realmente apartadas. A diez minutos en coche del pueblo puede haber una orilla desde la que no se ve ni una sola luz. El museo sami Siida está en el pueblo, y hacia el norte el paisaje se abre en fjäll sin árboles, en dirección a Utsjoki.`,
   facts: [
-    { label: 'Tamaño del lago', value: '1.040 km²' },
-    { label: 'Islas del lago Inari', value: '3.000' },
+    { label: 'Tamaño del lago', value: '1.083 km²' },
+    { label: 'Islas del lago Inari', value: '3.318' },
     { label: 'Museo sami', value: 'Siida' },
     { label: 'Aeropuerto más cercano', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Exclusividad del lago Inari', body: 'Los alojamientos en la orilla están separados a propósito. Embarcaderos privados, agujeros para pesca en hielo en invierno, en verano, paseos en barco junto a la isla sagrada de Ukonkivi (ya no se permite desembarcar en ella).' },
-    { title: 'Museo sami y centro natural SIIDA', body: 'La mejor introducción a la cultura sami en los países nórdicos, historia indígena, lengua y ecología de Sápmi, todo en un edificio.' },
-    { title: 'Aurora sobre aguas abiertas', body: 'La orilla del lago ofrece un raro cielo despejado a 180°. En invierno, los reflejos de la aurora sobre la superficie helada hacen la observación inusualmente espectacular.' },
+    { title: 'Su propia orilla en el lago Inari', body: 'Las cabañas y los hoteles de la orilla están lejos unos de otros. En invierno se pesca en el hielo y en verano los barcos pasan junto a la isla sagrada de Ukonkivi. Ya no está permitido desembarcar en ella.' },
+    { title: 'Museo sami y centro natural SIIDA', body: 'Museo Europeo del Año 2024. Bajo un mismo techo se descubren la historia y las lenguas sami y la naturaleza del norte.' },
+    { title: 'Auroras sobre el lago', body: 'Desde la orilla se ve el cielo de un horizonte a otro. En otoño las auroras se reflejan en el agua y en invierno iluminan el hielo.' },
     { title: 'Tradiciones culinarias sami', body: 'Las cocinas locales sirven poronkäristys (reno salteado), trucha alpina ahumada en frío, postres de mora ártica, ingredientes de la tierra a su alrededor.' },
-    { title: 'Senderismo en la tundra', body: 'Al norte de Inari, el bosque se va abriendo a la tundra abierta de Laponia. Las caminatas estivales por Kevo y Utsjoki son lo más remoto que ofrece Europa.' },
-    { title: 'Acceso a huskys y motonieves en invierno', body: 'Las granjas en torno a Inari operan rutas en trineo sobre el hielo del Inarijärvi, abierto, sin árboles, sorprendentemente rápido y silencioso.' },
+    { title: 'Senderismo en los fjäll abiertos', body: 'Al norte de Inari el bosque se va aclarando hasta dar paso al fjäll abierto. En los senderos de Kevo y Utsjoki puede tener el paisaje para usted solo incluso en verano.' },
+    { title: 'Acceso a huskys y motonieves en invierno', body: 'En invierno se organizan salidas con huskys y en motonieve por el hielo del lago Inari. En ese espacio abierto se ve muy lejos.' },
   ],
-  whenToGo: `Finales de septiembre – principios de abril es temporada de aurora; en esta latitud, el óvalo auroral se sitúa con frecuencia justo sobre la vertical.
-Mediados de junio – finales de julio es sol de medianoche: el sol no se pone durante unas seis semanas.
-A mediados de agosto llega la ruska (color otoñal) corta e intensa, rojos y naranjas por la tundra.`,
+  whenToGo: `Las auroras se ven de finales de agosto a principios de abril. En una noche despejada, a menudo están justo encima de la cabeza.
+De finales de mayo a finales de julio el sol no se pone en ningún momento.
+A principios de septiembre los fjäll se tiñen de rojo y naranja con los colores del otoño.`,
   howToGet: `Vuele a Ivalo (IVL), traslado de 40 min. Diario directo Helsinki – Ivalo, rutas chárter estacionales desde Reino Unido y Europa central.
 Alquile coche, las mejores cabañas están en caminos secundarios junto al lago y requieren transporte propio.
 Para viajes prolongados al territorio salvaje, la carretera continúa a Utsjoki y a la frontera con Noruega.`,
@@ -550,7 +550,7 @@ Para viajes prolongados al territorio salvaje, la carretera continúa a Utsjoki 
     'Cabañas de troncos a orillas del Inarijärvi, 4–6 huéspedes, costa privada, sauna de leña, equipo para pescar en el hielo.',
     'Villas remotas en la naturaleza, sensación off-grid con confort total, horas de bosque virgen en cualquier dirección.',
     'Cabañas regentadas por familias sami, pequeñas, personales, a menudo con tradición de pastoreo de renos y narración in situ.',
-    'Refugios aurora de cristal al norte del pueblo de Inari, diseñados específicamente para observar el cielo en latitudes altas.',
+    'Habitaciones y cabañas con techo de cristal en torno a Inari e Ivalo. El cielo se mira desde la cama.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Puerta a la naturaleza UKK, 50 min al sur.' },
@@ -559,14 +559,14 @@ Para viajes prolongados al territorio salvaje, la carretera continúa a Utsjoki 
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'En la tranquila orilla oriental del lago Inari, lejos de las luces de los pueblos. Pesca, saunas y salidas de auroras sobre el hielo del lago.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'A 20 min del aeropuerto de Ivalo, cabañas con techo de cristal, servicio de aviso por aurora.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Lodge de diseño de arquitectos, todo suites, entre Inari y Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'A 15 minutos del aeropuerto de Ivalo. Cabañas con techo de cristal y avisos de auroras a través de una app.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Al sur de Saariselkä, a unos 45 minutos del aeropuerto de Ivalo. Habitaciones, cabañas de troncos y Aurora Cabins con techo de cristal.' },
     { name: 'Todos los alojamientos de Inari', href: HOTEL_SEARCH_FOR('es').inari, sid: 'destination_inari_all_search', note: 'Consulte todas las propiedades de Inari en Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Ivalo (IVL)', detail: 'Vuelos directos desde Helsinki todo el año; en invierno rutas estacionales desde Londres-Gatwick y París, entre otras. 50 km / 40 min al norte hasta el pueblo de Inari.' },
     { mode: 'bus', label: 'Traslado del aeropuerto a Inari', detail: 'Traslado reservado o taxi desde IVL (~40 min). El bus sin reserva solo va hacia Saariselkä.' },
-    { mode: 'car', label: 'Taxi o traslado pre-reservado', detail: '60–80 € de IVL al pueblo de Inari. La mayoría de las propiedades premium ofrecen traslado privado.' },
+    { mode: 'car', label: 'Taxi o traslado pre-reservado', detail: 'Unos 130–140 € del aeropuerto de Ivalo al pueblo de Inari. Para una sola persona el traslado compartido sale más barato, pero hay que reservarlo con antelación.' },
     { mode: 'car', label: 'Conducir desde Saariselkä', detail: '50 min por la E75. Excursión fácil si su base es Saariselkä, muchos viajeros reparten las noches.' },
   ],
   carRental: {
@@ -577,8 +577,8 @@ Para viajes prolongados al territorio salvaje, la carretera continúa a Utsjoki 
   },
   dayPlan: [
     { day: '01', title: 'Aterrizaje · cabaña junto al lago', body: 'Vuelo al mediodía a IVL, conducir al norte hasta el pueblo de Inari o más lejos hasta Nellim. Acomodarse, sauna, paseo por la orilla. El silencio de Inari se asienta a la segunda hora.' },
-    { day: '02', title: 'Cultura sami · museo Siida', body: 'Mañana en Siida (el museo sami indígena, la colección sami más completa de los países nórdicos). Almuerzo en el pueblo. Por la tarde, pesca en hielo o paseo guiado por el bosque.' },
-    { day: '03', title: 'Motonieve en el lago Inari', body: 'Salida guiada en motonieve por el lago helado, con vistas a la isla sagrada de Ukonkivi (no se desembarca en ella). En invierno oscurece a las 14:30, vuelta a la cabaña para la larga ventana de aurora.' },
+    { day: '02', title: 'Cultura sami · museo Siida', body: 'Mañana en el museo sami Siida y comida en el pueblo de Inari. Por la tarde, pesca en el hielo o un paseo guiado por el bosque.' },
+    { day: '03', title: 'Motonieve en el lago Inari', body: 'Salga al hielo del lago con un guía. La isla sagrada de Ukonkivi se ve en el horizonte, pero nadie desembarca en ella. En pleno invierno oscurece ya por la tarde, así que vuelve a la cabaña con tiempo de sobra para las auroras.' },
     { day: '04', title: 'Salida pausada', body: 'Visita a una granja de renos, última sauna, vuelta a IVL. Amplíe 2 días si puede, Inari recompensa la calma.' },
   ],
   heroH1: 'Alojamiento en Inari',
@@ -587,27 +587,27 @@ Para viajes prolongados al territorio salvaje, la carretera continúa a Utsjoki 
 }
 
 const ptBR: DestinationBody = {
-  tagline: 'Capital sámi, o terceiro maior lago da Finlândia e as cabanas mais remotas da Lapônia finlandesa.',
-  description: `Inari é a capital da cultura sámi finlandesa e o maior município da Finlândia em área. O Lago Inari, Inarijärvi, tem 1.040 km² salpicados por 3.000 ilhas, é o terceiro maior lago do país e um dos corpos d'água mais cristalinos da Europa.
+  tagline: 'O coração da cultura sámi, um dos maiores lagos da Finlândia e cabanas sem nenhum vizinho à vista.',
+  description: `Inari é o centro da cultura sámi na Finlândia e o maior município do país em área. O Lago Inari é um dos maiores lagos da Finlândia. Tem 1.083 quilômetros quadrados e mais de 3.300 ilhas.
 
-Este é o norte profundo. As cabanas aqui são genuinamente remotas: dez minutos de carro a partir da vila podem deixar você em uma margem sem nenhuma outra luz visível em 180° de horizonte. O museu SIIDA na vila de Inari ancora o patrimônio sámi, e a natureza ao redor se estende para os platôs de tundra da fronteira de Utsjoki.`,
+As cabanas são remotas de verdade. Dez minutos de carro a partir da vila podem levar você a uma margem de onde não se vê uma única luz. O museu sámi Siida fica na vila e, ao norte, a paisagem se abre em fjäll sem árvores na direção de Utsjoki.`,
   facts: [
-    { label: 'Tamanho do lago', value: '1.040 km²' },
-    { label: 'Ilhas do Lago Inari', value: '3.000' },
+    { label: 'Tamanho do lago', value: '1.083 km²' },
+    { label: 'Ilhas do Lago Inari', value: '3.318' },
     { label: 'Museu sámi', value: 'Siida' },
     { label: 'Aeroporto mais próximo', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Exclusividade do Lago Inari', body: 'As propriedades na margem do lago ficam propositalmente afastadas. Cais privativos, buracos para pesca no gelo no inverno, no verão, passeios de barco contornando a ilha sagrada Ukonkivi (desembarques não são mais permitidos).' },
-    { title: 'Museu sámi e centro de natureza SIIDA', body: 'A melhor introdução à cultura sámi nos países nórdicos, história indígena, língua e ecologia de Sápmi, tudo em um único edifício.' },
-    { title: 'Aurora sobre águas abertas', body: 'A margem do lago oferece um raro céu desimpedido em 180°. No inverno, os reflexos da aurora na superfície congelada tornam a observação especialmente dramática.' },
+    { title: 'Uma margem só sua no Lago Inari', body: 'As cabanas e os hotéis da margem ficam longe uns dos outros. No inverno você pesca no gelo e, no verão, os barcos passam pela ilha sagrada Ukonkivi. O desembarque na ilha não é mais permitido.' },
+    { title: 'Museu sámi e centro de natureza SIIDA', body: 'Museu Europeu do Ano em 2024. No mesmo prédio você conhece a história e as línguas dos sámi e a natureza do norte.' },
+    { title: 'Aurora sobre o lago', body: 'Da margem você vê o céu de um horizonte ao outro. No outono a aurora se reflete na água e, no inverno, ilumina o gelo.' },
     { title: 'Tradições alimentares sámi', body: 'As cozinhas locais servem poronkäristys (rena salteada), salvelino defumado a frio, sobremesas de amora-ártica, ingredientes da terra ao seu redor.' },
-    { title: 'Caminhadas na tundra', body: 'Ao norte de Inari, a linha das árvores se afina até a tundra aberta da Lapônia. As caminhadas de verão por Kevo e Utsjoki são o que a Europa oferece de mais remoto.' },
-    { title: 'Acesso a huskies e snowmobile no inverno', body: 'Canis em torno de Inari operam rotas de trenó sobre o gelo do Inarijärvi, aberto, sem árvores, surpreendentemente rápido e silencioso.' },
+    { title: 'Caminhadas no fjäll aberto', body: 'Ao norte de Inari, a floresta vai rareando até virar fjäll aberto. Nas trilhas de Kevo e Utsjoki, mesmo no verão, dá para ter a paisagem só para você.' },
+    { title: 'Acesso a huskies e snowmobile no inverno', body: 'No inverno há passeios com huskies e de snowmobile no gelo do Lago Inari. Em espaço aberto, a vista vai longe.' },
   ],
-  whenToGo: `Fim de setembro a início de abril é temporada de aurora; nesta latitude, o oval auroral fica frequentemente sobre o céu.
-Meados de junho a fim de julho é sol da meia-noite: o sol não se põe por cerca de seis semanas.
-Meados de agosto traz a ruska (cor de outono) curta e intensa, vermelhos e laranjas pela tundra.`,
+  whenToGo: `A aurora pode ser vista do fim de agosto ao início de abril. Em noites de céu limpo, muitas vezes ela está bem acima da sua cabeça.
+Do fim de maio ao fim de julho, o sol não se põe em momento algum.
+No início de setembro, os fjäll ficam vermelhos e alaranjados com as cores do outono.`,
   howToGet: `Voe até Ivalo (IVL), traslado de 40 min. Voos diários diretos Helsinque – Ivalo, rotas charter sazonais do Reino Unido e da Europa central.
 Alugue um carro, as melhores cabanas ficam em estradas secundárias à beira do lago e exigem transporte próprio.
 Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronteira com a Noruega.`,
@@ -615,7 +615,7 @@ Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronte
     'Cabanas de tronco à beira do Inarijärvi, 4–6 hóspedes, costa privativa, sauna a lenha, equipamento para pesca no gelo.',
     'Vilas remotas no mato, sensação off-grid com conforto total, horas de floresta intocada em qualquer direção.',
     'Cabanas administradas por famílias sámi, pequenas, pessoais, frequentemente com herança de pastoreio de renas e narração no local.',
-    'Refúgios aurora de vidro ao norte da vila de Inari, projetados especificamente para observação do céu em alta latitude.',
+    'Quartos e cabanas com teto de vidro em torno de Inari e Ivalo. Você observa o céu da cama.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portal para a natureza UKK, 50 min ao sul.' },
@@ -624,14 +624,14 @@ Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronte
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Na tranquila margem leste do Lago Inari, longe das luzes dos vilarejos. Pesca, saunas e passeios de aurora sobre o gelo do lago.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'A 20 min do aeroporto de Ivalo, cabanas com teto de vidro, serviço de despertar por aurora.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Lodge projetado por arquitetos, todo em suítes, entre Inari e Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'A 15 minutos do aeroporto de Ivalo. Cabanas com teto de vidro e alertas de aurora por aplicativo.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Ao sul de Saariselkä, a cerca de 45 minutos do aeroporto de Ivalo. Quartos, cabanas de tronco e Aurora Cabins com teto de vidro.' },
     { name: 'Todas as hospedagens de Inari', href: HOTEL_SEARCH_FOR('pt-BR').inari, sid: 'destination_inari_all_search', note: 'Veja todas as propriedades de Inari no Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Ivalo (IVL)', detail: 'Voos diretos de Helsinque o ano todo; no inverno, rotas sazonais de Londres-Gatwick e Paris, entre outras. 50 km / 40 min ao norte até a vila de Inari.' },
     { mode: 'bus', label: 'Transfer do aeroporto até Inari', detail: 'Transfer reservado ou táxi do IVL (~40 min). O ônibus sem reserva vai apenas na direção de Saariselkä.' },
-    { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: '€60–80 de IVL até a vila de Inari. A maioria das propriedades premium oferece traslado privativo.' },
+    { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: 'Cerca de € 130–140 do aeroporto de Ivalo até a vila de Inari. Para uma pessoa só, o traslado compartilhado sai mais barato, mas é preciso reservar com antecedência.' },
     { mode: 'car', label: 'Dirigir a partir de Saariselkä', detail: '50 min pela E75. Bate-volta fácil se sua base for Saariselkä, muitos viajantes dividem as noites.' },
   ],
   carRental: {
@@ -642,8 +642,8 @@ Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronte
   },
   dayPlan: [
     { day: '01', title: 'Pouso · cabana à beira do lago', body: 'Voo do meio-dia para IVL, dirigir ao norte até a vila de Inari ou mais adiante até Nellim. Acomodar-se, sauna, caminhada à beira do lago. O silêncio de Inari se instala já na segunda hora.' },
-    { day: '02', title: 'Cultura sámi · museu Siida', body: 'Manhã no Siida (o museu indígena sámi, a coleção sámi mais completa dos países nórdicos). Almoço na vila. À tarde, pesca no gelo ou caminhada guiada pela floresta.' },
-    { day: '03', title: 'Snowmobile no Lago Inari', body: 'Passeio guiado de snowmobile pelo lago congelado, com vista para a ilha sagrada Ukonkivi (sem desembarcar nela). No inverno escurece às 14:30, de volta à cabana para a longa janela de aurora.' },
+    { day: '02', title: 'Cultura sámi · museu Siida', body: 'Manhã no museu sámi Siida e almoço na vila de Inari. À tarde, pesca no gelo ou caminhada guiada pela floresta.' },
+    { day: '03', title: 'Snowmobile no Lago Inari', body: 'Saia com um guia pelo gelo do lago. A ilha sagrada Ukonkivi aparece no horizonte, mas ninguém desembarca nela. No auge do inverno escurece ainda à tarde, então você volta à cabana com tempo de sobra para a aurora.' },
     { day: '04', title: 'Partida lenta', body: 'Visita a uma fazenda de renas, última sauna, retorno a IVL. Estenda 2 dias se possível, Inari recompensa quem fica devagar.' },
   ],
   heroH1: 'Hospedagem em Inari',
@@ -652,27 +652,27 @@ Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronte
 }
 
 const zhCN: DestinationBody = {
-  tagline: '薩米文化首府、芬蘭第三大湖，以及芬蘭拉普蘭最偏遠的小屋。',
-  description: `伊納里是芬蘭薩米文化的首府，也是芬蘭面積最大的市鎮。伊納里湖(Inarijärvi)面積1,040平方公里，點綴著3,000座小島，是芬蘭第三大湖，也是歐洲最清澈的水體之一。
+  tagline: '薩米文化的中心、芬蘭數一數二的大湖，還有看不見鄰居的小屋。',
+  description: `伊納里是芬蘭薩米文化的中心，也是全國面積最大的市鎮。伊納里湖是芬蘭最大的湖泊之一，面積1,083平方公里，湖中島嶼超過3,300座。
 
-這裡是深北。這裡的小屋是真正意義上的偏遠：從村莊驅車十分鐘，就可置身於180°地平線上看不到其他燈光的湖岸。伊納里村中的SIIDA博物館是薩米文化的核心，周圍的荒野延伸至烏茨約基邊境的苔原高原。`,
+這裡的小屋真的很偏遠。從村裡開車十分鐘，就可能來到看不見一點燈光的湖岸。薩米博物館Siida就在村裡，往北朝烏茨約基走，景色逐漸轉為沒有樹木的開闊山地。`,
   facts: [
-    { label: '湖面面積', value: '1,040平方公里' },
-    { label: '伊納里湖島嶼', value: '3,000座' },
+    { label: '湖面面積', value: '1,083平方公里' },
+    { label: '伊納里湖島嶼', value: '3,318座' },
     { label: '薩米博物館', value: 'Siida' },
     { label: '最近機場', value: 'IVL 40分鐘' },
   ],
   highlights: [
-    { title: '伊納里湖的獨享感', body: '湖岸住宿刻意彼此疏遠。私人碼頭、冬季冰釣孔、夏季可乘船巡遊，途經神聖的Ukonkivi島（現已禁止登島）。' },
-    { title: 'SIIDA薩米博物館與自然中心', body: '在北歐最好的薩米文化入門。原住民歷史、語言、Sápmi的生態，集合於一棟建築。' },
-    { title: '開闊水面上的極光', body: '湖岸提供罕見的180°無遮擋天空。冬季，極光在冰面上的倒影使觀賞格外震撼。' },
+    { title: '伊納里湖畔的專屬湖岸', body: '湖岸的小屋和飯店彼此相距很遠。冬天在冰上垂釣，夏天搭船經過神聖的Ukonkivi島。島上現在已不允許登陸。' },
+    { title: 'SIIDA薩米博物館與自然中心', body: '2024年歐洲年度博物館。在同一棟建築裡，就能認識薩米人的歷史、語言和北方的自然。' },
+    { title: '湖面上方的極光', body: '站在湖岸，可以看到從一側地平線延伸到另一側的天空。秋天，極光倒映在水中。冬天，極光照亮冰面。' },
     { title: '薩米飲食傳統', body: '當地廚房供應poronkäristys（炒馴鹿）、冷燻北極紅點鮭、雲莓甜點。食材都來自周邊土地。' },
-    { title: '苔原山地健行', body: '伊納里以北樹線漸稀，過渡到開闊的拉普蘭苔原。穿越Kevo與烏茨約基的夏季健行，是歐洲最偏遠的體驗之一。' },
-    { title: '冬季哈士奇與雪上摩托車', body: '伊納里周邊犬舍在凍結的Inarijärvi湖面上開闢雪橇路線。開闊、無樹，出奇地快且寂靜。' },
+    { title: '開闊山地健行', body: '從伊納里往北，森林漸漸稀疏，變成開闊的山地。在Kevo和烏茨約基的步道上，即使是夏天，也可能獨享整片風景。' },
+    { title: '冬季哈士奇與雪上摩托車', body: '冬天可以參加哈士奇雪橇或雪上摩托車行程，前往伊納里湖的冰面。湖上開闊，視野很遠。' },
   ],
-  whenToGo: `9月下旬至4月初是極光季；此緯度上，極光橢圓帶常常正懸頭頂。
-6月中旬至7月下旬是午夜陽光季：大約六週時間太陽不落。
-8月中旬迎來短暫而濃烈的ruska（秋色）。苔原一片紅橙。`,
+  whenToGo: `8月下旬至4月初看得到極光。晴朗的夜晚，極光常常就在頭頂正上方。
+從5月下旬到7月下旬，太陽完全不落。
+9月初迎來ruska（秋色），山地轉為紅色和橙色。`,
   howToGet: `飛往伊瓦洛(IVL)，接送40分鐘。每日有赫爾辛基。伊瓦洛直飛，冬季還有來自英國與中歐的季節包機。
 租車。最棒的小屋位於湖畔小路，需要私人車輛。
 若進行長途荒野旅行，公路繼續通往Utsjoki及挪威邊境。`,
@@ -680,7 +680,7 @@ const zhCN: DestinationBody = {
     '伊納里湖畔原木小屋。可住4–6人，私人湖岸、柴燒桑拿、冰釣裝備。',
     '偏遠荒野別墅。脫網般的體驗與完整舒適，任何方向都是幾小時的未受干擾森林。',
     '薩米家庭經營的小屋。小巧而具個性，常伴有馴鹿放牧傳統與現場講述。',
-    '伊納里村以北的極光玻璃靜修屋。專為高緯度觀星而設計。',
+    '伊納里和伊瓦洛周邊的玻璃屋頂客房與小屋。躺在床上就能看天空。',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: '通往UKK荒野的入口，南行50分鐘。' },
@@ -689,14 +689,14 @@ const zhCN: DestinationBody = {
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: '位於伊納里湖靜謐的東岸，遠離村鎮燈光。冰湖上的垂釣、桑拿與極光之旅。' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '距伊瓦洛機場20分鐘。玻璃屋頂小屋，提供極光喚醒服務。' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: '位於伊納里與薩利色爾卡之間，由建築師設計的全套房小屋。' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '距伊瓦洛機場15分鐘。玻璃屋頂小屋，出現極光時會透過App通知。' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: '位於薩利色爾卡以南，距伊瓦洛機場約45分鐘。有客房、原木小屋和玻璃屋頂的Aurora Cabins。' },
     { name: '伊納里全部住宿', href: HOTEL_SEARCH_FOR('zh-CN').inari, sid: 'destination_inari_all_search', note: '在Trip.com瀏覽伊納里所有房源。' },
   ],
   transport: [
     { mode: 'plane', label: '從伊瓦洛機場(IVL)出發', detail: '赫爾辛基直飛全年營運；冬季有倫敦蓋特威克、巴黎等季節性航線。北行50公里 / 40分鐘抵達伊納里村。' },
     { mode: 'bus', label: '機場至伊納里接駁', detail: '需預訂接駁車或從IVL乘計程車（約40分鐘）。免預訂機場巴士僅開往薩利色爾卡方向。' },
-    { mode: 'car', label: '計程車或預訂接送', detail: '從IVL至伊納里村60–80歐元。大多數高檔房源提供私人接送。' },
+    { mode: 'car', label: '計程車或預訂接送', detail: '從伊瓦洛機場到伊納里村約130–140歐元。一個人搭共乘接駁比較便宜，但必須事先預約。' },
     { mode: 'car', label: '從薩利色爾卡自駕', detail: '沿E75行駛50分鐘。如以薩利色爾卡為基地，日遊輕鬆。許多旅客分宿兩地。' },
   ],
   carRental: {
@@ -707,8 +707,8 @@ const zhCN: DestinationBody = {
   },
   dayPlan: [
     { day: '01', title: '抵達 · 湖畔小屋', body: '中午抵達IVL，向北驅車至伊納里村或更遠的Nellim。安頓、桑拿、湖邊散步。第二個小時，伊納里的寂靜就會沉下來。' },
-    { day: '02', title: '薩米文化 · Siida博物館', body: '上午在Siida（薩米原住民博物館，北歐最完整的薩米館藏）。在伊納里村午餐。下午冰釣或隨導遊森林漫步。' },
-    { day: '03', title: '伊納里湖雪上摩托車', body: '由導遊帶領，乘雪上摩托車馳騁於凍結的湖面，遠眺神聖的Ukonkivi島（不可登島）。冬季14:30天即暗。回到小屋，迎接漫長的極光時段。' },
+    { day: '02', title: '薩米文化 · Siida博物館', body: '上午參觀薩米博物館Siida，在伊納里村吃午餐。下午冰釣，或跟著導遊到森林散步。' },
+    { day: '03', title: '伊納里湖雪上摩托車', body: '跟著導遊走上結冰的湖面。神聖的Ukonkivi島就在遠方的地平線上，但不會登島。隆冬時節下午就天黑，您可以從容回到小屋，等待極光。' },
     { day: '04', title: '緩慢啟程', body: '馴鹿農場參觀、最後一次桑拿、驅車返回IVL。條件允許就多加兩天。伊納里慢遊回報最豐。' },
   ],
   heroH1: '伊納里住宿',
@@ -717,27 +717,27 @@ const zhCN: DestinationBody = {
 }
 
 const sv: DestinationBody = {
-  tagline: 'Samisk huvudort, Finlands tredje största sjö och de mest avlägsna stugorna i finska Lappland.',
-  description: `Inari är huvudorten för den finska samiska kulturen och Finlands största kommun till ytan. Inarisjön, Inarijärvi, är 1 040 km² med 3 000 öar, landets tredje största sjö och ett av Europas klaraste vatten.
+  tagline: 'Hjärtat av den samiska kulturen, en av Finlands största sjöar och stugor utan en granne i sikte.',
+  description: `Inari är centrum för den samiska kulturen i Finland och landets största kommun till ytan. Inarisjön är en av Finlands största sjöar. Den är 1 083 kvadratkilometer stor och har över 3 300 öar.
 
-Det här är djupa norr. Stugorna är på riktigt avlägsna: tio minuters bilresa från byn kan sätta dig på en strand där inga andra ljus syns över 180° av horisonten. Museet SIIDA i Inari by är navet för det samiska kulturarvet, och vildmarken runtom sträcker sig upp mot tundraplatåerna vid gränsen mot Utsjoki.`,
+Stugorna ligger verkligen avsides. Tio minuter med bil från byn kan du stå på en strand där du inte ser ett enda ljus. I byn finns samemuseet Siida, och norrut öppnar sig landskapet i kalfjäll mot Utsjoki.`,
   facts: [
-    { label: 'Sjöns yta', value: '1 040 km²' },
-    { label: 'Öar i Inarisjön', value: '3 000' },
+    { label: 'Sjöns yta', value: '1 083 km²' },
+    { label: 'Öar i Inarisjön', value: '3 318' },
     { label: 'Samiskt museum', value: 'Siida' },
     { label: 'Närmaste flygplats', value: 'IVL 40 min' },
   ],
   highlights: [
-    { title: 'Utrymme vid Inarisjön', body: 'Boendena vid sjöstranden ligger medvetet långt från varandra. Egen brygga, pimpelhål på vintern och båtturer på sommaren förbi den heliga ön Ukonkivi (det är inte längre tillåtet att gå i land).' },
-    { title: 'SIIDA, samiskt museum och naturum', body: 'Den bästa introduktionen till samisk kultur i Norden: urfolkets historia, språket och Sápmis ekologi, allt i samma byggnad.' },
-    { title: 'Norrsken över öppet vatten', body: 'Sjöstranden ger en ovanligt fri himmel över 180°. På vintern speglas norrskenet i den frusna ytan, vilket gör upplevelsen ovanligt stark.' },
+    { title: 'Egen strand vid Inarisjön', body: 'Stugorna och hotellen vid stranden ligger långt från varandra. På vintern pimplar du genom isen, och på sommaren går båtar förbi den heliga ön Ukonkivi. Det är inte längre tillåtet att gå i land på ön.' },
+    { title: 'SIIDA, samiskt museum och naturum', body: 'Årets europeiska museum 2024. Under samma tak får du veta mer om samernas historia och språk och om naturen i norr.' },
+    { title: 'Norrsken över sjön', body: 'Från stranden ser du himlen från horisont till horisont. På hösten speglas norrskenet i vattnet, och på vintern lyser det upp isen.' },
     { title: 'Samiska mattraditioner', body: 'Köken här serverar poronkäristys (stekt renskav), kallrökt röding och desserter på hjortron, med råvaror från marken runt omkring dig.' },
-    { title: 'Vandring på kalfjället', body: 'Norr om Inari tynar trädgränsen ut i öppet lappländskt fjäll. Sommarvandring över Kevo och Utsjoki är så avlägsen som Europa blir.' },
-    { title: 'Hundspann och snöskoter på vintern', body: 'Hundgårdarna runt Inari kör slädleder ut på Inarisjöns is: vidöppet, inga träd, ovanligt snabbt och tyst.' },
+    { title: 'Vandring på kalfjället', body: 'Norr om Inari glesnar skogen och övergår i kalfjäll. På lederna i Kevo och Utsjoki kan du ha landskapet för dig själv även på sommaren.' },
+    { title: 'Hundspann och snöskoter på vintern', body: 'På vintern går det turer med hundspann och snöskoter ut på Inarisjöns is. Ute på det öppna ser du långt.' },
   ],
-  whenToGo: `Slutet av september–början av april är norrskenssäsong; på den här breddgraden ligger norrskensovalen regelbundet rakt över huvudet.
-Mitten av juni–slutet av juli är midnattssol: solen går inte ner på ungefär sex veckor.
-Mitten av augusti ger den korta, intensiva ruskan (höstfärgerna), rött och orange över fjället.`,
+  whenToGo: `Norrsken kan du se från slutet av augusti till början av april. En klar natt är det ofta rakt ovanför dig.
+Från slutet av maj till slutet av juli går solen inte ner alls.
+I början av september kommer höstfärgerna, och fjällen blir röda och orange.`,
   howToGet: `Flyg till Ivalo (IVL), 40 min transfer. Direkt Helsingfors–Ivalo dagligen, säsongsvisa charterlinjer från Storbritannien och Centraleuropa.
 Hyr bil: de bästa stugorna ligger vid sidovägar längs sjöstranden och kräver egen transport.
 För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.`,
@@ -745,7 +745,7 @@ För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.
     'Timmerstugor vid Inarisjön, 4–6 gäster, egen strand, vedeldad bastu och pimpelutrustning.',
     'Avlägsna vildmarksvillor, känslan av att vara utanför nätet men med full komfort, timmar av orörd skog i alla riktningar.',
     'Stugor som drivs av samiska familjer, små och personliga, ofta med renskötsel i släkten och berättande på plats.',
-    'Norrskensboenden i glas norr om Inari by, byggda just för att titta på himlen så här långt norrut.',
+    'Rum och stugor med glastak runt Inari och Ivalo. Du ser himlen från sängen.',
   ],
   siblings: [
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porten till UKK-vildmarken, 50 min söderut.' },
@@ -754,14 +754,14 @@ För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Vid Inarisjöns stilla östra strand, långt från byarnas ljus. Fiske, bastur och norrskensturer ute på sjöisen.' },
-    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '20 min från Ivalo flygplats, stugor med glastak och väckning när norrskenet kommer.' },
-    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Arkitektritad lodge med bara sviter, mellan Inari och Saariselkä.' },
+    { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '15 minuter från Ivalo flygplats. Stugor med glastak och norrskenslarm via en app.' },
+    { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Söder om Saariselkä, ungefär 45 minuter från Ivalo flygplats. Rum, timmerstugor och Aurora Cabins med glastak.' },
     { name: 'Alla boenden i Inari', href: HOTEL_SEARCH_FOR('sv').inari, sid: 'destination_inari_all_search', note: 'Bläddra bland boenden i Inari på Sembo.' },
   ],
   transport: [
     { mode: 'plane', label: 'Från Ivalo flygplats (IVL)', detail: 'Direktflyg från Helsingfors året runt; vintertid säsongsrutter från bl.a. London Gatwick och Paris. 50 km / 40 min norrut till Inari by.' },
     { mode: 'bus', label: 'Flygplatstransfer till Inari', detail: 'Förbokad transfer eller taxi från IVL (~40 min). Bussen utan bokning går bara mot Saariselkä.' },
-    { mode: 'car', label: 'Taxi eller förbokad transfer', detail: '60–80 € från IVL till Inari by. De flesta premiumboenden erbjuder privat transfer.' },
+    { mode: 'car', label: 'Taxi eller förbokad transfer', detail: 'Cirka 130–140 € från Ivalo flygplats till Inari by. För en ensam resenär är en delad transfer billigare, men den måste bokas i förväg.' },
     { mode: 'car', label: 'Bil från Saariselkä', detail: '50 min längs E75. En enkel dagsutflykt om du bor i Saariselkä, och många delar nätterna mellan orterna.' },
   ],
   carRental: {
@@ -772,8 +772,8 @@ För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.
   },
   dayPlan: [
     { day: '01', title: 'Landa · stuga vid sjön', body: 'Flyg till IVL mitt på dagen, kör norrut till Inari by eller vidare till Nellim. Packa upp, basta, gå en runda vid vattnet. Inaris tystnad sätter sig efter ungefär två timmar.' },
-    { day: '02', title: 'Samisk kultur · museet Siida', body: 'Förmiddag på Siida (samernas eget museum, med Nordens mest kompletta samiska samling). Lunch i Inari by. Pimpelfiske eller en guidad skogsvandring på eftermiddagen.' },
-    { day: '03', title: 'Inarisjön med snöskoter', body: 'Ut på Inarisjöns is med snöskoter och guide, öppen is med den heliga ön Ukonkivi vid horisonten (själva ön är stängd för besök). Mörkt vid 14:30 på vintern, tillbaka i stugan i tid för det långa norrskensfönstret.' },
+    { day: '02', title: 'Samisk kultur · museet Siida', body: 'Förmiddag på samemuseet Siida och lunch i Inari by. På eftermiddagen blir det pimpelfiske eller en guidad promenad i skogen.' },
+    { day: '03', title: 'Inarisjön med snöskoter', body: 'Ge dig ut på sjöns is med en guide. Den heliga ön Ukonkivi syns vid horisonten, men där går ingen i land. Mitt i vintern blir det mörkt redan på eftermiddagen, så du är tillbaka i stugan i god tid för norrskenet.' },
     { day: '04', title: 'Långsam hemresa', body: 'Besök på en rengård, sista bastun, kör tillbaka till IVL. Lägg till 2 dagar om du kan, Inari belönar den som tar det långsamt.' },
   ],
   heroH1: 'Boende i Inari',

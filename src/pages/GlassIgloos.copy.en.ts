@@ -175,7 +175,7 @@ const en: GlassIgloosCopy = {
       eyebrow: 'If dark skies come first',
       title: 'Go north to Saariselkä, Ivalo and Inari',
       intro:
-        'Ivalo airport (IVL) is 25 km from Saariselkä and 11 km from Ivalo centre. Inari is further north: Wilderness Hotels quote about 45 minutes from the airport to their Inari and Nellim hotels. This site’s month-by-month daylight figures are for Rovaniemi (66.5° N), and winter in Saariselkä and Inari is darker still. If the aurora is the main reason for the trip, that is the reason to go north.',
+        'Ivalo airport (IVL) is 28 km from Saariselkä and 11 km from Ivalo centre. Inari is further north: Wilderness Hotels quote about 45 minutes from the airport to their Inari and Nellim hotels. This site’s month-by-month daylight figures are for Rovaniemi (66.5° N), and winter in Saariselkä and Inari is darker still. If the aurora is the main reason for the trip, that is the reason to go north.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -258,7 +258,7 @@ const en: GlassIgloosCopy = {
       'The igloo resorts on this page are served by three airports: Rovaniemi (RVN), Kittilä (KTT) for Levi and Ivalo (IVL) for Saariselkä and Inari. Rovaniemi has flights from Helsinki all year. In winter all three airports also get direct flights from several European cities, and the routes change from year to year, so check your own departure airport.',
     ],
     [
-      'Transfer times to each resort are in the area sections above. For reference, RVN is 10 km from Rovaniemi centre, KTT 15 km from Levi and IVL 25 km from Saariselkä.',
+      'Transfer times to each resort are in the area sections above. For reference, RVN is 10 km from Rovaniemi centre, KTT 15 km from Levi and IVL 28 km from Saariselkä.',
     ],
     [
       'Without flying, VR’s night train runs from Helsinki to Rovaniemi and can carry your car. Saariselkä is another four hours or so from Rovaniemi by bus, so for the northern resorts a flight to Ivalo is quicker. Some resorts sell airport transfers, either in a package or as an extra; the other options are in the ',
@@ -310,20 +310,20 @@ const en: GlassIgloosCopy = {
     'We do not put these three in a fixed table on purpose: they change with each rate plan, and a fixed table would go out of date before the resorts’ own pages do. Always confirm on the resort’s booking page.',
 
   bookingEyebrow: 'Timing',
-  bookingH2: 'Book the peak weeks 8–12 months ahead',
+  bookingH2: 'When to book a glass igloo',
   bookingIntro:
-    'For peak weeks, Kakslauttanen and Levin Iglut book 8–12 months ahead. By November, igloos for the following winter’s peak weeks have started to fill, so the choice narrows long before the year turns. Based on this site’s month-by-month guide:',
+    'There is no fixed rule for how early you have to book, but the popular weeks go first. Levin Iglut says that many guests book months, sometimes a year, ahead, and that Christmas and New Year are the most popular.',
   bookingRows: [
-    { period: 'Christmas week', body: 'About 12 months ahead.' },
-    { period: 'New Year', body: 'About 10 months ahead.' },
-    { period: 'Mid-February', body: 'European school holidays. About 6–8 months ahead.' },
-    { period: 'March', body: '4–6 months ahead. A favourite month of returning visitors: dark nights and longer days at the same time.' },
-    { period: 'September–October', body: 'Rooms are still available, and it is the best balance of aurora and price of the season.' },
+    { period: 'Christmas week', body: 'One of the two most popular times. Book as early as you can.' },
+    { period: 'New Year', body: 'The other most popular time. If your dates can move, compare the weeks before and after.' },
+    { period: 'Mid-February', body: 'School holidays in many European countries. On average three out of four rooms in Lapland are taken.' },
+    { period: 'March', body: 'Dark evenings and longer days at the same time. On average, rooms in Lapland cost about a quarter less than in December.' },
+    { period: 'September–October', body: 'On average more than half of the rooms in Lapland are free, and the first northern lights are already out.' },
   ],
   bookingOutro: [
     'The full picture of daylight, aurora, snow and booking by month is in the ',
     { to: '/when-to-go', label: 'when to go guide' },
-    '. If you start looking for a December glass igloo two or three months before you travel, there will be very little left. Moving the trip to March usually helps more than settling for a different resort.',
+    '. If your December dates are already full, look at March. The evenings are still dark, and the days are longer.',
   ],
 
   cloudyEyebrow: 'Honestly',

@@ -19,12 +19,12 @@ const copy: Copy = {
       {
         title: 'Ski-in-chalet och Lapplandshotell',
         short: 'Vakna vid backen.',
-        body: 'Ski-in-chalet och lägenheter från Lapland Hotels i Levi, Ylläs och Pyhä: ut genom dörren, kliv i skidorna, åk. Restauranger inom gångavstånd, safariupphämtning vid dörren.',
+        body: 'Stugor och lägenheter vid skidorterna Levi, Ylläs och Pyhä. Från en del åker du skidor direkt ut i backen, och restauranger finns nära.',
       },
       {
         title: 'Arktiska trädkojor och designlodger',
         short: 'Stillsam lyx i vildmarken.',
-        body: 'Lyxboende i Lappland med arkitektonisk övertygelse: Arctic TreeHouse Hotel, Muotka Wilderness Lodge och Nellim. Rena linjer, varmt trä, panoramautsikt över fjällen.',
+        body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka och Wilderness Hotel Nellim är ritade för landskapet. Mycket trä, stora fönster och skog runt omkring.',
       },
     ],
   }

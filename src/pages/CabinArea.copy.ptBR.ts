@@ -9,7 +9,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Cabanas e casas de temporada em Levi numa só página. Cabanas de troncos, apartamentos ski-in e casas amplas em Sirkka e Kittilä, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Levi',
-      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Levi, do vilarejo de Sirkka até Kittilä: cabanas de troncos nas encostas do fjäll, apartamentos ski-in ao lado dos teleféricos e casas amplas para o grupo todo. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
+      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Levi, do vilarejo de Sirkka até Kittilä, com cabanas de troncos nas encostas do fjäll, apartamentos ski-in ao lado dos teleféricos e casas amplas para o grupo todo. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas. O preço semanal e as semanas livres você confere na Lomarengas.',
     },
     yllas: {
       seo: {
@@ -17,7 +17,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Cabanas e casas de temporada em Ylläs. Cabanas de troncos, à beira do lago e apartamentos ski-in em Äkäslompolo e Ylläsjärvi, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Ylläs',
-      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Ylläs e dos seus dois vilarejos: Äkäslompolo, no lado norte do fjäll, e Ylläsjärvi, junto às encostas do sul. Cabanas de troncos em encostas cobertas de floresta, cabanas à beira do lago e apartamentos ski-in. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
+      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Ylläs e dos seus dois vilarejos, Äkäslompolo, no lado norte do fjäll, e Ylläsjärvi, junto às encostas do sul. Há cabanas de troncos em encostas cobertas de floresta, cabanas à beira do lago e apartamentos ski-in. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas. O preço semanal e as semanas livres você confere na Lomarengas.',
       split: {
         nearH2: 'Em Äkäslompolo, Ylläsjärvi e arredores',
         nearNote: 'Cabanas a até 10 km de Äkäslompolo ou de Ylläsjärvi.',
@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Cabanas e casas de temporada em Saariselkä. Cabanas de troncos e apartamentos no vilarejo e rumo a Kakslauttanen, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Saariselkä',
-      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Saariselkä e do Kaunispää, na borda do Parque Nacional Urho Kekkonen. É a mais setentrional das quatro estações de esqui, por isso as noites de aurora aqui são as mais escuras. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
+      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Saariselkä e do Kaunispää, na borda do Parque Nacional Urho Kekkonen. É a mais setentrional das quatro estações de esqui, por isso as noites de aurora aqui são as mais escuras. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas. O preço semanal e as semanas livres você confere na Lomarengas.',
       split: {
         nearH2: 'Em Saariselkä e arredores',
         nearNote: 'Cabanas no vilarejo de Saariselkä e a até 10 km dele.',
@@ -59,7 +59,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Cabanas e casas de temporada no Pyhätunturi e em Luosto, em Pelkosenniemi, Sodankylä e Kemijärvi, com capacidade, quartos e área. Reserva na Lomarengas.',
       },
       h1: 'Cabanas em Pyhä e Luosto',
-      intro: 'A Lomarengas anuncia {count} cabanas para alugar entre os dois fjäll, Pyhä e Luosto, ao lado do Parque Nacional Pyhä-Luosto. Uma alternativa mais tranquila a Levi e Ruka, a menos de duas horas do aeroporto de Rovaniemi. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
+      intro: 'A Lomarengas anuncia {count} cabanas para alugar entre os dois fjäll, Pyhä e Luosto, ao lado do Parque Nacional Pyhä-Luosto. É uma alternativa mais tranquila a Levi e Ruka, a menos de duas horas do aeroporto de Rovaniemi. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas. O preço semanal e as semanas livres você confere na Lomarengas.',
     },
     rovaniemi: {
       seo: {
@@ -209,7 +209,7 @@ const copy: CabinAreaPageCopy = {
   sizeLabel: 'área',
   starsLabel: 'estrelas',
   viewCabin: 'Ver cabana',
-  weekFrom: 'semana a partir de {price} €',
+  weekFrom: 'semana a partir de € {price}',
   pricesDated: 'Preços semanais consultados em {date}; o preço final depende da semana.',
   priceOnPartner: 'Preço e semanas livres na Lomarengas',
   browseAll: 'Ver todas as cabanas da região na Lomarengas (em inglês)',

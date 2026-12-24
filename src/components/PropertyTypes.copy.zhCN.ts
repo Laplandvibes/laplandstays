@@ -19,12 +19,12 @@ const copy: Copy = {
       {
         title: '滑入式木屋與拉普蘭飯店',
         short: '在雪道邊醒來。',
-        body: '萊維、於拉斯和皮哈的滑入式木屋和拉普蘭飯店公寓。出門、卡上雪板，出發。步行可達餐廳，完整的旅行接送服務。',
+        body: '位於萊維、於拉斯和皮哈滑雪場的小屋與公寓。有些住處可以踩著雪板直接滑上雪道，餐廳也在附近。',
       },
       {
         title: '北極樹屋與設計旅館',
         short: '荒野中的靜謐奢華。',
-        body: '具有建築信念的拉普蘭豪華住宿。Arctic TreeHouse Hotel、Muotka Wilderness Lodge和Nellim。簡潔線條、溫暖木材、瞭望山丘的全景視野。',
+        body: 'Arctic TreeHouse Hotel、Wilderness Hotel Muotka和Wilderness Hotel Nellim都依照周圍景觀而設計。大量木材、大片窗戶，四周都是森林。',
       },
     ],
   }

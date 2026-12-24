@@ -9,7 +9,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder i Levi på en sida. Timmerstugor, ski-in-lägenheter och villor i Sirkka och Kittilä med antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Levi',
-      intro: 'Lomarengas har {count} hyrstugor runt Levi, från byn Sirkka till Kittilä: timmerstugor på fjällsluttningarna, ski-in-lägenheter intill liftarna och stora villor för hela sällskapet. Varje kort visar antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor runt Levi, från byn Sirkka till Kittilä, med timmerstugor på fjällsluttningarna, ski-in-lägenheter intill liftarna och stora villor för hela sällskapet. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
     },
     yllas: {
       seo: {
@@ -17,7 +17,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor i Ylläs. Timmerstugor, sjönära stugor och ski-in-lägenheter i Äkäslompolo och Ylläsjärvi med antal personer, sovrum och storlek på en sida.',
       },
       h1: 'Stugor i Ylläs',
-      intro: 'Lomarengas har {count} hyrstugor runt Ylläs och dess två byar: Äkäslompolo på fjällets norra sida och Ylläsjärvi vid de södra backarna. Timmerstugor på skogsklädda sluttningar, sjönära stugor och ski-in-lägenheter. Varje kort visar antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor runt Ylläs och dess två byar, Äkäslompolo på fjällets norra sida och Ylläsjärvi vid de södra backarna. Här finns timmerstugor på skogsklädda sluttningar, sjönära stugor och ski-in-lägenheter. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
       split: {
         nearH2: 'Äkäslompolo och Ylläsjärvi med omnejd',
         nearNote: 'Stugor upp till 10 km från Äkäslompolo eller Ylläsjärvi.',
@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder i Saariselkä. Timmerstugor och lägenheter i byn och mot Kakslauttanen med antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Saariselkä',
-      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så här är norrskensnätterna mörkast. Varje kort visar antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så här är norrskensnätterna mörkast. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
       split: {
         nearH2: 'Saariselkä med omnejd',
         nearNote: 'Stugor i byn Saariselkä och upp till 10 km därifrån.',
@@ -59,7 +59,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder vid Pyhätunturi och Luosto i Pelkosenniemi, Sodankylä och Kemijärvi med antal personer, sovrum och storlek. Bokning på Lomarengas.',
       },
       h1: 'Stugor i Pyhä och Luosto',
-      intro: 'Lomarengas har {count} hyrstugor mellan de två fjällen Pyhä och Luosto, intill Pyhä-Luosto nationalpark. Ett lugnare alternativ till Levi och Ruka, mindre än två timmar från Rovaniemi flygplats. Varje kort visar antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor mellan de två fjällen Pyhä och Luosto, intill Pyhä-Luosto nationalpark. Det är ett lugnare alternativ till Levi och Ruka, mindre än två timmar från Rovaniemi flygplats. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
     },
     rovaniemi: {
       seo: {

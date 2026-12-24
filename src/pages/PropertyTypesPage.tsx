@@ -121,7 +121,7 @@ const categoryMetaFor = (lang: Lang) => [
       { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'property_aurora_levin_iglut' },
       { name: 'Star Arctic Hotel', propertyQuery: 'Star Arctic Hotel', sid: 'property_aurora_star_arctic' },
       { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'property_aurora_village' },
-      { name: 'Nova Skyland', propertyQuery: 'Novasky Land Rovaniemi', sid: 'property_aurora_nova_skyland' },
+      { name: 'Santa’s Igloos Arctic Circle', propertyQuery: "Santa's Igloos Arctic Circle", sid: 'property_aurora_santas_igloos' },
       { name: 'Northern Lights Ranch', propertyQuery: 'Northern Lights Ranch Köngäs', sid: 'property_aurora_nlr' },
       { name: 'Arctic SnowHotel & Glass Igloos', propertyQuery: 'Arctic Snow Hotel', sid: 'property_aurora_arctic_snow' },
     ],

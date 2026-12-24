@@ -175,7 +175,7 @@ const sv: GlassIgloosCopy = {
       eyebrow: 'Om mörk himmel är viktigast',
       title: 'Åk norrut till Saariselkä, Ivalo och Inari',
       intro:
-        'Ivalo flygplats (IVL) ligger 25 km från Saariselkä och 11 km från Ivalo centrum. Inari ligger längre norrut: Wilderness Hotels anger cirka 45 minuter från flygplatsen till sina hotell i Inari och Nellim. Dagsljussiffrorna i vår guide månad för månad gäller Rovaniemi (66,5° N), och vintern i Saariselkä och Inari är ännu mörkare. Är norrskenet huvudskälet till resan är det därför du ska åka norrut.',
+        'Ivalo flygplats (IVL) ligger 28 km från Saariselkä och 11 km från Ivalo centrum. Inari ligger längre norrut: Wilderness Hotels anger cirka 45 minuter från flygplatsen till sina hotell i Inari och Nellim. Dagsljussiffrorna i vår guide månad för månad gäller Rovaniemi (66,5° N), och vintern i Saariselkä och Inari är ännu mörkare. Är norrskenet huvudskälet till resan är det därför du ska åka norrut.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -258,7 +258,7 @@ const sv: GlassIgloosCopy = {
       'Iglooanläggningarna på den här sidan nås via tre flygplatser: Rovaniemi (RVN), Kittilä (KTT) för Levi och Ivalo (IVL) för Saariselkä och Inari. Rovaniemi har flyg från Helsingfors året runt. På vintern har alla tre flygplatserna dessutom direktflyg från flera europeiska städer, och linjerna ändras från år till år, så kolla vad som gäller från din egen flygplats.',
     ],
     [
-      'Transfertiderna till varje anläggning finns i områdesavsnitten ovan. Som riktmärke ligger RVN 10 km från Rovaniemi centrum, KTT 15 km från Levi och IVL 25 km från Saariselkä.',
+      'Transfertiderna till varje anläggning finns i områdesavsnitten ovan. Som riktmärke ligger RVN 10 km från Rovaniemi centrum, KTT 15 km från Levi och IVL 28 km från Saariselkä.',
     ],
     [
       'Vill du inte flyga går VR:s nattåg från Helsingfors till Rovaniemi, och du kan ta med bilen. Från Rovaniemi till Saariselkä är det ytterligare ungefär fyra timmar med buss, så till anläggningarna i norr går det snabbare att flyga till Ivalo. En del anläggningar säljer flygplatstransfer, antingen i ett paket eller som tillval; övriga alternativ finns i ',
@@ -310,20 +310,20 @@ const sv: GlassIgloosCopy = {
     'Vi ställer medvetet inte upp de här tre i en fast tabell: de ändras med varje prisalternativ, och en fast tabell skulle bli inaktuell snabbare än anläggningarnas egna sidor. Bekräfta alltid på anläggningens bokningssida.',
 
   bookingEyebrow: 'Timing',
-  bookingH2: 'Boka toppveckorna 8–12 månader i förväg',
+  bookingH2: 'När du ska boka en glasigloo',
   bookingIntro:
-    'Inför toppveckorna bokas Kakslauttanen och Levin Iglut 8–12 månader i förväg. Redan i november har igloorna för följande vinters toppveckor börjat fyllas, så urvalet krymper långt före årsskiftet. Utifrån vår guide månad för månad:',
+    'Det finns ingen fast regel för hur tidigt du måste boka, men de populära veckorna går åt först. Levin Iglut uppger att många gäster bokar flera månader i förväg, ibland ett år, och att jul och nyår är populärast.',
   bookingRows: [
-    { period: 'Julveckan', body: 'Cirka 12 månader i förväg.' },
-    { period: 'Nyår', body: 'Cirka 10 månader i förväg.' },
-    { period: 'Mitten av februari', body: 'Skollov i Europa. Cirka 6–8 månader i förväg.' },
-    { period: 'Mars', body: '4–6 månader i förväg. En favoritmånad bland återkommande besökare: mörka nätter och längre dagar på samma gång.' },
-    { period: 'September–oktober', body: 'Det finns fortfarande lediga rum, och det är säsongens bästa balans mellan norrsken och pris.' },
+    { period: 'Julveckan', body: 'En av de två mest populära tiderna. Boka så tidigt du kan.' },
+    { period: 'Nyår', body: 'Den andra av de två mest populära tiderna. Kan du flytta på datumen är det värt att jämföra veckorna före och efter.' },
+    { period: 'Mitten av februari', body: 'Skollov i många europeiska länder. I snitt är tre av fyra rum i Lappland upptagna.' },
+    { period: 'Mars', body: 'Mörka kvällar och längre dagar på samma gång. I genomsnitt kostar rummen i Lappland ungefär en fjärdedel mindre än i december.' },
+    { period: 'September–oktober', body: 'I snitt är mer än hälften av rummen i Lappland lediga, och säsongens första norrsken syns redan.' },
   ],
   bookingOutro: [
     'Hela bilden av dagsljus, norrsken, snö och bokning månad för månad finns i ',
     { to: '/when-to-go', label: 'guiden om när du ska åka' },
-    '. Börjar du leta efter en glasigloo för december två eller tre månader före resan finns det väldigt lite kvar. Att flytta resan till mars hjälper oftast mer än att nöja sig med en annan anläggning.',
+    '. Är det redan fullt på dina datum i december kan du titta på mars. Kvällarna är fortfarande mörka, och dagarna är längre.',
   ],
 
   cloudyEyebrow: 'Ärligt talat',

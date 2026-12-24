@@ -19,12 +19,12 @@ const copy: Copy = {
       {
         title: 'Pisten-Chalets & Lappland-Hotels',
         short: 'Aufwachen direkt an der Piste.',
-        body: 'Pisten-Chalets und Lapland-Hotels-Apartments in Levi, Ylläs und Pyhä, vor die Tür, Bindung zu, los. Restaurants in Gehweite, Safari-Abholung an der Tür.',
+        body: 'Hütten und Apartments in den Skigebieten Levi, Ylläs und Pyhä. Von einigen fahren Sie auf Skiern direkt auf die Piste, und Restaurants sind in der Nähe.',
       },
       {
         title: 'Arktische Baumhäuser & Designer-Lodges',
         short: 'Stille Eleganz in der Wildnis.',
-        body: 'Luxus-Lappland-Unterkünfte mit architektonischer Haltung, Arctic TreeHouse Hotel, Muotka Wilderness Lodge und Nellim. Klare Linien, warmes Holz, Panoramablick auf die Fjälls.',
+        body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka und Wilderness Hotel Nellim sind auf die Landschaft hin entworfen. Viel Holz, große Fenster und Wald ringsum.',
       },
     ],
   }

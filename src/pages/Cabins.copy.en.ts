@@ -35,7 +35,7 @@ const copy = {
 
     partnerEyebrow: 'Where we look first',
     partnerH2: 'Cabin search with Lomarengas',
-    partnerBody: 'Lomarengas is a Finnish cottage rental agency with more than 8,000 holiday homes listed across the country, from ski chalets by the Levi slopes to lakeside cabins in the far north. Listings show photos, exact locations and week-by-week pricing, and every cabin lists what is included.',
+    partnerBody: 'Lomarengas is a Finnish cottage rental agency with more than 4,400 holiday homes listed across the country, from ski chalets by the Levi slopes to lakeside cabins in the far north. Listings show photos, exact locations and week-by-week pricing, and every cabin lists what is included.',
     partnerNote: 'The links below take you to lomarengas.fi, where the search, prices and booking are handled by Lomarengas. If you book through these links, LaplandStays earns a fixed commission at no extra cost to you.',
     partnerCta: 'Browse Lapland cabins',
 
@@ -50,7 +50,7 @@ const copy = {
         bullets: [
           'Best for: first-timers, groups who want restaurants and nightlife near the cabin',
           'Village services within walking distance of the closest cabin areas',
-          'Kittilä airport is about 15 minutes away, the easiest transfer in Lapland',
+          'Kittilä airport is about 15 minutes away, the shortest transfer of these four',
         ],
         note: '',
         cta: 'Levi cabins · Lomarengas',
@@ -69,11 +69,11 @@ const copy = {
       },
       {
         name: 'Ruka',
-        tagline: 'The early-season workhorse',
+        tagline: 'The season starts in October',
         body: 'Ruka opens in October and skis into May, one of the longest seasons in Finland, and the compact slope village keeps everything close. Below the fell, Kuusamo’s lake country is classic cabin terrain, with Oulanka national park and the Karhunkierros trail nearby for the non-ski days.',
         bullets: [
           'Best for: early and late season skiing, autumn ruska hikes, anglers',
-          'Kuusamo airport is about 25 minutes from the slopes',
+          'Kuusamo airport is about 30 minutes from the slopes',
           'Huge choice of lakeside cabins in the surrounding Kuusamo countryside',
         ],
         note: 'Strictly speaking Ruka sits in Kuusamo, just south of Lapland’s administrative border. The snow does not seem to mind, and neither do the cabin renters.',
@@ -82,10 +82,10 @@ const copy = {
       {
         name: 'Saariselkä',
         tagline: 'The far-north aurora base',
-        body: 'The northernmost of the big four, at roughly 68°N, which puts you under the auroral oval: on a clear night the odds are simply better here. The village is compact, Urho Kekkonen national park starts behind it, and the fells roll east for a hundred kilometres with nothing man-made in sight.',
+        body: 'The northernmost of the four, at about 68°N. The northern lights appear on about every second clear night, as often as in Levi and Ylläs and about twice as often as in Kuusamo. The village is compact, and Urho Kekkonen National Park begins right behind it. To the east the fells go on for tens of kilometres without a single road.',
         bullets: [
           'Best for: aurora hunters, snowshoe and wilderness people, second-time visitors',
-          'Ivalo airport is about 30 minutes away',
+          'Ivalo airport is about 25 minutes away',
           'Kaunispää summit and Finland’s longest toboggan run are right above the village',
         ],
         note: '',
@@ -117,7 +117,7 @@ const copy = {
     seasonH2: 'When to take your cabin week',
     seasonLead: 'There is no wrong season for a mökki, only different ones:',
     seasons: [
-      { period: 'December to March', body: 'Full winter: slopes open, tracks groomed, aurora season in full swing. The most demand for cabins, so the earlier you book, the better the pick.' },
+      { period: 'December to March', body: 'Full winter. In December slopes and tracks are still opening as the snow allows, and the nights are dark for the northern lights. Cabins are in high demand, so book early if you want to choose.' },
       { period: 'April', body: 'Spring skiing: long days, packed snow, sunglasses weather on the terrace. Locals call it the best-kept secret of the ski year.' },
       { period: 'June to August', body: 'Long summer light: hiking, fishing and swimming off the cabin dock. The midnight sun runs to mid-July and the evenings stay light well into August. Lakeside cabins are at their best.' },
       { period: 'September to October', body: 'Ruska, the autumn colour season: fells turn red and gold, the air is sharp, and the first auroras return to dark skies.' },

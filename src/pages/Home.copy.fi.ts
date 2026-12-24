@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Mitä lasi-iglu Lapissa maksaa yöltä?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Se riippuu paikasta ja viikosta. Rovaniemen Nova Skyland on lasi-igluista edullisimmasta päästä, Levin Iglut, Star Arctic ja Aurora Village Ivalossa ovat keskitasoa ja Kakslauttanen kalleimpia. Talvikuukaudet ovat kaikkialla kalleimmat. Emme kirjoita tähän hintaa, koska se muuttuu päivittäin. Näet sen varauspalvelusta omille päivillesi."
+          "text": "Se riippuu paikasta ja viikosta. Sama iglu maksaa syksyllä paljon vähemmän kuin talvella, ja hintaan voi kuulua pelkkä aamiainen tai myös illallinen. Talvikuukaudet ovat kaikkialla kalleimmat. Emme kirjoita tähän hintaa, koska se muuttuu päivittäin. Näet sen varauspalvelusta omille päivillesi."
         }
       },
       {
@@ -31,7 +31,7 @@ const copy: PageCopy = {
         "name": "Mikä on edullisin tapa yöpyä Lapissa?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Edullisimpia ovat hotellihuoneet ja pienet huoneistot, esimerkiksi Lapland Hotelsin hotelleissa Levillä, Ylläksellä, Saariselällä ja Rovaniemellä. Harriniva Muoniossa on hieman kalliimpi. Syksyllä ja huhtikuussa sama mökki maksaa vähemmän kuin jouluna tai helmikuussa."
+          "text": "Edullisimpia ovat hotellihuoneet ja pienet huoneistot, esimerkiksi Lapland Hotelsin hotelleissa Levillä, Ylläksellä, Saariselällä ja Rovaniemellä. Vertaa hintoja omilla päivilläsi, sillä ero kohteiden välillä vaihtelee viikoittain. Syksyllä ja huhtikuussa sama mökki maksaa vähemmän kuin jouluna tai helmikuussa."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "Mikä on paras aika nähdä revontulet Lapin mökistä?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Revontulikausi kestää Lapissa elokuun lopusta huhtikuun alkuun. Pimeintä on marraskuusta helmikuuhun. Monessa lasi-iglussa ja erämaahotellissa on revontulihälytys, joka herättää vain, kun taivas on selkeä ja revontulet näkyvät. Pilvisenä yönä saat nukkua."
+          "text": "Revontulikausi kestää Lapissa elokuun lopusta huhtikuun alkuun. Pimeintä on marraskuusta helmikuuhun, mutta Ilmatieteen laitos suosittelee maaliskuuta, koska silloin on vähemmän pilviä. Osassa kohteista on revontulihälytys, joka herättää vain, kun revontulet näkyvät. Pilvisenä yönä saat nukkua."
         }
       },
       {
@@ -47,7 +47,7 @@ const copy: PageCopy = {
         "name": "Onko Lapin mökeissä ja lasi-igluissa omat saunat?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Mökeissä ja huviloissa on lähes aina oma sauna, joko puu- tai sähkölämmitteinen. Lasi-igluissa oma sauna on harvinaisempi, ja usein käytössä on yhteinen sauna. Muotkassa, Nellimissä ja monessa Ylläksen rantamökissä pääsee saunasta suoraan avantoon."
+          "text": "Mökeissä ja huviloissa on lähes aina oma sauna, joko puu- tai sähkölämmitteinen. Lasi-igluissa oma sauna on harvinaisempi, ja usein käytössä on yhteinen sauna. Monesta rantamökistä pääsee saunasta suoraan avantoon."
         }
       },
       {

@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: '夥伴精選', body: '當合作夥伴有季節優惠時，我們會為您精選呈現。' },
     ],
   },
-  footerEditorialNote: '由芬蘭公司LaPeso Oy獨立營運 · 上次審閱於2026年12月 · 我們從部分預訂中獲得聯盟佣金，但絕不影響我們推薦的房源選擇。',
+  footerEditorialNote: '由芬蘭公司LaPeso Oy獨立營運 · 上次審閱於2026年12月 · 我們從部分預訂中獲得聯盟行銷佣金，但這絕不影響我們推薦哪些住宿。',
   footerExtraLegal: { editorialPolicy: '編輯方針', about: '關於' },
 }
 

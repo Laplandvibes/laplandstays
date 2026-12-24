@@ -75,7 +75,7 @@ const copy: PageCopy = {
     "reviewerBody2": "solemos responder el mismo día.",
     "corrEyebrow": "Si algo está mal",
     "corrH2": "Proceso de corrección",
-    "corrP1": "La información de viaje cambia. Los precios se mueven, hay sitios que cierran y rutas aéreas que desaparecen. Cuando algo deja de ser cierto, queremos saberlo antes de que le estropee el viaje a alguien.",
+    "corrP1": "La información de viaje cambia. Los precios suben y bajan, hay sitios que cierran y rutas aéreas que desaparecen. Cuando algo deja de ser cierto, queremos saberlo antes de que le estropee el viaje a alguien.",
     "corrP2Pre": "Envíe la dirección de la página y la línea equivocada a ",
     "corrP2Mid": ". Un precio erróneo lo corregimos el mismo día y los demás errores en 1–3 días.",
     "corrP3": "Al pie de cada página figura el mes de la última revisión.",

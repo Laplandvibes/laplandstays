@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: 'Glasigloor',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: 'Hitta glasigloor',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Snö- och ishotell',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Hitta snöhotell',
     },
     {
       name: 'Vildmarkslodger',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: 'Hitta vildmarkslodger',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: 'Bokningstips.',
-    pre: 'Glasigloorna på Kakslauttanen och Levin Iglut är slutbokade ',
-    strong: '8–12 månader i förväg',
-    post: ' inför högsäsongen för norrsken (november – mars). Om någon av dem är ankaret för din resa, boka den först och planera resten av resan kring det datumet.',
+    pre: 'De populäraste veckorna på Kakslauttanen och Levin Iglut ',
+    strong: 'blir fullbokade först',
+    post: '. Vill du ha en igloo på vintern, boka den före resten av resan.',
   },
 }
 

@@ -14,7 +14,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Le prix du service de réservation",
-        "body": "Nous n'affichons aucun prix à la nuit de notre cru. Chaque prix que vous voyez vient de l'établissement ou de notre partenaire de réservation, pour les dates que vous choisissez, car un prix recopié dans un article est périmé au bout d'une semaine."
+        "body": "Nous n'affichons pas de prix à la nuit fixés par nous. Chaque prix que vous voyez vient de l'établissement ou de notre partenaire de réservation, pour les dates que vous choisissez, car un prix recopié dans un article est périmé au bout d'une semaine."
       },
       {
         "title": "Des lieux nommés",
@@ -22,7 +22,7 @@ const copy: PageCopy = {
       },
       {
         "title": "La commission ne décide pas",
-        "body": "Nous touchons une commission sur les réservations faites depuis nos liens partenaires. Les partenaires sont Sembo et Trip.com pour les hôtels, Lomarengas pour les chalets, DiscoverCars pour les voitures de location et GetYourGuide pour les excursions. Nous recommandons aussi des entreprises qui ne nous versent rien. Le train de nuit de VR, par exemple, figure sur notre page transport parce qu'il convient à beaucoup de familles."
+        "body": "Nous touchons une commission sur les réservations faites via nos liens partenaires. Les partenaires sont Sembo et Trip.com pour les hôtels, Lomarengas pour les chalets, DiscoverCars pour les voitures de location et GetYourGuide pour les excursions. Nous recommandons aussi des entreprises qui ne nous versent rien. Le train de nuit de VR, par exemple, figure sur notre page transport parce qu'il convient à beaucoup de familles."
       },
       {
         "title": "Les erreurs sont corrigées",

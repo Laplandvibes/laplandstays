@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Combien coûte un igloo de verre en Laponie par nuit ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cela dépend de l'adresse et de la semaine. Nova Skyland, à Rovaniemi, se situe à l'extrémité la plus abordable des igloos de verre ; Levin Iglut, Star Arctic et Aurora Village à Ivalo au milieu, et Kakslauttanen Arctic Resort tout en haut. La haute saison des aurores est partout la période la plus chère. Nous n'affichons pas de tarif à la nuit ici, car il change avec la date : le prix de vos nuits se trouve sur la page de réservation."
+          "text": "Cela dépend de l'adresse et de la semaine. Le même igloo coûte bien moins cher en automne qu'en hiver, et le tarif peut comprendre le petit-déjeuner seul ou aussi le dîner. Les mois d'hiver sont partout les plus chers. Nous n'indiquons pas de prix ici, car il change d'un jour à l'autre. Vous le trouverez sur le site de réservation, pour vos propres dates."
         }
       },
       {
@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Où séjourner en Laponie pour observer les aurores boréales ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Pour multiplier vos chances de voir des aurores, dirigez-vous le plus au nord possible. Saariselkä et Inari se trouvent à l'intérieur de l'ovale auroral et enregistrent environ 200 nuits aurorales visibles par an. Les chalets aux aurores à Saariselkä (Kakslauttanen, Muotka, Star Arctic) ou sur le lac Inari (Nellim, Aurora Village à Ivalo) offrent les horizons sombres les plus dégagés."
+          "text": "Plus vous allez vers le nord, plus les aurores boréales sont fréquentes. À Saariselkä et à Inari, il y en a environ 200 nuits par an, et vous les voyez quand le ciel est dégagé. C'est hors des villages qu'il fait le plus sombre, par exemple à Kakslauttanen, à Muotka et à Star Arctic près de Saariselkä, ou à Nellim au bord du lac Inari."
         }
       },
       {
@@ -31,7 +31,7 @@ const copy: PageCopy = {
         "name": "Combien coûte un hébergement en Laponie avec un budget serré ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "L'extrémité abordable, ce sont Lapland Hotels et les chaînes de chalets, avec chambres et appartements à Levi, Ylläs, Saariselkä et Rovaniemi. Harriniva, à Muonio, se place juste au-dessus. Les chalets aurores d'Apukka Resort, d'Arctic SnowHotel et similaires baissent nettement hors des semaines de pointe : l'automne à partir de fin août et le mois d'avril coûtent moins que Noël ou février pour le même chalet."
+          "text": "Les chambres d'hôtel et les petits appartements sont les moins chers, par exemple chez Lapland Hotels à Levi, Ylläs, Saariselkä et Rovaniemi. Comparez les prix pour vos propres dates, car l'écart entre les adresses varie d'une semaine à l'autre. En automne et en avril, le même chalet coûte moins cher qu'à Noël ou en février."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "Quand est-il préférable d'observer les aurores boréales depuis un chalet en Laponie ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La saison aurorale en Laponie finlandaise s'étend de fin août à début avril. Les mois les plus sombres et les plus froids, de novembre à février, offrent les meilleures chances d’observer les aurores. Les hébergements équipés d'une alerte aurorale ne vous réveillent que les nuits claires où les aurores apparaissent vraiment, vous épargnant ainsi des nuits nuageuses inutiles."
+          "text": "En Laponie finlandaise, la saison des aurores boréales va de fin août à début avril. Les mois les plus sombres vont de novembre à février, mais l'Institut météorologique finlandais recommande mars, car il y a moins de nuages. Certaines adresses ont une alarme qui ne vous réveille que si des aurores sont visibles. Par nuit nuageuse, vous pouvez donc dormir."
         }
       },
       {
@@ -47,7 +47,7 @@ const copy: PageCopy = {
         "name": "Les chalets et igloos de verre en Laponie disposent-ils de saunas privatifs ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Oui. Presque chaque chalet, villa et cabane de Laponie finlandaise dispose de son propre sauna, au bois, électrique ou les deux. De nombreuses propriétés au bord du lac (Muotka, Nellim, chalets en bord de lac à Ylläs) offrent un accès direct du sauna au lac pour le traditionnel plongeon finlandais dans la glace."
+          "text": "Les chalets et les villas ont presque toujours leur propre sauna, au bois ou électrique. Dans les igloos de verre, c'est plus rare, et les clients partagent souvent un sauna commun. Dans beaucoup de chalets au bord d'un lac, vous passez directement du sauna au trou dans la glace."
         }
       },
       {

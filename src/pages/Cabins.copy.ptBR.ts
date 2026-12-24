@@ -37,7 +37,7 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Onde procuramos primeiro',
     partnerH2: 'Busca de cabanas na Lomarengas',
-    partnerBody: 'A Lomarengas é uma agência finlandesa de aluguel de cabanas com mais de 8.000 casas de temporada listadas por todo o país, de chalés de esqui junto às pistas de Levi a cabanas à beira de lago no extremo norte. Os anúncios mostram fotos, localização exata e preços semana a semana, e cada cabana detalha o que está incluído.',
+    partnerBody: 'A Lomarengas é uma agência finlandesa de aluguel de cabanas com mais de 4.400 casas de temporada listadas por todo o país, de chalés de esqui junto às pistas de Levi a cabanas à beira de lago no extremo norte. Os anúncios mostram fotos, localização exata e preços semana a semana, e cada cabana detalha o que está incluído.',
     partnerNote: 'Os links abaixo levam ao lomarengas.fi, onde a busca, os preços e a reserva ficam por conta da Lomarengas. Se você reservar por esses links, a LaplandStays recebe uma comissão fixa sem custo adicional para você.',
     partnerCta: 'Ver cabanas da Lapônia',
 
@@ -52,7 +52,7 @@ const copy: PageCopy = {
         bullets: [
           'Ideal para: quem vem pela primeira vez e grupos que querem restaurantes e vida noturna perto da cabana',
           'Serviços do vilarejo a pé a partir das áreas de cabanas mais próximas',
-          'O aeroporto de Kittilä fica a uns 15 minutos, o traslado mais fácil da Lapônia',
+          'O aeroporto de Kittilä fica a uns 15 minutos, o traslado mais curto entre os quatro',
         ],
         note: '',
         cta: 'Cabanas em Levi · Lomarengas',
@@ -71,11 +71,11 @@ const copy: PageCopy = {
       },
       {
         name: 'Ruka',
-        tagline: 'O trator do início de temporada',
+        tagline: 'A temporada começa em outubro',
         body: 'Ruka abre em outubro e o esqui vai até maio, uma das temporadas mais longas da Finlândia, e o vilarejo compacto junto às pistas mantém tudo perto. Abaixo do fjäll, a região de lagos de Kuusamo é terreno clássico de cabanas, com o parque nacional de Oulanka e a trilha Karhunkierros por perto para os dias sem esqui.',
         bullets: [
           'Ideal para: esquiar no início e no fim da temporada, trilhas na ruska de outono e pescadores',
-          'O aeroporto de Kuusamo fica a uns 25 minutos das pistas',
+          'O aeroporto de Kuusamo fica a uns 30 minutos das pistas',
           'Enorme oferta de cabanas à beira de lago no interior ao redor de Kuusamo',
         ],
         note: 'A rigor, Ruka fica em Kuusamo, logo ao sul da divisa administrativa da Lapônia. A neve não parece se importar, e quem aluga cabana também não.',
@@ -84,10 +84,10 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'A base de auroras do extremo norte',
-        body: 'A mais setentrional das quatro grandes, a cerca de 68°N, o que coloca você sob o oval auroral: numa noite limpa, as chances aqui são simplesmente melhores. O vilarejo é compacto, o parque nacional Urho Kekkonen começa logo atrás e os fjäll se estendem cem quilômetros para o leste sem nada construído à vista.',
+        body: 'O mais setentrional dos quatro, a cerca de 68°N. A aurora aparece em cerca de uma a cada duas noites de céu limpo, com a mesma frequência que em Levi e Ylläs e cerca do dobro da de Kuusamo. O vilarejo é compacto, e o parque nacional Urho Kekkonen começa logo atrás. A leste, os fjäll seguem por dezenas de quilômetros sem uma única estrada.',
         bullets: [
           'Ideal para: caçadores de aurora, fãs de caminhada com raquetes e natureza selvagem, segundas visitas',
-          'O aeroporto de Ivalo fica a uns 30 minutos',
+          'O aeroporto de Ivalo fica a uns 25 minutos',
           'O topo do Kaunispää e a pista de trenó mais longa da Finlândia ficam logo acima do vilarejo',
         ],
         note: '',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Quando fazer sua semana de cabana',
     seasonLead: 'Não existe estação errada para um mökki, só estações diferentes:',
     seasons: [
-      { period: 'Dezembro a março', body: 'Inverno pleno: pistas abertas, trilhas preparadas e temporada de auroras no auge. É quando a procura por cabanas é maior, então quanto antes reservar, melhor a escolha.' },
+      { period: 'Dezembro a março', body: 'Inverno pleno. Em dezembro, as pistas e as trilhas ainda vão abrindo conforme a neve permite, e as noites são escuras, boas para a aurora. A procura por cabanas é grande, então reserve cedo se quiser escolher.' },
       { period: 'Abril', body: 'Esqui de primavera: dias longos, neve firme e clima de óculos de sol no terraço. Os locais chamam de segredo mais bem guardado do ano de esqui.' },
       { period: 'Junho a agosto', body: 'Luz de verão: caminhadas, pesca e mergulhos do deque da cabana. O sol da meia-noite vai até meados de julho e os fins de tarde seguem claros por boa parte de agosto. As cabanas à beira de lago estão no melhor momento.' },
       { period: 'Setembro a outubro', body: 'A ruska, a estação das cores de outono: os fjäll ficam vermelhos e dourados, o ar é cortante e as primeiras auroras voltam aos céus escuros.' },
@@ -134,7 +134,7 @@ const copy: PageCopy = {
       eyebrow: 'Cabanas disponíveis nas estações',
       h2: 'Sua cabana, sua sauna, a semana inteira',
       lead: 'Cabanas de troncos e apartamentos ao pé das pistas com espaço para o grupo todo. A seleção é atualizada todos os dias a partir das ofertas da Lomarengas; abra uma cabana para ver as semanas livres e o preço da sua semana.',
-      weekFrom: 'semana a partir de {price} €',
+      weekFrom: 'semana a partir de € {price}',
       guestsLabel: 'pessoas',
       bedroomsLabel: 'quartos',
       sizeLabel: 'área',

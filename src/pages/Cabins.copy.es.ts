@@ -37,7 +37,7 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Dónde buscamos primero',
     partnerH2: 'Búsqueda de cabañas en Lomarengas',
-    partnerBody: 'Lomarengas es una agencia finlandesa de alquiler de cabañas con más de 8.000 casas de vacaciones en todo el país, desde chalets junto a las pistas de Levi hasta cabañas a orillas de un lago en el extremo norte. Los anuncios muestran fotos, ubicación exacta y precios semana a semana, y cada cabaña detalla qué está incluido.',
+    partnerBody: 'Lomarengas es una agencia finlandesa de alquiler de cabañas con más de 4.400 casas de vacaciones en todo el país, desde chalets junto a las pistas de Levi hasta cabañas a orillas de un lago en el extremo norte. Los anuncios muestran fotos, ubicación exacta y precios semana a semana, y cada cabaña detalla qué está incluido.',
     partnerNote: 'Los enlaces de abajo llevan a lomarengas.fi, donde la búsqueda, los precios y la reserva corren a cargo de Lomarengas. Si reserva a través de estos enlaces, LaplandStays recibe una comisión fija sin coste adicional para usted.',
     partnerCta: 'Ver cabañas de Laponia',
 
@@ -52,7 +52,7 @@ const copy: PageCopy = {
         bullets: [
           'Ideal para: primeras visitas y grupos que quieren restaurantes y vida nocturna cerca de la cabaña',
           'Servicios del pueblo a pie desde las zonas de cabañas más cercanas',
-          'El aeropuerto de Kittilä queda a unos 15 minutos, el traslado más fácil de Laponia',
+          'El aeropuerto de Kittilä queda a unos 15 minutos, el traslado más corto de estos cuatro',
         ],
         note: '',
         cta: 'Cabañas en Levi · Lomarengas',
@@ -71,11 +71,11 @@ const copy: PageCopy = {
       },
       {
         name: 'Ruka',
-        tagline: 'El caballo de batalla del inicio de temporada',
+        tagline: 'La temporada empieza en octubre',
         body: 'Ruka abre en octubre y se esquía hasta mayo, una de las temporadas más largas de Finlandia, y su compacto pueblo de pistas lo mantiene todo cerca. Bajo el fjäll, la zona de lagos de Kuusamo es terreno clásico de cabañas, con el parque nacional de Oulanka y el sendero Karhunkierros cerca para los días sin esquí.',
         bullets: [
           'Ideal para: esquiar a principio y final de temporada, rutas de ruska en otoño y pescadores',
-          'El aeropuerto de Kuusamo queda a unos 25 minutos de las pistas',
+          'El aeropuerto de Kuusamo queda a unos 30 minutos de las pistas',
           'Enorme oferta de cabañas a orillas de lago en el campo circundante de Kuusamo',
         ],
         note: 'En rigor, Ruka está en Kuusamo, justo al sur del límite administrativo de Laponia. A la nieve no parece importarle, y a quienes alquilan cabañas tampoco.',
@@ -84,10 +84,10 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'La base de auroras del extremo norte',
-        body: 'La más septentrional de las cuatro grandes, a unos 68°N, lo que la sitúa bajo el óvalo auroral: en una noche despejada las probabilidades aquí son sencillamente mejores. El pueblo es compacto, el parque nacional Urho Kekkonen empieza justo detrás y los fjäll se extienden cien kilómetros hacia el este sin nada construido a la vista.',
+        body: 'La más septentrional de las cuatro, a unos 68° de latitud norte. Las auroras aparecen más o menos en una de cada dos noches despejadas, con la misma frecuencia que en Levi y en Ylläs y cerca del doble que en Kuusamo. El pueblo es compacto, y el parque nacional Urho Kekkonen empieza justo detrás. Hacia el este los fjäll continúan decenas de kilómetros sin una sola carretera.',
         bullets: [
           'Ideal para: cazadores de auroras, aficionados a las raquetas y la naturaleza salvaje, y segundas visitas',
-          'El aeropuerto de Ivalo queda a unos 30 minutos',
+          'El aeropuerto de Ivalo queda a unos 25 minutos',
           'La cima de Kaunispää y la pista de trineo más larga de Finlandia están justo encima del pueblo',
         ],
         note: '',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Cuándo hacer su semana de cabaña',
     seasonLead: 'No hay estación mala para un mökki, solo estaciones distintas:',
     seasons: [
-      { period: 'Diciembre a marzo', body: 'Invierno pleno: pistas abiertas, itinerarios pisados y temporada de auroras en su apogeo. Es cuando más demanda hay de cabañas, así que cuanto antes reserve, mejor elegirá.' },
+      { period: 'Diciembre a marzo', body: 'Pleno invierno. En diciembre las pistas de descenso y de fondo aún se van abriendo según la nieve, y las noches son oscuras para ver auroras. Hay mucha demanda de cabañas, así que reserve pronto si quiere elegir.' },
       { period: 'Abril', body: 'Esquí de primavera: días largos, nieve compacta y tiempo de gafas de sol en la terraza. Los locales lo llaman el secreto mejor guardado del año de esquí.' },
       { period: 'Junio a agosto', body: 'Luz de verano: senderismo, pesca y baños desde el muelle de la cabaña. El sol de medianoche dura hasta mediados de julio y los atardeceres se alargan hasta bien entrado agosto. Las cabañas junto al lago están en su mejor momento.' },
       { period: 'Septiembre a octubre', body: 'La ruska, la temporada del color otoñal: los fjäll se tiñen de rojo y oro, el aire es nítido y las primeras auroras vuelven a cielos oscuros.' },

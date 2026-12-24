@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Wat kost een glasiglo in Lapland per nacht?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Dat hangt af van de accommodatie en van de week. Nova Skyland in Rovaniemi zit aan de goedkope kant van de glasiglo's, Levin Iglut, Star Arctic en Aurora Village in Ivalo in het midden, en Kakslauttanen Arctic Resort bovenaan. Het noorderlichthoogseizoen is overal de duurste periode. Wij noemen hier geen nachttarief, omdat het met de datum verandert: de prijs voor uw nachten staat op de boekingspagina."
+          "text": "Dat hangt af van de accommodatie en van de week. Dezelfde iglo kost in de herfst veel minder dan in de winter, en bij het tarief is soms alleen het ontbijt inbegrepen, soms ook het diner. De wintermaanden zijn overal het duurst. We noemen hier geen prijs, omdat die van dag tot dag verandert. U ziet de prijs voor uw eigen data op de boekingssite."
         }
       },
       {
@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Waar verblijft u het beste in Lapland voor het noorderlicht?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Voor een hoge noorderlichtfrequentie reist u zo ver mogelijk naar het noorden. Saariselkä en Inari liggen binnen de noorderlichtovaal en kennen ongeveer 200 nachten per jaar met zichtbaar noorderlicht. Noorderlichthutten in Saariselkä (Kakslauttanen, Muotka, Star Arctic) of aan het Inarimeer (Nellim, Aurora Village in Ivalo) bieden de helderste donkere horizonten."
+          "text": "Hoe noordelijker u gaat, hoe vaker het noorderlicht verschijnt. In Saariselkä en Inari gebeurt dat in ongeveer 200 nachten per jaar, en u ziet het als de hemel helder is. Het donkerst is het buiten de dorpen, bijvoorbeeld bij Kakslauttanen, Muotka en Star Arctic in de buurt van Saariselkä of bij Nellim aan het Inarimeer."
         }
       },
       {
@@ -31,7 +31,7 @@ const copy: PageCopy = {
         "name": "Wat kost een verblijf in Lapland met een beperkt budget?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "De goedkope kant zijn Lapland Hotels en de huttenketens, met kamers en appartementen in Levi, Ylläs, Saariselkä en Rovaniemi. Harriniva in Muonio zit er net boven. Noorderlichthutten van Apukka Resort, Arctic SnowHotel en vergelijkbare adressen worden buiten de piekweken duidelijk goedkoper: het najaar vanaf eind augustus en de maand april kosten minder dan Kerstmis of februari voor dezelfde hut."
+          "text": "Hotelkamers en kleine appartementen zijn het goedkoopst, bijvoorbeeld bij Lapland Hotels in Levi, Ylläs, Saariselkä en Rovaniemi. Vergelijk de prijzen voor uw eigen data, want het verschil tussen accommodaties wisselt van week tot week. In de herfst en in april kost hetzelfde huisje minder dan met Kerst of in februari."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "Wanneer kunt u het noorderlicht het beste vanuit een Lapland-hut bekijken?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Het noorderlichtseizoen in Fins Lapland loopt van eind augustus tot begin april. De donkerste en koudste maanden, november tot februari, bieden de beste kans op noorderlicht. Accommodaties met een noorderlichtalarm wekken u alleen tijdens heldere nachten waarin het noorderlicht echt verschijnt, zodat u op bewolkte nachten uw slaap niet verliest."
+          "text": "Het noorderlichtseizoen in Fins Lapland loopt van eind augustus tot begin april. De donkerste maanden zijn november tot en met februari, maar het Fins Meteorologisch Instituut raadt maart aan, omdat er dan minder wolken zijn. Sommige accommodaties hebben een noorderlichtalarm dat u alleen wekt als het noorderlicht te zien is, dus in een bewolkte nacht kunt u doorslapen."
         }
       },
       {
@@ -47,7 +47,7 @@ const copy: PageCopy = {
         "name": "Hebben Lapland-hutten en glasiglo's een eigen sauna?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja. Bijna elke hut, villa en chalet in Fins Lapland heeft een eigen sauna, houtgestookt, elektrisch of beide. Veel accommodaties aan het meer (Muotka, Nellim, hutten aan het Ylläs-meer) bieden directe toegang vanuit de sauna naar het meer voor de traditionele Finse duik in het ijs."
+          "text": "Huisjes en villa's hebben bijna altijd een eigen sauna, houtgestookt of elektrisch. Bij glazen iglo's komt dat minder vaak voor en deelt u de sauna vaak met andere gasten. Bij veel huisjes aan een meer kunt u vanuit de sauna zo het wak in."
         }
       },
       {

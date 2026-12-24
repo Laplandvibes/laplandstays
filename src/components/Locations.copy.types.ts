@@ -27,19 +27,19 @@ export const en = {
       {
         name: 'Ylläs',
         tagline: 'Pristine Nordic wilderness',
-        description: 'Two fells, the longest ski runs in Finland, and no resort overlay: Ylläs is the quieter sister. Ylläs accommodation means log cabins spaced out along the edge of Pallas-Yllästunturi National Park, ideal when silence and trail access matter more than the village buzz.',
+        description: 'Two small villages, Finland’s longest ski runs and no shared centre. The cabins are in the forest on the edge of Pallas-Yllästunturi National Park. Ylläs suits you if ski tracks and quiet matter more than nightlife.',
         highlights: ['Cross-country kingdom', 'Fell-view chalets', 'No crowds'],
       },
       {
         name: 'Saariselkä',
         tagline: 'Gateway to the Arctic',
-        description: "Bordering Urho Kekkonen National Park, one of Europe's last great wildernesses. This is Saariselkä glass igloo country, Kakslauttanen, Star Arctic and Muotka, where glass-roofed rooms meet gold-panning rivers and the air gets properly cold.",
+        description: "Next to Urho Kekkonen National Park, more than 200 km north of the Arctic Circle. Kakslauttanen, Star Arctic and Muotka are here, so Saariselkä is a natural choice if you want to sleep under a glass roof.",
         highlights: ['Glass igloo country', 'National park access', 'Deep aurora zone'],
       },
       {
         name: 'Inari',
         tagline: 'Sámi culture, Arctic lakes',
-        description: 'Where Sámi heritage meets the vast, frozen Lake Inari. The most remote and exclusive of the four: Inari cabin stays on private lake shores, Nellim wilderness lodge, and aurora villas in Ivalo for travellers who measure a trip in stillness, not stops.',
+        description: 'The furthest from everything of the four. Inari village has the Sámi museum Siida, and the cabins are on the shores of Lake Inari. In Nellim and Ivalo there are hotels where you see the sky from your bed.',
         highlights: ['Lake Inari', 'Sámi culture', 'Far-north remoteness'],
       },
     ],

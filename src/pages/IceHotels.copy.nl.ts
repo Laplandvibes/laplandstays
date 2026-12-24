@@ -35,7 +35,7 @@ const nl: IceHotelsCopy = {
     name: 'Arctic SnowHotel & Glass Igloos',
     place: 'Lehtoahontie 27, Rovaniemi: ongeveer 26 km (30 min) van het stadscentrum en het Kerstmandorp, 40 min van de luchthaven',
     facts: [
-      'Het sneeuwhotel gaat op 15 december 2026 open en het seizoen loopt tot 31 maart.',
+      'Het sneeuwhotel is open van 15 december tot en met 31 maart.',
       'Binnen in het sneeuw- en ijshotel blijft de temperatuur tussen 0 en −5 °C.',
       'Bij de overnachting horen slaapzakken voor extreme kou, toegang tot de warme Snowhotel Lounge, een gedeelde Finse sauna en een ontbijtbuffet.',
       'Vanaf 21.00 uur hebt u de sneeuwkamer voor u alleen. Diner en transfers vanuit Rovaniemi zitten in de pakketten van het resort, niet in de kamerprijs.',
@@ -54,7 +54,7 @@ const nl: IceHotelsCopy = {
     place: 'Lainio, Kittilä, bij Ylläs',
     facts: [
       'Open van 25 december 2026 tot 4 april 2027, dagelijks 10.00–22.00 uur.',
-      'Sinds 2001 elk jaar helemaal opnieuw gebouwd van sneeuw en natuurijs. Het thema voor 2026–27 is nog niet bekendgemaakt.',
+      'Sinds 2001 elk jaar helemaal opnieuw gebouwd van sneeuw en natuurijs. Het thema voor de winter van 2026–27 is Ice Age, naar de filmreeks.',
       'Overnachten kan alleen in één luxe ijssuite voor twee personen, verkocht als pakket met een rondleiding, een diner in het ijsrestaurant, een kotahut met sauna en hottub, en een ontbijt in een warm restaurant. De suite boekt u per e-mail bij SnowVillage, en de pagina erover beschrijft nog de winter van 2025–26.',
       'Tijdens de openingstijden rijdt er dagelijks een bus vanuit Levi en Ylläs.',
     ],

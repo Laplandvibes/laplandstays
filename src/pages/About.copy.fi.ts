@@ -12,7 +12,7 @@ const copy: PageCopy = {
     "intro": "LaplandStays on majoitusopas, jollaista kaipasimme, kun ystävät kysyivät, missä Lapissa kannattaa yöpyä.",
     "missionEyebrow": "Miksi tämä on olemassa",
     "missionH2": "Yksi rehellinen opas Lapin majoitukseen",
-    "missionP1": "LaplandStays on pieni opas, joka puhuu majoituspaikoista nimeltä. Emme kirjoita sivuille yöhintoja, koska sivulle kirjoitettu hinta on viikon päästä vanha. Sen sijaan kerromme, mitkä paikat täyttyvät kuukausia etukäteen.",
+    "missionP1": "LaplandStays on pieni opas, joka mainitsee majoituspaikat nimeltä. Emme kirjoita sivuille yöhintoja, koska sivulle kirjoitettu hinta on viikon päästä vanha. Sen sijaan kerromme, mitkä paikat täyttyvät kuukausia etukäteen.",
     "missionP2": "Olemme opas, emme varauspalvelu. Kun siirryt varauskumppanin sivulle, teet sopimuksen sen kanssa, ja se hoitaa varauksen ja maksun. Saamme provision linkkiemme kautta tehdyistä varauksista. Se ei nosta hintaasi eikä ratkaise, mitä suosittelemme.",
     "opEyebrow": "Ylläpitäjä",
     "opH2": "LaPeso Oy",
@@ -24,7 +24,7 @@ const copy: PageCopy = {
       {
         "title": "Näin tavoitat meidät",
         "bodyPre": "Korjaukset, kumppanuudet ja median kysymykset voi lähettää osoitteeseen",
-        "emailNote": "vastaamme yleensä samana päivänä."
+        "emailNote": "ja vastaamme yleensä samana päivänä."
       },
       {
         "title": "Näin toimimme",
@@ -36,14 +36,14 @@ const copy: PageCopy = {
       },
       {
         "title": "Mitä oppaasta löytyy",
-        "body": "Lasi-iglut, rantamökit, rinneasunnot, design-lodget ja hotellit seitsemässä kohteessa, jotka ovat Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari ja Rovaniemi. Lisäksi vuokramökit 16 alueelta."
+        "body": "Lasi-iglut, rantamökit, rinneasunnot, design-kohteet ja hotellit seitsemässä kohteessa, jotka ovat Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari ja Rovaniemi. Lisäksi vuokramökit 16 alueelta."
       }
     ],
     "principlesEyebrow": "Näin valitsemme",
     "principlesH2": "Mitä voit odottaa LaplandStaysilta",
     "principles": [
       {
-        "title": "Paikat nimeltä",
+        "title": "Paikat oikeilla nimillään",
         "body": "Puhumme aina paikasta sen omalla nimellä, esimerkiksi Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka tai Arctic TreeHouse Hotel. Sinun ei tarvitse arvata, mitä viiden tähden kohdetta tarkoitamme."
       },
       {

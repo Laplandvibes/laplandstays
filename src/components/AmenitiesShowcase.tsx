@@ -23,7 +23,7 @@ function buildMeta(lang: Lang) {
   const P = PROPERTY_SEARCH_FOR(lang)
   return [
     { kuva: korttikuva('mukavuus-sauna'), hrefs: [{ href: H.lakesideCabin, sid: 'amenity_sauna_lakeside_cabin' }, { href: P.nellim, sid: 'amenity_sauna_nellim' }] },
-    { kuva: korttikuva('mukavuus-revontuli'), hrefs: [{ href: P.kakslauttanen, sid: 'amenity_aurora_kakslauttanen' }, { href: P.auroraVillage, sid: 'amenity_aurora_aurora_village' }] },
+    { kuva: korttikuva('mukavuus-revontuli'), hrefs: [{ href: P.arcticSnowHotel, sid: 'amenity_aurora_arctic_snowhotel' }, { href: P.auroraVillage, sid: 'amenity_aurora_aurora_village' }] },
     { kuva: korttikuva('mukavuus-takka'), hrefs: [{ href: H.designerLodge, sid: 'amenity_fireplace_designer' }, { href: P.muotka, sid: 'amenity_fireplace_muotka' }] },
     { kuva: korttikuva('mukavuus-keittio'), hrefs: [{ href: H.lakesideCabin, sid: 'amenity_kitchen_lakeside' }, { href: H.mountainChalet, sid: 'amenity_kitchen_chalet' }] },
     { kuva: korttikuva('mukavuus-palju'), hrefs: [{ href: H.levi, sid: 'amenity_hottub_levi' }, { href: P.apukka, sid: 'amenity_hottub_apukka' }] },

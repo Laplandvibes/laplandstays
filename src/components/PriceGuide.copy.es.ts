@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: 'Iglús de cristal',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: 'Buscar iglús de cristal',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Hoteles de nieve y hielo',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Buscar hoteles de nieve',
     },
     {
       name: 'Lodges en plena naturaleza',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: 'Buscar lodges',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: 'Consejo de reserva.',
-    pre: 'Los iglús de cristal de Kakslauttanen y Levin Iglut se agotan con ',
-    strong: '8–12 meses de antelación',
-    post: ' para la temporada alta de auroras (noviembre – marzo). Si uno de ellos es el ancla de su viaje, resérvelo primero y planifique el resto alrededor de esa fecha.',
+    pre: 'Las semanas más solicitadas de Kakslauttanen y Levin Iglut ',
+    strong: 'se llenan primero',
+    post: '. Si quiere un iglú en invierno, resérvelo antes que el resto del viaje.',
   },
 }
 

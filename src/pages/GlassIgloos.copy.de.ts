@@ -169,7 +169,7 @@ const de: GlassIgloosCopy = {
       eyebrow: 'Wenn der dunkle Himmel zählt',
       title: 'Saariselkä, Ivalo und Inari im Norden',
       intro:
-        'Der Flughafen Ivalo (IVL) liegt 25 km von Saariselkä und 11 km vom Zentrum Ivalos. Inari liegt weiter nördlich: Wilderness Hotels nennen vom Flughafen zu ihren Hotels in Inari und Nellim etwa 45 Minuten. Die Tageslichtwerte im Monatsüberblick dieser Website gelten für Rovaniemi (66,5° N), und der Winter in Saariselkä und Inari ist noch dunkler. Wenn das Polarlicht der Hauptgrund der Reise ist, ist das der Grund, nach Norden zu fahren.',
+        'Der Flughafen Ivalo (IVL) liegt 28 km von Saariselkä und 11 km vom Zentrum Ivalos. Inari liegt weiter nördlich: Wilderness Hotels nennen vom Flughafen zu ihren Hotels in Inari und Nellim etwa 45 Minuten. Die Tageslichtwerte im Monatsüberblick dieser Website gelten für Rovaniemi (66,5° N), und der Winter in Saariselkä und Inari ist noch dunkler. Wenn das Polarlicht der Hauptgrund der Reise ist, ist das der Grund, nach Norden zu fahren.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -252,7 +252,7 @@ const de: GlassIgloosCopy = {
       'Die Iglu-Resorts auf dieser Seite werden über drei Flughäfen erreicht: Rovaniemi (RVN), Kittilä (KTT) für Levi und Ivalo (IVL) für Saariselkä und Inari. Rovaniemi wird das ganze Jahr von Helsinki aus angeflogen. Im Winter haben alle drei Flughäfen zusätzlich Direktflüge aus mehreren europäischen Städten; die Verbindungen ändern sich von Jahr zu Jahr, prüfen Sie also Ihren eigenen Abflughafen.',
     ],
     [
-      'Die Fahrzeiten zu den einzelnen Resorts stehen in den Abschnitten zu den Regionen oben. Zur Orientierung: RVN liegt 10 km vom Zentrum Rovaniemis, KTT 15 km von Levi und IVL 25 km von Saariselkä.',
+      'Die Fahrzeiten zu den einzelnen Resorts stehen in den Abschnitten zu den Regionen oben. Zur Orientierung: RVN liegt 10 km vom Zentrum Rovaniemis, KTT 15 km von Levi und IVL 28 km von Saariselkä.',
     ],
     [
       'Ohne Flug fährt der Nachtzug der finnischen Bahn VR von Helsinki nach Rovaniemi und kann auch Ihr Auto mitnehmen. Von Rovaniemi nach Saariselkä sind es mit dem Bus noch rund vier Stunden, für die Resorts im Norden ist ein Flug nach Ivalo also schneller. Einige Resorts verkaufen Flughafentransfers, im Paket oder als Extra; die übrigen Möglichkeiten finden Sie im ',
@@ -304,20 +304,20 @@ const de: GlassIgloosCopy = {
     'Diese drei Punkte stehen hier mit Absicht nicht in einer festen Tabelle: Sie ändern sich mit jedem Tarif, und eine feste Tabelle wäre schneller veraltet als die Seiten der Resorts. Prüfen Sie es immer auf der Buchungsseite des Resorts.',
 
   bookingEyebrow: 'Zeitpunkt',
-  bookingH2: 'Spitzenwochen 8–12 Monate im Voraus buchen',
+  bookingH2: 'Wann Sie ein Glasiglu buchen sollten',
   bookingIntro:
-    'Für die Spitzenwochen werden Kakslauttanen und Levin Iglut 8–12 Monate im Voraus gebucht. Schon im November beginnen sich die Iglus für die Spitzenwochen des darauffolgenden Winters zu füllen, die Auswahl wird also lange vor dem Jahreswechsel kleiner. Nach dem Monatsüberblick dieser Website:',
+    'Eine feste Regel, wie früh Sie buchen müssen, gibt es nicht, aber die beliebten Wochen sind zuerst weg. Levin Iglut gibt an, dass viele Gäste Monate, manchmal ein Jahr im Voraus buchen und dass Weihnachten und Neujahr am beliebtesten sind.',
   bookingRows: [
-    { period: 'Weihnachtswoche', body: 'Etwa 12 Monate vorher.' },
-    { period: 'Neujahr', body: 'Etwa 10 Monate vorher.' },
-    { period: 'Mitte Februar', body: 'Europäische Schulferien. Etwa 6–8 Monate vorher.' },
-    { period: 'März', body: '4–6 Monate vorher. Ein Lieblingsmonat all derer, die wiederkommen: dunkle Nächte und längere Tage zugleich.' },
-    { period: 'September–Oktober', body: 'Noch freie Zimmer und das beste Verhältnis von Polarlicht und Preis in der Saison.' },
+    { period: 'Weihnachtswoche', body: 'Eine der beiden beliebtesten Zeiten. Buchen Sie so früh wie möglich.' },
+    { period: 'Neujahr', body: 'Die andere der beiden beliebtesten Zeiten. Wenn Sie zeitlich flexibel sind, vergleichen Sie die Wochen davor und danach.' },
+    { period: 'Mitte Februar', body: 'Schulferien in vielen europäischen Ländern. Im Schnitt sind drei von vier Zimmern in Lappland belegt.' },
+    { period: 'März', body: 'Dunkle Abende und zugleich längere Tage. Im Schnitt kosten Zimmer in Lappland rund ein Viertel weniger als im Dezember.' },
+    { period: 'September–Oktober', body: 'Durchschnittlich ist mehr als die Hälfte der Zimmer in Lappland frei, und die ersten Polarlichter sind schon zu sehen.' },
   ],
   bookingOutro: [
     'Tageslicht, Polarlicht, Schnee und Buchungslage für jeden Monat finden Sie im ',
     { to: '/when-to-go', label: 'Überblick zur besten Reisezeit' },
-    '. Wer zwei oder drei Monate vor der Reise ein Glasiglu für Dezember sucht, findet kaum noch etwas. Die Reise in den März zu verlegen hilft dann meist mehr, als auf ein anderes Resort auszuweichen.',
+    '. Sind Ihre Termine im Dezember schon ausgebucht, sehen Sie sich den März an. Die Abende sind dann noch dunkel, und die Tage sind länger.',
   ],
 
   cloudyEyebrow: 'Ehrlich gesagt',

@@ -14,10 +14,10 @@ type Widen<T> = T extends string ? string
 export const en = {
     eyebrow: 'Ready when you are',
     h2: 'The aurora does not wait',
-    lead: 'Glass igloos at Kakslauttanen and Levin Iglut book 8–12 months ahead. Aurora cabins fill four to six months before the season peaks. Start the search now and lock dates on a platform you already trust.',
+    lead: 'There is a limited number of glass igloos and northern lights cabins, and the weeks around Christmas, New Year and the winter school holidays fill up first. Check the free dates now.',
     primaryCta: 'See prices & availability',
     secondaryCta: 'Start with Levi',
-    bestTimeLabel: 'Best time to book: late summer for following winter',
+    bestTimeLabel: 'Cabins for the winter school holidays are booked four months ahead on average',
     statsLabel: '5 destinations · 12+ verified anchor properties',
     trust: [
       { title: 'The price for your dates', body: 'You always see the price from the booking service for the dates you pick. We do not print rates here that go out of date.' },
@@ -26,7 +26,7 @@ export const en = {
       { title: 'Ask before you book', body: 'Not sure which place suits you? Write to info@laplandvibes.com. We usually reply the same day.' },
     ],
     seasonAnchors: [
-      { label: 'Glass igloos', value: 'Book 8–12 mo ahead', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Glass igloos', value: 'Book early', sub: 'Kakslauttanen / Levin Iglut' },
       { label: 'Aurora cabins', value: '4 destinations', sub: '' },
       { label: 'Lapland hotels', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

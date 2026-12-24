@@ -75,7 +75,7 @@ const copy: PageCopy = {
     "reviewerBody2": "vi svarar oftast samma dag.",
     "corrEyebrow": "Om något är fel",
     "corrH2": "Rättelseprocess",
-    "corrP1": "Reseinformation förändras. Priser rör sig, ställen stänger och flyglinjer läggs ner. När något här inte längre stämmer vill vi höra det innan det förstör någons resa.",
+    "corrP1": "Reseinformation förändras. Priser ändras, ställen stänger och flyglinjer läggs ner. När något här inte längre stämmer vill vi höra det innan det förstör någons resa.",
     "corrP2Pre": "Mejla sidans adress och raden som är fel till ",
     "corrP2Mid": ". Ett felaktigt pris rättar vi samma dag och andra fel inom 1–3 dagar.",
     "corrP3": "Längst ner på varje sida står månaden då uppgifterna senast kontrollerades.",

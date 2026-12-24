@@ -7,10 +7,10 @@ const copy: Copy = {
     checkAvailability: '檢視空房',
     guideTo: (name: string) => `${name}指南`,
     locations: [
-      { name: '萊維', tagline: '拉普蘭奢華住宿的核心', description: '芬蘭數一數二的滑雪勝地，步行可達的村莊就在山腳下。萊維的住宿從中心的Lapland Hotels公寓一直延伸到滑入式木屋和Levin Iglut的玻璃小屋。離鎮上晚餐夠近，離暗夜觀賞極光也夠遠。', highlights: ['滑入式木屋', '餐廳與夜生活', '完整探險項目'] },
-      { name: '於拉斯', tagline: '原生態北歐荒野', description: '兩座山、芬蘭最長的雪道、沒有度假村林立。於拉斯是更安靜的姐妹。於拉斯的住宿是分佈在Pallas-Yllästunturi國家公園邊緣的原木小屋，適合更看重靜謐與雪道入口、而非村莊熱鬧的旅人。', highlights: ['越野滑雪王國', '遠眺雪山的木屋', '無人潮'] },
-      { name: '薩利色爾卡', tagline: '通往北極的門戶', description: '與烏爾霍·凱科寧國家公園接壤。歐洲最後的大型荒野之一。這裡是薩利色爾卡的玻璃屋之地。Kakslauttanen、Star Arctic和Muotka。玻璃頂客房邂逅淘金河流，空氣真正變冷。', highlights: ['玻璃屋之地', '國家公園入口', '極光深度區'] },
-      { name: '伊納里', tagline: '薩米文化與北極湖泊', description: '薩米文化遺產與浩瀚冰凍的伊納里湖相遇之處。四地中最遙遠、最獨特。伊納里的私人湖畔小屋、Nellim荒野旅館、伊瓦洛的極光別墅，獻給以靜謐而非站點丈量旅程的旅人。', highlights: ['伊納里湖', '薩米文化', '極北的偏遠'] },
+      { name: '萊維', tagline: '拉普蘭奢華住宿的核心', description: '芬蘭數一數二的滑雪勝地，山腳下的村莊步行就能逛遍。萊維的住宿從中心的Lapland Hotels公寓，到滑入式木屋和Levin Iglut的玻璃小屋都有。離村子近，方便去吃晚餐，又遠離光害，適合觀賞極光。', highlights: ['滑入式木屋', '餐廳與夜生活', '完整探險項目'] },
+      { name: '於拉斯', tagline: '原生態北歐荒野', description: '兩座小村莊、芬蘭最長的雪道，沒有共同的中心。小屋位於帕拉斯-於拉斯通圖里國家公園邊緣的森林裡。如果您更看重越野雪道和安靜，而不是夜生活，於拉斯就很適合。', highlights: ['越野滑雪王國', '遠眺雪山的木屋', '無人潮'] },
+      { name: '薩利色爾卡', tagline: '通往北極的門戶', description: '緊鄰烏爾霍·凱科寧國家公園，位於北極圈以北200多公里。Kakslauttanen、Star Arctic和Muotka都在這裡，想在玻璃屋頂下過夜的話，薩利色爾卡是很自然的選擇。', highlights: ['玻璃屋之地', '國家公園入口', '極光深度區'] },
+      { name: '伊納里', tagline: '薩米文化與北極湖泊', description: '四個目的地中最遠離塵囂的一個。伊納里村有薩米博物館Siida，小屋座落在伊納里湖畔。Nellim和伊瓦洛有飯店讓您躺在床上就能看到天空。', highlights: ['伊納里湖', '薩米文化', '極北的偏遠'] },
     ],
   }
 

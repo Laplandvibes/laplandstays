@@ -166,7 +166,7 @@ const LOCATIONS: {
     name: 'Saariselkä',
     tagline: 'Iglukylien klassikko',
     body:
-      'Saariselän suunnalla on Lapin tunnetuin iglukeskittymä. Kakslauttanen Arctic Resort on rakentanut kokonaisen kylän lasi- ja kelo-iglujen ympärille, ja resortin omalla hintasivulla talvimajoitus aamiaisella ja illallisella alkaa 501 eurosta per yö. Syksyn joustohinta alkaa 278 eurosta (tarkistettu elokuussa 2026). Kylän keskustassa Star Arctic Hotelilla on 15 Aurora Glass Cabin -huonetta, joissa on 20 neliötä ja pohjoiseen suunnattu lämmitetty lasikatto.',
+      'Vertailumme 11 lasi-iglukohteesta kuusi on Saariselän, Ivalon ja Inarin alueella. Kakslauttanen Arctic Resort on rakentanut kokonaisen kylän lasi- ja kelo-iglujen ympärille, ja resortin omalla hintasivulla talvimajoitus aamiaisella ja illallisella alkaa 501 eurosta per yö. Syksyn joustohinta alkaa 283 eurosta (tarkistettu joulukuussa 2026). Kaunispään tunturin laella Star Arctic Hotelilla on 15 Aurora Glass Cabin -huonetta, joissa on 20 neliötä ja pohjoiseen suunnattu lämmitetty lasikatto.',
     operators: [
       { name: 'Kakslauttanen Arctic Resort', note: 'iglukylä, hintaesimerkit yllä', sid: 'iglu_kakslauttanen', bookingKey: 'kakslauttanen' },
       { name: 'Star Arctic Hotel', note: '15 lasikattoista Aurora Glass Cabinia', sid: 'iglu_star_arctic', bookingKey: 'starArctic' },
@@ -176,7 +176,7 @@ const LOCATIONS: {
     name: 'Rovaniemi',
     tagline: 'Lasi-iglu ja lumihotelli samasta pihasta',
     body:
-      'Rovaniemen Lehtoahossa Arctic SnowHotel & Glass Igloos tarjoaa molemmat vertailun ääripäät, lämmitetyt lasi-iglut syyskuusta alkaen ja joka talvi uudelleen veistettävän lumihotellin 15.12.–31.3. Jos et halua yöpyä lumessa, lumihotelliin pääsee myös päiväkäynnille (35 € aikuiset, 17 € lapset 2–12 v).',
+      'Rovaniemen Lehtojärvellä Arctic SnowHotel & Glass Igloos tarjoaa molemmat vertailun ääripäät, lämmitetyt lasi-iglut syyskuusta alkaen ja joka talvi uudelleen veistettävän lumihotellin 15.12.–31.3. Jos et halua yöpyä lumessa, lumihotelliin pääsee myös päiväkäynnille (35 € aikuiset, 17 € lapset 2–12 v).',
     operators: [
       { name: 'Arctic SnowHotel & Glass Igloos', note: 'lasi-iglut + lumihotelli', sid: 'iglu_snowhotel', bookingKey: 'arcticSnowHotel' },
     ],
@@ -185,7 +185,7 @@ const LOCATIONS: {
     name: 'Kilpisjärvi',
     tagline: 'Iglut Saanan juurella',
     body:
-      'Käsivarren suurtuntureilla iglut ovat pieniä perhekohteita, eivät resortteja. Arctic Land Adventurella on neljä lasi-iglua ja kuusi hirsimökkiä Saanan juurella, ja Tundrealla kolme kaksikerroksista iglutaloa 2–4 hengelle omalla saunalla ja keittiöllä. Molemmat varataan suoraan kohteen omilta sivuilta. Siksi tässä kortissa ei ole varauslinkkiä.',
+      'Käsivarren suurtuntureilla iglut ovat pieniä perhekohteita, eivät resortteja. Arctic Land Adventurella on neljä lasi-iglua porotilalla Peerajärven rannalla ja kuusi hirsimökkiä Kilpisjärven kylässä Saanan juurella, ja Tundrealla kolme kaksikerroksista iglutaloa 2–4 hengelle omalla saunalla ja keittiöllä. Molemmat varataan suoraan kohteen omilta sivuilta. Siksi tässä kortissa ei ole varauslinkkiä.',
     operators: [],
     extraNote:
       'Kilpisjärvelle ajaa Kittilän ja Rovaniemen kentiltä useita tunteja, joten iglu-yö kannattaa kytkeä pidempään Käsivarren-reissuun.',
@@ -197,7 +197,7 @@ const LOCATIONS: {
 const BOOKING_ROWS = [
   {
     period: 'Syys–marraskuu',
-    body: 'Revontulikausi alkaa jo syyskuussa, kun iglujen kaudet aukeavat (Levin Iglut ja Arctic SnowHotelin lasi-iglut syyskuun alusta). Kakslauttasen omat alkaen-hinnat kertovat suunnan. Syksyllä yö maksaa 278 € ja talvella 501 € puolihoidolla.',
+    body: 'Revontulikausi alkaa jo syyskuussa, kun iglujen kaudet aukeavat (Levin Iglut ja Arctic SnowHotelin lasi-iglut syyskuun alusta). Kakslauttasen omat alkaen-hinnat kertovat suunnan. Syksyllä yö maksaa alkaen 283 € ja talvella alkaen 501 € puolihoidolla.',
   },
   {
     period: 'Joulu ja uusivuosi',
@@ -258,7 +258,7 @@ export default function Igloos() {
             <div className="st-hotellikortti">
               <div className="st-hotellikortti-otsake">
                 <h2>Levi, Saariselkä, Rovaniemi ja Kilpisjärvi</h2>
-                <p>Iglut eivät ole hiihtokeskusten keskustoissa vaan niiden laidoilla, jossa taivas on pimeä. Nämä neljä suuntaa kattavat valtaosan Lapin iglumajoituksesta.</p>
+                <p>Iglut eivät ole hiihtokeskusten keskustoissa vaan niiden laidoilla, jossa taivas on pimeä. Aloita näistä neljästä suunnasta. Igluja on myös Inarissa, Pyhällä ja Luostolla.</p>
               </div>
               <StayDateBar value={valitutPaivat} onChange={setDates} />
               <div className="st-suunnat">

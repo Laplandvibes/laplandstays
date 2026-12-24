@@ -3,10 +3,10 @@ import type { Copy } from './BookingCTA.copy.types'
 const copy: Copy = {
     eyebrow: '隨時為您準備好',
     h2: '極光不會等待',
-    lead: '卡克斯勞塔寧和萊維Iglut的玻璃屋需提前8–12個月預訂。極光小屋在旺季前4至6個月即被訂滿。立即開始搜尋，在您信賴的平臺上鎖定日期。',
+    lead: '玻璃屋和極光小屋數量有限，聖誕節、新年和冬季學校假期前後的週次會最先客滿。現在就查看可訂日期。',
     primaryCta: '檢視價格與空房',
     secondaryCta: '從萊維開始',
-    bestTimeLabel: '最佳預訂時機：為來年冬季預訂請在夏末',
+    bestTimeLabel: '冬季學校假期的小屋，平均提前四個月就被訂走',
     statsLabel: '5個目的地 · 12+核實的主要住宿',
     trust: [
       { title: '您所選日期的價格', body: '您看到的一律是預訂服務針對所選日期的價格。我們不會在這裡刊出很快過時的房價。' },
@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: '預訂前先諮詢', body: '不確定哪間住宿適合您？請來信info@laplandvibes.com，我們通常當天回覆。' },
     ],
     seasonAnchors: [
-      { label: '玻璃屋', value: '提前8–12個月預訂', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: '玻璃屋', value: '提早預訂', sub: 'Kakslauttanen / Levin Iglut' },
       { label: '極光小屋', value: '4個目的地', sub: '' },
       { label: '拉普蘭飯店', value: '萊維 · 於拉斯 · 薩利色爾卡', sub: '' },
     ],

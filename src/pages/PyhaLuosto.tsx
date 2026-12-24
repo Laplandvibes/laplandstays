@@ -21,12 +21,12 @@ Neither village is a large resort. Pyhä has 15 slopes and Luosto 10, each villa
   highlights: [
     { title: 'Isokuru gorge and its waterfall', body: 'Isokuru, the largest gorge in the park, is 220 m deep. A 17-metre waterfall drops into Pyhänkasteenlampi, a clear pond 12 m deep. Swimming in the pond and going near the falls are both prohibited.' },
     { title: 'Lampivaara Amethyst Mine', body: 'About 5 km from Luosto, this is one of the few gem mines in the world open to visitors, and everyone digs an amethyst of their own. Winter tours run from 1 November 2026 to 18 April 2027. A tour from the Ukko-Luosto car park costs €78 per adult, including the mine’s own transport: private cars are not allowed.' },
-    { title: 'Two ski areas on one chain of fells', body: 'Pyhä has 15 slopes, 9 lifts and a 280 m vertical drop. Luosto has 10 slopes and 4 lifts. Pyhä aims to open on 20 November 2026 and Luosto on 28 November.' },
+    { title: 'Two ski areas on one chain of fells', body: 'Pyhä has 15 slopes, 9 lifts and a 280 m vertical drop. Luosto has 10 slopes and 4 lifts. The season runs from late November to early May in Pyhä and to early April in Luosto.' },
     { title: 'Aurora alert in Luosto', body: 'Luosto has its own aurora sensor with a free real-time alert, and a camera on top of Luosto fell streams the sky around the clock.' },
     { title: 'Old forest on Ukko-Luosto', body: 'On the south-west side of Ukko-Luosto and Lampivaara the forest has never been felled, and the trees are up to 400 years old.' },
     { title: 'The highest summits', body: 'Noitatunturi (540 m) and Ukko-Luosto (514 m) are the highest summits in the chain.' },
   ],
-  whenToGo: `Pyhä aims to open its slopes on 20 November 2026 and Luosto on 28 November; Pyhä's season runs to early May.
+  whenToGo: `Both resorts open their slopes in late November. Pyhä’s season runs to early May and Luosto’s to early April.
 Statistically, the northern lights are most likely from mid-August to mid-April; Luosto's aurora alert and fell-top camera tell you when to look up.
 The Amethyst Mine's winter tours run from 1 November 2026 to 18 April 2027, daily from 1 December to 28 March (closed on 24 December).`,
   howToGet: `Fly to Rovaniemi (RVN). Buses run from the airport to Luosto and on to Pyhä four times a day in winter and twice a day in summer.
@@ -98,12 +98,12 @@ Kumpikaan kylä ei ole suuri matkailukeskus. Pyhällä on 15 rinnettä ja Luosto
   highlights: [
     { title: 'Isokuru ja sen putous', body: 'Puiston suurin rotkolaakso Isokuru on 220 metriä syvä. Kirkkaaseen, 12 metriä syvään Pyhänkasteenlampeen laskee 17 metrin putous. Lammessa uiminen ja putouksen lähelle meneminen on kielletty.' },
     { title: 'Lampivaaran ametistikaivos', body: 'Noin 5 km Luostolta on yksi maailman harvoista jalokivikaivoksista, joissa voi vierailla, ja jokainen kävijä kaivaa itselleen oman ametistin. Talvikierroksia on 1.11.2026–18.4.2027. Ukko-Luoston pysäköintialueelta kierros maksaa aikuiselta 78 €, ja kaivokselle mennään kaivoksen omalla kyydillä, koska yksityisautoilu ei ole sallittua.' },
-    { title: 'Kaksi hiihtokeskusta samassa tunturiketjussa', body: 'Pyhällä on 15 rinnettä, 9 hissiä ja 280 metrin korkeusero. Luostolla 10 rinnettä ja 4 hissiä. Pyhä aikoo avata rinteensä 20.11.2026 ja Luosto 28.11.2026.' },
+    { title: 'Kaksi hiihtokeskusta samassa tunturiketjussa', body: 'Pyhällä on 15 rinnettä, 9 hissiä ja 280 metrin korkeusero. Luostolla on 10 rinnettä ja 4 hissiä. Pyhällä lasketaan marraskuun lopusta toukokuun alkuun ja Luostolla huhtikuun alkupuolelle.' },
     { title: 'Revontulihälytys Luostolla', body: 'Luostolla on oma revontulianturi ja maksuton reaaliaikainen hälytys, ja Luostotunturin laella oleva kamera lähettää taivaasta kuvaa ympäri vuorokauden.' },
     { title: 'Vanha metsä Ukko-Luostolla', body: 'Ukko-Luoston ja Lampivaaran lounaisrinteillä metsää ei ole koskaan hakattu, ja puut ovat jopa 400-vuotiaita.' },
     { title: 'Korkeimmat huiput', body: 'Noitatunturi kohoaa 540 metriin ja Ukko-Luosto 514 metriin. Ne ovat tunturiketjun korkeimmat huiput.' },
   ],
-  whenToGo: `Pyhä tavoittelee rinteiden avaamista 20.11.2026 ja Luosto 28.11.2026. Pyhän kausi jatkuu toukokuun alkuun.
+  whenToGo: `Rinteet avataan kummassakin marraskuun lopussa. Pyhän kausi jatkuu toukokuun alkuun ja Luoston huhtikuun alkupuolelle.
 Tilastollisesti revontulia näkee todennäköisimmin elokuun puolivälistä huhtikuun puoliväliin. Luoston revontulihälytys ja tunturikamera kertovat, milloin kannattaa katsoa taivaalle.
 Ametistikaivoksen talvikierroksia on 1.11.2026–18.4.2027, ja 1.12.–28.3. joka päivä (paitsi 24.12.).`,
   howToGet: `Lennä Rovaniemelle (RVN). Lentoasemalta kulkee bussi Luostolle ja edelleen Pyhälle talvella neljästi ja kesällä kahdesti päivässä.
@@ -175,12 +175,12 @@ Keines der beiden Dörfer ist ein großes Resort. Pyhä hat 15 Pisten und Luosto
   highlights: [
     { title: 'Die Schlucht Isokuru und ihr Wasserfall', body: 'Isokuru, die größte Schlucht des Parks, ist 220 m tief. Ein 17 Meter hoher Wasserfall stürzt in den klaren, 12 m tiefen Teich Pyhänkasteenlampi; im Teich zu baden und sich dem Wasserfall zu nähern ist verboten.' },
     { title: 'Amethystmine Lampivaara', body: 'Eine der wenigen Edelsteinminen der Welt, die Besucher besichtigen können, etwa 5 km von Luosto, und jeder Besucher gräbt sich dort einen eigenen Amethyst aus. Wintertouren gibt es vom 1. November 2026 bis zum 18. April 2027; ab dem Parkplatz Ukko-Luosto kostet eine Tour 78 € pro Erwachsenen, mit dem eigenen Transport der Mine, denn Privatautos sind dort nicht erlaubt.' },
-    { title: 'Zwei Skigebiete an einer Fjällkette', body: 'Pyhä hat 15 Pisten, 9 Lifte und 280 m Höhenunterschied; Luosto hat 10 Pisten und 4 Lifte. Pyhä will am 20. November 2026 öffnen, Luosto am 28. November.' },
+    { title: 'Zwei Skigebiete an einer Fjällkette', body: 'Pyhä hat 15 Pisten, 9 Lifte und 280 m Höhenunterschied. Luosto hat 10 Pisten und 4 Lifte. Die Saison beginnt Ende November und dauert in Pyhä bis Anfang Mai, in Luosto bis Anfang April.' },
     { title: 'Polarlicht-Alarm in Luosto', body: 'Luosto hat einen eigenen Polarlichtsensor mit kostenlosem Echtzeit-Alarm, und eine Kamera auf dem Gipfel des Fjälls Luosto überträgt den Himmel rund um die Uhr.' },
     { title: 'Alter Wald am Ukko-Luosto', body: 'An der Südwestseite von Ukko-Luosto und Lampivaara ist der Wald nie abgeholzt worden, und die Bäume sind bis zu 400 Jahre alt.' },
     { title: 'Die höchsten Gipfel', body: 'Noitatunturi erreicht 540 m und Ukko-Luosto 514 m, die höchsten Gipfel der Kette.' },
   ],
-  whenToGo: `Pyhä will seine Pisten am 20. November 2026 öffnen, Luosto am 28. November; in Pyhä dauert die Saison bis Anfang Mai.
+  whenToGo: `Beide Skigebiete öffnen ihre Pisten Ende November. In Pyhä läuft die Saison bis Anfang Mai, in Luosto bis Anfang April.
 Statistisch sind Polarlichter von Mitte August bis Mitte April am wahrscheinlichsten; der Polarlicht-Alarm und die Gipfelkamera in Luosto zeigen Ihnen, wann Sie nach oben schauen sollten.
 Die Wintertouren der Amethystmine laufen vom 1. November 2026 bis zum 18. April 2027, täglich vom 1. Dezember bis zum 28. März (am 24. Dezember geschlossen).`,
   howToGet: `Fliegen Sie nach Rovaniemi (RVN). Vom Flughafen fahren Busse nach Luosto und weiter nach Pyhä, im Winter viermal und im Sommer zweimal täglich.
@@ -252,12 +252,12 @@ const ja: DestinationBody = {
   highlights: [
     { title: 'Isokuru渓谷と滝', body: '公園で最大の渓谷Isokuruは、深さ220 m。高さ17 mの滝が、深さ12 mの澄んだPyhänkasteenlampi池に落ちています。池での遊泳と滝への接近は禁止されています。' },
     { title: 'Lampivaaraアメジスト鉱山', body: '一般の人が見学できる、世界でも数少ない宝石鉱山の一つで、ルオストから約5 km。見学者は一人ひとり自分のアメジストを掘ります。冬のツアーは2026年11月1日から2027年4月18日まで。Ukko-Luostoの駐車場から出るツアーは大人78ユーロで、自家用車の乗り入れは認められていないため、鉱山の送迎で移動します。' },
-    { title: '一つの山並みに二つのスキー場', body: 'ピュハはコース15本、リフト9基、標高差280 m。ルオストはコース10本、リフト4基です。ピュハは2026年11月20日、ルオストは11月28日のオープンを目指しています。' },
+    { title: '一つの山並みに二つのスキー場', body: 'ピュハはコース15本、リフト9基、標高差280 m。ルオストはコース10本、リフト4基です。シーズンは11月下旬に始まり、ピュハは5月上旬、ルオストは4月上旬まで続きます。' },
     { title: 'ルオストのオーロラアラート', body: 'ルオストには独自のオーロラセンサーがあり、無料のリアルタイムアラートを受け取れます。ルオストの山頂に設置されたカメラは、空の様子を昼夜を問わずライブ配信しています。' },
     { title: 'Ukko-Luostoの古い森', body: 'Ukko-LuostoとLampivaaraの南西側の森は一度も伐採されたことがなく、樹齢は最大400年に達します。' },
     { title: '最も高い頂', body: 'Noitatunturiは標高540 m、Ukko-Luostoは514 mで、この山並みで最も高い頂です。' },
   ],
-  whenToGo: `ピュハは2026年11月20日、ルオストは11月28日のゲレンデオープンを目指しています。ピュハのシーズンは5月上旬まで続きます。
+  whenToGo: `どちらのスキー場も、ゲレンデは11月下旬にオープンします。ピュハは5月上旬まで、ルオストは4月上旬まで滑れます。
 統計的に、オーロラが最も見えやすいのは8月中旬から4月中旬です。ルオストのオーロラアラートと山頂のカメラが、空を見上げるタイミングを教えてくれます。
 アメジスト鉱山の冬のツアーは2026年11月1日から2027年4月18日まで、12月1日〜3月28日は毎日催行します（12月24日は休業）。`,
   howToGet: `飛行機でロヴァニエミ（RVN）へ。空港からルオスト経由でピュハへ向かうバスが、冬は一日四便、夏は二便運行しています。
@@ -329,12 +329,12 @@ Ingen av byarna är någon stor skidort. Pyhä har 15 backar och Luosto 10. I va
   highlights: [
     { title: 'Ravinen Isokuru och dess vattenfall', body: 'Isokuru, parkens största ravin, är 220 m djup. Ett 17 meter högt vattenfall faller ner i den klara tjärnen Pyhänkasteenlampi, som är 12 m djup; det är förbjudet att bada i tjärnen och att närma sig fallet.' },
     { title: 'Ametistgruvan på Lampivaara', body: 'En av de få ädelstensgruvorna i världen som tar emot besökare, cirka 5 km från Luosto, och varje besökare gräver fram en egen ametist. Vinterturerna går från den 1 november 2026 till den 18 april 2027; från parkeringen vid Ukko-Luosto kostar en tur 78 € per vuxen, med gruvans egen transport, eftersom privatbilar inte är tillåtna.' },
-    { title: 'Två skidområden på samma fjällkedja', body: 'Pyhä har 15 backar, 9 liftar och 280 m fallhöjd; Luosto har 10 backar och 4 liftar. Pyhä siktar på att öppna den 20 november 2026 och Luosto den 28 november.' },
+    { title: 'Två skidområden på samma fjällkedja', body: 'Pyhä har 15 backar, 9 liftar och 280 m fallhöjd. Luosto har 10 backar och 4 liftar. Säsongen börjar i slutet av november och pågår till början av maj i Pyhä och till början av april i Luosto.' },
     { title: 'Norrskenslarm i Luosto', body: 'Luosto har en egen norrskenssensor med ett gratis larm i realtid, och en kamera på toppen av fjället Luosto direktsänder bilder av himlen dygnet runt.' },
     { title: 'Gammelskog på Ukko-Luosto', body: 'På sydvästsidan av Ukko-Luosto och Lampivaara har skogen aldrig avverkats, och träden är upp till 400 år gamla.' },
     { title: 'De högsta topparna', body: 'Noitatunturi når 540 m och Ukko-Luosto 514 m, de högsta topparna i fjällkedjan.' },
   ],
-  whenToGo: `Pyhä siktar på att öppna backarna den 20 november 2026 och Luosto den 28 november; Pyhäs säsong pågår till början av maj.
+  whenToGo: `Båda skidorterna öppnar backarna i slutet av november. I Pyhä pågår säsongen till början av maj och i Luosto till början av april.
 Statistiskt sett är chansen att se norrsken störst från mitten av augusti till mitten av april; norrskenslarmet och kameran på fjälltoppen i Luosto talar om när det är dags att titta upp.
 Ametistgruvans vinterturer går från den 1 november 2026 till den 18 april 2027, varje dag från den 1 december till den 28 mars (stängt den 24 december).`,
   howToGet: `Flyg till Rovaniemi (RVN). Från flygplatsen går bussar till Luosto och vidare till Pyhä fyra gånger om dagen på vintern och två gånger om dagen på sommaren.
@@ -406,12 +406,12 @@ Ninguno de los dos pueblos es una gran estación. Pyhä tiene 15 pistas y Luosto
   highlights: [
     { title: 'El desfiladero de Isokuru y su cascada', body: 'Isokuru, el mayor desfiladero del parque, tiene 220 m de profundidad. Una cascada de 17 metros cae en el estanque de Pyhänkasteenlampi, de aguas claras y 12 m de profundidad; está prohibido bañarse en el estanque y acercarse a la cascada.' },
     { title: 'Mina de amatistas de Lampivaara', body: 'Una de las pocas minas de gemas del mundo abiertas al público, a unos 5 km de Luosto, y cada visitante extrae su propia amatista. Las visitas de invierno van del 1 de noviembre de 2026 al 18 de abril de 2027; desde el aparcamiento de Ukko-Luosto, la visita cuesta 78 € por adulto, con el transporte de la propia mina, porque no se permiten los coches particulares.' },
-    { title: 'Dos zonas de esquí en la misma cadena de fjäll', body: 'Pyhä tiene 15 pistas, 9 remontes y 280 m de desnivel. Luosto tiene 10 pistas y 4 remontes. Pyhä se propone abrir el 20 de noviembre de 2026 y Luosto, el 28 de noviembre.' },
+    { title: 'Dos zonas de esquí en la misma cadena de fjäll', body: 'Pyhä tiene 15 pistas, 9 remontes y 280 m de desnivel. Luosto tiene 10 pistas y 4 remontes. La temporada va de finales de noviembre a principios de mayo en Pyhä y hasta principios de abril en Luosto.' },
     { title: 'Alerta de auroras en Luosto', body: 'Luosto tiene su propio sensor de auroras con una alerta gratuita en tiempo real, y una cámara en la cima del fjäll Luosto retransmite el cielo en directo día y noche.' },
     { title: 'Bosque antiguo en Ukko-Luosto', body: 'En la ladera suroeste de Ukko-Luosto y Lampivaara nunca se ha talado el bosque, y los árboles tienen hasta 400 años.' },
     { title: 'Las cimas más altas', body: 'Noitatunturi alcanza los 540 m y Ukko-Luosto los 514 m: son las cimas más altas de la cadena.' },
   ],
-  whenToGo: `Pyhä se propone abrir sus pistas el 20 de noviembre de 2026 y Luosto, el 28 de noviembre. La temporada de Pyhä dura hasta principios de mayo.
+  whenToGo: `Las dos estaciones abren sus pistas a finales de noviembre. La temporada de Pyhä dura hasta principios de mayo y la de Luosto, hasta principios de abril.
 Estadísticamente, la aurora boreal es más probable de mediados de agosto a mediados de abril. La alerta de auroras de Luosto y la cámara de la cima le indican cuándo mirar al cielo.
 Las visitas de invierno a la mina de amatistas van del 1 de noviembre de 2026 al 18 de abril de 2027, a diario del 1 de diciembre al 28 de marzo (cerrada el 24 de diciembre).`,
   howToGet: `Vuele a Rovaniemi (RVN). Desde el aeropuerto salen autobuses a Luosto que continúan hasta Pyhä, cuatro veces al día en invierno y dos en verano.
@@ -432,7 +432,7 @@ En coche, de Rovaniemi a Luosto hay unos 115 km (carretera 4 hacia el norte y, e
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'En el corazón de Pyhä: 46 habitaciones dobles, cinco habitaciones superiores y una habitación panorámica. Desayuno, sauna y gimnasio incluidos.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'En el corazón de Pyhä, con 46 habitaciones dobles, cinco habitaciones superiores y una habitación panorámica. Desayuno, sauna y gimnasio incluidos.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Habitaciones con techo de cristal en forma de iglú en el centro de la estación de esquí, cada una con entrada propia desde el exterior.' },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algunas cabañas tienen el techo de cristal justo encima de la cama. Sauna, jacuzzi y traslados desde el aeropuerto de Rovaniemi.' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'A orillas del lago Pyhäjärvi, junto al parque nacional; sus Aamu Suites alojan de una a cuatro personas.' },
@@ -482,13 +482,13 @@ Nenhum dos dois é uma grande estação de esqui. Pyhä tem 15 pistas e Luosto, 
   ],
   highlights: [
     { title: 'O desfiladeiro Isokuru e a sua cachoeira', body: 'O Isokuru, o maior desfiladeiro do parque, tem 220 m de profundidade. Uma cachoeira de 17 metros cai na lagoa Pyhänkasteenlampi, de água límpida e 12 m de profundidade; é proibido nadar na lagoa e se aproximar da cachoeira.' },
-    { title: 'Mina de ametista de Lampivaara', body: 'Uma das poucas minas de pedras preciosas do mundo abertas a visitantes, a cerca de 5 km de Luosto, onde cada visitante garimpa a sua própria ametista. As visitas de inverno vão de 1º de novembro de 2026 a 18 de abril de 2027. Saindo do estacionamento de Ukko-Luosto, a visita custa €78 por adulto, com o transporte da própria mina, porque carros particulares não são permitidos.' },
-    { title: 'Duas áreas de esqui na mesma cadeia de fjäll', body: 'Pyhä tem 15 pistas, 9 teleféricos e 280 m de desnível. Luosto tem 10 pistas e 4 teleféricos. Pyhä pretende abrir em 20 de novembro de 2026 e Luosto, em 28 de novembro.' },
+    { title: 'Mina de ametista de Lampivaara', body: 'Uma das poucas minas de pedras preciosas do mundo abertas a visitantes, a cerca de 5 km de Luosto, onde cada visitante garimpa a sua própria ametista. As visitas de inverno vão de 1º de novembro de 2026 a 18 de abril de 2027. Saindo do estacionamento de Ukko-Luosto, a visita custa € 78 por adulto, com o transporte da própria mina, porque carros particulares não são permitidos.' },
+    { title: 'Duas áreas de esqui na mesma cadeia de fjäll', body: 'Pyhä tem 15 pistas, 9 teleféricos e 280 m de desnível. Luosto tem 10 pistas e 4 teleféricos. A temporada começa no fim de novembro e vai até o início de maio em Pyhä e até o início de abril em Luosto.' },
     { title: 'Alerta de aurora em Luosto', body: 'Luosto tem o seu próprio sensor de aurora, com um alerta gratuito em tempo real, e uma câmera no topo do fjäll Luosto transmite imagens do céu dia e noite.' },
     { title: 'Floresta antiga em Ukko-Luosto', body: 'Na face sudoeste de Ukko-Luosto e Lampivaara, a floresta nunca foi cortada, e as árvores têm até 400 anos.' },
     { title: 'Os picos mais altos', body: 'O Noitatunturi chega a 540 m e o Ukko-Luosto, a 514 m: são os picos mais altos da cadeia.' },
   ],
-  whenToGo: `Pyhä pretende abrir as pistas em 20 de novembro de 2026 e Luosto, em 28 de novembro; a temporada de Pyhä vai até o início de maio.
+  whenToGo: `As duas estações abrem as pistas no fim de novembro. A temporada de Pyhä vai até o início de maio, e a de Luosto, até o início de abril.
 Pelas estatísticas, a aurora boreal é mais provável de meados de agosto a meados de abril; o alerta de aurora de Luosto e a câmera no topo do fjäll avisam quando olhar para cima.
 As visitas de inverno à mina de ametista vão de 1º de novembro de 2026 a 18 de abril de 2027, todos os dias de 1º de dezembro a 28 de março (fechada em 24 de dezembro).`,
   howToGet: `Voe até Rovaniemi (RVN). Do aeroporto saem ônibus para Luosto, que seguem até Pyhä, quatro vezes por dia no inverno e duas vezes por dia no verão.
@@ -509,7 +509,7 @@ De carro, de Rovaniemi a Luosto são cerca de 115 km (rodovia 4 rumo ao norte e,
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'No coração de Pyhä: 46 quartos duplos, cinco quartos superiores e um quarto panorâmico. Café da manhã, sauna e academia estão incluídos.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'No coração de Pyhä, com 46 quartos duplos, cinco quartos superiores e um quarto panorâmico. Café da manhã, sauna e academia estão incluídos.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Quartos com teto de vidro em forma de iglu no centro da estação de esqui, cada um com entrada própria pelo lado de fora.' },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algumas cabanas têm teto de vidro logo acima da cama. Sauna, ofurô e traslados do aeroporto de Rovaniemi.' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Às margens do lago Pyhäjärvi, ao lado do parque nacional; as suas Aamu Suites acomodam de uma a quatro pessoas.' },
@@ -560,12 +560,12 @@ const ko: DestinationBody = {
   highlights: [
     { title: 'Isokuru 협곡과 폭포', body: '공원에서 가장 큰 협곡인 Isokuru는 깊이가 220m입니다. 깊이 12m의 맑은 Pyhänkasteenlampi 연못으로 17m 높이의 폭포가 떨어지며, 연못에서 수영하는 것과 폭포에 다가가는 것은 금지되어 있습니다.' },
     { title: 'Lampivaara 자수정 광산', body: '방문객이 들어갈 수 있는 세계에서 몇 안 되는 보석 광산 가운데 하나로, 루오스토에서 약 5km 떨어져 있으며 방문객마다 자기 자수정을 직접 캡니다. 겨울 투어는 2026년 11월 1일부터 2027년 4월 18일까지 운영됩니다. Ukko-Luosto 주차장에서 출발하는 투어는 성인 요금이 78€이고, 개인 차량은 들어갈 수 없으므로 광산이 운영하는 차량으로 이동합니다.' },
-    { title: '한 펠 능선 위의 두 스키 리조트', body: '퓌해에는 슬로프 15개와 리프트 9기가 있고 표고차는 280m입니다. 루오스토에는 슬로프 10개와 리프트 4기가 있습니다. 개장 목표일은 퓌해가 2026년 11월 20일, 루오스토가 11월 28일입니다.' },
+    { title: '한 펠 능선 위의 두 스키 리조트', body: '퓌해에는 슬로프 15개와 리프트 9기가 있고 표고차는 280m입니다. 루오스토에는 슬로프 10개와 리프트 4기가 있습니다. 시즌은 11월 말에 시작해 퓌해는 5월 초까지, 루오스토는 4월 초까지 이어집니다.' },
     { title: '루오스토의 오로라 알림', body: '루오스토에는 자체 오로라 센서와 무료 실시간 알림이 있고, 루오스토 펠 정상의 카메라가 하늘을 밤낮없이 생중계합니다.' },
     { title: 'Ukko-Luosto의 오래된 숲', body: 'Ukko-Luosto와 Lampivaara의 남서쪽 사면은 한 번도 벌채된 적이 없는 숲으로, 나무의 수령이 최대 400년에 이릅니다.' },
     { title: '가장 높은 봉우리', body: '능선에서 가장 높은 봉우리는 해발 540m의 Noitatunturi와 514m의 Ukko-Luosto입니다.' },
   ],
-  whenToGo: `퓌해는 2026년 11월 20일, 루오스토는 11월 28일에 슬로프 개장을 목표로 하고 있으며, 퓌해의 시즌은 5월 초까지 이어집니다.
+  whenToGo: `두 곳 모두 11월 말에 슬로프를 엽니다. 퓌해의 시즌은 5월 초까지, 루오스토의 시즌은 4월 초까지입니다.
 통계적으로 오로라를 볼 가능성이 가장 높은 시기는 8월 중순부터 4월 중순까지입니다. 루오스토의 오로라 알림과 펠 정상 카메라가 언제 하늘을 올려다볼지 알려 줍니다.
 자수정 광산의 겨울 투어는 2026년 11월 1일부터 2027년 4월 18일까지이며, 12월 1일부터 3월 28일까지는 매일 운영합니다(12월 24일 휴무).`,
   howToGet: `비행기로는 로바니에미 공항(RVN)으로 갑니다. 공항에서 루오스토를 거쳐 퓌해까지 가는 버스가 겨울에는 하루 네 번, 여름에는 하루 두 번 다닙니다.
@@ -637,12 +637,12 @@ Aucun des deux villages n’est une grande station. Pyhä compte 15 pistes et L
   highlights: [
     { title: 'La gorge d’Isokuru et sa cascade', body: 'Isokuru, la plus grande gorge du parc, est profonde de 220 m. Une cascade de 17 mètres tombe dans l’étang limpide de Pyhänkasteenlampi, profond de 12 m ; la baignade dans l’étang et l’approche de la cascade sont interdites.' },
     { title: 'La mine d’améthyste de Lampivaara', body: 'L’une des rares mines de pierres précieuses au monde ouvertes aux visiteurs, à environ 5 km de Luosto : chacun y extrait sa propre améthyste. Les visites d’hiver ont lieu du 1er novembre 2026 au 18 avril 2027 ; depuis le parking d’Ukko-Luosto, la visite coûte 78 € par adulte, avec le transport assuré par la mine, car les voitures particulières n’y sont pas autorisées.' },
-    { title: 'Deux domaines skiables sur une même chaîne de fjälls', body: 'Pyhä compte 15 pistes, 9 remontées et 280 m de dénivelé ; Luosto, 10 pistes et 4 remontées. Pyhä vise une ouverture le 20 novembre 2026, Luosto le 28 novembre.' },
+    { title: 'Deux domaines skiables sur une même chaîne de fjälls', body: 'Pyhä compte 15 pistes, 9 remontées et 280 m de dénivelé. Luosto compte 10 pistes et 4 remontées. La saison commence fin novembre et dure jusqu’à début mai à Pyhä, jusqu’à début avril à Luosto.' },
     { title: 'Alerte aurores à Luosto', body: 'Luosto dispose de son propre capteur d’aurores boréales, avec une alerte gratuite en temps réel, et une caméra installée au sommet du fjäll de Luosto filme le ciel en direct, jour et nuit.' },
     { title: 'Forêt ancienne sur l’Ukko-Luosto', body: 'Sur les versants sud-ouest de l’Ukko-Luosto et du Lampivaara, la forêt n’a jamais été coupée, et les arbres ont jusqu’à 400 ans.' },
     { title: 'Les plus hauts sommets', body: 'Le Noitatunturi culmine à 540 m et l’Ukko-Luosto à 514 m : ce sont les plus hauts sommets de la chaîne.' },
   ],
-  whenToGo: `Pyhä vise une ouverture de ses pistes le 20 novembre 2026 et Luosto le 28 novembre ; la saison de Pyhä dure jusqu’au début du mois de mai.
+  whenToGo: `Les deux stations ouvrent leurs pistes fin novembre. La saison de Pyhä se termine début mai et celle de Luosto début avril.
 Statistiquement, les aurores boréales sont les plus probables de la mi-août à la mi-avril ; l’alerte aurores de Luosto et la caméra du sommet du fjäll vous indiquent quand lever les yeux.
 Les visites d’hiver de la mine d’améthyste ont lieu du 1er novembre 2026 au 18 avril 2027, tous les jours du 1er décembre au 28 mars (fermé le 24 décembre).`,
   howToGet: `En avion jusqu’à Rovaniemi (RVN). Des bus relient l’aéroport à Luosto, puis à Pyhä, quatre fois par jour en hiver et deux fois par jour en été.
@@ -714,13 +714,13 @@ Nessuno dei due villaggi è una grande stazione. Pyhä ha 15 piste e Luosto 10, 
   highlights: [
     { title: 'La gola di Isokuru e la sua cascata', body: 'Isokuru, la gola più grande del parco, è profonda 220 m. Una cascata di 17 metri si getta nel limpido laghetto Pyhänkasteenlampi, profondo 12 m; è vietato fare il bagno nel laghetto e avvicinarsi alla cascata.' },
     { title: 'Miniera di ametiste di Lampivaara', body: "Una delle poche miniere di pietre preziose al mondo aperte ai visitatori, a circa 5 km da Luosto, e ogni visitatore scava la propria ametista. Le visite invernali si svolgono dal 1° novembre 2026 al 18 aprile 2027; dal parcheggio di Ukko-Luosto una visita costa 78 € per adulto, con il trasporto della miniera, perché le auto private non sono ammesse." },
-    { title: 'Due aree sciistiche sulla stessa catena di fjäll', body: 'Pyhä ha 15 piste, 9 impianti e un dislivello di 280 m. Luosto ha 10 piste e 4 impianti. Pyhä punta ad aprire il 20 novembre 2026 e Luosto il 28 novembre.' },
+    { title: 'Due aree sciistiche sulla stessa catena di fjäll', body: 'Pyhä ha 15 piste, 9 impianti e un dislivello di 280 m. Luosto ha 10 piste e 4 impianti. La stagione va da fine novembre a inizio maggio a Pyhä e fino a inizio aprile a Luosto.' },
     { title: 'Allerta aurora a Luosto', body: "Luosto ha un proprio sensore per l'aurora con un'allerta gratuita in tempo reale, e una webcam in cima al fjäll Luosto trasmette in diretta le immagini del cielo giorno e notte." },
     { title: "Foresta antica sull'Ukko-Luosto", body: "Sul versante sud-occidentale dell'Ukko-Luosto e del Lampivaara la foresta non è mai stata tagliata, e gli alberi hanno fino a 400 anni." },
     { title: 'Le cime più alte', body: "Il Noitatunturi sale a 540 m e l'Ukko-Luosto a 514 m: sono le cime più alte della catena." },
   ],
-  whenToGo: `Pyhä punta ad aprire le piste il 20 novembre 2026 e Luosto il 28 novembre. La stagione di Pyhä dura fino all'inizio di maggio.
-Statisticamente l'aurora boreale è più probabile da metà agosto a metà aprile. L'allerta aurora di Luosto e la webcam in cima al fjäll Le dicono quando alzare lo sguardo.
+  whenToGo: `Entrambe le località aprono le piste a fine novembre. La stagione di Pyhä dura fino a inizio maggio, quella di Luosto fino a inizio aprile.
+Statisticamente l'aurora boreale è più probabile da metà agosto a metà aprile. L'allerta aurora di Luosto e la webcam in cima al fjäll le dicono quando alzare lo sguardo.
 Le visite invernali alla miniera di ametiste si svolgono dal 1° novembre 2026 al 18 aprile 2027, tutti i giorni dal 1° dicembre al 28 marzo (chiusa il 24 dicembre).`,
   howToGet: `Voli per Rovaniemi (RVN). Dall'aeroporto partono bus per Luosto che proseguono fino a Pyhä, quattro volte al giorno in inverno e due in estate.
 In treno, prenda il notturno da Helsinki a Kemijärvi. Dalla stazione di Kemijärvi partono bus per Pyhä, a circa 47 km.
@@ -740,7 +740,7 @@ In auto, da Rovaniemi a Luosto sono circa 115 km (strada nazionale 4 verso nord,
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Nel cuore di Pyhä: 46 camere doppie, cinque camere superior e una camera panoramica. Colazione, sauna e palestra sono incluse.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Nel cuore di Pyhä, con 46 camere doppie, cinque camere superior e una camera panoramica. Colazione, sauna e palestra sono incluse.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: "Camere con un soffitto di vetro simile a un igloo nel centro della stazione sciistica, ognuna con un proprio ingresso dall'esterno." },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: "Alcuni chalet hanno il tetto di vetro proprio sopra il letto. Sauna, vasca idromassaggio e transfer dall'aeroporto di Rovaniemi." },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Sulla riva del lago Pyhäjärvi, accanto al parco nazionale; le sue Aamu Suites ospitano da una a quattro persone.' },
@@ -790,13 +790,13 @@ Geen van beide dorpen is een groot vakantieoord. Pyhä heeft 15 pistes en Luosto
   ],
   highlights: [
     { title: 'De kloof Isokuru en de waterval', body: 'Isokuru, de grootste kloof van het park, is 220 m diep. Een waterval van 17 meter stort in het heldere meertje Pyhänkasteenlampi, dat 12 m diep is; zwemmen in het meertje en het naderen van de waterval zijn verboden.' },
-    { title: 'Amethistmijn Lampivaara', body: 'Een van de weinige edelsteenmijnen ter wereld die open zijn voor bezoekers, ongeveer 5 km van Luosto, en elke bezoeker graaft er zelf een amethist op. De winterrondleidingen lopen van 1 november 2026 tot 18 april 2027; vanaf de parkeerplaats Ukko-Luosto kost een rondleiding €78 per volwassene, met het eigen vervoer van de mijn, want privéauto’s zijn er niet toegestaan.' },
-    { title: 'Twee skigebieden op één fjällketen', body: 'Pyhä heeft 15 pistes, 9 liften en 280 m hoogteverschil. Luosto heeft 10 pistes en 4 liften. Pyhä mikt op een opening op 20 november 2026, Luosto op 28 november.' },
+    { title: 'Amethistmijn Lampivaara', body: 'Een van de weinige edelsteenmijnen ter wereld die open zijn voor bezoekers, ongeveer 5 km van Luosto, en elke bezoeker graaft er zelf een amethist op. De winterrondleidingen lopen van 1 november 2026 tot 18 april 2027; vanaf de parkeerplaats Ukko-Luosto kost een rondleiding € 78 per volwassene, met het eigen vervoer van de mijn, want privéauto’s zijn er niet toegestaan.' },
+    { title: 'Twee skigebieden op één fjällketen', body: 'Pyhä heeft 15 pistes, 9 liften en 280 m hoogteverschil. Luosto heeft 10 pistes en 4 liften. Het seizoen begint eind november en loopt in Pyhä tot begin mei, in Luosto tot begin april.' },
     { title: 'Noorderlichtalarm in Luosto', body: 'Luosto heeft een eigen noorderlichtsensor met een gratis realtime-alarm, en een camera boven op de fjäll Luosto zendt de hemel de klok rond live uit.' },
     { title: 'Oud bos op Ukko-Luosto', body: 'Op de zuidwestflank van Ukko-Luosto en Lampivaara is het bos nooit gekapt, en de bomen zijn tot 400 jaar oud.' },
     { title: 'De hoogste toppen', body: 'Noitatunturi reikt tot 540 m en Ukko-Luosto tot 514 m: de hoogste toppen van de keten.' },
   ],
-  whenToGo: `Pyhä mikt erop zijn pistes op 20 november 2026 te openen en Luosto op 28 november; het seizoen in Pyhä loopt tot begin mei.
+  whenToGo: `Beide skigebieden openen hun pistes eind november. In Pyhä duurt het seizoen tot begin mei, in Luosto tot begin april.
 Statistisch is de kans op noorderlicht het grootst van half augustus tot half april; het noorderlichtalarm en de camera op de fjäll in Luosto laten weten wanneer u omhoog moet kijken.
 De winterrondleidingen in de Amethistmijn lopen van 1 november 2026 tot 18 april 2027, dagelijks van 1 december tot 28 maart (gesloten op 24 december).`,
   howToGet: `Vlieg naar Rovaniemi (RVN). Vanaf de luchthaven rijden bussen naar Luosto en verder naar Pyhä, in de winter vier keer en in de zomer twee keer per dag.
@@ -868,12 +868,12 @@ const zhCN: DestinationBody = {
   highlights: [
     { title: 'Isokuru峽谷與瀑布', body: '公園內最大的峽谷Isokuru深220公尺。一道17公尺高的瀑布落入清澈的Pyhänkasteenlampi池，池深12公尺；禁止在池中游泳，也禁止靠近瀑布。' },
     { title: 'Lampivaara紫水晶礦', body: '世界上少數開放參觀的寶石礦場之一，距盧奧斯托約5公里，每位遊客都能親手挖一顆屬於自己的紫水晶。冬季導覽從2026年11月1日到2027年4月18日；從Ukko-Luosto停車場出發，成人每人78歐元，搭乘礦場自己的接駁車前往，因為私人汽車不得進入。' },
-    { title: '同一條山嶺上的兩座滑雪場', body: '皮哈有15條雪道、9座纜車，垂直落差280公尺；盧奧斯托有10條雪道和4座纜車。皮哈的開放目標是2026年11月20日，盧奧斯托是11月28日。' },
+    { title: '同一條山嶺上的兩座滑雪場', body: '皮哈有15條雪道、9座纜車，垂直落差280公尺。盧奧斯托有10條雪道和4座纜車。雪季從11月下旬開始，皮哈持續到5月初，盧奧斯托持續到4月初。' },
     { title: '盧奧斯托的極光警報', body: '盧奧斯托有自己的極光感測器，提供免費的即時警報；盧奧斯托山頂的攝影機也全天候直播天空。' },
     { title: 'Ukko-Luosto的老森林', body: 'Ukko-Luosto和Lampivaara西南坡的森林從未遭到砍伐，樹齡最高可達400年。' },
     { title: '最高的山頂', body: 'Noitatunturi海拔540公尺，Ukko-Luosto海拔514公尺，是這條山嶺上最高的兩座山頭。' },
   ],
-  whenToGo: `皮哈的雪道開放目標是2026年11月20日，盧奧斯托是11月28日；皮哈的雪季持續到5月初。
+  whenToGo: `兩座滑雪場的雪道都在11月下旬開放。皮哈的雪季到5月初，盧奧斯托到4月初。
 從統計來看，8月中旬到4月中旬最有機會看到極光；盧奧斯托的極光警報和山頂攝影機會告訴您什麼時候該抬頭看。
 紫水晶礦的冬季導覽從2026年11月1日到2027年4月18日，12月1日至3月28日每天開放（12月24日休息）。`,
   howToGet: `搭飛機到羅瓦涅米（RVN）。冬季每天有四班、夏季每天有兩班巴士從機場開往盧奧斯托，再繼續開到皮哈。

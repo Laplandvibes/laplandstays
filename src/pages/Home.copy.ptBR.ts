@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Quanto custa por noite um iglu de vidro na Lapônia?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Depende da hospedagem e da semana. O Nova Skyland, em Rovaniemi, fica na ponta mais acessível dos iglus de vidro; Levin Iglut, Star Arctic e Aurora Village em Ivalo ficam no meio, e o Kakslauttanen Arctic Resort no topo. A alta temporada de auroras é o trecho mais caro em todo lugar. Aqui não publicamos tarifa por noite, porque ela muda com a data: o preço das suas noites está na página de reserva."
+          "text": "Depende da hospedagem e da semana. O mesmo iglu custa bem menos no outono do que no inverno, e a diária pode incluir só o café da manhã ou também o jantar. Os meses de inverno são os mais caros em todo lugar. Não publicamos preços aqui, porque eles mudam de um dia para o outro. No serviço de reservas você vê o valor para as suas datas."
         }
       },
       {
@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Qual é o melhor lugar para se hospedar na Lapônia e ver a aurora boreal?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Para ver mais auroras, vá o mais ao norte possível. Saariselkä e Inari ficam dentro do oval auroral e têm cerca de 200 noites por ano com aurora visível. As cabanas de aurora em Saariselkä (Kakslauttanen, Muotka, Star Arctic) ou às margens do Lago Inari (Nellim, Aurora Village em Ivalo) oferecem os horizontes de céu escuro mais limpos."
+          "text": "Quanto mais ao norte você for, mais vezes a aurora aparece. Em Saariselkä e Inari ela ocorre em cerca de 200 noites por ano, e você a vê quando o céu está limpo. Os lugares mais escuros ficam fora das vilas, por exemplo o Kakslauttanen, o Muotka e o Star Arctic, perto de Saariselkä, ou o Nellim, às margens do Lago Inari."
         }
       },
       {
@@ -31,7 +31,7 @@ const copy: PageCopy = {
         "name": "Quanto custa a hospedagem na Lapônia para quem tem orçamento limitado?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A ponta acessível são os Lapland Hotels e as redes de cabanas, com quartos e apartamentos em Levi, Ylläs, Saariselkä e Rovaniemi. O Harriniva, em Muonio, fica logo acima. As cabanas de aurora do Apukka Resort, do Arctic SnowHotel e similares caem bastante fora das semanas de pico: o outono a partir do fim de agosto e abril saem por menos que o Natal ou fevereiro para a mesma cabana."
+          "text": "Os mais baratos são os quartos de hotel e os apartamentos pequenos, por exemplo nos Lapland Hotels de Levi, Ylläs, Saariselkä e Rovaniemi. Compare os preços para as suas datas, porque a diferença entre as hospedagens muda de uma semana para outra. No outono e em abril, a mesma cabana custa menos do que no Natal ou em fevereiro."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "Qual é a melhor época para ver a aurora boreal de uma cabana na Lapônia?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A temporada de auroras na Lapônia finlandesa vai do fim de agosto ao início de abril. Os meses mais escuros e frios, de novembro a fevereiro, oferecem as melhores chances de ver a aurora. As propriedades com alarme de aurora só acordam você em noites limpas quando a aurora realmente aparece, então você não perde o sono nas noites nubladas."
+          "text": "A temporada de auroras na Lapônia finlandesa vai do fim de agosto ao início de abril. Os meses mais escuros são os de novembro a fevereiro, mas o Instituto Meteorológico da Finlândia recomenda março, porque há menos nuvens. Algumas hospedagens têm um alarme de aurora que só acorda você quando ela aparece, então nas noites nubladas dá para dormir."
         }
       },
       {
@@ -47,7 +47,7 @@ const copy: PageCopy = {
         "name": "As cabanas e os iglus de vidro da Lapônia têm sauna privativa?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim. Quase toda cabana, vila e chalé da Lapônia finlandesa tem sauna própria, a lenha, elétrica ou ambas. Muitas propriedades à beira do lago (Muotka, Nellim, cabanas à margem do lago em Ylläs) têm acesso direto da sauna ao lago para o tradicional mergulho finlandês no gelo."
+          "text": "Cabanas e villas quase sempre têm sauna própria, a lenha ou elétrica. Nos iglus de vidro ela é menos comum, e muitas vezes os hóspedes dividem uma. Em muitas cabanas à beira do lago você vai direto da sauna para o buraco no gelo."
         }
       },
       {

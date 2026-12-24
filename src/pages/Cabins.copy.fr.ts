@@ -37,7 +37,7 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Où nous cherchons en premier',
     partnerH2: 'Recherche de chalets sur Lomarengas',
-    partnerBody: "Lomarengas est une agence finlandaise de location de chalets avec plus de 8 000 maisons de vacances référencées dans tout le pays, des chalets de ski au pied des pistes de Levi aux cabanes au bord d'un lac dans le Grand Nord. Les annonces montrent des photos, des emplacements précis et des prix semaine par semaine, et chaque chalet indique ce qui est inclus.",
+    partnerBody: "Lomarengas est une agence finlandaise de location de chalets avec plus de 4 400 maisons de vacances référencées dans tout le pays, des chalets de ski au pied des pistes de Levi aux cabanes au bord d'un lac dans le Grand Nord. Les annonces montrent des photos, des emplacements précis et des prix semaine par semaine, et chaque chalet indique ce qui est inclus.",
     partnerNote: "Les liens ci-dessous mènent à lomarengas.fi, où la recherche, les prix et la réservation sont gérés par Lomarengas. Si vous réservez via ces liens, LaplandStays perçoit une commission fixe, sans coût supplémentaire pour vous.",
     partnerCta: 'Voir les chalets',
 
@@ -52,7 +52,7 @@ const copy: PageCopy = {
         bullets: [
           "Idéal pour : les premières visites et les groupes qui veulent restaurants et vie nocturne près du chalet",
           'Les services du village à pied depuis les zones de chalets les plus proches',
-          "L'aéroport de Kittilä est à environ 15 minutes, le transfert le plus simple de Laponie",
+          "L'aéroport de Kittilä est à environ 15 minutes, le transfert le plus court des quatre",
         ],
         note: '',
         cta: 'Chalets à Levi · Lomarengas',
@@ -71,11 +71,11 @@ const copy: PageCopy = {
       },
       {
         name: 'Ruka',
-        tagline: 'Le bourreau de travail du début de saison',
+        tagline: 'La saison commence en octobre',
         body: "Ruka ouvre en octobre et se skie jusqu'en mai, l'une des plus longues saisons de Finlande, et son village compact au pied des pistes garde tout à portée. En contrebas du fjäll, le pays des lacs de Kuusamo est un terrain de chalets classique, avec le parc national d'Oulanka et le sentier Karhunkierros à proximité pour les jours sans ski.",
         bullets: [
           'Idéal pour : le ski en début et fin de saison, les randonnées de la ruska en automne, les pêcheurs',
-          "L'aéroport de Kuusamo est à environ 25 minutes des pistes",
+          "L'aéroport de Kuusamo est à environ 30 minutes des pistes",
           'Un choix immense de chalets au bord des lacs dans la campagne de Kuusamo',
         ],
         note: "À strictement parler, Ruka se trouve à Kuusamo, juste au sud de la frontière administrative de la Laponie. La neige ne semble pas s'en soucier, et les locataires de chalets non plus.",
@@ -84,10 +84,10 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: "La base aurores du Grand Nord",
-        body: "La plus septentrionale des quatre grandes, à environ 68°N, ce qui vous place sous l'ovale auroral : par nuit claire, les probabilités y sont tout simplement meilleures. Le village est compact, le parc national Urho Kekkonen commence juste derrière, et les fjälls déroulent cent kilomètres vers l'est sans la moindre construction en vue.",
+        body: "La plus septentrionale des quatre, à environ 68°N. Les aurores y apparaissent environ une nuit claire sur deux, aussi souvent qu'à Levi et à Ylläs et environ deux fois plus souvent qu'à Kuusamo. Le village est compact, et le parc national Urho Kekkonen commence juste derrière. Vers l'est, les fjälls continuent sur des dizaines de kilomètres sans une seule route.",
         bullets: [
           'Idéal pour : les chasseurs d\'aurores, les amateurs de raquettes et de nature sauvage, les secondes visites',
-          "L'aéroport d'Ivalo est à environ 30 minutes",
+          "L'aéroport d'Ivalo est à environ 25 minutes",
           'Le sommet de Kaunispää et la plus longue piste de luge de Finlande dominent le village',
         ],
         note: '',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Quand prendre votre semaine en chalet',
     seasonLead: "Il n'y a pas de mauvaise saison pour un mökki, seulement des saisons différentes :",
     seasons: [
-      { period: 'Décembre à mars', body: "Plein hiver : pistes ouvertes, pistes de fond damées, saison des aurores à son apogée. C'est la plus forte demande de chalets ; plus vous réservez tôt, meilleur est le choix." },
+      { period: 'Décembre à mars', body: "Plein hiver. En décembre, les pistes de ski et de fond ouvrent peu à peu, selon l'enneigement, et les nuits sont sombres pour les aurores. Les chalets sont très demandés, alors réservez tôt si vous voulez avoir le choix." },
       { period: 'Avril', body: 'Ski de printemps : journées longues, neige compacte, lunettes de soleil en terrasse. Les habitants parlent du secret le mieux gardé de l\'année de ski.' },
       { period: 'Juin à août', body: "Lumière d'été : randonnée, pêche et baignade depuis le ponton du chalet. Le soleil de minuit dure jusqu'à la mi-juillet et les soirées restent claires jusqu'au cœur du mois d'août. Les chalets au bord des lacs sont à leur meilleur." },
       { period: 'Septembre à octobre', body: "La ruska, la saison des couleurs d'automne : les fjälls virent au rouge et à l'or, l'air est vif et les premières aurores reviennent dans des ciels sombres." },

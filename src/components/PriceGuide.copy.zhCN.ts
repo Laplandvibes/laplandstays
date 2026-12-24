@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: '玻璃屋',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: '查詢玻璃屋',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: '冰雪飯店',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: '查詢冰雪飯店',
     },
     {
       name: '荒野度假屋',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: '查詢荒野度假屋',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: '預訂提示：',
-    pre: '在極光旺季（11月至次年3月）,Kakslauttanen和Levin Iglut的玻璃屋需提前',
-    strong: '8–12個月',
-    post: '預訂。如果其中一家是您此行的核心，請先訂下它，再圍繞這個日期安排其餘行程。',
+    pre: 'Kakslauttanen和Levin Iglut最熱門的週次',
+    strong: '會最先客滿',
+    post: '。如果冬天想住玻璃屋，請先訂好，再安排其餘行程。',
   },
 }
 

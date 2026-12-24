@@ -16,9 +16,9 @@ const copy: Copy = {
       },
       {
         title: 'Polarlicht-Weckdienst',
-        body: 'Die Unterkunft weckt Sie, wenn der Himmel klar ist und das Polarlicht aufleuchtet. Der Service gehört zur Übernachtung, keine App, an deren Installation Sie denken müssen.',
-        lookForIn: 'Kakslauttanen, Aurora Village Ivalo, Star Arctic, Levin Iglut, Apukka Resort.',
-        exampleNames: ['Kakslauttanen Arctic Resort', 'Aurora Village Ivalo'],
+        body: 'In manchen Unterkünften gibt es einen Alarm im Zimmer, andere melden sich über eine App auf dem Handy. Fragen Sie bei der Buchung, wie es funktioniert.',
+        lookForIn: 'Glasiglus des Arctic SnowHotel, Santa’s Igloos Arctic Circle und Aurora Village Ivalo.',
+        exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'],
       },
       {
         title: 'Holzbeheizter Kamin',
@@ -28,19 +28,19 @@ const copy: Copy = {
       },
       {
         title: 'Eigene Küche',
-        body: 'Backofen in voller Größe, Herd und Kühlschrank, oft auch Spülmaschine. Hüttenketten hinterlassen ein Starterpaket, Kaffee, Salz, Öl, den Rest holen Sie im K-Market des Dorfes.',
+        body: 'Backofen, Kochfeld, Kühlschrank und oft eine Spülmaschine. Bringen Sie Kaffee und Grundzutaten mit, den Rest kaufen Sie im Dorfladen.',
         lookForIn: 'Hütten- und Chalet-Vermietungen. Hotels und Glasiglus haben meist keine Küche, wählen Sie ein Hotel, wenn Sie Restaurant-Frühstück möchten.',
         exampleNames: ['Seehütten', 'Pisten-Apartments'],
       },
       {
         title: 'Außenwhirlpool',
-        body: '40 Grad warmes Wasser, zwanzig Grad Frost und Polarlicht über dem Kopf, das Foto, das alle machen. Der Zuber wird vorab warmgehalten und wartet schon, wenn Sie ankommen.',
+        body: 'Das Wasser hat 40 °C, draußen sind es rund 20 Grad unter null, und über Ihrem Kopf leuchten die Polarlichter. Fragen Sie bei der Buchung, ob der Whirlpool vor Ihrer Ankunft aufgeheizt wird.',
         lookForIn: 'In den meisten Pisten-Apartments, Premium-Seehütten und ausgewählten Wildnis-Unterkünften. Auf finnischen Buchungsseiten als „palju“ gelistet.',
         exampleNames: ['Pisten-Apartments in Levi', 'Apukka Resort'],
       },
       {
         title: 'Ski-in / Ski-out',
-        body: 'Schnallen Sie die Ski an der eigenen Tür an, der Lift ist oben an der Piste. Sie sparen jeden Morgen rund zwanzig Minuten Ausrüstungsschleppen, und auf einer Fünf-Tage-Reise ist das ein großer Unterschied.',
+        body: 'Schnallen Sie die Ski vor der eigenen Tür an und gleiten Sie zum Lift. Sie müssen keine Ausrüstung tragen, und in einem fünftägigen Urlaub macht sich das bemerkbar.',
         lookForIn: 'Levi (Levitunturi), Ylläs (beide Seiten) und Pyhä. Saariselkä ist vor allem ein Langlaufziel.',
         exampleNames: ['Pisten-Apartments in Levi', 'Lodges in Ylläs'],
       },

@@ -40,7 +40,7 @@ const fr: IceHotelsCopy = {
     name: 'Arctic SnowHotel & Glass Igloos',
     place: 'Lehtoahontie 27, Rovaniemi : à environ 26 km (30 min) du centre-ville et du Village du Père Noël, à 40 min de l’aéroport',
     facts: [
-      'L’hôtel de neige ouvre le 15 décembre 2026, et la saison dure jusqu’au 31 mars.',
+      'L’hôtel de neige est ouvert du 15 décembre au 31 mars.',
       'À l’intérieur de l’hôtel de neige et de glace, la température reste comprise entre 0 et −5 °C.',
       'La nuit comprend des sacs de couchage conçus pour le froid extrême, l’accès au Snowhotel Lounge chauffé, un sauna finlandais commun et un petit-déjeuner buffet.',
       'Votre chambre de neige vous est réservée à partir de 21 h. Le dîner et les transferts depuis Rovaniemi sont proposés dans les forfaits du resort et ne sont pas compris dans le prix de la chambre.',
@@ -59,7 +59,7 @@ const fr: IceHotelsCopy = {
     place: 'Lainio, Kittilä, près d’Ylläs',
     facts: [
       'Ouvert du 25 décembre 2026 au 4 avril 2027, tous les jours de 10 h à 22 h.',
-      'Entièrement reconstruit chaque année depuis 2001, en neige et en glace naturelle. Le thème de l’hiver 2026–27 n’a pas encore été annoncé.',
+      'Entièrement reconstruit chaque année depuis 2001, en neige et en glace naturelle. Le thème de l’hiver 2026–27 est « L’Âge de glace », d’après la série de films.',
       'Pour la nuit, il n’existe qu’une seule suite de glace de luxe pour deux, vendue en forfait avec une visite guidée, un dîner au restaurant de glace, une kota avec sauna et bain à remous, et le petit-déjeuner dans un restaurant chauffé. Elle se réserve par e-mail auprès de SnowVillage, et sa page décrit encore l’hiver 2025–26.',
       'Un bus circule tous les jours depuis Levi et Ylläs pendant les heures d’ouverture.',
     ],

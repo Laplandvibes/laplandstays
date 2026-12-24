@@ -12,7 +12,7 @@ const copy: PageCopy = {
     "intro": "LaplandStays ist der Unterkunftsführer, den wir uns gewünscht hätten, als Freunde fragten, wo man in Lappland übernachtet.",
     "missionEyebrow": "Warum es das gibt",
     "missionH2": "Ein ehrlicher Leitfaden, wo Sie in Lappland schlafen",
-    "missionP1": "LaplandStays ist ein kleiner Führer, der Unterkünfte beim Namen nennt. Wir drucken keine Übernachtungspreise ab, weil ein Preis auf einer Webseite nach einer Woche veraltet ist. Dafür sagen wir Ihnen, welche Häuser Monate im Voraus ausgebucht sind.",
+    "missionP1": "LaplandStays ist ein kleiner Führer, der Unterkünfte beim Namen nennt. Wir nennen keine Übernachtungspreise, weil ein Preis auf einer Webseite nach einer Woche veraltet ist. Dafür sagen wir Ihnen, welche Häuser Monate im Voraus ausgebucht sind.",
     "missionP2": "Wir sind ein Reiseführer, kein Buchungsportal. Wenn Sie zu einem Buchungspartner wechseln, schließen Sie den Vertrag mit ihm, und er wickelt Buchung und Zahlung ab. Für Buchungen über unsere Links erhalten wir eine Provision. Sie erhöht Ihren Preis nicht und entscheidet nicht, was wir empfehlen.",
     "opEyebrow": "Betreiber",
     "opH2": "LaPeso Oy",
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Der Preis vom Buchungsdienst",
-        "body": "Wir drucken keine eigenen Übernachtungspreise ab. Wenn Sie einen Link öffnen, sehen Sie den Preis des Buchungsdienstes für die von Ihnen gewählten Daten."
+        "body": "Wir nennen keine eigenen Übernachtungspreise. Wenn Sie einen Link öffnen, sehen Sie den Preis des Buchungsdienstes für die von Ihnen gewählten Daten."
       },
       {
         "title": "Für wen es passt und für wen nicht",

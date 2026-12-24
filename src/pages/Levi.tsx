@@ -4,29 +4,29 @@ import { isSummerSeason } from '../lib/seasonal'
 
 const en: DestinationBody = {
   tagline: 'One of the biggest ski resorts in Finland, with restaurants, safaris and aurora cabins a short drive from the lifts.',
-  description: `Levi sits in Kittilä municipality, about 170 km north of the Arctic Circle. It grew from a single lift in the 1960s into one of the largest ski resorts in Finland, with 44 slopes and 26 lifts served by a compact, walkable village centre.
+  description: `Levi sits in Kittilä municipality, about 140 km north of the Arctic Circle. It grew from a single lift in the 1960s into one of the largest ski resorts in Finland, with 44 slopes and 28 lifts served by a compact, walkable village centre.
 
-It is the easiest entry point into luxury Lapland travel: Kittilä airport is 15 minutes away, the FIS World Cup slalom opens each November on Levi Black, and premium cabins are scattered through the surrounding fell landscape, close enough to the village for dinner, far enough for silence and dark-sky aurora viewing.`,
+It is an easy way into luxury Lapland travel. Kittilä airport is 15 minutes away, the FIS World Cup slalom season opens each November on Levi Black, and premium cabins are scattered through the surrounding fell landscape, close enough to the village for dinner, far enough for silence and dark-sky aurora viewing.`,
   facts: [
-    { label: 'North of the Arctic Circle', value: '~170 km' },
+    { label: 'North of the Arctic Circle', value: '~140 km' },
     { label: 'Nearest airport', value: 'KTT 15 min' },
     { label: 'Slopes', value: '44' },
     { label: 'World Cup slalom', value: 'Every November' },
   ],
   highlights: [
     { title: 'Ski-in cabins on Levitunturi', body: 'Chalets on the slopes of Levifell give direct access to the gondola and the long blue and red runs that ring the mountain.' },
-    { title: 'A walkable village with serious kitchens', body: 'The centre has Michelin-recommended restaurants, reindeer tasting menus, and a tight cluster of cafés, rare for a fell destination.' },
+    { title: 'A village where you do not need a car', body: 'Restaurants, cafés and shops are within walking distance of each other in the centre. Levi has more than 60 restaurants.' },
     { title: 'Full safari menu', body: 'Huskies, snowmobiles, reindeer sleds, aurora photography tours and ice-hole swimming all depart from pickup points inside the village.' },
-    { title: 'Aurora dark-sky zones', body: 'Drive 15 minutes out of the village and light pollution drops to near zero. Cabins on the north side of the fell have the clearest horizon.' },
-    { title: 'Summer fell biking and midnight sun', body: 'In June and July the sun does not set. Levi reopens gondolas and trails for downhill and cross-country mountain biking.' },
-    { title: 'World Cup slalom kickoff', body: 'Every November the FIS Alpine Ski World Cup opens on Levi Black, the earliest, most reliable snow on the tour.' },
+    { title: 'Dark skies 15 minutes away', body: 'Drive 15 minutes out of the village and the lights stay behind you. Levin Iglut, for example, sits on a fellside about 10 km from the lights of the centre.' },
+    { title: 'Summer fell biking and midnight sun', body: 'From late May to mid-July the sun does not set. The gondola runs, and there are trails for downhill and cross-country mountain biking.' },
+    { title: 'World Cup slalom kickoff', body: 'The slalom season of the FIS Alpine Ski World Cup starts on Levi Black. Rooms are in demand during race week, so book early.' },
   ],
-  whenToGo: `November – March is peak: reliable snow, aurora nights, and full safari season.
-Late August – October brings ruska (autumn colour) and the first aurora windows with no crowds.
-June – July is the midnight sun window: 24-hour daylight and a different kind of cabin holiday.`,
-  howToGet: `Fly into Kittilä (KTT). Direct winter routes from London, Paris, Amsterdam, Frankfurt, Zurich and Helsinki.
-Transfer to Levi village is 15 km. Most premium cabins include private transfer.
-From Helsinki, overnight trains to Kolari + 1-hour transfer is a scenic alternative.`,
+  whenToGo: `December to March is peak season, with dark nights for the northern lights. Slopes open from October on stored snow, and husky safaris start once there is enough natural snow.
+From late August to October you see the autumn colours and the first northern lights, without the crowds.
+From late May to mid-July the sun does not set, and a cabin holiday feels completely different.`,
+  howToGet: `Fly into Kittilä (KTT). There are flights from Helsinki all year, and in winter also direct from London, Paris, Amsterdam, Frankfurt and Zurich.
+Levi village is 15 km from the airport. You get there by bus, taxi or rental car.
+You can also take the night train from Helsinki to Kolari, about an hour from Levi.`,
   stayTypes: [
     'Aurora glass villas, glass-roofed bedrooms for horizon-to-horizon sky viewing, usually 2–4 guests.',
     'Ski-in chalets on the fell, 6–10 guests, private sauna, often with outdoor hot tub and gear drying room.',
@@ -34,34 +34,34 @@ From Helsinki, overnight trains to Kolari + 1-hour transfer is a scenic alternat
     'Designer apartments in the village core, walkable to restaurants, good for first-time Lapland visitors.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: "Quieter twin fells with Finland's longest ski runs." },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: "A quieter neighbour with Finland’s longest ski runs." },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Gateway to UKK national park wilderness.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Remote lake, Sámi heritage and deep-north skies.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glass igloos on the fell, peak weeks book 10–12 mo ahead.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glass igloos on the fell. For Christmas and New Year many guests book months, sometimes a year, ahead.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'On the slope of Levi fell: the gondola stops at the door and skiing starts in the yard.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Rooms and apartments in Levi, every one with its own sauna, about 500 m from the slopes.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Design villas in Taalovaara, Levi, with a 24/7 concierge and a private chef on request.' },
     { name: 'All Levi accommodation', href: HOTEL_SEARCH_FOR('en').levi, sid: 'destination_levi_all_search', note: 'Compare Levi hotels and chalets on Sembo or Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'From Kittilä Airport (KTT)', detail: 'Direct winter flights LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min to Levi village.' },
-    { mode: 'bus', label: 'KTT airport bus', detail: '€13 one-way · 25 min · meets every flight.' },
-    { mode: 'car', label: 'Taxi or pre-booked transfer', detail: '€25–35 to village. Most premium cabins include private transfer.' },
-    { mode: 'train', label: 'Overnight train to Kolari', detail: 'VR sleeper berth from Helsinki ~€90, then 1 h transfer to Levi. Scenic alternative in winter.' },
+    { mode: 'plane', label: 'From Kittilä Airport (KTT)', detail: 'Flights from Helsinki all year, in winter also direct from London, Paris, Amsterdam, Frankfurt and Zurich. Levi village is 15 km away, about 15 minutes.' },
+    { mode: 'bus', label: 'KTT airport bus', detail: '€13 one way, about 25 minutes. The bus leaves after every arriving scheduled flight.' },
+    { mode: 'car', label: 'Taxi or pre-booked transfer', detail: 'About €55–90 to the village, depending on the company. Ask your accommodation whether a transfer is included.' },
+    { mode: 'train', label: 'Overnight train to Kolari', detail: 'VR sells whole cabins on the night train, from €59. From Kolari it is about an hour to Levi. A beautiful way to travel in winter.' },
   ],
   carRental: {
     href: CARS_FOR('en').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Pickup at Kittilä Airport (KTT)',
-    blurb: '15 min from Levi village · winter studded tyres standard',
+    blurb: '15 min to Levi village · winter tyres included',
   },
   dayPlan: [
     { day: '01', title: 'Arrive · settle · short ski', body: 'Land at KTT mid-afternoon, transfer to village, pick up rentals at Zero Point. One easy run before sunset to test gear and legs.' },
-    { day: '02', title: 'Full ski day · evening sauna', body: 'Lifts open at 09:30. Lunch at Tuikku top of gondola. Down by 15:00, sauna at the cabin. Aurora alarm enabled before bed.' },
-    { day: '03', title: 'Husky safari + village dinner', body: 'Morning husky-farm safari (book 2 weeks ahead). Walk the village afternoon, Kammi-Bar for reindeer, Saamen Kammi for traditional. On a clear night, watch for auroras from the Levi summit.' },
-    { day: '04', title: 'Aurora cabin night · gentle day', body: 'Drive 15 min north to a glass igloo for the last night. Slow morning, sauna, watch the sky. Earliest possible flight home next morning.' },
+    { day: '02', title: 'Full ski day · evening sauna', body: 'The lifts open at 09:30. Lunch at Tuikku on top of Levi, down by 15:00 and the sauna at the cabin. Set a northern lights alert before you go to bed.' },
+    { day: '03', title: 'Husky safari + village dinner', body: 'A husky safari in the morning, so book it well in advance. The afternoon in the village and reindeer for dinner at Restaurant Ämmilä. On a clear night, watch for the northern lights from the top of Levi.' },
+    { day: '04', title: 'Aurora cabin night · gentle day', body: 'Drive 15 minutes to Utsuvaara and spend the last night in a glass igloo. Sauna and rest during the day, then an early flight home the next morning.' },
   ],
   heroH1: 'Levi Accommodation',
   seoTitle: 'Levi Accommodation. Hotels, Cabins & Igloos',
@@ -70,27 +70,27 @@ From Helsinki, overnight trains to Kolari + 1-hour transfer is a scenic alternat
 
 const fi: DestinationBody = {
   tagline: 'Yksi Suomen suurimmista hiihtokeskuksista. Ravintolat ja safarit ovat kylässä ja revontulimökit lyhyen ajomatkan päässä rinteistä.',
-  description: `Levi sijaitsee Kittilän kunnassa, noin 170 km napapiirin pohjoispuolella. Yhdestä 1960-luvun hissistä kasvoi yksi Suomen suurimmista hiihtokeskuksista. Rinteitä on 44 ja hissejä 26, ja niiden juurella on tiivis kylä, jossa kaikki on kävelymatkan päässä.
+  description: `Levi sijaitsee Kittilän kunnassa, noin 140 km napapiirin pohjoispuolella. Yhdestä 1960-luvun hissistä kasvoi yksi Suomen suurimmista hiihtokeskuksista. Rinteitä on 44 ja hissejä 28, ja niiden juurella on tiivis kylä, jossa kaikki on kävelymatkan päässä.
 
 Levillä on helppo aloittaa Lapin-loma. Kittilän lentokentälle on 15 minuuttia, alppihiihdon maailmancupin pujottelukausi alkaa Levi Blackissa joka marraskuu, ja mökkejä on sekä kylän laidalla että tunturin takana. Illalliselle pääsee kävellen, ja revontulia varten riittää lyhyt ajomatka pimeään.`,
   facts: [
-    { label: 'Napa\u00ADpiiriltä', value: '~170 km' },
+    { label: 'Napa\u00ADpiiriltä', value: '~140 km' },
     { label: 'Lähin lentokenttä', value: 'KTT 15 min' },
     { label: 'Rinteitä', value: '44' },
     { label: 'Pujottelun maailmancup', value: 'Joka marraskuu' },
   ],
   highlights: [
     { title: 'Rinneasunnot Levitunturilla', body: 'Asunnosta pääsee suoraan gondoliin ja pitkille sinisille ja punaisille rinteille, jotka kiertävät tunturia.' },
-    { title: 'Kylä, jossa autoa ei tarvitse', body: 'Ravintolat, kahvilat ja kaupat ovat keskustassa kävelymatkan päässä toisistaan. Poronkäristyksen saa melkein joka talosta.' },
+    { title: 'Kylä, jossa autoa ei tarvitse', body: 'Ravintolat, kahvilat ja kaupat ovat keskustassa kävelymatkan päässä toisistaan. Levillä on yli 60 ravintolaa.' },
     { title: 'Safarit lähtevät kylästä', body: 'Huskyt, moottorikelkat, porot, revontuliretket ja avantouinti lähtevät noutopisteistä kylän sisältä.' },
-    { title: 'Pimeää taivasta vartin päässä', body: 'Aja 15 minuuttia pois kylästä, niin valot jäävät taakse. Tunturin pohjoispuolen mökeistä näkee laajimman taivaan.' },
-    { title: 'Kesällä pyöräillään yöttömässä yössä', body: 'Kesä- ja heinäkuussa aurinko ei laske viikkokausiin. Gondoli kulkee, ja alamäki- ja maastopyöräreitit ovat auki.' },
-    { title: 'Maailmancup joka marraskuu', body: 'Alppihiihdon maailmancupin pujottelukausi alkaa Levi Black -rinteessä. Kisaviikolla kylä on täynnä, joten varaa majoitus ajoissa.' },
+    { title: 'Pimeää taivasta vartin päässä', body: 'Aja 15 minuuttia pois kylästä, niin valot jäävät taakse. Esimerkiksi Levin Iglut on tunturin rinteessä noin 10 kilometrin päässä keskustan valoista.' },
+    { title: 'Kesällä pyöräillään yöttömässä yössä', body: 'Toukokuun lopusta heinäkuun puoliväliin aurinko ei laske. Gondoli kulkee, ja alamäki- ja maastopyöräreitit ovat auki.' },
+    { title: 'Maailmancup joka marraskuu', body: 'Alppihiihdon maailmancupin pujottelukausi alkaa Levi Black -rinteessä. Kisaviikolla majoituksella on kysyntää, joten varaa ajoissa.' },
   ],
-  whenToGo: `Marraskuusta maaliskuuhun on huippukausi. Rinteet ovat lumessa, yöt pimeitä revontulille ja safarit kulkevat joka päivä.
+  whenToGo: `Joulukuusta maaliskuuhun on huippukausi, ja yöt ovat pimeitä revontulille. Rinteitä avataan lokakuusta alkaen säilölumella, ja huskysafarit alkavat, kun luonnonlunta on tarpeeksi.
 Elokuun lopusta lokakuuhun näet ruskan ja syksyn ensimmäiset revontulet ilman ruuhkaa.
-Kesä- ja heinäkuussa aurinko ei laske, ja mökkiloma on ihan toisenlainen.`,
-  howToGet: `Lennä Kittilään (KTT). Talvella suoria lentoja tulee Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä.
+Toukokuun lopusta heinäkuun puoliväliin aurinko ei laske, ja mökkiloma on ihan toisenlainen.`,
+  howToGet: `Lennä Kittilään (KTT). Helsingistä lennetään ympäri vuoden, talvella suoraan myös Lontoosta, Pariisista, Amsterdamista, Frankfurtista ja Zürichistä.
 Kentältä Levin kylään on 15 km, ja matkan pääsee bussilla, taksilla tai vuokra-autolla.
 Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.`,
   stayTypes: [
@@ -105,17 +105,17 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
     { name: 'Inari', href: '/destinations/inari', blurb: 'Iso järvi, saamelaiskulttuuri ja pohjoisen taivas.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Lasi-iglut tunturilla. Huippuviikot täyttyvät 10–12 kuukautta etukäteen.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Lasi-iglut tunturilla. Jouluksi ja uudeksivuodeksi moni varaa kuukausia, joskus vuotta etukäteen.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Levitunturin rinteessä. Gondoli pysähtyy ovelle, ja hiihtämään pääsee pihasta.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Hotellihuoneita ja erikokoisia huoneistoja, joissa jokaisessa on oma sauna. Rinteille on noin 500 m.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designhuviloita Taalovaarassa. Concierge palvelee ympäri vuorokauden, ja kokin voi tilata huvilalle.' },
     { name: 'Kaikki Levin majoitukset', href: HOTEL_SEARCH_FOR('fi').levi, sid: 'destination_levi_all_search', note: 'Vertaa kaikkia Levin hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Talvella suoria lentoja Lontoosta, Pariisista, Amsterdamista, Frankfurtista, Zürichistä ja Helsingistä. Kentältä Levin kylään on 15 km eli noin 15 minuuttia.' },
-    { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € suuntaansa, noin 25 minuuttia. Bussi odottaa jokaista lentoa.' },
-    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: '25–35 € kylälle. Useimmat premium-mökit sisältävät yksityiskuljetuksen.' },
-    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n makuupaikka Helsingistä Kolariin noin 90 €. Sieltä on tunnin kuljetus Leville. Kaunis tapa matkustaa talvella.' },
+    { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Helsingistä lennetään ympäri vuoden, talvella suoraan myös Lontoosta, Pariisista, Amsterdamista, Frankfurtista ja Zürichistä. Kentältä Levin kylään on 15 km eli noin 15 minuuttia.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € suuntaansa, noin 25 minuuttia. Bussi lähtee jokaisen saapuvan reittilennon jälkeen.' },
+    { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 55–90 € kylälle yhtiöstä riippuen. Kysy majoituksestasi, kuuluuko kuljetus hintaan.' },
+    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR myy yöjunaan kokonaisia hyttejä, hinta alkaen 59 €. Kolarista on noin tunnin kuljetus Leville. Kaunis tapa matkustaa talvella.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromKittila,
@@ -125,9 +125,9 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
   },
   dayPlan: [
     { day: '01', title: 'Saapuminen ja ensimmäinen lasku', body: 'Lento laskeutuu Kittilään iltapäivällä, ja kylään pääsee bussilla. Vuokraa varusteet Zero Pointista ja laske yksi helppo rinne ennen iltaa.' },
-    { day: '02', title: 'Laskettelupäivä ja iltasauna', body: 'Hissit aukeavat klo 9.30. Lounas Tuikussa gondolin yläpäässä, alas klo 15 ja sauna mökillä. Laita revontulihälytys päälle ennen nukkumaanmenoa.' },
-    { day: '03', title: 'Huskysafari ja illallinen kylässä', body: 'Aamulla huskysafari, jonka kannattaa varata kaksi viikkoa etukäteen. Iltapäivä kylällä ja illalliseksi poroa Saamen Kammissa. Selkeänä iltana revontulia voi katsella Levin huipulta.' },
-    { day: '04', title: 'Viimeinen yö lasi-iglussa', body: 'Aja 15 minuuttia pohjoiseen ja yövy viimeinen yö lasi-iglussa. Päivällä sauna ja lepoa, kotiin aikaisella lennolla seuraavana aamuna.' },
+    { day: '02', title: 'Laskettelupäivä ja iltasauna', body: 'Hissit aukeavat klo 9.30. Lounas Tuikussa Levin huipulla, alas klo 15 ja sauna mökillä. Laita revontulihälytys päälle ennen nukkumaanmenoa.' },
+    { day: '03', title: 'Huskysafari ja illallinen kylässä', body: 'Aamulla huskysafari, joka kannattaa varata hyvissä ajoin. Iltapäivä kylällä ja illalliseksi poroa Ravintola Ämmilässä. Selkeänä iltana revontulia voi katsella Levin huipulta.' },
+    { day: '04', title: 'Viimeinen yö lasi-iglussa', body: 'Aja vartti Utsuvaaraan ja yövy viimeinen yö lasi-iglussa. Päivällä sauna ja lepoa, kotiin aikaisella lennolla seuraavana aamuna.' },
   ],
   heroH1: 'Levin majoitus',
   seoTitle: 'Levin majoitus. Hotellit, mökit ja iglut',
@@ -136,29 +136,29 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
 
 const de: DestinationBody = {
   tagline: 'Eines der größten Skizentren Finnlands mit Restaurants, Safaris und Polarlicht-Hütten wenige Autominuten von den Liften entfernt.',
-  description: `Levi liegt in der Gemeinde Kittilä, rund 170 km nördlich des Polarkreises. Aus einem einzigen Lift in den 1960er Jahren ist eines der größten Skizentren Finnlands gewachsen: 44 Pisten und 26 Lifte, bedient von einem kompakten, fußläufigen Dorfkern.
+  description: `Levi liegt in der Gemeinde Kittilä, rund 140 km nördlich des Polarkreises. Aus einem einzigen Lift in den 1960er Jahren ist eines der größten Skizentren Finnlands gewachsen, mit 44 Pisten, 28 Liften und einem kompakten Dorfkern, in dem alles zu Fuß erreichbar ist.
 
-Es ist der einfachste Einstieg in den Luxus-Lappland-Tourismus: Der Flughafen Kittilä ist 15 Minuten entfernt, der FIS-Slalom-Weltcup eröffnet jedes Jahr im November auf der Levi Black, und Premium-Hütten verteilen sich über die umliegende Fjäll-Landschaft, nah genug für ein Abendessen im Dorf, weit genug für Stille und Polarlicht-Beobachtung bei dunklem Himmel.`,
+Levi ist ein einfacher Einstieg in Luxusreisen nach Lappland. Der Flughafen Kittilä ist 15 Minuten entfernt, die Slalomsaison des FIS-Weltcups beginnt jedes Jahr im November auf der Levi Black, und Premium-Hütten verteilen sich über die umliegende Fjäll-Landschaft, nah genug für ein Abendessen im Dorf, weit genug für Stille und Polarlicht-Beobachtung bei dunklem Himmel.`,
   facts: [
-    { label: 'Nördlich des Polar\u00ADkreises', value: '~170 km' },
+    { label: 'Nördlich des Polar\u00ADkreises', value: '~140 km' },
     { label: 'Nächster Flughafen', value: 'KTT 15 min' },
     { label: 'Pisten', value: '44' },
     { label: 'Weltcup-Slalom', value: 'Jeden November' },
   ],
   highlights: [
     { title: 'Ski-in-Chalets am Levitunturi', body: 'Chalets an den Hängen des Levifjälls bieten direkten Zugang zur Gondel und zu den langen blauen und roten Abfahrten rund um den Berg.' },
-    { title: 'Ein fußläufiges Dorf mit ernsthaften Küchen', body: 'Das Zentrum hat Michelin-empfohlene Restaurants, Rentier-Tasting-Menüs und ein dichtes Café-Cluster, selten für einen Fjäll-Ort.' },
+    { title: 'Ein Dorf, in dem Sie kein Auto brauchen', body: 'Restaurants, Cafés und Geschäfte liegen im Zentrum nah beieinander und sind zu Fuß erreichbar. Levi hat mehr als 60 Restaurants.' },
     { title: 'Volles Safari-Menü', body: 'Huskys, Schneemobile, Rentier-Schlitten, Polarlicht-Fototouren und Eisloch-Schwimmen starten alle von Abholpunkten im Dorf.' },
-    { title: 'Polarlicht-Dunkelhimmel-Zonen', body: 'Fahren Sie 15 Minuten aus dem Dorf und die Lichtverschmutzung sinkt auf nahezu null. Hütten auf der Nordseite des Fjälls haben den klarsten Horizont.' },
-    { title: 'Sommer-Fjällbiken und Mitternachtssonne', body: 'Im Juni und Juli geht die Sonne nicht unter. Levi öffnet Gondeln und Wege für Downhill- und Cross-Country-Mountainbiking.' },
-    { title: 'Weltcup-Slalom-Auftakt', body: 'Jeden November eröffnet der FIS Alpine Ski Weltcup auf der Levi Black, der früheste, zuverlässigste Schnee auf der Tour.' },
+    { title: 'Dunkler Himmel, 15 Minuten entfernt', body: 'Fahren Sie 15 Minuten aus dem Dorf hinaus, dann haben Sie die Lichter hinter sich. Levin Iglut zum Beispiel liegt an einem Fjällhang, etwa 10 km von den Lichtern des Zentrums entfernt.' },
+    { title: 'Sommer-Fjällbiken und Mitternachtssonne', body: 'Von Ende Mai bis Mitte Juli geht die Sonne nicht unter. Die Gondelbahn fährt, und es gibt Strecken für Downhill und Cross-Country mit dem Mountainbike.' },
+    { title: 'Weltcup-Slalom-Auftakt', body: 'Die Slalomsaison des alpinen FIS-Weltcups beginnt auf der Piste Levi Black. In der Rennwoche sind Zimmer gefragt, buchen Sie also früh.' },
   ],
-  whenToGo: `November – März ist die Hauptsaison: zuverlässiger Schnee, Polarlicht-Nächte und volles Safari-Programm.
-Ende August – Oktober bringt Ruska (Herbstfarben) und die ersten Polarlicht-Fenster ohne Ansturm.
-Juni – Juli ist die Mitternachtssonnen-Periode: 24 Stunden Tageslicht und eine andere Art von Hüttenurlaub.`,
-  howToGet: `Fliegen Sie nach Kittilä (KTT). Direkte Winterrouten aus London, Paris, Amsterdam, Frankfurt, Zürich und Helsinki.
-Ins Levi-Dorf sind es 15 km. Die meisten Premium-Hütten beinhalten einen privaten Transfer.
-Aus Helsinki ist der Nachtzug nach Kolari + 1-stündiger Transfer eine landschaftlich reizvolle Alternative.`,
+  whenToGo: `Hauptsaison ist von Dezember bis März, dann sind die Nächte dunkel genug für Polarlichter. Ab Oktober öffnen erste Pisten auf eingelagertem Schnee, und Husky-Safaris beginnen, sobald genug Naturschnee liegt.
+Von Ende August bis Oktober sehen Sie die Herbstfarben und die ersten Polarlichter, und das ohne Gedränge.
+Zwischen Ende Mai und Mitte Juli geht die Sonne nicht unter, und ein Hüttenurlaub fühlt sich ganz anders an.`,
+  howToGet: `Fliegen Sie nach Kittilä (KTT). Ab Helsinki gibt es ganzjährig Flüge, im Winter auch Direktflüge aus London, Paris, Amsterdam, Frankfurt und Zürich.
+Das Dorf Levi liegt 15 km vom Flughafen entfernt. Sie erreichen es mit Bus, Taxi oder Mietwagen.
+Sie können auch den Nachtzug von Helsinki nach Kolari nehmen. Von dort ist es etwa eine Stunde bis Levi.`,
   stayTypes: [
     'Polarlicht-Glasvillen, Schlafzimmer mit Glasdach für Horizont-zu-Horizont-Himmelsblick, üblich für 2–4 Gäste.',
     'Ski-in-Chalets am Fjäll, 6–10 Gäste, eigene Sauna, oft mit Außenwhirlpool und Trockenraum.',
@@ -166,34 +166,34 @@ Aus Helsinki ist der Nachtzug nach Kolari + 1-stündiger Transfer eine landschaf
     'Designer-Apartments im Dorfkern, fußläufig zu Restaurants, gut für Erstbesucher in Lappland.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Ruhigere Zwillings-Fjälls mit Finnlands längsten Skiabfahrten.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Der ruhigere Nachbar mit den längsten Skipisten Finnlands.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Tor zur Wildnis des UKK-Nationalparks.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Abgelegener See, Sámi-Kultur und tiefer nordischer Himmel.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glasiglus am Fjäll, Hauptwochen werden 10–12 Monate im Voraus gebucht.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glasiglus auf dem Fjäll. Für Weihnachten und Neujahr buchen viele Gäste Monate, manchmal ein Jahr im Voraus.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Am Hang des Levifjälls: Die Gondel hält vor der Tür, Skifahren beginnt im Hof.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Zimmer und Apartments in Levi, jedes mit eigener Sauna, rund 500 m von den Pisten.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designvillen in Taalovaara bei Levi, mit Concierge rund um die Uhr und Privatkoch auf Wunsch.' },
     { name: 'Alle Levi-Unterkünfte', href: HOTEL_SEARCH_FOR('de').levi, sid: 'destination_levi_all_search', note: 'Vergleichen Sie Levi-Hotels und Chalets bei Sembo.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ab Flughafen Kittilä (KTT)', detail: 'Direkte Winterflüge LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min ins Levi-Dorf.' },
-    { mode: 'bus', label: 'KTT-Flughafenbus', detail: '13 € einfach · 25 min · zu jedem Flug.' },
-    { mode: 'car', label: 'Taxi oder vorgebuchter Transfer', detail: '25–35 € ins Dorf. Die meisten Premium-Hütten beinhalten einen privaten Transfer.' },
-    { mode: 'train', label: 'Nachtzug nach Kolari', detail: 'VR-Schlafwagen ab Helsinki ~90 €, dann 1 h Transfer nach Levi. Landschaftliche Winter-Alternative.' },
+    { mode: 'plane', label: 'Ab Flughafen Kittilä (KTT)', detail: 'Flüge ab Helsinki das ganze Jahr, im Winter auch direkt aus London, Paris, Amsterdam, Frankfurt und Zürich. Bis ins Dorf Levi sind es 15 km, etwa 15 Minuten.' },
+    { mode: 'bus', label: 'KTT-Flughafenbus', detail: '13 € für die einfache Fahrt, etwa 25 Minuten. Der Bus fährt nach jedem ankommenden Linienflug ab.' },
+    { mode: 'car', label: 'Taxi oder vorgebuchter Transfer', detail: 'Etwa 55–90 € bis ins Dorf, je nach Anbieter. Fragen Sie in Ihrer Unterkunft nach, ob ein Transfer inbegriffen ist.' },
+    { mode: 'train', label: 'Nachtzug nach Kolari', detail: 'VR verkauft im Nachtzug ganze Abteile, ab 59 €. Von Kolari ist es etwa eine Stunde bis Levi. Eine schöne Art, im Winter zu reisen.' },
   ],
   carRental: {
     href: CARS_FOR('de').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Abholung am Flughafen Kittilä (KTT)',
-    blurb: '15 min vom Levi-Dorf · Winter-Spikereifen Standard',
+    blurb: '15 min bis ins Dorf Levi · Winterreifen inklusive',
   },
   dayPlan: [
     { day: '01', title: 'Ankunft · einrichten · kurze Abfahrt', body: 'Landung in KTT am Nachmittag, Transfer ins Dorf, Verleih bei Zero Point. Eine leichte Abfahrt vor Sonnenuntergang, um Ausrüstung und Beine zu testen.' },
-    { day: '02', title: 'Voller Skitag · Abendsauna', body: 'Lifte öffnen um 09:30. Mittag im Tuikku oben an der Gondel. Bis 15:00 unten, Sauna in der Hütte. Polarlicht-Wecker vor dem Schlafen aktivieren.' },
-    { day: '03', title: 'Husky-Safari + Dorfdinner', body: 'Morgens Husky-Farm-Safari (2 Wochen im Voraus buchen). Nachmittags durchs Dorf, Kammi-Bar für Rentier, Saamen Kammi für traditionell. In klaren Nächten lohnt die Polarlicht-Beobachtung vom Levi-Gipfel.' },
-    { day: '04', title: 'Polarlicht-Hütten-Nacht · ruhiger Tag', body: 'Fahren Sie 15 min nördlich zu einem Glasiglu für die letzte Nacht. Langsamer Morgen, Sauna, Himmel beobachten. Frühestmöglicher Flug am nächsten Morgen.' },
+    { day: '02', title: 'Voller Skitag · Abendsauna', body: 'Die Lifte öffnen um 09:30 Uhr. Mittagessen im Tuikku auf dem Gipfel von Levi, bis 15:00 Uhr wieder unten, danach Sauna in der Hütte. Schalten Sie vor dem Schlafengehen einen Polarlicht-Alarm ein.' },
+    { day: '03', title: 'Husky-Safari + Dorfdinner', body: 'Morgens eine Husky-Safari, die Sie rechtzeitig buchen sollten. Der Nachmittag gehört dem Dorf, zum Abendessen gibt es Rentier im Restaurant Ämmilä. In einer klaren Nacht halten Sie auf dem Gipfel von Levi nach Polarlichtern Ausschau.' },
+    { day: '04', title: 'Polarlicht-Hütten-Nacht · ruhiger Tag', body: 'Fahren Sie 15 Minuten nach Utsuvaara und verbringen Sie die letzte Nacht in einem Glasiglu. Tagsüber Sauna und Ausruhen, am nächsten Morgen geht es mit einem frühen Flug nach Hause.' },
   ],
   heroH1: 'Levi-Unterkünfte',
   seoTitle: 'Levi-Unterkünfte. Hotels, Hütten & Iglus',
@@ -202,29 +202,29 @@ Aus Helsinki ist der Nachtzug nach Kolari + 1-stündiger Transfer eine landschaf
 
 const ko: DestinationBody = {
   tagline: '리프트에서 가까운 거리에 레스토랑, 사파리, 오로라 캐빈이 어우러진, 핀란드에서 손꼽히는 스키 리조트.',
-  description: `레비는 키틸래 시 자치체에 속하며 북극권에서 약 170km 북쪽에 자리합니다. 1960년대에 단 한 대의 리프트로 시작해 지금은 슬로프 44개, 리프트 26대를 갖춘 핀란드에서 손꼽히는 대형 스키 리조트로 성장했고, 도보로 걸을 수 있는 아담한 마을 중심이 그 모든 시설을 받쳐줍니다.
+  description: `레비는 키틸래에 있으며 북극권 경계선에서 약 140km 북쪽입니다. 1960년대에 리프트 하나로 시작해 지금은 슬로프 44개, 리프트 28기를 갖춘 핀란드에서 손꼽히는 스키 리조트가 되었습니다. 마을 중심은 아담해서 걸어서 다닐 수 있습니다.
 
-이곳은 라플란드 럭셔리 여행으로 들어가는 가장 쉬운 관문입니다. 키틸래 공항까지 15분, FIS 월드컵 슬랄롬이 매년 11월 Levi Black에서 시즌을 열며, 프리미엄 캐빈은 주변 산자락에 흩어져 있습니다. 마을에서 저녁식사를 즐길 만큼 가깝지만, 다크 스카이에서 오로라를 볼 만큼 떨어진 거리입니다.`,
+라플란드 럭셔리 여행을 시작하기 쉬운 곳입니다. 키틸래 공항까지 15분이면 가고, FIS 월드컵 회전 시즌이 매년 11월 Levi Black에서 개막합니다. 프리미엄 캐빈은 주변 산자락에 흩어져 있어, 마을에서 저녁을 먹을 만큼 가까우면서도 조용하고 어두운 하늘에서 오로라를 볼 수 있습니다.`,
   facts: [
-    { label: '북극권 북쪽', value: '약 170km' },
+    { label: '북극권 북쪽', value: '약 140km' },
     { label: '가장 가까운 공항', value: 'KTT 15분' },
     { label: '슬로프', value: '44개' },
     { label: '월드컵 슬랄롬', value: '매년 11월' },
   ],
   highlights: [
     { title: 'Levitunturi 스키 인 캐빈', body: '레비 봉우리 슬로프에 자리한 샬레는 곤돌라와 봉우리를 둘러싼 긴 블루·레드 코스로 바로 연결됩니다.' },
-    { title: '실력 있는 주방이 모인 도보 마을', body: '중심부에는 미슐랭이 추천한 레스토랑, 순록 테이스팅 메뉴, 그리고 카페가 빽빽이 모여 있습니다. 산악 목적지에서는 드문 풍경입니다.' },
+    { title: '차가 필요 없는 마을', body: '중심부에는 레스토랑과 카페, 상점이 서로 걸어서 갈 수 있는 거리에 모여 있습니다. 레비에는 레스토랑이 60곳 넘게 있습니다.' },
     { title: '풀 사파리 메뉴', body: '허스키, 스노모빌, 순록 썰매, 오로라 사진 투어, 얼음 구멍 입수까지 모두 마을 안 픽업 포인트에서 출발합니다.' },
-    { title: '오로라 다크 스카이 존', body: '마을에서 차로 15분만 벗어나면 광공해가 거의 사라집니다. 산 북쪽 사면의 캐빈에서 가장 깨끗한 지평선을 마주합니다.' },
-    { title: '여름의 산악 바이크와 백야', body: '6–7월에는 해가 지지 않습니다. 레비는 곤돌라와 트레일을 다시 열어 다운힐과 크로스컨트리 마운틴 바이크를 제공합니다.' },
-    { title: '월드컵 슬랄롬 개막', body: '매년 11월 FIS 알파인 스키 월드컵이 Levi Black에서 시즌을 엽니다. 시즌 내 가장 이르고 가장 안정적인 설질입니다.' },
+    { title: '15분 거리의 어두운 밤하늘', body: '마을에서 차로 15분만 나가면 불빛을 벗어납니다. 예를 들어 Levin Iglut은 중심부 불빛에서 약 10km 떨어진 산비탈에 있습니다.' },
+    { title: '여름의 산악 바이크와 백야', body: '5월 말부터 7월 중순까지는 해가 지지 않습니다. 곤돌라가 운행하고, 다운힐과 크로스컨트리 산악자전거 코스가 있습니다.' },
+    { title: '월드컵 슬랄롬 개막', body: 'FIS 알파인 스키 월드컵의 슬랄롬 시즌이 Levi Black 슬로프에서 시작됩니다. 대회 주간에는 객실 수요가 많으니 일찍 예약하세요.' },
   ],
-  whenToGo: `11월–3월이 절정입니다. 안정적인 적설, 오로라의 밤, 사파리 전 시즌이 열립니다.
-8월 말–10월에는 ruska(가을 단풍)와 첫 오로라 관측 시간대를 인파 없이 즐기실 수 있습니다.
-6–7월은 백야의 시기로, 24시간 햇빛 아래 또 다른 형태의 캐빈 휴가가 펼쳐집니다.`,
-  howToGet: `키틸래(KTT)로 비행하세요. 런던, 파리, 암스테르담, 프랑크푸르트, 취리히, 헬싱키에서 겨울 직항편이 있습니다.
-레비 마을까지는 15km. 대부분의 프리미엄 캐빈은 프라이빗 트랜스퍼를 포함합니다.
-헬싱키에서는 Kolari행 야간 열차와 1시간 트랜스퍼가 풍경 좋은 대안입니다.`,
+  whenToGo: `성수기는 12월부터 3월까지로, 오로라를 보기 좋은 어두운 밤이 이어집니다. 슬로프는 저장해 둔 눈으로 10월부터 열리고, 허스키 사파리는 자연설이 충분히 쌓이면 시작됩니다.
+8월 말부터 10월까지는 인파 없이 단풍과 첫 오로라를 볼 수 있습니다.
+해가 지지 않는 5월 말부터 7월 중순까지는 캐빈 휴가의 느낌이 전혀 다릅니다.`,
+  howToGet: `키틸래(KTT)로 가는 항공편을 이용하세요. 헬싱키에서는 연중 운항하고, 겨울에는 런던, 파리, 암스테르담, 프랑크푸르트, 취리히에서도 직항편이 있습니다.
+레비 마을은 공항에서 15km 거리이며, 버스나 택시, 렌터카로 갈 수 있습니다.
+헬싱키에서 콜라리(Kolari)까지 야간열차를 타는 방법도 있습니다. 콜라리에서 레비까지는 약 1시간입니다.`,
   stayTypes: [
     '오로라 글래스 빌라. 지평선에서 지평선까지 하늘을 담는 유리 천장 침실, 보통 2–4인용입니다.',
     '산악 지대의 스키 인 샬레. 6–10인용, 전용 사우나에 종종 야외 핫텁과 장비 건조실까지 갖추어집니다.',
@@ -232,34 +232,34 @@ const ko: DestinationBody = {
     '마을 중심부 디자이너 아파트. 레스토랑까지 도보, 라플란드를 처음 찾는 분께 권합니다.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: '핀란드에서 가장 긴 슬로프를 가진, 더 조용한 쌍둥이 봉우리.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: '핀란드에서 가장 긴 슬로프가 있는, 더 조용한 이웃 지역.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'UKK 국립공원 야생으로 이어지는 관문.' },
     { name: 'Inari', href: '/destinations/inari', blurb: '외딴 호수, 사미 유산, 그리고 깊은 북쪽의 하늘.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: '산자락의 글래스 이글루. 성수기 주간은 10–12개월 전 예약됩니다.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: '산자락의 글래스 이글루. 크리스마스와 새해 숙박은 몇 달 전, 때로는 1년 전에 예약하는 손님이 많습니다.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: '레비 봉우리 사면에 위치. 곤돌라가 문 앞에 서고 스키는 마당에서 시작됩니다.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: '레비의 객실과 다양한 크기의 아파트. 전 객실 전용 사우나, 슬로프까지 약 500m.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: '레비 탈로바라의 디자인 빌라. 24시간 컨시어지가 있고, 요청하면 전속 셰프도 부를 수 있습니다.' },
     { name: '레비 전체 숙소', href: HOTEL_SEARCH_FOR('ko').levi, sid: 'destination_levi_all_search', note: 'Trip.com에서 레비의 모든 호텔과 샬레를 한 번에 비교하세요.' },
   ],
   transport: [
-    { mode: 'plane', label: '키틸래 공항(KTT)에서', detail: 'LHR · CDG · AMS · FRA · ZRH · HEL 겨울 직항편. 레비 마을까지 15km / 15분.' },
-    { mode: 'bus', label: 'KTT 공항버스', detail: '편도 13€ · 25분 · 모든 항공편에 맞춰 운행합니다.' },
-    { mode: 'car', label: '택시 또는 사전 예약 트랜스퍼', detail: '마을까지 25–35€. 대부분의 프리미엄 캐빈에는 프라이빗 트랜스퍼가 포함됩니다.' },
-    { mode: 'train', label: 'Kolari행 야간 열차', detail: '헬싱키발 VR 침대차 약 90€, 이후 1시간 트랜스퍼로 레비. 겨울철 풍경 좋은 대안입니다.' },
+    { mode: 'plane', label: '키틸래 공항(KTT)에서', detail: '헬싱키 노선은 연중 운항하고, 겨울에는 런던, 파리, 암스테르담, 프랑크푸르트, 취리히에서도 직항편이 있습니다. 레비 마을까지는 15km로 약 15분 걸립니다.' },
+    { mode: 'bus', label: 'KTT 공항버스', detail: '편도 13€, 약 25분 걸립니다. 버스는 정기 항공편이 도착할 때마다 출발합니다.' },
+    { mode: 'car', label: '택시 또는 사전 예약 트랜스퍼', detail: '마을까지 업체에 따라 약 55–90€입니다. 숙소 요금에 트랜스퍼가 포함되는지 문의하세요.' },
+    { mode: 'train', label: 'Kolari행 야간 열차', detail: 'VR은 야간열차 객실을 한 칸 단위로 판매하며, 요금은 59€부터입니다. 콜라리에서 레비까지는 약 1시간 걸립니다. 겨울에 타기 좋은 아름다운 여정입니다.' },
   ],
   carRental: {
     href: CARS_FOR('ko').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: '키틸래 공항(KTT) 픽업',
-    blurb: '레비 마을까지 15분 · 겨울 스파이크 타이어 기본',
+    blurb: '레비 마을까지 15분 · 겨울용 타이어 포함',
   },
   dayPlan: [
     { day: '01', title: '도착 · 짐 정리 · 가벼운 활강', body: '오후에 KTT 도착, 마을로 트랜스퍼, Zero Point에서 장비를 빌리세요. 해가 지기 전 쉬운 코스 한 번으로 컨디션과 장비를 점검합니다.' },
-    { day: '02', title: '풀 스키 데이 · 저녁 사우나', body: '리프트는 09:30에 운행을 시작합니다. 곤돌라 정상의 Tuikku에서 점심. 15:00에 내려와 캐빈에서 사우나. 자기 전 오로라 알람을 설정해 두세요.' },
-    { day: '03', title: '허스키 사파리 + 마을 디너', body: '아침 허스키 농장 사파리(2주 전 예약). 오후는 마을 산책. 순록은 Kammi-Bar, 전통식은 Saamen Kammi. 맑은 밤에는 레비 정상에서 오로라를 기다려 보세요.' },
-    { day: '04', title: '오로라 캐빈의 밤 · 여유로운 하루', body: '북쪽으로 15분 운전해 마지막 밤은 글래스 이글루에서. 느긋한 아침, 사우나, 하늘 감상. 다음 날 아침 가능한 가장 이른 항공편으로 귀국.' },
+    { day: '02', title: '풀 스키 데이 · 저녁 사우나', body: '리프트는 오전 9시 30분에 운행을 시작합니다. 레비 정상의 Tuikku에서 점심을 먹고, 오후 3시까지 내려와 캐빈에서 사우나를 즐기세요. 잠자리에 들기 전에 오로라 알림을 켜 두세요.' },
+    { day: '03', title: '허스키 사파리 + 마을 디너', body: '오전에는 허스키 사파리를 합니다. 여유 있게 미리 예약해 두세요. 오후는 마을에서 보내고, 저녁에는 레스토랑 Ämmilä에서 순록 요리를 맛봅니다. 맑은 밤이면 레비 정상에서 오로라를 기다려 보세요.' },
+    { day: '04', title: '오로라 캐빈의 밤 · 여유로운 하루', body: '차로 15분 거리의 Utsuvaara로 이동해 마지막 밤을 글래스 이글루에서 보냅니다. 낮에는 사우나를 하며 쉬고, 다음 날 아침 이른 항공편으로 돌아갑니다.' },
   ],
   heroH1: '레비 숙박',
   seoTitle: '레비 숙박 | 호텔, 캐빈, 이글루',
@@ -267,30 +267,30 @@ const ko: DestinationBody = {
 }
 
 const fr: DestinationBody = {
-  tagline: "L'une des plus grandes stations de ski de Finlande, avec restaurants, safaris et chalets aurores à quelques minutes des remontées.",
-  description: `Levi se situe dans la commune de Kittilä, à environ 170 km au nord du cercle polaire arctique. D'un unique téléski dans les années 1960, la station est devenue l'une des plus grandes du pays : 44 pistes, 26 remontées et un cœur de village compact, qui se parcourt à pied.
+  tagline: "L'une des plus grandes stations de ski de Finlande, avec restaurants, safaris et chalets pour voir les aurores à quelques minutes des remontées.",
+  description: `Levi se situe dans la commune de Kittilä, à environ 140 km au nord du cercle polaire arctique. Partie d'une seule remontée dans les années 1960, la station est devenue l'une des plus grandes du pays, avec 44 pistes, 28 remontées et un cœur de village compact, qui se parcourt à pied.
 
-C'est la porte d'entrée la plus simple vers la Laponie haut de gamme : l'aéroport de Kittilä est à 15 minutes, la Coupe du monde FIS de slalom ouvre chaque novembre sur Levi Black, et les chalets premium se dispersent dans le paysage de fjälls environnant, assez près du village pour y dîner, assez loin pour le silence et l'observation des aurores sous un ciel noir.`,
+C'est une porte d'entrée facile vers la Laponie haut de gamme. L'aéroport de Kittilä est à 15 minutes, la saison de slalom de la Coupe du monde FIS s'ouvre chaque novembre sur Levi Black, et les chalets premium se dispersent dans le paysage de fjälls environnant, assez près du village pour y dîner, assez loin pour le silence et l'observation des aurores sous un ciel noir.`,
   facts: [
-    { label: 'Au nord du cercle polaire', value: '~170 km' },
+    { label: 'Au nord du cercle polaire', value: '~140 km' },
     { label: 'Aéroport le plus proche', value: 'KTT 15 min' },
     { label: 'Pistes', value: '44' },
     { label: 'Slalom de Coupe du monde', value: 'Chaque novembre' },
   ],
   highlights: [
     { title: 'Chalets ski-in sur le Levitunturi', body: 'Les chalets posés sur les flancs du Levifjäll donnent un accès direct à la télécabine et aux longues pistes bleues et rouges qui ceinturent la montagne.' },
-    { title: 'Un village à pied avec de vraies cuisines', body: 'Le centre réunit des restaurants recommandés par Michelin, des menus dégustation au renne et un essaim serré de cafés, rare pour une destination de fjäll.' },
+    { title: 'Un village où l\'on se passe de voiture', body: 'Dans le centre, restaurants, cafés et boutiques se rejoignent à pied. Levi compte plus de 60 restaurants.' },
     { title: 'Carte complète de safaris', body: 'Huskys, motoneiges, traîneaux à rennes, photo des aurores et baignade dans la glace partent tous de points de prise en charge à l\'intérieur du village.' },
-    { title: 'Zones de ciel noir pour les aurores', body: 'À 15 minutes en voiture, la pollution lumineuse tombe à presque rien. Les chalets sur le versant nord du fjäll offrent l\'horizon le plus dégagé.' },
-    { title: 'VTT de fjäll et soleil de minuit', body: 'En juin et juillet, le soleil ne se couche pas. Levi rouvre télécabines et sentiers pour le VTT de descente et de cross-country.' },
-    { title: 'Ouverture du slalom de Coupe du monde', body: 'Chaque novembre, la Coupe du monde FIS de ski alpin ouvre sur Levi Black, la neige la plus précoce et la plus fiable du circuit.' },
+    { title: 'Un ciel noir à 15 minutes', body: 'En 15 minutes de voiture, vous laissez les lumières du village derrière vous. Levin Iglut, par exemple, se trouve à flanc de fjäll, à environ 10 km du centre et de ses lumières.' },
+    { title: 'VTT de fjäll et soleil de minuit', body: 'De fin mai à la mi-juillet, le soleil ne se couche pas. La télécabine fonctionne, et il y a des parcours de VTT pour la descente et le cross-country.' },
+    { title: 'Ouverture du slalom de Coupe du monde', body: 'C\'est sur la piste Levi Black que commence la saison de slalom de la Coupe du monde FIS de ski alpin. Pendant la semaine de course, les chambres sont très demandées, alors réservez tôt.' },
   ],
-  whenToGo: `Novembre – mars constitue la haute saison : neige fiable, nuits d'aurores et programme complet de safaris.
-Fin août – octobre apporte la ruska (couleurs d'automne) et les premières fenêtres d'aurores, sans la foule.
-Juin – juillet est la période du soleil de minuit : 24 heures de lumière et un autre style de séjour en chalet.`,
-  howToGet: `Vol vers Kittilä (KTT). Vols hivernaux directs depuis Londres, Paris, Amsterdam, Francfort, Zurich et Helsinki.
-Le transfert vers le village de Levi est de 15 km. La plupart des chalets premium incluent un transfert privé.
-Depuis Helsinki, le train de nuit jusqu'à Kolari + 1 h de transfert constitue une alternative panoramique.`,
+  whenToGo: `La haute saison va de décembre à mars, avec des nuits sombres pour les aurores. Dès octobre, des pistes ouvrent sur de la neige stockée. Les safaris en traîneau de huskies commencent quand il y a assez de neige naturelle.
+De fin août à octobre, vous voyez les couleurs d'automne et les premières aurores, sans la foule.
+Entre fin mai et mi-juillet, le soleil ne se couche pas et les vacances en chalet prennent une tout autre allure.`,
+  howToGet: `Prenez l'avion pour Kittilä (KTT). Il y a des vols depuis Helsinki toute l'année et, en hiver, aussi des vols directs depuis Londres, Paris, Amsterdam, Francfort et Zurich.
+Le village de Levi est à 15 km de l'aéroport. Vous y allez en bus, en taxi ou en voiture de location.
+Vous pouvez aussi prendre le train de nuit d'Helsinki à Kolari, à environ une heure de Levi.`,
   stayTypes: [
     'Villas aurores en verre, chambres à toit de verre pour un ciel d\'horizon à horizon, généralement 2 à 4 voyageurs.',
     'Chalets ski-in sur le fjäll, 6 à 10 voyageurs, sauna privatif, souvent bain nordique extérieur et local de séchage.',
@@ -298,34 +298,34 @@ Depuis Helsinki, le train de nuit jusqu'à Kolari + 1 h de transfert constitue u
     'Appartements design au cœur du village, restaurants à pied, parfaits pour une première fois en Laponie.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Fjälls jumeaux plus calmes, avec les plus longues pistes de Finlande.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Un voisin plus calme, avec les plus longues pistes de Finlande.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porte de la nature sauvage du parc national UKK.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Lac reculé, héritage sámi et ciels du Grand Nord.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Igloos de verre sur le fjäll, les semaines fortes se réservent 10 à 12 mois à l\'avance.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Igloos de verre sur le fjäll. Pour Noël et le Nouvel An, beaucoup de clients réservent des mois à l\'avance, parfois un an.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Sur les pentes du fjäll de Levi : télécabine devant la porte et ski dès la cour.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Chambres et appartements à Levi, chacun avec son sauna privé, à environ 500 m des pistes.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Villas design à Taalovaara, Levi, avec conciergerie 24 h/24 et chef privé sur demande.' },
     { name: 'Tous les hébergements de Levi', href: HOTEL_SEARCH_FOR('fr').levi, sid: 'destination_levi_all_search', note: 'Comparez tous les hôtels et chalets de Levi sur Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: "Depuis l'aéroport de Kittilä (KTT)", detail: 'Vols hivernaux directs LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min jusqu\'au village de Levi.' },
-    { mode: 'bus', label: 'Bus aéroport KTT', detail: '13 € l\'aller · 25 min · à chaque arrivée d\'avion.' },
-    { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: '25 à 35 € jusqu\'au village. La plupart des chalets premium incluent un transfert privé.' },
-    { mode: 'train', label: 'Train de nuit vers Kolari', detail: 'Wagon-lit VR depuis Helsinki ~90 €, puis 1 h de transfert jusqu\'à Levi. Alternative panoramique en hiver.' },
+    { mode: 'plane', label: "Depuis l'aéroport de Kittilä (KTT)", detail: 'Vols depuis Helsinki toute l\'année et, en hiver, aussi des vols directs depuis Londres, Paris, Amsterdam, Francfort et Zurich. Le village de Levi est à 15 km, soit environ 15 minutes.' },
+    { mode: 'bus', label: 'Bus aéroport KTT', detail: '13 € l\'aller, environ 25 minutes. Le bus part après l\'arrivée de chaque vol régulier.' },
+    { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: 'Environ 55 à 90 € jusqu\'au village, selon la compagnie. Demandez à votre hébergement si un transfert est compris.' },
+    { mode: 'train', label: 'Train de nuit vers Kolari', detail: 'VR vend des cabines entières dans le train de nuit, à partir de 59 €. De Kolari, comptez environ une heure jusqu\'à Levi. Une belle façon de voyager en hiver.' },
   ],
   carRental: {
     href: CARS_FOR('fr').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Prise en charge à l\'aéroport de Kittilä (KTT)',
-    blurb: '15 min du village de Levi · pneus cloutés hiver fournis',
+    blurb: '15 min jusqu\'au village de Levi · pneus hiver compris',
   },
   dayPlan: [
     { day: '01', title: 'Arrivée · installation · descente courte', body: 'Atterrissage à KTT en milieu d\'après-midi, transfert au village, location chez Zero Point. Une piste facile avant le coucher du soleil pour tester matériel et jambes.' },
-    { day: '02', title: 'Journée ski complète · sauna en soirée', body: 'Les remontées ouvrent à 09:30. Déjeuner au Tuikku, au sommet de la télécabine. Retour avant 15:00, sauna au chalet. Réveil aurores activé avant la nuit.' },
-    { day: '03', title: 'Safari en traîneau de huskies + dîner au village', body: 'Safari en ferme de huskys le matin (à réserver deux semaines à l\'avance). Village l\'après-midi, Kammi-Bar pour le renne, Saamen Kammi pour le traditionnel. Par nuit claire, guettez les aurores depuis le sommet de Levi.' },
-    { day: '04', title: 'Nuit en chalet aurores · journée douce', body: '15 min de route vers le nord jusqu\'à un igloo de verre pour la dernière nuit. Matinée lente, sauna, regard vers le ciel. Vol retour au plus tôt le lendemain matin.' },
+    { day: '02', title: 'Journée ski complète · sauna en soirée', body: 'Les remontées ouvrent à 9 h 30. Déjeuner au Tuikku, au sommet de Levi, retour en bas pour 15 h et sauna au chalet. Activez une alerte aurores avant d\'aller vous coucher.' },
+    { day: '03', title: 'Safari en traîneau de huskies + dîner au village', body: 'Safari en traîneau de huskies le matin, à réserver bien à l\'avance. Après-midi au village, puis du renne pour le dîner au restaurant Ämmilä. Par nuit claire, guettez les aurores depuis le sommet de Levi.' },
+    { day: '04', title: 'Nuit en chalet aurores · journée douce', body: 'Roulez 15 minutes jusqu\'à Utsuvaara et passez la dernière nuit dans un igloo de verre. Sauna et repos dans la journée, puis un vol matinal pour rentrer le lendemain.' },
   ],
   heroH1: 'Hébergements à Levi',
   seoTitle: 'Hébergements à Levi. Hôtels et igloos',
@@ -333,30 +333,30 @@ Depuis Helsinki, le train de nuit jusqu'à Kolari + 1 h de transfert constitue u
 }
 
 const it: DestinationBody = {
-  tagline: 'Una delle più grandi stazioni sciistiche della Finlandia, con ristoranti, safari e chalet aurora a pochi minuti dagli impianti.',
-  description: `Levi sorge nel comune di Kittilä, circa 170 km a nord del Circolo Polare. Da un solo impianto degli anni Sessanta è cresciuta fino a diventare una delle più grandi stazioni sciistiche del Paese: 44 piste, 26 impianti e un piccolo centro paese, percorribile a piedi, a fare da snodo.
+  tagline: 'Una delle più grandi stazioni sciistiche della Finlandia, con ristoranti, safari e chalet per vedere l\'aurora a pochi minuti dagli impianti.',
+  description: `Levi si trova nel comune di Kittilä, circa 140 km a nord del Circolo Polare. Nata con un solo impianto negli anni Sessanta, è diventata una delle più grandi stazioni sciistiche del Paese, con 44 piste, 28 impianti e un centro compatto che si gira a piedi.
 
-È il modo più semplice per entrare nel turismo di lusso in Lapponia: l'aeroporto di Kittilä è a 15 minuti, la Coppa del Mondo FIS di slalom apre ogni novembre su Levi Black e gli chalet premium sono distribuiti nel paesaggio dei fjäll, abbastanza vicini al paese per cenare, abbastanza lontani per il silenzio e l'osservazione dell'aurora sotto un cielo scuro.`,
+È un modo semplice per scoprire il turismo di lusso in Lapponia. L'aeroporto di Kittilä è a 15 minuti, la stagione dello slalom della Coppa del Mondo FIS si apre ogni novembre sulla Levi Black e gli chalet premium sono sparsi nel paesaggio dei fjäll, abbastanza vicini al paese per cenare, abbastanza lontani per il silenzio e per vedere l'aurora sotto un cielo scuro.`,
   facts: [
-    { label: 'A nord del Circolo Polare', value: '~170 km' },
+    { label: 'A nord del Circolo Polare', value: '~140 km' },
     { label: 'Aeroporto più vicino', value: 'KTT 15 min' },
     { label: 'Piste', value: '44' },
     { label: 'Slalom di Coppa del Mondo', value: 'Ogni novembre' },
   ],
   highlights: [
     { title: 'Chalet ski-in sul Levitunturi', body: 'Gli chalet sui pendii del Levifjäll consentono l\'accesso diretto alla cabinovia e alle lunghe piste blu e rosse che circondano la montagna.' },
-    { title: 'Un paese da percorrere a piedi con cucine serie', body: 'Il centro accoglie ristoranti consigliati dalla guida Michelin, menu degustazione di renna e un fitto nucleo di caffè, raro per una destinazione di fjäll.' },
+    { title: 'Un paese dove l\'auto non serve', body: 'In centro ci si sposta a piedi tra ristoranti, caffè e negozi. Levi ha più di 60 ristoranti.' },
     { title: 'Menù safari completo', body: 'Husky, motoslitte, slitte trainate da renne, tour fotografici dell\'aurora e tuffi nel ghiaccio partono tutti da punti di raccolta in paese.' },
-    { title: 'Zone di cielo scuro per l\'aurora', body: 'Bastano 15 minuti di auto fuori dal paese perché l\'inquinamento luminoso scenda quasi a zero. Gli chalet sul versante nord del fjäll hanno l\'orizzonte più pulito.' },
-    { title: 'Mountain bike sul fjäll e sole di mezzanotte', body: 'A giugno e luglio il sole non tramonta. Levi riapre cabinovie e sentieri per il downhill e la mountain bike cross-country.' },
-    { title: 'Inaugurazione dello slalom di Coppa del Mondo', body: 'Ogni novembre la Coppa del Mondo FIS di sci alpino si apre su Levi Black, la neve più precoce e affidabile del circuito.' },
+    { title: 'Cielo buio a 15 minuti', body: 'Bastano 15 minuti d\'auto e le luci del paese restano alle spalle. Levin Iglut, per esempio, si trova sul pendio di un fjäll, a circa 10 km dalle luci del centro.' },
+    { title: 'Mountain bike sul fjäll e sole di mezzanotte', body: 'Da fine maggio a metà luglio il sole non tramonta. La cabinovia è in funzione e ci sono percorsi per mountain bike, sia downhill sia cross-country.' },
+    { title: 'Inaugurazione dello slalom di Coppa del Mondo', body: 'La stagione di slalom della Coppa del Mondo FIS di sci alpino comincia sulla pista Levi Black. Nella settimana delle gare le camere sono molto richieste, quindi prenoti presto.' },
   ],
-  whenToGo: `Da novembre a marzo è il periodo di punta: neve sicura, notti aurorali e stagione safari piena.
-Fine agosto–ottobre porta la ruska (foliage autunnale) e le prime finestre aurorali senza affollamento.
-Giugno–luglio è il periodo del sole di mezzanotte: 24 ore di luce e un'altra forma di vacanza in chalet.`,
-  howToGet: `Voli per Kittilä (KTT). Voli invernali diretti da Londra, Parigi, Amsterdam, Francoforte, Zurigo ed Helsinki.
-Il trasferimento al paese di Levi è di 15 km. La maggior parte degli chalet premium include il transfer privato.
-Da Helsinki, il treno notturno per Kolari + 1 ora di trasferimento è un'alternativa panoramica.`,
+  whenToGo: `Da dicembre a marzo è alta stagione, con notti buie per vedere l'aurora. Le piste aprono da ottobre con la neve conservata dall'inverno precedente, e i safari con gli husky cominciano quando c'è abbastanza neve naturale.
+Tra fine agosto e ottobre si vedono i colori dell'autunno e le prime aurore, senza folla.
+Da fine maggio a metà luglio il sole non tramonta, e una vacanza in chalet è tutta un'altra cosa.`,
+  howToGet: `Si vola su Kittilä (KTT). Da Helsinki ci sono voli tutto l'anno, e in inverno ce ne sono di diretti anche da Londra, Parigi, Amsterdam, Francoforte e Zurigo.
+Il paese di Levi è a 15 km dall'aeroporto. Ci si arriva in bus, in taxi o con un'auto a noleggio.
+Da Helsinki si può prendere anche il treno notturno per Kolari, a circa un'ora da Levi.`,
   stayTypes: [
     'Ville aurora in vetro, camere con tetto vetrato per cielo da orizzonte a orizzonte, in genere per 2–4 ospiti.',
     'Chalet ski-in sul fjäll, 6–10 ospiti, sauna privata, spesso vasca esterna e locale asciugatura attrezzature.',
@@ -364,34 +364,34 @@ Da Helsinki, il treno notturno per Kolari + 1 ora di trasferimento è un'alterna
     'Appartamenti di design nel cuore del paese, ristoranti a piedi, ideali per chi visita la Lapponia per la prima volta.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Fjäll gemelli più silenziosi, con le piste più lunghe della Finlandia.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Un vicino più tranquillo, con le piste più lunghe della Finlandia.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porta verso il parco nazionale UKK e la sua natura selvaggia.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Lago remoto, eredità sámi e cieli del profondo Nord.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Igloo di vetro sul fjäll, le settimane di punta si prenotano con 10–12 mesi di anticipo.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Igloo di vetro sul fjäll. Per Natale e Capodanno molti ospiti prenotano con mesi di anticipo, a volte un anno prima.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Sulle pendici del fjäll di Levi: cabinovia davanti alla porta e sci dal cortile.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Camere e appartamenti a Levi, ciascuno con sauna privata, a circa 500 m dalle piste.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Ville di design a Taalovaara, Levi, con concierge 24 ore su 24 e chef privato su richiesta.' },
     { name: 'Tutti gli alloggi di Levi', href: HOTEL_SEARCH_FOR('it').levi, sid: 'destination_levi_all_search', note: 'Confronti tutti gli hotel e gli chalet di Levi su Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Dall\'aeroporto di Kittilä (KTT)', detail: 'Voli invernali diretti LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min al paese di Levi.' },
-    { mode: 'bus', label: 'Bus aeroporto KTT', detail: '13 € sola andata · 25 min · in coincidenza con ogni volo.' },
-    { mode: 'car', label: 'Taxi o transfer pre-prenotato', detail: '25–35 € fino al paese. La maggior parte degli chalet premium include il transfer privato.' },
-    { mode: 'train', label: 'Treno notturno per Kolari', detail: 'Vagone letto VR da Helsinki ~90 €, poi 1 h di trasferimento a Levi. Alternativa panoramica in inverno.' },
+    { mode: 'plane', label: 'Dall\'aeroporto di Kittilä (KTT)', detail: 'Voli da Helsinki tutto l\'anno, in inverno anche diretti da Londra, Parigi, Amsterdam, Francoforte e Zurigo. Il paese di Levi è a 15 km, circa 15 minuti.' },
+    { mode: 'bus', label: 'Bus aeroporto KTT', detail: '13 € sola andata, circa 25 minuti. Il bus parte dopo l\'arrivo di ogni volo di linea.' },
+    { mode: 'car', label: 'Taxi o transfer pre-prenotato', detail: 'Circa 55–90 € fino al paese, a seconda della compagnia. Chieda alla struttura se il transfer è incluso.' },
+    { mode: 'train', label: 'Treno notturno per Kolari', detail: 'VR vende cabine intere sul treno notturno, a partire da 59 €. Da Kolari a Levi ci vuole circa un\'ora. È un bel modo di viaggiare in inverno.' },
   ],
   carRental: {
     href: CARS_FOR('it').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Ritiro all\'aeroporto di Kittilä (KTT)',
-    blurb: '15 min dal paese di Levi · pneumatici chiodati invernali di serie',
+    blurb: '15 min fino al paese di Levi · pneumatici invernali inclusi',
   },
   dayPlan: [
     { day: '01', title: 'Arrivo · sistemazione · sciata breve', body: 'Atterraggio a KTT nel pomeriggio, transfer in paese, ritiro dell\'attrezzatura allo Zero Point. Una pista facile prima del tramonto per testare attrezzi e gambe.' },
-    { day: '02', title: 'Giornata piena di sci · sauna serale', body: 'Gli impianti aprono alle 09:30. Pranzo al Tuikku, in cima alla cabinovia. Ritorno entro le 15:00, sauna allo chalet. Allerta aurora attivata prima di andare a letto.' },
-    { day: '03', title: 'Safari con husky + cena in paese', body: 'Safari in fattoria di husky al mattino (prenoti con due settimane di anticipo). Pomeriggio in paese, Kammi-Bar per la renna, Saamen Kammi per la cucina tradizionale. Nelle notti serene, aurora dalla cima di Levi.' },
-    { day: '04', title: 'Notte in chalet aurora · giornata leggera', body: '15 min verso nord fino a un igloo di vetro per l\'ultima notte. Mattina lenta, sauna, sguardo al cielo. Volo di ritorno il prima possibile la mattina seguente.' },
+    { day: '02', title: 'Giornata piena di sci · sauna serale', body: 'Gli impianti aprono alle 9:30. Pranzo al Tuikku, in cima a Levi, discesa entro le 15 e sauna nello chalet. Prima di andare a letto imposti un avviso per l\'aurora.' },
+    { day: '03', title: 'Safari con husky + cena in paese', body: 'Al mattino safari con gli husky, da prenotare con largo anticipo. Pomeriggio in paese e renna per cena al ristorante Ämmilä. Se la notte è serena, si può cercare l\'aurora dalla cima di Levi.' },
+    { day: '04', title: 'Notte in chalet aurora · giornata leggera', body: 'In 15 minuti d\'auto si arriva a Utsuvaara, dove passare l\'ultima notte in un igloo di vetro. Di giorno sauna e riposo, la mattina dopo volo di rientro di buon\'ora.' },
   ],
   heroH1: 'Alloggi a Levi',
   seoTitle: 'Alloggi a Levi. Hotel, chalet e igloo',
@@ -399,30 +399,30 @@ Da Helsinki, il treno notturno per Kolari + 1 ora di trasferimento è un'alterna
 }
 
 const nl: DestinationBody = {
-  tagline: 'Een van de grootste skiresorts van Finland, met restaurants, safari\'s en noorderlichthutten op korte afstand van de liften.',
-  description: `Levi ligt in de gemeente Kittilä, ongeveer 170 km ten noorden van de Poolcirkel. Van één lift in de jaren zestig groeide het uit tot een van de grootste skiresorts van Finland: 44 pistes en 26 liften rond een compact, beloopbaar dorpscentrum.
+  tagline: 'Een van de grootste skigebieden van Finland, met restaurants, safari\'s en huisjes om het noorderlicht te zien op korte afstand van de liften.',
+  description: `Levi ligt in de gemeente Kittilä, ongeveer 140 km ten noorden van de poolcirkel. Van één lift in de jaren zestig groeide het uit tot een van de grootste skigebieden van Finland, met 44 pistes, 28 liften en een compact centrum waar alles op loopafstand ligt.
 
-Het is het makkelijkste startpunt voor luxueus reizen door Lapland: de luchthaven Kittilä ligt op 15 minuten, de FIS-wereldbeker slalom opent elk jaar in november op Levi Black, en premium hutten liggen verspreid in het fjäll-landschap eromheen, dichtbij genoeg om in het dorp te eten, ver genoeg voor stilte en noorderlicht onder een donkere hemel.`,
+Levi is een makkelijk startpunt voor een luxe reis door Lapland. De luchthaven van Kittilä ligt op 15 minuten, het slalomseizoen van de FIS-wereldbeker begint elk jaar in november op de Levi Black, en premiumhutten liggen verspreid in het fjälllandschap eromheen, dicht genoeg bij het dorp om er te eten, ver genoeg voor stilte en noorderlicht onder een donkere hemel.`,
   facts: [
-    { label: 'Ten noorden van de Poolcirkel', value: '~170 km' },
+    { label: 'Ten noorden van de Poolcirkel', value: '~140 km' },
     { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'KTT 15 min' },
     { label: 'Pistes', value: '44' },
     { label: 'Wereldbeker\u00ADslalom', value: 'Elke november' },
   ],
   highlights: [
     { title: 'Ski-in hutten op de Levitunturi', body: 'Chalets op de hellingen van de Levifjäll geven directe toegang tot de gondel en de lange blauwe en rode pistes rond de berg.' },
-    { title: 'Een beloopbaar dorp met serieuze keukens', body: 'Het centrum heeft door Michelin aanbevolen restaurants, rendier-tastingmenu\'s en een dichte cluster cafés, zeldzaam voor een fjäll-bestemming.' },
+    { title: 'Een dorp waar u geen auto nodig hebt', body: 'In het centrum liggen restaurants, cafés en winkels op loopafstand van elkaar. Levi telt meer dan 60 restaurants.' },
     { title: 'Volledig safari-aanbod', body: 'Husky\'s, sneeuwscooters, rendierensledes, noorderlichtfotografietours en ijszwemmen vertrekken allemaal vanaf ophaalpunten in het dorp.' },
-    { title: 'Donkere hemelzones voor noorderlicht', body: '15 minuten rijden uit het dorp en de lichtvervuiling valt naar bijna nul. Hutten aan de noordkant van de fjäll hebben de helderste horizon.' },
-    { title: 'Zomer-mountainbike en middernachtzon', body: 'In juni en juli gaat de zon niet onder. Levi opent dan gondels en paden voor downhill en cross-country mountainbiken.' },
-    { title: 'Wereldbeker slalom-opening', body: 'Elke november opent de FIS Alpine wereldbeker op Levi Black, de vroegste, betrouwbaarste sneeuw van het circuit.' },
+    { title: 'Donkere hemel op 15 minuten rijden', body: 'Rijd 15 minuten het dorp uit en u laat de lichten achter u. Levin Iglut ligt bijvoorbeeld op een fjällhelling, ongeveer 10 km van de lichten van het centrum.' },
+    { title: 'Zomer-mountainbike en middernachtzon', body: 'Van eind mei tot half juli gaat de zon niet onder. De gondel draait en er zijn mountainbikeroutes voor downhill en crosscountry.' },
+    { title: 'Wereldbeker slalom-opening', body: 'Op Levi Black begint het slalomseizoen van de FIS-wereldbeker alpineskiën. In de wedstrijdweek is er veel vraag naar kamers, dus boek op tijd.' },
   ],
-  whenToGo: `November–maart is hoogseizoen: betrouwbare sneeuw, noorderlichtnachten en volledig safarischema.
-Eind augustus–oktober brengt de ruska (herfstkleuren) en de eerste noorderlichtvensters zonder drukte.
-Juni–juli is de tijd van de middernachtzon: 24 uur daglicht en een ander soort cabinvakantie.`,
-  howToGet: `Vlieg naar Kittilä (KTT). Directe winterroutes vanuit Londen, Parijs, Amsterdam, Frankfurt, Zürich en Helsinki.
-Naar het dorp Levi is het 15 km. De meeste premium hutten inclusief privétransfer.
-Vanuit Helsinki is de nachttrein naar Kolari + 1 uur transfer een schilderachtig alternatief.`,
+  whenToGo: `Het hoogseizoen loopt van december tot en met maart, met donkere nachten voor het noorderlicht. Vanaf oktober gaan de eerste pistes open met opgeslagen sneeuw, en de huskysafari's beginnen zodra er genoeg natuursneeuw ligt.
+Van eind augustus tot in oktober ziet u de herfstkleuren en het eerste noorderlicht, zonder de drukte.
+Tussen eind mei en half juli gaat de zon niet onder. Een vakantie in een huisje voelt dan heel anders.`,
+  howToGet: `Vlieg naar Kittilä (KTT). Vanuit Helsinki zijn er het hele jaar vluchten, en in de winter vliegt u ook rechtstreeks vanuit Londen, Parijs, Amsterdam, Frankfurt en Zürich.
+Het dorp Levi ligt 15 km van de luchthaven. U komt er met de bus, een taxi of een huurauto.
+U kunt ook de nachttrein van Helsinki naar Kolari nemen, ongeveer een uur van Levi.`,
   stayTypes: [
     'Noorderlichtglasvilla\'s, slaapkamers met glazen dak voor horizon-tot-horizon zicht, doorgaans voor 2–4 gasten.',
     'Ski-in chalets op de fjäll, 6–10 gasten, eigen sauna, vaak met buiten-hottub en droogruimte voor materiaal.',
@@ -430,34 +430,34 @@ Vanuit Helsinki is de nachttrein naar Kolari + 1 uur transfer een schilderachtig
     'Designer-appartementen in de dorpskern, restaurants op loopafstand, ideaal voor wie voor het eerst naar Lapland komt.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rustigere zusterfjälls met de langste pistes van Finland.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Een rustigere buur met de langste pistes van Finland.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Poort naar de wildernis van het UKK-nationaal park.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Afgelegen meer, Sámi-erfgoed en hemels van het hoge noorden.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glasiglo\'s op de fjäll, piekweken zijn 10–12 maanden vooruit volgeboekt.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glazen iglo\'s op de fjäll. Voor Kerst en Nieuwjaar boeken veel gasten maanden vooruit, soms zelfs een jaar.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Op de helling van de Levi-fjäll: de gondel stopt voor de deur en skiën begint op het erf.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Kamers en appartementen in Levi, elk met eigen sauna, op ongeveer 500 m van de pistes.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designvilla\'s in Taalovaara bij Levi, met 24/7 conciërge en op verzoek een privékok.' },
     { name: 'Alle Levi-accommodaties', href: HOTEL_SEARCH_FOR('nl').levi, sid: 'destination_levi_all_search', note: 'Vergelijk alle Levi-hotels en chalets op Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Directe wintervluchten LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min naar het dorp Levi.' },
-    { mode: 'bus', label: 'KTT-luchthavenbus', detail: '€13 enkele reis · 25 min · sluit aan op elke vlucht.' },
-    { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: '€25–35 naar het dorp. De meeste premium hutten inclusief privétransfer.' },
-    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'VR-slaaptrein vanuit Helsinki ~€90, daarna 1 uur transfer naar Levi. Schilderachtig winteralternatief.' },
+    { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Het hele jaar vluchten vanuit Helsinki, in de winter ook rechtstreeks vanuit Londen, Parijs, Amsterdam, Frankfurt en Zürich. Het dorp Levi ligt op 15 km, ongeveer 15 minuten.' },
+    { mode: 'bus', label: 'KTT-luchthavenbus', detail: '€ 13 enkele reis, ongeveer 25 minuten. De bus vertrekt na elke aankomende lijnvlucht.' },
+    { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: 'Ongeveer € 55–90 naar het dorp, afhankelijk van het bedrijf. Vraag bij uw accommodatie na of een transfer is inbegrepen.' },
+    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'VR verkoopt hele slaapcabines in de nachttrein, vanaf € 59. Vanaf Kolari is het ongeveer een uur naar Levi. Een mooie manier om in de winter te reizen.' },
   ],
   carRental: {
     href: CARS_FOR('nl').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Ophalen op luchthaven Kittilä (KTT)',
-    blurb: '15 min van het dorp Levi · spijkerbanden in de winter standaard',
+    blurb: '15 min naar het dorp Levi · winterbanden inbegrepen',
   },
   dayPlan: [
     { day: '01', title: 'Aankomst · installeren · korte afdaling', body: 'Land in de namiddag op KTT, transfer naar het dorp, materiaal halen bij Zero Point. Eén makkelijke piste voor zonsondergang om materiaal en benen te testen.' },
-    { day: '02', title: 'Volle skidag · saunaavond', body: 'De liften gaan om 09:30 open. Lunch bij Tuikku boven aan de gondel. Voor 15:00 weer beneden, sauna in de hut. Noorderlichtalarm aan vóór slapen.' },
-    { day: '03', title: 'Husky-safari + dorpsdiner', body: 'Husky-farm safari in de ochtend (twee weken vooruit boeken). Middag in het dorp, Kammi-Bar voor rendier, Saamen Kammi voor traditioneel. Bij heldere hemel: noorderlicht spotten vanaf de top van Levi.' },
-    { day: '04', title: 'Noorderlichtcabinnacht · rustige dag', body: '15 min noordwaarts rijden naar een glasiglo voor de laatste nacht. Rustige ochtend, sauna, hemel kijken. De volgende ochtend de eerstmogelijke vlucht naar huis.' },
+    { day: '02', title: 'Volle skidag · saunaavond', body: 'De liften gaan om 09:30 uur open. Lunch bij Tuikku op de top van Levi, om 15:00 uur weer beneden en dan de sauna in het huisje. Zet een noorderlichtalarm aan voordat u gaat slapen.' },
+    { day: '03', title: 'Husky-safari + dorpsdiner', body: '\'s Ochtends een huskysafari, die u het best ruim van tevoren boekt. De middag in het dorp en \'s avonds rendier bij restaurant Ämmilä. Kijk in een heldere nacht vanaf de top van Levi uit naar het noorderlicht.' },
+    { day: '04', title: 'Noorderlichtcabinnacht · rustige dag', body: 'Rijd in 15 minuten naar Utsuvaara en breng de laatste nacht door in een glazen iglo. Overdag sauna en rust, de volgende ochtend een vroege vlucht naar huis.' },
   ],
   heroH1: 'Levi-accommodatie',
   seoTitle: 'Levi-accommodatie. Hotels, hutten en iglo\'s',
@@ -466,29 +466,29 @@ Vanuit Helsinki is de nachttrein naar Kolari + 1 uur transfer een schilderachtig
 
 const ja: DestinationBody = {
   tagline: 'リフトからわずかな距離にレストラン、サファリ、オーロラキャビンが集まる、フィンランド有数のスキーリゾートです。',
-  description: `レヴィは北極圏のおよそ170km北、キッティラ自治体に位置します。1960年代に1基のリフトから始まり、いまではスロープ44本、リフト26基を擁するフィンランド有数のスキーリゾートへと成長し、徒歩で回れるコンパクトな村の中心がそのすべてを支えています。
+  description: `レヴィは北極圏の境界線から約140km北、キッティラにあります。1960年代に1基のリフトから始まり、いまではスロープ44本、リフト28基のフィンランド有数のスキーリゾートになりました。村の中心はコンパクトで、歩いて回れます。
 
-ラップランドの上質な旅への入り口として最も気軽に訪れられる場所です。キッティラ空港まで15分、FISワールドカップのスラロームが毎年11月にLevi Blackで開幕し、プレミアムキャビンは周囲の丘陵地に点在しています。村まで夕食に出かけられる距離でありながら、静寂と暗い空でのオーロラ観賞を楽しめる距離です。`,
+ラップランドの上質な旅を気軽に始められる場所です。キッティラ空港まで15分、FISワールドカップのスラロームは毎年11月にLevi Blackで開幕します。プレミアムな宿は周囲のフェルに点在しています。村へ夕食に出かけられる近さでありながら、静けさと暗い空のオーロラを楽しめます。`,
   facts: [
-    { label: '北極圏から北へ', value: '約170km' },
+    { label: '北極圏から北へ', value: '約140km' },
     { label: '最寄り空港', value: 'KTT 15分' },
     { label: 'スロープ', value: '44本' },
     { label: 'ワールドカップ・スラローム', value: '毎年11月' },
   ],
   highlights: [
     { title: 'レヴィトゥントゥリのスキーインキャビン', body: 'レヴィフェルの斜面に立つシャレーから、ゴンドラと山を取り囲む長いブルー・レッドコースへ直接アクセスできます。' },
-    { title: '本格的な厨房を備えた徒歩圏の村', body: '中心部にはミシュランの推奨レストラン、トナカイのテイスティングメニュー、密集したカフェが揃います。山岳リゾートでは珍しい充実ぶりです。' },
+    { title: '車がなくても過ごせる村', body: '中心部では、レストラン、カフェ、店が互いに歩いて行ける距離にあります。レヴィのレストランは60軒を超えます。' },
     { title: 'フルラインのサファリ', body: 'ハスキー、スノーモービル、トナカイぞり、オーロラ撮影ツアー、アイススイミングまで、すべて村内のピックアップポイントから出発します。' },
-    { title: 'オーロラ観賞に適したダークスカイ', body: '村から車で15分離れると光害はほぼ消えます。山の北側のキャビンからは最も澄んだ地平線が望めます。' },
-    { title: '夏のマウンテンバイクと白夜', body: '6月から7月にかけて太陽は沈みません。レヴィはゴンドラとトレイルを再開し、ダウンヒルとクロスカントリーのマウンテンバイクが楽しめます。' },
-    { title: 'ワールドカップ・スラロームの開幕', body: '毎年11月、FISアルパインスキー・ワールドカップがLevi Blackで開幕します。シーズン中もっとも早く、もっとも安定した雪質です。' },
+    { title: '車で15分、暗い夜空へ', body: '村から車で15分も走れば、明かりは背後に遠ざかります。たとえばLevin Iglutは、中心部の明かりから約10km離れたフェルの斜面にあります。' },
+    { title: '夏のマウンテンバイクと白夜', body: '5月下旬から7月中旬まで、太陽は沈みません。ゴンドラが動き、ダウンヒルとクロスカントリーのマウンテンバイクコースもあります。' },
+    { title: 'ワールドカップ・スラロームの開幕', body: 'FISアルパインスキー・ワールドカップのスラロームは、Levi Blackのコースでシーズンの幕を開けます。大会の週は宿の需要が高まるので、早めに予約しましょう。' },
   ],
-  whenToGo: `11月から3月がハイシーズンです。安定した積雪、オーロラの夜、そしてサファリの全プログラムが揃います。
-8月下旬から10月にはルスカ（紅葉）と最初のオーロラの機会が、混雑なく訪れます。
-6月から7月は白夜の季節で、24時間の光のもと、また違ったキャビン滞在が楽しめます。`,
-  howToGet: `キッティラ（KTT）へお越しください。ロンドン、パリ、アムステルダム、フランクフルト、チューリッヒ、ヘルシンキから冬季直行便があります。
-レヴィ村までは15km。多くのプレミアムキャビンにはプライベート送迎が含まれます。
-ヘルシンキからはコラリ行き夜行列車と1時間の送迎が、景観を楽しめる代替ルートです。`,
+  whenToGo: `ハイシーズンは12月から3月で、夜はオーロラを見るのに十分な暗さです。ゲレンデは保存しておいた雪を使って10月から順次オープンし、ハスキーサファリは自然の雪が十分に積もると始まります。
+8月下旬から10月は、ルスカ（紅葉）とシーズン最初のオーロラを、混雑を避けて楽しめます。
+太陽が沈まない5月下旬から7月中旬は、キャビンで過ごす休暇もまったく違ったものになります。`,
+  howToGet: `キッティラ（KTT）へ飛びます。ヘルシンキからは通年、冬はロンドン、パリ、アムステルダム、フランクフルト、チューリッヒからも直行便があります。
+レヴィ村は空港から15kmです。バス、タクシー、レンタカーで行けます。
+ヘルシンキから夜行列車でコラリまで行く方法もあります。コラリからレヴィまでは約1時間です。`,
   stayTypes: [
     'オーロラ・ガラスヴィラ。地平線から地平線まで空を見渡せるガラス屋根の寝室。通常2〜4名利用です。',
     '山上のスキーインシャレー。6〜10名利用。専用サウナを備え、屋外ホットタブと装備乾燥室付きが多くあります。',
@@ -496,34 +496,34 @@ const ja: DestinationBody = {
     '村中心部のデザイナーアパートメント。レストランまで徒歩。ラップランド初訪問の方に適しています。',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'フィンランド最長のコースを擁する、より静かな双子のフェル。' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'フィンランド最長のコースがある、より静かなお隣のフェル。' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'UKK国立公園の原野への入り口。' },
     { name: 'Inari', href: '/destinations/inari', blurb: '人里離れた湖、サーミの伝統、深い北方の空。' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: '山上のグラスイグルー。ピーク週は10〜12か月前に予約が埋まります。' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'フェルに建つグラスイグルー。クリスマスと年末年始は、数か月前、ときには1年前に予約する人も多くいます。' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'レヴィ・フェルの斜面に立地。ゴンドラが玄関前に停まり、スキーは中庭から始まります。' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'レヴィの客室とさまざまな広さのアパートメント。全室に専用サウナ、ゲレンデまで約500m。' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'レヴィのタアロヴァーラに建つデザインヴィラ。24時間対応のコンシェルジュがいて、希望すればプライベートシェフも頼めます。' },
     { name: 'レヴィのすべての宿泊施設', href: HOTEL_SEARCH_FOR('ja').levi, sid: 'destination_levi_all_search', note: 'Trip.comでレヴィのホテルとシャレーをまとめて比較できます。' },
   ],
   transport: [
-    { mode: 'plane', label: 'キッティラ空港（KTT）から', detail: 'LHR · CDG · AMS · FRA · ZRH · HEL からの冬季直行便。レヴィ村まで15km / 15分。' },
-    { mode: 'bus', label: 'KTT空港バス', detail: '片道13ユーロ・25分・全便に接続します。' },
-    { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: '村まで25〜35ユーロ。多くのプレミアムキャビンにはプライベート送迎が含まれます。' },
-    { mode: 'train', label: 'コラリ行き夜行列車', detail: 'ヘルシンキ発VR寝台車約90ユーロ、その後1時間の送迎でレヴィへ。冬季の景観を楽しむ代替ルートです。' },
+    { mode: 'plane', label: 'キッティラ空港（KTT）から', detail: 'ヘルシンキからは通年、冬はロンドン、パリ、アムステルダム、フランクフルト、チューリッヒからも直行便があります。レヴィ村までは15km、約15分です。' },
+    { mode: 'bus', label: 'KTT空港バス', detail: '片道13ユーロ、約25分。定期便が到着するたびに、バスが出発します。' },
+    { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: '村まで約55〜90ユーロ。料金は会社によって異なります。送迎が宿泊料金に含まれるかどうかは、宿に確認してください。' },
+    { mode: 'train', label: 'コラリ行き夜行列車', detail: 'フィンランド国鉄（VR）の夜行列車は個室単位の販売で、59ユーロからです。コラリからレヴィまでは約1時間。冬なら、移動そのものが美しい旅になります。' },
   ],
   carRental: {
     href: CARS_FOR('ja').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'キッティラ空港（KTT）で受け取り',
-    blurb: 'レヴィ村まで15分・冬季はスパイクタイヤ標準装備',
+    blurb: 'レヴィ村まで15分 · 冬タイヤ付き',
   },
   dayPlan: [
     { day: '01', title: '到着・くつろぎ・軽く一本', body: '午後にKTT着、村へ送迎、Zero Pointでレンタル受け取り。日没前にやさしいコースを一本滑り、装備と脚を確かめます。' },
-    { day: '02', title: '一日スキー・夜のサウナ', body: 'リフトは9:30運行開始。ゴンドラ頂上のTuikkuで昼食。15:00までに下山し、キャビンでサウナ。就寝前にオーロラアラームを設定します。' },
-    { day: '03', title: 'ハスキーサファリと村のディナー', body: '午前はハスキーファームのサファリ（2週間前に予約）。午後は村を散策。トナカイならKammi-Bar、伝統料理ならSaamen Kammi。晴れた夜はレヴィ山頂からオーロラを観賞。' },
-    { day: '04', title: 'オーロラキャビンの夜・ゆったりした一日', body: '北へ15分走り、最終夜はグラスイグルーで。ゆっくりとした朝、サウナ、そして空を眺めます。翌朝の最も早い便で帰路に。' },
+    { day: '02', title: '一日スキー・夜のサウナ', body: 'リフトは9:30に動き始めます。昼食はレヴィ山頂のTuikkuでとり、15:00までに下りてキャビンでサウナ。寝る前にオーロラアラートを設定しておきましょう。' },
+    { day: '03', title: 'ハスキーサファリと村のディナー', body: '午前はハスキーサファリへ。早めに予約しておきましょう。午後は村で過ごし、夕食はレストランÄmmiläでトナカイ料理を。晴れた夜は、レヴィの山頂でオーロラを待ちます。' },
+    { day: '04', title: 'オーロラキャビンの夜・ゆったりした一日', body: '車で15分のUtsuvaaraへ移動し、最後の夜はグラスイグルーに泊まります。日中はサウナと休息にあて、翌朝の早い便で帰路につきます。' },
   ],
   heroH1: 'レヴィの宿泊',
   seoTitle: 'レヴィの宿泊｜ホテル、キャビン、イグルー',
@@ -531,30 +531,30 @@ const ja: DestinationBody = {
 }
 
 const es: DestinationBody = {
-  tagline: 'Una de las estaciones de esquí más grandes de Finlandia, con restaurantes, safaris y cabañas con aurora a pocos minutos en coche de los remontes.',
-  description: `Levi se encuentra en el municipio de Kittilä, a unos 170 km al norte del Círculo Polar Ártico. De un único remonte en los años sesenta creció hasta convertirse en una de las mayores estaciones de esquí de Finlandia: 44 pistas y 26 remontes alrededor de un centro de pueblo compacto y peatonal.
+  tagline: 'Una de las estaciones de esquí más grandes de Finlandia, con restaurantes, safaris y cabañas para ver auroras a pocos minutos en coche de los remontes.',
+  description: `Levi se encuentra en el municipio de Kittilä, a unos 140 km al norte del Círculo Polar Ártico. De un único remonte en los años sesenta creció hasta convertirse en una de las mayores estaciones de esquí de Finlandia, con 44 pistas, 28 remontes y un centro compacto que se recorre a pie.
 
-Es la puerta de entrada más sencilla al turismo de lujo en Laponia: el aeropuerto de Kittilä queda a 15 minutos, la Copa del Mundo FIS de eslalon abre cada noviembre en Levi Black y las cabañas premium se reparten por el paisaje de fjäll circundante, lo bastante cerca del pueblo para cenar, lo bastante lejos para disfrutar del silencio y observar la aurora bajo un cielo oscuro.`,
+Es una puerta de entrada sencilla al turismo de lujo en Laponia. El aeropuerto de Kittilä queda a 15 minutos, la temporada de eslalon de la Copa del Mundo FIS se abre cada noviembre en Levi Black y las cabañas premium se reparten por el paisaje de fjäll, lo bastante cerca del pueblo para cenar, lo bastante lejos para disfrutar del silencio y ver la aurora bajo un cielo oscuro.`,
   facts: [
-    { label: 'Al norte del Círculo Polar', value: '~170 km' },
+    { label: 'Al norte del Círculo Polar', value: '~140 km' },
     { label: 'Aeropuerto más cercano', value: 'KTT 15 min' },
     { label: 'Pistas', value: '44' },
     { label: 'Eslalon de Copa del Mundo', value: 'Cada noviembre' },
   ],
   highlights: [
     { title: 'Cabañas ski-in en Levitunturi', body: 'Los chalets en las laderas del Levifjäll dan acceso directo a la telecabina y a las largas pistas azules y rojas que rodean la montaña.' },
-    { title: 'Un pueblo a pie con cocinas serias', body: 'El centro reúne restaurantes recomendados por Michelin, menús de degustación de reno y un núcleo denso de cafés, poco habitual en un destino de fjäll.' },
+    { title: 'Un pueblo donde no hace falta coche', body: 'Por el centro se va andando entre restaurantes, cafeterías y tiendas. Levi tiene más de 60 restaurantes.' },
     { title: 'Carta completa de safaris', body: 'Huskys, motonieves, trineos de reno, salidas de fotografía de auroras y baño en hielo parten todos desde puntos de recogida dentro del pueblo.' },
-    { title: 'Zonas de cielo oscuro para auroras', body: 'A 15 minutos en coche del pueblo, la contaminación lumínica cae a casi cero. Las cabañas en la cara norte del fjäll ofrecen el horizonte más limpio.' },
-    { title: 'Bicicleta de montaña y sol de medianoche', body: 'En junio y julio el sol no se pone. Levi reabre telecabinas y senderos para descenso y bicicleta de montaña a campo través.' },
-    { title: 'Apertura del eslalon de Copa del Mundo', body: 'Cada noviembre, la Copa del Mundo FIS de esquí alpino abre temporada en Levi Black, la nieve más temprana y fiable del circuito.' },
+    { title: 'Cielo oscuro a 15 minutos', body: 'A 15 minutos en coche del pueblo, las luces ya quedan atrás. Levin Iglut, por ejemplo, está en la ladera de un fjäll, a unos 10 km de las luces del centro.' },
+    { title: 'Bicicleta de montaña y sol de medianoche', body: 'De finales de mayo a mediados de julio el sol no se pone. La telecabina funciona y hay senderos para bicicleta de montaña, tanto de descenso como a campo través.' },
+    { title: 'Apertura del eslalon de Copa del Mundo', body: 'La temporada de eslalon de la Copa del Mundo FIS de esquí alpino empieza en la pista Levi Black. Durante la semana de competición hay mucha demanda de habitaciones, así que reserve pronto.' },
   ],
-  whenToGo: `Noviembre – marzo es la temporada alta: nieve fiable, noches de aurora y safaris a pleno funcionamiento.
-Finales de agosto – octubre trae la ruska (color otoñal) y las primeras ventanas de aurora sin aglomeraciones.
-Junio – julio es el periodo del sol de medianoche: 24 horas de luz y una manera distinta de vivir las cabañas.`,
-  howToGet: `Vuele a Kittilä (KTT). Vuelos directos invernales desde Londres, París, Ámsterdam, Frankfurt, Zúrich y Helsinki.
-El traslado al pueblo de Levi es de 15 km. La mayoría de las cabañas premium incluye traslado privado.
-Desde Helsinki, el tren nocturno a Kolari y 1 hora de traslado es una alternativa panorámica.`,
+  whenToGo: `De diciembre a marzo es temporada alta, con noches oscuras para ver auroras. Las pistas abren desde octubre con nieve guardada del invierno anterior, y los safaris de huskys empiezan cuando hay suficiente nieve natural.
+Entre finales de agosto y octubre se ven los colores del otoño y las primeras auroras, sin aglomeraciones.
+Desde finales de mayo hasta mediados de julio el sol no se pone, y unas vacaciones en cabaña son algo completamente distinto.`,
+  howToGet: `Vuele a Kittilä (KTT). Hay vuelos desde Helsinki todo el año y, en invierno, también directos desde Londres, París, Ámsterdam, Frankfurt y Zúrich.
+El pueblo de Levi está a 15 km del aeropuerto. Se llega en autobús, en taxi o en coche de alquiler.
+También puede tomar el tren nocturno de Helsinki a Kolari, a cerca de una hora de Levi.`,
   stayTypes: [
     'Villas aurora de cristal, habitaciones con techo de cristal para una vista de horizonte a horizonte, normalmente para 2–4 huéspedes.',
     'Chalets ski-in en el fjäll, para 6–10 huéspedes, sauna privada y, a menudo, jacuzzi exterior y secadero de equipo.',
@@ -562,34 +562,34 @@ Desde Helsinki, el tren nocturno a Kolari y 1 hora de traslado es una alternativ
     'Apartamentos de diseño en el centro del pueblo, restaurantes a pie, ideales para una primera vez en Laponia.',
   ],
   siblings: [
-    { name: 'Ylláş', href: '/destinations/yllas', blurb: 'Fjäll gemelos más tranquilos, con las pistas más largas de Finlandia.' },
+    { name: 'Ylláş', href: '/destinations/yllas', blurb: 'Un vecino más tranquilo, con las pistas más largas de Finlandia.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Puerta de entrada a la naturaleza salvaje del parque nacional UKK.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Lago remoto, herencia sami y cielos del norte profundo.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Iglús de cristal en el fjäll, las semanas punta se reservan con 10–12 meses de antelación.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Iglús de cristal en el fjäll. Para Navidad y Año Nuevo muchos huéspedes reservan con meses de antelación, a veces un año antes.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'En la ladera del fjäll de Levi: el telecabina para en la puerta y se esquía desde el patio.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Habitaciones y apartamentos en Levi, todos con sauna privada, a unos 500 m de las pistas.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Villas de diseño en Taalovaara, Levi, con conserjería 24/7 y chef privado bajo petición.' },
     { name: 'Todos los alojamientos de Levi', href: HOTEL_SEARCH_FOR('es').levi, sid: 'destination_levi_all_search', note: 'Compare todos los hoteles y chalets de Levi en Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Desde el aeropuerto de Kittilä (KTT)', detail: 'Vuelos directos invernales LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min al pueblo de Levi.' },
-    { mode: 'bus', label: 'Autobús del aeropuerto KTT', detail: '13 € ida · 25 min · enlaza con cada vuelo.' },
-    { mode: 'car', label: 'Taxi o traslado reservado', detail: '25–35 € al pueblo. La mayoría de las cabañas premium incluyen traslado privado.' },
-    { mode: 'train', label: 'Tren nocturno a Kolari', detail: 'Coche cama VR desde Helsinki ~90 €, después 1 h de traslado a Levi. Alternativa panorámica en invierno.' },
+    { mode: 'plane', label: 'Desde el aeropuerto de Kittilä (KTT)', detail: 'Vuelos desde Helsinki todo el año y, en invierno, también directos desde Londres, París, Ámsterdam, Frankfurt y Zúrich. El pueblo de Levi está a 15 km, unos 15 minutos.' },
+    { mode: 'bus', label: 'Autobús del aeropuerto KTT', detail: '13 € por trayecto, unos 25 minutos. El autobús sale después de la llegada de cada vuelo regular.' },
+    { mode: 'car', label: 'Taxi o traslado reservado', detail: 'Unos 55–90 € hasta el pueblo, según la compañía. Pregunte en su alojamiento si el traslado está incluido.' },
+    { mode: 'train', label: 'Tren nocturno a Kolari', detail: 'VR vende cabinas enteras en el tren nocturno, desde 59 €. De Kolari a Levi se tarda cerca de una hora. Es una forma bonita de viajar en invierno.' },
   ],
   carRental: {
     href: CARS_FOR('es').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Recogida en el aeropuerto de Kittilä (KTT)',
-    blurb: '15 min del pueblo de Levi · neumáticos con clavos de invierno de serie',
+    blurb: '15 min al pueblo de Levi · neumáticos de invierno incluidos',
   },
   dayPlan: [
     { day: '01', title: 'Llegada · instalación · bajada corta', body: 'Aterrizaje en KTT a media tarde, traslado al pueblo, recogida del material en Zero Point. Una pista fácil antes del ocaso para probar equipo y piernas.' },
-    { day: '02', title: 'Día completo de esquí · sauna nocturna', body: 'Los remontes abren a las 09:30. Comida en Tuikku, en lo alto de la telecabina. De vuelta antes de las 15:00, sauna en la cabaña. Alarma de aurora activada antes de dormir.' },
-    { day: '03', title: 'Safari de huskys + cena en el pueblo', body: 'Safari en la granja de huskys por la mañana (reservar con dos semanas de antelación). Por la tarde, pueblo, Kammi-Bar para reno, Saamen Kammi para cocina tradicional. En noches despejadas, auroras desde la cima de Levi.' },
-    { day: '04', title: 'Noche en cabaña aurora · día tranquilo', body: '15 min hacia el norte hasta un iglú de cristal para la última noche. Mañana lenta, sauna, ojos al cielo. Vuelo de regreso lo más temprano posible al día siguiente.' },
+    { day: '02', title: 'Día completo de esquí · sauna nocturna', body: 'Los remontes abren a las 9:30. Comida en Tuikku, en lo alto de Levi, bajada antes de las 15:00 y sauna en la cabaña. Active una alerta de auroras antes de acostarse.' },
+    { day: '03', title: 'Safari de huskys + cena en el pueblo', body: 'Safari de huskys por la mañana, que conviene reservar con mucha antelación. Tarde en el pueblo y reno para cenar en el restaurante Ämmilä. Si la noche está despejada, busque auroras desde la cima de Levi.' },
+    { day: '04', title: 'Noche en cabaña aurora · día tranquilo', body: 'Conduzca 15 minutos hasta Utsuvaara y pase la última noche en un iglú de cristal. De día, sauna y descanso. A la mañana siguiente, vuelo de vuelta a primera hora.' },
   ],
   heroH1: 'Alojamiento en Levi',
   seoTitle: 'Alojamiento en Levi. Hoteles, cabañas e iglús',
@@ -597,30 +597,30 @@ Desde Helsinki, el tren nocturno a Kolari y 1 hora de traslado es una alternativ
 }
 
 const ptBR: DestinationBody = {
-  tagline: 'Uma das maiores estações de esqui da Finlândia, com restaurantes, safáris e cabanas com aurora a poucos minutos de carro dos teleféricos.',
-  description: `Levi fica no município de Kittilä, cerca de 170 km ao norte do Círculo Polar Ártico. De um único teleférico nos anos 1960, cresceu até se tornar uma das maiores estações de esqui da Finlândia: 44 pistas e 26 teleféricos em torno de um centro de vila compacto, que se percorre a pé.
+  tagline: 'Uma das maiores estações de esqui da Finlândia, com restaurantes, safáris e cabanas para ver a aurora a poucos minutos de carro dos teleféricos.',
+  description: `Levi fica no município de Kittilä, cerca de 140 km ao norte do Círculo Polar Ártico. De um único teleférico nos anos 1960, cresceu até se tornar uma das maiores estações de esqui da Finlândia, com 44 pistas, 28 teleféricos e um centro compacto, que se percorre a pé.
 
-É a porta de entrada mais simples para o turismo de luxo na Lapônia: o aeroporto de Kittilä fica a 15 minutos, a Copa do Mundo FIS de slalom abre a temporada todo novembro em Levi Black e as cabanas premium estão espalhadas pelo entorno dos fjäll, perto o bastante da vila para jantar, longe o bastante para o silêncio e a observação da aurora sob céu escuro.`,
+É uma porta de entrada simples para o turismo de luxo na Lapônia. O aeroporto de Kittilä fica a 15 minutos, a temporada de slalom da Copa do Mundo FIS começa todo novembro na Levi Black e as cabanas premium estão espalhadas pela paisagem dos fjäll, perto o bastante da vila para jantar, longe o bastante para o silêncio e para ver a aurora sob céu escuro.`,
   facts: [
-    { label: 'Ao norte do Círculo Polar', value: '~170 km' },
+    { label: 'Ao norte do Círculo Polar', value: '~140 km' },
     { label: 'Aeroporto mais próximo', value: 'KTT 15 min' },
     { label: 'Pistas', value: '44' },
     { label: 'Slalom da Copa do Mundo', value: 'Todo novembro' },
   ],
   highlights: [
     { title: 'Cabanas ski-in em Levitunturi', body: 'Os chalés nas encostas do Levifjäll dão acesso direto à gôndola e às longas pistas azuis e vermelhas que contornam a montanha.' },
-    { title: 'Uma vila a pé com cozinhas de verdade', body: 'O centro reúne restaurantes recomendados pelo Michelin, menus degustação de rena e um adensado de cafés, raro em um destino de fjäll.' },
+    { title: 'Uma vila onde você não precisa de carro', body: 'No centro, restaurantes, cafés e lojas ficam a uma curta caminhada uns dos outros. Levi tem mais de 60 restaurantes.' },
     { title: 'Cardápio completo de safáris', body: 'Huskies, snowmobiles, trenós puxados por renas, passeios fotográficos de aurora e mergulho em buraco no gelo partem todos de pontos de embarque dentro da vila.' },
-    { title: 'Zonas de céu escuro para aurora', body: '15 minutos de carro fora da vila e a poluição luminosa cai a quase zero. As cabanas na face norte do fjäll oferecem o horizonte mais limpo.' },
-    { title: 'Mountain bike de fjäll e sol da meia-noite', body: 'Em junho e julho o sol não se põe. Levi reabre gôndolas e trilhas para downhill e mountain bike cross-country.' },
-    { title: 'Abertura do slalom da Copa do Mundo', body: 'Todo novembro, a Copa do Mundo FIS de esqui alpino abre em Levi Black, a neve mais cedo e confiável do circuito.' },
+    { title: 'Céu escuro a 15 minutos', body: 'Dirija 15 minutos para fora da vila e as luzes ficam para trás. O Levin Iglut, por exemplo, está na encosta de um fjäll, a cerca de 10 km das luzes do centro.' },
+    { title: 'Mountain bike de fjäll e sol da meia-noite', body: 'Do fim de maio a meados de julho, o sol não se põe. A gôndola funciona, e há trilhas de mountain bike para downhill e cross-country.' },
+    { title: 'Abertura do slalom da Copa do Mundo', body: 'A temporada de slalom da Copa do Mundo FIS de Esqui Alpino começa na pista Levi Black. Na semana das provas os quartos são muito procurados, então reserve cedo.' },
   ],
-  whenToGo: `Novembro a março é a alta temporada: neve garantida, noites de aurora e safáris a pleno vapor.
-Fim de agosto a outubro traz a ruska (folhagem de outono) e as primeiras janelas de aurora sem multidão.
-Junho e julho é a temporada do sol da meia-noite: 24 horas de luz e um outro estilo de férias em cabana.`,
-  howToGet: `Voe até Kittilä (KTT). Voos diretos de inverno saindo de Londres, Paris, Amsterdã, Frankfurt, Zurique e Helsinque.
-O traslado até a vila de Levi é de 15 km. A maioria das cabanas premium inclui traslado privativo.
-De Helsinque, o trem noturno até Kolari + 1 hora de traslado é uma alternativa panorâmica.`,
+  whenToGo: `A alta temporada vai de dezembro a março, com noites escuras para a aurora. As pistas abrem a partir de outubro com neve armazenada, e os safáris de huskies começam assim que há neve natural suficiente.
+Do fim de agosto a outubro, você vê as cores do outono e as primeiras auroras, sem multidão.
+O sol não se põe do fim de maio a meados de julho, e as férias numa cabana ganham um clima completamente diferente.`,
+  howToGet: `Voe até Kittilä (KTT). Há voos de Helsinque o ano todo e, no inverno, também voos diretos de Londres, Paris, Amsterdã, Frankfurt e Zurique.
+A vila de Levi fica a 15 km do aeroporto. Dá para ir de ônibus, táxi ou carro alugado.
+Outra opção é o trem noturno de Helsinque até Kolari, a cerca de uma hora de Levi.`,
   stayTypes: [
     'Vilas aurora de vidro, quartos com teto de vidro para vista de horizonte a horizonte, em geral para 2–4 hóspedes.',
     'Chalés ski-in no fjäll, para 6–10 hóspedes, sauna privativa e, com frequência, hot tub ao ar livre e sala de secagem de equipamentos.',
@@ -628,34 +628,34 @@ De Helsinque, o trem noturno até Kolari + 1 hora de traslado é uma alternativa
     'Apartamentos de design no núcleo da vila, restaurantes a pé, ideais para quem visita a Lapônia pela primeira vez.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Fjäll gêmeos mais silenciosos, com as pistas mais longas da Finlândia.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Vizinha mais tranquila, com as pistas mais longas da Finlândia.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portal para a natureza selvagem do Parque Nacional UKK.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Lago remoto, herança sámi e céus do norte profundo.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Iglus de vidro no fjäll, semanas de pico são reservadas com 10–12 meses de antecedência.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Iglus de vidro no fjäll. Para o Natal e o Ano Novo, muitos hóspedes reservam com meses, às vezes um ano, de antecedência.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Na encosta do fjäll de Levi: o teleférico para na porta e a esquiada começa no pátio.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Quartos e apartamentos em Levi, todos com sauna privativa, a cerca de 500 m das pistas.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Vilas de design em Taalovaara, Levi, com concierge 24 horas e chef particular sob pedido.' },
     { name: 'Todas as hospedagens de Levi', href: HOTEL_SEARCH_FOR('pt-BR').levi, sid: 'destination_levi_all_search', note: 'Compare todos os hotéis e chalés de Levi no Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Do Aeroporto de Kittilä (KTT)', detail: 'Voos diretos de inverno LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min até a vila de Levi.' },
-    { mode: 'bus', label: 'Ônibus do aeroporto KTT', detail: '€13 só ida · 25 min · liga com todos os voos.' },
-    { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: '€25–35 até a vila. A maioria das cabanas premium inclui traslado privativo.' },
-    { mode: 'train', label: 'Trem noturno para Kolari', detail: 'Vagão-leito VR de Helsinque ~€90, depois 1 h de traslado até Levi. Alternativa panorâmica no inverno.' },
+    { mode: 'plane', label: 'Do Aeroporto de Kittilä (KTT)', detail: 'Voos de Helsinque o ano todo e, no inverno, também diretos de Londres, Paris, Amsterdã, Frankfurt e Zurique. A vila de Levi fica a 15 km, cerca de 15 minutos.' },
+    { mode: 'bus', label: 'Ônibus do aeroporto KTT', detail: '€ 13 só ida, cerca de 25 minutos. O ônibus parte depois da chegada de cada voo regular.' },
+    { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: 'Cerca de € 55–90 até a vila, dependendo da empresa. Pergunte à hospedagem se o traslado está incluído.' },
+    { mode: 'train', label: 'Trem noturno para Kolari', detail: 'A VR vende cabines inteiras no trem noturno, a partir de € 59. De Kolari a Levi leva cerca de uma hora. Um jeito bonito de viajar no inverno.' },
   ],
   carRental: {
     href: CARS_FOR('pt-BR').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Retirada no Aeroporto de Kittilä (KTT)',
-    blurb: '15 min da vila de Levi · pneus com cravos de inverno de série',
+    blurb: '15 min até a vila de Levi · pneus de inverno incluídos',
   },
   dayPlan: [
     { day: '01', title: 'Chegada · acomodação · descida curta', body: 'Pouso em KTT no meio da tarde, traslado para a vila, retirada de equipamento na Zero Point. Uma pista fácil antes do pôr do sol para testar equipamento e pernas.' },
-    { day: '02', title: 'Dia inteiro de esqui · sauna à noite', body: 'Os teleféricos abrem às 09:30. Almoço no Tuikku, no topo da gôndola. De volta às 15:00, sauna na cabana. Alarme de aurora ativado antes de dormir.' },
-    { day: '03', title: 'Safári de huskies + jantar na vila', body: 'Safári em fazenda de huskies pela manhã (reserve com duas semanas de antecedência). À tarde, caminhe pela vila, Kammi-Bar para rena, Saamen Kammi para cozinha tradicional. Em noites claras, observe a aurora do topo de Levi.' },
-    { day: '04', title: 'Noite em cabana com aurora · dia leve', body: '15 min ao norte até um iglu de vidro para a última noite. Manhã lenta, sauna, olhos no céu. Voo de volta no horário mais cedo possível no dia seguinte.' },
+    { day: '02', title: 'Dia inteiro de esqui · sauna à noite', body: 'Os teleféricos abrem às 9h30. Almoço no Tuikku, no topo de Levi, descida até as 15h e sauna na cabana. Ative um alerta de aurora antes de dormir.' },
+    { day: '03', title: 'Safári de huskies + jantar na vila', body: 'Safári de huskies pela manhã, que vale reservar com bastante antecedência. Tarde na vila e, no jantar, rena no restaurante Ämmilä. Em noite de céu limpo, procure a aurora do topo de Levi.' },
+    { day: '04', title: 'Noite em cabana com aurora · dia leve', body: 'Dirija 15 minutos até Utsuvaara e passe a última noite num iglu de vidro. Durante o dia, sauna e descanso. Na manhã seguinte, um voo cedo para casa.' },
   ],
   heroH1: 'Hospedagem em Levi',
   seoTitle: 'Hospedagem em Levi. Hotéis, cabanas e iglus',
@@ -664,29 +664,29 @@ De Helsinque, o trem noturno até Kolari + 1 hora de traslado é uma alternativa
 
 const zhCN: DestinationBody = {
   tagline: '芬蘭數一數二的滑雪度假區，餐廳、雪地探險和極光小屋距纜車僅數分鐘車程。',
-  description: `萊維位於基蒂萊市，大約在北極圈以北170公里。從1960年代的一部纜車起步，如今已發展為芬蘭數一數二的大型滑雪度假區，擁有44條雪道、26部纜車，以及一個緊湊、可步行的村莊中心。
+  description: `萊維位於基蒂萊，大約在北極圈以北140公里。從1960年代的一部纜車起步，如今已發展為芬蘭數一數二的大型滑雪度假區，擁有44條雪道和28部纜車，村中心小巧，步行就能逛遍。
 
-這裡是進入拉普蘭高檔旅行最便捷的入口：基蒂萊機場15分鐘可達，FIS世界盃迴轉賽每年11月在Levi Black揭幕，周圍山地散佈著高檔小屋。離村中心近得可以前去用晚餐，遠得足以享受寂靜與暗空中的極光。`,
+想體驗拉普蘭的高檔旅行，從這裡開始很方便。基蒂萊機場15分鐘可達，FIS世界盃迴轉賽每年11月在Levi Black揭幕，周圍山地散佈著高檔小屋，離村中心近得可以去吃晚餐，又遠得足以享受寧靜與暗空中的極光。`,
   facts: [
-    { label: '北極圈以北', value: '約170公里' },
+    { label: '北極圈以北', value: '約140公里' },
     { label: '最近機場', value: 'KTT 15分鐘' },
     { label: '雪道', value: '44條' },
     { label: '世界盃迴轉賽', value: '每年11月' },
   ],
   highlights: [
     { title: 'Levitunturi山上的滑入式小屋', body: 'Levifell山坡上的木屋可直接通往纜車，以及環山的長距離藍、紅色雪道。' },
-    { title: '可步行村莊與認真做菜的廚房', body: '中心擁有米其林推薦餐廳、馴鹿試味菜單，以及緊湊的咖啡館群落。這在山地度假區並不常見。' },
+    { title: '沒有車也方便的村莊', body: '村中心的餐廳、咖啡館和商店彼此都在步行距離內。萊維有60多家餐廳。' },
     { title: '完整的探險項目', body: '哈士奇、雪上摩托車、馴鹿雪橇、極光攝影團和冰洞游泳，全部從村內接送點出發。' },
-    { title: '極光暗空區', body: '從村中心驅車15分鐘，光汙染幾乎降至零。山北側的小屋擁有最清晰的地平線視野。' },
-    { title: '夏季登山車與午夜陽光', body: '六七月份太陽不落。萊維重新開放纜車和步道，提供速降和越野登山車。' },
-    { title: '世界盃迴轉賽揭幕', body: '每年11月，FIS高山滑雪世界盃在Levi Black揭幕。巡迴賽中最早、最穩定的雪況。' },
+    { title: '15分鐘車程外的黑暗夜空', body: '從村裡開車15分鐘，燈光就被拋在身後。以Levin Iglut為例，它位於山坡上，距離村中心的燈光約10公里。' },
+    { title: '夏季登山車與午夜陽光', body: '5月下旬至7月中旬，太陽不會落下。纜車仍然運行，也有下坡與越野登山車路線。' },
+    { title: '世界盃迴轉賽揭幕', body: 'FIS高山滑雪世界盃的迴轉賽季在Levi Black雪道揭開序幕。比賽週住宿需求很高，請提早預訂。' },
   ],
-  whenToGo: `11月至3月為旺季：雪況穩定、極光夜色，以及全套探險項目。
-8月底至10月迎來ruska（秋色）與首批不擁擠的極光觀賞時段。
-6月至7月是午夜陽光季：24小時光照，帶來另一種小屋度假體驗。`,
-  howToGet: `飛往基蒂萊(KTT)。冬季有倫敦、巴黎、阿姆斯特丹、法蘭克福、蘇黎世和赫爾辛基直飛航班。
-到萊維村為15公里。大多數高檔小屋包含私人接送。
-從赫爾辛基出發，夜班火車至Kolari再加1小時接送是風景優美的備選方案。`,
+  whenToGo: `12月至3月是旺季，夜晚夠暗，適合看極光。雪道從10月起利用儲存的雪陸續開放，哈士奇探險則要等天然積雪足夠後才開始。
+8月下旬至10月可以欣賞ruska（秋色）和入秋後的第一批極光，又能避開人潮。
+到了5月下旬至7月中旬，太陽整天不落，小屋假期的感覺完全不同。`,
+  howToGet: `搭機前往基蒂萊（KTT）。赫爾辛基全年都有航班，冬季還有倫敦、巴黎、阿姆斯特丹、法蘭克福和蘇黎世的直飛航班。
+萊維村距機場15公里，可搭巴士、計程車或租車前往。
+也可以從赫爾辛基搭夜車到Kolari，從那裡到萊維約1小時。`,
   stayTypes: [
     '極光玻璃別墅。玻璃屋頂臥室，提供地平線到地平線的天空視野，通常入住2–4人。',
     '山間滑入式木屋。入住6–10人，配私人桑拿，常有戶外熱水浴缸和裝備烘乾室。',
@@ -694,34 +694,34 @@ const zhCN: DestinationBody = {
     '村中心設計師公寓。步行可達餐廳，適合首次造訪拉普蘭的旅客。',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: '更寧靜的姊妹雙峰，擁有芬蘭最長的雪道。' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: '更安靜的鄰居，擁有芬蘭最長的雪道。' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'UKK國家公園荒野的入口。' },
     { name: 'Inari', href: '/destinations/inari', blurb: '偏遠湖泊、薩米傳統與深遠的北方天空。' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: '山上的玻璃屋。旺季週次需提前10–12個月預訂。' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: '山上的玻璃屋。聖誕節和新年期間，許多客人會提前數月、有時甚至一年預訂。' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: '坐落於萊維山坡，纜車停在門前，從院子即可滑雪出發。' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: '萊維的客房與各種戶型公寓，均配私人桑拿，距雪道約500米。' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: '萊維塔洛瓦拉的設計別墅，提供24小時禮賓服務，也可應要求安排私人主廚。' },
     { name: '萊維所有住宿', href: HOTEL_SEARCH_FOR('zh-CN').levi, sid: 'destination_levi_all_search', note: '在Trip.com比較萊維所有飯店與木屋。' },
   ],
   transport: [
-    { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '冬季直飛LHR · CDG · AMS · FRA · ZRH · HEL。距萊維村15公里 / 15分鐘。' },
-    { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元 · 25分鐘 · 每趟航班均有銜接。' },
-    { mode: 'car', label: '計程車或預訂接送', detail: '到村中心25–35歐元。大多數高檔小屋含私人接送。' },
-    { mode: 'train', label: '至Kolari的夜班列車', detail: '從赫爾辛基出發的VR臥鋪車約90歐元，再換乘1小時抵達萊維。冬季風景優美的備選。' },
+    { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '全年都有航班從赫爾辛基飛來，冬季還可從倫敦、巴黎、阿姆斯特丹、法蘭克福和蘇黎世直飛。距萊維村15公里，約15分鐘。' },
+    { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元，約25分鐘。每班定期航班抵達後，巴士才會發車。' },
+    { mode: 'car', label: '計程車或預訂接送', detail: '到村裡約55–90歐元，各家公司價格不同。可以向住宿詢問是否包含接送。' },
+    { mode: 'train', label: '至Kolari的夜班列車', detail: '芬蘭國鐵（VR）的夜車以整間臥鋪包廂出售，59歐元起。從Kolari到萊維約1小時。冬季搭火車前往，是很美的旅行方式。' },
   ],
   carRental: {
     href: CARS_FOR('zh-CN').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: '基蒂萊機場(KTT)取車',
-    blurb: '距萊維村15分鐘 · 冬季標配防滑釘胎',
+    blurb: '距萊維村15分鐘 · 含冬季輪胎',
   },
   dayPlan: [
     { day: '01', title: '抵達 · 安頓 · 短滑一段', body: '下午抵達KTT，接送至村，Zero Point領取裝備。日落前滑一條簡單雪道，檢查裝備與狀態。' },
-    { day: '02', title: '全天滑雪 · 夜晚桑拿', body: '纜車9:30開放。纜車頂的Tuikku享用午餐。15:00前下山，在小屋桑拿。睡前開啟極光警報。' },
-    { day: '03', title: '哈士奇探險 + 村中晚餐', body: '上午前往哈士奇農場探險（提前兩週預訂）。下午漫步村中。Kammi-Bar吃馴鹿，Saamen Kammi品傳統菜。晴朗的夜晚，可從萊維山頂觀賞極光。' },
-    { day: '04', title: '極光小屋夜 · 悠閒一日', body: '向北驅車15分鐘，最後一晚入住玻璃屋。悠閒早晨，桑拿，仰望天空。次日儘早搭機返程。' },
+    { day: '02', title: '全天滑雪 · 夜晚桑拿', body: '纜車9:30開放。在萊維山頂的Tuikku吃午餐，15:00前下山，再回小屋享受桑拿。睡前別忘了設定極光警報。' },
+    { day: '03', title: '哈士奇探險 + 村中晚餐', body: '上午參加哈士奇探險，記得及早預訂。下午在村裡度過，晚餐到Ämmilä餐廳吃馴鹿料理。晴朗的夜晚，可以到萊維山頂守候極光。' },
+    { day: '04', title: '極光小屋夜 · 悠閒一日', body: '開車15分鐘到Utsuvaara，最後一晚住進玻璃屋。白天享受桑拿、好好休息，隔天早上搭早班機返家。' },
   ],
   heroH1: '萊維住宿',
   seoTitle: '萊維住宿，飯店、小木屋與極光玻璃屋',
@@ -730,29 +730,29 @@ const zhCN: DestinationBody = {
 
 const sv: DestinationBody = {
   tagline: 'En av Finlands största skidorter, med restauranger, safarier och norrskensstugor en kort bilresa från liftarna.',
-  description: `Levi ligger i Kittilä kommun, omkring 170 km norr om polcirkeln. Från en enda lift på 1960-talet har orten vuxit till en av Finlands största skidorter: 44 nedfarter och 26 liftar, med ett kompakt bycentrum som går att gå runt i.
+  description: `Levi ligger i Kittilä kommun, omkring 140 km norr om polcirkeln. Från en enda lift på 1960-talet har orten vuxit till en av Finlands största skidorter, med 44 nedfarter, 28 liftar och ett kompakt centrum där allt ligger på gångavstånd.
 
-Det är den enklaste vägen in i Lapplands lyxresande: Kittilä flygplats ligger 15 minuter bort, FIS-världscupens slalom öppnar säsongen varje november på Levi Black, och premiumstugorna ligger utspridda i fjällandskapet runtom, nära nog byn för en middag, långt nog bort för tystnad och norrsken under mörk himmel.`,
+Levi är en enkel väg in i Lapplands lyxresande. Kittilä flygplats ligger 15 minuter bort, FIS-världscupens slalom öppnar säsongen varje november på Levi Black, och premiumstugorna ligger utspridda i fjällandskapet runtom, nära nog byn för en middag, långt nog bort för tystnad och norrsken under mörk himmel.`,
   facts: [
-    { label: 'Norr om polcirkeln', value: 'ca 170 km' },
+    { label: 'Norr om polcirkeln', value: 'ca 140 km' },
     { label: 'Närmaste flygplats', value: 'KTT 15 min' },
     { label: 'Nedfarter', value: '44' },
     { label: 'Slalom i världscupen', value: 'Varje november' },
   ],
   highlights: [
     { title: 'Ski in-stugor på Levitunturi', body: 'Stugorna på Levifjällets sidor ger direkt tillgång till gondolen och till de långa blå och röda nedfarterna som ringar in fjället.' },
-    { title: 'En by du går runt i, med kök att räkna med', body: 'I centrum finns Michelin-rekommenderade restauranger, avsmakningsmenyer på ren och ett tätt kluster av kaféer, ovanligt för en fjälldestination.' },
+    { title: 'En by där du inte behöver bil', body: 'I centrum ligger restauranger, kaféer och butiker på gångavstånd från varandra. Levi har över 60 restauranger.' },
     { title: 'Hela safariutbudet', body: 'Hundspann, snöskotrar, renslädar, fototurer efter norrsken och bad i isvak startar alla från upphämtningsplatser inne i byn.' },
-    { title: 'Mörka zoner för norrsken', body: 'Kör 15 minuter ut från byn och ljusföroreningarna faller till nästan noll. Stugorna på fjällets norra sida har den renaste horisonten.' },
-    { title: 'Fjällcykling på sommaren och midnattssol', body: 'I juni och juli går solen inte ner. Levi öppnar gondoler och leder för downhill och cross country på mountainbike.' },
-    { title: 'Världscupens slalompremiär', body: 'Varje november inleds FIS alpina världscup på Levi Black, den tidigaste och mest pålitliga snön i hela cupen.' },
+    { title: 'Mörk himmel 15 minuter bort', body: 'Kör 15 minuter ut från byn, så har du ljusen bakom dig. Levin Iglut ligger till exempel på en fjällsluttning, omkring 10 km från ljusen i centrum.' },
+    { title: 'Fjällcykling på sommaren och midnattssol', body: 'Från slutet av maj till mitten av juli går solen inte ner. Gondolen är i gång, och det finns leder för både downhill och cross country på mountainbike.' },
+    { title: 'Världscupens slalompremiär', body: 'Slalomsäsongen i FIS alpina världscup börjar på Levi Black. Under tävlingsveckan är efterfrågan på rum stor, så boka tidigt.' },
   ],
-  whenToGo: `November–mars är högsäsong: pålitlig snö, norrskensnätter och full safarisäsong.
-Slutet av augusti–oktober ger ruska (höstfärgerna) och de första norrskensfönstren utan trängsel.
-Juni–juli är midnattssolens tid: ljus dygnet runt och en annan sorts stugsemester.`,
-  howToGet: `Flyg till Kittilä (KTT). Direkta vinterlinjer från London, Paris, Amsterdam, Frankfurt, Zürich och Helsingfors.
-Till Levi by är det 15 km. De flesta premiumstugor inkluderar privat transfer.
-Från Helsingfors är nattåg till Kolari plus en timmes transfer ett vackert alternativ.`,
+  whenToGo: `Högsäsong är det från december till mars, och då är nätterna mörka nog för norrsken. Från oktober öppnar de första backarna på sparad snö, och hundspannssafarierna börjar när det finns tillräckligt med natursnö.
+Från slutet av augusti till oktober ser du höstfärgerna och säsongens första norrsken, utan trängsel.
+Mellan slutet av maj och mitten av juli går solen inte ner, och stugsemestern blir en helt annan upplevelse.`,
+  howToGet: `Flyg till Kittilä (KTT). Från Helsingfors går det flyg året runt, och på vintern även direkt från London, Paris, Amsterdam, Frankfurt och Zürich.
+Levi by ligger 15 km från flygplatsen. Du tar dig dit med buss, taxi eller hyrbil.
+Du kan också ta nattåget från Helsingfors till Kolari, ungefär en timme från Levi.`,
   stayTypes: [
     'Norrskensvillor i glas, sovrum med glastak för utsikt från horisont till horisont, oftast för 2–4 gäster.',
     'Ski in-stugor på fjället, 6–10 gäster, egen bastu, ofta med badtunna utomhus och torkrum för utrustningen.',
@@ -760,34 +760,34 @@ Från Helsingfors är nattåg till Kolari plus en timmes transfer ett vackert al
     'Designlägenheter i bykärnan, gångavstånd till restaurangerna, bra för dig som besöker Lappland första gången.',
   ],
   siblings: [
-    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Lugnare tvillingfjäll med Finlands längsta nedfarter.' },
+    { name: 'Ylläs', href: '/destinations/yllas', blurb: 'En lugnare granne med Finlands längsta nedfarter.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Porten till vildmarken i UKK nationalpark.' },
     { name: 'Inari', href: '/destinations/inari', blurb: 'Avlägsen sjö, samiskt arv och den djupa nordens himmel.' },
   ],
   anchorProperties: [
-    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glasigloor på fjället, högsäsongsveckorna bokas 10–12 månader i förväg.' },
+    { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glasigloor på fjället. Till jul och nyår bokar många gäster flera månader i förväg, ibland ett år.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'I Levifjällets sluttning: gondolen stannar vid dörren och skidåkningen börjar på gården.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Rum och lägenheter i Levi, alla med egen bastu, cirka 500 m från backarna.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designvillor i Taalovaara i Levi, med concierge dygnet runt och privatkock på begäran.' },
     { name: 'Alla boenden i Levi', href: HOTEL_SEARCH_FOR('sv').levi, sid: 'destination_levi_all_search', note: 'Jämför hotell och stugor i Levi på Sembo.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Från Kittilä flygplats (KTT)', detail: 'Direkta vinterflyg LHR · CDG · AMS · FRA · ZRH · HEL. 15 km / 15 min till Levi by.' },
-    { mode: 'bus', label: 'Flygbussen från KTT', detail: '13 € enkel resa · 25 min · möter varje flyg.' },
-    { mode: 'car', label: 'Taxi eller förbokad transfer', detail: '25–35 € till byn. De flesta premiumstugor inkluderar privat transfer.' },
-    { mode: 'train', label: 'Nattåg till Kolari', detail: 'VR:s sovvagn från Helsingfors ca 90 €, sedan 1 h transfer till Levi. Vackert alternativ på vintern.' },
+    { mode: 'plane', label: 'Från Kittilä flygplats (KTT)', detail: 'Flyg från Helsingfors året runt, på vintern även direkt från London, Paris, Amsterdam, Frankfurt och Zürich. Till Levi by är det 15 km, ungefär 15 minuter.' },
+    { mode: 'bus', label: 'Flygbussen från KTT', detail: '13 € enkel resa, ungefär 25 minuter. Bussen går efter varje ankommande reguljärflyg.' },
+    { mode: 'car', label: 'Taxi eller förbokad transfer', detail: 'Cirka 55–90 € till byn, beroende på bolag. Fråga ditt boende om transfer ingår.' },
+    { mode: 'train', label: 'Nattåg till Kolari', detail: 'VR säljer hela sovkupéer på nattåget, från 59 €. Från Kolari är det ungefär en timme till Levi. Ett vackert sätt att resa på vintern.' },
   ],
   carRental: {
     href: CARS_FOR('sv').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Upphämtning på Kittilä flygplats (KTT)',
-    blurb: '15 min från Levi by · dubbdäck som standard på vintern',
+    blurb: '15 min till Levi by · vinterdäck ingår',
   },
   dayPlan: [
     { day: '01', title: 'Ankomst · landa in · en kort tur', body: 'Landning på KTT tidig eftermiddag, transfer till byn, hämta hyrutrustning på Zero Point. En lätt nedfart innan solnedgången för att testa utrustning och ben.' },
-    { day: '02', title: 'Full skiddag · bastu på kvällen', body: 'Liftarna öppnar 09:30. Lunch på Tuikku högst upp vid gondolen. Nere vid 15:00, bastu i stugan. Norrskenslarmet på innan du somnar.' },
-    { day: '03', title: 'Hundspannssafari + middag i byn', body: 'Safari på huskygård på morgonen (boka 2 veckor i förväg). Promenad i byn på eftermiddagen, Kammi-Bar för ren, Saamen Kammi för det traditionella. En klar kväll spanar du efter norrsken från Levitoppen.' },
-    { day: '04', title: 'Natt i norrskensstuga · en lugn dag', body: 'Kör 15 min norrut till en glasigloo för sista natten. Långsam morgon, bastu, titta på himlen. Tidigast möjliga flyg hem nästa morgon.' },
+    { day: '02', title: 'Full skiddag · bastu på kvällen', body: 'Liftarna öppnar kl. 9.30. Lunch på Tuikku uppe på Levitoppen, nere igen till kl. 15 och sedan bastu i stugan. Slå på ett norrskenslarm innan du går och lägger dig.' },
+    { day: '03', title: 'Hundspannssafari + middag i byn', body: 'Hundspannssafari på morgonen, boka den i god tid. Eftermiddagen tillbringar du i byn, och till middag blir det ren på restaurang Ämmilä. En klar natt kan du spana efter norrsken från Levitoppen.' },
+    { day: '04', title: 'Natt i norrskensstuga · en lugn dag', body: 'Kör 15 minuter till Utsuvaara och tillbringa den sista natten i en glasigloo. Bastu och vila under dagen, sedan ett tidigt flyg hem nästa morgon.' },
   ],
   heroH1: 'Boende i Levi',
   seoTitle: 'Boende i Levi. Hotell, stugor och igloor',

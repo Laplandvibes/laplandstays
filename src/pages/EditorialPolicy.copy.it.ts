@@ -14,14 +14,14 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Il prezzo del servizio di prenotazione",
-        "body": "Non pubblichiamo prezzi a notte nostri. Ogni prezzo che vede arriva dalla struttura o dal nostro partner di prenotazione per le date che sceglie, perché un prezzo copiato in un articolo è vecchio dopo una settimana."
+        "body": "Non pubblichiamo nostri prezzi a notte. Ogni prezzo che vede arriva dalla struttura o dal nostro partner di prenotazione per le date che sceglie, perché un prezzo copiato in un articolo è vecchio dopo una settimana."
       },
       {
         "title": "Strutture per nome",
         "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim e Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels e Harriniva. Diciamo sempre di quale posto si tratta, invece di scrivere solo «uno chalet di lusso»."
       },
       {
-        "title": "Non decide la commissione",
+        "title": "La commissione non decide",
         "body": "Riceviamo una commissione sulle prenotazioni fatte dai nostri link partner. I partner sono Sembo e Trip.com per gli hotel, Lomarengas per gli chalet, DiscoverCars per le auto a noleggio e GetYourGuide per le escursioni. Consigliamo anche aziende che non ci pagano nulla. Il treno notturno di VR, per esempio, è nella nostra pagina sui trasporti perché va bene per molte famiglie."
       },
       {
@@ -75,7 +75,7 @@ const copy: PageCopy = {
     "reviewerBody2": "di norma rispondiamo in giornata.",
     "corrEyebrow": "Se qualcosa non torna",
     "corrH2": "Procedura di correzione",
-    "corrP1": "Le informazioni di viaggio cambiano. I prezzi si muovono, alcune strutture chiudono e alcune rotte aeree finiscono. Quando qualcosa non è più vero, vogliamo saperlo prima che rovini il viaggio a qualcuno.",
+    "corrP1": "Le informazioni di viaggio cambiano. I prezzi salgono e scendono, alcune strutture chiudono e alcune rotte aeree finiscono. Quando qualcosa non è più vero, vogliamo saperlo prima che rovini il viaggio a qualcuno.",
     "corrP2Pre": "Invii l'indirizzo della pagina e la riga sbagliata a ",
     "corrP2Mid": ". Un prezzo errato lo correggiamo in giornata, gli altri errori entro 1–3 giorni.",
     "corrP3": "In fondo a ogni pagina è indicato il mese dell'ultimo controllo.",

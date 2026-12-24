@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: 'Igloo di vetro',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: 'Trova igloo di vetro',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Hotel di neve e ghiaccio',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Trova hotel di neve',
     },
     {
       name: 'Lodge nella natura selvaggia',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: 'Trova lodge',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: 'Consiglio di prenotazione.',
-    pre: 'Gli igloo di vetro di Kakslauttanen e Levin Iglut si esauriscono con ',
-    strong: '8–12 mesi di anticipo',
-    post: " per l'alta stagione dell'aurora (novembre – marzo). Se uno di questi è il fulcro del viaggio, lo prenoti per primo e costruisca il resto dell'itinerario attorno a quella data.",
+    pre: 'Le settimane più richieste di Kakslauttanen e Levin Iglut ',
+    strong: 'si riempiono per prime',
+    post: ". Se vuole un igloo in inverno, lo prenoti prima del resto del viaggio.",
   },
 }
 

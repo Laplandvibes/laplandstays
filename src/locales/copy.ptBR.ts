@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Dicas de parceiros', body: 'Destacamos as ofertas de temporada dos nossos parceiros quando elas existem.' },
     ],
   },
-  footerEditorialNote: 'Mantido de forma independente pela empresa finlandesa LaPeso Oy · última revisão em dezembro de 2026 · recebemos comissão de afiliados em algumas reservas, mas isso nunca define quais imóveis recomendamos.',
+  footerEditorialNote: 'Mantido de forma independente pela empresa finlandesa LaPeso Oy · última revisão em dezembro de 2026 · recebemos comissão de afiliados em algumas reservas, mas isso nunca define quais hospedagens recomendamos.',
   footerExtraLegal: { editorialPolicy: 'Política editorial', about: 'Sobre' },
 }
 

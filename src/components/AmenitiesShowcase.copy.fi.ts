@@ -10,15 +10,15 @@ const copy: Copy = {
     items: [
       {
         title: 'Oma sauna',
-        body: 'Mökeissä ja huviloissa on lähes aina oma sauna, rannalla usein puulämmitteinen ja huoneistoissa sähkökiuas. Monesta rantamökistä pääsee lauteilta suoraan avantoon.',
+        body: 'Mökeissä ja huviloissa on lähes aina oma sauna, rannalla usein puulämmitteinen ja huoneistoissa sähköllä lämpiävä. Monesta rantamökistä pääsee lauteilta suoraan avantoon.',
         lookForIn: 'Rantamökit ja rinneasunnot. Hotellihuoneissa oma sauna on harvinaisempi.',
         exampleNames: ['Rantamökit', 'Wilderness Hotel Nellim'],
       },
       {
         title: 'Revontulihälytys',
-        body: 'Hotelli herättää sinut, kun taivas on selkeä ja revontulet näkyvät. Sinun ei tarvitse asentaa mitään eikä valvoa.',
-        lookForIn: 'Kakslauttanen, Aurora Village Ivalo, Star Arctic, Levin Iglut ja Apukka Resort.',
-        exampleNames: ['Kakslauttanen Arctic Resort', 'Aurora Village Ivalo'],
+        body: 'Osassa kohteista huoneessa on hälytin, osassa tieto tulee puhelimen sovellukseen. Kysy varatessasi, miten hälytys toimii.',
+        lookForIn: 'Arctic SnowHotelin lasi-iglut, Santa’s Igloos Arctic Circle ja Aurora Village Ivalo.',
+        exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'],
       },
       {
         title: 'Oikea takka',
@@ -34,8 +34,8 @@ const copy: Copy = {
       },
       {
         title: 'Ulkopalju',
-        body: 'Vesi on 40-asteista, ilma parikymmentä pakkasella ja revontulet yläpuolella. Kysy varatessasi, lämmitetäänkö palju valmiiksi ennen saapumista.',
-        lookForIn: 'Monet rinneasunnot ja rantamökit sekä osa erämaahotelleista. Varaussivulla etsi sanaa palju.',
+        body: 'Vesi on 40-asteista, ulkona on parikymmentä astetta pakkasta ja revontulet näkyvät pään yläpuolella. Kysy varatessasi, lämmitetäänkö palju valmiiksi ennen saapumista.',
+        lookForIn: 'Monet rinneasunnot ja rantamökit sekä osa erämaahotelleista. Etsi varaussivulta sanaa palju.',
         exampleNames: ['Levin rinneasunnot', 'Apukka Resort'],
       },
       {

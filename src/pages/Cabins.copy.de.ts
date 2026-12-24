@@ -37,7 +37,7 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Wo wir zuerst suchen',
     partnerH2: 'Hüttensuche bei Lomarengas',
-    partnerBody: 'Lomarengas ist eine finnische Ferienhaus-Agentur mit über 8 000 gelisteten Ferienunterkünften im ganzen Land, von Ski-Chalets an den Pisten von Levi bis zu Seehütten im hohen Norden. Die Inserate zeigen Fotos, genaue Lagen und wochenweise Preise, und bei jeder Hütte steht, was im Preis enthalten ist.',
+    partnerBody: 'Lomarengas ist eine finnische Ferienhaus-Agentur mit über 4 400 gelisteten Ferienunterkünften im ganzen Land, von Ski-Chalets an den Pisten von Levi bis zu Seehütten im hohen Norden. Die Inserate zeigen Fotos, genaue Lagen und wochenweise Preise, und bei jeder Hütte steht, was im Preis enthalten ist.',
     partnerNote: 'Die Links unten führen zu lomarengas.fi, wo Suche, Preise und Buchung über Lomarengas laufen. Wenn Sie über diese Links buchen, erhält LaplandStays eine feste Provision, ohne Mehrkosten für Sie.',
     partnerCta: 'Lappland-Hütten ansehen',
 
@@ -52,7 +52,7 @@ const copy: PageCopy = {
         bullets: [
           'Ideal für: Erstbesucher und Gruppen, die Restaurants und Nachtleben nahe der Hütte möchten',
           'Dorfservices in Gehweite der nächstgelegenen Hüttengebiete',
-          'Der Flughafen Kittilä liegt etwa 15 Minuten entfernt, der einfachste Transfer in Lappland',
+          'Der Flughafen Kittilä liegt etwa 15 Minuten entfernt, der kürzeste Transfer dieser vier Orte',
         ],
         note: '',
         cta: 'Levi-Hütten · Lomarengas',
@@ -71,11 +71,11 @@ const copy: PageCopy = {
       },
       {
         name: 'Ruka',
-        tagline: 'Das Arbeitstier der frühen Saison',
+        tagline: 'Die Saison beginnt im Oktober',
         body: 'Ruka öffnet im Oktober, und der Skibetrieb läuft bis in den Mai, eine der längsten Saisons Finnlands, und das kompakte Pistendorf hält alles beieinander. Unterhalb des Fjälls ist die Seenlandschaft von Kuusamo klassisches Hüttengelände, mit dem Nationalpark Oulanka und dem Wanderweg Karhunkierros in der Nähe für die skifreien Tage.',
         bullets: [
           'Ideal für: Skifahren früh und spät in der Saison, Ruska-Herbstwanderungen, Angler',
-          'Der Flughafen Kuusamo liegt etwa 25 Minuten von den Pisten entfernt',
+          'Der Flughafen Kuusamo liegt etwa 30 Minuten von den Pisten entfernt',
           'Sehr große Auswahl an Seehütten im ländlichen Umland von Kuusamo',
         ],
         note: 'Genau genommen liegt Ruka in Kuusamo, knapp südlich der Verwaltungsgrenze Lapplands. Den Schnee scheint das nicht zu stören, und die Hüttengäste auch nicht.',
@@ -84,10 +84,10 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'Die Polarlicht-Basis im hohen Norden',
-        body: 'Das nördlichste der großen vier, auf etwa 68° N, und damit unter dem Polarlichtoval: In einer klaren Nacht stehen die Chancen hier schlicht besser. Das Dorf ist kompakt, dahinter beginnt der Nationalpark Urho Kekkonen, und die Fjälls ziehen sich hundert Kilometer nach Osten, ohne dass etwas Menschengemachtes in Sicht wäre.',
+        body: 'Das nördlichste der vier Ziele, auf etwa 68° N. Polarlichter zeigen sich etwa in jeder zweiten klaren Nacht, so oft wie in Levi und Ylläs und rund doppelt so oft wie in Kuusamo. Das Dorf ist kompakt, und gleich dahinter beginnt der Urho-Kekkonen-Nationalpark. Nach Osten ziehen sich die Fjälls über Dutzende Kilometer, ohne eine einzige Straße.',
         bullets: [
           'Ideal für: Polarlichtjäger, Schneeschuh- und Wildnisfreunde, Wiederkehrer',
-          'Der Flughafen Ivalo liegt etwa 30 Minuten entfernt',
+          'Der Flughafen Ivalo liegt etwa 25 Minuten entfernt',
           'Der Gipfel Kaunispää und Finnlands längste Rodelbahn liegen direkt oberhalb des Dorfes',
         ],
         note: '',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'Wann Sie Ihre Hüttenwoche nehmen sollten',
     seasonLead: 'Für ein Mökki gibt es keine falsche Jahreszeit, nur verschiedene:',
     seasons: [
-      { period: 'Dezember bis März', body: 'Voller Winter: Pisten offen, Loipen gespurt, die Polarlichtsaison auf ihrem Höhepunkt. Die stärkste Nachfrage nach Hütten, je früher Sie buchen, desto besser die Auswahl.' },
+      { period: 'Dezember bis März', body: 'Tiefer Winter. Im Dezember öffnen Pisten und Loipen noch je nach Schneelage, und die Nächte sind dunkel genug für Polarlichter. Hütten sind stark gefragt, buchen Sie also früh, wenn Sie die Wahl haben möchten.' },
       { period: 'April', body: 'Frühjahrsski: lange Tage, fester Schnee, Sonnenbrillenwetter auf der Terrasse. Einheimische nennen es das bestgehütete Geheimnis des Skijahres.' },
       { period: 'Juni bis August', body: 'Langes Sommerlicht: Wandern, Angeln und Schwimmen vom Hüttensteg. Die Mitternachtssonne hält bis Mitte Juli, und die Abende bleiben bis weit in den August hell. Hütten am See zeigen sich von ihrer besten Seite.' },
       { period: 'September bis Oktober', body: 'Ruska, die herbstliche Farbsaison: Die Fjälls färben sich rot und golden, die Luft ist klar, und die ersten Polarlichter kehren an den dunklen Himmel zurück.' },

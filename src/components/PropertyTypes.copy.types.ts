@@ -30,12 +30,12 @@ export const en = {
       {
         title: 'Ski-in Chalets & Lapland Hotels',
         short: 'Wake up on the slope.',
-        body: 'Ski-in chalets and Lapland Hotels apartments on Levi, Ylläs and Pyhä: step out of the door, click in, go. Walkable restaurants, full safari pickups.',
+        body: 'Cabins and apartments at the Levi, Ylläs and Pyhä ski resorts. From some of them you ski straight onto the slope, and restaurants are close by.',
       },
       {
         title: 'Arctic Treehouses & Designer Lodges',
         short: 'Quiet luxury in the wilderness.',
-        body: 'Luxury Lapland accommodation with architectural conviction: Arctic TreeHouse Hotel, Muotka Wilderness Lodge and Nellim. Clean lines, warm wood, panoramic fell views.',
+        body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka and Wilderness Hotel Nellim were designed around the landscape. Plenty of wood, big windows and forest all around.',
       },
     ],
   }

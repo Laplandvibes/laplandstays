@@ -75,7 +75,7 @@ const copy: PageCopy = {
     "reviewerBody2": "vastaamme yleensä samana päivänä.",
     "corrEyebrow": "Jos jokin on väärin",
     "corrH2": "Näin korjaamme virheet",
-    "corrP1": "Matkailutieto muuttuu. Hinnat nousevat ja laskevat, paikkoja suljetaan ja lentoreittejä lopetetaan. Kun jokin tieto ei enää pidä paikkaansa, haluamme kuulla siitä ennen kuin se pilaa kenenkään matkan.",
+    "corrP1": "Matkailutieto muuttuu. Hinnat nousevat ja laskevat, paikkoja suljetaan ja lentoreittejä lopetetaan. Kun jokin tieto ei enää pidä paikkaansa, haluamme kuulla siitä, ennen kuin se pilaa kenenkään matkan.",
     "corrP2Pre": "Lähetä sivun osoite ja virheellinen kohta sähköpostilla osoitteeseen ",
     "corrP2Mid": ". Korjaamme väärän hinnan samana päivänä ja muut virheet 1–3 päivässä.",
     "corrP3": "Jokaisen sivun alalaidassa lukee kuukausi, jolloin tiedot on viimeksi tarkistettu.",

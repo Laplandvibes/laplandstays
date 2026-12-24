@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "De kleine dingen die tellen",
-        "body": "De luchthavenbus kost € 13 vanaf Kittilä, € 15 vanaf Ivalo en € 8 vanaf Rovaniemi. We vertellen ook waar u op ski's tot aan de deur komt, welke meren naar het noorden open liggen en welke maanden het eerst vol raken."
+        "body": "De luchthavenbus kost € 13 vanaf Kittilä, € 15 vanaf Ivalo en € 8 vanaf Rovaniemi. We vertellen ook waar u op ski's tot aan de deur komt, welke meren naar het noorden open liggen en welke maanden het eerst vol raken."
       }
     ],
     "ctaH2": "Klaar wanneer u dat bent",

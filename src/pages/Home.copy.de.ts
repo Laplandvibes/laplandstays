@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Was kostet ein Glasiglu in Lappland pro Nacht?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Das hängt von der Unterkunft und von der Woche ab. Nova Skyland in Rovaniemi liegt am günstigen Ende der Glasiglus, Levin Iglut, Star Arctic und Aurora Village in Ivalo in der Mitte, Kakslauttanen Arctic Resort an der Spitze. Die Polarlicht-Hauptsaison ist überall der teuerste Abschnitt. Einen Übernachtungspreis nennen wir hier nicht, weil er sich mit dem Datum ändert: Der Preis für Ihre Nächte steht auf der Buchungsseite."
+          "text": "Das hängt von der Unterkunft und der Woche ab. Dasselbe Iglu kostet im Herbst viel weniger als im Winter. Im Preis ist mal nur das Frühstück, mal auch das Abendessen enthalten. Am teuersten sind überall die Wintermonate. Einen Preis nennen wir hier nicht, weil er sich von Tag zu Tag ändert. Im Buchungsdienst sehen Sie ihn für Ihre eigenen Reisedaten."
         }
       },
       {
@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Wo übernachtet man in Lappland am besten für die Polarlichter?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Für eine hohe Polarlicht-Frequenz reisen Sie so weit nördlich wie möglich. Saariselkä und Inari liegen innerhalb des Polarlichtovals und haben rund 200 polarlicht-aktive Nächte pro Jahr. Polarlicht-Hütten in Saariselkä (Kakslauttanen, Muotka, Star Arctic) oder am Inarisee (Nellim, Aurora Village in Ivalo) bieten die klarsten dunklen Horizonte."
+          "text": "Je weiter nördlich Sie reisen, desto häufiger zeigen sich Polarlichter. In Saariselkä und Inari treten sie in rund 200 Nächten im Jahr auf, und Sie sehen sie, wenn der Himmel klar ist. Am dunkelsten ist es außerhalb der Dörfer, zum Beispiel bei Kakslauttanen, Muotka und Star Arctic in der Nähe von Saariselkä oder in Nellim am Inarisee."
         }
       },
       {
@@ -31,7 +31,7 @@ const copy: PageCopy = {
         "name": "Wie viel kostet eine Lappland-Unterkunft mit kleinem Budget?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Am günstigen Ende stehen Lapland Hotels und die Hüttenketten mit Zimmern und Apartments in Levi, Ylläs, Saariselkä und Rovaniemi. Harriniva in Muonio liegt knapp darüber. Polarlicht-Hütten wie Apukka Resort oder Arctic SnowHotel werden außerhalb der Hauptwochen deutlich günstiger: Der Herbst ab Ende August und der April kosten für dieselbe Hütte weniger als Weihnachten oder der Februar."
+          "text": "Am günstigsten sind Hotelzimmer und kleine Apartments, zum Beispiel bei Lapland Hotels in Levi, Ylläs, Saariselkä und Rovaniemi. Vergleichen Sie die Preise für Ihre eigenen Reisedaten, denn der Unterschied zwischen den Unterkünften ändert sich von Woche zu Woche. Im Herbst und im April kostet dieselbe Hütte weniger als zu Weihnachten oder im Februar."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "Wann sieht man Polarlichter aus einer Lappland-Hütte am besten?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Die Polarlicht-Saison in Finnisch-Lappland läuft von Ende August bis Anfang April. Die dunkelsten und kältesten Monate, November bis Februar, bieten die besten Chancen auf Polarlichter. Unterkünfte mit Polarlicht-Weckdienst wecken Sie nur in klaren Nächten, in denen das Polarlicht tatsächlich erscheint, in bewölkten Nächten schlafen Sie durch."
+          "text": "Die Polarlichtsaison in Finnisch-Lappland dauert von Ende August bis Anfang April. Am dunkelsten ist es von November bis Februar, doch das Finnische Meteorologische Institut empfiehlt den März, weil es dann weniger Wolken gibt. Einige Unterkünfte haben einen Polarlicht-Alarm, der Sie nur weckt, wenn Polarlichter zu sehen sind. In einer bewölkten Nacht können Sie also durchschlafen."
         }
       },
       {
@@ -47,7 +47,7 @@ const copy: PageCopy = {
         "name": "Haben Lappland-Hütten und Glasiglus eigene Saunen?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja. Fast jede Hütte, Villa und jedes Chalet in Finnisch-Lappland hat eine eigene Sauna, holzbeheizt, elektrisch oder beides. Viele Unterkünfte am See (Muotka, Nellim, Ylläs-Seehütten) bieten direkten Zugang von der Sauna zum See für den traditionellen finnischen Sprung ins Eisloch."
+          "text": "Hütten und Villen haben fast immer eine eigene Sauna, entweder mit Holz oder elektrisch beheizt. In Glasiglus ist das seltener, dort teilen sich die Gäste oft eine Sauna. Bei vielen Hütten am See geht es von der Sauna direkt ins Eisloch."
         }
       },
       {

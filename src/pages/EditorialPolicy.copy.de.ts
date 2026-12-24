@@ -14,7 +14,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Der Preis vom Buchungsdienst",
-        "body": "Wir drucken keine eigenen Übernachtungspreise ab. Jeder Preis, den Sie sehen, kommt von der Unterkunft oder unserem Buchungspartner für die von Ihnen gewählten Daten, denn ein in einen Artikel kopierter Preis ist nach einer Woche veraltet."
+        "body": "Wir nennen keine eigenen Übernachtungspreise. Jeder Preis, den Sie sehen, kommt von der Unterkunft oder unserem Buchungspartner für die von Ihnen gewählten Daten, denn ein in einen Artikel kopierter Preis ist nach einer Woche veraltet."
       },
       {
         "title": "Unterkünfte beim Namen",

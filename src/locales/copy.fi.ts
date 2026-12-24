@@ -23,10 +23,10 @@ const copy: ChromeCopy = {
     eyebrow: 'Lapin majoitus · Suomi',
     h1: 'Lapin majoitus',
     lead: 'Lasi-iglu, jossa katsot revontulia suoraan tyynyltä, hirsimökki, jossa on oma sauna ja järvi heti pihalla, tai kunnon hotelli kylän keskellä.',
-    leadSummer: 'Rantamökki, jossa on oma sauna ja aurinko paistaa yölläkin, maja joen varrella tai kunnon hotelli kylän keskellä.',
+    leadSummer: 'Rantamökki, jossa on oma sauna ja yötön yö ikkunan takana, maja joen varrella tai kunnon hotelli kylän keskellä.',
     disclosure: 'Sivulla on kumppanuuslinkkejä. Kun varaat niiden kautta, LaplandStays saa pienen provision, eikä se maksa sinulle mitään.',
     alt: "Hirsitalo, jonka ikkunoissa palaa valo, vihreät revontulet tähtitaivaalla ja luminen piha mäntymetsän laidassa",
-    altSummer: 'Punainen mökki vihreällä rantarinteellä Inarissa kesäkuun yössä, vasemmalla tyyni järvi ja vaalea taivas',
+    altSummer: 'Punainen mökki vihreällä rantarinteellä Inarissa kesäkuisena yönä, vasemmalla tyyni järvi ja vaalea taivas',
   },
   editorial: {
     pickLabel: 'Toimituksen valinta',
@@ -52,7 +52,7 @@ const copy: ChromeCopy = {
   newsletter: {
     eyebrow: 'LaplandStays Insider',
     h2: 'Suunnittele Lapin matkasi kanssamme',
-    lead: 'Postia vain silloin kun on oikeasti jotain kerrottavaa, kuten miltä kausi näyttää, milloin iglut ja mökit yleensä myydään loppuun ja mitä kannattaa varata ensin. Sä valitset vaan päivät ja pakkaat villasukat.',
+    lead: 'Postia vain silloin, kun on oikeasti jotain kerrottavaa, kuten miltä kausi näyttää, milloin iglut ja mökit yleensä myydään loppuun ja mitä kannattaa varata ensin. Sä valitset vaan päivät ja pakkaat villasukat.',
     emailPlaceholder: 'sahkopostisi@esimerkki.fi',
     emailLabel: 'Sähköpostiosoite',
     submit: 'Liity listalle',

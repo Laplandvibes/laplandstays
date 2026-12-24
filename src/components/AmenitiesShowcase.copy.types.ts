@@ -28,9 +28,9 @@ export const en = {
       },
       {
         title: 'Aurora alarm',
-        body: 'The property wakes you when the sky is clear and the northern lights come out. The service comes with the stay; there is no app you have to remember to install.',
-        lookForIn: 'Kakslauttanen, Aurora Village Ivalo, Star Arctic, Levin Iglut, Apukka Resort.',
-        exampleNames: ['Kakslauttanen Arctic Resort', 'Aurora Village Ivalo'],
+        body: 'Some places have an alarm in the room, others send alerts through a phone app. Ask how it works when you book.',
+        lookForIn: 'The glass igloos of Arctic SnowHotel, Santa’s Igloos Arctic Circle and Aurora Village Ivalo.',
+        exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'],
       },
       {
         title: 'Wood-burning fireplace',
@@ -40,19 +40,19 @@ export const en = {
       },
       {
         title: 'Self-catering kitchen',
-        body: 'Full-size oven, hob and fridge, often a dishwasher too. Cabin chains leave a starter pack: coffee, salt, oil. And the rest you pick up at the K-Market in the village.',
+        body: 'An oven, a hob, a fridge and often a dishwasher. Bring coffee and the basics with you and buy the rest at the village shop.',
         lookForIn: 'Cabin and chalet rentals. Hotels and glass igloos usually have no kitchen. Book a hotel if you want a restaurant breakfast.',
         exampleNames: ['Lakeside cabins', 'Slope-side apartments'],
       },
       {
         title: 'Outdoor hot tub',
-        body: '40 °C water, –20 °C air and the aurora overhead: the photo everyone takes. The tub is kept warm ahead of time, so it is waiting when you arrive.',
+        body: 'The water is 40 °C, the air some 20 degrees below zero, and the northern lights are above your head. Ask when you book whether the tub is heated before you arrive.',
         lookForIn: 'Most slope-side apartments, premium lakeside cabins and selected wilderness properties. Listed as "palju" on Finnish booking sites.',
         exampleNames: ['Levi slope-side apartments', 'Apukka Resort'],
       },
       {
         title: 'Ski-in / ski-out',
-        body: 'Click your skis on at your own door; the lift is at the top of the slope. You save twenty minutes of gear hauling every morning, and over a five-day trip that is a big difference.',
+        body: 'Put your skis on at your own door and glide to the lift. There is no gear to carry, and over a five-day holiday you notice it.',
         lookForIn: 'Levi (Levitunturi), Ylläs (both sides) and Pyhä. Saariselkä is first and foremost a cross-country destination.',
         exampleNames: ['Levi slope-side apartments', 'Ylläs lodges'],
       },

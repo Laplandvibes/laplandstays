@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: 'Lasi-iglut',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: 'Katso lasi-iglut',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Lumi- ja jäähotellit',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Katso lumihotellit',
     },
     {
       name: 'Erämaahotellit',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: 'Katso erämaahotellit',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: 'Varausvinkki.',
-    pre: 'Kakslauttasen ja Levin Iglujen lasi-iglut varataan loppuun ',
-    strong: '8–12 kuukautta etukäteen',
-    post: ' talvelle eli marraskuusta maaliskuuhun. Jos haluat sellaisen, varaa se ensin ja sovita muu matka sen ympärille.',
+    pre: 'Kakslauttasen ja Levin Iglujen suosituimmat viikot ',
+    strong: 'täyttyvät ensin',
+    post: '. Jos haluat iglun talvelle, varaa se ennen muuta matkaa.',
   },
 }
 

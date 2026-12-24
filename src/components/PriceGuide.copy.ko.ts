@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: '글래스 이글루',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: '글래스 이글루 찾기',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: '스노우 호텔 & 아이스 호텔',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: '스노우 호텔 찾기',
     },
     {
       name: '윌더니스 로지',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: '윌더니스 로지 찾기',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: '예약 팁.',
-    pre: '칵슬라우타넨과 레빈 이글루트의 글래스 이글루는 오로라 성수기(11월–3월)에는 ',
-    strong: '8–12개월 전',
-    post: '에 마감됩니다. 이 중 하나가 여행의 핵심이라면 먼저 예약하고, 나머지 일정을 그 날짜에 맞춰 계획하세요.',
+    pre: '칵슬라우타넨과 레빈 이글루트는 인기 있는 주간부터 ',
+    strong: '먼저 찹니다',
+    post: '. 겨울에 이글루에 묵고 싶다면 나머지 일정보다 먼저 예약하세요.',
   },
 }
 

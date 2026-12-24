@@ -3,10 +3,10 @@ import type { Copy } from './BookingCTA.copy.types'
 const copy: Copy = {
     eyebrow: 'Varaa ajoissa',
     h2: 'Revontulet eivät odota',
-    lead: 'Kakslauttasen ja Levin Iglujen lasi-iglut varataan 8–12 kuukautta etukäteen, ja revontulimökit täyttyvät 4–6 kuukautta ennen talven vilkkaimpia viikkoja. Katso vapaat päivät nyt.',
+    lead: 'Lasi-igluja ja revontulimökkejä on rajallisesti, ja joulun, uudenvuoden ja hiihtolomien viikot täyttyvät ensin. Katso vapaat päivät nyt.',
     primaryCta: 'Katso hinnat ja saatavuus',
     secondaryCta: 'Aloita Leviltä',
-    bestTimeLabel: 'Paras aika varata seuraava talvi on loppukesä',
+    bestTimeLabel: 'Hiihtolomaviikkojen mökit varataan keskimäärin neljä kuukautta etukäteen',
     statsLabel: '5 kohdetta · yli 12 tarkistettua ankkurikohdetta',
     trust: [
       { title: 'Hinta omille päivillesi', body: 'Näet hinnan aina varauspalvelusta valitsemillesi päiville. Emme kirjoita tänne hintoja, jotka vanhenevat.' },
@@ -15,7 +15,7 @@ const copy: Copy = {
       { title: 'Kysy ennen varausta', body: 'Etkö ole varma, mikä paikka sopii sinulle? Kirjoita osoitteeseen info@laplandvibes.com. Vastaamme yleensä samana päivänä.' },
     ],
     seasonAnchors: [
-      { label: 'Lasi-iglut', value: 'Varaa 8–12 kk etukäteen', sub: 'Kakslauttanen / Levin Iglut' },
+      { label: 'Lasi-iglut', value: 'Varaa ajoissa', sub: 'Kakslauttanen / Levin Iglut' },
       { label: 'Revontulimökit', value: '4 kohdetta', sub: '' },
       { label: 'Lapin hotellit', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],

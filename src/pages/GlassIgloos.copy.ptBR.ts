@@ -174,7 +174,7 @@ const ptBR: GlassIgloosCopy = {
       eyebrow: 'Se o céu escuro vem primeiro',
       title: 'Saariselkä, Ivalo e Inari, mais ao norte',
       intro:
-        'O aeroporto de Ivalo (IVL) fica a 25 km de Saariselkä e a 11 km do centro de Ivalo. Inari fica mais ao norte: a Wilderness Hotels informa cerca de 45 minutos do aeroporto até os seus hotéis de Inari e Nellim. Os dados de luz do dia do guia mês a mês deste site são de Rovaniemi (66,5° N), e o inverno em Saariselkä e Inari é ainda mais escuro. Se a aurora é o grande motivo da viagem, é isso que justifica ir mais ao norte.',
+        'O aeroporto de Ivalo (IVL) fica a 28 km de Saariselkä e a 11 km do centro de Ivalo. Inari fica mais ao norte: a Wilderness Hotels informa cerca de 45 minutos do aeroporto até os seus hotéis de Inari e Nellim. Os dados de luz do dia do guia mês a mês deste site são de Rovaniemi (66,5° N), e o inverno em Saariselkä e Inari é ainda mais escuro. Se a aurora é o grande motivo da viagem, é isso que justifica ir mais ao norte.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -257,7 +257,7 @@ const ptBR: GlassIgloosCopy = {
       'Os hotéis de iglu desta página são atendidos por três aeroportos: Rovaniemi (RVN), Kittilä (KTT) para Levi e Ivalo (IVL) para Saariselkä e Inari. Rovaniemi tem voos de Helsinque o ano todo. No inverno, os três aeroportos também recebem voos diretos de várias cidades europeias, e as rotas mudam de um ano para outro, então confira os voos que saem do seu aeroporto.',
     ],
     [
-      'Os tempos de traslado até cada hotel estão nas seções de cada região, mais acima. Como referência, o RVN fica a 10 km do centro de Rovaniemi, o KTT a 15 km de Levi e o IVL a 25 km de Saariselkä.',
+      'Os tempos de traslado até cada hotel estão nas seções de cada região, mais acima. Como referência, o RVN fica a 10 km do centro de Rovaniemi, o KTT a 15 km de Levi e o IVL a 28 km de Saariselkä.',
     ],
     [
       'Para quem não quer voar, o trem noturno da VR, a ferrovia finlandesa, vai de Helsinque a Rovaniemi e pode levar o seu carro. De Rovaniemi a Saariselkä são mais umas quatro horas de ônibus, então, para os hotéis do norte, voar até Ivalo é mais rápido. Alguns hotéis vendem traslados do aeroporto, em pacote ou como extra; as outras opções estão no ',
@@ -309,20 +309,20 @@ const ptBR: GlassIgloosCopy = {
     'Não colocamos esses três itens numa tabela fixa de propósito: eles mudam a cada tarifa, e uma tabela fixa ficaria desatualizada antes das páginas dos próprios hotéis. Confirme sempre na página de reserva do hotel.',
 
   bookingEyebrow: '',
-  bookingH2: 'Semanas de pico, reserve 8–12 meses antes',
+  bookingH2: 'Quando reservar um iglu de vidro',
   bookingIntro:
-    'Para as semanas de pico, o Kakslauttanen e o Levin Iglut são reservados com 8 a 12 meses de antecedência. Em novembro, os iglus para as semanas de pico do inverno seguinte já começam a lotar, então as opções diminuem muito antes da virada do ano. Com base no guia mês a mês deste site:',
+    'Não há regra fixa sobre quando reservar, mas as semanas mais concorridas lotam primeiro. O Levin Iglut diz que muitos hóspedes reservam com meses, às vezes um ano, de antecedência e que o Natal e o Ano Novo são as datas mais procuradas.',
   bookingRows: [
-    { period: 'Semana do Natal', body: 'Cerca de 12 meses antes.' },
-    { period: 'Ano Novo', body: 'Cerca de 10 meses antes.' },
-    { period: 'Meados de fevereiro', body: 'Férias escolares europeias. Cerca de 6 a 8 meses antes.' },
-    { period: 'Março', body: '4 a 6 meses antes. Um dos meses favoritos de quem volta à Lapônia: noites escuras e dias mais longos ao mesmo tempo.' },
-    { period: 'Setembro e outubro', body: 'Ainda há quartos disponíveis, e é o melhor equilíbrio entre aurora e preço da temporada.' },
+    { period: 'Semana do Natal', body: 'Uma das duas épocas mais procuradas. Reserve o quanto antes.' },
+    { period: 'Ano Novo', body: 'A outra época mais procurada. Se as suas datas forem flexíveis, compare as semanas de antes e de depois.' },
+    { period: 'Meados de fevereiro', body: 'Férias escolares em muitos países europeus. Em média, três de cada quatro quartos na Lapônia estão ocupados.' },
+    { period: 'Março', body: 'Noites escuras e dias mais longos ao mesmo tempo. Em média, os quartos na Lapônia custam cerca de 25% menos do que em dezembro.' },
+    { period: 'Setembro e outubro', body: 'Em média, mais da metade dos quartos da Lapônia está livre, e as primeiras auroras já aparecem.' },
   ],
   bookingOutro: [
     'O panorama completo de luz do dia, aurora, neve e reservas mês a mês está no ',
     { to: '/when-to-go', label: 'guia de quando ir' },
-    '. Se você começar a procurar um iglu de vidro para dezembro dois ou três meses antes da viagem, vai sobrar muito pouco. Mudar a viagem para março costuma ajudar mais do que se contentar com outro hotel.',
+    '. Se as suas datas em dezembro já estiverem lotadas, considere março. As noites ainda são escuras, e os dias são mais longos.',
   ],
 
   cloudyEyebrow: 'Com franqueza',

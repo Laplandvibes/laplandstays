@@ -171,7 +171,7 @@ const nl: GlassIgloosCopy = {
       eyebrow: 'Als een donkere hemel voorop staat',
       title: 'Noordwaarts, naar Saariselkä, Ivalo en Inari',
       intro:
-        'De luchthaven van Ivalo (IVL) ligt 25 km van Saariselkä en 11 km van het centrum van Ivalo. Inari ligt verder naar het noorden: volgens Wilderness Hotels is het ongeveer 45 minuten van de luchthaven naar hun hotels in Inari en Nellim. De daglichtcijfers per maand op deze site gelden voor Rovaniemi (66,5° N), en de winter is in Saariselkä en Inari nog donkerder. Komt u vooral voor het noorderlicht, dan is dat de reden om naar het noorden te gaan.',
+        'De luchthaven van Ivalo (IVL) ligt 28 km van Saariselkä en 11 km van het centrum van Ivalo. Inari ligt verder naar het noorden: volgens Wilderness Hotels is het ongeveer 45 minuten van de luchthaven naar hun hotels in Inari en Nellim. De daglichtcijfers per maand op deze site gelden voor Rovaniemi (66,5° N), en de winter is in Saariselkä en Inari nog donkerder. Komt u vooral voor het noorderlicht, dan is dat de reden om naar het noorden te gaan.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -254,7 +254,7 @@ const nl: GlassIgloosCopy = {
       'De resorts met glazen iglo’s op deze pagina zijn bereikbaar via drie luchthavens: Rovaniemi (RVN), Kittilä (KTT) voor Levi en Ivalo (IVL) voor Saariselkä en Inari. Rovaniemi heeft het hele jaar vluchten vanuit Helsinki. In de winter krijgen alle drie de luchthavens daarnaast rechtstreekse vluchten uit verschillende Europese steden, en de routes veranderen van jaar tot jaar, dus kijk wat er vanaf uw eigen luchthaven vliegt.',
     ],
     [
-      'De transfertijden naar elk resort staan hierboven bij de gebieden. Ter oriëntatie: RVN ligt 10 km van het centrum van Rovaniemi, KTT 15 km van Levi en IVL 25 km van Saariselkä.',
+      'De transfertijden naar elk resort staan hierboven bij de gebieden. Ter oriëntatie: RVN ligt 10 km van het centrum van Rovaniemi, KTT 15 km van Levi en IVL 28 km van Saariselkä.',
     ],
     [
       'Zonder vliegtuig gaat de nachttrein van de Finse spoorwegen VR van Helsinki naar Rovaniemi, en die kan ook uw auto meenemen. Van Rovaniemi naar Saariselkä is het met de bus nog zo’n vier uur, dus voor de resorts in het noorden is een vlucht naar Ivalo sneller. Sommige resorts verkopen luchthaventransfers, in een pakket of als extra; de andere mogelijkheden staan in de ',
@@ -306,20 +306,20 @@ const nl: GlassIgloosCopy = {
     'Deze drie zetten we bewust niet in een vaste tabel: ze verschillen per tarief, en een vaste tabel zou eerder verouderd zijn dan de eigen pagina’s van de resorts. Controleer het altijd op de boekingspagina van het resort.',
 
   bookingEyebrow: 'Timing',
-  bookingH2: 'Boek de piekweken 8–12 maanden vooruit',
+  bookingH2: 'Wanneer een glazen iglo boeken',
   bookingIntro:
-    'Voor de piekweken worden Kakslauttanen en Levin Iglut 8–12 maanden vooruit geboekt. In november beginnen de iglo’s voor de piekweken van de winter daarna al vol te raken, dus de keuze wordt al lang voor de jaarwisseling kleiner. Op basis van de maandgids van deze site:',
+    'Er is geen vaste regel voor hoe vroeg u moet boeken, maar de populaire weken zijn het eerst weg. Volgens Levin Iglut boeken veel gasten maanden vooruit, soms zelfs een jaar, en zijn Kerst en Nieuwjaar het populairst.',
   bookingRows: [
-    { period: 'Kerstweek', body: 'Ongeveer 12 maanden vooruit.' },
-    { period: 'Oud en Nieuw', body: 'Ongeveer 10 maanden vooruit.' },
-    { period: 'Half februari', body: 'Europese schoolvakanties. Ongeveer 6–8 maanden vooruit.' },
-    { period: 'Maart', body: '4–6 maanden vooruit. Een favoriete maand van terugkerende bezoekers: donkere nachten en langere dagen tegelijk.' },
-    { period: 'September–oktober', body: 'Er zijn nog kamers vrij, en de verhouding tussen noorderlicht en prijs is de beste van het seizoen.' },
+    { period: 'Kerstweek', body: 'Een van de twee populairste periodes. Boek zo vroeg als u kunt.' },
+    { period: 'Oud en Nieuw', body: 'De andere topperiode. Kunt u schuiven met uw data, vergelijk dan de weken ervoor en erna.' },
+    { period: 'Half februari', body: 'Schoolvakanties in veel Europese landen. Gemiddeld zijn drie van de vier kamers in Lapland bezet.' },
+    { period: 'Maart', body: 'Donkere avonden en tegelijk langere dagen. Gemiddeld kosten kamers in Lapland ongeveer een kwart minder dan in december.' },
+    { period: 'September–oktober', body: 'Gemiddeld is ruim de helft van de kamers in Lapland vrij, en het eerste noorderlicht laat zich al zien.' },
   ],
   bookingOutro: [
     'Daglicht, noorderlicht, sneeuw en het boeken per maand vindt u op een rij in de ',
     { to: '/when-to-go', label: 'gids over de beste reistijd' },
-    '. Wie twee of drie maanden voor vertrek een glazen iglo voor december zoekt, vindt nog maar heel weinig. De reis verschuiven naar maart helpt dan meestal meer dan genoegen nemen met een ander resort.',
+    '. Is december op uw data al volgeboekt, kijk dan naar maart. De avonden zijn dan nog donker en de dagen langer.',
   ],
 
   cloudyEyebrow: 'Eerlijk gezegd',

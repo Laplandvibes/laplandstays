@@ -15,7 +15,7 @@ const copy: PageCopy = {
         "name": "Vad kostar en glasigloo i Lappland per natt?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Det beror på boendet och på veckan. Nova Skyland i Rovaniemi ligger i den billigare änden av glasigloorna, Levin Iglut, Star Arctic och Aurora Village i Ivalo i mitten, och Kakslauttanen Arctic Resort högst upp. Norrskenshögsäsongen är överallt den dyraste perioden. Vi skriver inget nattpris här, eftersom det ändras med datumet: priset för dina nätter står på bokningssidan."
+          "text": "Det beror på boendet och veckan. Samma igloo kostar mycket mindre på hösten än på vintern. Ibland ingår bara frukost i priset, ibland också middag. Vintermånaderna är dyrast överallt. Vi skriver inget pris här, eftersom det ändras från dag till dag. Du ser det i bokningstjänsten för dina egna datum."
         }
       },
       {
@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Var bor man bäst i Lappland för norrskenet?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "För hög norrskensfrekvens åker du så långt norrut du kan. Saariselkä och Inari ligger inom norrskensovalen och har omkring 200 nätter per år med synligt norrsken. Norrskensstugor i Saariselkä (Kakslauttanen, Muotka, Star Arctic) eller vid Inarisjön (Nellim, Aurora Village i Ivalo) ger dig de klaraste mörka horisonterna."
+          "text": "Ju längre norrut du åker, desto oftare syns norrskenet. I Saariselkä och Inari förekommer det omkring 200 nätter om året, och du ser det när himlen är klar. Mörkast är det utanför byarna, till exempel på Kakslauttanen, Muotka och Star Arctic nära Saariselkä eller i Nellim vid Inarisjön."
         }
       },
       {
@@ -31,7 +31,7 @@ const copy: PageCopy = {
         "name": "Vad kostar boende i Lappland med en snäv budget?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Den billigare änden är Lapland Hotels och stugkedjorna, med rum och lägenheter i Levi, Ylläs, Saariselkä och Rovaniemi. Harriniva i Muonio ligger strax ovanför. Norrskensstugor hos Apukka Resort, Arctic SnowHotel och liknande blir tydligt billigare utanför toppveckorna: hösten från slutet av augusti och april kostar mindre än jul eller februari för samma stuga."
+          "text": "Billigast är hotellrum och små lägenheter, till exempel hos Lapland Hotels i Levi, Ylläs, Saariselkä och Rovaniemi. Jämför priserna för dina egna datum, för skillnaden mellan boendena ändras från vecka till vecka. På hösten och i april kostar samma stuga mindre än till jul eller i februari."
         }
       },
       {
@@ -39,7 +39,7 @@ const copy: PageCopy = {
         "name": "När ser man bäst norrskenet från en stuga i Lappland?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Norrskenssäsongen i finska Lappland pågår från slutet av augusti till början av april. De mörkaste och kallaste månaderna, november till februari, ger de bästa chanserna att se norrsken. Boenden med norrskenslarm väcker dig bara under klara nätter när norrskenet faktiskt syns, så du förlorar ingen sömn under molniga nätter."
+          "text": "Norrskenssäsongen i finska Lappland pågår från slutet av augusti till början av april. Mörkast är det från november till februari, men finska Meteorologiska institutet rekommenderar mars, eftersom det är mindre molnigt då. En del boenden har ett norrskenslarm som väcker dig bara när norrskenet syns, så en molnig natt kan du sova."
         }
       },
       {
@@ -47,7 +47,7 @@ const copy: PageCopy = {
         "name": "Har stugor och glasigloor i Lappland egen bastu?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja. Nästan varje stuga, villa och chalet i finska Lappland har egen bastu, vedeldad, elektrisk eller båda. Många boenden vid sjön (Muotka, Nellim, sjönära stugor i Ylläs) har direkt tillgång från bastun till sjön för det traditionella finska doppet i isvak."
+          "text": "Stugor och villor har nästan alltid egen bastu, antingen vedeldad eller elektrisk. I glasigloor är det mindre vanligt, och ofta delar gästerna på en bastu. I många stugor vid sjön kan du gå direkt från bastun till isvaken."
         }
       },
       {

@@ -36,7 +36,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: 'Glass Igloos',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: 'Find Glass Igloos',
     },
     {
@@ -46,12 +46,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Snow & Ice Hotels',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Find Snow Hotels',
     },
     {
       name: 'Wilderness Lodges',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: 'Find Wilderness Lodges',
     },
     {
@@ -62,9 +62,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: 'Booking tip.',
-    pre: 'Glass igloos at Kakslauttanen and Levin Iglut book out ',
-    strong: '8–12 months ahead',
-    post: ' for peak aurora season (November – March). If one of these is your anchor, reserve it first and plan the rest of the trip around that date.',
+    pre: 'The most popular weeks at Kakslauttanen and Levin Iglut ',
+    strong: 'fill up first',
+    post: '. If you want an igloo in winter, book it before the rest of the trip.',
   },
 }
 

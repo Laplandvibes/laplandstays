@@ -41,7 +41,7 @@ const COPY = {
       },
       {
         title: 'Varaus tutussa palvelussa',
-        body: 'Haku aukeaa suoraan varauskumppanimme sivulle. Näet siellä hinnan ja peruutusehdot ennen kuin maksat.',
+        body: 'Haku aukeaa suoraan varauskumppanimme sivulle. Näet siellä hinnan ja peruutusehdot, ennen kuin maksat.',
       },
     ],
   },
@@ -53,7 +53,7 @@ const COPY = {
     reasons: [
       {
         title: '編集者が厳選',
-        body: '印象に残らない施設は除外し、空の旅に値するロッジ、ヴィラ、ウィルダネス・ロッジだけをご紹介します。',
+        body: '印象に残らない施設は除外し、わざわざ飛行機で訪れる価値のあるコテージ、ヴィラ、ロッジだけをご紹介します。',
       },
       {
         title: '旅に合った客室',
@@ -71,7 +71,7 @@ const COPY = {
     lead: 'La mayoría de los viajeros solo tiene una oportunidad en el Ártico. La cabaña adecuada lo convierte en el viaje del que hablará durante una década. Así le ayudamos a elegirla.',
     cta: 'Ver alojamientos disponibles',
     reasons: [
-      { title: 'Selección editorial', body: 'Los alojamientos olvidables quedan fuera. Solo permanecen las cabañas, villas y lodges que valen el vuelo.' },
+      { title: 'Selección editorial', body: 'Los alojamientos olvidables quedan fuera. Solo permanecen las cabañas, villas y lodges que merecen el viaje.' },
       { title: 'El tipo correcto de habitación', body: 'Cabaña de cristal para la aurora, chalet ski-in para Levi, cottage junto al lago para el silencio, adaptado a lo que el viaje realmente necesita.' },
       { title: 'Reservas en plataformas de confianza', body: 'Cada búsqueda abre directamente con un socio de reservas de confianza. Precios transparentes, ventanas de cancelación gratuita y las protecciones que ya conoce.' },
     ],
@@ -82,7 +82,7 @@ const COPY = {
     lead: 'A maioria dos viajantes tem só uma chance no Ártico. A cabana certa transforma isso na viagem sobre a qual você falará por uma década. Veja como te ajudamos a escolher.',
     cta: 'Ver hospedagens disponíveis',
     reasons: [
-      { title: 'Curadoria editorial', body: 'As hospedagens esquecíveis ficam de fora. Sobram as cabanas, villas e lodges que valem o voo.' },
+      { title: 'Curadoria editorial', body: 'As hospedagens esquecíveis ficam de fora. Sobram as cabanas, villas e lodges que valem a viagem.' },
       { title: 'O tipo certo de quarto', body: 'Cabana de vidro para a aurora, chalé ski-in para Levi, casinha à beira do lago para o silêncio, adequado ao que a viagem realmente pede.' },
       { title: 'Reservado em plataformas confiáveis', body: 'Cada busca abre direto com um parceiro de reservas confiável. Preço transparente, janelas de cancelamento grátis e as proteções que você já conhece.' },
     ],
@@ -93,7 +93,7 @@ const COPY = {
     lead: '大多數旅行者只有一次北極之旅的機會。合適的小屋會讓它成為您十年裡都在講述的旅程。我們就是這樣幫您挑選的。',
     cta: '檢視可訂住宿',
     reasons: [
-      { title: '編輯精選', body: '容易遺忘的住宿都已過濾掉，留下的是值得這趟飛行的小屋、別墅和旅館。' },
+      { title: '編輯精選', body: '讓人過目即忘的住宿不列入，留下的是值得專程飛一趟的小屋、別墅和旅館。' },
       { title: '合適的房型', body: '觀賞極光的玻璃小屋、萊維的滑入式木屋、追求寧靜的湖畔小屋。與旅程的真實需求相匹配。' },
       { title: '在可信平臺預訂', body: '每次搜尋都直接開啟可信的預訂合作夥伴。價格透明、有免費取消期限，以及您已熟知的保障。' },
     ],
@@ -135,7 +135,7 @@ const COPY = {
     lead: "La plupart des voyageurs n'auront qu'une seule chance dans l'Arctique. Le bon chalet en fait le voyage dont on parle pendant dix ans. Voici comment nous vous aidons à le choisir.",
     cta: 'Voir les séjours disponibles',
     reasons: [
-      { title: 'Sélection éditoriale', body: 'Les adresses oubliables sont écartées. Il reste les chalets, villas et lodges qui valent vraiment le vol.' },
+      { title: 'Sélection éditoriale', body: 'Les adresses oubliables sont écartées. Il reste les chalets, villas et lodges qui valent vraiment le voyage.' },
       { title: 'La bonne chambre pour le voyage', body: "Chalet en verre pour les aurores, chalet ski-in pour Levi, cottage au bord du lac pour le silence, accordé à ce que le séjour réclame réellement.", },
       { title: 'Réservé sur des plateformes de confiance', body: "Chaque recherche s'ouvre directement chez un partenaire de réservation reconnu. Prix transparents, fenêtres d'annulation gratuite et les protections que vous connaissez déjà.", },
     ],
@@ -157,7 +157,7 @@ const COPY = {
     lead: 'De meeste reizigers krijgen maar één kans op het Noordpoolgebied. De juiste cabin maakt er de reis van waar u tien jaar over praat. Zo helpen wij u kiezen.',
     cta: 'Beschikbare verblijven bekijken',
     reasons: [
-      { title: 'Redactioneel samengesteld', body: 'De vergeetbare adressen vallen af. Overblijven de cabins, villa\'s en lodges die de vlucht waard zijn.' },
+      { title: 'Redactioneel samengesteld', body: 'De vergeetbare adressen vallen af. Wat overblijft, zijn de huisjes, villa\'s en lodges die de reis waard zijn.' },
       { title: 'De juiste kamer voor de reis', body: 'Glascabin voor het noorderlicht, ski-in chalet voor Levi, cottage aan het meer voor de stilte, afgestemd op wat de reis werkelijk vraagt.' },
       { title: 'Geboekt op vertrouwde platforms', body: 'Elke zoekopdracht opent direct bij een vertrouwde boekingspartner. Transparante prijzen, gratis annuleringsvensters en de bescherming die u al kent.' },
     ],

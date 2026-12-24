@@ -75,7 +75,7 @@ const copy: PageCopy = {
     "reviewerBody2": "we antwoorden meestal dezelfde dag.",
     "corrEyebrow": "Als iets niet klopt",
     "corrH2": "Correctieproces",
-    "corrP1": "Reisinformatie verandert. Prijzen bewegen, plekken sluiten en vliegroutes stoppen. Als iets hier niet meer klopt, horen we het graag voordat het iemands reis bederft.",
+    "corrP1": "Reisinformatie verandert. Prijzen stijgen en dalen, plekken sluiten en vliegroutes stoppen. Als iets hier niet meer klopt, horen we het graag voordat het iemands reis bederft.",
     "corrP2Pre": "Mail het adres van de pagina en de regel die niet klopt naar ",
     "corrP2Mid": ". Een verkeerde prijs passen we dezelfde dag aan, andere fouten binnen 1–3 dagen.",
     "corrP3": "Onder aan elke pagina staat de maand van de laatste controle.",

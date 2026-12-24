@@ -43,15 +43,15 @@ const copy: PageCopy = {
     "principlesH2": "Che cosa può aspettarsi da LaplandStays",
     "principles": [
       {
-        "title": "Strutture per nome",
+        "title": "Strutture chiamate per nome",
         "body": "Usiamo sempre il nome della struttura, per esempio Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka o Arctic TreeHouse Hotel. Non dovrà mai indovinare di quale cinque stelle parliamo."
       },
       {
         "title": "Il prezzo del servizio di prenotazione",
-        "body": "Non pubblichiamo prezzi a notte nostri. Aprendo un link vede il prezzo del servizio di prenotazione per le date scelte."
+        "body": "Non pubblichiamo nostri prezzi a notte. Aprendo un link vede il prezzo del servizio di prenotazione per le date scelte."
       },
       {
-        "title": "A chi va bene e a chi no",
+        "title": "Per chi è adatto e per chi no",
         "body": "Un igloo di vetro non è adatto a un gruppo numeroso, e uno chalet sulle piste non è una buona base se vuole solo vedere l'aurora. Per ogni tipo di alloggio diciamo a chi va bene e chi dovrebbe guardare altrove."
       },
       {

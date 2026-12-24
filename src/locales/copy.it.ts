@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Scelte dei partner', body: 'Mettiamo in evidenza le offerte stagionali dei nostri partner quando ci sono.' },
     ],
   },
-  footerEditorialNote: 'Gestita in modo indipendente dall\'azienda finlandese LaPeso Oy · ultima revisione dicembre 2026 · riceviamo una commissione di affiliazione su alcune prenotazioni, ma non influisce mai sulle proprietà che raccomandiamo.',
+  footerEditorialNote: 'Gestita in modo indipendente dall\'azienda finlandese LaPeso Oy · ultima revisione dicembre 2026 · riceviamo una commissione di affiliazione su alcune prenotazioni, ma non influisce mai sulle strutture che consigliamo.',
   footerExtraLegal: { editorialPolicy: 'Politica editoriale', about: 'Chi siamo' },
 }
 

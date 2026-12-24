@@ -36,7 +36,7 @@ const copy: PageCopy = {
       },
       {
         "title": "O que o guia cobre",
-        "body": "Iglus de vidro, cabanas à beira de lago, chalés na pista, lodges de design e hotéis em sete destinos, que são Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari e Rovaniemi. E ainda cabanas para alugar em 16 regiões."
+        "body": "Iglus de vidro, cabanas à beira de lago, chalés à beira da pista, lodges de design e hotéis em sete destinos, que são Levi, Ylläs, Ruka, Pyhä-Luosto, Saariselkä, Inari e Rovaniemi. E ainda cabanas para alugar em 16 regiões."
       }
     ],
     "principlesEyebrow": "Como escolhemos",
@@ -52,11 +52,11 @@ const copy: PageCopy = {
       },
       {
         "title": "Para quem serve e para quem não serve",
-        "body": "Um iglu de vidro não é para um grupo grande, e um chalé na pista não é boa base se você só quer ver a aurora. Em cada tipo de hospedagem, dizemos para quem ela serve e quem deve procurar outra coisa."
+        "body": "Um iglu de vidro não é para um grupo grande, e um chalé à beira da pista não é boa base se você só quer ver a aurora. Em cada tipo de hospedagem, dizemos para quem ela serve e quem deve procurar outra coisa."
       },
       {
         "title": "Os pequenos detalhes que contam",
-        "body": "O ônibus do aeroporto custa € 13 saindo de Kittilä, € 15 de Ivalo e € 8 de Rovaniemi. Também contamos onde dá para chegar esquiando até a porta, quais lagos se abrem para o norte e quais meses lotam primeiro."
+        "body": "O ônibus do aeroporto custa € 13 saindo de Kittilä, € 15 de Ivalo e € 8 de Rovaniemi. Também contamos onde dá para chegar esquiando até a porta, quais lagos se abrem para o norte e quais meses lotam primeiro."
       }
     ],
     "ctaH2": "Pronto quando você estiver",

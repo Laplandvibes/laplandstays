@@ -9,7 +9,7 @@ const copy: PriceGuideCopy = {
   tiers: [
     {
       name: 'グラスイグルー',
-      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Nova Skyland Rovaniemi'],
+      examples: ['Kakslauttanen Arctic Resort', 'Levin Iglut', 'Star Arctic Hotel', 'Aurora Village Ivalo', 'Santa’s Igloos Arctic Circle'],
       ctaLabel: 'グラスイグルーを探す',
     },
     {
@@ -19,12 +19,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'スノーホテル・アイスホテル',
-      examples: ['Lainio Snow Village (Kittilä)', 'Torassieppi Winter Village (Muonio)'],
+      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'スノーホテルを探す',
     },
     {
       name: 'ウィルダネスロッジ',
-      examples: ['Muotka Wilderness Lodge (Inari)', 'Nellim Wilderness Hotel', 'Lumi Resort (Kittilä)'],
+      examples: ['Wilderness Hotel Muotka (Saariselkä)', 'Wilderness Hotel Nellim', 'Wilderness Hotel Inari'],
       ctaLabel: 'ウィルダネスロッジを探す',
     },
     {
@@ -35,9 +35,9 @@ const copy: PriceGuideCopy = {
   ],
   tip: {
     label: '予約のヒント:',
-    pre: 'カクシラウッタネンとレヴィン・イグルトのグラスイグルーは、オーロラのピークシーズン（11月〜3月）には',
-    strong: '8〜12か月前',
-    post: 'に満室になります。これらが旅の主目的なら、まずイグルーを予約し、残りの旅程はその日程に合わせて組みましょう。',
+    pre: 'KakslauttanenとLevin Iglutでは、人気の週から',
+    strong: '先に埋まります',
+    post: '。冬にイグルーに泊まりたいなら、ほかの旅程より先に予約しましょう。',
   },
 }
 

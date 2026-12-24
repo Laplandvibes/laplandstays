@@ -171,7 +171,7 @@ const it: GlassIgloosCopy = {
       eyebrow: "Se il cielo buio è la priorità",
       title: "Verso nord, a Saariselkä, Ivalo e Inari",
       intro:
-        "L'aeroporto di Ivalo (IVL) è a 25 km da Saariselkä e a 11 km dal centro di Ivalo. Inari è più a nord: Wilderness Hotels indica circa 45 minuti dall'aeroporto ai suoi hotel di Inari e Nellim. I dati sulle ore di luce nella guida mese per mese di questo sito si riferiscono a Rovaniemi (66,5° N), e l'inverno a Saariselkä e Inari è ancora più buio. Se l'aurora è il motivo principale del viaggio, è questa la ragione per andare a nord.",
+        "L'aeroporto di Ivalo (IVL) è a 28 km da Saariselkä e a 11 km dal centro di Ivalo. Inari è più a nord: Wilderness Hotels indica circa 45 minuti dall'aeroporto ai suoi hotel di Inari e Nellim. I dati sulle ore di luce nella guida mese per mese di questo sito si riferiscono a Rovaniemi (66,5° N), e l'inverno a Saariselkä e Inari è ancora più buio. Se l'aurora è il motivo principale del viaggio, è questa la ragione per andare a nord.",
       properties: [
         {
           name: "Kakslauttanen Arctic Resort",
@@ -254,7 +254,7 @@ const it: GlassIgloosCopy = {
       "I resort di questa pagina sono serviti da tre aeroporti: Rovaniemi (RVN), Kittilä (KTT) per Levi e Ivalo (IVL) per Saariselkä e Inari. Rovaniemi ha voli da Helsinki tutto l'anno. In inverno tutti e tre gli aeroporti hanno anche voli diretti da diverse città europee, ma i collegamenti cambiano di anno in anno: verifichi quelli dal Suo aeroporto di partenza.",
     ],
     [
-      "I tempi di trasferimento per ogni resort sono indicati nelle sezioni sulle zone qui sopra. Come riferimento, RVN è a 10 km dal centro di Rovaniemi, KTT a 15 km da Levi e IVL a 25 km da Saariselkä.",
+      "I tempi di trasferimento per ogni resort sono indicati nelle sezioni sulle zone qui sopra. Come riferimento, RVN è a 10 km dal centro di Rovaniemi, KTT a 15 km da Levi e IVL a 28 km da Saariselkä.",
     ],
     [
       "Senza prendere l'aereo, il treno notturno delle ferrovie finlandesi VR va da Helsinki a Rovaniemi e può trasportare anche la Sua auto. Da Rovaniemi a Saariselkä servono poi altre quattro ore circa di autobus, quindi per i resort del nord un volo per Ivalo è più rapido. Alcuni resort vendono i trasferimenti dall'aeroporto, in pacchetto o come extra; le altre opzioni sono nella ",
@@ -306,20 +306,20 @@ const it: GlassIgloosCopy = {
     "Di proposito non mettiamo questi tre punti in una tabella fissa: cambiano con ogni piano tariffario, e una tabella fissa invecchierebbe prima delle pagine dei resort. Verifichi sempre sulla pagina di prenotazione del resort.",
 
   bookingEyebrow: "Tempi",
-  bookingH2: "Settimane di punta, prenoti 8–12 mesi prima",
+  bookingH2: "Quando prenotare un igloo di vetro",
   bookingIntro:
-    "Per le settimane di punta, Kakslauttanen e Levin Iglut si prenotano con 8–12 mesi di anticipo. Già a novembre gli igloo per le settimane di punta dell'inverno successivo cominciano a riempirsi, quindi la scelta si restringe molto prima della fine dell'anno. In base alla guida mese per mese di questo sito:",
+    "Non c'è una regola fissa su quanto prima bisogna prenotare, ma le settimane più ambite se ne vanno per prime. Levin Iglut dice che molti ospiti prenotano con mesi di anticipo, a volte un anno prima, e che Natale e Capodanno sono i periodi più richiesti.",
   bookingRows: [
-    { period: "Settimana di Natale", body: "Circa 12 mesi prima." },
-    { period: "Capodanno", body: "Circa 10 mesi prima." },
-    { period: "Metà febbraio", body: "Vacanze scolastiche europee. Circa 6–8 mesi prima." },
-    { period: "Marzo", body: "4–6 mesi prima. Uno dei mesi preferiti da chi torna in Lapponia: notti buie e giornate più lunghe allo stesso tempo." },
-    { period: "Settembre–ottobre", body: "C'è ancora disponibilità, ed è il miglior equilibrio della stagione tra aurora e prezzo." },
+    { period: "Settimana di Natale", body: "Uno dei due periodi più richiesti. Prenoti il prima possibile." },
+    { period: "Capodanno", body: "L'altro periodo più richiesto. Se può spostare le date, confronti le settimane prima e dopo." },
+    { period: "Metà febbraio", body: "Vacanze scolastiche in molti Paesi europei. In media in Lapponia sono occupate tre camere su quattro." },
+    { period: "Marzo", body: "Serate buie e giornate più lunghe allo stesso tempo. In media le camere in Lapponia costano circa un quarto in meno che a dicembre." },
+    { period: "Settembre–ottobre", body: "In media più di metà delle camere in Lapponia è libera, e si vedono già le prime aurore." },
   ],
   bookingOutro: [
     "Il quadro completo di luce, aurora, neve e prenotazioni mese per mese è nella ",
     { to: '/when-to-go', label: "guida su quando andare" },
-    ". Se inizia a cercare un igloo di vetro per dicembre due o tre mesi prima della partenza, troverà ben poco. Spostare il viaggio a marzo di solito aiuta più che ripiegare su un altro resort.",
+    ". Se le date di dicembre sono già al completo, guardi a marzo. Le serate sono ancora buie, e le giornate sono più lunghe.",
   ],
 
   cloudyEyebrow: "In tutta onestà",

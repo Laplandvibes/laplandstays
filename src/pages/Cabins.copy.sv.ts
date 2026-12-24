@@ -37,7 +37,7 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Där vi letar först',
     partnerH2: 'Sök stuga hos Lomarengas',
-    partnerBody: 'Lomarengas är en finsk stugförmedling med över 8 000 semesterbostäder listade runt om i landet, från skidstugor vid Levis backar till sjönära stugor längst i norr. Annonserna visar foton, exakta lägen och priser vecka för vecka, och varje stuga anger vad som ingår.',
+    partnerBody: 'Lomarengas är en finsk stugförmedling med över 4 400 semesterbostäder listade runt om i landet, från skidstugor vid Levis backar till sjönära stugor längst i norr. Annonserna visar foton, exakta lägen och priser vecka för vecka, och varje stuga anger vad som ingår.',
     partnerNote: 'Länkarna nedan tar dig till lomarengas.fi, där sökningen, priserna och bokningen sköts av Lomarengas. Om du bokar via länkarna får LaplandStays en fast provision utan extra kostnad för dig.',
     partnerCta: 'Bläddra bland stugorna',
 
@@ -52,7 +52,7 @@ const copy: PageCopy = {
         bullets: [
           'Bäst för: förstagångsbesökare och gäng som vill ha restauranger och nattliv nära stugan',
           'Byns service på gångavstånd från de närmaste stugområdena',
-          'Kittilä flygplats ligger cirka 15 minuter bort, Lapplands enklaste transfer',
+          'Kittilä flygplats ligger cirka 15 minuter bort, den kortaste transfern av de fyra',
         ],
         note: '',
         cta: 'Levi-stugor · Lomarengas',
@@ -71,11 +71,11 @@ const copy: PageCopy = {
       },
       {
         name: 'Ruka',
-        tagline: 'Försäsongens arbetshäst',
+        tagline: 'Säsongen börjar i oktober',
         body: 'Ruka öppnar i oktober och backarna håller in i maj, en av Finlands längsta säsonger, och den kompakta backbyn håller allt nära. Nedanför fjället är Kuusamos sjölandskap klassisk stugterräng, med nationalparken Oulanka och vandringsleden Karhunkierros i närheten för dagarna utan skidor.',
         bullets: [
           'Bäst för: skidåkning tidig och sen säsong, ruska-vandringar om hösten och fiskare',
-          'Kuusamo flygplats ligger cirka 25 minuter från backarna',
+          'Kuusamo flygplats ligger cirka 30 minuter från backarna',
           'Enormt utbud av sjönära stugor på landsbygden runt Kuusamo',
         ],
         note: 'Strängt taget ligger Ruka i Kuusamo, strax söder om Lapplands administrativa gräns. Snön verkar inte bry sig, och det gör inte stughyrarna heller.',
@@ -84,10 +84,10 @@ const copy: PageCopy = {
       {
         name: 'Saariselkä',
         tagline: 'Norrskensbasen längst i norr',
-        body: 'Den nordligaste av de fyra stora, på ungefär 68°N, vilket placerar dig under norrskensovalen: en klar natt är oddsen helt enkelt bättre här. Byn är kompakt, nationalparken Urho Kekkonen börjar bakom den, och fjällen rullar hundra kilometer österut utan något människobyggt i sikte.',
+        body: 'Den nordligaste av de fyra, på ungefär 68° N. Norrskenet syns ungefär varannan klar natt, lika ofta som i Levi och Ylläs och omkring dubbelt så ofta som i Kuusamo. Byn är kompakt, och alldeles bakom den börjar Urho Kekkonens nationalpark. Österut fortsätter fjällen i flera mil utan en enda väg.',
         bullets: [
           'Bäst för: norrskensjägare, snösko- och vildmarksmänniskor, andragångsbesökare',
-          'Ivalo flygplats ligger cirka 30 minuter bort',
+          'Ivalo flygplats ligger cirka 25 minuter bort',
           'Kaunispääs topp och Finlands längsta pulkabacke ligger direkt ovanför byn',
         ],
         note: '',
@@ -119,7 +119,7 @@ const copy: PageCopy = {
     seasonH2: 'När du ska ta din stugvecka',
     seasonLead: 'Det finns ingen fel årstid för en mökki, bara olika:',
     seasons: [
-      { period: 'December till mars', body: 'Full vinter: backarna öppna, spåren dragna och norrskenssäsongen i full gång. Störst efterfrågan på stugor, så ju tidigare du bokar, desto bättre urval.' },
+      { period: 'December till mars', body: 'Full vinter. I december öppnas backar och spår fortfarande efter hand, beroende på snöläget, och nätterna är mörka nog för norrsken. Efterfrågan på stugor är stor, så boka tidigt om du vill kunna välja.' },
       { period: 'April', body: 'Vårskidåkning: långa dagar, packad snö och solglasögonväder på terrassen. Lokalborna kallar det skidårets bäst bevarade hemlighet.' },
       { period: 'Juni till augusti', body: 'Sommarljus: vandring, fiske och bad från stugbryggan. Midnattssolen räcker till mitten av juli och kvällarna är ljusa långt in i augusti. Sjönära stugor är som bäst.' },
       { period: 'September till oktober', body: 'Ruskan, höstfärgssäsongen: fjällen skiftar i rött och guld, luften är skarp och de första norrskenen återvänder till mörka himlar.' },

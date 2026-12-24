@@ -19,7 +19,7 @@ const copy: Copy = {
       {
         title: 'Rinneasunnot ja Lapin hotellit',
         short: 'Herää rinteen vierestä.',
-        body: 'Mökkejä ja huoneistoja Levillä, Ylläksellä ja Pyhällä. Sukset laitetaan jalkaan omalla ovella, ja ravintolat ja safarit ovat kävelymatkan päässä.',
+        body: 'Mökkejä ja huoneistoja Levin, Ylläksen ja Pyhän hiihtokeskuksissa. Osasta pääsee suksilla suoraan rinteeseen, ja ravintolat ovat lähellä.',
       },
       {
         title: 'Puumajat ja design-erämaakohteet',

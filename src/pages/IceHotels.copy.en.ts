@@ -34,7 +34,7 @@ const en: IceHotelsCopy = {
     name: 'Arctic SnowHotel & Glass Igloos',
     place: 'Lehtoahontie 27, Rovaniemi: about 26 km (30 min) from the city centre and Santa Claus Village, and 40 min from the airport',
     facts: [
-      'The snow hotel opens on 15 December 2026, and the season runs until 31 March.',
+      'The snow hotel is open from 15 December to 31 March.',
       'Inside the snow and ice hotel, the temperature stays between 0 and −5 °C.',
       'A night includes sleeping bags made for extreme cold, access to the warm Snowhotel Lounge, a shared Finnish sauna and a buffet breakfast.',
       'The snow room is yours from 21:00. Dinner and transfers from Rovaniemi are not in the room rate: they come with the resort’s packages.',
@@ -53,7 +53,7 @@ const en: IceHotelsCopy = {
     place: 'Lainio, Kittilä, near Ylläs',
     facts: [
       'Open from 25 December 2026 to 4 April 2027, daily 10:00–22:00.',
-      'Built from scratch out of snow and natural ice every year since 2001. The theme for 2026–27 has not been announced yet.',
+      'Built from scratch out of snow and natural ice every year since 2001. The theme for winter 2026–27 is Ice Age, after the film series.',
       'The only place to stay overnight is one luxury ice suite for two, sold as a package with a guided tour, dinner in the Ice Restaurant, a kota cabin with a sauna and hot tub, and breakfast in a warm restaurant. You book it with SnowVillage by email, and its web page still describes winter 2025–26.',
       'A bus runs daily from Levi and Ylläs during opening hours.',
     ],

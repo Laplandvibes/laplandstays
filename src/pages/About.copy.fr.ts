@@ -13,7 +13,7 @@ const copy: PageCopy = {
     "missionEyebrow": "Pourquoi ce site existe",
     "missionH2": "Un guide honnête sur où dormir en Laponie",
     "missionP1": "LaplandStays est un petit guide qui nomme les lieux dont il parle. Nous n'affichons aucun prix à la nuit, car un prix écrit sur une page est périmé au bout d'une semaine. En revanche, nous vous disons quels établissements se remplissent des mois à l'avance.",
-    "missionP2": "Nous sommes un guide, pas un service de réservation. Quand vous passez chez un partenaire de réservation, le contrat est conclu avec lui, et c'est lui qui gère la réservation et le paiement. Nous touchons une commission sur les réservations faites depuis nos liens. Elle n'augmente pas votre prix et ne décide pas de ce que nous recommandons.",
+    "missionP2": "Nous sommes un guide, pas un service de réservation. Quand vous passez chez un partenaire de réservation, le contrat est conclu avec lui, et c'est lui qui gère la réservation et le paiement. Nous touchons une commission sur les réservations faites via nos liens. Elle n'augmente pas votre prix et ne décide pas de ce que nous recommandons.",
     "opEyebrow": "Opérateur",
     "opH2": "LaPeso Oy",
     "opCards": [
@@ -48,7 +48,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Le prix du service de réservation",
-        "body": "Nous n'affichons aucun prix à la nuit de notre cru. En ouvrant un lien, vous voyez le prix du service de réservation pour les dates choisies."
+        "body": "Nous n'affichons pas de prix à la nuit fixés par nous. En ouvrant un lien, vous voyez le prix du service de réservation pour les dates choisies."
       },
       {
         "title": "À qui cela convient, et à qui non",
