@@ -371,13 +371,14 @@ export default function Transport() {
         </div>
       </section>
 
-      <Newsletter />
 
       {/* E-E-A-T byline, bottom-of-page placement (never in the hero); pairs with the Article
           JSON-LD author entity above */}
       <section className="bg-[#FAFAF8] py-10 px-4 sm:px-6 flex justify-center">
         <ReviewedBy date={REVIEWED_DATE.july2026[lang]} />
       </section>
+
+      <Newsletter />
     </>
   )
 }

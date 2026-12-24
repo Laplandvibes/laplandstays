@@ -512,13 +512,14 @@ export default function PropertyTypesPage() {
       })}
 
       <AmenitiesShowcase />
-      <Newsletter />
 
       {/* E-E-A-T byline, bottom-of-page placement; pairs with the Article
           JSON-LD author entity above */}
       <section className="bg-[#FAFAF8] py-10 px-4 sm:px-6 flex justify-center">
         <ReviewedBy date={REVIEWED_DATE.june2026[lang]} />
       </section>
+
+      <Newsletter />
     </>
   )
 }
