@@ -7,6 +7,7 @@ import { preloadLazyCopy } from '../i18n/lazyCopy'
 import enCopy from './PropertyTypes.copy.en'
 import type { Copy } from './PropertyTypes.copy.types'
 import { korttikuva, type KorttiTunnus } from '../data/kuvat'
+import { kuvanPaikka } from '../data/photoCredits'
 import { KuvaLinkki, Osio } from './osat/osat'
 
 
@@ -60,7 +61,7 @@ export default function PropertyTypes() {
               href={href}
               onClick={href ? () => trackAffiliateClick('lodging', `property_type_${campaign}`, href) : undefined}
               kuva={korttikuva(kuva)}
-              alt={tyyppi.title}
+              alt={kuvanPaikka(korttikuva(kuva).src, lang) ?? tyyppi.title}
               nimi={tyyppi.title}
               kausi={tyyppi.short}
               teksti={tyyppi.body}

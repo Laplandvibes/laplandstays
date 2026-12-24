@@ -10,6 +10,7 @@ import type { FeaturedPlacement } from '../data/adSlots'
 import enCopy from './AmenitiesShowcase.copy.en'
 import type { Copy } from './AmenitiesShowcase.copy.types'
 import { korttikuva, ylakuvaKortissa } from '../data/kuvat'
+import { kuvanPaikka } from '../data/photoCredits'
 import { isSummerSeason } from '../lib/seasonal'
 import { KuvanTekija } from './KuvienTekijat'
 import { Nuoli, Osio, Pari } from './osat/osat'
@@ -96,7 +97,7 @@ export default function AmenitiesShowcase({ placement }: { placement?: FeaturedP
             <li key={it.title}>
               <article className="ev-kortti">
                 <div className="ev-kortti-kuva">
-                  <img src={kuva.src} srcSet={kuva.srcSet} sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 480px" alt={it.title} loading="lazy" decoding="async" />
+                  <img src={kuva.src} srcSet={kuva.srcSet} sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 480px" alt={kuvanPaikka(kuva.src, lang) ?? it.title} loading="lazy" decoding="async" />
                   <KuvanTekija src={kuva.src} />
                 </div>
                 <div className="ev-kortti-teksti">

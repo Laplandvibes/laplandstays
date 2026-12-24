@@ -178,13 +178,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
-  'mukavuus-palju': {
-    place: { latin: "Karjalohja, Lohja" },
-    receipt: {
-      source: "Unsplash", id: "DMV8OT6YzQM", url: "https://unsplash.com/photos/a-small-cabin-with-a-hot-tub-in-the-snow-DMV8OT6YzQM", license: "Unsplash License", author: "Artturi Jalli", date: "julkaistu 2022-03-12",
-      retrieved: '2026-12-25', priceEur: 0,
-    },
-  },
   'iglut-hero': {
     credit: { author: "Macro Monster", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%8A%AC%E8%98%AD%E7%8E%BB%E7%92%83%E5%B1%8B%E5%8C%97%E6%A5%B5_(49529994982).jpg" },
     place: { latin: "Rovaniemi" },
@@ -321,7 +314,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
   },
   'kohde-pyha-luosto-talvi': {
     partnerCredit: 'LaplandVibes',
-    place: { latin: "Pyhä-Luosto, Lappi" },
+    place: { latin: "Pyhä-Luosto" },
     receipt: {
       source: "LaplandVibes (oma kuva)", id: "own:IMG_3488@7.5s", url: "", license: "oma", author: "LaplandVibes", date: "2026-02-23T14:56:52+02:00",
       retrieved: '2026-12-25', priceEur: 0,
