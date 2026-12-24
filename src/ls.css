@@ -84,7 +84,7 @@
 .st-mokit-ala { display: grid; gap: 12px; margin-top: 20px; }
 .st-mokit-ala .ev-nappi { white-space: normal; text-align: center; text-wrap: balance; }
 .st-mokit-ala .st-pieni { text-wrap: pretty; }
-@media (min-width: 640px) { .st-mokit-ala { grid-template-columns: repeat(2, max-content); justify-content: start; gap: 12px 14px; } .st-mokit-ala .st-pieni { grid-column: 1 / -1; } }
+@media (min-width: 640px) { .st-mokit-ala { display: flex; flex-wrap: wrap; gap: 12px 14px; } .st-mokit-ala .st-pieni { flex: 1 0 100%; } }
 /* Kohdevälilehtiä on seitsemän: puhelimella kolme palstaa, ja viimeinen täyttää rivin. */
 @media (max-width: 639.98px) {
   .st-valilehdet--kohteet { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -159,7 +159,7 @@
   .st-kohdekortit .st-napit .ev-nappi { min-height: 44px; padding: 8px 14px; font-size: 15px; }
 }
 @media (min-width: 640px) { .st-kohdekortti .st-napit .ev-nappi { min-height: 46px; padding: 9px 20px; } }
-@media (min-width: 640px) and (max-width: 1023.98px) {
+@media (min-width: 640px) and (max-width: 1279.98px) {
   .st-kohdekortit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .st-kohdekortit .ev-kortti { display: flex; }
   .st-kohdekortit .ev-kortti-kuva { flex: none; aspect-ratio: 16 / 9; min-height: 0; }
@@ -230,6 +230,7 @@
 .st-tunnusluvut--kohde dd { display: flex; align-items: center; min-height: 34px; }
 .st-tunnusluvut--kohde dd.st-lause { font-size: 18px; font-weight: 740; line-height: 1.22; letter-spacing: -.012em; white-space: normal; text-wrap: balance; }
 .st-tunnusluvut--kohde dt { overflow-wrap: anywhere; }
+@media (min-width: 1440px) { .st-etukortti .st-tunnusluvut--kohde dd.st-lause { font-size: 26px; } }
 @media (min-width: 1024px) { .st-tunnusluvut--kohde dd { min-height: 50px; } .st-tunnusluvut--kohde dd.st-lause { font-size: 22px; } }
 .st-johdanto { display: flex; flex-direction: column; gap: 20px; justify-content: center; }
 @media (min-width: 1024px) { .st-johdanto > .st-teksti { font-size: 18px; } }
@@ -414,9 +415,19 @@
 @media (min-width: 1720px) and (max-width: 2079.98px) { .lvuk.lvuk.lvuk { --lvuk-max: 1472px; } }
 
 /* ── Kuvakatsauksen korjaukset 24.12.2026 ── */
+/* Otsikko pysyy yhdellä rivillä, kun se mahtuu. Kahdella rivillä viimeinen sana ei jää yksin. */
+@media (min-width: 1024px) { .ev-ots h2 { text-wrap: pretty; } }
+.st-kehotus--paneeli h3 { text-wrap: balance; }
 .st-kaari--haku .st-mokit-otsake .ev-h2 { font-size: clamp(30px, 22.5px + 1.95vw, 60px); }
 .st-alueet + .st-tunnusluvut-ajat { text-align: left; }
 @media (min-width: 640px) { .st-alueet + .st-tunnusluvut-ajat { padding-inline: 28px; } }
+/* Vertailun jokainen rivi käyttää samoja palstoja, joten otsikot ovat tietojen kohdalla myös silloin, kun viimeinen palsta on tyhjä. */
+@supports (grid-template-columns: subgrid) {
+  @media (min-width: 1024px) {
+    .st-vertailu { display: grid; grid-template-columns: var(--palstat); column-gap: 28px; }
+    .st-vertailu-ots, .st-vertailu-rivi { grid-column: 1 / -1; grid-template-columns: subgrid; }
+  }
+}
 @media (min-width: 1024px) {
   .st-vertailu-rivi { align-items: baseline; }
   .st-askeleet:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 44px; }
@@ -454,9 +465,13 @@
 
 /* ── Etusivu puhelimella: noin 15 ruutua (SAANNOT 53). Tekstit pysyvät sivulla, pitkät johdannot näkyvät tabletista ylöspäin. ── */
 @media (max-width: 639.98px) {
-  .st-etusivu { --ev-vali: 48px; }
+  .st-etusivu { --ev-vali: 46px; }
   .st-etusivu :is(.st-otsake .ev-ots-johdanto, .st-vain-iso, .st-hintapaneeli .st-teksti, .st-hintapaneeli .st-vinkki, .st-valintarivi) { display: none; }
+  .st-etusivu :is(.st-hintarivi, .st-ankkurit) small { display: none; }
   .st-etusivu .st-otsake .ev-ots { margin-bottom: 20px; }
+  .st-etusivu .st-mokit-otsake { position: relative; }
+  .st-etusivu .st-mokit-otsake .ev-h2 { padding-right: 108px; }
+  .st-etusivu .st-mokit-otsake > img { position: absolute; top: 2px; right: 0; height: 38px; padding: 8px 11px; border-radius: 10px; }
   .st-etusivu .st-hintarivi { row-gap: 9px; padding-block: 13px 15px; }
   .st-etusivu .st-valilehdet--kohteet { display: flex; margin-inline: calc(-1 * var(--ev-reuna)); padding-inline: var(--ev-reuna); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
   .st-etusivu .st-valilehdet--kohteet::-webkit-scrollbar { display: none; }
@@ -481,7 +496,7 @@
 .st-eksynyt { position: relative; padding-bottom: 12px; background: linear-gradient(180deg, var(--ev-jaa), var(--ev-lumi)); font-family: var(--font-body); }
 .st-eksynyt > .st-osakuva { height: clamp(250px, 40svh, 460px); min-height: 0; border-radius: 0; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }
 .st-eksynyt > div:not(.st-osakuva) { display: block; min-height: 0; margin-top: -120px; padding-inline: var(--ev-reuna); }
-.st-eksynyt > div:not(.st-osakuva) > div { position: relative; max-width: 780px; margin-inline: auto; padding: 30px 20px 32px; border: 1px solid var(--ev-reunaviiva); border-radius: 24px; background: #fff; box-shadow: var(--ev-varjo-iso); }
+.st-eksynyt > div:not(.st-osakuva) > div { position: relative; max-width: 900px; margin-inline: auto; padding: 30px 20px 32px; border: 1px solid var(--ev-reunaviiva); border-radius: 24px; background: #fff; box-shadow: var(--ev-varjo-iso); }
 .st-eksynyt h1 { font-family: var(--font-body); font-size: clamp(30px, 22px + 2.2vw, 52px); font-weight: 760; line-height: 1.06; letter-spacing: -.034em; text-transform: none; color: #0F172A; text-wrap: balance; }
 .st-eksynyt p { max-width: 56ch; margin-inline: auto; font-size: 17px; line-height: 1.6; color: #0F172A; text-wrap: balance; }
 .st-eksynyt p:first-child { margin-bottom: 6px; font-family: var(--font-body); font-size: 20px; font-weight: 750; line-height: 1.2; letter-spacing: 0; color: #002F6C !important; opacity: 1 !important; }

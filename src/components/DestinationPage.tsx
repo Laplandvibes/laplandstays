@@ -279,6 +279,20 @@ const CABIN_PAGE_LABEL: Partial<Record<string, string>> = {
 }
 const CABIN_PAGE_AREA: Partial<Record<string, string>> = { levi: 'levi', yllas: 'yllas', saariselka: 'saariselka', rovaniemi: 'rovaniemi', inari: 'inari', ruka: 'ruka', 'pyha-luosto': 'pyha-luosto' }
 
+/** Lentoaseman lyhenne luvun alussa ("KTT 15 min") kaupungin nimenä lukijan kielellä. */
+const ASEMAT: Record<string, { latin: string } & Partial<Record<Lang, string>>> = {
+  KTT: { latin: 'Kittilä', ja: 'キッティラ', ko: '키틸래', 'zh-CN': '基蒂萊' },
+  RVN: { latin: 'Rovaniemi', ja: 'ロヴァニエミ', ko: '로바니에미', 'zh-CN': '羅瓦涅米' },
+  IVL: { latin: 'Ivalo', ja: 'イヴァロ', ko: '이발로', 'zh-CN': '伊瓦洛' },
+  KAO: { latin: 'Kuusamo', ja: 'クーサモ', ko: '쿠사모', 'zh-CN': '庫薩莫' },
+}
+/** Luvun näkyvä muoto: aseman nimi, ja "41 · 22" lukijan kielen ja-sanalla ("41 ja 22"), koska välipistettä ei käytetä teksteissä. */
+const luvunMuoto = (arvo: string, lang: Lang) => {
+  const osat = arvo.split(' · ')
+  const teksti = osat.length > 1 ? new Intl.ListFormat(lang === 'zh-CN' ? 'zh-Hant' : lang, { type: 'conjunction' }).format(osat) : arvo
+  return teksti.replace(/^(KTT|RVN|IVL|KAO)(?=[\s\u00a0,，\d])/, (k) => ASEMAT[k][lang] ?? ASEMAT[k].latin)
+}
+
 export default function DestinationPage(p: DestinationPageProps) {
   const lang = useLang()
   const to = useLocalePath()
@@ -496,8 +510,8 @@ export default function DestinationPage(p: DestinationPageProps) {
           <a href={searchUrl} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', `destination_overview_${sidSlug}`, searchUrl)} className="ev-nappi ev-nappi--teko">{ui.seePricesIn(p.name)}<Nuoli suunta="ulos" /></a>
         </Ylaosa>
 
-        {/* ETUKORTTI: kohteen luvut ja sivun osiot. Yli 12 merkin arvo on lause ("Kulkee kaupungin läpi"), joten se saa pienemmän koon
-            ja rivittyy: sääntö on tiedossa eikä kielessä, joten se pätee kaikilla 12 kielellä (mitattu 23.8. ja 18.9.2026). */}
+        {/* ETUKORTTI: kohteen luvut ja sivun osiot. Osa arvoista on lauseita ("Kulkee kaupungin läpi"), joten kaikki neljä ovat samaa,
+            rivittyvää kokoa kaikilla 12 kielellä. Lentoasema on nimellä eikä lyhenteellä (SAANNOT 129). */}
         <section className="ev-osio st-etu">
           <div className="ev-sisus">
             <div className="st-etukortti">
@@ -505,7 +519,7 @@ export default function DestinationPage(p: DestinationPageProps) {
                 {b.facts.map((f) => (
                   <div key={f.label}>
                     <dt>{f.label}</dt>
-                    <dd className={f.value.length > 12 ? 'st-lause' : undefined}>{nb(f.value)}</dd>
+                    <dd className="st-lause">{nb(luvunMuoto(f.value, lang))}</dd>
                   </div>
                 ))}
               </dl>

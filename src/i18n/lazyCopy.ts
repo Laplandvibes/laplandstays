@@ -3,6 +3,13 @@ import { langFromPath, type Lang } from './useLang'
 
 type Loaders<T> = Record<Lang, () => Promise<{ default: T }>>
 
+/**
+ * Valmis teksti lupauksena, jonka Reactin `use` lukee odottamatta (React katsoo kentät `status` ja `value`).
+ * `use` kutsutaan näin jokaisella piirrolla: jos se jäi pois silloin, kun teksti ehti välimuistiin kesken odotuksen, React sekosi
+ * seuraavista koukuista (virhe 467, mitattu 24.12.2026 elävältä sivulta: 8 / 384 mökkisivun avausta).
+ */
+const valmis = <T>(value: T): Promise<T> => Object.assign(new Promise<T>((ok) => ok(value)), { status: 'fulfilled' as const, value })
+
 const pendingByCache = new WeakMap<object, Partial<Record<Lang, Promise<unknown>>>>()
 
 /**
@@ -12,7 +19,7 @@ const pendingByCache = new WeakMap<object, Partial<Record<Lang, Promise<unknown>
  */
 export function loadLazyCopy<T>(lang: Lang, cache: Partial<Record<Lang, T>>, loaders: Loaders<T>): Promise<T> {
   const hit = cache[lang]
-  if (hit) return Promise.resolve(hit)
+  if (hit) return valmis(hit)
   let pending = pendingByCache.get(cache)
   if (!pending) {
     pending = {}
@@ -35,7 +42,7 @@ export function loadLazyCopy<T>(lang: Lang, cache: Partial<Record<Lang, T>>, loa
  * English for as long as the chunk took to arrive on a slow connection.
  */
 export function useLazyCopy<T>(lang: Lang, cache: Partial<Record<Lang, T>>, loaders: Loaders<T>): T {
-  return cache[lang] ?? use(loadLazyCopy(lang, cache, loaders)) ?? (cache.en as T)
+  return use(loadLazyCopy(lang, cache, loaders)) ?? (cache.en as T)
 }
 
 /**
