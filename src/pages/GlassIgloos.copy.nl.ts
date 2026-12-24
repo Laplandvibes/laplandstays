@@ -12,15 +12,15 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const nl: GlassIgloosCopy = {
   seo: {
-    title: 'Glazen iglo’s in Lapland: 11 resorts in Finland vergeleken',
+    title: 'Glazen iglo’s in Lapland. Iglohotels in Finland vergeleken',
     description:
-      'Glazen iglo’s en iglohotels in Fins Lapland vergeleken: 11 resorts in Rovaniemi, Saariselkä, Inari en Levi, met luchthaven, kamertype en wanneer u moet boeken.',
+      'Glazen iglo’s en iglohotels in Fins Lapland vergeleken. 11 resorts in Rovaniemi, Saariselkä, Inari en Levi, met luchthaven, kamertype en wanneer u moet boeken.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'Glazen iglo’s in Lapland',
   keywords: ['glazen iglo lapland', 'iglo hotel lapland', 'glazen iglo', 'iglo lapland', 'iglo hotel finland', 'iglo rovaniemi', 'kakslauttanen'],
   adBadge: 'Bevat advertentielinks',
-  h1: 'Glazen iglo’s in Fins Lapland',
+  h1: 'Glazen iglo’s in Lapland',
   lead:
     'Een glazen iglo in Fins Lapland kan een kleine accommodatie voor twee of drie gasten zijn, of een blokhut die met een glazen iglo verbonden is. De naam is dezelfde, maar het gebouw, hoe groot het stuk hemel boven het bed is en wat er in de prijs zit, verschillen. Deze pagina zet 11 resorts op een rij naar gebied, dichtstbijzijnde luchthaven en kamertype, en helpt u een gebied te kiezen dat bij uw reis past.',
   heroAlt: 'Glazen iglo’s in een besneeuwd bos bij Kakslauttanen Arctic Resort in Saariselkä, met twee mensen die over het pad lopen',

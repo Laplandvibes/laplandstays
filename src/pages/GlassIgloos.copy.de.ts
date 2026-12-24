@@ -10,15 +10,15 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const de: GlassIgloosCopy = {
   seo: {
-    title: 'Glasiglu in Finnland: 11 Resorts in Lappland im Vergleich',
+    title: 'Glasiglu in Finnland. Iglu-Hotels in Lappland im Vergleich',
     description:
-      'Glasiglus in Finnisch-Lappland im Vergleich: 11 Resorts in Rovaniemi, Saariselkä, Inari und Levi, mit nächstem Flughafen, Zimmertyp und Buchungszeitpunkt.',
+      'Glasiglus in Finnisch-Lappland im Vergleich. 11 Resorts in Rovaniemi, Saariselkä, Inari und Levi, mit nächstem Flughafen, Zimmertyp und Buchungszeitpunkt.',
   },
   breadcrumbHome: 'Startseite',
   breadcrumbPage: 'Glasiglus in Finnland',
   keywords: ['glasiglu finnland', 'glasiglu lappland', 'glas iglu lappland', 'glasiglu rovaniemi', 'glasiglu saariselkä', 'glasiglu levi', 'kakslauttanen', 'aurora cabin'],
   adBadge: 'Enthält Werbelinks',
-  h1: 'Glasiglus in Finnland',
+  h1: 'Glasiglu in Finnland',
   lead:
     'Ein Glasiglu in Finnisch-Lappland kann eine kleine Einheit für zwei oder drei Gäste sein oder ein Blockhaus, an das ein Glasiglu angebaut ist. Der Name ist derselbe, aber das Gebäude, die Größe des Himmelsausschnitts über dem Bett und das, was im Preis enthalten ist, sind es nicht. Diese Seite stellt 11 Resorts nach Region, nächstem Flughafen und Zimmertyp nebeneinander und hilft Ihnen, eine Region zu wählen, die zu Ihrer Reise passt.',
   heroAlt: 'Glasiglus im verschneiten Wald des Kakslauttanen Arctic Resort in Saariselkä, zwei Menschen gehen auf dem Weg',

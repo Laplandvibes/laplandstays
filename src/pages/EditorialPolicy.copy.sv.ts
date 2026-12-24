@@ -3,11 +3,11 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Redaktionell policy, så granskar vi",
-    "description": "Så verifierar LaplandStays priser, namnger boenden, förblir oberoende av affiliatepartner och hanterar rättelser: våra redaktionella riktlinjer."
+    "description": "Så verifierar LaplandStays priser, namnger boenden, förblir oberoende av affiliatepartner och hanterar rättelser. Våra redaktionella riktlinjer."
   },
   "ui": {
     "eyebrow": "Redaktion",
-    "h1": "Så granskar vi",
+    "h1": "Redaktionell policy",
     "intro": "De riktlinjer som LaplandStays bygger på. Var priserna kommer ifrån, hur partnerrelationer hanteras och vad som händer när något är fel.",
     "principlesEyebrow": "Fyra principer",
     "principlesH2": "Vad du kan förvänta dig",

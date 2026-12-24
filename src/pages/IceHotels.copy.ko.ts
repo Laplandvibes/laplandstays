@@ -12,15 +12,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const ko: IceHotelsCopy = {
   seo: {
-    title: '핀란드 아이스 호텔: 라플란드 눈 속에서 하룻밤',
+    title: '핀란드 아이스 호텔, 라플란드 눈 속에서 하룻밤',
     description:
-      '2026–27년 겨울 핀란드 라플란드의 아이스 호텔과 스노호텔. 로바니에미의 Arctic SnowHotel, 윌래스 근처 SnowVillage, 퓌해 근처의 눈 이글루와 당일 방문지까지 소개합니다.',
+      '핀란드 라플란드의 아이스 호텔과 스노호텔. 로바니에미의 Arctic SnowHotel, 윌래스 근처 SnowVillage, 퓌해 근처의 눈 이글루와 당일 방문지까지 소개합니다.',
   },
   breadcrumbHome: '홈',
   breadcrumbPage: '핀란드 라플란드 아이스 호텔',
   keywords: ['아이스 호텔', '아이스호텔', '얼음 호텔', '핀란드 아이스 호텔', '라플란드 아이스 호텔', '스노호텔', '로바니에미 아이스 호텔', 'arctic snowhotel'],
   adBadge: '광고 링크 포함',
-  h1: '핀란드 라플란드의 아이스 호텔과 스노호텔',
+  h1: '핀란드 아이스 호텔',
   lead:
     '2026–27년 겨울에 핀란드 라플란드에서 눈으로 지은 방에 묵을 수 있는 곳은 세 곳입니다. 로바니에미 근교의 Arctic SnowHotel, 윌래스 근처의 SnowVillage, 퓌해 근처에 있는 Lucky Ranch의 눈 이글루입니다. 가장 유명한 ICEHOTEL은 스웨덴에 있습니다. 이 페이지에서는 숙소마다 하룻밤에 무엇이 포함되는지, 그리고 묵지 않고도 둘러볼 수 있는 곳은 어디인지 안내합니다.',
   heroAlt: '로바니에미 근교 Arctic SnowHotel의 눈으로 지은 스위트룸: 얼음 조각 사이에 놓인 모피를 덮은 침대와 눈 벽에 새긴 날개를 펼친 새',

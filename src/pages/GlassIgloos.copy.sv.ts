@@ -16,15 +16,15 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const sv: GlassIgloosCopy = {
   seo: {
-    title: 'Glasigloo i Finland: 11 igloohotell och glasstugor jämförda',
+    title: 'Glasigloo i Finland. Igloohotell i Lappland jämförda',
     description:
-      'Glasigloor i finska Lappland jämförda: 11 anläggningar i Rovaniemi, Saariselkä, Inari och Levi, med närmaste flygplats, rumstyp och när du ska boka.',
+      'Glasigloor i finska Lappland jämförda. 11 anläggningar i Rovaniemi, Saariselkä, Inari och Levi, med närmaste flygplats, rumstyp och när du ska boka.',
   },
   breadcrumbHome: 'Hem',
   breadcrumbPage: 'Glasigloor i Finland',
   keywords: ['glasigloo finland', 'igloo hotell finland', 'glasigloo', 'glasiglo', 'glasigloo lappland', 'glasigloo rovaniemi', 'kakslauttanen'],
   adBadge: 'Innehåller reklamlänkar',
-  h1: 'Glasigloor i Finland',
+  h1: 'Glasigloo i Finland',
   lead:
     'En glasigloo i finska Lappland kan vara en liten byggnad för två eller tre gäster eller en timmerstuga som är ihopbyggd med en glasigloo. Namnet är detsamma, men byggnaden, hur mycket himmel du ser från sängen och vad som ingår i priset skiljer sig åt. Den här sidan listar 11 anläggningar efter område, närmaste flygplats och rumstyp, och hjälper dig att välja ett område som passar din resa.',
   heroAlt: 'Glasigloor i snötäckt skog på Kakslauttanen Arctic Resort i Saariselkä, två personer går på stigen',

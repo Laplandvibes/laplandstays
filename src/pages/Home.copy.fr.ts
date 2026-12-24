@@ -3,7 +3,7 @@ import type { PageCopy } from './Home.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Logement en Laponie, hébergements à Levi, Ylläs et Inari",
-    "description": "Où loger en Laponie : igloos de verre, chalets aux aurores et hôtels à Levi, Ylläs, Saariselkä et Inari comparés, et ce qu'il faut réserver en premier."
+    "description": "Où loger en Laponie. Igloos de verre, chalets aux aurores et hôtels à Levi, Ylläs, Saariselkä et Inari comparés, et ce qu'il faut réserver en premier."
   },
   "faq": {
     "@context": "https://schema.org",

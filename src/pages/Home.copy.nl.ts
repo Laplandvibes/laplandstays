@@ -3,7 +3,7 @@ import type { PageCopy } from './Home.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Overnachten in Lapland, accommodatie in Levi, Ylläs en Inari",
-    "description": "Waar te verblijven in Lapland: glasiglo's, noorderlichthutten en Lapland-hotels in Levi, Ylläs, Saariselkä en Inari. Privésauna's, noorderlichtwekkers."
+    "description": "Waar te verblijven in Lapland. Glasiglo's, noorderlichthutten en Lapland-hotels in Levi, Ylläs, Saariselkä en Inari. Privésauna's, noorderlichtwekkers."
   },
   "faq": {
     "@context": "https://schema.org",

@@ -3,12 +3,12 @@ import type { PageCopy } from './Transport.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Come arrivare in Lapponia, voli, treni, auto',
-    description: 'Trasporti per la Lapponia: quale aeroporto per Levi, Ylläs, Saariselkä, Inari e Rovaniemi, prezzi reali di bus e taxi, il treno notturno e quando noleggiare.',
+    title: 'Arrivare a Levi, Ylläs e Saariselkä. Aeroporti e transfer',
+    description: 'Trasporti per la Lapponia. Quale aeroporto per Levi, Ylläs, Saariselkä, Inari e Rovaniemi, prezzi reali di bus e taxi, il treno notturno e quando noleggiare.',
   },
   ui: {
     eyebrow: 'Arrivare',
-    h1: 'Come arrivare in Lapponia',
+    h1: 'Arrivare a Levi, Ylläs e Saariselkä',
     heroAlt: "L'aeroporto di Kittilä in inverno: la torre di controllo e il terminal dietro un piazzale circondato da cumuli di neve sotto un cielo pallido",
     lead: 'Quattro aeroporti, un treno notturno da Helsinki, quattro prezzi reali di autobus.',
     airportsEyebrow: 'Per aeroporto',

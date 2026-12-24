@@ -14,15 +14,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const it: IceHotelsCopy = {
   seo: {
-    title: "Hotel di ghiaccio in Lapponia finlandese: notti nella neve",
+    title: "Hotel di ghiaccio nella Lapponia finlandese. Notti nella neve",
     description:
-      "Hotel di ghiaccio in Lapponia finlandese, inverno 2026–27: Arctic SnowHotel a Rovaniemi, SnowVillage vicino a Ylläs, igloo di neve a Pyhä e visite di giorno.",
+      "Hotel di ghiaccio nella Lapponia finlandese. Arctic SnowHotel a Rovaniemi, SnowVillage vicino a Ylläs, igloo di neve a Pyhä e visite di giorno.",
   },
   breadcrumbHome: "Home",
   breadcrumbPage: "Hotel di ghiaccio in Lapponia finlandese",
   keywords: ["hotel di ghiaccio", "hotel di ghiaccio lapponia", "hotel di ghiaccio rovaniemi", "hotel di ghiaccio finlandia", "arctic snowhotel", "hotel di neve", "snowcastle kemi"],
   adBadge: "Contiene link pubblicitari",
-  h1: "Hotel di ghiaccio e di neve nella Lapponia finlandese",
+  h1: "Hotel di ghiaccio nella Lapponia finlandese",
   lead:
     "Nell'inverno 2026–27 ci sono tre posti nella Lapponia finlandese dove si può dormire in una camera costruita con la neve: l'Arctic SnowHotel vicino a Rovaniemi, lo SnowVillage nei pressi di Ylläs e gli igloo di neve del Lucky Ranch vicino a Pyhä. L'hotel di ghiaccio più famoso, l'ICEHOTEL, si trova invece in Svezia. Questa pagina spiega che cosa comprende ogni notte e quali luoghi si possono visitare anche senza pernottare.",
   heroAlt: "Una suite di neve all'Arctic SnowHotel, vicino a Rovaniemi: un letto con coperte di pelliccia tra sculture di ghiaccio e un uccello ad ali spiegate scolpito nella parete di neve",

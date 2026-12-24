@@ -3,7 +3,7 @@ import type { PageCopy } from './Home.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Lapin majoitus, kohteina Levi, Ylläs, Saariselkä ja Inari",
-    "description": "Missä yöpyä Lapissa: lasi-iglut, revontulimökit ja hotellit Levillä, Ylläksellä, Saariselällä ja Inarissa. Vertaa kyliä ja katso, mitä varata ensin."
+    "description": "Missä yöpyä Lapissa. Lasi-iglut, revontulimökit ja hotellit Levillä, Ylläksellä, Saariselällä ja Inarissa. Vertaa kyliä ja katso, mitä varata ensin."
   },
   "faq": {
     "@context": "https://schema.org",

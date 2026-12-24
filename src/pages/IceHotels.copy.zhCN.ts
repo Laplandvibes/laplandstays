@@ -15,15 +15,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const zhCN: IceHotelsCopy = {
   seo: {
-    title: '芬蘭冰旅館：拉普蘭哪裡能在雪屋過夜',
+    title: '芬蘭冰旅館，拉普蘭哪裡能在雪屋過夜',
     description:
-      '2026–27年冬季芬蘭拉普蘭的冰雪飯店：羅瓦涅米的Arctic SnowHotel、於拉斯附近的SnowVillage和皮哈的雪屋，另附白天就能參觀的地方。',
+      '芬蘭拉普蘭的冰雪飯店，包括羅瓦涅米的Arctic SnowHotel、於拉斯附近的SnowVillage和皮哈的雪屋，另附白天就能參觀的地方。',
   },
   breadcrumbHome: '首頁',
   breadcrumbPage: '芬蘭拉普蘭冰雪飯店',
   keywords: ['芬蘭冰旅館', '冰雪飯店', '冰屋飯店', '芬蘭冰屋', '雪屋', '雪村', 'arctic snowhotel'],
   adBadge: '包含聯盟連結',
-  h1: '芬蘭拉普蘭的冰雪飯店',
+  h1: '芬蘭冰旅館',
   lead:
     '2026–27年冬季，芬蘭拉普蘭有三個地方能讓您睡在用雪砌成的房間裡：羅瓦涅米附近的Arctic SnowHotel、於拉斯附近的SnowVillage，以及皮哈附近Lucky Ranch的雪屋。名氣最大的冰旅館ICEHOTEL其實在瑞典。本頁說明每個地方的住宿包含哪些內容，以及不過夜也能參觀的地點。',
   heroAlt: '羅瓦涅米附近Arctic SnowHotel的雪屋套房：冰雕環繞著鋪有毛皮的床，雪牆上刻著一隻展翅的鳥',

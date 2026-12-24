@@ -15,9 +15,9 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const zhCN: GlassIgloosCopy = {
   seo: {
-    title: '芬蘭玻璃屋：拉普蘭11間度假村比較',
+    title: '芬蘭玻璃屋，拉普蘭極光屋與度假村比較',
     description:
-      '比較芬蘭拉普蘭的極光玻璃屋：羅瓦涅米、薩利色爾卡、伊納里與萊維共11間度假村，一次看懂各家最近的機場、房型，以及該在什麼時候預訂。',
+      '比較芬蘭拉普蘭的極光玻璃屋。羅瓦涅米、薩利色爾卡、伊納里與萊維共11間度假村，一次看懂各家最近的機場、房型，以及該在什麼時候預訂。',
   },
   breadcrumbHome: '首頁',
   breadcrumbPage: '芬蘭玻璃屋',

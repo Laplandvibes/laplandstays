@@ -3,7 +3,7 @@ import type { PageCopy } from './Home.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Unterkünfte in Lappland, in Levi, Ylläs, Saariselkä und Inari",
-    "description": "Wo Sie in Lappland übernachten: Glasiglus, Polarlicht-Hütten und Hotels in Levi, Ylläs, Saariselkä und Inari im Vergleich. Und was Sie zuerst buchen sollten."
+    "description": "Wo Sie in Lappland übernachten. Glasiglus, Polarlicht-Hütten und Hotels in Levi, Ylläs, Saariselkä und Inari im Vergleich. Und was Sie zuerst buchen sollten."
   },
   "faq": {
     "@context": "https://schema.org",

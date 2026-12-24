@@ -4,11 +4,11 @@ import type { PageCopy } from './WhenToGo.copy.types'
 const copy: PageCopy = {
   seo: {
     title: 'Milloin Lappiin, kuukausi kuukaudelta',
-    description: 'Revontulet syys–huhtikuussa, hiihto tammi–maaliskuussa, keskiyön aurinko kesä–heinäkuussa. Kuukausiopas Lappiin: milloin kohteet täyttyvät, valo, budjetti.',
+    description: 'Revontulet syys–huhtikuussa, hiihto tammi–maaliskuussa, keskiyön aurinko kesä–heinäkuussa. Kuukausiopas Lappiin. Milloin kohteet täyttyvät, valo, budjetti.',
   },
   ui: {
     eyebrow: 'Suunnittelu',
-    h1: 'Milloin matkustaa',
+    h1: 'Milloin Lappiin',
     heroAlt: "Ruskan värit Kilpisjärven ympäristön tuntureilla, punainen mökki rannalla",
     lead: 'Aito Lapin kalenteri: milloin revontulet syttyvät, milloin rinteet pitävät lunta ja milloin kaikki on jo varattu.',
     seasonsEyebrow: 'Neljä päällekkäistä sesonkia',

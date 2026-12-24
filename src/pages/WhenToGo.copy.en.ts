@@ -2,11 +2,11 @@
 const copy = {
   seo: {
     title: 'When to Visit Lapland, Month by Month',
-    description: 'Aurora season Sep–Apr, peak ski Jan–Mar, midnight sun Jun–Jul, a month-by-month guide to Finnish Lapland: when properties book out, daylight hours and budget.',
+    description: 'Aurora season Sep–Apr, peak ski Jan–Mar, midnight sun Jun–Jul, a month-by-month guide to Finnish Lapland. When properties book out, daylight hours and budget.',
   },
   ui: {
     eyebrow: 'Planning',
-    h1: 'When to Go',
+    h1: 'When to Visit Lapland',
     heroAlt: "Autumn ruska colours on the fells around Lake Kilpisjärvi, a red cabin on the shore",
     lead: 'The real Lapland calendar: when the aurora opens, when the slopes hold snow, and when everything books out.',
     seasonsEyebrow: 'Four overlapping seasons',

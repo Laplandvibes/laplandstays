@@ -3,12 +3,12 @@ import type { PageCopy } from './Transport.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Miten Lappiin, lennot, junat, autot',
-    description: 'Suomen Lapin kuljetukset: mikä lentokenttä Leville, Ylläkselle, Saariselälle, Inariin ja Rovaniemelle, bussien ja taksien hinnat, yöjuna ja autonvuokraus.',
+    title: 'Matka Leville, Ylläkselle ja Saariselälle. Lennot ja bussit',
+    description: 'Suomen Lapin kuljetukset. Mikä lentokenttä Leville, Ylläkselle, Saariselälle, Inariin ja Rovaniemelle, bussien ja taksien hinnat, yöjuna ja autonvuokraus.',
   },
   ui: {
     eyebrow: 'Saapuminen',
-    h1: 'Miten päästä Lappiin',
+    h1: 'Matka Leville, Ylläkselle ja Saariselälle',
     heroAlt: "Kittilän lentoasema talvella: lennonjohtotorni ja terminaali lumivallien takana vaalean taivaan alla",
     lead: 'Neljä lentokenttää, yksi yöjuna Helsingistä, neljä todellista bussihintaa.',
     airportsEyebrow: 'Lentokentittäin',

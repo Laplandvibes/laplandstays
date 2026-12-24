@@ -3,12 +3,12 @@ import type { PageCopy } from './Transport.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Hoe naar Lapland, vluchten, treinen, auto\'s',
-    description: 'Vervoer naar Fins Lapland: welke luchthaven voor Levi, Ylläs, Saariselkä, Inari, Rovaniemi, echte bus- en taxitarieven, de nachttrein en autohuur.',
+    title: 'Naar Levi, Ylläs en Saariselkä. Luchthavens en transfers',
+    description: 'Vervoer naar Fins Lapland. Welke luchthaven voor Levi, Ylläs, Saariselkä, Inari, Rovaniemi, echte bus- en taxitarieven, de nachttrein en autohuur.',
   },
   ui: {
     eyebrow: 'Aankomst',
-    h1: 'Hoe komt u in Lapland',
+    h1: 'Naar Levi, Ylläs en Saariselkä',
     heroAlt: "Luchthaven Kittilä in de winter: de verkeerstoren en terminal achter een platform met sneeuwwallen onder een bleke hemel",
     lead: 'Vier luchthavens, één nachttrein vanuit Helsinki, vier echte busprijzen.',
     airportsEyebrow: 'Per luchthaven',

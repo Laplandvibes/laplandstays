@@ -3,12 +3,12 @@ import type { PageCopy } from './Transport.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Så tar du dig till Lappland, flyg, tåg, bilar',
-    description: 'Transport till finska Lappland: vilken flygplats för Levi, Ylläs, Saariselkä, Inari, Rovaniemi, riktiga buss- och taxipriser, nattåget och biluthyrning.',
+    title: 'Så når du Levi, Ylläs och Saariselkä. Flygplats och transfer',
+    description: 'Transport till finska Lappland. Vilken flygplats för Levi, Ylläs, Saariselkä, Inari, Rovaniemi, riktiga buss- och taxipriser, nattåget och biluthyrning.',
   },
   ui: {
     eyebrow: 'Att ta sig dit',
-    h1: 'Så tar du dig till Lappland',
+    h1: 'Så når du Levi, Ylläs och Saariselkä',
     heroAlt: "Kittilä flygplats på vintern: flygledartornet och terminalen bakom en plan kantad av snövallar under en blek himmel",
     lead: 'Fyra flygplatser, ett nattåg från Helsingfors, fyra riktiga busspriser.',
     airportsEyebrow: 'Efter flygplats',

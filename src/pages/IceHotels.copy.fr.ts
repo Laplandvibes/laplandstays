@@ -19,15 +19,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const fr: IceHotelsCopy = {
   seo: {
-    title: 'Hôtel de glace en Laponie finlandaise : dormir dans la neige',
+    title: 'Hôtel de glace en Laponie finlandaise. Dormir dans la neige',
     description:
-      'Hôtels de glace en Laponie finlandaise, hiver 2026–27 : Arctic SnowHotel à Rovaniemi, SnowVillage près d’Ylläs, igloos de neige à Pyhä et visites à la journée.',
+      'Hôtels de glace en Laponie finlandaise. Arctic SnowHotel à Rovaniemi, SnowVillage près d’Ylläs, igloos de neige à Pyhä et visites à la journée.',
   },
   breadcrumbHome: 'Accueil',
   breadcrumbPage: 'Hôtels de glace en Laponie finlandaise',
   keywords: ['hôtel de glace', 'hôtel de glace laponie', 'arctic snowhotel', 'hôtel de glace rovaniemi', 'hôtel de glace finlande', 'snow village laponie', 'hôtel de neige laponie'],
   adBadge: 'Contient des liens d’affiliation',
-  h1: 'Hôtels de glace et de neige en Laponie finlandaise',
+  h1: 'Hôtel de glace en Laponie finlandaise',
   lead:
     'Pendant l’hiver 2026–27, trois lieux de Laponie finlandaise vous permettent de dormir dans une chambre construite en neige : Arctic SnowHotel près de Rovaniemi, SnowVillage près d’Ylläs et les igloos de neige de Lucky Ranch près de Pyhä. L’ICEHOTEL, le plus connu des hôtels de glace, se trouve en Suède. Cette page indique ce que comprend chaque nuit et ce que vous pouvez visiter sans y dormir.',
   heroAlt: 'Une suite de neige d’Arctic SnowHotel, près de Rovaniemi : un lit couvert de fourrures parmi des sculptures de glace, et un oiseau aux ailes déployées taillé dans le mur de neige',

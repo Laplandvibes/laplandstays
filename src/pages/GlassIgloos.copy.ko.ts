@@ -11,7 +11,7 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const ko: GlassIgloosCopy = {
   seo: {
-    title: '핀란드 이글루 호텔: 라플란드 숙소 11곳 비교',
+    title: '핀란드 이글루 호텔, 라플란드 유리 이글루 비교',
     description:
       '핀란드 라플란드의 글래스 이글루 호텔 11곳을 로바니에미, 사리셀카, 이나리, 레비 지역별로 비교합니다. 가장 가까운 공항, 객실 유형, 예약 시기도 함께 안내합니다.',
   },

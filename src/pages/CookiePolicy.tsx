@@ -6,17 +6,17 @@ const META: Record<Lang, { title: string; description: string }> = {
   en: {
     title: 'Cookie Policy',
     description:
-      'Which cookies LaplandStays uses and why: essential consent storage, Google Analytics 4 only after opt-in, and partner-network affiliate attribution.',
+      'Which cookies LaplandStays uses and why. Essential consent storage, Google Analytics 4 only after opt-in, and partner-network affiliate attribution.',
   },
   fi: {
     title: 'Evästekäytäntö',
     description:
-      'Mitä evästeitä LaplandStays käyttää ja miksi: suostumuksen tallennus, Google Analytics 4 vain luvalla ja kumppaniverkostojen affiliate-attribuutio.',
+      'Mitä evästeitä LaplandStays käyttää ja miksi. Suostumuksen tallennus, Google Analytics 4 vain luvalla ja kumppaniverkostojen affiliate-attribuutio.',
   },
   de: {
     title: 'Cookie-Richtlinie',
     description:
-      'Welche Cookies LaplandStays verwendet und warum: Consent-Speicherung, Google Analytics 4 (nur nach Opt-in) und Affiliate-Attribution der Partnernetzwerke.',
+      'Welche Cookies LaplandStays verwendet und warum. Consent-Speicherung, Google Analytics 4 (nur nach Opt-in) und Affiliate-Attribution der Partnernetzwerke.',
   },
   ja: {
     title: 'クッキーポリシー',
@@ -26,12 +26,12 @@ const META: Record<Lang, { title: string; description: string }> = {
   es: {
     title: 'Política de cookies y consentimiento',
     description:
-      'Qué cookies usa LaplandStays y por qué: consentimiento, Google Analytics 4 solo tras aceptar y atribución de afiliados de las redes asociadas.',
+      'Qué cookies usa LaplandStays y por qué. Consentimiento, Google Analytics 4 solo tras aceptar y atribución de afiliados de las redes asociadas.',
   },
   'pt-BR': {
     title: 'Política de cookies',
     description:
-      'Quais cookies o LaplandStays usa e por quê: consentimento essencial, Google Analytics 4 somente após opt-in e atribuição de afiliados das redes parceiras.',
+      'Quais cookies o LaplandStays usa e por quê. Consentimento essencial, Google Analytics 4 somente após opt-in e atribuição de afiliados das redes parceiras.',
   },
   'zh-CN': {
     title: 'Cookie 政策',
@@ -46,22 +46,22 @@ const META: Record<Lang, { title: string; description: string }> = {
   fr: {
     title: 'Politique relative aux cookies',
     description:
-      "Quels cookies LaplandStays utilise et pourquoi : consentement, Google Analytics 4 après opt-in uniquement et attribution d'affiliation des réseaux partenaires.",
+      "Quels cookies LaplandStays utilise et pourquoi. Consentement, Google Analytics 4 après opt-in uniquement et attribution d'affiliation des réseaux partenaires.",
   },
   it: {
     title: 'Cookie policy',
     description:
-      "Quali cookie usa LaplandStays e perché: salvataggio del consenso, Google Analytics 4 solo dopo l'opt-in e attribuzione affiliata delle reti partner.",
+      "Quali cookie usa LaplandStays e perché. Salvataggio del consenso, Google Analytics 4 solo dopo l'opt-in e attribuzione affiliata delle reti partner.",
   },
   nl: {
     title: 'Cookiebeleid',
     description:
-      'Welke cookies LaplandStays gebruikt en waarom: opslag van toestemming, Google Analytics 4 alleen na opt-in en affiliate-attributie via partnernetwerken.',
+      'Welke cookies LaplandStays gebruikt en waarom. Opslag van toestemming, Google Analytics 4 alleen na opt-in en affiliate-attributie via partnernetwerken.',
   },
   sv: {
     title: 'Cookiepolicy',
     description:
-      'Vilka cookies LaplandStays använder och varför: lagring av samtycke, Google Analytics 4 endast efter opt-in och affiliateattribuering via partnernätverken.',
+      'Vilka cookies LaplandStays använder och varför. Lagring av samtycke, Google Analytics 4 endast efter opt-in och affiliateattribuering via partnernätverken.',
   },
 };
 

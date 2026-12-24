@@ -3,12 +3,12 @@ import type { PageCopy } from './Transport.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Anreise nach Lappland, Flug, Zug, Auto',
-    description: 'Anreise nach Finnisch-Lappland: welcher Flughafen für Levi, Ylläs, Saariselkä, Inari und Rovaniemi, echte Bus- und Taxipreise, Nachtzug und Mietwagen.',
+    title: 'Anreise nach Levi, Ylläs und Saariselkä. Flughafen, Transfer',
+    description: 'Anreise nach Finnisch-Lappland. Welcher Flughafen für Levi, Ylläs, Saariselkä, Inari und Rovaniemi, echte Bus- und Taxipreise, Nachtzug und Mietwagen.',
   },
   ui: {
     eyebrow: 'Anreise',
-    h1: 'Wie Sie nach Lappland kommen',
+    h1: 'Anreise nach Levi, Ylläs und Saariselkä',
 
     heroAlt: "Der Flughafen Kittilä im Winter: Tower und Terminal hinter einem Vorfeld mit Schneewällen unter blassem Himmel",
     lead: 'Vier Flughäfen, ein Nachtzug aus Helsinki, vier echte Buspreise.',

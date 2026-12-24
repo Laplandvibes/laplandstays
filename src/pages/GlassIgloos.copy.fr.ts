@@ -14,9 +14,9 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const fr: GlassIgloosCopy = {
   seo: {
-    title: 'Igloos de verre en Laponie : 11 hôtels comparés',
+    title: 'Igloos de verre en Laponie. Hôtels igloo comparés',
     description:
-      'Igloos de verre en Laponie finlandaise : 11 hôtels à Rovaniemi, Saariselkä, Inari et Levi, avec l’aéroport le plus proche, les chambres et quand réserver.',
+      'Igloos de verre en Laponie finlandaise. 11 hôtels à Rovaniemi, Saariselkä, Inari et Levi, avec l’aéroport le plus proche, les chambres et quand réserver.',
   },
   breadcrumbHome: 'Accueil',
   breadcrumbPage: 'Igloos de verre en Laponie',

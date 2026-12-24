@@ -5,16 +5,16 @@ const copy: CabinAreaPageCopy = {
   areas: {
     levi: {
       seo: {
-        title: 'Cabañas en Levi: casas de troncos y chalets en alquiler',
-        description: 'Cabañas y casas de vacaciones en Levi: cabañas de troncos, apartamentos a pie de pista y villas en Sirkka y Kittilä, con capacidad, dormitorios y superficie.',
+        title: 'Cabañas en Levi. Casas de troncos y chalets en alquiler',
+        description: 'Cabañas y casas de vacaciones en Levi. Cabañas de troncos, apartamentos a pie de pista y villas en Sirkka y Kittilä, con capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Levi',
       intro: 'Lomarengas ofrece {count} cabañas de alquiler en torno a Levi, desde el pueblo de Sirkka hasta Kittilä: cabañas de troncos en las laderas del fjäll, apartamentos a pie de pista junto a los remontes y grandes villas para todo un grupo. Para cada cabaña se indican abajo el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
     },
     yllas: {
       seo: {
-        title: 'Cabañas en Ylläs: Äkäslompolo e Ylläsjärvi',
-        description: 'Cabañas en Ylläs: cabañas de troncos o junto al lago y apartamentos a pie de pista en Äkäslompolo e Ylläsjärvi, con capacidad, dormitorios y superficie.',
+        title: 'Cabañas en Ylläs. Äkäslompolo e Ylläsjärvi',
+        description: 'Cabañas en Ylläs. Cabañas de troncos o junto al lago y apartamentos a pie de pista en Äkäslompolo e Ylläsjärvi, con capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Ylläs',
       intro: 'Lomarengas ofrece {count} cabañas de alquiler en torno a Ylläs y sus dos pueblos: Äkäslompolo, en la cara norte del fjäll, e Ylläsjärvi, junto a las laderas del sur. Cabañas de troncos en laderas boscosas, cabañas junto al lago y apartamentos a pie de pista. Para cada cabaña se indican abajo el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -27,8 +27,8 @@ const copy: CabinAreaPageCopy = {
     },
     ruka: {
       seo: {
-        title: 'Cabañas en Ruka: casas de vacaciones junto al Rukatunturi',
-        description: 'Cabañas y casas de vacaciones en Ruka: el pueblo de esquí y los lagos de Kuusamo, con capacidad, dormitorios y superficie. La reserva, en Lomarengas.',
+        title: 'Cabañas en Ruka. Casas de vacaciones junto al Rukatunturi',
+        description: 'Cabañas y casas de vacaciones en Ruka. El pueblo de esquí y los lagos de Kuusamo, con capacidad, dormitorios y superficie. La reserva, en Lomarengas.',
       },
       h1: 'Cabañas en Ruka',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en Ruka y en un radio de 10 km del pueblo, y otras {far} más alejadas, en la zona de lagos de Kuusamo. Ruka es una de las primeras estaciones en abrir sus pistas en otoño y la temporada se alarga hasta la primavera, así que hay semanas de cabaña disponibles durante mucho tiempo. Cada ficha indica la distancia a Ruka, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -41,8 +41,8 @@ const copy: CabinAreaPageCopy = {
     },
     saariselka: {
       seo: {
-        title: 'Cabañas en Saariselkä: alquiler al pie del Kaunispää',
-        description: 'Cabañas y casas de vacaciones en Saariselkä: cabañas de troncos y apartamentos en el pueblo y hacia Kakslauttanen, con capacidad, dormitorios y superficie.',
+        title: 'Cabañas en Saariselkä. Alquiler al pie del Kaunispää',
+        description: 'Cabañas y casas de vacaciones en Saariselkä. Cabañas de troncos y apartamentos en el pueblo y hacia Kakslauttanen, con capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Saariselkä',
       intro: 'Lomarengas ofrece {count} cabañas de alquiler en torno a Saariselkä y el Kaunispää, en el límite del parque nacional Urho Kekkonen. Es la más septentrional de las cuatro estaciones de esquí, así que aquí las noches de auroras son las más oscuras. Para cada cabaña se indican abajo el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -55,7 +55,7 @@ const copy: CabinAreaPageCopy = {
     },
     'pyha-luosto': {
       seo: {
-        title: 'Cabañas en Pyhä y Luosto: casas de vacaciones en alquiler',
+        title: 'Cabañas en Pyhä y Luosto. Casas de vacaciones en alquiler',
         description: 'Cabañas y casas de vacaciones en Pyhä y Luosto (Pelkosenniemi, Sodankylä y Kemijärvi), con capacidad, dormitorios y superficie. La reserva, en Lomarengas.',
       },
       h1: 'Cabañas en Pyhä y Luosto',
@@ -63,8 +63,8 @@ const copy: CabinAreaPageCopy = {
     },
     rovaniemi: {
       seo: {
-        title: 'Cabañas en Rovaniemi: alojamiento en el Círculo Polar',
-        description: 'Cabañas en Rovaniemi: cabañas junto al río y refugios en plena naturaleza a orillas del Ounasjoki y el Kemijoki, con capacidad, dormitorios y superficie.',
+        title: 'Cabañas en Rovaniemi. Alojamiento en el Círculo Polar',
+        description: 'Cabañas en Rovaniemi. Cabañas junto al río y refugios en plena naturaleza a orillas del Ounasjoki y el Kemijoki, con capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Rovaniemi',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km del centro de Rovaniemi y otras {far} más alejadas, en los pueblos del municipio. Desde las cabañas cercanas al centro, el Pueblo de Papá Noel y los servicios de la ciudad quedan a poca distancia en coche. Cada ficha indica la distancia al centro, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -77,8 +77,8 @@ const copy: CabinAreaPageCopy = {
     },
     inari: {
       seo: {
-        title: 'Cabañas en Inari: pueblo de Inari, Ivalo y alrededores',
-        description: 'Cabañas de alquiler de Lomarengas en Inari: el pueblo de Inari, Ivalo y el resto del municipio, con distancia, capacidad, dormitorios y superficie.',
+        title: 'Cabañas en Inari. Pueblo de Inari, Ivalo y alrededores',
+        description: 'Cabañas de alquiler de Lomarengas en Inari. El pueblo de Inari, Ivalo y el resto del municipio, con distancia, capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Inari',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km del pueblo de Inari o de Ivalo, y otras {far} más alejadas, en la naturaleza salvaje y los pueblos del municipio más extenso de Finlandia. El pueblo de Inari está a orillas del lago Inari y en él se encuentra Siida, el museo sámi; el aeropuerto de Ivalo es el más septentrional de Finlandia. Saariselkä tiene su propia página. Cada ficha indica la distancia al pueblo de Inari o a Ivalo, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -91,8 +91,8 @@ const copy: CabinAreaPageCopy = {
     },
     enontekio: {
       seo: {
-        title: 'Cabañas en Enontekiö: Kilpisjärvi, Hetta y Raattama',
-        description: 'Cabañas de alquiler de Lomarengas en Enontekiö: cerca de Kilpisjärvi, Hetta y Raattama, con distancia, capacidad, dormitorios y superficie en una página.',
+        title: 'Cabañas en Enontekiö. Kilpisjärvi, Hetta y Raattama',
+        description: 'Cabañas de alquiler de Lomarengas en Enontekiö. Cerca de Kilpisjärvi, Hetta y Raattama, con distancia, capacidad, dormitorios y superficie en una página.',
       },
       h1: 'Cabañas en Enontekiö',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km de Kilpisjärvi, Hetta o Raattama, y otras {far} más alejadas, en los pueblos de Enontekiö. Kilpisjärvi es el pueblo al pie del fjäll Saana, en el extremo noroeste de Finlandia; Hetta, la capital del municipio, está en el extremo norte del parque nacional Pallas-Yllästunturi, y Raattama es un pueblo a orillas del río Ounas. Cada ficha indica la distancia al más cercano de estos pueblos, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -105,8 +105,8 @@ const copy: CabinAreaPageCopy = {
     },
     utsjoki: {
       seo: {
-        title: 'Cabañas en Utsjoki: Utsjoki, Nuorgam y Karigasniemi',
-        description: 'Cabañas de alquiler de Lomarengas en Utsjoki: cerca del pueblo de Utsjoki, de Nuorgam y de Karigasniemi, con distancia, capacidad, dormitorios y superficie.',
+        title: 'Cabañas en Utsjoki. Utsjoki, Nuorgam y Karigasniemi',
+        description: 'Cabañas de alquiler de Lomarengas en Utsjoki. Cerca del pueblo de Utsjoki, de Nuorgam y de Karigasniemi, con distancia, capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Utsjoki',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km del pueblo de Utsjoki, de Nuorgam o de Karigasniemi, y otras {far} más alejadas. Utsjoki, a orillas del río Teno, es el municipio más septentrional de Finlandia; Nuorgam es el pueblo más al norte del país y Karigasniemi, un pueblo en la frontera con Noruega. Cada ficha indica la distancia al pueblo más cercano, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -119,8 +119,8 @@ const copy: CabinAreaPageCopy = {
     },
     muonio: {
       seo: {
-        title: 'Cabañas en Muonio: Olos y el pueblo de Muonio',
-        description: 'Cabañas de alquiler de Lomarengas en Muonio: en Olos y cerca del pueblo de Muonio, con distancia, capacidad, dormitorios y superficie en una sola página.',
+        title: 'Cabañas en Muonio. Olos y el pueblo de Muonio',
+        description: 'Cabañas de alquiler de Lomarengas en Muonio. En Olos y cerca del pueblo de Muonio, con distancia, capacidad, dormitorios y superficie en una sola página.',
       },
       h1: 'Cabañas en Muonio',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km de la estación de esquí de Olos o del pueblo de Muonio, y otras {far} más alejadas. Muonio está en la frontera con Suecia, a orillas del río Muonio, y los fjäll de Pallas se encuentran dentro del municipio. Cada ficha indica la distancia a Olos o al pueblo, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -133,8 +133,8 @@ const copy: CabinAreaPageCopy = {
     },
     kittila: {
       seo: {
-        title: 'Cabañas en Kittilä: Raattama y otros pueblos',
-        description: 'Cabañas de Lomarengas en Kittilä, fuera del pueblo de esquí de Levi: Raattama y otros pueblos, con distancia, capacidad, dormitorios y superficie.',
+        title: 'Cabañas en Kittilä. Raattama y otros pueblos',
+        description: 'Cabañas de Lomarengas en Kittilä, fuera del pueblo de esquí de Levi. Raattama y otros pueblos, con distancia, capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Kittilä',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km de Raattama o de Levi, y otras {far} más alejadas, en los pueblos de Kittilä. Las cabañas del pueblo de esquí de Levi tienen su propia página. Raattama es un pueblo a orillas del río Ounas, y el aeropuerto de Kittilä está justo al norte del pueblo de Kittilä. Cada ficha indica la distancia al más cercano de estos lugares, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -148,15 +148,15 @@ const copy: CabinAreaPageCopy = {
     sodankyla: {
       seo: {
         title: 'Cabañas en Sodankylä, fuera de Luosto y Saariselkä',
-        description: 'Cabañas de alquiler de Lomarengas en Sodankylä, fuera de Luosto y Saariselkä: distancia, capacidad, dormitorios y superficie de cada cabaña.',
+        description: 'Cabañas de alquiler de Lomarengas en Sodankylä, fuera de Luosto y Saariselkä. Distancia, capacidad, dormitorios y superficie de cada cabaña.',
       },
       h1: 'Cabañas en Sodankylä',
       intro: 'Lomarengas ofrece {count} cabañas de alquiler en Sodankylä, fuera de Luosto y Saariselkä, que tienen páginas propias. Sodankylä acoge cada junio el Festival de Cine del Sol de Medianoche. Cada ficha indica la distancia al pueblo de Sodankylä, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
     },
     salla: {
       seo: {
-        title: 'Cabañas en Salla: alquiler de cabañas en Sallatunturi',
-        description: 'Cabañas de alquiler de Lomarengas en Salla: en Sallatunturi y en el pueblo de Salla, con distancia, capacidad, dormitorios y superficie en una sola página.',
+        title: 'Cabañas en Salla. Alquiler de cabañas en Sallatunturi',
+        description: 'Cabañas de alquiler de Lomarengas en Salla. En Sallatunturi y en el pueblo de Salla, con distancia, capacidad, dormitorios y superficie en una sola página.',
       },
       h1: 'Cabañas en Salla',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km de Sallatunturi o del pueblo de Salla, y otras {far} más alejadas, en los pueblos de Salla. La estación de esquí de Sallatunturi está junto al parque nacional de Salla, en el este de Laponia. Cada ficha indica la distancia a Sallatunturi o al pueblo, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -169,8 +169,8 @@ const copy: CabinAreaPageCopy = {
     },
     kemijarvi: {
       seo: {
-        title: 'Cabañas en Kemijärvi: Suomu y el centro de Kemijärvi',
-        description: 'Cabañas de alquiler de Lomarengas en Kemijärvi: en Suomu y cerca del centro de la ciudad, con distancia, capacidad, dormitorios y superficie en una página.',
+        title: 'Cabañas en Kemijärvi. Suomu y el centro de Kemijärvi',
+        description: 'Cabañas de alquiler de Lomarengas en Kemijärvi. En Suomu y cerca del centro de la ciudad, con distancia, capacidad, dormitorios y superficie en una página.',
       },
       h1: 'Cabañas en Kemijärvi',
       intro: 'Lomarengas ofrece {near} cabañas de alquiler en un radio de 10 km de la estación de esquí de Suomu o del centro de Kemijärvi, y otras {far} más alejadas. Kemijärvi, a orillas del lago del mismo nombre, es la ciudad más septentrional de Finlandia, y el Suomutunturi queda al sureste. Las cabañas de Kemijärvi cercanas al Pyhätunturi están en la página de Pyhä y Luosto. Cada ficha indica la distancia a Suomu o al centro, el número de personas, los dormitorios, la superficie y la categoría en estrellas; el precio semanal y las semanas libres se consultan en Lomarengas.',
@@ -183,7 +183,7 @@ const copy: CabinAreaPageCopy = {
     },
     posio: {
       seo: {
-        title: 'Cabañas en Posio: alquiler en el pueblo y en el campo',
+        title: 'Cabañas en Posio. Alquiler en el pueblo y en el campo',
         description: 'Cabañas de alquiler de Lomarengas en Posio, cerca del pueblo y en el resto del municipio, con distancia, capacidad, dormitorios y superficie en una página.',
       },
       h1: 'Cabañas en Posio',
@@ -197,7 +197,7 @@ const copy: CabinAreaPageCopy = {
     },
     pello: {
       seo: {
-        title: 'Cabañas en Pello: alquiler a través de Lomarengas',
+        title: 'Cabañas en Pello. Alquiler a través de Lomarengas',
         description: 'Cabañas de alquiler de Lomarengas en Pello, con la distancia al pueblo de Pello, la capacidad, los dormitorios y la superficie de cada cabaña.',
       },
       h1: 'Cabañas en Pello',

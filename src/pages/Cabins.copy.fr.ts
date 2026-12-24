@@ -3,13 +3,13 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Chalets en Laponie : Levi, Ylläs, Ruka, Saariselkä',
-    description: "Le séjour en chalet finlandais : ce qu'offre un mökki, ce qui distingue Levi, Ylläs, Ruka et Saariselkä, et comment parcourir les chalets via Lomarengas.",
+    title: 'Chalets en Laponie. Levi, Ylläs, Ruka, Saariselkä',
+    description: "Le séjour en chalet finlandais. Ce qu'offre un mökki, ce qui distingue Levi, Ylläs, Ruka et Saariselkä, et comment parcourir les chalets via Lomarengas.",
   },
   ui: {
     adNotice: 'Contient des liens publicitaires · Partenariat Lomarengas',
     eyebrow: 'Séjours en chalet',
-    h1: 'Le séjour en chalet en Laponie',
+    h1: 'Chalets en Laponie',
     heroAlt: "Un refuge en rondins dans la neige profonde sous un ciel bleu, dans la région sauvage de Käsivarsi, en Laponie finlandaise",
     lead: "Vos propres murs en rondins, votre propre sauna, et personne au-dessus, en dessous ou derrière la cloison.",
 

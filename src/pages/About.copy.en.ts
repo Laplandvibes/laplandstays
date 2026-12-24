@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "About",
-    "h1": "Real Lapland, Verified Rates",
+    "h1": "About LaplandStays",
     "heroAlt": "Snow-laden birch trees against a golden winter sky in Saariselkä, Finnish Lapland, spruces below",
     "intro": "LaplandStays is the accommodation directory the operator wished existed when friends asked where to stay.",
     "missionEyebrow": "Why this exists",

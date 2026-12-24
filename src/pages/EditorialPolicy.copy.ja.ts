@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "編集方針",
-    "h1": "検証の進め方",
+    "h1": "編集方針。検証の進め方",
     "intro": "LaplandStaysが拠って立つ基準です。料金の出どころ、アフィリエイト関係の扱い、誤りがあったときに何が起きるのか。",
     "principlesEyebrow": "4つの原則",
     "principlesH2": "ご期待いただけること",

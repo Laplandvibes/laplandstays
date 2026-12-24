@@ -3,8 +3,8 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Lapin mökkiloma: Levi, Ylläs, Ruka ja Saariselkä',
-    description: 'Näin Lapin mökkiloma toimii: mitä mökkiin kuuluu, miten Levi, Ylläs, Ruka ja Saariselkä eroavat toisistaan ja miten selaat mökkejä Lomarenkaan kautta.',
+    title: 'Lapin mökkiloma. Levi, Ylläs, Ruka ja Saariselkä',
+    description: 'Näin Lapin mökkiloma toimii. Mitä mökkiin kuuluu, miten Levi, Ylläs, Ruka ja Saariselkä eroavat toisistaan ja miten selaat mökkejä Lomarenkaan kautta.',
   },
   ui: {
     adNotice: 'Sisältää mainoslinkkejä · Lomarengas-kumppanuus',

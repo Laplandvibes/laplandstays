@@ -13,15 +13,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const en: IceHotelsCopy = {
   seo: {
-    title: 'Ice Hotels in Finnish Lapland: Where to Sleep in the Snow',
+    title: 'Ice Hotels in Finnish Lapland. Where to Sleep in the Snow',
     description:
-      'Ice and snow hotels in Finnish Lapland for winter 2026–27: Arctic SnowHotel in Rovaniemi, SnowVillage near Ylläs and snow igloos at Pyhä, plus day visits.',
+      'Where to sleep in the snow in Finnish Lapland. Arctic SnowHotel in Rovaniemi, SnowVillage near Ylläs and snow igloos at Pyhä, plus day visits.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'Ice hotels in Finnish Lapland',
   keywords: ['ice hotel finland', 'ice hotel lapland', 'arctic snowhotel', 'snow village finland', 'lapland snow village', 'ice hotel rovaniemi', 'snow hotel lapland'],
   adBadge: 'Contains affiliate links',
-  h1: 'Ice and snow hotels in Finnish Lapland',
+  h1: 'Ice Hotels in Finnish Lapland',
   lead:
     'In winter 2026–27 there are three places in Finnish Lapland where you can sleep in a room built of snow: Arctic SnowHotel near Rovaniemi, SnowVillage near Ylläs and the snow igloos of Lucky Ranch near Pyhä. The best-known ice hotel, ICEHOTEL, is in Sweden. This page explains what each night includes and which places you can visit without staying the night.',
   heroAlt: 'A snow suite at Arctic SnowHotel near Rovaniemi: a bed with fur covers among ice sculptures, and a bird with outspread wings carved into the snow wall',

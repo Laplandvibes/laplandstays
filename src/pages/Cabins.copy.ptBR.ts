@@ -3,13 +3,13 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Cabanas na Lapônia: Levi, Ylläs, Ruka e Saariselkä',
-    description: 'Férias em cabana na Finlândia: o que um mökki inclui, como Levi, Ylläs, Ruka e Saariselkä se diferenciam e como buscar cabanas na Lomarengas.',
+    title: 'Cabanas na Lapônia. Levi, Ylläs, Ruka e Saariselkä',
+    description: 'Férias em cabana na Finlândia. O que um mökki inclui, como Levi, Ylläs, Ruka e Saariselkä se diferenciam e como buscar cabanas na Lomarengas.',
   },
   ui: {
     adNotice: 'Contém links publicitários · Parceria com a Lomarengas',
     eyebrow: 'Férias em cabana',
-    h1: 'Férias em cabana na Lapônia',
+    h1: 'Cabanas na Lapônia',
     heroAlt: "Uma cabana de troncos de refúgio na neve profunda sob um céu azul na região selvagem de Käsivarsi, Lapônia finlandesa",
     lead: 'Suas próprias paredes de troncos, sua própria sauna e ninguém em cima, embaixo ou do outro lado da parede.',
 

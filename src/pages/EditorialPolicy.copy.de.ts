@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "Redaktion",
-    "h1": "Wie wir prüfen",
+    "h1": "Redaktionsrichtlinien",
     "intro": "Die Standards, nach denen LaplandStays arbeitet. Woher die Preise stammen, wie Partnerbeziehungen gehandhabt werden, was passiert, wenn etwas falsch ist.",
     "principlesEyebrow": "Vier Grundsätze",
     "principlesH2": "Was Sie erwarten können",

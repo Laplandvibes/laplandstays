@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "편집",
-    "h1": "검증 방법",
+    "h1": "편집 방침",
     "intro": "LaplandStays가 따르는 기준입니다. 요금은 어디서 오고, 제휴 관계는 어떻게 다루며, 잘못된 부분이 있을 때 어떻게 처리하는지 정리했습니다.",
     "principlesEyebrow": "네 가지 원칙",
     "principlesH2": "독자가 기대할 수 있는 것",

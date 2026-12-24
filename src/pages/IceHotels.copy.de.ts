@@ -13,15 +13,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const de: IceHotelsCopy = {
   seo: {
-    title: 'Eishotels in Finnland: Übernachten im Schnee in Lappland',
+    title: 'Eishotels in Finnland. Übernachten im Schnee in Lappland',
     description:
-      'Eis- und Schneehotels in Finnisch-Lappland im Winter 2026/27: Arctic SnowHotel in Rovaniemi, SnowVillage bei Ylläs, Schneeiglus bei Pyhä, dazu Tagesbesuche.',
+      'Eis- und Schneehotels in Finnisch-Lappland. Arctic SnowHotel in Rovaniemi, SnowVillage bei Ylläs, Schneeiglus bei Pyhä, dazu Tagesbesuche.',
   },
   breadcrumbHome: 'Startseite',
   breadcrumbPage: 'Eishotels in Finnisch-Lappland',
   keywords: ['eishotel finnland', 'eishotel lappland', 'arctic snowhotel', 'eishotel rovaniemi', 'schneehotel', 'snow village lappland', 'übernachten im eishotel', 'snowcastle kemi'],
   adBadge: 'Enthält Werbelinks',
-  h1: 'Eis- und Schneehotels in Finnisch-Lappland',
+  h1: 'Eishotels in Finnland',
   lead:
     'Im Winter 2026/27 können Sie in Finnisch-Lappland an drei Orten in einem Zimmer aus Schnee übernachten: im Arctic SnowHotel bei Rovaniemi, im SnowVillage bei Ylläs und in den Schneeiglus der Lucky Ranch bei Pyhä. Das bekannteste Eishotel, das ICEHOTEL, liegt in Schweden. Hier lesen Sie, was zu jeder Übernachtung gehört und welche Orte Sie auch ohne Übernachtung besuchen können.',
   heroAlt: 'Eine Schneesuite im Arctic SnowHotel bei Rovaniemi: ein Bett mit Felldecken zwischen Eisskulpturen und ein in die Schneewand geschnitzter Vogel mit ausgebreiteten Flügeln',

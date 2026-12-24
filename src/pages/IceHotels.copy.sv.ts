@@ -16,15 +16,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const sv: IceHotelsCopy = {
   seo: {
-    title: 'Ishotell i Finland: här kan du sova i snö i Lappland',
+    title: 'Ishotell i Finland. Här kan du sova i snö i Lappland',
     description:
-      'Is- och snöhotell i finska Lappland vintern 2026–27: Arctic SnowHotel i Rovaniemi, SnowVillage nära Ylläs och snöigloor vid Pyhä, samt dagsbesök.',
+      'Här sover du i snö i finska Lappland. Arctic SnowHotel i Rovaniemi, SnowVillage nära Ylläs och snöigloor vid Pyhä, samt dagsbesök.',
   },
   breadcrumbHome: 'Hem',
   breadcrumbPage: 'Ishotell i finska Lappland',
   keywords: ['ishotell finland', 'snöhotell finland', 'arctic snowhotel', 'snowvillage lappland', 'snöhotell finska lappland', 'ishotell rovaniemi', 'snowcastle kemi'],
   adBadge: 'Innehåller reklamlänkar',
-  h1: 'Is- och snöhotell i finska Lappland',
+  h1: 'Ishotell i Finland',
   lead:
     'Vintern 2026–27 finns det tre ställen i finska Lappland där du kan sova i ett rum byggt av snö: Arctic SnowHotel nära Rovaniemi, SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL i Jukkasjärvi, ligger i Sverige. Här får du veta vad som ingår i en natt på varje ställe och var du kan göra ett besök utan att övernatta.',
   heroAlt: 'En svit av snö på Arctic SnowHotel nära Rovaniemi: en säng med pälsfällar bland isskulpturer och en fågel med utbredda vingar utskuren i snöväggen',

@@ -5,16 +5,16 @@ const copy: CabinAreaPageCopy = {
   areas: {
     levi: {
       seo: {
-        title: 'Cabanas em Levi: chalés e cabanas de troncos para alugar',
-        description: 'Cabanas e casas de temporada em Levi numa só página: cabanas de troncos, apartamentos ski-in e casas amplas em Sirkka e Kittilä, com capacidade, quartos e área.',
+        title: 'Cabanas em Levi. Chalés e cabanas de troncos para alugar',
+        description: 'Cabanas e casas de temporada em Levi numa só página. Cabanas de troncos, apartamentos ski-in e casas amplas em Sirkka e Kittilä, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Levi',
       intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Levi, do vilarejo de Sirkka até Kittilä: cabanas de troncos nas encostas do fjäll, apartamentos ski-in ao lado dos teleféricos e casas amplas para o grupo todo. Cada cabana abaixo mostra a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
     },
     yllas: {
       seo: {
-        title: 'Cabanas em Ylläs: Äkäslompolo e Ylläsjärvi',
-        description: 'Cabanas e casas de temporada em Ylläs: cabanas de troncos, à beira do lago e apartamentos ski-in em Äkäslompolo e Ylläsjärvi, com capacidade, quartos e área.',
+        title: 'Cabanas em Ylläs. Äkäslompolo e Ylläsjärvi',
+        description: 'Cabanas e casas de temporada em Ylläs. Cabanas de troncos, à beira do lago e apartamentos ski-in em Äkäslompolo e Ylläsjärvi, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Ylläs',
       intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Ylläs e dos seus dois vilarejos: Äkäslompolo, no lado norte do fjäll, e Ylläsjärvi, junto às encostas do sul. Cabanas de troncos em encostas cobertas de floresta, cabanas à beira do lago e apartamentos ski-in. Cada cabana abaixo mostra a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -27,8 +27,8 @@ const copy: CabinAreaPageCopy = {
     },
     ruka: {
       seo: {
-        title: 'Cabanas em Ruka: casas de temporada ao redor do Rukatunturi',
-        description: 'Cabanas e casas de temporada em Ruka: o vilarejo de esqui e a região de lagos de Kuusamo, com capacidade, quartos e área numa só página. Reserva na Lomarengas.',
+        title: 'Cabanas em Ruka. Casas de temporada ao redor do Rukatunturi',
+        description: 'Cabanas e casas de temporada em Ruka. O vilarejo de esqui e a região de lagos de Kuusamo, com capacidade, quartos e área numa só página. Reserva na Lomarengas.',
       },
       h1: 'Cabanas em Ruka',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar em Ruka e a até 10 km do vilarejo de Ruka, e outras {far} mais afastadas, na região de lagos de Kuusamo. Ruka está entre as primeiras estações a abrir as pistas no outono, e a temporada vai até a primavera, então há semanas de cabana disponíveis por um bom tempo. Cada cabana mostra a distância até Ruka, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -41,8 +41,8 @@ const copy: CabinAreaPageCopy = {
     },
     saariselka: {
       seo: {
-        title: 'Cabanas em Saariselkä: casas de temporada ao pé do Kaunispää',
-        description: 'Cabanas e casas de temporada em Saariselkä: cabanas de troncos e apartamentos no vilarejo e rumo a Kakslauttanen, com capacidade, quartos e área.',
+        title: 'Cabanas em Saariselkä. Casas de temporada ao pé do Kaunispää',
+        description: 'Cabanas e casas de temporada em Saariselkä. Cabanas de troncos e apartamentos no vilarejo e rumo a Kakslauttanen, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Saariselkä',
       intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Saariselkä e do Kaunispää, na borda do Parque Nacional Urho Kekkonen. É a mais setentrional das quatro estações de esqui, por isso as noites de aurora aqui são as mais escuras. Cada cabana abaixo mostra a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -55,7 +55,7 @@ const copy: CabinAreaPageCopy = {
     },
     'pyha-luosto': {
       seo: {
-        title: 'Cabanas em Pyhä e Luosto: casas de temporada para alugar',
+        title: 'Cabanas em Pyhä e Luosto. Casas de temporada para alugar',
         description: 'Cabanas e casas de temporada no Pyhätunturi e em Luosto, em Pelkosenniemi, Sodankylä e Kemijärvi, com capacidade, quartos e área. Reserva na Lomarengas.',
       },
       h1: 'Cabanas em Pyhä e Luosto',
@@ -63,8 +63,8 @@ const copy: CabinAreaPageCopy = {
     },
     rovaniemi: {
       seo: {
-        title: 'Cabanas em Rovaniemi: casas de temporada no Círculo Polar',
-        description: 'Cabanas e casas de temporada em Rovaniemi: à beira do rio e isoladas na natureza, ao longo do Ounasjoki e do Kemijoki, com capacidade, quartos e área.',
+        title: 'Cabanas em Rovaniemi. Casas de temporada no Círculo Polar',
+        description: 'Cabanas e casas de temporada em Rovaniemi. À beira do rio e isoladas na natureza, ao longo do Ounasjoki e do Kemijoki, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Rovaniemi',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km do centro de Rovaniemi e outras {far} mais afastadas, nos vilarejos de Rovaniemi. Das cabanas perto do centro, a Vila do Papai Noel e os serviços da cidade ficam a uma curta distância de carro. Cada cabana mostra a distância até o centro, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -77,8 +77,8 @@ const copy: CabinAreaPageCopy = {
     },
     inari: {
       seo: {
-        title: 'Cabanas em Inari: vilarejo de Inari, Ivalo e arredores',
-        description: 'Cabanas para alugar em Inari na Lomarengas: o vilarejo de Inari, Ivalo e o resto do município, com distância, capacidade, quartos e área de cada cabana.',
+        title: 'Cabanas em Inari. Vilarejo de Inari, Ivalo e arredores',
+        description: 'Cabanas para alugar em Inari na Lomarengas. O vilarejo de Inari, Ivalo e o resto do município, com distância, capacidade, quartos e área de cada cabana.',
       },
       h1: 'Cabanas em Inari',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km do vilarejo de Inari ou de Ivalo, e outras {far} mais afastadas, na natureza selvagem e nos vilarejos do maior município da Finlândia em área. O vilarejo de Inari fica às margens do lago Inari e abriga o Museu Sámi Siida; o aeroporto de Ivalo é o mais setentrional da Finlândia. Saariselkä tem uma página própria. Cada cabana mostra a distância até o vilarejo de Inari ou até Ivalo, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -91,8 +91,8 @@ const copy: CabinAreaPageCopy = {
     },
     enontekio: {
       seo: {
-        title: 'Cabanas em Enontekiö: Kilpisjärvi, Hetta e Raattama',
-        description: 'Cabanas para alugar em Enontekiö na Lomarengas: perto de Kilpisjärvi, Hetta e Raattama, com distância, capacidade, quartos e área numa só página.',
+        title: 'Cabanas em Enontekiö. Kilpisjärvi, Hetta e Raattama',
+        description: 'Cabanas para alugar em Enontekiö na Lomarengas. Perto de Kilpisjärvi, Hetta e Raattama, com distância, capacidade, quartos e área numa só página.',
       },
       h1: 'Cabanas em Enontekiö',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km de Kilpisjärvi, Hetta ou Raattama, e outras {far} mais afastadas, nos vilarejos de Enontekiö. Kilpisjärvi é o vilarejo ao pé do fjäll Saana, no extremo noroeste da Finlândia; Hetta é a sede do município, no extremo norte do Parque Nacional Pallas-Yllästunturi; e Raattama é um vilarejo às margens do rio Ounasjoki. Cada cabana mostra a distância até o mais próximo desses vilarejos, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -105,8 +105,8 @@ const copy: CabinAreaPageCopy = {
     },
     utsjoki: {
       seo: {
-        title: 'Cabanas em Utsjoki: Utsjoki, Nuorgam e Karigasniemi',
-        description: 'Cabanas para alugar em Utsjoki na Lomarengas: perto do vilarejo de Utsjoki, de Nuorgam e de Karigasniemi, com distância, capacidade, quartos e área.',
+        title: 'Cabanas em Utsjoki. Utsjoki, Nuorgam e Karigasniemi',
+        description: 'Cabanas para alugar em Utsjoki na Lomarengas. Perto do vilarejo de Utsjoki, de Nuorgam e de Karigasniemi, com distância, capacidade, quartos e área.',
       },
       h1: 'Cabanas em Utsjoki',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km do vilarejo de Utsjoki, de Nuorgam ou de Karigasniemi, e outras {far} mais afastadas. Utsjoki é o município mais ao norte da Finlândia, às margens do rio Teno; Nuorgam é o vilarejo mais setentrional do país, e Karigasniemi, um vilarejo na fronteira com a Noruega. Cada cabana mostra a distância até o vilarejo mais próximo, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -119,8 +119,8 @@ const copy: CabinAreaPageCopy = {
     },
     muonio: {
       seo: {
-        title: 'Cabanas em Muonio: Olos e Muonio',
-        description: 'Cabanas para alugar em Muonio na Lomarengas: em Olos e perto do vilarejo de Muonio, com distância, capacidade, quartos e área numa só página.',
+        title: 'Cabanas em Muonio. Olos e Muonio',
+        description: 'Cabanas para alugar em Muonio na Lomarengas. Em Olos e perto do vilarejo de Muonio, com distância, capacidade, quartos e área numa só página.',
       },
       h1: 'Cabanas em Muonio',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km da estação de esqui de Olos ou do vilarejo de Muonio, e outras {far} mais afastadas. Muonio fica na fronteira com a Suécia, às margens do rio Muonio, e os fjäll de Pallas ficam dentro do município. Cada cabana mostra a distância até Olos ou até o vilarejo, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -133,8 +133,8 @@ const copy: CabinAreaPageCopy = {
     },
     kittila: {
       seo: {
-        title: 'Cabanas em Kittilä: Raattama e os vilarejos',
-        description: 'Cabanas para alugar em Kittilä fora do vilarejo de esqui de Levi, na Lomarengas: Raattama e outros vilarejos, com distância, capacidade, quartos e área.',
+        title: 'Cabanas em Kittilä. Raattama e os vilarejos',
+        description: 'Cabanas para alugar em Kittilä fora do vilarejo de esqui de Levi, na Lomarengas. Raattama e outros vilarejos, com distância, capacidade, quartos e área.',
       },
       h1: 'Cabanas em Kittilä',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km de Raattama ou de Levi, e outras {far} mais afastadas, nos vilarejos de Kittilä. As cabanas do vilarejo de esqui de Levi têm uma página própria. Raattama é um vilarejo às margens do rio Ounasjoki, e o aeroporto de Kittilä fica logo ao norte do vilarejo de Kittilä. Cada cabana mostra a distância até o mais próximo desses lugares, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -147,16 +147,16 @@ const copy: CabinAreaPageCopy = {
     },
     sodankyla: {
       seo: {
-        title: 'Cabanas em Sodankylä: opções fora de Luosto e Saariselkä',
-        description: 'Cabanas para alugar em Sodankylä fora de Luosto e Saariselkä, na Lomarengas: distância, capacidade, quartos e área de cada cabana.',
+        title: 'Cabanas em Sodankylä. Opções fora de Luosto e Saariselkä',
+        description: 'Cabanas para alugar em Sodankylä fora de Luosto e Saariselkä, na Lomarengas. Distância, capacidade, quartos e área de cada cabana.',
       },
       h1: 'Cabanas em Sodankylä',
       intro: 'A Lomarengas anuncia {count} cabanas para alugar em Sodankylä fora de Luosto e Saariselkä, que têm páginas próprias. Todo mês de junho, Sodankylä recebe o Festival de Cinema do Sol da Meia-Noite. Cada cabana mostra a distância até o vilarejo de Sodankylä, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
     },
     salla: {
       seo: {
-        title: 'Cabanas em Salla: para alugar no Sallatunturi',
-        description: 'Cabanas para alugar em Salla na Lomarengas: no Sallatunturi e no vilarejo de Salla, com distância, capacidade, quartos e área numa só página.',
+        title: 'Cabanas em Salla. Para alugar no Sallatunturi',
+        description: 'Cabanas para alugar em Salla na Lomarengas. No Sallatunturi e no vilarejo de Salla, com distância, capacidade, quartos e área numa só página.',
       },
       h1: 'Cabanas em Salla',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km do Sallatunturi ou do vilarejo de Salla, e outras {far} mais afastadas, nos vilarejos de Salla. A estação de esqui do Sallatunturi fica ao lado do Parque Nacional de Salla, no leste da Lapônia. Cada cabana mostra a distância até o Sallatunturi ou até o vilarejo, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -169,8 +169,8 @@ const copy: CabinAreaPageCopy = {
     },
     kemijarvi: {
       seo: {
-        title: 'Cabanas em Kemijärvi: Suomu e Kemijärvi',
-        description: 'Cabanas para alugar em Kemijärvi na Lomarengas: em Suomu e perto do centro da cidade, com distância, capacidade, quartos e área numa só página.',
+        title: 'Cabanas em Kemijärvi. Suomu e Kemijärvi',
+        description: 'Cabanas para alugar em Kemijärvi na Lomarengas. Em Suomu e perto do centro da cidade, com distância, capacidade, quartos e área numa só página.',
       },
       h1: 'Cabanas em Kemijärvi',
       intro: 'A Lomarengas anuncia {near} cabanas para alugar a até 10 km da estação de esqui de Suomu ou do centro de Kemijärvi, e outras {far} mais afastadas. Kemijärvi é a cidade mais setentrional da Finlândia, às margens do lago de mesmo nome, e o Suomutunturi fica a sudeste dela. As cabanas de Kemijärvi perto do Pyhätunturi estão na página de Pyhä e Luosto. Cada cabana mostra a distância até Suomu ou até o centro da cidade, a capacidade, o número de quartos, a área e a classificação por estrelas; o preço semanal e as semanas livres você confere na Lomarengas.',
@@ -183,7 +183,7 @@ const copy: CabinAreaPageCopy = {
     },
     posio: {
       seo: {
-        title: 'Cabanas em Posio: no vilarejo e no interior',
+        title: 'Cabanas em Posio. No vilarejo e no interior',
         description: 'Cabanas para alugar em Posio na Lomarengas, perto do vilarejo e por todo o município, com distância, capacidade, quartos e área numa só página.',
       },
       h1: 'Cabanas em Posio',
@@ -197,7 +197,7 @@ const copy: CabinAreaPageCopy = {
     },
     pello: {
       seo: {
-        title: 'Cabanas em Pello: aluguel de temporada na Lomarengas',
+        title: 'Cabanas em Pello. Aluguel de temporada na Lomarengas',
         description: 'Cabanas para alugar em Pello na Lomarengas, com a distância até o vilarejo de Pello, a capacidade, os quartos e a área de cada cabana.',
       },
       h1: 'Cabanas em Pello',

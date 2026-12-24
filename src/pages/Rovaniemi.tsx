@@ -86,8 +86,9 @@ Onward car hire is easy; the city is the logistical base for inland Lapland road
     { day: '03', title: 'Arktikum + city culture', body: 'Half-day at Arktikum (Sámi + Lapland history museum, beautiful glass corridor). Lunch in city. Afternoon free, or a day trip to SnowVillage in Lainio in season.' },
     { day: '04', title: 'Slow morning · onward', body: 'Last sauna, breakfast in town. Either fly home from RVN or rent a car and drive 2 hr north to Levi for a second leg.' },
   ],
-  seoTitle: 'Rovaniemi Hotels: 20 Places to Stay, Area by Area',
-  seoDescription: 'Rovaniemi hotels by area: the city centre, Ounasvaara hill, Santa Claus Village and resorts outside town, plus cabins and glass igloos nearby.',
+  heroH1: 'Rovaniemi Accommodation',
+  seoTitle: 'Rovaniemi Accommodation. Hotels and Cabins, Area by Area',
+  seoDescription: 'Rovaniemi hotels by area. The city centre, Ounasvaara hill, Santa Claus Village and resorts outside town, plus cabins and glass igloos nearby.',
 }
 
 const fi: DestinationBody = {
@@ -151,8 +152,9 @@ Jatkokulku vuokra-autolla on helppo; kaupunki on sisämaa-Lapin automatkan logis
     { day: '03', title: 'Arktikum + kaupunkikulttuuri', body: 'Puolipäivä Arktikumissa (saamelais- + Lapin-historian museo, kaunis lasikäytävä). Lounas kaupungissa. Iltapäivä vapaa, Lainion lumikylän päiväretki sesongissa.' },
     { day: '04', title: 'Rauhallinen aamu · eteenpäin', body: 'Viimeinen sauna, aamiainen kaupungissa. Lennä kotiin RVN:stä tai vuokraa auto ja aja 2 h pohjoiseen Leville toiselle etapille.' },
   ],
-  seoTitle: 'Rovaniemen hotellit: 20 majoituspaikkaa alueittain',
-  seoDescription: 'Rovaniemen hotellit alueittain: keskusta, Ounasvaara, Joulupukin Pajakylä ja lomakohteet kaupungin ulkopuolella. Mukana myös lähiseudun mökit ja lasi-iglut.',
+  heroH1: 'Rovaniemen hotellit ja majoitus alueittain',
+  seoTitle: 'Rovaniemen hotellit ja majoitus alueittain',
+  seoDescription: 'Rovaniemen hotellit alueittain. Keskusta, Ounasvaara, Joulupukin Pajakylä ja lomakohteet kaupungin ulkopuolella. Mukana myös lähiseudun mökit ja lasi-iglut.',
 }
 
 const de: DestinationBody = {
@@ -216,8 +218,9 @@ Weiterfahrt mit Mietwagen ist einfach; die Stadt ist die logistische Basis für 
     { day: '03', title: 'Arktikum + Stadtkultur', body: 'Halbtägiger Besuch im Arktikum (Sámi + Lappland-Geschichtsmuseum, schöner Glaskorridor). Mittag in der Stadt. Nachmittag frei, saisonaler Tagesausflug ins Lainio Snow Village.' },
     { day: '04', title: 'Ruhiger Morgen · Weiterreise', body: 'Letzte Sauna, Frühstück in der Stadt. Entweder von RVN heimfliegen oder einen Mietwagen nehmen und 2 h nordwärts nach Levi für eine zweite Etappe fahren.' },
   ],
-  seoTitle: 'Hotels in Rovaniemi: 20 Unterkünfte nach Lage',
-  seoDescription: 'Hotels in Rovaniemi nach Lage: Stadtzentrum, Ounasvaara, Weihnachtsmanndorf und Resorts an Seen außerhalb der Stadt, dazu Hütten und Glasiglus in der Nähe.',
+  heroH1: 'Hotels und Unterkünfte in Rovaniemi nach Lage',
+  seoTitle: 'Hotels und Unterkünfte in Rovaniemi nach Lage',
+  seoDescription: 'Hotels in Rovaniemi nach Lage. Stadtzentrum, Ounasvaara, Weihnachtsmanndorf und Resorts an Seen außerhalb der Stadt, dazu Hütten und Glasiglus in der Nähe.',
 }
 
 const ko: DestinationBody = {
@@ -281,7 +284,8 @@ VR이 헬싱키에서 자동차 운송 서비스가 포함된 야간 열차를 �
     { day: '03', title: 'Arktikum + 도시 문화', body: '오전은 Arktikum(사미와 라플란드 역사 박물관, 아름다운 유리 회랑)에서 반나절. 도심에서 점심. 오후는 자유. 시즌이라면 Lainio Snow Village 당일치기를 권합니다.' },
     { day: '04', title: '느긋한 아침 · 다음 일정', body: '마지막 사우나, 도심에서 아침. RVN에서 귀국 항공편을 타거나, 렌터카로 북쪽으로 2시간 운전해 두 번째 일정의 레비로 이동.' },
   ],
-  seoTitle: '로바니에미 숙소: 지역별 호텔 20곳',
+  heroH1: '로바니에미 숙소와 호텔',
+  seoTitle: '로바니에미 숙소와 호텔, 지역별 안내',
   seoDescription: '로바니에미 숙소를 도심, Ounasvaara 봉우리, 산타클로스 마을, 시외 호숫가 리조트의 네 지역으로 나눠 소개합니다. 근교의 코티지와 글래스 이글루도 함께 다룹니다.',
 }
 
@@ -346,8 +350,9 @@ La location de voiture est simple ; la ville est la base logistique des road tri
     { day: '03', title: 'Arktikum + culture urbaine', body: 'Demi-journée à l\'Arktikum (musée sámi et histoire de Laponie, beau couloir de verre). Déjeuner en ville. Après-midi libre, excursion à Lainio Snow Village selon la saison.' },
     { day: '04', title: 'Matinée tranquille · suite du voyage', body: 'Dernier sauna, petit-déjeuner en ville. Vol retour depuis RVN ou location de voiture et 2 h de route au nord vers Levi pour une seconde étape.' },
   ],
-  seoTitle: 'Hôtels à Rovaniemi : 20 adresses, secteur par secteur',
-  seoDescription: 'Hôtels à Rovaniemi par secteur : centre-ville, colline d’Ounasvaara, Village du Père Noël et resorts hors de la ville, mais aussi chalets et igloos de verre.',
+  heroH1: 'Hôtels à Rovaniemi',
+  seoTitle: 'Hôtels à Rovaniemi. Hébergements, secteur par secteur',
+  seoDescription: 'Hôtels à Rovaniemi par secteur. Centre-ville, colline d’Ounasvaara, Village du Père Noël et resorts hors de la ville, mais aussi chalets et igloos de verre.',
 }
 
 const it: DestinationBody = {
@@ -411,8 +416,9 @@ Il noleggio auto è semplice; la città è la base logistica per road trip nell\
     { day: '03', title: 'Arktikum + cultura cittadina', body: 'Mezza giornata all\'Arktikum (museo sámi e storia della Lapponia, splendido corridoio di vetro). Pranzo in città. Pomeriggio libero, escursione al Lainio Snow Village se la stagione lo consente.' },
     { day: '04', title: 'Mattina lenta · prosecuzione', body: 'Ultima sauna, colazione in centro. Volo da RVN per il ritorno, oppure auto a noleggio e 2 ore di guida a nord verso Levi per una seconda tappa.' },
   ],
-  seoTitle: 'Hotel a Rovaniemi: 20 alberghi, zona per zona',
-  seoDescription: 'Dove dormire a Rovaniemi: 20 hotel tra centro, Ounasvaara, Villaggio di Babbo Natale e resort sui laghi fuori città, più chalet e igloo di vetro nei dintorni.',
+  heroH1: 'Hotel a Rovaniemi',
+  seoTitle: 'Hotel a Rovaniemi. Dove dormire, zona per zona',
+  seoDescription: 'Dove dormire a Rovaniemi. 20 hotel tra centro, Ounasvaara, Villaggio di Babbo Natale e resort sui laghi fuori città, più chalet e igloo di vetro nei dintorni.',
 }
 
 const nl: DestinationBody = {
@@ -476,8 +482,9 @@ Doorrijden met een huurauto is eenvoudig; de stad is de logistieke uitvalsbasis 
     { day: '03', title: 'Arktikum + stadscultuur', body: 'Halve dag in Arktikum (Sámi en Lapland-geschiedenis, prachtige glazen gang). Lunch in de stad. Middag vrij, dagtrip naar Lainio Snow Village indien in seizoen.' },
     { day: '04', title: 'Rustige ochtend · verder', body: 'Laatste sauna, ontbijt in de stad. Naar huis vanaf RVN of een huurauto nemen en 2 uur noordwaarts rijden naar Levi voor een tweede etappe.' },
   ],
-  seoTitle: 'Hotels in Rovaniemi: 20 adressen, gebied voor gebied',
-  seoDescription: 'Overnachten in Rovaniemi: hotels in het centrum, op de heuvel Ounasvaara, bij het Kerstmandorp en aan meren buiten de stad, plus huisjes en glazen iglo’s.',
+  heroH1: 'Hotels in Rovaniemi',
+  seoTitle: 'Hotels in Rovaniemi. Overnachten per gebied',
+  seoDescription: 'Overnachten in Rovaniemi. Hotels in het centrum, op de heuvel Ounasvaara, bij het Kerstmandorp en aan meren buiten de stad, plus huisjes en glazen iglo’s.',
 }
 
 const ja: DestinationBody = {
@@ -542,7 +549,8 @@ const ja: DestinationBody = {
     { day: '03', title: 'Arktikum+市の文化', body: '半日Arktikumで（サーミ&ラップランド史博物館、美しいガラス回廊）。市内で昼食。午後は自由。季節次第でLainio Snow Villageの日帰りも。' },
     { day: '04', title: 'ゆっくり朝・移動', body: '最後のサウナ、市内で朝食。RVNから帰国するか、レンタカーで2時間北のLeviに移って第2レグへ。' },
   ],
-  seoTitle: 'ロヴァニエミのホテル20軒｜エリア別に選ぶ宿泊先',
+  heroH1: 'ロヴァニエミのホテル',
+  seoTitle: 'ロヴァニエミのホテル｜エリア別に選ぶ宿泊先',
   seoDescription: 'ロヴァニエミのホテルをエリア別にまとめました。市中心部、オウナスヴァーラ山、北極圏線上のサンタクロース村、郊外の湖畔リゾートの4エリア20軒に加え、近郊のコテージやグラスイグルーも紹介しています。',
 }
 
@@ -723,8 +731,8 @@ El alquiler de coche es sencillo; la ciudad es la base logística para road trip
     ],
     footnote: 'Distancias y transporte comprobados el 15.8.2026 (santaclausvillage.info y datos publicados de este sitio). Los servicios concretos de cada cabaña ( sauna, orientación, extras ) son datos del anunciante: confírmelos en la página de la propiedad antes de reservar.',
   },
-  seoTitle: 'Alojamiento en Rovaniemi: hoteles y cabañas por zona',
-  seoDescription: 'Hoteles en Rovaniemi por zona: centro, Ounasvaara, Pueblo de Papá Noel y complejos junto a lagos fuera de la ciudad, además de cabañas e iglús de cristal.',
+  seoTitle: 'Alojamiento en Rovaniemi. Hoteles y cabañas por zona',
+  seoDescription: 'Hoteles en Rovaniemi por zona. Centro, Ounasvaara, Pueblo de Papá Noel y complejos junto a lagos fuera de la ciudad, además de cabañas e iglús de cristal.',
 }
 
 const ptBR: DestinationBody = {
@@ -788,8 +796,9 @@ Aluguel de carro é tranquilo; a cidade é a base logística para road trips pel
     { day: '03', title: 'Arktikum + cultura urbana', body: 'Meio dia no Arktikum (museu sámi + história da Lapônia, belo corredor de vidro). Almoço na cidade. Tarde livre, bate-volta a Lainio Snow Village se a temporada permitir.' },
     { day: '04', title: 'Manhã lenta · próxima etapa', body: 'Última sauna, café da manhã na cidade. Voe para casa de RVN ou alugue um carro e dirija 2 h ao norte até Levi para a segunda etapa.' },
   ],
-  seoTitle: 'Hotéis em Rovaniemi: 20 lugares para ficar, por região',
-  seoDescription: 'Onde ficar em Rovaniemi: hotéis no centro, no fjäll Ounasvaara, na Vila do Papai Noel e à beira de lagos fora da cidade, além de cabanas e iglus de vidro.',
+  heroH1: 'Hotéis em Rovaniemi',
+  seoTitle: 'Hotéis em Rovaniemi. Onde ficar, por região',
+  seoDescription: 'Onde ficar em Rovaniemi. Hotéis no centro, no fjäll Ounasvaara, na Vila do Papai Noel e à beira de lagos fora da cidade, além de cabanas e iglus de vidro.',
 }
 
 const zhCN: DestinationBody = {
@@ -853,8 +862,9 @@ const zhCN: DestinationBody = {
     { day: '03', title: 'Arktikum + 城市文化', body: '半日在Arktikum（薩米與拉普蘭歷史博物館，玻璃廊道極美）。在市內午餐。下午自由。若季節合適可前往Lainio雪村一日遊。' },
     { day: '04', title: '悠閒晨光 · 繼續行程', body: '最後一次桑拿、市內早餐。從RVN返航，或租車北行2小時前往Levi開啟下一段。' },
   ],
-  seoTitle: '羅瓦涅米住宿：20間飯店，依地區整理',
-  seoDescription: '羅瓦涅米住宿依地區介紹：市中心、Ounasvaara山、聖誕老人村，以及市區以外的湖畔度假村；周邊的木屋與玻璃屋也一併收錄。',
+  heroH1: '羅瓦涅米住宿',
+  seoTitle: '羅瓦涅米住宿，飯店依地區整理',
+  seoDescription: '羅瓦涅米住宿依地區介紹。市中心、Ounasvaara山、聖誕老人村，以及市區以外的湖畔度假村；周邊的木屋與玻璃屋也一併收錄。',
 }
 
 const sv: DestinationBody = {
@@ -918,8 +928,9 @@ Hyrbil för vidare färd är enkelt; staden är den logistiska basen för bilres
     { day: '03', title: 'Arktikum + stadens kultur', body: 'Halvdag på Arktikum (museum om samisk kultur och Lapplands historia, med en vacker glaskorridor). Lunch i stan. Eftermiddagen fri, eller en dagsutflykt till Lainio Snow Village om säsongen tillåter.' },
     { day: '04', title: 'Långsam morgon · vidare', body: 'Sista bastun, frukost i stan. Antingen flyger du hem från RVN eller hyr bil och kör 2 timmar norrut till Levi för en andra etapp.' },
   ],
-  seoTitle: 'Hotell i Rovaniemi: 20 boenden, område för område',
-  seoDescription: 'Hotell och boende i Rovaniemi efter område: centrum, Ounasvaara, Jultomtens by och sjönära anläggningar utanför staden, samt stugor och glasigloor i närheten.',
+  heroH1: 'Hotell och boende i Rovaniemi',
+  seoTitle: 'Hotell och boende i Rovaniemi, område för område',
+  seoDescription: 'Hotell och boende i Rovaniemi efter område. Centrum, Ounasvaara, Jultomtens by och sjönära anläggningar utanför staden, samt stugor och glasigloor i närheten.',
 }
 
 export default function Rovaniemi() {

@@ -4,11 +4,11 @@ import type { PageCopy } from './WhenToGo.copy.types'
 const copy: PageCopy = {
   seo: {
     title: 'Quando partire in Lapponia, mese per mese',
-    description: 'Aurore set–apr, sci gen–mar, sole di mezzanotte giu–lug. Guida mese per mese della Lapponia: quando gli alloggi sono pieni, ore di luce e budget.',
+    description: 'Aurore set–apr, sci gen–mar, sole di mezzanotte giu–lug. Guida mese per mese della Lapponia. Quando gli alloggi sono pieni, ore di luce e budget.',
   },
   ui: {
     eyebrow: 'Pianificazione',
-    h1: 'Quando partire',
+    h1: 'Quando partire in Lapponia',
     heroAlt: "Colori autunnali della ruska sui fjäll attorno al lago Kilpisjärvi, con una baita rossa sulla riva",
     lead: "Il vero calendario della Lapponia: quando appare l'aurora, quando le piste tengono la neve e quando tutto è esaurito.",
     seasonsEyebrow: 'Quattro stagioni che si sovrappongono',

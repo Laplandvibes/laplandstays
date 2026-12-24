@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "Toimitus",
-    "h1": "Miten testaamme",
+    "h1": "Toimituspolitiikka",
     "intro": "Periaatteet, joiden mukaan LaplandStays toimii. Mistä hinnat tulevat, miten kumppanuussuhteita käsitellään, mitä tapahtuu, kun jokin on väärin.",
     "principlesEyebrow": "Neljä periaatetta",
     "principlesH2": "Mitä voit odottaa",

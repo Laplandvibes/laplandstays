@@ -16,15 +16,15 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const en: GlassIgloosCopy = {
   seo: {
-    title: 'Glass Igloos in Finland: 11 Lapland Resorts Compared',
+    title: 'Glass Igloos in Finland. Lapland Igloo Hotels Compared',
     description:
-      'Glass igloos in Finnish Lapland compared: 11 resorts in Rovaniemi, Saariselkä, Inari and Levi, with the nearest airport, room type and when to book.',
+      'Glass igloos in Finnish Lapland compared. 11 resorts in Rovaniemi, Saariselkä, Inari and Levi, with the nearest airport, room type and when to book.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'Glass igloos in Finland',
   keywords: ['glass igloos finland', 'glass igloo finland', 'glass igloo lapland', 'glass igloo rovaniemi', 'glass igloo saariselka', 'glass igloo levi', 'kakslauttanen', 'aurora cabin'],
   adBadge: 'Contains affiliate links',
-  h1: 'Glass igloos in Finland',
+  h1: 'Glass Igloos in Finland',
   lead:
     'A glass igloo in Finnish Lapland can be a small unit for two or three guests or a log chalet joined to a glass igloo. The name is the same, but the building, the size of the sky above the bed and what the rate includes are not. This page lists 11 resorts by area, nearest airport and room type, and helps you choose an area to suit your trip.',
   heroAlt: 'Glass igloos in snow-covered forest at Kakslauttanen Arctic Resort, Saariselkä, with two people walking on the path',

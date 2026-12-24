@@ -3,13 +3,13 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Chalet in Lapponia: Levi, Ylläs, Ruka, Saariselkä',
-    description: 'Come funziona la vacanza in chalet finlandese: cosa offre un mökki, come si distinguono Levi, Ylläs, Ruka e Saariselkä e come cercare gli chalet con Lomarengas.',
+    title: 'Chalet in Lapponia. Levi, Ylläs, Ruka, Saariselkä',
+    description: 'Come funziona la vacanza in chalet finlandese. Cosa offre un mökki, come si distinguono Levi, Ylläs, Ruka e Saariselkä e come cercare gli chalet con Lomarengas.',
   },
   ui: {
     adNotice: 'Contiene link pubblicitari · Partnership con Lomarengas',
     eyebrow: 'Vacanze in chalet',
-    h1: 'La vacanza in chalet in Lapponia',
+    h1: 'Chalet in Lapponia',
     heroAlt: "Un rifugio di tronchi nella neve alta sotto un cielo azzurro nella zona selvaggia di Käsivarsi, in Lapponia finlandese",
     lead: "Pareti di tronchi tutte per Lei, la Sua sauna privata e nessuno sopra, sotto o dietro la parete.",
 

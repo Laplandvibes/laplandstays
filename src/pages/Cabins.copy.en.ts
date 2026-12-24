@@ -1,13 +1,13 @@
 // Cabin holiday guide (Lomarengas partner article). EN is the type baseline.
 const copy = {
   seo: {
-    title: 'Lapland Cabin Holidays: Levi, Ylläs, Ruka, Saariselkä',
-    description: 'How a Finnish cabin holiday works: what a mökki includes, how Levi, Ylläs, Ruka and Saariselkä differ, and how to browse cabins through Lomarengas.',
+    title: 'Lapland Cabin Holidays. Levi, Ylläs, Ruka, Saariselkä',
+    description: 'How a Finnish cabin holiday works. What a mökki includes, how Levi, Ylläs, Ruka and Saariselkä differ, and how to browse cabins through Lomarengas.',
   },
   ui: {
     adNotice: 'Contains advertising links · Lomarengas partnership',
     eyebrow: 'Cabin holidays',
-    h1: 'The Lapland Cabin Holiday',
+    h1: 'Lapland Cabin Holidays',
     heroAlt: "A log wilderness hut in deep snow under a blue sky in the Käsivarsi wilderness, Finnish Lapland",
     lead: 'Your own log walls, your own sauna, and nobody above, below or behind the wall.',
 

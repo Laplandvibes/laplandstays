@@ -4,11 +4,11 @@ import type { PageCopy } from './WhenToGo.copy.types'
 const copy: PageCopy = {
   seo: {
     title: 'När du ska åka till Lappland, månad för månad',
-    description: 'Norrskenssäsong sep–apr, skidtopp jan–mar, midnattssol jun–jul. Guide månad för månad till Lappland: när boenden blir slutbokade, dagsljus och budget.',
+    description: 'Norrskenssäsong sep–apr, skidtopp jan–mar, midnattssol jun–jul. Guide månad för månad till Lappland. När boenden blir slutbokade, dagsljus och budget.',
   },
   ui: {
     eyebrow: 'Planering',
-    h1: 'När du ska åka',
+    h1: 'När du ska åka till Lappland',
     heroAlt: "Höstens ruskafärger på fjällen kring sjön Kilpisjärvi, med en röd stuga på stranden",
     lead: 'Den riktiga Lapplandskalendern: när norrskenet kommer, när backarna håller snö och när allt är slutbokat.',
     seasonsEyebrow: 'Fyra överlappande årstider',

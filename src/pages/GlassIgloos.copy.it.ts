@@ -12,9 +12,9 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const it: GlassIgloosCopy = {
   seo: {
-    title: "Igloo di vetro in Lapponia: 11 resort a confronto",
+    title: "Igloo di vetro in Lapponia. Hotel igloo a confronto",
     description:
-      "Igloo di vetro nella Lapponia finlandese: 11 resort a Rovaniemi, Saariselkä, Inari e Levi, con aeroporto più vicino, tipo di camera e quando prenotare.",
+      "Igloo di vetro nella Lapponia finlandese. 11 resort a Rovaniemi, Saariselkä, Inari e Levi, con aeroporto più vicino, tipo di camera e quando prenotare.",
   },
   breadcrumbHome: "Home",
   breadcrumbPage: "Igloo di vetro in Lapponia",

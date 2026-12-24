@@ -5,16 +5,16 @@ const copy: CabinAreaPageCopy = {
   areas: {
     levi: {
       seo: {
-        title: 'Levin mökit: vuokramökit Lomarenkaalta',
-        description: 'Levin mökit ja vuokramökit yhdellä sivulla: Sirkan ja Kittilän hirsimökit, rinneasunnot ja huvilat henkilömäärineen, makuuhuoneineen ja kokoineen.',
+        title: 'Levin mökit. Vuokramökit Lomarenkaalta',
+        description: 'Levin mökit ja vuokramökit yhdellä sivulla. Sirkan ja Kittilän hirsimökit, rinneasunnot ja huvilat henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Levin mökit',
       intro: 'Levillä on Lomarenkaan valikoimassa {count} vuokramökkiä Sirkan kylästä Kittilän kirkonkylään: hirsimökkejä tunturin rinteillä, rinneasuntoja hissien vieressä ja isoja huviloita koko porukalle. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
     },
     yllas: {
       seo: {
-        title: 'Ylläksen mökit: Äkäslompolo ja Ylläsjärvi',
-        description: 'Ylläksen mökit ja vuokramökit: Äkäslompolon ja Ylläsjärven hirsimökit, rantamökit ja rinneasunnot henkilömäärineen, makuuhuoneineen ja kokoineen.',
+        title: 'Ylläksen mökit. Äkäslompolo ja Ylläsjärvi',
+        description: 'Ylläksen mökit ja vuokramökit. Äkäslompolon ja Ylläsjärven hirsimökit, rantamökit ja rinneasunnot henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Ylläksen mökit',
       intro: 'Ylläksellä on Lomarenkaan valikoimassa {count} vuokramökkiä kahden kylän ympärillä: Äkäslompolo tunturin pohjoispuolella ja Ylläsjärvi etelärinteiden puolella. Hirsimökkejä metsärinteillä, rantamökkejä ja rinneasuntoja. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -28,9 +28,9 @@ const copy: CabinAreaPageCopy = {
     ruka: {
       seo: {
         title: 'Rukan mökit ja Kuusamon järviseudun vuokramökit',
-        description: 'Rukan mökit ja majoitus vuokramökeissä: Rukatunturin rinnekylän ja Kuusamon järviseudun mökit henkilömäärineen, makuuhuoneineen ja kokoineen.',
+        description: 'Rukan mökit ja majoitus vuokramökeissä. Rukatunturin rinnekylän ja Kuusamon järviseudun mökit henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
-      h1: 'Rukan ja Kuusamon mökit',
+      h1: 'Rukan mökit ja Kuusamon järviseudun vuokramökit',
       intro: 'Lomarenkaan valikoimassa on {near} vuokramökkiä Rukalla ja enintään 10 kilometrin päässä Rukan kylästä sekä {far} mökkiä kauempana Kuusamon järviseudulla. Ruka avaa rinteensä syksyllä ensimmäisten joukossa ja kausi jatkuu kevääseen, joten mökkiviikkoja on tarjolla pitkälle. Jokaisessa kortissa on mökin etäisyys Rukalle, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
       split: {
         nearH2: 'Ruka ja lähialue',
@@ -41,8 +41,8 @@ const copy: CabinAreaPageCopy = {
     },
     saariselka: {
       seo: {
-        title: 'Saariselän mökit: vuokramökit Kaunispään juurella',
-        description: 'Saariselän mökit ja vuokramökit: kylän ja Kakslauttasen suunnan hirsimökit ja huoneistot henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla.',
+        title: 'Saariselän mökit. Vuokramökit Kaunispään juurella',
+        description: 'Saariselän mökit ja vuokramökit. Kylän ja Kakslauttasen suunnan hirsimökit ja huoneistot henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla.',
       },
       h1: 'Saariselän mökit',
       intro: 'Saariselällä on Lomarenkaan valikoimassa {count} vuokramökkiä kylän ja Kaunispään ympärillä, Urho Kekkosen kansallispuiston reunalla. Pohjoisin neljästä hiihtokeskuksesta, joten revontuliyöt ovat täällä pimeimmät. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -55,16 +55,16 @@ const copy: CabinAreaPageCopy = {
     },
     'pyha-luosto': {
       seo: {
-        title: 'Pyhän ja Luoston mökit: vuokramökit',
-        description: 'Pyhätunturin ja Luoston mökit ja vuokramökit: Pelkosenniemen, Sodankylän ja Kemijärven mökit henkilömäärineen, makuuhuoneineen ja kokoineen.',
+        title: 'Pyhän ja Luoston mökit. Vuokramökit',
+        description: 'Pyhätunturin ja Luoston mökit ja vuokramökit. Pelkosenniemen, Sodankylän ja Kemijärven mökit henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Pyhän ja Luoston mökit',
       intro: 'Pyhällä ja Luostolla on Lomarenkaan valikoimassa {count} vuokramökkiä kahden tunturin välissä, Pyhä-Luoston kansallispuiston kupeessa. Rauhallisempi vaihtoehto Leville ja Rukalle, ja Rovaniemen kentältä pääsee perille alle kahdessa tunnissa. Alla jokaisesta mökistä henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
     },
     rovaniemi: {
       seo: {
-        title: 'Rovaniemen mökit: vuokramökit napapiirillä',
-        description: 'Rovaniemen mökit ja vuokramökit: Ounasjoen ja Kemijoen varren mökit ja erämaakämpät henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla.',
+        title: 'Rovaniemen mökit. Vuokramökit napapiirillä',
+        description: 'Rovaniemen mökit ja vuokramökit. Ounasjoen ja Kemijoen varren mökit ja erämaakämpät henkilömäärineen, makuuhuoneineen ja kokoineen. Varaus Lomarenkaalla.',
       },
       h1: 'Rovaniemen mökit',
       intro: 'Rovaniemellä on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä keskustasta ja {far} mökkiä kauempana kunnan kylissä. Keskustan lähellä olevista mökeistä Joulupukin Pajakylä ja kaupungin palvelut ovat lyhyen ajomatkan päässä. Jokaisessa kortissa on mökin etäisyys keskustasta, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -77,8 +77,8 @@ const copy: CabinAreaPageCopy = {
     },
     inari: {
       seo: {
-        title: 'Inarin mökit: vuokramökit Inarista ja Ivalosta',
-        description: 'Inarin vuokramökit Lomarenkaan valikoimasta: Inarin kylä, Ivalo ja muu kunta. Jokaisesta mökistä etäisyys, henkilömäärä, makuuhuoneet ja koko.',
+        title: 'Inarin mökit. Vuokramökit Inarista ja Ivalosta',
+        description: 'Inarin vuokramökit Lomarenkaan valikoimasta. Inarin kylä, Ivalo ja muu kunta. Jokaisesta mökistä etäisyys, henkilömäärä, makuuhuoneet ja koko.',
       },
       h1: 'Inarin mökit',
       intro: 'Inarissa on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Inarin kylästä tai Ivalosta ja {far} mökkiä kauempana Suomen pinta-alaltaan suurimman kunnan erämaissa ja kylissä. Inarin kylä on Inarijärven rannalla, ja siellä on saamelaismuseo Siida; Ivalon lentoasema on Suomen pohjoisin. Saariselän mökit ovat omalla sivullaan. Jokaisessa kortissa on mökin etäisyys Inarin kylään tai Ivaloon, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -91,10 +91,10 @@ const copy: CabinAreaPageCopy = {
     },
     enontekio: {
       seo: {
-        title: 'Kilpisjärven ja Hetan mökit: majoitus Enontekiöllä',
-        description: 'Kilpisjärven ja Hetan majoitus vuokramökeissä: Enontekiön mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen.',
+        title: 'Kilpisjärven ja Hetan mökit. Majoitus Enontekiöllä',
+        description: 'Kilpisjärven ja Hetan majoitus vuokramökeissä. Enontekiön mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
-      h1: 'Kilpisjärven ja Enontekiön mökit',
+      h1: 'Kilpisjärven ja Hetan mökit',
       intro: 'Enontekiöllä on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Kilpisjärveltä, Hetasta tai Raattamasta ja {far} mökkiä kauempana kunnan kylissä. Kilpisjärvi on Käsivarren tunturikylä Saanan juurella, Hetta kunnan keskus Pallas-Yllästunturin kansallispuiston pohjoispäässä ja Raattama kylä Ounasjoen varrella. Jokaisessa kortissa on mökin etäisyys lähimpään näistä kylistä, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
       split: {
         nearH2: 'Kilpisjärvi, Hetta, Raattama ja lähialue',
@@ -105,8 +105,8 @@ const copy: CabinAreaPageCopy = {
     },
     utsjoki: {
       seo: {
-        title: 'Utsjoen mökit: majoitus Nuorgamissa ja Karigasniemellä',
-        description: 'Majoitus Utsjoella vuokramökeissä: Utsjoen kylän, Nuorgamin ja Karigasniemen mökit Lomarenkaan valikoimasta etäisyyksineen ja henkilömäärineen.',
+        title: 'Utsjoen mökit. Majoitus Nuorgamissa ja Karigasniemellä',
+        description: 'Majoitus Utsjoella vuokramökeissä. Utsjoen kylän, Nuorgamin ja Karigasniemen mökit Lomarenkaan valikoimasta etäisyyksineen ja henkilömäärineen.',
       },
       h1: 'Utsjoen mökit',
       intro: 'Utsjoella on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Utsjoen kylästä, Nuorgamista tai Karigasniemeltä ja {far} mökkiä kauempana. Utsjoki on Suomen pohjoisin kunta Tenojoen varrella, Nuorgam Suomen pohjoisin kylä ja Karigasniemi kylä Norjan rajalla. Jokaisessa kortissa on mökin etäisyys lähimpään kylään, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -119,8 +119,8 @@ const copy: CabinAreaPageCopy = {
     },
     muonio: {
       seo: {
-        title: 'Muonion mökit: majoitus Oloksella ja Muoniossa',
-        description: 'Majoitus Muoniossa vuokramökeissä: Oloksen ja Muonion keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen.',
+        title: 'Muonion mökit. Majoitus Oloksella ja Muoniossa',
+        description: 'Majoitus Muoniossa vuokramökeissä. Oloksen ja Muonion keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen.',
       },
       h1: 'Muonion mökit',
       intro: 'Muoniossa on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Oloksen hiihtokeskuksesta tai Muonion keskustasta ja {far} mökkiä kauempana. Muonio on Muonionjoen varrella Ruotsin rajalla, ja Pallastunturit ovat kunnan alueella. Jokaisessa kortissa on mökin etäisyys Olokselle tai keskustaan, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -133,8 +133,8 @@ const copy: CabinAreaPageCopy = {
     },
     kittila: {
       seo: {
-        title: 'Kittilän mökit: Raattama ja Kittilän kylät',
-        description: 'Kittilän vuokramökit Levin rinnekylän ulkopuolelta Lomarenkaan valikoimasta: Raattama ja muut kylät, etäisyys, henkilömäärä, makuuhuoneet ja koko.',
+        title: 'Kittilän mökit. Raattama ja Kittilän kylät',
+        description: 'Kittilän vuokramökit Levin rinnekylän ulkopuolelta Lomarenkaan valikoimasta. Raattama ja muut kylät, etäisyys, henkilömäärä, makuuhuoneet ja koko.',
       },
       h1: 'Kittilän mökit',
       intro: 'Kittilässä on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Raattamasta tai Leviltä ja {far} mökkiä kauempana kunnan kylissä. Levin rinnekylän mökit ovat omalla sivullaan. Raattama on kylä Ounasjoen varrella, ja Kittilän lentoasema on Kittilän keskustan pohjoispuolella. Jokaisessa kortissa on mökin etäisyys lähimpään näistä, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -147,16 +147,16 @@ const copy: CabinAreaPageCopy = {
     },
     sodankyla: {
       seo: {
-        title: 'Sodankylän mökit: majoitus vuokramökeissä',
-        description: 'Majoitus Sodankylässä vuokramökeissä Luoston ja Saariselän ulkopuolella: Lomarenkaan mökit etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen.',
+        title: 'Sodankylän mökit. Majoitus vuokramökeissä',
+        description: 'Majoitus Sodankylässä vuokramökeissä Luoston ja Saariselän ulkopuolella. Lomarenkaan mökit etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Sodankylän mökit',
       intro: 'Sodankylässä on Lomarenkaan valikoimassa {count} vuokramökkiä Luoston ja Saariselän ulkopuolella; Saariselän mökit ovat omalla sivullaan ja Luoston mökit Pyhän ja Luoston sivulla. Sodankylässä järjestetään joka kesäkuu Midnight Sun Film Festival -elokuvajuhlat. Jokaisessa kortissa on mökin etäisyys Sodankylän keskustaan, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
     },
     salla: {
       seo: {
-        title: 'Sallan mökit: majoitus Sallatunturilla ja Sallassa',
-        description: 'Majoitus Sallassa vuokramökeissä: Sallatunturin ja Sallan keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen.',
+        title: 'Sallan mökit. Majoitus Sallatunturilla ja Sallassa',
+        description: 'Majoitus Sallassa vuokramökeissä. Sallatunturin ja Sallan keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen.',
       },
       h1: 'Sallan mökit',
       intro: 'Sallassa on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Sallatunturilta tai Sallan keskustasta ja {far} mökkiä kauempana kunnan kylissä. Sallatunturin hiihtokeskus on Sallan kansallispuiston kupeessa Itä-Lapissa. Jokaisessa kortissa on mökin etäisyys Sallatunturille tai keskustaan, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -169,8 +169,8 @@ const copy: CabinAreaPageCopy = {
     },
     kemijarvi: {
       seo: {
-        title: 'Kemijärven mökit: majoitus Suomulla ja Kemijärvellä',
-        description: 'Majoitus Kemijärvellä vuokramökeissä: Suomutunturin ja Kemijärven keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen.',
+        title: 'Kemijärven mökit. Majoitus Suomulla ja Kemijärvellä',
+        description: 'Majoitus Kemijärvellä vuokramökeissä. Suomutunturin ja Kemijärven keskustan mökit Lomarenkaan valikoimasta etäisyyksineen, henkilömäärineen ja kokoineen.',
       },
       h1: 'Kemijärven mökit',
       intro: 'Kemijärvellä on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Suomun hiihtokeskuksesta tai Kemijärven keskustasta ja {far} mökkiä kauempana. Kemijärvi on Suomen pohjoisin kaupunki samannimisen järven rannalla, ja Suomutunturi on kaupungin kaakkoispuolella. Pyhätunturin lähellä olevat Kemijärven mökit löytyvät Pyhän ja Luoston sivulta. Jokaisessa kortissa on mökin etäisyys Suomulle tai keskustaan, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -183,8 +183,8 @@ const copy: CabinAreaPageCopy = {
     },
     posio: {
       seo: {
-        title: 'Posion mökit: majoitus vuokramökeissä Posiolla',
-        description: 'Majoitus Posiolla vuokramökeissä: Lomarenkaan mökit keskustan läheltä ja kunnan kylistä etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen.',
+        title: 'Posion mökit. Majoitus vuokramökeissä Posiolla',
+        description: 'Majoitus Posiolla vuokramökeissä. Lomarenkaan mökit keskustan läheltä ja kunnan kylistä etäisyyksineen, henkilömäärineen, makuuhuoneineen ja kokoineen.',
       },
       h1: 'Posion mökit',
       intro: 'Posiolla on Lomarenkaan valikoimassa {near} vuokramökkiä enintään 10 kilometrin päässä Posion keskustasta ja {far} mökkiä kauempana kunnan kylissä. Posiolla sijaitsevat Riisitunturin kansallispuisto ja Korouoman kanjoni. Jokaisessa kortissa on mökin etäisyys Posion keskustaan, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',
@@ -197,8 +197,8 @@ const copy: CabinAreaPageCopy = {
     },
     pello: {
       seo: {
-        title: 'Pellon mökit: majoitus vuokramökeissä Pellossa',
-        description: 'Majoitus Pellossa vuokramökeissä: Lomarenkaan mökit, jokaisesta etäisyys Pellon keskustaan, henkilömäärä, makuuhuoneet ja koko.',
+        title: 'Pellon mökit. Majoitus vuokramökeissä Pellossa',
+        description: 'Majoitus Pellossa vuokramökeissä. Lomarenkaan mökit, jokaisesta etäisyys Pellon keskustaan, henkilömäärä, makuuhuoneet ja koko.',
       },
       h1: 'Pellon mökit',
       intro: 'Pellossa on Lomarenkaan valikoimassa {count} vuokramökkiä. Pello on Tornionjoen varrella Ruotsin rajalla. Jokaisessa kortissa on mökin etäisyys Pellon keskustaan, henkilömäärä, makuuhuoneet, koko ja tähdet; viikkohinnan ja vapaat viikot näet Lomarenkaalla.',

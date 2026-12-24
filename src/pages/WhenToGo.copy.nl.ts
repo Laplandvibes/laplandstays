@@ -4,11 +4,11 @@ import type { PageCopy } from './WhenToGo.copy.types'
 const copy: PageCopy = {
   seo: {
     title: 'Wanneer naar Lapland, maand voor maand',
-    description: 'Noorderlichtseizoen sep–apr, skipiek jan–mar, middernachtzon jun–jul. Maand-voor-maand-gids voor Lapland: wanneer accommodaties volzitten, daglicht en budget.',
+    description: 'Noorderlichtseizoen sep–apr, skipiek jan–mar, middernachtzon jun–jul. Maand-voor-maand-gids voor Lapland. Wanneer accommodaties volzitten, daglicht en budget.',
   },
   ui: {
     eyebrow: 'Plannen',
-    h1: 'Wanneer gaan',
+    h1: 'Wanneer naar Lapland',
     heroAlt: "Herfstkleuren van de ruska op de fjälls rond het Kilpisjärvi-meer, met een rode hut aan de oever",
     lead: 'De echte Lapland-kalender: wanneer het noorderlicht komt, wanneer de pistes sneeuw houden en wanneer alles volgeboekt is.',
     seasonsEyebrow: 'Vier overlappende seizoenen',

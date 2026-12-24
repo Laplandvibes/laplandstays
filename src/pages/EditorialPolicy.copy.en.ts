@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "Editorial",
-    "h1": "How We Test",
+    "h1": "Editorial Policy",
     "intro": "The standards LaplandStays runs on. Where the prices come from, how affiliate relationships are handled, what happens when something is wrong.",
     "principlesEyebrow": "Four principles",
     "principlesH2": "What you can expect",

@@ -3,13 +3,13 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Stugsemester i Lappland: Levi, Ylläs, Ruka, Saariselkä',
-    description: 'Så fungerar en finsk stugsemester: vad en mökki innehåller, hur Levi, Ylläs, Ruka och Saariselkä skiljer sig åt och hur du bläddrar bland stugor via Lomarengas.',
+    title: 'Stugsemester i Lappland. Levi, Ylläs, Ruka, Saariselkä',
+    description: 'Så fungerar en finsk stugsemester. Vad en mökki innehåller, hur Levi, Ylläs, Ruka och Saariselkä skiljer sig åt och hur du bläddrar bland stugor via Lomarengas.',
   },
   ui: {
     adNotice: 'Innehåller reklamlänkar · Lomarengas-samarbete',
     eyebrow: 'Stugsemester',
-    h1: 'Stugsemestern i Lappland',
+    h1: 'Stugsemester i Lappland',
     heroAlt: "En timmerstuga i vildmarken i djup snö under blå himmel i Käsivarsi vildmark, finska Lappland",
     lead: 'Egna timmerväggar, egen bastu och ingen ovanför, under eller bakom väggen.',
 

@@ -61,8 +61,9 @@ For extended wilderness trips, the road continues to Utsjoki and the Norwegian b
     { day: '03', title: 'Lake Inari by snowmobile', body: 'Head out onto frozen Inarijärvi by snowmobile with a guide, open ice with the sacred island Ukonkivi on the horizon (the island itself is off-limits). Dark by 14:30 in winter, back at the cabin for the long aurora window.' },
     { day: '04', title: 'Slow departure', body: 'Reindeer farm visit, last sauna, drive back to IVL. Extend by 2 days if you can, Inari rewards slow.' },
   ],
-  seoTitle: 'Inari Accommodation: Lakeside Cabins & Aurora Villas',
-  seoDescription: 'Where to stay in Inari, Lapland: lakeside log cabins with private shores on Lake Inari, Aurora Village and Wilderness Hotel Nellim. The Sámi capital.',
+  heroH1: 'Inari Accommodation',
+  seoTitle: 'Inari Accommodation. Lakeside Cabins & Aurora Villas',
+  seoDescription: 'Where to stay in Inari, Lapland. Lakeside log cabins with private shores on Lake Inari, Aurora Village and Wilderness Hotel Nellim. The Sámi capital.',
 }
 
 const fi: DestinationBody = {
@@ -125,8 +126,9 @@ Pidemmille erämaamatkoille tie jatkuu Utsjoelle ja Norjan rajalle.`,
     { day: '03', title: 'Inarijärvi moottorikelkalla', body: 'Lähde oppaan kanssa moottorikelkkaretkelle Inarijärven jäälle, pyhä Ukonsaari siintää horisontissa (saarelle ei nousta maihin). Pimeää klo 14:30 talvella, takaisin mökille pitkään revontuli-ikkunaan.' },
     { day: '04', title: 'Rauhallinen lähtö', body: 'Porotilakäynti, viimeinen sauna, ajo takaisin IVL:lle. Pidennä kahdella päivällä jos voit, Inari palkitsee hitaasti.' },
   ],
-  seoTitle: 'Inarin majoitus: rantamökit ja revontuli-villat',
-  seoDescription: 'Missä yöpyä Inarissa: Inarijärven hirsimökit omine rantoineen, Aurora Village ja Wilderness Hotel Nellim. Saamelaisten pääkaupunki.',
+  heroH1: 'Inarin majoitus',
+  seoTitle: 'Inarin majoitus. Rantamökit ja revontuli-villat',
+  seoDescription: 'Missä yöpyä Inarissa. Inarijärven hirsimökit omine rantoineen, Aurora Village ja Wilderness Hotel Nellim. Saamelaisten pääkaupunki.',
 }
 
 const de: DestinationBody = {
@@ -189,8 +191,9 @@ Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur no
     { day: '03', title: 'Inarisee per Schneemobil', body: 'Geführte Schneemobiltour über das Eis des Inarisees, mit Blick auf die heilige Insel Ukonkivi (die Insel selbst darf nicht betreten werden). Dunkelheit ab 14:30 im Winter, zurück in der Hütte für das lange Polarlicht-Fenster.' },
     { day: '04', title: 'Ruhige Abreise', body: 'Besuch einer Rentierfarm, letzte Sauna, Rückfahrt nach IVL. Verlängern Sie um 2 Tage, wenn möglich, Inari belohnt Entschleunigung.' },
   ],
-  seoTitle: 'Inari-Unterkünfte: Seehütten & Polarlicht-Villen',
-  seoDescription: 'Wo Sie in Inari übernachten: Blockhütten mit eigenem Ufer am Inarisee, Aurora Village und Wilderness Hotel Nellim. Die Hauptstadt der Sámi.',
+  heroH1: 'Inari-Unterkünfte',
+  seoTitle: 'Inari-Unterkünfte. Seehütten & Polarlicht-Villen',
+  seoDescription: 'Wo Sie in Inari übernachten. Blockhütten mit eigenem Ufer am Inarisee, Aurora Village und Wilderness Hotel Nellim. Die Hauptstadt der Sámi.',
 }
 
 const ko: DestinationBody = {
@@ -253,8 +256,9 @@ const ko: DestinationBody = {
     { day: '03', title: '이나리 호수 스노모빌 투어', body: '가이드와 함께 스노모빌로 얼어붙은 호수 위를 달립니다. 신성한 우코 섬이 수평선 위로 보입니다(섬에는 오르지 않습니다). 겨울에는 14:30이면 어두워지므로 캐빈으로 돌아와 긴 오로라 관측 시간대를 누리세요.' },
     { day: '04', title: '느긋한 출발', body: '순록 농장 방문, 마지막 사우나, IVL로 귀로. 가능하면 이틀 더 머무세요. 이나리는 천천히 보는 분께 보답합니다.' },
   ],
-  seoTitle: '이나리 숙박: 호숫가 캐빈과 오로라 빌라',
-  seoDescription: '핀란드 라플란드 이나리 숙박 가이드: 전용 호반을 갖춘 이나리 호숫가 통나무 캐빈, Aurora Village, Wilderness Hotel Nellim. 사미 문화의 중심, 다크 스카이.',
+  heroH1: '이나리 숙박',
+  seoTitle: '이나리 숙박, 호숫가 캐빈과 오로라 빌라',
+  seoDescription: '핀란드 라플란드 이나리 숙박 가이드. 전용 호반을 갖춘 이나리 호숫가 통나무 캐빈, Aurora Village, Wilderness Hotel Nellim. 사미 문화의 중심, 다크 스카이.',
 }
 
 const fr: DestinationBody = {
@@ -317,8 +321,9 @@ Pour une virée plus longue dans la nature, la route continue jusqu\'à Utsjoki 
     { day: '03', title: 'Motoneige sur le lac Inari', body: 'Sortie guidée en motoneige sur le lac gelé, avec vue sur l\'île sacrée d\'Ukonkivi (on n\'y débarque pas). Nuit dès 14h30 en hiver, retour au chalet pour la longue fenêtre aurores.' },
     { day: '04', title: 'Départ tranquille', body: 'Visite d\'une ferme à rennes, dernier sauna, route retour vers IVL. Prolongez de deux jours si possible, Inari récompense la lenteur.' },
   ],
-  seoTitle: "Hébergements à Inari : chalets au lac et villas aurores",
-  seoDescription: 'Où loger à Inari : chalets en rondins avec rive privée sur le lac Inari, Aurora Village et Wilderness Hotel Nellim. La capitale sámi.',
+  heroH1: 'Hébergements à Inari',
+  seoTitle: "Hébergements à Inari. Chalets au lac et villas aurores",
+  seoDescription: 'Où loger à Inari. Chalets en rondins avec rive privée sur le lac Inari, Aurora Village et Wilderness Hotel Nellim. La capitale sámi.',
 }
 
 const it: DestinationBody = {
@@ -381,8 +386,9 @@ Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al conf
     { day: '03', title: 'In motoslitta sul lago Inari', body: 'Escursione guidata in motoslitta sul ghiaccio del lago, con vista sull\'isola sacra di Ukonkivi (senza sbarcare sull\'isola). In inverno è buio dalle 14:30, ritorno in chalet per la lunga finestra dell\'aurora.' },
     { day: '04', title: 'Partenza lenta', body: 'Visita a una fattoria di renne, ultima sauna, ritorno verso IVL. Se può, prolunghi di due giorni, Inari premia la lentezza.' },
   ],
-  seoTitle: 'Alloggi a Inari: chalet sul lago e ville aurora',
-  seoDescription: 'Dove soggiornare a Inari: chalet in tronchi con riva privata sul lago Inari, Aurora Village e Wilderness Hotel Nellim. La capitale sámi.',
+  heroH1: 'Alloggi a Inari',
+  seoTitle: 'Alloggi a Inari. Chalet sul lago e ville aurora',
+  seoDescription: 'Dove soggiornare a Inari. Chalet in tronchi con riva privata sul lago Inari, Aurora Village e Wilderness Hotel Nellim. La capitale sámi.',
 }
 
 const nl: DestinationBody = {
@@ -445,8 +451,9 @@ Voor langere wildernisritten gaat de weg verder naar Utsjoki en de Noorse grens.
     { day: '03', title: 'Sneeuwscootertocht op het Inari-meer', body: 'Met gids per sneeuwscooter het bevroren meer op, met zicht op het heilige eiland Ukonkivi (het eiland zelf betreedt u niet). \'s Winters al donker om 14:30, terug in de hut voor het lange noorderlichtvenster.' },
     { day: '04', title: 'Rustige vertrekdag', body: 'Bezoek rendierboerderij, laatste sauna, terug naar IVL. Verleng zo mogelijk met twee dagen, Inari beloont traagheid.' },
   ],
-  seoTitle: 'Inari-accommodatie: hutten aan het meer en aurora-villa\'s',
-  seoDescription: 'Waar te verblijven in Inari: houten hutten met privé-oever aan het Inarimeer, Aurora Village en Wilderness Hotel Nellim. De Sámi-hoofdstad.',
+  heroH1: 'Inari-accommodatie',
+  seoTitle: 'Inari-accommodatie. Hutten aan het meer en aurora-villa\'s',
+  seoDescription: 'Waar te verblijven in Inari. Houten hutten met privé-oever aan het Inarimeer, Aurora Village en Wilderness Hotel Nellim. De Sámi-hoofdstad.',
 }
 
 const ja: DestinationBody = {
@@ -509,8 +516,9 @@ const ja: DestinationBody = {
     { day: '03', title: 'イナリ湖のスノーモービル', body: 'ガイド付きスノーモービルで凍ったイナリ湖の氷上へ。聖なるウコンキヴィ島を遠くに望みます（島への上陸はできません）。冬は14:30には暗くなります。キャビンに戻り、長いオーロラ・ウィンドウへ。' },
     { day: '04', title: 'ゆっくり出発', body: 'トナカイ農場訪問、最後のサウナ、IVLへ運転。可能なら2日延ばしてください。イナリはゆっくり過ごすほど報われます。' },
   ],
-  seoTitle: 'イナリの宿泊：湖畔キャビン&オーロラ・ヴィラ',
-  seoDescription: 'フィンランド領ラップランド・イナリでの宿選び：専用の湖岸をもつイナリ湖畔のログキャビン、Aurora Village、ウィルダネスホテル・ネリム。サーミ文化の中心。',
+  heroH1: 'イナリの宿泊',
+  seoTitle: 'イナリの宿泊｜湖畔キャビン&オーロラ・ヴィラ',
+  seoDescription: 'フィンランド領ラップランド・イナリでの宿選び。専用の湖岸をもつイナリ湖畔のログキャビン、Aurora Village、ウィルダネスホテル・ネリム。サーミ文化の中心。',
 }
 
 const es: DestinationBody = {
@@ -573,8 +581,9 @@ Para viajes prolongados al territorio salvaje, la carretera continúa a Utsjoki 
     { day: '03', title: 'Motonieve en el lago Inari', body: 'Salida guiada en motonieve por el lago helado, con vistas a la isla sagrada de Ukonkivi (no se desembarca en ella). En invierno oscurece a las 14:30, vuelta a la cabaña para la larga ventana de aurora.' },
     { day: '04', title: 'Salida pausada', body: 'Visita a una granja de renos, última sauna, vuelta a IVL. Amplíe 2 días si puede, Inari recompensa la calma.' },
   ],
-  seoTitle: 'Alojamiento en Inari: cabañas junto al lago y villas aurora',
-  seoDescription: 'Dónde alojarse en Inari: cabañas de troncos con orilla privada en el lago Inari, Aurora Village y Wilderness Hotel Nellim. La capital sami.',
+  heroH1: 'Alojamiento en Inari',
+  seoTitle: 'Alojamiento en Inari. Cabañas junto al lago y villas aurora',
+  seoDescription: 'Dónde alojarse en Inari. Cabañas de troncos con orilla privada en el lago Inari, Aurora Village y Wilderness Hotel Nellim. La capital sami.',
 }
 
 const ptBR: DestinationBody = {
@@ -637,8 +646,9 @@ Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronte
     { day: '03', title: 'Snowmobile no Lago Inari', body: 'Passeio guiado de snowmobile pelo lago congelado, com vista para a ilha sagrada Ukonkivi (sem desembarcar nela). No inverno escurece às 14:30, de volta à cabana para a longa janela de aurora.' },
     { day: '04', title: 'Partida lenta', body: 'Visita a uma fazenda de renas, última sauna, retorno a IVL. Estenda 2 dias se possível, Inari recompensa quem fica devagar.' },
   ],
-  seoTitle: 'Hospedagem em Inari: cabanas à beira do lago e vilas aurora',
-  seoDescription: 'Onde ficar em Inari: cabanas de tronco com margem privativa no Lago Inari, Aurora Village e Wilderness Hotel Nellim. A capital sámi.',
+  heroH1: 'Hospedagem em Inari',
+  seoTitle: 'Hospedagem em Inari. Cabanas à beira do lago e vilas aurora',
+  seoDescription: 'Onde ficar em Inari. Cabanas de tronco com margem privativa no Lago Inari, Aurora Village e Wilderness Hotel Nellim. A capital sámi.',
 }
 
 const zhCN: DestinationBody = {
@@ -701,8 +711,9 @@ const zhCN: DestinationBody = {
     { day: '03', title: '伊納里湖雪上摩托車', body: '由導遊帶領，乘雪上摩托車馳騁於凍結的湖面，遠眺神聖的Ukonkivi島（不可登島）。冬季14:30天即暗。回到小屋，迎接漫長的極光時段。' },
     { day: '04', title: '緩慢啟程', body: '馴鹿農場參觀、最後一次桑拿、驅車返回IVL。條件允許就多加兩天。伊納里慢遊回報最豐。' },
   ],
-  seoTitle: '伊納里住宿：湖畔小木屋與極光別墅',
-  seoDescription: '芬蘭拉普蘭伊納里住宿指南：擁有私人湖岸的伊納里湖畔原木小屋、Aurora Village與Wilderness Hotel Nellim。薩米文化首府、暗空。',
+  heroH1: '伊納里住宿',
+  seoTitle: '伊納里住宿，湖畔小木屋與極光別墅',
+  seoDescription: '芬蘭拉普蘭伊納里住宿指南。擁有私人湖岸的伊納里湖畔原木小屋、Aurora Village與Wilderness Hotel Nellim。薩米文化首府、暗空。',
 }
 
 const sv: DestinationBody = {
@@ -765,8 +776,9 @@ För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.
     { day: '03', title: 'Inarisjön med snöskoter', body: 'Ut på Inarisjöns is med snöskoter och guide, öppen is med den heliga ön Ukonkivi vid horisonten (själva ön är stängd för besök). Mörkt vid 14:30 på vintern, tillbaka i stugan i tid för det långa norrskensfönstret.' },
     { day: '04', title: 'Långsam hemresa', body: 'Besök på en rengård, sista bastun, kör tillbaka till IVL. Lägg till 2 dagar om du kan, Inari belönar den som tar det långsamt.' },
   ],
-  seoTitle: 'Boende i Inari: stugor vid sjön och norrskensvillor',
-  seoDescription: 'Var du ska bo i Inari, den samiska huvudorten: timmerstugor med egen strand vid Inarisjön, Aurora Village och Wilderness Hotel Nellim.',
+  heroH1: 'Boende i Inari',
+  seoTitle: 'Boende i Inari. Stugor vid sjön och norrskensvillor',
+  seoDescription: 'Var du ska bo i Inari, den samiska huvudorten. Timmerstugor med egen strand vid Inarisjön, Aurora Village och Wilderness Hotel Nellim.',
 }
 
 export default function Inari() {

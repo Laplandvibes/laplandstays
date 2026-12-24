@@ -2,12 +2,12 @@ import type { PageCopy } from './About.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Sobre LaplandStays: guia de hospedagem na Lapônia",
-    "description": "Guia independente de hospedagem na Lapônia finlandesa: acomodações nomeadas, sem tarifas por noite próprias e transparência de afiliados."
+    "title": "Sobre LaplandStays. Guia de hospedagem na Lapônia",
+    "description": "Guia independente de hospedagem na Lapônia finlandesa. Acomodações nomeadas, sem tarifas por noite próprias e transparência de afiliados."
   },
   "ui": {
     "eyebrow": "Sobre",
-    "h1": "A Lapônia real, tarifas verificadas",
+    "h1": "Sobre LaplandStays",
     "heroAlt": "Bétulas cobertas de neve diante de um céu dourado de inverno em Saariselkä, na Lapônia finlandesa, com abetos abaixo",
     "intro": "LaplandStays é o diretório de hospedagem que o editor queria que existisse quando os amigos perguntavam onde dormir.",
     "missionEyebrow": "Por que isso existe",

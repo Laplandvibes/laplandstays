@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "소개",
-    "h1": "진짜 라플란드, 검증된 요금",
+    "h1": "LaplandStays 소개",
     "heroAlt": "핀란드 라플란드 사리셀카, 금빛 겨울 하늘을 배경으로 눈을 이고 선 자작나무와 그 아래의 가문비나무",
     "intro": "LaplandStays는 친구들이 \"어디 묵어?\"라고 물을 때마다 운영자가 \"있었으면 좋겠다\"고 생각한 숙박 디렉터리입니다.",
     "missionEyebrow": "왜 이 사이트가 필요한가",

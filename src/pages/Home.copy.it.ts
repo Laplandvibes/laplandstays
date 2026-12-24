@@ -3,7 +3,7 @@ import type { PageCopy } from './Home.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Dove alloggiare in Lapponia, a Levi, Ylläs, Saariselkä e Inari",
-    "description": "Dove soggiornare in Lapponia: igloo di vetro, chalet vista aurora e hotel a Levi, Ylläs, Saariselkä e Inari a confronto, e cosa prenotare per primo."
+    "description": "Dove soggiornare in Lapponia. Igloo di vetro, chalet vista aurora e hotel a Levi, Ylläs, Saariselkä e Inari a confronto, e cosa prenotare per primo."
   },
   "faq": {
     "@context": "https://schema.org",

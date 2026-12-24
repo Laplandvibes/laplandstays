@@ -15,15 +15,15 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const ptBR: GlassIgloosCopy = {
   seo: {
-    title: 'Iglu de vidro na Finlândia: 11 hotéis da Lapônia comparados',
+    title: 'Iglu de vidro na Finlândia. Hotéis da Lapônia comparados',
     description:
-      'Iglus de vidro sob a aurora boreal na Lapônia finlandesa: 11 hotéis em Rovaniemi, Saariselkä, Inari e Levi, com aeroporto, tipo de quarto e quando reservar.',
+      'Iglus de vidro sob a aurora boreal na Lapônia finlandesa. 11 hotéis em Rovaniemi, Saariselkä, Inari e Levi, com aeroporto, tipo de quarto e quando reservar.',
   },
   breadcrumbHome: 'Início',
   breadcrumbPage: 'Iglus de vidro na Finlândia',
   keywords: ['iglu de vidro', 'iglu aurora boreal', 'hotel iglu finlandia', 'iglu de vidro aurora boreal', 'iglu finlandia', 'kakslauttanen'],
   adBadge: 'Contém links de afiliados',
-  h1: 'Iglus de vidro na Finlândia',
+  h1: 'Iglu de vidro na Finlândia',
   lead:
     'Na Lapônia finlandesa, um iglu de vidro pode ser uma unidade pequena para duas ou três pessoas ou um chalé de troncos ligado a um iglu de vidro. O nome é o mesmo, mas a construção, o tamanho do pedaço de céu sobre a cama e o que a diária inclui variam muito. Esta página reúne 11 hotéis por região, aeroporto mais próximo e tipo de quarto, e ajuda você a escolher a região que combina com a sua viagem.',
   heroAlt: 'Iglus de vidro na floresta coberta de neve do Kakslauttanen Arctic Resort, em Saariselkä, com duas pessoas caminhando pela trilha',

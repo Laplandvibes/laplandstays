@@ -4,11 +4,11 @@ import type { PageCopy } from './WhenToGo.copy.types'
 const copy: PageCopy = {
   seo: {
     title: 'Cuándo ir a Laponia, mes a mes',
-    description: 'Temporada de auroras sep–abr, esquí ene–mar, sol de medianoche jun–jul. Guía mes a mes de Laponia: cuándo se agotan los alojamientos, luz y presupuesto.',
+    description: 'Temporada de auroras sep–abr, esquí ene–mar, sol de medianoche jun–jul. Guía mes a mes de Laponia. Cuándo se agotan los alojamientos, luz y presupuesto.',
   },
   ui: {
     eyebrow: 'Planificación',
-    h1: 'Cuándo ir',
+    h1: 'Cuándo ir a Laponia',
     heroAlt: "Colores otoñales de la ruska en los fjäll alrededor del lago Kilpisjärvi, con una cabaña roja en la orilla",
     lead: 'El calendario real de Laponia: cuándo aparece la aurora, cuándo las pistas aguantan la nieve y cuándo todo se agota.',
     seasonsEyebrow: 'Cuatro temporadas que se solapan',

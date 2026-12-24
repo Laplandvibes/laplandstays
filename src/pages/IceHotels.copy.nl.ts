@@ -14,15 +14,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const nl: IceHotelsCopy = {
   seo: {
-    title: 'IJshotels in Fins Lapland: overnachten in de sneeuw',
+    title: 'IJshotels in Fins Lapland. Overnachten in de sneeuw',
     description:
-      'IJshotels en sneeuwhotels in Fins Lapland, winter 2026–27: Arctic SnowHotel bij Rovaniemi, SnowVillage bij Ylläs en sneeuwiglo’s bij Pyhä, plus dagbezoeken.',
+      'IJshotels en sneeuwhotels in Fins Lapland. Arctic SnowHotel bij Rovaniemi, SnowVillage bij Ylläs en sneeuwiglo’s bij Pyhä, plus dagbezoeken.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'IJshotels in Fins Lapland',
   keywords: ['ijshotel lapland', 'ijshotel', 'ijshotel finland', 'arctic snowhotel', 'snow village lapland', 'ijshotel rovaniemi', 'sneeuwhotel lapland'],
   adBadge: 'Bevat advertentielinks',
-  h1: 'IJs- en sneeuwhotels in Fins Lapland',
+  h1: 'IJshotels in Fins Lapland',
   lead:
     'In de winter van 2026–27 zijn er in Fins Lapland drie plekken waar u in een kamer van sneeuw kunt slapen: Arctic SnowHotel bij Rovaniemi, SnowVillage bij Ylläs en de sneeuwiglo’s van Lucky Ranch bij Pyhä. Het bekendste ijshotel, het ICEHOTEL, staat in Zweden. Op deze pagina leest u wat er bij elke overnachting hoort en waar u een kijkje kunt nemen zonder er te slapen.',
   heroAlt: 'Een sneeuwsuite in Arctic SnowHotel bij Rovaniemi: een bed met vachten tussen ijssculpturen en een vogel met gespreide vleugels die in de sneeuwwand is uitgesneden',

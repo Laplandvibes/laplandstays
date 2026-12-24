@@ -14,15 +14,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const ptBR: IceHotelsCopy = {
   seo: {
-    title: 'Hotel de gelo na Finlândia: onde dormir na neve da Lapônia',
+    title: 'Hotel de gelo na Finlândia. Onde dormir na neve da Lapônia',
     description:
-      'Hotéis de gelo na Lapônia finlandesa no inverno 2026–27: Arctic SnowHotel em Rovaniemi, SnowVillage perto de Ylläs, iglus de neve em Pyhä e visitas de um dia.',
+      'Hotéis de gelo na Lapônia finlandesa. Arctic SnowHotel em Rovaniemi, SnowVillage perto de Ylläs, iglus de neve em Pyhä e visitas de um dia.',
   },
   breadcrumbHome: 'Início',
   breadcrumbPage: 'Hotéis de gelo na Lapônia finlandesa',
   keywords: ['hotel de gelo', 'hotel de gelo finlandia', 'hotel de gelo finlândia', 'hotel de gelo lapônia', 'arctic snowhotel', 'hotel de neve finlândia', 'hotel de gelo rovaniemi'],
   adBadge: 'Contém links de afiliados',
-  h1: 'Hotéis de gelo e neve na Lapônia finlandesa',
+  h1: 'Hotel de gelo na Finlândia',
   lead:
     'No inverno de 2026–27, há três lugares na Lapônia finlandesa onde você pode dormir num quarto feito de neve: o Arctic SnowHotel, perto de Rovaniemi; o SnowVillage, perto de Ylläs; e os iglus de neve do Lucky Ranch, perto de Pyhä. O hotel de gelo mais famoso, o ICEHOTEL, fica na Suécia. Aqui você vê o que cada noite inclui e onde dá para visitar sem se hospedar.',
   heroAlt: 'Uma suíte de neve do Arctic SnowHotel, perto de Rovaniemi: uma cama com mantas de pele entre esculturas de gelo e uma ave de asas abertas esculpida na parede de neve',

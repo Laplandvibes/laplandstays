@@ -3,13 +3,13 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Cabañas en Laponia: Levi, Ylläs, Ruka y Saariselkä',
-    description: 'Así funciona la cabaña finlandesa: qué incluye un mökki, en qué se diferencian Levi, Ylläs, Ruka y Saariselkä y cómo buscar cabañas a través de Lomarengas.',
+    title: 'Cabañas en Laponia. Levi, Ylläs, Ruka y Saariselkä',
+    description: 'Así funciona la cabaña finlandesa. Qué incluye un mökki, en qué se diferencian Levi, Ylläs, Ruka y Saariselkä y cómo buscar cabañas a través de Lomarengas.',
   },
   ui: {
     adNotice: 'Contiene enlaces publicitarios · Colaboración con Lomarengas',
     eyebrow: 'Vacaciones en cabaña',
-    h1: 'Vacaciones en cabaña en Laponia',
+    h1: 'Cabañas en Laponia',
     heroAlt: "Una cabaña de troncos de montaña en nieve profunda bajo un cielo azul en la zona salvaje de Käsivarsi, Laponia finlandesa",
     lead: 'Sus propias paredes de troncos, su propia sauna y nadie arriba, abajo ni al otro lado de la pared.',
 

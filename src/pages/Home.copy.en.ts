@@ -3,7 +3,7 @@ import type { PageCopy } from './Home.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Lapland Accommodation and Stays in Levi, Ylläs and Inari",
-    "description": "Which Lapland village to sleep in, and where inside it: Levi, Ylläs, Saariselkä, Inari and Rovaniemi compared, with what to book first."
+    "description": "Which Lapland village to sleep in, and where inside it. Levi, Ylläs, Saariselkä, Inari and Rovaniemi compared, with what to book first."
   },
   "faq": {
     "@context": "https://schema.org",

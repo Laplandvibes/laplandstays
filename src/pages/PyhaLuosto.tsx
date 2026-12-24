@@ -79,7 +79,8 @@ By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from
     airport: 'Pickup at Rovaniemi Airport (RVN)',
     blurb: 'About 115 km to Luosto · 130 km to Pyhä',
   },
-  seoTitle: 'Pyhä and Luosto Hotels: Where to Stay in Two Fell Villages',
+  heroH1: 'Pyhä and Luosto Hotels',
+  seoTitle: 'Pyhä and Luosto Hotels. Where to Stay in Two Fell Villages',
   seoDescription: 'Hotels, glass igloos and log cabins in Pyhä and Luosto, two fell villages 25 km apart in Eastern Lapland, and how to get there from Rovaniemi airport.',
 }
 
@@ -155,7 +156,8 @@ Autolla Rovaniemeltä Luostolle on noin 115 km (valtatietä 4 pohjoiseen ja Torv
     airport: 'Nouto Rovaniemen lentoasemalta (RVN)',
     blurb: 'Luostolle noin 115 km · Pyhälle 130 km',
   },
-  seoTitle: 'Pyhän ja Luoston majoitus: hotellit, iglut ja mökit',
+  heroH1: 'Pyhän ja Luoston majoitus',
+  seoTitle: 'Pyhän ja Luoston majoitus. Hotellit, iglut ja mökit',
   seoDescription: 'Pyhän ja Luoston hotellit, lasi-iglut ja hirsimökit kahdessa Itä-Lapin tunturikylässä 25 km:n päässä toisistaan sekä yhteydet Rovaniemen lentoasemalta.',
 }
 
@@ -231,7 +233,8 @@ Mit dem Auto sind es von Rovaniemi nach Luosto etwa 115 km (Staatsstraße 4 nach
     airport: 'Abholung am Flughafen Rovaniemi (RVN)',
     blurb: 'Etwa 115 km nach Luosto · 130 km nach Pyhä',
   },
-  seoTitle: 'Pyhä und Luosto, Finnland: Hotels, Glasiglus und Hütten',
+  heroH1: 'Pyhä und Luosto',
+  seoTitle: 'Pyhä und Luosto, Finnland. Hotels, Glasiglus und Hütten',
   seoDescription: 'Hotels, Glasiglus und Blockhütten in Pyhä (Pyhätunturi) und Luosto, zwei Fjälldörfern in Ostlappland, 25 km auseinander, mit Anreise ab Flughafen Rovaniemi.',
 }
 
@@ -307,6 +310,7 @@ const ja: DestinationBody = {
     airport: 'ロヴァニエミ空港（RVN）で受け取り',
     blurb: 'ルオストまで約115 km・ピュハまで130 km',
   },
+  heroH1: 'ピュハとルオスト（フィンランド）の宿泊',
   seoTitle: 'ピュハとルオスト（フィンランド）の宿泊｜二つのフェルの村のホテル',
   seoDescription: 'ピュハとルオスト（フィンランド）の宿泊ガイド。東ラップランドで25 km離れた二つのフェルの村にあるホテル、ガラスイグルー、ログキャビンと、ロヴァニエミ空港からの行き方を紹介します。',
 }
@@ -383,7 +387,8 @@ Med bil är det cirka 115 km från Rovaniemi till Luosto (riksväg 4 norrut, sed
     airport: 'Upphämtning på Rovaniemi flygplats (RVN)',
     blurb: 'Cirka 115 km till Luosto · 130 km till Pyhä',
   },
-  seoTitle: 'Pyhätunturi och Luosto: hotell, glasigloor och stugor',
+  heroH1: 'Pyhätunturi och Luosto',
+  seoTitle: 'Pyhätunturi och Luosto. Hotell, glasigloor och stugor',
   seoDescription: 'Hotell, glasigloor och timmerstugor i Pyhä och Luosto, två fjällbyar 25 km från varandra i östra finska Lappland, och resan från Rovaniemi flygplats.',
 }
 
@@ -459,8 +464,9 @@ En coche, de Rovaniemi a Luosto hay unos 115 km (carretera 4 hacia el norte y, e
     airport: 'Recogida en el aeropuerto de Rovaniemi (RVN)',
     blurb: 'Unos 115 km hasta Luosto · 130 km hasta Pyhä',
   },
-  seoTitle: 'Luosto y Pyhätunturi: hoteles, iglús y cabañas en Laponia',
-  seoDescription: 'Luosto y Pyhä: hoteles, iglús de cristal y cabañas de troncos en dos pueblos de fjäll del este de Laponia, a 25 km entre sí, y cómo llegar desde Rovaniemi.',
+  heroH1: 'Luosto y Pyhätunturi',
+  seoTitle: 'Luosto y Pyhätunturi. Hoteles, iglús y cabañas en Laponia',
+  seoDescription: 'Luosto y Pyhä. Hoteles, iglús de cristal y cabañas de troncos en dos pueblos de fjäll del este de Laponia, a 25 km entre sí, y cómo llegar desde Rovaniemi.',
 }
 
 const ptBR: DestinationBody = {
@@ -535,7 +541,8 @@ De carro, de Rovaniemi a Luosto são cerca de 115 km (rodovia 4 rumo ao norte e,
     airport: 'Retirada no Aeroporto de Rovaniemi (RVN)',
     blurb: 'Cerca de 115 km até Luosto · 130 km até Pyhä',
   },
-  seoTitle: 'Pyhä e Luosto, Lapônia: hotéis, iglus de vidro e cabanas',
+  heroH1: 'Pyhä e Luosto',
+  seoTitle: 'Pyhä e Luosto, Lapônia. Hotéis, iglus de vidro e cabanas',
   seoDescription: 'Hotéis, iglus de vidro e cabanas de troncos em Pyhä e Luosto, vilarejos a 25 km um do outro na Lapônia Oriental, e como chegar do aeroporto de Rovaniemi.',
 }
 
@@ -611,8 +618,9 @@ const ko: DestinationBody = {
     airport: '로바니에미 공항(RVN) 픽업',
     blurb: '루오스토까지 약 115km · 퓌해까지 130km',
   },
-  seoTitle: '핀란드 퓌해·루오스토 숙소: 두 펠 마을의 호텔',
-  seoDescription: '핀란드 퓌해·루오스토 숙소 안내: 라플란드 동부에서 25km 떨어진 두 펠 마을의 호텔, 글래스 이글루, 통나무집과 로바니에미 공항에서 가는 방법을 소개합니다.',
+  heroH1: '핀란드 퓌해·루오스토 숙소',
+  seoTitle: '핀란드 퓌해·루오스토 숙소, 두 펠 마을의 호텔',
+  seoDescription: '핀란드 퓌해·루오스토 숙소 안내. 라플란드 동부에서 25km 떨어진 두 펠 마을의 호텔, 글래스 이글루, 통나무집과 로바니에미 공항에서 가는 방법을 소개합니다.',
 }
 
 const fr: DestinationBody = {
@@ -687,8 +695,9 @@ En voiture, comptez environ 115 km de Rovaniemi à Luosto (route 4 vers le nor
     airport: 'Prise en charge à l’aéroport de Rovaniemi (RVN)',
     blurb: 'Environ 115 km jusqu’à Luosto · 130 km jusqu’à Pyhä',
   },
-  seoTitle: 'Luosto et Pyhä, Finlande : hôtels, igloos de verre, chalets',
-  seoDescription: 'Luosto et Pyhä, en Laponie orientale : hôtels, igloos de verre et chalets en rondins dans deux villages à 25 km l’un de l’autre, et l’accès depuis Rovaniemi.',
+  heroH1: 'Luosto et Pyhä',
+  seoTitle: 'Luosto et Pyhä, Finlande. Hôtels, igloos de verre, chalets',
+  seoDescription: 'Luosto et Pyhä, en Laponie orientale. Hôtels, igloos de verre et chalets en rondins dans deux villages à 25 km l’un de l’autre, et l’accès depuis Rovaniemi.',
 }
 
 const it: DestinationBody = {
@@ -763,8 +772,9 @@ In auto, da Rovaniemi a Luosto sono circa 115 km (strada nazionale 4 verso nord,
     airport: "Ritiro all'aeroporto di Rovaniemi (RVN)",
     blurb: 'Circa 115 km fino a Luosto · 130 km fino a Pyhä',
   },
-  seoTitle: 'Pyhä e Luosto: hotel, igloo di vetro e chalet in Lapponia',
-  seoDescription: "Pyhä e Luosto, due villaggi di fjäll a 25 km di distanza nella Lapponia orientale: hotel, igloo di vetro, chalet in tronchi e come arrivare da Rovaniemi.",
+  heroH1: 'Pyhä e Luosto',
+  seoTitle: 'Pyhä e Luosto. Hotel, igloo di vetro e chalet in Lapponia',
+  seoDescription: "Pyhä e Luosto, due villaggi di fjäll a 25 km di distanza nella Lapponia orientale. Hotel, igloo di vetro, chalet in tronchi e come arrivare da Rovaniemi.",
 }
 
 const nl: DestinationBody = {
@@ -839,7 +849,8 @@ Met de auto is het van Rovaniemi naar Luosto ongeveer 115 km (weg 4 naar het noo
     airport: 'Ophalen op luchthaven Rovaniemi (RVN)',
     blurb: 'Ongeveer 115 km naar Luosto · 130 km naar Pyhä',
   },
-  seoTitle: 'Luosto en Pyhä, Finland: hotels, iglo’s en blokhutten',
+  heroH1: 'Luosto en Pyhä',
+  seoTitle: 'Luosto en Pyhä, Finland. Hotels, iglo’s en blokhutten',
   seoDescription: 'Hotels, glazen iglo’s en blokhutten in Luosto en Pyhä (Pyhätunturi), fjälldorpen op 25 km van elkaar in Oost-Lapland, en de reis vanaf luchthaven Rovaniemi.',
 }
 
@@ -915,8 +926,9 @@ const zhCN: DestinationBody = {
     airport: '羅瓦涅米機場（RVN）取車',
     blurb: '到盧奧斯托約115公里 · 到皮哈130公里',
   },
-  seoTitle: '皮哈與盧奧斯托住宿：芬蘭拉普蘭兩座山村的飯店與玻璃屋',
-  seoDescription: '皮哈與盧奧斯托住宿指南：芬蘭拉普蘭東部兩座相距25公里的山村，介紹當地的飯店、玻璃屋與原木小屋，以及從羅瓦涅米機場前往的交通方式。',
+  heroH1: '皮哈與盧奧斯托住宿',
+  seoTitle: '皮哈與盧奧斯托住宿，芬蘭拉普蘭兩座山村的飯店與玻璃屋',
+  seoDescription: '皮哈與盧奧斯托住宿指南。芬蘭拉普蘭東部兩座相距25公里的山村，介紹當地的飯店、玻璃屋與原木小屋，以及從羅瓦涅米機場前往的交通方式。',
 }
 
 export default function PyhaLuosto() {

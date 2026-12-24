@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "Over ons",
-    "h1": "Het echte Lapland, geverifieerde tarieven",
+    "h1": "Over LaplandStays",
     "heroAlt": "Besneeuwde berken tegen een gouden winterlucht in Saariselkä, Fins Lapland, met sparren eronder",
     "intro": "LaplandStays is de accommodatiegids waarvan de beheerder hoopte dat hij bestond toen vrienden vroegen waar ze konden slapen.",
     "missionEyebrow": "Waarom dit bestaat",

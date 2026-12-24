@@ -3,13 +3,13 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Vakantiehuisjes in Lapland: Levi, Ylläs, Ruka, Saariselkä',
-    description: 'Zo werkt een Finse huisjesvakantie: wat een mökki biedt, hoe Levi, Ylläs, Ruka en Saariselkä verschillen en hoe u huisjes bekijkt via Lomarengas.',
+    title: 'Vakantiehuisjes in Lapland. Levi, Ylläs, Ruka, Saariselkä',
+    description: 'Zo werkt een Finse huisjesvakantie. Wat een mökki biedt, hoe Levi, Ylläs, Ruka en Saariselkä verschillen en hoe u huisjes bekijkt via Lomarengas.',
   },
   ui: {
     adNotice: 'Bevat advertentielinks · Lomarengas-partnerschap',
     eyebrow: 'Huisjesvakantie',
-    h1: 'De huisjesvakantie in Lapland',
+    h1: 'Vakantiehuisjes in Lapland',
     heroAlt: "Een blokhut in de wildernis in diepe sneeuw onder een blauwe hemel in de Käsivarsi-wildernis, Fins Lapland",
     lead: 'Uw eigen blokhutwanden, uw eigen sauna en niemand boven, onder of achter de muur.',
 

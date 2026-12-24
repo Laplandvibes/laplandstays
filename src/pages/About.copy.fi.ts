@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "Tietoa",
-    "h1": "Aitoa Lappia, tarkistetut hinnat",
+    "h1": "Tietoa LaplandStaysistä",
     "heroAlt": "Lumen peittämiä koivuja kultaisella talvitaivaalla Saariselällä Suomen Lapissa, alhaalla kuusia",
     "intro": "LaplandStays on majoitushakemisto, jonka ylläpitäjä olisi toivonut olevan olemassa, kun ystävät kysyivät missä Lapissa kannattaa yöpyä.",
     "missionEyebrow": "Miksi tämä on olemassa",

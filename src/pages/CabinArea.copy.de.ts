@@ -5,18 +5,18 @@ const copy: CabinAreaPageCopy = {
   areas: {
     levi: {
       seo: {
-        title: 'Levi Ferienhäuser: Hütten und Chalets mieten',
-        description: 'Ferienhäuser und Hütten in Levi auf einer Seite: Blockhütten, Ski-in-Apartments und Villen in Sirkka und Kittilä mit Personenzahl, Schlafzimmern und Größe.',
+        title: 'Levi Ferienhäuser. Hütten und Chalets mieten',
+        description: 'Ferienhäuser und Hütten in Levi auf einer Seite. Blockhütten, Ski-in-Apartments und Villen in Sirkka und Kittilä mit Personenzahl, Schlafzimmern und Größe.',
       },
-      h1: 'Ferienhäuser in Levi',
+      h1: 'Levi Ferienhäuser',
       intro: 'Lomarengas führt {count} Ferienhäuser rund um Levi, vom Dorf Sirkka bis Kittilä: Blockhütten an den Hängen des Fjälls, Ski-in-Apartments neben den Liften und große Villen für die ganze Gruppe. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
     },
     yllas: {
       seo: {
-        title: 'Ylläs Ferienhäuser: Äkäslompolo und Ylläsjärvi',
-        description: 'Ferienhäuser und Hütten in Ylläs: Blockhütten, Seehütten und Ski-in-Apartments in Äkäslompolo und Ylläsjärvi mit Personenzahl, Schlafzimmern und Größe.',
+        title: 'Ylläs Ferienhäuser. Äkäslompolo und Ylläsjärvi',
+        description: 'Ferienhäuser und Hütten in Ylläs. Blockhütten, Seehütten und Ski-in-Apartments in Äkäslompolo und Ylläsjärvi mit Personenzahl, Schlafzimmern und Größe.',
       },
-      h1: 'Ferienhäuser in Ylläs',
+      h1: 'Ylläs Ferienhäuser',
       intro: 'Lomarengas führt {count} Ferienhäuser rund um Ylläs und seine zwei Dörfer: Äkäslompolo auf der Nordseite des Fjälls und Ylläsjärvi an den Südhängen. Blockhütten an bewaldeten Hängen, Seehütten und Ski-in-Apartments. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
       split: {
         nearH2: 'Äkäslompolo, Ylläsjärvi und Umgebung',
@@ -27,10 +27,10 @@ const copy: CabinAreaPageCopy = {
     },
     ruka: {
       seo: {
-        title: 'Ruka Ferienhäuser: Hütten rund um den Rukatunturi',
-        description: 'Ferienhäuser und Hütten in Ruka: das Pistendorf und die Seenlandschaft von Kuusamo mit Personenzahl, Schlafzimmern und Größe auf einer Seite.',
+        title: 'Ruka Ferienhäuser. Hütten rund um den Rukatunturi',
+        description: 'Ferienhäuser und Hütten in Ruka. Das Pistendorf und die Seenlandschaft von Kuusamo mit Personenzahl, Schlafzimmern und Größe auf einer Seite.',
       },
-      h1: 'Ferienhäuser in Ruka',
+      h1: 'Ruka Ferienhäuser',
       intro: 'Lomarengas führt {near} Ferienhäuser in Ruka und bis zu 10 km vom Ort Ruka entfernt sowie {far} weitere in der Seenlandschaft von Kuusamo. Ruka öffnet seine Pisten im Herbst als eines der ersten Skigebiete, und die Saison reicht bis in den Frühling, also gibt es Hüttenwochen über einen langen Zeitraum. Jede Karte zeigt die Entfernung nach Ruka, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
       split: {
         nearH2: 'Ruka und Umgebung',
@@ -41,10 +41,10 @@ const copy: CabinAreaPageCopy = {
     },
     saariselka: {
       seo: {
-        title: 'Saariselkä Ferienhäuser: Hütten am Kaunispää',
-        description: 'Ferienhäuser und Hütten in Saariselkä: Blockhütten und Apartments im Dorf und Richtung Kakslauttanen mit Personenzahl, Schlafzimmern und Größe.',
+        title: 'Saariselkä Ferienhäuser. Hütten am Kaunispää',
+        description: 'Ferienhäuser und Hütten in Saariselkä. Blockhütten und Apartments im Dorf und Richtung Kakslauttanen mit Personenzahl, Schlafzimmern und Größe.',
       },
-      h1: 'Ferienhäuser in Saariselkä',
+      h1: 'Saariselkä Ferienhäuser',
       intro: 'Lomarengas führt {count} Ferienhäuser rund um Saariselkä und den Kaunispää, am Rand des Urho-Kekkonen-Nationalparks. Es ist das nördlichste der vier Skigebiete, die Polarlichtnächte sind hier am dunkelsten. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
       split: {
         nearH2: 'Saariselkä und Umgebung',
@@ -55,18 +55,18 @@ const copy: CabinAreaPageCopy = {
     },
     'pyha-luosto': {
       seo: {
-        title: 'Pyhä und Luosto Ferienhäuser: Hütten mieten',
-        description: 'Ferienhäuser und Hütten am Pyhätunturi und in Luosto: Pelkosenniemi, Sodankylä und Kemijärvi mit Personenzahl, Schlafzimmern und Größe für jede Hütte.',
+        title: 'Pyhä und Luosto Ferienhäuser. Hütten mieten',
+        description: 'Ferienhäuser und Hütten am Pyhätunturi und in Luosto. Pelkosenniemi, Sodankylä und Kemijärvi mit Personenzahl, Schlafzimmern und Größe für jede Hütte.',
       },
-      h1: 'Ferienhäuser in Pyhä und Luosto',
+      h1: 'Pyhä und Luosto Ferienhäuser',
       intro: 'Lomarengas führt {count} Ferienhäuser zwischen den beiden Fjälls Pyhä und Luosto, direkt am Pyhä-Luosto-Nationalpark. Eine ruhigere Alternative zu Levi und Ruka, und vom Flughafen Rovaniemi in unter zwei Stunden erreichbar. Zu jeder Hütte unten Personenzahl, Schlafzimmer, Größe und Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
     },
     rovaniemi: {
       seo: {
-        title: 'Rovaniemi Ferienhäuser: Hütten am Polarkreis',
-        description: 'Ferienhäuser und Hütten in Rovaniemi: Flusshütten und Wildnishütten am Ounasjoki und Kemijoki mit Personenzahl, Schlafzimmern und Größe für jede Hütte.',
+        title: 'Rovaniemi Ferienhäuser. Hütten am Polarkreis',
+        description: 'Ferienhäuser und Hütten in Rovaniemi. Flusshütten und Wildnishütten am Ounasjoki und Kemijoki mit Personenzahl, Schlafzimmern und Größe für jede Hütte.',
       },
-      h1: 'Ferienhäuser in Rovaniemi',
+      h1: 'Rovaniemi Ferienhäuser',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km vom Zentrum Rovaniemis entfernt sowie {far} weitere in den Dörfern der Gemeinde. Von den Häusern nahe dem Zentrum sind das Weihnachtsmanndorf und die Stadt nur eine kurze Fahrt entfernt. Jede Karte zeigt die Entfernung zum Zentrum, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
       split: {
         nearH2: 'Rovaniemi und Umgebung',
@@ -77,8 +77,8 @@ const copy: CabinAreaPageCopy = {
     },
     inari: {
       seo: {
-        title: 'Ferienhäuser in Inari: Inari und Ivalo',
-        description: 'Ferienhäuser in Inari bei Lomarengas: der Ort Inari, Ivalo und das übrige Gemeindegebiet, mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
+        title: 'Ferienhäuser in Inari. Inari und Ivalo',
+        description: 'Ferienhäuser in Inari bei Lomarengas. Der Ort Inari, Ivalo und das übrige Gemeindegebiet, mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Ferienhäuser in Inari',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km vom Ort Inari oder von Ivalo entfernt sowie {far} weitere in der Wildnis und den Dörfern der flächengrößten Gemeinde Finnlands. Der Ort Inari liegt am Inarisee, dort befindet sich das Sámi-Museum Siida; der Flughafen Ivalo ist der nördlichste Finnlands. Saariselkä hat eine eigene Seite. Jede Karte zeigt die Entfernung zum Ort Inari oder nach Ivalo, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
@@ -91,8 +91,8 @@ const copy: CabinAreaPageCopy = {
     },
     enontekio: {
       seo: {
-        title: 'Ferienhäuser in Enontekiö: Kilpisjärvi, Hetta, Raattama',
-        description: 'Ferienhäuser in Enontekiö bei Lomarengas: Häuser bei Kilpisjärvi, Hetta und Raattama mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
+        title: 'Ferienhäuser in Enontekiö. Kilpisjärvi, Hetta, Raattama',
+        description: 'Ferienhäuser in Enontekiö bei Lomarengas. Häuser bei Kilpisjärvi, Hetta und Raattama mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Ferienhäuser in Enontekiö',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km von Kilpisjärvi, Hetta oder Raattama entfernt sowie {far} weitere in den Dörfern von Enontekiö. Kilpisjärvi ist das Fjälldorf am Fuß des Saana im äußersten Nordwesten Finnlands, Hetta der Hauptort am Nordende des Pallas-Yllästunturi-Nationalparks und Raattama ein Dorf am Fluss Ounasjoki. Jede Karte zeigt die Entfernung zum nächsten dieser Orte, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
@@ -105,8 +105,8 @@ const copy: CabinAreaPageCopy = {
     },
     utsjoki: {
       seo: {
-        title: 'Ferienhäuser in Utsjoki: Ort Utsjoki, Nuorgam, Karigasniemi',
-        description: 'Ferienhäuser in Utsjoki bei Lomarengas: Häuser bei Utsjoki, Nuorgam und Karigasniemi mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
+        title: 'Ferienhäuser in Utsjoki. Ort Utsjoki, Nuorgam, Karigasniemi',
+        description: 'Ferienhäuser in Utsjoki bei Lomarengas. Häuser bei Utsjoki, Nuorgam und Karigasniemi mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Ferienhäuser in Utsjoki',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km vom Ort Utsjoki, von Nuorgam oder von Karigasniemi entfernt sowie {far} weitere. Utsjoki ist die nördlichste Gemeinde Finnlands am Fluss Teno, Nuorgam das nördlichste Dorf Finnlands und Karigasniemi ein Dorf an der norwegischen Grenze. Jede Karte zeigt die Entfernung zum nächsten Ort, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
@@ -119,8 +119,8 @@ const copy: CabinAreaPageCopy = {
     },
     muonio: {
       seo: {
-        title: 'Ferienhäuser in Muonio: Olos und Muonio',
-        description: 'Ferienhäuser in Muonio bei Lomarengas: Häuser in Olos und nahe dem Ort Muonio mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
+        title: 'Ferienhäuser in Muonio. Olos und Muonio',
+        description: 'Ferienhäuser in Muonio bei Lomarengas. Häuser in Olos und nahe dem Ort Muonio mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Ferienhäuser in Muonio',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km vom Skigebiet Olos oder vom Ort Muonio entfernt sowie {far} weitere. Muonio liegt am Fluss Muonionjoki an der schwedischen Grenze, und die Pallas-Berge (Pallastunturi) liegen im Gemeindegebiet. Jede Karte zeigt die Entfernung nach Olos oder zum Ort, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
@@ -133,8 +133,8 @@ const copy: CabinAreaPageCopy = {
     },
     kittila: {
       seo: {
-        title: 'Ferienhäuser in Kittilä: Raattama und die Dörfer',
-        description: 'Ferienhäuser in Kittilä außerhalb des Skidorfs Levi bei Lomarengas: Raattama und weitere Dörfer mit Entfernung, Personenzahl und Größe.',
+        title: 'Ferienhäuser in Kittilä. Raattama und die Dörfer',
+        description: 'Ferienhäuser in Kittilä außerhalb des Skidorfs Levi bei Lomarengas. Raattama und weitere Dörfer mit Entfernung, Personenzahl und Größe.',
       },
       h1: 'Ferienhäuser in Kittilä',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km von Raattama oder Levi entfernt sowie {far} weitere in den Dörfern von Kittilä. Die Ferienhäuser im Skidorf Levi haben eine eigene Seite. Raattama ist ein Dorf am Fluss Ounasjoki, und der Flughafen Kittilä liegt nördlich des Ortes Kittilä. Jede Karte zeigt die Entfernung zum nächsten dieser Orte, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
@@ -148,15 +148,15 @@ const copy: CabinAreaPageCopy = {
     sodankyla: {
       seo: {
         title: 'Ferienhäuser in Sodankylä',
-        description: 'Ferienhäuser in Sodankylä außerhalb von Luosto und Saariselkä bei Lomarengas: Entfernung, Personenzahl, Schlafzimmer und Größe für jedes Haus.',
+        description: 'Ferienhäuser in Sodankylä außerhalb von Luosto und Saariselkä bei Lomarengas. Entfernung, Personenzahl, Schlafzimmer und Größe für jedes Haus.',
       },
       h1: 'Ferienhäuser in Sodankylä',
       intro: 'Lomarengas führt {count} Ferienhäuser in Sodankylä außerhalb von Luosto und Saariselkä; für Saariselkä gibt es eine eigene Seite, Luosto finden Sie zusammen mit Pyhä. In Sodankylä findet jeden Juni das Midnight Sun Film Festival statt. Jede Karte zeigt die Entfernung zum Ort Sodankylä, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
     },
     salla: {
       seo: {
-        title: 'Ferienhäuser in Salla: Sallatunturi und Ort Salla',
-        description: 'Ferienhäuser in Salla bei Lomarengas: Häuser am Sallatunturi und im Ort Salla mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
+        title: 'Ferienhäuser in Salla. Sallatunturi und Ort Salla',
+        description: 'Ferienhäuser in Salla bei Lomarengas. Häuser am Sallatunturi und im Ort Salla mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Ferienhäuser in Salla',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km vom Sallatunturi oder vom Ort Salla entfernt sowie {far} weitere in den Dörfern von Salla. Das Skigebiet Sallatunturi liegt am Rand des Salla-Nationalparks in Ostlappland. Jede Karte zeigt die Entfernung zum Sallatunturi oder zum Ort, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
@@ -169,8 +169,8 @@ const copy: CabinAreaPageCopy = {
     },
     kemijarvi: {
       seo: {
-        title: 'Ferienhäuser in Kemijärvi: Suomu und Kemijärvi',
-        description: 'Ferienhäuser in Kemijärvi bei Lomarengas: Häuser in Suomu und nahe dem Stadtzentrum mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
+        title: 'Ferienhäuser in Kemijärvi. Suomu und Kemijärvi',
+        description: 'Ferienhäuser in Kemijärvi bei Lomarengas. Häuser in Suomu und nahe dem Stadtzentrum mit Entfernung, Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Ferienhäuser in Kemijärvi',
       intro: 'Lomarengas führt {near} Ferienhäuser bis zu 10 km vom Skigebiet Suomu oder vom Zentrum Kemijärvis entfernt sowie {far} weitere. Kemijärvi ist die nördlichste Stadt Finnlands am gleichnamigen See, der Suomutunturi liegt südöstlich davon. Die Ferienhäuser in Kemijärvi am Pyhätunturi finden Sie auf der Seite zu Pyhä und Luosto. Jede Karte zeigt die Entfernung nach Suomu oder ins Zentrum, die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne; Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',

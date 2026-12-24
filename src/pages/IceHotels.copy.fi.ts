@@ -10,15 +10,15 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  */
 const fi: IceHotelsCopy = {
   seo: {
-    title: 'Jää- ja lumihotellit Lapissa talvella 2026–27',
+    title: 'Jäähotellit Lapissa. Missä voi nukkua lumessa',
     description:
-      'Missä Lapissa voi nukkua lumessa talvella 2026–27? Arctic SnowHotelissa, Lainion SnowVillagessa ja Pyhän lumi-igluissa. Kemin Lumilinnassa lumihotellia ei ole.',
+      'Missä Lapissa voi nukkua lumessa? Arctic SnowHotelissa, Lainion SnowVillagessa ja Pyhän lumi-igluissa. Kemin Lumilinnassa lumihotellia ei ole.',
   },
   breadcrumbHome: 'Etusivu',
   breadcrumbPage: 'Jää- ja lumihotellit Lapissa',
   keywords: ['jäähotelli', 'lumihotelli', 'arctic snowhotel', 'lainio snow village', 'lainion lumikylä', 'snowhotel rovaniemi', 'kemin lumilinna'],
   adBadge: 'Sisältää kumppanilinkkejä',
-  h1: 'Jää- ja lumihotellit Lapissa',
+  h1: 'Jäähotellit Lapissa',
   lead:
     'Talvella 2026–27 Suomen Lapissa voi nukkua lumesta rakennetussa huoneessa kolmessa paikassa: Arctic SnowHotelissa Rovaniemellä, Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
   heroAlt: 'Arctic SnowHotelin lumisviitti Rovaniemen lähellä: turkispeitteinen sänky jääveistosten keskellä ja lumiseinään kaiverrettu siipensä levittänyt lintu',

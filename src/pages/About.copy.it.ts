@@ -2,12 +2,12 @@ import type { PageCopy } from './About.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Chi siamo: LaplandStays, guida agli alloggi in Lapponia",
-    "description": "Guida indipendente agli alloggi della Lapponia finlandese: strutture indicate per nome, nessuna tariffa a notte nostra e trasparenza sulle affiliazioni."
+    "title": "Chi siamo. LaplandStays, guida agli alloggi in Lapponia",
+    "description": "Guida indipendente agli alloggi della Lapponia finlandese. Strutture indicate per nome, nessuna tariffa a notte nostra e trasparenza sulle affiliazioni."
   },
   "ui": {
     "eyebrow": "Chi siamo",
-    "h1": "La vera Lapponia, tariffe verificate",
+    "h1": "Chi siamo",
     "heroAlt": "Betulle cariche di neve contro un cielo dorato d'inverno a Saariselkä, in Lapponia finlandese, con abeti sotto",
     "intro": "LaplandStays è la directory di alloggi che il gestore desiderava esistesse quando gli amici chiedevano dove dormire.",
     "missionEyebrow": "Perché esiste",

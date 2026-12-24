@@ -3,13 +3,13 @@ import type { PageCopy } from './Cabins.copy.types'
 
 const copy: PageCopy = {
   seo: {
-    title: 'Hüttenurlaub in Lappland: Levi, Ylläs, Ruka, Saariselkä',
-    description: 'Finnischer Hüttenurlaub erklärt: was ein Mökki bietet, wie sich Levi, Ylläs, Ruka und Saariselkä unterscheiden und wie Sie Hütten über Lomarengas finden.',
+    title: 'Hüttenurlaub in Lappland. Levi, Ylläs, Ruka, Saariselkä',
+    description: 'Finnischer Hüttenurlaub erklärt. Was ein Mökki bietet, wie sich Levi, Ylläs, Ruka und Saariselkä unterscheiden und wie Sie Hütten über Lomarengas finden.',
   },
   ui: {
     adNotice: 'Enthält Werbelinks · Lomarengas-Partnerschaft',
     eyebrow: 'Hüttenurlaub',
-    h1: 'Der Hüttenurlaub in Lappland',
+    h1: 'Hüttenurlaub in Lappland',
     heroAlt: "Eine Blockhaus-Wildnishütte im tiefen Schnee unter blauem Himmel in der Käsivarsi-Wildnis, Finnisch-Lappland",
     lead: 'Eigene Blockholzwände, eine eigene Sauna, und niemand über, unter oder hinter der Wand.',
 

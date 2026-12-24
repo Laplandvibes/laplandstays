@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "Om oss",
-    "h1": "Det riktiga Lappland, verifierade priser",
+    "h1": "Om LaplandStays",
     "heroAlt": "Snötyngda björkar mot en gyllene vinterhimmel i Saariselkä i finska Lappland, med granar nedanför",
     "intro": "LaplandStays är den boendeguide som grundaren önskade fanns när vänner frågade var de skulle bo.",
     "missionEyebrow": "Varför den finns",

@@ -7,7 +7,7 @@ const copy: PageCopy = {
   },
   "ui": {
     "eyebrow": "Redazione",
-    "h1": "Come verifichiamo",
+    "h1": "Codice editoriale",
     "intro": "Gli standard su cui si basa LaplandStays. Da dove arrivano i prezzi, come vengono gestiti i rapporti di affiliazione, cosa accade quando qualcosa è sbagliato.",
     "principlesEyebrow": "Quattro principi",
     "principlesH2": "Cosa può aspettarsi",

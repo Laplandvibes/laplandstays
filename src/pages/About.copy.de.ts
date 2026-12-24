@@ -2,12 +2,12 @@ import type { PageCopy } from './About.copy.types'
 
 const copy: PageCopy = {
   "seo": {
-    "title": "Über LaplandStays: unabhängiger Lappland-Unterkunftsführer",
+    "title": "Über LaplandStays. Unabhängiger Lappland-Unterkunftsführer",
     "description": "Unabhängiger Unterkunftsführer für Finnisch-Lappland, benannte Häuser, keine eigenen Übernachtungspreise und klare Partner-Transparenz."
   },
   "ui": {
     "eyebrow": "Über uns",
-    "h1": "Echtes Lappland, geprüfte Preise",
+    "h1": "Über LaplandStays",
 
     "heroAlt": "Schneebedeckte Birken vor goldenem Winterhimmel in Saariselkä, Finnisch-Lappland, darunter Fichten",
     "intro": "LaplandStays ist das Unterkunftsverzeichnis, das der Betreiber sich gewünscht hätte, als Freunde fragten, wo man übernachten soll.",

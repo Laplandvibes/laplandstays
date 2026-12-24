@@ -4,11 +4,11 @@ import type { PageCopy } from './WhenToGo.copy.types'
 const copy: PageCopy = {
   seo: {
     title: 'Wann nach Lappland, Monat für Monat',
-    description: 'Polarlicht-Saison Sep–Apr, Ski-Hochsaison Jan–Mär, Mitternachtssonne Jun–Jul. Monatsweiser Lappland-Leitfaden: wann Unterkünfte ausgebucht sind und Budget.',
+    description: 'Polarlicht-Saison Sep–Apr, Ski-Hochsaison Jan–Mär, Mitternachtssonne Jun–Jul. Monatsweiser Lappland-Leitfaden. Wann Unterkünfte ausgebucht sind und Budget.',
   },
   ui: {
     eyebrow: 'Planung',
-    h1: 'Beste Reisezeit',
+    h1: 'Wann nach Lappland',
 
     heroAlt: "Herbstliche Ruska-Farben auf den Fjälls rund um den Kilpisjärvi, eine rote Hütte am Ufer",
     lead: 'Der echte Lappland-Kalender: wann das Polarlicht kommt, wann die Pisten Schnee halten und wann alles ausgebucht ist.',

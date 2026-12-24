@@ -5,18 +5,18 @@ const copy: CabinAreaPageCopy = {
   areas: {
     levi: {
       seo: {
-        title: 'Levi cabins: log cabins and chalets to rent',
-        description: 'Levi cabins and holiday homes on one page: log cabins, ski-in apartments and villas in Sirkka and Kittilä with guests, bedrooms and size.',
+        title: 'Levi cabins. Log cabins and chalets to rent',
+        description: 'Levi cabins and holiday homes on one page. Log cabins, ski-in apartments and villas in Sirkka and Kittilä with guests, bedrooms and size.',
       },
-      h1: 'Cabins in Levi',
+      h1: 'Levi cabins',
       intro: 'Lomarengas lists {count} rental cabins around Levi, from Sirkka village to Kittilä: log cabins on the fell slopes, ski-in apartments next to the lifts and large villas for a whole group. Every cabin below shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
     },
     yllas: {
       seo: {
-        title: 'Ylläs cabins: Äkäslompolo and Ylläsjärvi',
-        description: 'Ylläs cabins and holiday homes: log cabins, lakeside cabins and ski-in apartments in Äkäslompolo and Ylläsjärvi with guests, bedrooms and size.',
+        title: 'Ylläs cabins. Äkäslompolo and Ylläsjärvi',
+        description: 'Ylläs cabins and holiday homes. Log cabins, lakeside cabins and ski-in apartments in Äkäslompolo and Ylläsjärvi with guests, bedrooms and size.',
       },
-      h1: 'Cabins in Ylläs',
+      h1: 'Ylläs cabins',
       intro: 'Lomarengas lists {count} rental cabins around Ylläs and its two villages: Äkäslompolo on the north side of the fell and Ylläsjärvi by the southern slopes. Log cabins on forest slopes, lakeside cabins and ski-in apartments. Every cabin below shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
       split: {
         nearH2: 'In and around Äkäslompolo and Ylläsjärvi',
@@ -27,10 +27,10 @@ const copy: CabinAreaPageCopy = {
     },
     ruka: {
       seo: {
-        title: 'Ruka cabins: holiday homes around Rukatunturi',
-        description: 'Ruka cabins and holiday homes: the slope village and the Kuusamo lake country with guests, bedrooms and size on one page. Booking on Lomarengas.',
+        title: 'Ruka cabins. Holiday homes around Rukatunturi',
+        description: 'Ruka cabins and holiday homes. The slope village and the Kuusamo lake country with guests, bedrooms and size on one page. Booking on Lomarengas.',
       },
-      h1: 'Cabins in Ruka',
+      h1: 'Ruka cabins',
       intro: 'Lomarengas lists {near} rental cabins in Ruka and within 10 km of Ruka village, and {far} more further out in the Kuusamo lake country. Ruka opens its slopes among the first in autumn and the season runs into spring, so cabin weeks are available for a long stretch. Every card shows the distance to Ruka, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
       split: {
         nearH2: 'In and around Ruka',
@@ -41,10 +41,10 @@ const copy: CabinAreaPageCopy = {
     },
     saariselka: {
       seo: {
-        title: 'Saariselkä cabins: holiday homes below Kaunispää',
-        description: 'Saariselkä cabins and holiday homes: log cabins and apartments around the village and towards Kakslauttanen with guests, bedrooms and size.',
+        title: 'Saariselkä cabins. Holiday homes below Kaunispää',
+        description: 'Saariselkä cabins and holiday homes. Log cabins and apartments around the village and towards Kakslauttanen with guests, bedrooms and size.',
       },
-      h1: 'Cabins in Saariselkä',
+      h1: 'Saariselkä cabins',
       intro: 'Lomarengas lists {count} rental cabins around Saariselkä and Kaunispää, on the edge of Urho Kekkonen National Park. It is the northernmost of the four ski resorts, so the aurora nights are darkest here. Every cabin below shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
       split: {
         nearH2: 'In and around Saariselkä',
@@ -55,18 +55,18 @@ const copy: CabinAreaPageCopy = {
     },
     'pyha-luosto': {
       seo: {
-        title: 'Pyhä and Luosto cabins: holiday homes to rent',
+        title: 'Pyhä and Luosto cabins. Holiday homes to rent',
         description: 'Pyhätunturi and Luosto cabins and holiday homes in Pelkosenniemi, Sodankylä and Kemijärvi with guests, bedrooms and size. Booking on Lomarengas.',
       },
-      h1: 'Cabins in Pyhä and Luosto',
+      h1: 'Pyhä and Luosto cabins',
       intro: 'Lomarengas lists {count} rental cabins between the two fells of Pyhä and Luosto, next to Pyhä-Luosto National Park. A quieter alternative to Levi and Ruka, and under two hours from Rovaniemi airport. Every cabin below shows guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
     },
     rovaniemi: {
       seo: {
-        title: 'Rovaniemi cabins: holiday homes on the Arctic Circle',
-        description: 'Rovaniemi cabins and holiday homes: riverside cabins and wilderness huts along the Ounasjoki and Kemijoki with guests, bedrooms and size.',
+        title: 'Rovaniemi cabins. Holiday homes on the Arctic Circle',
+        description: 'Rovaniemi cabins and holiday homes. Riverside cabins and wilderness huts along the Ounasjoki and Kemijoki with guests, bedrooms and size.',
       },
-      h1: 'Cabins in Rovaniemi',
+      h1: 'Rovaniemi cabins',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of Rovaniemi centre and {far} more further out in the villages of Rovaniemi. From the cabins near the centre, Santa Claus Village and the city services are a short drive away. Every card shows the distance to the centre, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
       split: {
         nearH2: 'In and around Rovaniemi',
@@ -77,8 +77,8 @@ const copy: CabinAreaPageCopy = {
     },
     inari: {
       seo: {
-        title: 'Cabins in Inari: Inari village, Ivalo and beyond',
-        description: 'Inari rental cabins from Lomarengas: Inari village, Ivalo and the rest of Inari, with distance, guests, bedrooms and size for every cabin.',
+        title: 'Cabins in Inari. Inari village, Ivalo and beyond',
+        description: 'Inari rental cabins from Lomarengas. Inari village, Ivalo and the rest of Inari, with distance, guests, bedrooms and size for every cabin.',
       },
       h1: 'Cabins in Inari',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of Inari village or Ivalo, and {far} more further out in the wilderness and villages of Finland\'s largest municipality by area. Inari village is on the shore of Lake Inari and home to the Sámi museum Siida; Ivalo airport is the northernmost in Finland. Saariselkä has a page of its own. Every card shows the distance to Inari village or Ivalo, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
@@ -91,8 +91,8 @@ const copy: CabinAreaPageCopy = {
     },
     enontekio: {
       seo: {
-        title: 'Cabins in Enontekiö: Kilpisjärvi, Hetta and Raattama',
-        description: 'Enontekiö rental cabins from Lomarengas: cabins near Kilpisjärvi, Hetta and Raattama with distance, guests, bedrooms and size on one page.',
+        title: 'Cabins in Enontekiö. Kilpisjärvi, Hetta and Raattama',
+        description: 'Enontekiö rental cabins from Lomarengas. Cabins near Kilpisjärvi, Hetta and Raattama with distance, guests, bedrooms and size on one page.',
       },
       h1: 'Cabins in Enontekiö',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of Kilpisjärvi, Hetta or Raattama, and {far} more further out in the villages of Enontekiö. Kilpisjärvi is the fell village at the foot of Saana in the far north-west of Finland, Hetta the municipal centre at the northern end of Pallas-Yllästunturi National Park, and Raattama a village on the Ounas River. Every card shows the distance to the nearest of these villages, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
@@ -105,8 +105,8 @@ const copy: CabinAreaPageCopy = {
     },
     utsjoki: {
       seo: {
-        title: 'Cabins in Utsjoki: Utsjoki, Nuorgam and Karigasniemi',
-        description: 'Utsjoki rental cabins from Lomarengas: cabins near Utsjoki village, Nuorgam and Karigasniemi with distance, guests, bedrooms and size.',
+        title: 'Cabins in Utsjoki. Utsjoki, Nuorgam and Karigasniemi',
+        description: 'Utsjoki rental cabins from Lomarengas. Cabins near Utsjoki village, Nuorgam and Karigasniemi with distance, guests, bedrooms and size.',
       },
       h1: 'Cabins in Utsjoki',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of Utsjoki village, Nuorgam or Karigasniemi, and {far} more further out. Utsjoki is Finland\'s northernmost municipality, on the Teno River; Nuorgam is the northernmost village in Finland and Karigasniemi a village on the Norwegian border. Every card shows the distance to the nearest village, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
@@ -119,8 +119,8 @@ const copy: CabinAreaPageCopy = {
     },
     muonio: {
       seo: {
-        title: 'Cabins in Muonio: Olos and Muonio',
-        description: 'Muonio rental cabins from Lomarengas: cabins at Olos and near Muonio village with distance, guests, bedrooms and size on one page.',
+        title: 'Cabins in Muonio. Olos and Muonio',
+        description: 'Muonio rental cabins from Lomarengas. Cabins at Olos and near Muonio village with distance, guests, bedrooms and size on one page.',
       },
       h1: 'Cabins in Muonio',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of the Olos ski resort or Muonio village, and {far} more further out. Muonio lies on the Swedish border, on the Muonio River, and the Pallas fells are in the municipality. Every card shows the distance to Olos or the village, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
@@ -133,8 +133,8 @@ const copy: CabinAreaPageCopy = {
     },
     kittila: {
       seo: {
-        title: 'Cabins in Kittilä: Raattama and the villages',
-        description: 'Kittilä rental cabins outside the Levi slope village from Lomarengas: Raattama and other villages, with distance, guests, bedrooms and size.',
+        title: 'Cabins in Kittilä. Raattama and the villages',
+        description: 'Kittilä rental cabins outside the Levi slope village from Lomarengas. Raattama and other villages, with distance, guests, bedrooms and size.',
       },
       h1: 'Cabins in Kittilä',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of Raattama or Levi, and {far} more further out in the villages of Kittilä. The cabins in the Levi slope village have a page of their own. Raattama is a village on the Ounas River, and Kittilä airport is just north of Kittilä village. Every card shows the distance to the nearest of these, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
@@ -147,16 +147,16 @@ const copy: CabinAreaPageCopy = {
     },
     sodankyla: {
       seo: {
-        title: 'Cabins in Sodankylä: rentals outside Luosto and Saariselkä',
-        description: 'Sodankylä rental cabins outside Luosto and Saariselkä from Lomarengas: distance, guests, bedrooms and size for every cabin.',
+        title: 'Cabins in Sodankylä. Rentals outside Luosto and Saariselkä',
+        description: 'Sodankylä rental cabins outside Luosto and Saariselkä from Lomarengas. Distance, guests, bedrooms and size for every cabin.',
       },
       h1: 'Cabins in Sodankylä',
       intro: 'Lomarengas lists {count} rental cabins in Sodankylä outside Luosto and Saariselkä, which have pages of their own. Sodankylä hosts the Midnight Sun Film Festival every June. Every card shows the distance to Sodankylä village, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
     },
     salla: {
       seo: {
-        title: 'Cabins in Salla: rental cabins at Sallatunturi',
-        description: 'Salla rental cabins from Lomarengas: cabins at Sallatunturi and Salla village with distance, guests, bedrooms and size on one page.',
+        title: 'Cabins in Salla. Rental cabins at Sallatunturi',
+        description: 'Salla rental cabins from Lomarengas. Cabins at Sallatunturi and Salla village with distance, guests, bedrooms and size on one page.',
       },
       h1: 'Cabins in Salla',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of Sallatunturi or Salla village, and {far} more further out in the villages of Salla. The Sallatunturi ski resort sits next to Salla National Park in eastern Lapland. Every card shows the distance to Sallatunturi or the village, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
@@ -169,8 +169,8 @@ const copy: CabinAreaPageCopy = {
     },
     kemijarvi: {
       seo: {
-        title: 'Cabins in Kemijärvi: Suomu and Kemijärvi',
-        description: 'Kemijärvi rental cabins from Lomarengas: cabins at Suomu and near the town centre with distance, guests, bedrooms and size on one page.',
+        title: 'Cabins in Kemijärvi. Suomu and Kemijärvi',
+        description: 'Kemijärvi rental cabins from Lomarengas. Cabins at Suomu and near the town centre with distance, guests, bedrooms and size on one page.',
       },
       h1: 'Cabins in Kemijärvi',
       intro: 'Lomarengas lists {near} rental cabins within 10 km of the Suomu ski resort or Kemijärvi town centre, and {far} more further out. Kemijärvi is Finland\'s northernmost town, on the lake of the same name, and Suomutunturi lies south-east of it. The Kemijärvi cabins near Pyhätunturi are on the Pyhä and Luosto page. Every card shows the distance to Suomu or the town centre, guests, bedrooms, size and star rating; the weekly price and free weeks are on Lomarengas.',
@@ -183,7 +183,7 @@ const copy: CabinAreaPageCopy = {
     },
     posio: {
       seo: {
-        title: 'Cabins in Posio: village and countryside rentals',
+        title: 'Cabins in Posio. Village and countryside rentals',
         description: 'Posio rental cabins from Lomarengas, near the village and around the municipality, with distance, guests, bedrooms and size on one page.',
       },
       h1: 'Cabins in Posio',
@@ -197,7 +197,7 @@ const copy: CabinAreaPageCopy = {
     },
     pello: {
       seo: {
-        title: 'Cabins in Pello: rentals from Lomarengas',
+        title: 'Cabins in Pello. Rentals from Lomarengas',
         description: 'Pello rental cabins from Lomarengas, with the distance to Pello village, guests, bedrooms and size for every cabin.',
       },
       h1: 'Cabins in Pello',

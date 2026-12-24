@@ -15,9 +15,9 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  */
 const es: GlassIgloosCopy = {
   seo: {
-    title: 'Hoteles iglú en Finlandia: 11 complejos de Laponia',
+    title: 'Hoteles iglú en Finlandia. Iglús de cristal en Laponia',
     description:
-      'Iglús de cristal en la Laponia finlandesa, comparados: 11 complejos en Rovaniemi, Saariselkä, Inari y Levi, con aeropuerto, habitaciones y cuándo reservar.',
+      'Iglús de cristal en la Laponia finlandesa, comparados. 11 complejos en Rovaniemi, Saariselkä, Inari y Levi, con aeropuerto, habitaciones y cuándo reservar.',
   },
   breadcrumbHome: 'Inicio',
   breadcrumbPage: 'Hoteles iglú en Finlandia',
