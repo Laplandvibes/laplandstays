@@ -210,7 +210,7 @@ export default function EditorialPolicy() {
         </div>
       </section>
 
-      <Newsletter />
+      <Newsletter topColor="var(--color-deep-night)" />
     </>
   )
 }

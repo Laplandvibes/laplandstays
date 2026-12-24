@@ -486,7 +486,7 @@ export default function Igloos() {
         </div>
       </section>
 
-      <Newsletter />
+      <Newsletter topColor="var(--color-deep-night)" />
     </>
   )
 }

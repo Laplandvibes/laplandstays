@@ -23,7 +23,8 @@ const JOHDANTO = {
   sv: 'Glasigloor, timmerstugor och hotell vid foten av fjällen. Jag tipsar om var du ska leta efter boende, när du ska boka och var du vaknar upp till den bästa utsikten.',
 };
 
-export default function Newsletter() {
+/** `topColor` annetaan vain sivuilla, joiden viimeinen osio on tumma. Vaalean osion alla kortin tausta alkaa vaaleansinisestä. */
+export default function Newsletter({ topColor }: { topColor?: string }) {
   const lang = useLang();
   return (
     <UutiskirjeKortti
@@ -31,6 +32,7 @@ export default function Newsletter() {
       source="laplandstays"
       lang={lang}
       intro={JOHDANTO}
+      topColor={topColor}
       supabaseUrl={SUPABASE_URL}
       supabaseAnonKey={SUPABASE_ANON_KEY}
       onSubscribed={trackNewsletterSignup}
