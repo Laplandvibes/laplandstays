@@ -84,15 +84,15 @@ export default function Cabins() {
   const AREA_PAGE_LABEL: Partial<Record<string, string>> = {
     fi: 'Kaikki alueen mökit tällä sivustolla',
     en: 'All cabins in the area on this site',
-    de: 'Alle Hütten der Region auf dieser Website',
+    de: 'Alle Hütten der Region',
     ja: 'このエリアの全コテージを当サイトで見る',
-    es: 'Todas las cabañas de la zona en este sitio',
+    es: 'Todas las cabañas de la zona',
     'pt-BR': 'Todas as cabanas da região neste site',
     'zh-CN': '本站該地區全部木屋',
     ko: '이 사이트의 지역 코티지 전체 목록',
     fr: 'Tous les chalets de la région sur ce site',
     it: 'Tutti gli chalet della zona su questo sito',
-    nl: 'Alle huisjes in het gebied op deze website',
+    nl: 'Alle huisjes in dit gebied',
     sv: 'Alla stugor i området här på sajten',
   }
   const areaPageLabel = AREA_PAGE_LABEL[lang]

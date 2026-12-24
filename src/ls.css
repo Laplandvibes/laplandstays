@@ -177,6 +177,7 @@
 .st-ruudut.st-ruudut--kolme > :first-child:nth-last-child(odd) { grid-column: auto; }
 @media (max-width: 639.98px) { .st-ruudut--kolme > a { justify-content: center; min-height: 50px; padding: 8px 6px; font-size: 15px; text-align: center; } .st-ruudut--kolme .ev-nuoli { display: none; } }
 @media (min-width: 1280px) { .st-polut .st-kohdekortti { grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); } }
+@media (min-width: 1280px) { .st-kohdekortti .ev-kortti-kuva img { object-position: var(--kapea, 50% 50%); } } /* kortin kuva on pystyssä: sama kohta kuin puhelimella */
 
 /* Kohdevalinta: viisi tai seitsemän linkkiä yhdellä rivillä tietokoneella. */
 .st-valinnat--kohteet > * { padding-inline: 14px; }

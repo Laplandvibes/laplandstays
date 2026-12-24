@@ -4,7 +4,7 @@ const copy: Copy = {
     eyebrow: 'Waar verblijven in Lapland',
     h2: 'Vier bestemmingen, vier verschillende reizen',
     lead: 'Levi voor makkelijke bereikbaarheid en dorpsleven. Ylläs voor stilte. Saariselkä voor glazen iglo\'s onder het noorderlicht. Inari voor de rust van het hoge noorden waar bijna geen reiziger komt.',
-    checkAvailability: 'Beschikbaarheid bekijken',
+    checkAvailability: 'Beschikbaarheid',
     guideTo: (name: string) => `Gids voor ${name}`,
     locations: [
       { name: 'Levi', tagline: 'Het hart van Laplandse luxe', description: 'Een van de grootste skigebieden van Finland, met een dorp aan de voet van de fjäll waar alles op loopafstand ligt. De accommodaties lopen uiteen van appartementen van Lapland Hotels in het centrum tot ski-in-chalets en glazen hutten van Levin Iglut, dicht genoeg bij het dorp voor het diner, ver genoeg voor noorderlicht onder een donkere hemel.', highlights: ['Ski-in chalets', 'Restaurants en uitgaan', 'Volledig safariaanbod'] },

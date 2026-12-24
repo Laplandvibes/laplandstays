@@ -4,7 +4,7 @@ const copy: Copy = {
     eyebrow: 'La collection',
     h2: "Quatre types d'hébergement en Laponie",
     lead: "Igloos de verre, chalets aurores, chalets skis aux pieds ou lodges design en pleine nature, choisissez la nuit pour laquelle vous êtes venu. Les prix actuels et les disponibilités pour vos dates viennent directement de nos partenaires de réservation.",
-    checkAvailability: 'Vérifier la disponibilité',
+    checkAvailability: 'Voir les disponibilités',
     types: [
       {
         title: 'Igloos de verre & chalets aurores',

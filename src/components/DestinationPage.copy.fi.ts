@@ -23,7 +23,7 @@ const copy: Copy = {
     breadcrumbHome: 'Etusivu',
     overviewEyebrow: 'Yleiskuva',
     overviewH2: (n: string) => `Miksi majoittua ${loc(n)}`,
-    seePricesIn: (n: string) => `Katso ${gen(n)} majoitusten hinnat`,
+    seePricesIn: (n: string) => `Katso ${gen(n)} ${gen(n).includes(' ja ') ? 'hinnat' : 'majoitusten hinnat'}`,
     highlightsEyebrow: 'Nähtävää ja koettavaa',
     highlightsH2: (n: string) => `${gen(n)} kohokohdat`,
     whenToGoEyebrow: 'Milloin matkustaa',

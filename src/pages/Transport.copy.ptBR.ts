@@ -47,7 +47,7 @@ const copy: PageCopy = {
       'Vocês são um grupo de 3 ou mais e o táxi sai mais caro que um carro alugado',
       'Vai esquiar E caçar a aurora e precisa de flexibilidade para dirigir quando o céu abrir',
     ],
-    compareHelsinki: 'Comparar tarifas a partir de Helsinque',
+    compareHelsinki: 'Comparar voos de Helsinque',
     noTitle: 'Não, dispense o carro se',
     noList: [
       'Está hospedado na vila de Levi (tudo a pé, os safáris buscam você na porta)',

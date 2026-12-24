@@ -4,7 +4,7 @@ const copy: Copy = {
     eyebrow: 'Klaar wanneer u dat bent',
     h2: 'Het noorderlicht wacht niet',
     lead: 'Er is een beperkt aantal glazen iglo\'s en noorderlichthuisjes, en de weken rond Kerst, Nieuwjaar en de voorjaarsvakantie raken het eerst vol. Bekijk nu de vrije data.',
-    primaryCta: 'Prijzen en beschikbaarheid bekijken',
+    primaryCta: 'Bekijk prijzen en data',
     secondaryCta: 'Begin met Levi',
     bestTimeLabel: 'Huisjes voor de voorjaarsvakantie worden gemiddeld vier maanden vooruit geboekt',
     statsLabel: '7 bestemmingen · meer dan 12 bekende accommodaties',

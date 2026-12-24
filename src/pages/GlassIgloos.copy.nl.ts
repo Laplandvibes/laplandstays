@@ -164,7 +164,7 @@ const nl: GlassIgloosCopy = {
       ],
       outro:
         'Het enige om af te wegen is de lichtvervuiling van de stad. De resorts rond Rovaniemi liggen buiten het centrum, maar wie een donkerdere hemel wil, gaat verder naar het noorden.',
-      ctaLabel: 'Accommodatie zoeken in Rovaniemi',
+      ctaLabel: 'Accommodatie in Rovaniemi',
       guideLinks: [{ to: '/destinations/rovaniemi', label: 'Rovaniemi-gids' }],
     },
     north: {
@@ -194,7 +194,7 @@ const nl: GlassIgloosCopy = {
           body: 'Allebei aan de oever van het Inarimeer, ongeveer 45 minuten van de luchthaven van Ivalo. Wilderness Hotel Inari ligt vijf minuten van het dorp Inari; Nellim is een dorp op zich. Beide hebben Aurora Cabins met een verwarmd glazen dak.',
         },
       ],
-      ctaLabel: 'Accommodatie zoeken in Saariselkä',
+      ctaLabel: 'Accommodatie in Saariselkä',
       guideLinks: [
         { to: '/destinations/saariselka', label: 'Saariselkä-gids' },
         { to: '/destinations/inari', label: 'Inari-gids' },
@@ -217,7 +217,7 @@ const nl: GlassIgloosCopy = {
       ],
       outro:
         'Een iglonacht is eerder een traktatie dan een uitvalsbasis voor de hele week, dus het is zelden zinvol om er elke nacht in te slapen. Verblijf in het dorp of in een chalet bij de pistes en voeg aan het eind een of twee iglonachten toe: overdag skiën, de laatste nacht onder glas.',
-      ctaLabel: 'Accommodatie zoeken in Levi',
+      ctaLabel: 'Accommodatie in Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Levi-gids' }],
     },
   },

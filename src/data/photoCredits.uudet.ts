@@ -319,9 +319,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'kohde-pyha-luosto-talvi': {
-    place: { latin: "Pyhätunturi, Pelkosenniemi" },
+    partnerCredit: 'LaplandVibes',
+    place: { latin: "Pyhä-Luosto, Lappi" },
     receipt: {
-      source: "Unsplash", id: "AFWqmU8QtVg", url: "https://unsplash.com/photos/a-man-riding-skis-down-the-side-of-a-snow-covered-slope-AFWqmU8QtVg", license: "Unsplash License", author: "Taneli Kantanen", date: "julkaistu 2023-09-03",
+      source: "LaplandVibes (oma kuva)", id: "own:IMG_3488@7.5s", url: "", license: "oma", author: "LaplandVibes", date: "2026-02-23T14:56:52+02:00",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
@@ -356,13 +357,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
-  'alue-sodankyla-talvi': {
-    place: { latin: "Sodankylä" },
-    receipt: {
-      source: "Pexels", id: "pexels:830851", url: "https://www.pexels.com/photo/monochrome-photography-of-snow-capped-house-830851/", license: "Pexels License", author: "Frans van Heerden", date: "2012-02-26",
-      retrieved: '2026-12-25', priceEur: 0,
-    },
-  },
   'ruka-talvi': {
     place: { latin: "Ruka, Kuusamo" },
     receipt: {
@@ -394,9 +388,10 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'mokit-saariselka': {
-    place: { latin: "Suomunruoktu, Saariselkä" },
+    credit: { author: "Nicolas Buffler from Guilherand Granges, France", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Village_de_Saariselk%C3%A4_Laponie_2019_(47258681321).jpg" },
+    place: { latin: "Saariselkä, Inari" },
     receipt: {
-      source: "Unsplash", id: "i4sLkFU0MFQ", url: "https://unsplash.com/photos/a-log-cabin-in-the-middle-of-a-snowy-forest-i4sLkFU0MFQ", license: "Unsplash License", author: "Harri P", date: "julkaistu 2023-01-29",
+      source: "Wikimedia Commons", id: "Village de Saariselkä Laponie 2019 (47258681321).jpg", url: "https://commons.wikimedia.org/wiki/File:Village_de_Saariselk%C3%A4_Laponie_2019_(47258681321).jpg", license: "CC BY-SA 2.0", author: "Nicolas Buffler from Guilherand Granges, France", date: "2019-02-22",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },

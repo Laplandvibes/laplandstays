@@ -4,7 +4,7 @@ const copy: Copy = {
     eyebrow: 'Où loger en Laponie',
     h2: 'Quatre destinations, quatre voyages différents',
     lead: "Levi pour l'accès facile et la vie de village. Ylläs pour le silence. Saariselkä pour les igloos de verre sous l'aurore. Inari pour la quiétude du Grand Nord que presque personne n'atteint.",
-    checkAvailability: 'Vérifier la disponibilité',
+    checkAvailability: 'Disponibilités',
     guideTo: (name: string) => `Guide de ${name}`,
     locations: [
       { name: 'Levi', tagline: 'Le cœur du luxe en Laponie', description: "L'une des plus grandes stations de ski de Finlande, avec un village au pied du fjäll où tout se fait à pied. L'offre va des appartements Lapland Hotels, au centre, aux chalets ski-in et aux chalets de verre de Levin Iglut, assez près pour dîner au village, assez loin pour observer les aurores sous un ciel noir.", highlights: ['Chalets skis aux pieds', 'Restaurants et vie nocturne', 'Grand choix de safaris'] },

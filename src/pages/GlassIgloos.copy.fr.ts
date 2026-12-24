@@ -72,7 +72,7 @@ const fr: GlassIgloosCopy = {
   tableIntro:
     'Le tableau recense les 11 resorts vers lesquels ce site renvoie via son partenaire de réservation, regroupés par région dans les sections ci-dessous.',
   tableHeaders: { name: 'Resort', area: 'Région', airport: 'Aéroport le plus proche', feature: 'Chambres', book: 'Réserver' },
-  bookLabel: 'Vérifier la disponibilité',
+  bookLabel: 'Voir les disponibilités',
   rows: {
     kakslauttanen: {
       name: 'Kakslauttanen Arctic Resort',
@@ -166,7 +166,7 @@ const fr: GlassIgloosCopy = {
       ],
       outro:
         'Le seul point à prendre en compte est la pollution lumineuse de la ville. Les resorts autour de Rovaniemi sont à l’écart du centre, mais si vous voulez un ciel plus sombre, allez plus au nord.',
-      ctaLabel: 'Chercher un hébergement à Rovaniemi',
+      ctaLabel: 'Hébergements à Rovaniemi',
       guideLinks: [{ to: '/destinations/rovaniemi', label: 'Guide de Rovaniemi' }],
     },
     north: {
@@ -196,7 +196,7 @@ const fr: GlassIgloosCopy = {
           body: 'Tous deux au bord du lac Inari, à environ 45 minutes de l’aéroport d’Ivalo. Le Wilderness Hotel Inari est à cinq minutes du village d’Inari ; Nellim est un village à part entière. Les deux proposent des Aurora Cabins à toit vitré chauffé.',
         },
       ],
-      ctaLabel: 'Chercher un hébergement à Saariselkä',
+      ctaLabel: 'Hébergements à Saariselkä',
       guideLinks: [
         { to: '/destinations/saariselka', label: 'Guide de Saariselkä' },
         { to: '/destinations/inari', label: 'Guide d’Inari' },
@@ -219,7 +219,7 @@ const fr: GlassIgloosCopy = {
       ],
       outro:
         'Une nuit en igloo est un plaisir à part plus qu’une base pour la semaine : il est donc rarement utile de dormir en igloo toutes les nuits. Logez au village ou dans un chalet près des pistes, et ajoutez une ou deux nuits en igloo à la fin : du ski le jour, et la dernière nuit sous le verre.',
-      ctaLabel: 'Chercher un hébergement à Levi',
+      ctaLabel: 'Hébergements à Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Guide de Levi' }],
     },
   },

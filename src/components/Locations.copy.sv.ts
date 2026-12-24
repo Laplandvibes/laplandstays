@@ -4,7 +4,7 @@ const copy: Copy = {
     eyebrow: 'Var du bor i Lappland',
     h2: 'Fyra destinationer, fyra olika resor',
     lead: 'Levi för enkel tillgänglighet och byliv. Ylläs för tystnaden. Saariselkä för glasigloor under norrskenet. Inari för lugnet i höga norr som de flesta resenärer aldrig når.',
-    checkAvailability: 'Kontrollera tillgänglighet',
+    checkAvailability: 'Se tillgänglighet',
     guideTo: (name: string) => `Guide till ${name}`,
     locations: [
       { name: 'Levi', tagline: 'Hjärtat av Lapplands lyx', description: 'En av Finlands största skidorter, med en by vid fjällets fot där allt ligger på gångavstånd. Boendet i Levi sträcker sig från Lapland Hotels lägenheter i centrum till ski-in-chalets och glasstugor på Levin Iglut, nära nog för middag i byn och långt nog bort för norrsken under mörk himmel.', highlights: ['Ski-in-stugor', 'Restauranger och uteliv', 'Många slags safarier'] },
