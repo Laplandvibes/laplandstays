@@ -258,4 +258,4 @@ export default function SEO({
   )
 }
 
-export { SITE_URL, DEFAULT_OG }
+export { SITE_URL }
