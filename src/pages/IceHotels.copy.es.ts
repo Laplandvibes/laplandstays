@@ -30,7 +30,7 @@ const es: IceHotelsCopy = {
   h1: 'Hoteles de hielo en Laponia',
   lead:
     'En el invierno 2026–27 hay tres lugares de la Laponia finlandesa donde se puede dormir en una habitación construida con nieve: el Arctic SnowHotel, cerca de Rovaniemi; SnowVillage, cerca de Ylläs; y los iglús de nieve de Lucky Ranch, cerca de Pyhä. El hotel de hielo más conocido, el ICEHOTEL, está en Suecia. Esta página explica qué incluye cada noche y qué lugares se pueden visitar sin alojarse en ellos.',
-  heroAlt: 'Una suite de nieve del Arctic SnowHotel, cerca de Rovaniemi: una cama con mantas de piel entre esculturas de hielo y un ave con las alas abiertas tallada en la pared de nieve',
+  heroAlt: 'Una suite de nieve del Arctic SnowHotel, cerca de Rovaniemi, con pilares de hielo transparente bajo arcos de nieve, una cama con mantas de piel detrás y una piel de reno delante',
 
   staysEyebrow: 'Hoteles de nieve en Laponia',
   staysH2: 'Dónde dormir en la nieve',
@@ -60,7 +60,7 @@ const es: IceHotelsCopy = {
     facts: [
       'Abre del 25 de diciembre de 2026 al 4 de abril de 2027, todos los días de 10:00 a 22:00.',
       'Desde 2001 se vuelve a levantar de cero cada año con nieve y hielo natural. La temática del invierno 2026–27 es Ice Age, inspirada en la serie de películas.',
-      'Solo se puede pasar la noche en una única suite de hielo de lujo para dos personas, que se vende en un paquete con visita guiada, cena en el restaurante de hielo, una cabaña kota con sauna y jacuzzi, y desayuno en un restaurante caldeado. Se reserva por correo electrónico directamente con SnowVillage, y su página todavía describe el invierno 2025–26.',
+      'Solo se puede pasar la noche en una única suite de nieve para dos personas, que se vende en un paquete con visita guiada, cena en el restaurante de hielo, una cabaña kota con sauna y jacuzzi, y desayuno en un restaurante caldeado. Se reserva por correo electrónico directamente con SnowVillage, y su página todavía describe el invierno 2025–26.',
       'Durante el horario de apertura hay un autobús diario desde Levi y desde Ylläs.',
     ],
   },
@@ -78,7 +78,7 @@ const es: IceHotelsCopy = {
   nightEyebrow: 'Antes de reservar',
   nightH2: 'Cómo es una noche en la nieve',
   night: [
-    { title: 'Toda la noche bajo cero', body: 'En el Arctic SnowHotel la habitación está entre 0 y −5 °C toda la noche; en Lucky Ranch, siempre por debajo de 0 °C. El frío es justamente lo que se busca: una habitación con calefacción es un iglú de cristal, no un hotel de nieve.' },
+    { title: 'Toda la noche bajo cero', body: 'En el Arctic SnowHotel la habitación está entre 0 y −5 °C toda la noche, y en Lucky Ranch, siempre por debajo de 0 °C. El frío forma parte de la noche. Si quiere una habitación con calefacción, elija un iglú de cristal.' },
     { title: 'El saco de dormir es la clave', body: 'El Arctic SnowHotel proporciona sacos de dormir para frío extremo, y Lucky Ranch, sacos de abrigo y bolsas de agua caliente. No hace falta que lleve el suyo.' },
     { title: 'Hay un espacio caldeado al lado', body: 'El Arctic SnowHotel tiene la sala caldeada Snowhotel Lounge y una sauna; Lucky Ranch, un campamento base caldeado junto a los iglús. Si siente demasiado frío por la noche, tiene adónde ir.' },
     { title: 'Niños', body: 'El Arctic SnowHotel no recomienda que los niños menores de 5 años pasen la noche en sus habitaciones de nieve. Lucky Ranch recomienda sus iglús para adultos y niños con buena salud. SnowVillage no indica ninguna restricción de edad, así que pregunte antes de reservar.' },
@@ -94,7 +94,7 @@ const es: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, a 26 km del centro',
       season: 'Del 15 de diciembre al 31 de marzo, todos los días de 10:00 a 20:00',
-      what: 'Entrada de día al arte en nieve y hielo, a la capilla de hielo, al restaurante de hielo y al bar de hielo; la visita guiada de 45 minutos se paga aparte.',
+      what: 'Entrada de día al arte en nieve y hielo, a la capilla de hielo, al restaurante de hielo y al bar de hielo. Puede añadir una visita guiada de 45 minutos.',
     },
     {
       name: 'Lapland Hotels SnowVillage',

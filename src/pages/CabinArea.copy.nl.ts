@@ -48,7 +48,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Vakantiehuisjes in Saariselkä. Blokhutten en appartementen rond het dorp en richting Kakslauttanen, met aantal personen, slaapkamers en oppervlakte.',
       },
       h1: 'Vakantiehuisjes in Saariselkä',
-      intro: 'Lomarengas biedt {count} huurhuisjes aan rond Saariselkä en Kaunispää, aan de rand van het nationaal park Urho Kekkonen. Het is de noordelijkste van de vier grote skigebieden, dus de noorderlichtnachten zijn hier het donkerst. Bij elk huisje ziet u het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
+      intro: 'Lomarengas biedt {count} huurhuisjes aan rond Saariselkä en Kaunispää, aan de rand van het nationaal park Urho Kekkonen. Het is de noordelijkste van de vier skigebieden, dus de winternachten zijn hier het donkerst. Bij elk huisje ziet u het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
       split: {
         nearH2: 'Saariselkä en omgeving',
         nearNote: 'Huisjes in het dorp Saariselkä en tot 10 km daarvandaan.',
@@ -220,7 +220,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Foto’s en gegevens uit de productfeed van Lomarengas. De prijs en de vrije weken staan op de website van Lomarengas, waar u boekt. Lomarengas is alleen in het Fins en het Engels beschikbaar; de links openen de Engelstalige site.',
   distance: 'ongeveer {km} km {from}',
   distanceUnder1: 'minder dan 1 km {from}',
-  distanceNote: 'Afstanden zijn hemelsbreed gemeten vanaf de locatie van het huisje (zoals vermeld op de Lomarengas-pagina) tot het dichtstbijzijnde dorp, stadscentrum of skigebied, en afgerond op hele kilometers; over de weg is de afstand groter.',
+  distanceNote: 'Afstanden zijn hemelsbreed gemeten vanaf de locatie van het huisje (zoals vermeld op de Lomarengas-pagina) tot het dichtstbijzijnde dorp, stadscentrum of skigebied, en afgerond op hele kilometers. Over de weg is de afstand groter.',
   otherAreasH2: 'Vakantiehuisjes in andere gebieden',
   destinationLink: 'Hotels, iglo’s en reisgids',
   breadcrumbHome: 'Home',

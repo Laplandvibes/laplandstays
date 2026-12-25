@@ -371,7 +371,7 @@ export function footerDict(lang: Lang): FooterDict {
         hotelDeals: '飯店優惠',
         staysCabins: '住宿與小屋',
         whereToStay: '住宿選擇',
-        familyFriendly: '親子游',
+        familyFriendly: '親子遊',
         localFood: '當地美食',
         fineDining: '精緻餐飲',
         barsPubs: '酒吧',

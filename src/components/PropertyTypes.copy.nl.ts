@@ -1,20 +1,20 @@
 import type { Copy } from './PropertyTypes.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'De collectie',
+    eyebrow: 'Soorten verblijf',
     h2: 'Vier soorten Lapland-accommodatie',
-    lead: "Glazen iglo's, noorderlichthuisjes, ski-in chalets of designerlodges in de wildernis. Kies het soort nacht waarvoor u komt. Actuele prijzen en beschikbaarheid voor uw datums komen rechtstreeks van onze boekingspartners.",
+    lead: "Een glazen iglo, een huisje aan het meer, een appartement aan de piste of een boomhut? Kies het soort nacht dat u wilt. Prijzen en vrije data ziet u op de site van onze boekingspartner.",
     checkAvailability: 'Beschikbaarheid bekijken',
     types: [
       {
         title: "Glazen iglo's & noorderlichthuisjes",
         short: 'Val in slaap onder het noorderlicht.',
-        body: "Lapland op zijn puurst in een glazen iglo, kamers met glazen dak bij Kakslauttanen, Levin Iglut, Star Arctic en Aurora Village, gebouwd voor reizigers die de noorderlichtverwachting volgen.",
+        body: "Kamers met een glazen dak waar u vanuit bed de hemel ziet. U vindt ze bij Kakslauttanen, Levin Iglut, Star Arctic en Aurora Village.",
       },
       {
         title: 'Noorderlichthuisjes aan het meer',
-        short: 'Sauna, bevroren meer, stilte.',
-        body: 'Klassieke huisjes in Lapland, blokhutten aan het water met eigen sauna, dennenbos voor de deur en vrij zicht op het noorderlicht boven het stille arctische water.',
+        short: 'Sauna, bevroren meer en stilte.',
+        body: 'Een traditionele blokhut met eigen sauna en de oever direct voor de deur. U kijkt ver uit over het meer, dus u ziet veel hemel.',
       },
       {
         title: 'Ski-in chalets & Lapland Hotels',
@@ -23,7 +23,7 @@ const copy: Copy = {
       },
       {
         title: 'Arctische boomhutten & designerlodges',
-        short: 'Stille luxe in de wildernis.',
+        short: 'Mooie kamers midden in het bos.',
         body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka en Wilderness Hotel Nellim zijn ontworpen met het landschap als uitgangspunt. Veel hout, grote ramen en bos rondom.',
       },
     ],

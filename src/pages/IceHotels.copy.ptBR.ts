@@ -25,7 +25,7 @@ const ptBR: IceHotelsCopy = {
   h1: 'Hotel de gelo na Finlândia',
   lead:
     'No inverno de 2026–27, há três lugares na Lapônia finlandesa onde você pode dormir num quarto feito de neve: o Arctic SnowHotel, perto de Rovaniemi; o SnowVillage, perto de Ylläs; e os iglus de neve do Lucky Ranch, perto de Pyhä. O hotel de gelo mais famoso, o ICEHOTEL, fica na Suécia. Aqui você vê o que cada noite inclui e onde dá para visitar sem se hospedar.',
-  heroAlt: 'Uma suíte de neve do Arctic SnowHotel, perto de Rovaniemi: uma cama com mantas de pele entre esculturas de gelo e uma ave de asas abertas esculpida na parede de neve',
+  heroAlt: 'Uma suíte de neve do Arctic SnowHotel, perto de Rovaniemi, com pilares de gelo transparente sob arcos de neve, uma cama com mantas de pele atrás e uma pele de rena à frente',
 
   staysEyebrow: 'Hotéis de neve na Lapônia',
   staysH2: 'Onde dá para dormir na neve',
@@ -55,7 +55,7 @@ const ptBR: IceHotelsCopy = {
     facts: [
       'Aberto de 25 de dezembro de 2026 a 4 de abril de 2027, todos os dias, das 10h às 22h.',
       'Construído do zero todo ano desde 2001, com neve e gelo natural. O tema do inverno de 2026–27 é A Era do Gelo, da série de filmes.',
-      'Para pernoitar, há só uma suíte de gelo de luxo para duas pessoas, vendida em pacote com visita guiada, jantar no Restaurante de Gelo, café da manhã num restaurante aquecido e cabana kota com sauna e hidromassagem. A reserva é feita por e-mail com o próprio SnowVillage, e a página da suíte ainda descreve o inverno de 2025–26.',
+      'Para pernoitar, há só uma suíte de neve para duas pessoas, vendida em pacote com visita guiada, jantar no Restaurante de Gelo, café da manhã num restaurante aquecido e cabana kota com sauna e hidromassagem. A reserva é feita por e-mail com o próprio SnowVillage, e a página da suíte ainda descreve o inverno de 2025–26.',
       'Durante o horário de funcionamento, um ônibus sai todos os dias de Levi e de Ylläs.',
     ],
   },
@@ -73,7 +73,7 @@ const ptBR: IceHotelsCopy = {
   nightEyebrow: 'Antes de reservar',
   nightH2: 'Como é uma noite na neve',
   night: [
-    { title: 'A temperatura fica abaixo de zero', body: 'No Arctic SnowHotel, o quarto fica entre 0 e −5 °C a noite toda; no Lucky Ranch, sempre abaixo de 0 °C. O frio é justamente a graça: quarto aquecido é iglu de vidro, não hotel de neve.' },
+    { title: 'A temperatura fica abaixo de zero', body: 'No Arctic SnowHotel, o quarto fica entre 0 e −5 °C a noite toda, e no Lucky Ranch, sempre abaixo de 0 °C. O frio faz parte da noite. Se quiser um quarto aquecido, escolha um iglu de vidro.' },
     { title: 'Quem esquenta é o saco de dormir', body: 'O Arctic SnowHotel fornece sacos de dormir feitos para frio extremo, e o Lucky Ranch, sacos de dormir quentes e bolsas de água quente. Você não precisa levar os seus.' },
     { title: 'Há um lugar quente ao lado', body: 'O Arctic SnowHotel tem o Snowhotel Lounge aquecido e uma sauna; o Lucky Ranch, um abrigo aquecido ao lado dos iglus. Se a noite ficar fria demais, você tem para onde ir.' },
     { title: 'Crianças', body: 'O Arctic SnowHotel não recomenda uma noite nos seus quartos de neve para crianças menores de 5 anos. O Lucky Ranch recomenda os iglus para adultos e crianças saudáveis. O SnowVillage não informa restrição de idade, então pergunte antes de reservar.' },
@@ -89,7 +89,7 @@ const ptBR: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, a 26 km do centro',
       season: 'De 15 de dezembro a 31 de março, todos os dias, das 10h às 20h',
-      what: 'Ingresso para ver a arte em neve e gelo, a capela de gelo, o Restaurante de Gelo e o Bar de Gelo; a visita guiada de 45 minutos é cobrada à parte.',
+      what: 'Ingresso para ver a arte em neve e gelo, a capela de gelo, o Restaurante de Gelo e o Bar de Gelo. Você pode acrescentar uma visita guiada de 45 minutos.',
     },
     {
       name: 'Lapland Hotels SnowVillage',

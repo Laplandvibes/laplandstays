@@ -490,7 +490,7 @@ body { background: #F4F8FD; color: #0F172A; }
   .st-kaari--haku { --kaari-ala: var(--ev-jaa); }
   .st-kaari--haku > .st-hero > .ev-sisus { min-height: min(790px, calc(100svh - 515px)); }
   .st-kaari--haku > section:not(.st-hero) > .ev-sisus > * { position: relative; grid-column: 2; min-width: 0; }
-  .st-kaari--haku .st-rivikortti { margin: 0 0 clamp(24px, calc(8svh - 56px), 46px); }
+  .st-kaari--haku .st-rivikortti { margin: 0 0 clamp(34px, calc(8svh - 26px), 72px); }
   .st-kaari--haku .st-mokit-otsake { grid-row: 3; }
   .st-kaari--haku .st-mokit-otsake p { color: #0F172A; }
   .st-kaari--haku .st-valilehdet { grid-row: 4; }
@@ -523,10 +523,6 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-ehdot p[class*="uppercase"] { font-size: 15px; letter-spacing: 0; text-transform: none; color: #002F6C; }
 @media (min-width: 640px) { .st-ehdot > * > div { padding: 36px 32px 40px; } }
 @media (min-width: 1024px) { .st-ehdot > * > div { padding-inline: 56px; } .st-ehdot :is(p, li) { max-width: 110ch; } }
-/* Hubissa sisältö on 1720–2079 px:n näytöllä 1280 px, koska reunoilla ovat sivumainokset. Täällä niitä ei ole, joten sisältö on yhtä
-   leveä kuin yläpalkki myös 1920 px:n näytöllä. */
-@media (min-width: 1720px) and (max-width: 2079.98px) { :root { --ev-max: 1472px; } .lvf { --lvf-max: 1472px; } }
-
 /* ── Etusivun otsikot puhelimella vasemmalla (johdannot ovat neljä riviä, SAANNOT 94), tabletilla keskellä kuten hubissa ── */
 @media (max-width: 639.98px) {
   .ev-ots { align-items: flex-start; text-align: left; }

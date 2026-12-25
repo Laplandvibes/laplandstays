@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Hospedagens na Lapônia por preço',
   heading: 'Da mais cara à mais barata',
-  lead: 'Auroras passando pelo teto de vidro, uma sauna já quente e, no café da manhã, a floresta nevada em silêncio do lado de fora. Cinco tipos de noite na Lapônia, em ordem do inesquecível ao cotidiano, com as hospedagens por trás de cada um. O que uma noite custa varia com a temporada e a semana, então a tarifa vem da página de reserva, para as suas datas.',
+  lead: 'Cinco tipos de noite na Lapônia, do mais caro ao mais barato, com exemplos de cada um. O preço depende da temporada e da semana, então você confere o valor para as suas datas no serviço de reservas.',
   scale: { low: 'Mais barato', high: 'Mais caro' },
   tiers: [
     {

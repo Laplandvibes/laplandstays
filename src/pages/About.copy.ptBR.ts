@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Hospedagens pelo nome",
-        "body": "Usamos sempre o nome do lugar, como Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka ou Arctic TreeHouse Hotel. Você nunca precisa adivinhar de qual cinco estrelas estamos falando."
+        "body": "Usamos sempre o nome do lugar, como Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka ou Arctic TreeHouse Hotel. Você sabe na hora de que lugar estamos falando."
       },
       {
         "title": "O preço do serviço de reservas",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Os pequenos detalhes que contam",
-        "body": "O ônibus do aeroporto custa € 13 saindo de Kittilä, € 15 de Ivalo e € 8 de Rovaniemi. Também contamos onde dá para chegar esquiando até a porta, quais lagos se abrem para o norte e quais meses lotam primeiro."
+        "body": "O ônibus do aeroporto custa € 13 de Kittilä a Levi, € 15 de Ivalo a Saariselkä e € 8 do aeroporto de Rovaniemi ao centro. Também contamos onde dá para chegar esquiando até a porta e quais meses lotam primeiro."
       }
     ],
     "ctaH2": "Pronto quando você estiver",

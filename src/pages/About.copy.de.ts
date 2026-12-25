@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Unterkünfte beim Namen",
-        "body": "Wir nennen jedes Haus bei seinem eigenen Namen, zum Beispiel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka oder Arctic TreeHouse Hotel. Sie müssen nie raten, welches Fünf-Sterne-Haus gemeint ist."
+        "body": "Wir nennen jedes Haus bei seinem eigenen Namen, zum Beispiel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka oder Arctic TreeHouse Hotel. So wissen Sie sofort, welches Haus gemeint ist."
       },
       {
         "title": "Der Preis vom Buchungsdienst",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Die kleinen Dinge, die zählen",
-        "body": "Der Flughafenbus kostet ab Kittilä 13 €, ab Ivalo 15 € und ab Rovaniemi 8 €. Wir sagen Ihnen auch, wo Sie auf Skiern bis vor die Tür fahren, welche Seen nach Norden offen liegen und welche Monate zuerst ausgebucht sind."
+        "body": "Der Flughafenbus kostet von Kittilä nach Levi 13 €, von Ivalo nach Saariselkä 15 € und vom Flughafen Rovaniemi ins Zentrum 8 €. Wir sagen Ihnen auch, wo Sie auf Skiern bis vor die Tür fahren und welche Monate zuerst ausgebucht sind."
       }
     ],
     "ctaH2": "Bereit, wenn Sie es sind",

@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Lappland-Unterkünfte nach Preis',
   heading: 'Von teuer bis günstig',
-  lead: 'Polarlichter, die über das Glasdach ziehen, eine bereits eingeheizte Sauna und beim Frühstück ein verschneiter, ganz stiller Wald vor dem Fenster. Fünf Arten von Lappland-Nächten, geordnet vom Einmaligen bis zum Alltäglichen, mit den passenden Unterkünften. Was eine Nacht kostet, schwankt mit Saison und Woche, deshalb sehen Sie den Preis auf der Buchungsseite, für Ihre Reisedaten.',
+  lead: 'Fünf Arten von Lappland-Nächten, von der teuersten bis zur günstigsten, mit Beispielen für jede. Der Preis hängt von Saison und Woche ab, deshalb sehen Sie ihn beim Buchungsdienst für Ihre eigenen Reisedaten.',
   scale: { low: 'Günstiger', high: 'Teurer' },
   tiers: [
     {

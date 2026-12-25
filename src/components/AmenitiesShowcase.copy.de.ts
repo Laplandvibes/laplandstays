@@ -3,15 +3,15 @@ import type { Copy } from './AmenitiesShowcase.copy.types'
 const copy: Copy = {
     eyebrow: 'Was zur Unterkunft gehört',
     h2: 'Sechs Dinge, die über die Reise entscheiden',
-    lead: 'Nutzen Sie diese als Suchkriterien, nicht als Wunschliste. Zu jedem Punkt sagen wir, in welchen Unterkunftstypen das Merkmal Standard ist, und wer es klar zusagt.',
+    lead: 'Überlegen Sie zuerst, was Ihnen davon wichtig ist. Wir sagen Ihnen, wo es zur Unterkunft gehört und wo Sie es vorher prüfen sollten.',
     lookForLabel: 'Zu finden in',
     cta: 'Freie Unterkünfte ansehen',
     ctaByDestination: 'oder Reiseziel wählen:',
     items: [
       {
         title: 'Eigene Sauna',
-        body: 'In Hütten und Villen ist die Sauna Standard, holzbeheizt in Premium-Häusern, mit Elektroofen in Apartments. In vielen Seehütten geht es von der Saunabank direkt auf den Steg und ins Eisloch.',
-        lookForIn: 'Standard in Seehütten und Pisten-Apartments, eine Seltenheit in gewöhnlichen Hotelzimmern.',
+        body: 'Hütten und Villen haben fast immer eine eigene Sauna. Am See wird sie oft mit Holz geheizt, in Apartments mit Strom. Bei vielen Seehütten können Sie aus der Sauna direkt ins Eisloch gehen.',
+        lookForIn: 'Seehütten und Pisten-Apartments. In Hotelzimmern ist eine eigene Sauna seltener.',
         exampleNames: ['Seehütten', 'Wilderness Hotel Nellim'],
       },
       {
@@ -22,20 +22,20 @@ const copy: Copy = {
       },
       {
         title: 'Holzbeheizter Kamin',
-        body: 'Ein echter Kamin, keine Gasflamme. Das Brennholz wartet fertig gestapelt, Sie zünden ein Streichholz an, und der Winterabend kann beginnen.',
-        lookForIn: 'Design-Hütten und Seehütten. Auf der Unterkunftsseite als „tulisija“ oder „takka“ angegeben.',
+        body: 'Das Brennholz liegt neben dem Kamin bereit. Sie müssen es nur noch anzünden.',
+        lookForIn: 'Design-Hütten und Seehütten. Suchen Sie beim Buchen nach „Kamin“, auf Finnisch „takka“ oder „tulisija“.',
         exampleNames: ['Design-Wildnislodges', 'Wilderness Hotel Muotka'],
       },
       {
         title: 'Eigene Küche',
         body: 'Backofen, Kochfeld, Kühlschrank und oft eine Spülmaschine. Bringen Sie Kaffee und Grundzutaten mit, den Rest kaufen Sie im Dorfladen.',
-        lookForIn: 'Miethütten und Chalets. Hotels und Glasiglus haben meist keine Küche. Buchen Sie ein Hotel, wenn Sie im Restaurant frühstücken möchten.',
+        lookForIn: 'Hütten und Apartments. Hotels und Glasiglus haben meist keine Küche, bieten aber Frühstück an.',
         exampleNames: ['Seehütten', 'Pisten-Apartments'],
       },
       {
         title: 'Außenwhirlpool',
-        body: 'Das Wasser hat 40 °C, draußen sind es rund 20 Grad unter null, und über Ihrem Kopf leuchten die Polarlichter. Fragen Sie bei der Buchung, ob der Whirlpool vor Ihrer Ankunft aufgeheizt wird.',
-        lookForIn: 'In den meisten Pisten-Apartments, Premium-Seehütten und ausgewählten Wildnis-Unterkünften. Auf finnischen Buchungsseiten als „palju“ gelistet.',
+        body: 'Das Wasser hat etwa 40 °C, selbst bei 20 Grad unter null. An einem klaren Abend sehen Sie vom Whirlpool aus vielleicht Polarlichter. Fragen Sie bei der Buchung, ob er vor Ihrer Ankunft aufgeheizt wird.',
+        lookForIn: 'Vielen Pisten-Apartments und Seehütten sowie einigen Wildnis-Hotels. Suchen Sie auf finnischen Buchungsseiten nach „palju“. Das Foto stammt aus dem Arctic SnowHotel.',
         exampleNames: ['Pisten-Apartments in Levi', 'Apukka Resort'],
       },
       {

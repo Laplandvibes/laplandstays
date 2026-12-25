@@ -35,7 +35,7 @@ const copy: Copy = {
       {
         title: 'Ulkopalju',
         body: 'Vesi on noin 40-asteista, vaikka ulkona olisi parikymmentä astetta pakkasta. Selkeänä iltana paljusta voi nähdä revontulia. Kysy varatessasi, lämmitetäänkö palju valmiiksi ennen saapumista.',
-        lookForIn: 'Monet rinneasunnot ja rantamökit sekä osa erämaahotelleista. Etsi varaussivulta sanaa palju.',
+        lookForIn: 'Monet rinneasunnot ja rantamökit sekä osa erämaahotelleista. Etsi varaussivulta sanaa palju. Kuva on Arctic SnowHotelista.',
         exampleNames: ['Levin rinneasunnot', 'Apukka Resort'],
       },
       {

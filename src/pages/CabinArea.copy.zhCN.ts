@@ -46,7 +46,7 @@ const copy: CabinAreaPageCopy = {
         description: '薩利色爾卡的出租木屋與度假屋。村莊周邊及往Kakslauttanen方向的原木木屋與公寓，緊鄰烏爾霍·凱科寧國家公園，每棟都附入住人數、臥室數與面積。',
       },
       h1: '薩利色爾卡木屋住宿',
-      intro: 'Lomarengas在薩利色爾卡與考尼斯帕山周邊收錄{count}棟出租木屋，位於烏爾霍·凱科寧國家公園邊緣。這裡是四大滑雪度假區中最北的一個，因此看極光的夜晚也最暗。每張卡片都標明入住人數、臥室數、面積與星級。每週價格與可訂週次請至Lomarengas查看。',
+      intro: 'Lomarengas在薩利色爾卡與考尼斯帕山周邊收錄{count}棟出租木屋，位於烏爾霍·凱科寧國家公園邊緣。這裡是四大滑雪度假區中最北的一個，因此冬天的夜晚也最暗。每張卡片都標明入住人數、臥室數、面積與星級。每週價格與可訂週次請至Lomarengas查看。',
       split: {
         nearH2: '薩利色爾卡及周邊',
         nearNote: '薩利色爾卡村內及距村莊10公里以內的木屋。',
@@ -218,7 +218,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: '照片與房源資訊來自Lomarengas的產品資料。價格與可訂週次請見Lomarengas網站，預訂也在該網站完成。Lomarengas網站只有芬蘭語和英語版本，連結會開啟英文網站。',
   distance: '距{from}約{km}公里',
   distanceUnder1: '距{from}不到1公里',
-  distanceNote: '距離是從木屋位置（以其Lomarengas頁面所列為準）到最近村莊、市中心或度假區的直線距離，四捨五入至整數公里；實際道路距離會更長。',
+  distanceNote: '距離是從木屋位置（以其Lomarengas頁面所列為準）到最近村莊、市中心或度假區的直線距離，四捨五入至整數公里。實際道路距離會更長。',
   otherAreasH2: '其他地區的木屋',
   destinationLink: '此目的地的飯店、玻璃屋與旅遊指南',
   breadcrumbHome: '首頁',

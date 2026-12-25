@@ -3,14 +3,14 @@ import type { Copy } from './Locations.copy.types'
 const copy: Copy = {
     eyebrow: 'Var du bor i Lappland',
     h2: 'Fyra destinationer, fyra olika resor',
-    lead: 'Levi för enkel tillgänglighet och byliv. Ylläs för tystnaden. Saariselkä för glasigloor under norrskenet. Inari för lugnet i höga norr som de flesta resenärer aldrig når.',
+    lead: 'Levi är enklast att börja med, eftersom allt ligger på gångavstånd. Ylläs är lugnare. I Saariselkä kan du sova under glastak, och Inari ligger långt från allt.',
     checkAvailability: 'Se tillgänglighet',
     guideTo: (name: string) => `Guide till ${name}`,
     locations: [
-      { name: 'Levi', tagline: 'Hjärtat av Lapplands lyx', description: 'En av Finlands största skidorter, med en by vid fjällets fot där allt ligger på gångavstånd. Boendet i Levi sträcker sig från Lapland Hotels lägenheter i centrum till ski-in-chalets och glasstugor på Levin Iglut, nära nog för middag i byn och långt nog bort för norrsken under mörk himmel.', highlights: ['Ski-in-stugor', 'Restauranger och uteliv', 'Många slags safarier'] },
-      { name: 'Ylläs', tagline: 'Orörd nordisk vildmark', description: 'Två små byar, Finlands längsta nedfarter och inget gemensamt centrum. Stugorna ligger i skogen i kanten av Pallas-Yllästunturi nationalpark. Ylläs passar dig om längdspår och tystnad är viktigare än uteliv.', highlights: ['Längdåkningens rike', 'Stugor med fjällutsikt', 'Inga folkmassor'] },
-      { name: 'Saariselkä', tagline: 'Porten till Arktis', description: 'Intill Urho Kekkonens nationalpark, över 200 km norr om polcirkeln. Här ligger Kakslauttanen, Star Arctic och Muotka, så Saariselkä är ett naturligt val om du vill sova under glastak.', highlights: ['Glasigloornas land', 'Nära nationalparken', 'Ofta norrsken'] },
-      { name: 'Inari', tagline: 'Samisk kultur, arktiska sjöar', description: 'Längst bort från allt av de fyra. I Inari by finns samemuseet Siida, och stugorna ligger längs Inarisjöns stränder. I Nellim och Ivalo finns hotell där du ser himlen från sängen.', highlights: ['Inarisjön', 'Samisk kultur', 'Avskildhet i höga norr'] },
+      { name: 'Levi', tagline: 'Allt på gångavstånd', description: 'En av Finlands största skidorter, med en by vid foten av backarna. Du kan välja hotell eller lägenhet i centrum, lägenhet vid pisten eller en glasigloo på Levin Iglut uppe på fjället. Restaurangerna når du till fots, och en kort bilresa tar dig ut i mörkret för att se norrsken.', highlights: ['Pistnära boende', 'Restauranger och uteliv', 'Safarier från byn'] },
+      { name: 'Ylläs', tagline: 'Lugn och långa backar', description: 'Två små byar, Finlands längsta nedfarter och inget gemensamt centrum. Stugorna ligger i skogen i kanten av Pallas-Yllästunturi nationalpark. Ylläs passar dig om längdspår och tystnad är viktigare än uteliv.', highlights: ['330 km längdspår', 'Stugor med fjällutsikt', 'Inga folkmassor'] },
+      { name: 'Saariselkä', tagline: 'Glasigloor vid nationalparken', description: 'Intill Urho Kekkonens nationalpark, över 200 km norr om polcirkeln. Här ligger Kakslauttanen, Star Arctic och Muotka, så Saariselkä är ett naturligt val om du vill sova under glastak.', highlights: ['Glasigloor och glastak', 'Nära nationalparken', 'Ofta norrsken'] },
+      { name: 'Inari', tagline: 'Samisk kultur vid en stor sjö', description: 'Längst bort från allt av de fyra. I Inari by finns samemuseet Siida, och stugorna ligger längs Inarisjöns stränder. I Nellim och Ivalo finns hotell där du ser himlen från sängen.', highlights: ['Inarisjön', 'Samisk kultur', 'Långt från allt'] },
     ],
   }
 

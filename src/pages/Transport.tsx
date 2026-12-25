@@ -9,7 +9,7 @@ import PageBreadcrumb from '../components/PageBreadcrumb'
 import TripCTA from '../components/TripCTA'
 import { CARS_FOR, HOTEL_SEARCH_FOR, buildAffiliateUrl } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
-import AdUnit from '../shared/ads/AdUnit'
+import AdUnit, { type AdSpec } from '../shared/ads/AdUnit'
 import semboAd from '../shared/ads/advertisers/sembo'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
@@ -19,6 +19,9 @@ import { Jaksot, Nuoli, Osio, Pari, Paneeli, Vinkki, Ylaosa } from '../component
 import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
 import { kentat } from '../lib/kentat'
 import { erotinOsat } from '../shared/Erotin'
+
+/** Sembon ilmoitus sellaisenaan, mutta sana loma-asunto pysyy samalla rivillä. */
+const SEMBO: AdSpec = { ...semboAd, copy: { ...semboAd.copy, fi: semboAd.copy.fi && { ...semboAd.copy.fi, headline: semboAd.copy.fi.headline.replace('loma-asunto', 'loma-\u2060asunto') } } }
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -200,7 +203,7 @@ export default function Transport() {
         {/* Sembo ad — FI-only spec (do.sembo.fi storefront): bundle stay + flight + car into one booking. Renders only on /fi. */}
         {lang === 'fi' && (
           <Osio luokka="st-ads">
-            <AdUnit spec={semboAd} sid="transport_bundle_sembo" lang={lang} variant="light" onCtaClick={(specKey, sid, url) => trackAffiliateClick(specKey, `ad_unit:${sid}`, url)} />
+            <AdUnit spec={SEMBO} imageSrc="/images/ruka-hero-1200.webp" imageAlt="Rukan kylän aukio ja majoitustaloja ensilumen jälkeen" sid="transport_bundle_sembo" lang={lang} variant="light" onCtaClick={(specKey, sid, url) => trackAffiliateClick(specKey, `ad_unit:${sid}`, url)} />
           </Osio>
         )}
 

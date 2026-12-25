@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'O número de iglus de vidro e cabanas de aurora é limitado, e as semanas do Natal, do Ano Novo e das férias escolares de inverno lotam primeiro. Confira agora as datas livres.',
     primaryCta: 'Ver preços e disponibilidade',
     secondaryCta: 'Começar por Levi',
-    bestTimeLabel: 'As cabanas para as férias escolares de inverno são reservadas, em média, quatro meses antes',
+    bestTimeLabel: 'As cabanas para as férias escolares de inverno são reservadas, em média, quatro meses antes.',
     statsLabel: '7 destinos · mais de 12 hospedagens citadas',
     trust: [
       { title: 'O preço para as suas datas', body: 'Você sempre vê o preço do serviço de reservas para as datas que escolher. Não publicamos aqui preços que ficam desatualizados.' },

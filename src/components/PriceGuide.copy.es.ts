@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Alojamientos de Laponia por precio',
   heading: 'Del más caro al más asequible',
-  lead: 'Auroras cruzando el techo de cristal, una sauna ya caliente y, en el desayuno, un bosque nevado en silencio al otro lado de la ventana. Cinco tipos de noche en Laponia, ordenados de lo irrepetible a lo cotidiano, con los alojamientos que hay detrás de cada uno. Lo que cuesta una noche varía según la temporada y la semana, así que la tarifa sale de la página de reservas, para sus fechas.',
+  lead: 'Cinco tipos de noche en Laponia, de la más cara a la más barata, con ejemplos de cada uno. El precio depende de la temporada y de la semana, así que lo verá en el servicio de reservas para sus propias fechas.',
   scale: { low: 'Más asequible', high: 'Más caro' },
   tiers: [
     {

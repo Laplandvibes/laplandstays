@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "宿は実名で紹介",
-        "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Nellim、Apukka、Arctic TreeHouse Hotelのように、宿は必ず実名で書きます。どの5つ星のことか推測する必要はありません。"
+        "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Nellim、Apukka、Arctic TreeHouse Hotelのように、宿は必ず実名で書きます。どの宿のことか、すぐにわかります。"
       },
       {
         "title": "料金は予約サービスで確認",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "役に立つ細かな情報",
-        "body": "空港バスの料金はキッティラから13ユーロ、イヴァロから15ユーロ、ロヴァニエミから8ユーロです。スキーを履いたまま玄関まで戻れる山、北に開けた湖、早く満室になる月もお伝えします。"
+        "body": "空港バスの料金は、キッティラからレヴィまで13ユーロ、イヴァロからサーリセルカまで15ユーロ、ロヴァニエミ空港から中心部まで8ユーロです。スキーで玄関まで戻れる場所と、早く満室になる月もお伝えします。"
       }
     ],
     "ctaH2": "ご準備ができたら",

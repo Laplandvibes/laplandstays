@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Qual destino da Lapônia é melhor para quem viaja pela primeira vez?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi é a opção mais fácil para começar, com voos diretos de inverno para Kittilä, restaurantes e lojas a uma curta caminhada, quartos e apartamentos do Lapland Hotels no centro e safáris de todo tipo saindo da vila. Ylläs oferece uma estadia mais tranquila e mais perto da natureza, enquanto Saariselkä e Inari são melhores para quem quer natureza mais selvagem e mais opções de iglus de vidro."
+          "text": "Levi é a opção mais fácil. No inverno há voos diretos para Kittilä saindo de muitas cidades, e restaurantes, lojas e safáris ficam a uma curta caminhada. Ylläs é mais tranquila. Saariselkä e Inari combinam com você se a ideia é entrar mais fundo na natureza selvagem ou dormir sob um teto de vidro."
         }
       }
     ]

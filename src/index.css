@@ -25,10 +25,6 @@
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
-
   /* Kohdistusrengas: näppäimistöllä pinkki rengas, hiiren klikkauksesta ei mitään. */
   :focus-visible {
     outline: 2px solid #DB2777;

@@ -24,7 +24,7 @@ const en: IceHotelsCopy = {
   h1: 'Ice Hotels in Finnish Lapland',
   lead:
     'In winter 2026–27 there are three places in Finnish Lapland where you can sleep in a room built of snow. They are Arctic SnowHotel near Rovaniemi, SnowVillage near Ylläs and the snow igloos of Lucky Ranch near Pyhä. The best-known ice hotel, ICEHOTEL, is in Sweden. This page explains what each night includes and which places you can visit without staying the night.',
-  heroAlt: 'A snow suite at Arctic SnowHotel near Rovaniemi: a bed with fur covers among ice sculptures, and a bird with outspread wings carved into the snow wall',
+  heroAlt: 'A snow suite at Arctic SnowHotel near Rovaniemi, with clear ice pillars under snow arches, a bed with fur covers behind them and a reindeer hide in front',
 
   staysEyebrow: 'Snow hotels in Lapland',
   staysH2: 'Three places to sleep in the snow',

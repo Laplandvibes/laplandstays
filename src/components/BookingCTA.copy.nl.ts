@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'Er is een beperkt aantal glazen iglo\'s en noorderlichthuisjes, en de weken rond Kerst, Nieuwjaar en de voorjaarsvakantie raken het eerst vol. Bekijk nu de vrije data.',
     primaryCta: 'Bekijk prijzen en data',
     secondaryCta: 'Begin met Levi',
-    bestTimeLabel: 'Huisjes voor de voorjaarsvakantie worden gemiddeld vier maanden vooruit geboekt',
+    bestTimeLabel: 'Huisjes voor de voorjaarsvakantie worden gemiddeld vier maanden vooruit geboekt.',
     statsLabel: '7 bestemmingen · meer dan 12 bekende accommodaties',
     trust: [
       { title: 'De prijs voor uw data', body: 'U ziet altijd de prijs van de boekingsdienst voor de data die u kiest. We zetten hier geen prijzen neer die verouderen.' },

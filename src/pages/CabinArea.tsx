@@ -239,6 +239,9 @@ async function loadFreshImages(ids: string[]): Promise<boolean> {
 
 const SITE_URL = 'https://laplandstays.com'
 
+/** Montako mökkiä lukija on avannut alueittain (lähellä, kauempana): lista on sama, kun hän palaa sivulle. */
+const avattu = new Map<CabinAreaSlug, [number, number]>()
+
 export default function CabinArea() {
   const { area } = useParams<{ area: string }>()
   const lang = useLang()
@@ -248,8 +251,8 @@ export default function CabinArea() {
 
   const [data, setData] = useState<AreaData | null>(null)
   const [live, setLive] = useState<Map<string, number> | null>(liveCache)
-  const [shown, setShown] = useState(alkuun)
-  const [shownFar, setShownFar] = useState(alkuun)
+  const [shown, setShown] = useState(() => (slug && avattu.get(slug)?.[0]) || alkuun())
+  const [shownFar, setShownFar] = useState(() => (slug && avattu.get(slug)?.[1]) || alkuun())
   const [tuoreita, setFreshTick] = useState(0)
 
   // A split area (Ruka) shows two lists, each with its own "show more".
@@ -271,8 +274,8 @@ export default function CabinArea() {
     if (!slug) return
     let alive = true
     setData(null)
-    setShown(alkuun())
-    setShownFar(alkuun())
+    setShown(avattu.get(slug)?.[0] ?? alkuun())
+    setShownFar(avattu.get(slug)?.[1] ?? alkuun())
     LOADERS[slug]().then((mod) => { if (alive) setData(mod.default) })
     loadLivePrices().then((m) => { if (alive) setLive(m) })
     return () => { alive = false }
@@ -287,6 +290,13 @@ export default function CabinArea() {
   }, [lang, live])
 
   if (!slug) return <NotFound />
+
+  const naytaLisaa = (kauempaa = false) => {
+    const maara: [number, number] = kauempaa ? [shown, shownFar + PAGE] : [shown + PAGE, shownFar]
+    avattu.set(slug, maara)
+    setShown(maara[0])
+    setShownFar(maara[1])
+  }
 
   const c = copy.areas[slug]
   const count = data?.count ?? 0
@@ -378,17 +388,17 @@ export default function CabinArea() {
           ) : split ? (
             <>
               <div className="st-otsake"><OsionOtsikko otsikko={split.nearH2} johdanto={split.nearNote} /></div>
-              {grid(groups.near, shown, () => setShown((n) => n + PAGE))}
+              {grid(groups.near, shown, () => naytaLisaa())}
               {groups.far.length > 0 && (
                 <div className="mt-14">
                   <div className="st-otsake"><OsionOtsikko otsikko={split.farH2} johdanto={split.farNote} /></div>
-                  {grid(groups.far, shownFar, () => setShownFar((n) => n + PAGE))}
+                  {grid(groups.far, shownFar, () => naytaLisaa(true))}
                 </div>
               )}
             </>
           ) : (
             // One list: the area has no far cabins, or no section headings in this language.
-            grid([...groups.near, ...groups.far], shown, () => setShown((n) => n + PAGE))
+            grid([...groups.near, ...groups.far], shown, () => naytaLisaa())
           )}
 
           <div className="st-lista-loppu">

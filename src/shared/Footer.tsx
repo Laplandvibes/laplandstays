@@ -396,7 +396,7 @@ const DEFAULT_DICT: Required<FooterDict> & {
     localFood: 'Sámi cuisine + foraging',
     fineDining: 'Fine Dining',
     barsPubs: 'Bars & Pubs',
-    activities: 'Hand-picked Arctic activities',
+    activities: 'Tours & activities',
     huskySafaris: 'Husky safaris, operators compared',
     skiResorts: 'Ski resorts compared',
     snowmobileTours: 'Snowmobile safaris & rentals',
@@ -414,7 +414,7 @@ const DEFAULT_DICT: Required<FooterDict> & {
     luxuryVillas: 'Private villas & luxury lodges',
     tours: 'Guided tours & day trips',
     weddings: 'Arctic weddings & elopements',
-    store: 'Lapland boutiques & makers',
+    store: 'Lapland shops',
     flights: 'Flights to Lapland',
   },
 };
@@ -432,26 +432,26 @@ type SiteLabelsKey =
   | 'carRental' | 'workInLapland';
 
 const BUILT_IN_SITE_LABELS: Record<string, Record<SiteLabelsKey, string>> = {
-  en: { hotelDeals:'Hand-picked hotel deals',staysCabins:'Stays & Cabins',whereToStay:'Glass igloos, cabins, lodges',familyFriendly:'Family resorts + Santa visits',localFood:'Sámi cuisine + foraging',fineDining:'Fine Dining',barsPubs:'Bars & Pubs',activities:'Hand-picked Arctic activities',huskySafaris:'Husky safaris, operators compared',skiResorts:'Ski resorts compared',snowmobileTours:'Snowmobile safaris & rentals',spaWellness:'Saunas, spas, aurora wellness',nightlife:'Nightlife',natureParks:'Nature & Parks',travelGuide:'Travel Guide',christmas:'Christmas in Lapland: Santa Claus Village, Aurora',giftsSouvenirs:'Gifts & Souvenirs',travelBlog:'Travel Blog',dealsOffers:'Deals & Offers',transport:'Transport',carRental:'Car Rental',workInLapland:'Work in Lapland' },
-  fi: { hotelDeals:'Käsin valitut hotellitarjoukset',staysCabins:'Majoitus & mökit',whereToStay:'Lasi-iglut, mökit, erämaahotellit',familyFriendly:'Perhelomakohteet + Joulupukin tapaaminen',localFood:'Saamelaisruoka & marjastus',fineDining:'Fine dining',barsPubs:'Baarit & pubit',activities:'Käsin valitut arktiset elämykset',huskySafaris:'Huskysafarit, järjestäjät vertailussa',skiResorts:'Hiihtokeskukset vertailussa',snowmobileTours:'Moottorikelkkasafarit & vuokraus',spaWellness:'Saunat, kylpylät, hyvinvointi revontulten alla',nightlife:'Yöelämä',natureParks:'Luonto & puistot',travelGuide:'Matkaopas',christmas:'Joulu Lapissa: Joulupukin pajakylä, revontulet',giftsSouvenirs:'Lahjat & matkamuistot',travelBlog:'Matkablogi',dealsOffers:'Tarjoukset',transport:'Liikenne',carRental:'Autovuokraus',workInLapland:'Työ Lapissa' },
-  de: { hotelDeals:'Handverlesene Hotelangebote',staysCabins:'Unterkünfte & Hütten',whereToStay:'Glasiglus, Hütten, Lodges',familyFriendly:'Familienresorts + Weihnachtsmann-Besuche',localFood:'Samische Küche & Beerenpflücken',fineDining:'Fine Dining',barsPubs:'Bars & Pubs',activities:'Handverlesene arktische Aktivitäten',huskySafaris:'Husky-Safaris, Anbieter im Vergleich',skiResorts:'Skigebiete im Vergleich',snowmobileTours:'Schneemobil-Safaris & Vermietung',spaWellness:'Saunen, Spas, Polarlicht-Wellness',nightlife:'Nachtleben',natureParks:'Natur & Parks',travelGuide:'Reiseführer',christmas:'Weihnachten in Lappland: Weihnachtsmanndorf, Polarlicht',giftsSouvenirs:'Geschenke & Souvenirs',travelBlog:'Reiseblog',dealsOffers:'Angebote',transport:'Transport',carRental:'Mietwagen',workInLapland:'Arbeiten in Lappland' },
-  ja: { hotelDeals:'厳選ホテル特価',staysCabins:'宿泊・コテージ',whereToStay:'グラスイグルー、コテージ、ロッジ',familyFriendly:'ファミリーリゾート＋サンタクロースとの出会い',localFood:'サーミ料理＋ベリー摘み',fineDining:'ファインダイニング',barsPubs:'バー・パブ',activities:'厳選北極圏アクティビティ',huskySafaris:'ハスキーサファリ、事業者比較',skiResorts:'スキーリゾート比較',snowmobileTours:'スノーモービルサファリ・レンタル',spaWellness:'サウナ、スパ、オーロラ・ウェルネス',nightlife:'ナイトライフ',natureParks:'自然と公園',travelGuide:'旅行ガイド',christmas:'ラップランドのクリスマス：サンタクロース村、オーロラ',giftsSouvenirs:'ギフト・お土産',travelBlog:'旅行ブログ',dealsOffers:'お得な情報',transport:'交通',carRental:'レンタカー',workInLapland:'ラップランドで働く' },
-  es: { hotelDeals:'Ofertas de hotel seleccionadas',staysCabins:'Alojamiento y cabañas',whereToStay:'Iglús de cristal, cabañas, lodges',familyFriendly:'Resorts familiares + visitas a Papá Noel',localFood:'Cocina sami + recolección',fineDining:'Alta cocina',barsPubs:'Bares y pubs',activities:'Actividades árticas seleccionadas',huskySafaris:'Safaris de huskies: comparativa de operadores',skiResorts:'Estaciones de esquí comparadas',snowmobileTours:'Safaris en moto de nieve y alquiler',spaWellness:'Saunas, spas y bienestar bajo las auroras',nightlife:'Vida nocturna',natureParks:'Naturaleza y parques',travelGuide:'Guía de viaje',christmas:'Navidad en Laponia: Pueblo de Papá Noel, auroras',giftsSouvenirs:'Regalos y recuerdos',travelBlog:'Blog de viajes',dealsOffers:'Ofertas',transport:'Transporte',carRental:'Alquiler de autos',workInLapland:'Trabajar en Laponia' },
-  'pt-BR': { hotelDeals:'Ofertas de hotel selecionadas',staysCabins:'Hospedagens e cabanas',whereToStay:'Iglus de vidro, cabanas, lodges',familyFriendly:'Resorts familiares + visitas ao Papai Noel',localFood:'Culinária sámi + coleta silvestre',fineDining:'Alta gastronomia',barsPubs:'Bares e pubs',activities:'Atividades árticas selecionadas',huskySafaris:'Safáris de huskies, operadores comparados',skiResorts:'Comparativo de estações de esqui',snowmobileTours:'Safáris de moto de neve e aluguel',spaWellness:'Saunas, spas e bem-estar sob a aurora',nightlife:'Vida noturna',natureParks:'Natureza e parques',travelGuide:'Guia de viagem',christmas:'Natal na Lapônia: Vila do Papai Noel, auroras',giftsSouvenirs:'Presentes e lembranças',travelBlog:'Blog de viagem',dealsOffers:'Ofertas',transport:'Transporte',carRental:'Aluguel de carros',workInLapland:'Trabalhar na Lapônia' },
-  'zh-CN': { hotelDeals:'精選飯店特惠',staysCabins:'住宿與小木屋',whereToStay:'玻璃屋、小木屋、荒野旅舍',familyFriendly:'家庭度假村與聖誕老人探訪',localFood:'薩米料理與野外採集食材',fineDining:'高檔餐飲',barsPubs:'酒吧',activities:'精選北極活動',huskySafaris:'哈士奇雪橇之旅，業者對比',skiResorts:'滑雪度假村對比',snowmobileTours:'雪上摩托車之旅與租賃',spaWellness:'桑拿、水療、極光養生',nightlife:'夜生活',natureParks:'自然與公園',travelGuide:'旅行指南',christmas:'拉普蘭聖誕：聖誕老人村、極光',giftsSouvenirs:'禮品與紀念品',travelBlog:'旅行部落格',dealsOffers:'優惠',transport:'交通',carRental:'租車',workInLapland:'在拉普蘭工作' },
-  ko: { hotelDeals:'엄선한 호텔 특가',staysCabins:'숙소 & 통나무집',whereToStay:'글래스 이글루, 통나무집, 로지',familyFriendly:'가족 리조트 + 산타클로스 만남',localFood:'사미 요리 + 채집',fineDining:'파인다이닝',barsPubs:'바 & 펍',activities:'엄선한 북극 액티비티',huskySafaris:'허스키 사파리, 업체 비교',skiResorts:'스키 리조트 비교',snowmobileTours:'스노우모빌 사파리 & 렌털',spaWellness:'사우나, 스파, 오로라 웰니스',nightlife:'나이트라이프',natureParks:'자연 & 공원',travelGuide:'여행 가이드',christmas:'라플란드 크리스마스, 산타클로스 마을, 오로라',giftsSouvenirs:'선물 & 기념품',travelBlog:'여행 블로그',dealsOffers:'특가 정보',transport:'교통',carRental:'렌터카',workInLapland:'라플란드에서 일하기' },
-  fr: { hotelDeals:'Offres hôtelières sélectionnées',staysCabins:'Hébergements & chalets',whereToStay:'Igloos de verre, chalets, lodges',familyFriendly:'Resorts pour familles + visites au Père Noël',localFood:'Cuisine sami + cueillette',fineDining:'Gastronomie',barsPubs:'Bars & Pubs',activities:'Activités arctiques sélectionnées',huskySafaris:'Safaris en traîneau à chiens, opérateurs comparés',skiResorts:'Comparatif des stations de ski',snowmobileTours:'Safaris en motoneige & location',spaWellness:'Saunas, spas et bien-être sous les aurores',nightlife:'Vie nocturne',natureParks:'Nature & parcs',travelGuide:'Guide de voyage',christmas:'Noël en Laponie : Village du Père Noël, aurores',giftsSouvenirs:'Cadeaux & souvenirs',travelBlog:'Blog voyage',dealsOffers:'Offres',transport:'Transport',carRental:'Location de voiture',workInLapland:'Travailler en Laponie' },
-  it: { hotelDeals:'Offerte hotel selezionate',staysCabins:'Alloggi e baite',whereToStay:'Igloo di vetro, baite, lodge',familyFriendly:'Resort per famiglie + visite a Babbo Natale',localFood:'Cucina sami + raccolta selvatica',fineDining:'Alta cucina',barsPubs:'Bar e pub',activities:'Attività artiche selezionate',huskySafaris:'Safari con gli husky, operatori a confronto',skiResorts:'Stazioni sciistiche a confronto',snowmobileTours:'Safari in motoslitta e noleggio',spaWellness:'Saune, spa e benessere sotto l’aurora',nightlife:'Vita notturna',natureParks:'Natura e parchi',travelGuide:'Guida di viaggio',christmas:'Natale in Lapponia: Villaggio di Babbo Natale, aurore',giftsSouvenirs:'Regali e souvenir',travelBlog:'Blog di viaggio',dealsOffers:'Offerte',transport:'Trasporti',carRental:'Noleggio auto',workInLapland:'Lavorare in Lapponia' },
-  nl: { hotelDeals:'Zorgvuldig gekozen hotelaanbiedingen',staysCabins:'Verblijven & vakantiehuisjes',whereToStay:'Glazen iglo\'s, blokhutten, lodges',familyFriendly:'Gezinsresorts + bezoek aan de Kerstman',localFood:'Sámi-keuken + wildplukken',fineDining:'Fine dining',barsPubs:'Bars & Pubs',activities:'Zorgvuldig gekozen arctische activiteiten',huskySafaris:"Husky-safari's, aanbieders vergeleken",skiResorts:'Skigebieden vergeleken',snowmobileTours:'Sneeuwscootersafari\'s & verhuur',spaWellness:'Sauna\'s, spa\'s, noorderlichtwellness',nightlife:'Nachtleven',natureParks:'Natuur & parken',travelGuide:'Reisgids',christmas:'Kerstmis in Lapland: Kerstmandorp, noorderlicht',giftsSouvenirs:'Cadeaus & souvenirs',travelBlog:'Reisblog',dealsOffers:'Aanbiedingen',transport:'Vervoer',carRental:'Autoverhuur',workInLapland:'Werken in Lapland' },
-  sv: { hotelDeals:'Handplockade hotellerbjudanden',staysCabins:'Boende & stugor',whereToStay:'Glasigloor, stugor, vildmarkshotell',familyFriendly:'Familjeresorter + besök hos Jultomten',localFood:'Samisk mat & bärplockning',fineDining:'Fine dining',barsPubs:'Barer & pubar',activities:'Handplockade arktiska aktiviteter',huskySafaris:'Hundspannssafarier, arrangörer jämförda',skiResorts:'Skidorter jämförda',snowmobileTours:'Snöskotersafarier & uthyrning',spaWellness:'Bastur, spa och norrskensavkoppling',nightlife:'Nattliv',natureParks:'Natur & parker',travelGuide:'Reseguide',christmas:'Jul i Lappland: Jultomtens by, norrsken',giftsSouvenirs:'Presenter & souvenirer',travelBlog:'Reseblogg',dealsOffers:'Erbjudanden',transport:'Transport',carRental:'Biluthyrning',workInLapland:'Jobba i Lappland' },
+  en: { hotelDeals:'Hotel Deals',staysCabins:'Stays & Cabins',whereToStay:'Where to Stay',familyFriendly:'Family Friendly',localFood:'Local Food',fineDining:'Fine Dining',barsPubs:'Bars & Pubs',activities:'Activities',huskySafaris:'Husky Safaris',skiResorts:'Ski Resorts',snowmobileTours:'Snowmobile Tours',spaWellness:'Spa & Wellness',nightlife:'Nightlife',natureParks:'Nature & Parks',travelGuide:'Travel Guide',christmas:'Christmas in Lapland',giftsSouvenirs:'Gifts & Souvenirs',travelBlog:'Travel Blog',dealsOffers:'Deals & Offers',transport:'Transport',carRental:'Car Rental',workInLapland:'Work in Lapland' },
+  fi: { hotelDeals:'Hotellitarjoukset',staysCabins:'Majoitukset ja mökit',whereToStay:'Missä yöpyä',familyFriendly:'Perheille',localFood:'Paikallinen ruoka',fineDining:'Hienot ravintolat',barsPubs:'Baarit ja pubit',activities:'Aktiviteetit',huskySafaris:'Huskysafarit',skiResorts:'Hiihtokeskukset',snowmobileTours:'Moottorikelkkasafarit',spaWellness:'Spa ja hyvinvointi',nightlife:'Yöelämä',natureParks:'Luonto ja kansallispuistot',travelGuide:'Matkaopas',christmas:'Joulu Lapissa',giftsSouvenirs:'Lahjat ja matkamuistot',travelBlog:'Matkablogi',dealsOffers:'Tarjoukset',transport:'Liikenne',carRental:'Autovuokraus',workInLapland:'Töihin Lappiin' },
+  de: { hotelDeals:'Hotelangebote',staysCabins:'Unterkünfte & Hütten',whereToStay:'Wo übernachten',familyFriendly:'Familienfreundlich',localFood:'Lokale Küche',fineDining:'Gehobene Küche',barsPubs:'Bars & Pubs',activities:'Aktivitäten',huskySafaris:'Huskysafaris',skiResorts:'Skigebiete',snowmobileTours:'Schneemobil-Touren',spaWellness:'Spa & Wellness',nightlife:'Nachtleben',natureParks:'Natur & Parks',travelGuide:'Reiseführer',christmas:'Weihnachten in Lappland',giftsSouvenirs:'Geschenke & Souvenirs',travelBlog:'Reiseblog',dealsOffers:'Angebote',transport:'Transport',carRental:'Mietwagen',workInLapland:'Arbeiten in Lappland' },
+  ja: { hotelDeals:'ホテルのお得な情報',staysCabins:'宿泊施設とコテージ',whereToStay:'宿泊場所',familyFriendly:'家族向け',localFood:'地元の料理',fineDining:'ファインダイニング',barsPubs:'バーとパブ',activities:'アクティビティ',huskySafaris:'ハスキーサファリ',skiResorts:'スキーリゾート',snowmobileTours:'スノーモービルツアー',spaWellness:'スパとウェルネス',nightlife:'ナイトライフ',natureParks:'自然と国立公園',travelGuide:'旅行ガイド',christmas:'ラップランドのクリスマス',giftsSouvenirs:'ギフトとお土産',travelBlog:'旅行ブログ',dealsOffers:'お得な情報',transport:'交通',carRental:'レンタカー',workInLapland:'ラップランドで働く' },
+  es: { hotelDeals:'Ofertas de hoteles',staysCabins:'Alojamientos y cabañas',whereToStay:'Dónde alojarse',familyFriendly:'En familia',localFood:'Cocina local',fineDining:'Alta cocina',barsPubs:'Bares y pubs',activities:'Actividades',huskySafaris:'Safaris en husky',skiResorts:'Estaciones de esquí',snowmobileTours:'Tours en motonieve',spaWellness:'Spa y bienestar',nightlife:'Vida nocturna',natureParks:'Naturaleza y parques',travelGuide:'Guía de viaje',christmas:'Navidad en Laponia',giftsSouvenirs:'Regalos y recuerdos',travelBlog:'Blog de viajes',dealsOffers:'Ofertas',transport:'Transporte',carRental:'Alquiler de coches',workInLapland:'Trabajar en Laponia' },
+  'pt-BR': { hotelDeals:'Ofertas de hotéis',staysCabins:'Hospedagens e cabanas',whereToStay:'Onde ficar',familyFriendly:'Para famílias',localFood:'Cozinha local',fineDining:'Alta gastronomia',barsPubs:'Bares e pubs',activities:'Atividades',huskySafaris:'Safáris com huskies',skiResorts:'Estações de esqui',snowmobileTours:'Passeios de moto de neve',spaWellness:'Spa e bem-estar',nightlife:'Vida noturna',natureParks:'Natureza e parques',travelGuide:'Guia de viagem',christmas:'Natal na Lapônia',giftsSouvenirs:'Presentes e lembranças',travelBlog:'Blog de viagem',dealsOffers:'Ofertas',transport:'Transporte',carRental:'Aluguel de carros',workInLapland:'Trabalhar na Lapônia' },
+  'zh-CN': { hotelDeals:'飯店優惠',staysCabins:'住宿與小屋',whereToStay:'住宿選擇',familyFriendly:'親子遊',localFood:'當地美食',fineDining:'精緻餐飲',barsPubs:'酒吧',activities:'活動',huskySafaris:'哈士奇雪橇之旅',skiResorts:'滑雪勝地',snowmobileTours:'雪上摩托車之旅',spaWellness:'水療與養生',nightlife:'夜生活',natureParks:'自然與國家公園',travelGuide:'旅行指南',christmas:'拉普蘭聖誕',giftsSouvenirs:'禮物與紀念品',travelBlog:'旅行部落格',dealsOffers:'優惠',transport:'交通',carRental:'汽車租賃',workInLapland:'在拉普蘭工作' },
+  ko: { hotelDeals:'호텔 특가',staysCabins:'숙소와 캐빈',whereToStay:'숙소 찾기',familyFriendly:'가족 여행',localFood:'현지 음식',fineDining:'파인 다이닝',barsPubs:'바와 펍',activities:'액티비티',huskySafaris:'허스키 사파리',skiResorts:'스키 리조트',snowmobileTours:'스노모빌 투어',spaWellness:'스파와 웰니스',nightlife:'나이트라이프',natureParks:'자연과 국립공원',travelGuide:'여행 가이드',christmas:'라플란드의 크리스마스',giftsSouvenirs:'선물과 기념품',travelBlog:'여행 블로그',dealsOffers:'특가와 프로모션',transport:'교통',carRental:'렌터카',workInLapland:'라플란드에서 일하기' },
+  fr: { hotelDeals:'Offres hôtelières',staysCabins:'Séjours et chalets',whereToStay:'Où loger',familyFriendly:'En famille',localFood:'Cuisine locale',fineDining:'Gastronomie',barsPubs:'Bars et pubs',activities:'Activités',huskySafaris:'Safaris en huskies',skiResorts:'Stations de ski',snowmobileTours:'Sorties en motoneige',spaWellness:'Spa et bien-être',nightlife:'Vie nocturne',natureParks:'Nature et parcs',travelGuide:'Guide de voyage',christmas:'Noël en Laponie',giftsSouvenirs:'Cadeaux et souvenirs',travelBlog:'Blog de voyage',dealsOffers:'Offres et promotions',transport:'Transport',carRental:'Location de voiture',workInLapland:'Travailler en Laponie' },
+  it: { hotelDeals:'Offerte hotel',staysCabins:'Alloggi e chalet',whereToStay:'Dove dormire',familyFriendly:'In famiglia',localFood:'Cucina locale',fineDining:'Alta cucina',barsPubs:'Bar e pub',activities:'Attività',huskySafaris:'Safari con gli husky',skiResorts:'Stazioni sciistiche',snowmobileTours:'Tour in motoslitta',spaWellness:'Spa e benessere',nightlife:'Vita notturna',natureParks:'Natura e parchi',travelGuide:'Guida di viaggio',christmas:'Natale in Lapponia',giftsSouvenirs:'Regali e souvenir',travelBlog:'Blog di viaggio',dealsOffers:'Offerte e promozioni',transport:'Trasporti',carRental:'Autonoleggio',workInLapland:'Lavorare in Lapponia' },
+  nl: { hotelDeals:'Hoteldeals',staysCabins:'Verblijven en hutten',whereToStay:'Waar te verblijven',familyFriendly:'Gezinsvriendelijk',localFood:'Lokale keuken',fineDining:'Fine dining',barsPubs:'Bars en pubs',activities:'Activiteiten',huskySafaris:'Husky-safari\'s',skiResorts:'Skigebieden',snowmobileTours:'Sneeuwscootertochten',spaWellness:'Spa en wellness',nightlife:'Nachtleven',natureParks:'Natuur en parken',travelGuide:'Reisgids',christmas:'Kerstmis in Lapland',giftsSouvenirs:'Cadeaus en souvenirs',travelBlog:'Reisblog',dealsOffers:'Deals en aanbiedingen',transport:'Vervoer',carRental:'Autoverhuur',workInLapland:'Werken in Lapland' },
+  sv: { hotelDeals:'Hotellerbjudanden',staysCabins:'Boende & stugor',whereToStay:'Var du kan bo',familyFriendly:'Familjevänligt',localFood:'Lokal mat',fineDining:'Gourmetmat',barsPubs:'Barer & pubar',activities:'Aktiviteter',huskySafaris:'Huskysafari',skiResorts:'Skidorter',snowmobileTours:'Snöskotersafari',spaWellness:'Spa & wellness',nightlife:'Nattliv',natureParks:'Natur & parker',travelGuide:'Reseguide',christmas:'Jul i Lappland',giftsSouvenirs:'Presenter & souvenirer',travelBlog:'Reseblogg',dealsOffers:'Erbjudanden & rabatter',transport:'Transport',carRental:'Hyrbil',workInLapland:'Jobba i Lappland' },
 };
 
 // ─── 4 ecosystem sites added to the footer grid (kept in a separate map so the
 // typed BUILT_IN_SITE_LABELS above stays valid without touching all 11 lines) ──
 type ExtLabelsKey = 'luxuryVillas' | 'tours' | 'weddings' | 'store' | 'flights';
 const EXT_SITE_LABELS: Record<string, Record<ExtLabelsKey, string>> = {
-  en: { luxuryVillas:'Private villas', tours:'Guided tours', weddings:'Arctic weddings', store:'Lapland boutiques', flights:'Flights to Lapland' },
-  fi: { luxuryVillas:'Yksityishuvilat', tours:'Opastetut retket', weddings:'Arktiset häät', store:'Lappilaiset puodit', flights:'Lennot Lappiin' },
+  en: { luxuryVillas:'Private villas', tours:'Guided tours', weddings:'Arctic weddings', store:'Lapland shops', flights:'Flights to Lapland' },
+  fi: { luxuryVillas:'Yksityishuvilat', tours:'Opastetut retket', weddings:'Arktiset häät', store:'Lapin putiikit', flights:'Lennot Lappiin' },
   de: { luxuryVillas:'Private Villen', tours:'Geführte Touren', weddings:'Arktische Hochzeiten', store:'Lappland-Boutiquen', flights:'Flüge nach Lappland' },
   ja: { luxuryVillas:'プライベートヴィラ', tours:'ガイドツアー', weddings:'北極圏ウェディング', store:'ラップランドのお店', flights:'ラップランドへの航空券' },
   es: { luxuryVillas:'Villas privadas', tours:'Tours guiados', weddings:'Bodas árticas', store:'Tiendas de Laponia', flights:'Vuelos a Laponia' },
@@ -511,9 +511,9 @@ const LOCALE_SEGMENTS = new Set(
  * joka ei ole olemassa sivuna. Sama koskee kumppanien ja yrityspaketit.fi:n osoitteita.
  */
 const NETWORK_HOSTS = new Set([
-  'laplandvibes.com', 'laplandhoteldeals.com', 'laplandstays.com', 'laplandluxuryvillas.com',
+  'laplandvibes.com', 'laplandstays.com', 'laplandluxuryvillas.com',
   'stayinlapland.com', 'laplandkids.com', 'laplandfood.com', 'laplanddining.com',
-  'laplandbars.com', 'laplandactivities.fi', 'laplandtours.online', 'laplandhuskysafaris.com',
+  'laplandbars.com', 'laplandactivities.fi', 'laplandhuskysafaris.com',
   'laplandskiresorts.com', 'laplandsnowmobile.com', 'laplandwellness.com', 'laplandnightlife.com',
   'laplandnature.com', 'laplandvisit.com', 'laplandchristmas.com', 'laplandweddings.fi',
   'laplandgifts.com', 'laplandstore.fi', 'lapland.blog', 'laplanddeals.com',
@@ -578,7 +578,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'Lataa sovellus',
     networkBadge: 'Suomen Lapin verkosto',
     websiteBy: 'Sivuston toteutus: Yrityspaketit.fi',
-    groups: { stay: 'Majoitu', eatDrink: 'Syö & juo', do: 'Tee', explore: 'Tutustu', essentials: 'Käytännön asiat' },
+    groups: { stay: 'Majoitus', eatDrink: 'Syö ja juo', do: 'Tekemistä', explore: 'Tutustu', essentials: 'Käytännössä' },
     travelGuideKicker: 'Lapin matkaopas',
     pillars: { northernLights: 'Revontulet', huskySafaris: 'Huskysafarit', skiResorts: 'Hiihtokeskukset', whereToStay: 'Majoitus', thingsToDo: 'Tekemistä', natureParks: 'Luonto & puistot', destinations: 'Kohteet', categories: 'Kategoriat', snowmobileTours: 'Moottorikelkkasafarit', hotels: 'Hotellit', activities: 'Aktiviteetit', flights: 'Lennot', cars: 'Autot', packages: 'Matkapaketit', summer: 'Kesä', findJobs: 'Etsi töitä', seasonalWork: 'Sesonkityö', employers: 'Työnantajat', movingToFinland: 'Muutto Suomeen', workingConditions: 'Työehdot', livingInLapland: 'Elämä Lapissa' },
     about: { eyebrow: 'Tietoa LaplandVibes-verkostosta', body: 'Suomen Lapin matkaopas, revontulista keskiyön aurinkoon. Käsin valittuja kohteita, paikallista tietoa ja avoimet lähteet kaiken Arktis-matkasi suunnitteluun.', badge: 'Itsenäisesti ylläpidetty · lähteet näkyvillä' },
@@ -594,7 +594,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'App holen',
     networkBadge: 'Netzwerk Finnisch-Lappland',
     websiteBy: 'Website von Yrityspaketit.fi',
-    groups: { stay: 'Übernachten', eatDrink: 'Essen & Trinken', do: 'Erleben', explore: 'Entdecken', essentials: 'Praktisches' },
+    groups: { stay: 'Unterkunft', eatDrink: 'Essen & Trinken', do: 'Aktivitäten', explore: 'Entdecken', essentials: 'Wesentliches' },
     travelGuideKicker: 'Lappland-Reiseführer',
     pillars: { northernLights: 'Nordlichter', huskySafaris: 'Husky-Safaris', skiResorts: 'Skigebiete', whereToStay: 'Unterkünfte', thingsToDo: 'Aktivitäten', natureParks: 'Natur & Parks', destinations: 'Reiseziele', categories: 'Kategorien', snowmobileTours: 'Schneemobiltouren', hotels: 'Hotels', activities: 'Aktivitäten', flights: 'Flüge', cars: 'Mietwagen', packages: 'Pakete', summer: 'Sommer', findJobs: 'Stellen finden', seasonalWork: 'Saisonarbeit', employers: 'Arbeitgeber', movingToFinland: 'Umzug nach Finnland', workingConditions: 'Arbeitsbedingungen', livingInLapland: 'Leben in Lappland' },
     about: { eyebrow: 'Über LaplandVibes', body: 'Der Reiseführer für Finnisch-Lappland, von den Polarlichtern bis zur Mitternachtssonne. Handverlesene Erlebnisse, lokales Wissen und Quellen für Ihre Arktis-Reise.', badge: 'Unabhängig betrieben · Quellen sichtbar' },
@@ -610,7 +610,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'アプリを入手',
     networkBadge: 'フィンランド・ラップランド・ネットワーク',
     websiteBy: 'サイト制作：Yrityspaketit.fi',
-    groups: { stay: '泊まる', eatDrink: '食べる・飲む', do: '体験する', explore: '見る', essentials: '知っておくこと' },
+    groups: { stay: '宿泊', eatDrink: '食事 & ドリンク', do: '遊ぶ', explore: '探検', essentials: '基本情報' },
     travelGuideKicker: 'ラップランド旅行ガイド',
     pillars: { northernLights: 'オーロラ', huskySafaris: 'ハスキーサファリ', skiResorts: 'スキー場', whereToStay: '宿泊', thingsToDo: 'アクティビティ', natureParks: '自然と公園', destinations: '目的地', categories: 'カテゴリー', snowmobileTours: 'スノーモービルツアー', hotels: 'ホテル', activities: 'アクティビティ', flights: 'フライト', cars: 'レンタカー', packages: 'パッケージ', summer: '夏', findJobs: '求人を探す', seasonalWork: '季節雇用', employers: '雇用主向け', movingToFinland: 'フィンランドへの移住', workingConditions: '労働条件', livingInLapland: 'ラップランドでの暮らし' },
     about: { eyebrow: 'LaplandVibesについて', body: 'オーロラから白夜まで、フィンランド・ラップランドの決定版ガイド。厳選した体験と現地の知恵、出典を明記した情報で、北極圏の旅の計画を支えます。', badge: '独立運営 · 出典明記' },
@@ -626,7 +626,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'Descargar la app',
     networkBadge: 'Red de la Laponia finlandesa',
     websiteBy: 'Sitio web creado por Yrityspaketit.fi',
-    groups: { stay: 'Dónde dormir', eatDrink: 'Comer y beber', do: 'Hacer', explore: 'Explorar', essentials: 'Esenciales' },
+    groups: { stay: 'Alojarse', eatDrink: 'Comer y beber', do: 'Hacer', explore: 'Explorar', essentials: 'Imprescindibles' },
     travelGuideKicker: 'Guía de viaje de Laponia',
     pillars: { northernLights: 'Auroras boreales', huskySafaris: 'Safaris con huskies', skiResorts: 'Estaciones de esquí', whereToStay: 'Alojamiento', thingsToDo: 'Qué hacer', natureParks: 'Naturaleza y parques', destinations: 'Destinos', categories: 'Categorías', snowmobileTours: 'Tours en moto de nieve', hotels: 'Hoteles', activities: 'Actividades', flights: 'Vuelos', cars: 'Coches', packages: 'Paquetes', summer: 'Verano', findJobs: 'Buscar empleo', seasonalWork: 'Trabajo estacional', employers: 'Empleadores', movingToFinland: 'Mudarse a Finlandia', workingConditions: 'Condiciones laborales', livingInLapland: 'Vivir en Laponia' },
     about: { eyebrow: 'Sobre LaplandVibes', body: 'La guía definitiva de la Laponia finlandesa, desde las auroras hasta el sol de medianoche. Experiencias seleccionadas, consejos locales y fuentes citadas para planear su aventura ártica.', badge: 'Mantenido de forma independiente · fuentes citadas' },
@@ -642,7 +642,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'Baixar o app',
     networkBadge: 'Rede da Lapônia finlandesa',
     websiteBy: 'Site criado por Yrityspaketit.fi',
-    groups: { stay: 'Onde dormir', eatDrink: 'Comer e beber', do: 'Fazer', explore: 'Explorar', essentials: 'Essenciais' },
+    groups: { stay: 'Onde ficar', eatDrink: 'Comer e beber', do: 'O que fazer', explore: 'Explorar', essentials: 'Essenciais' },
     travelGuideKicker: 'Guia de viagem da Lapônia',
     pillars: { northernLights: 'Auroras boreais', huskySafaris: 'Safáris de husky', skiResorts: 'Estações de esqui', whereToStay: 'Onde ficar', thingsToDo: 'O que fazer', natureParks: 'Natureza e parques', destinations: 'Destinos', categories: 'Categorias', snowmobileTours: 'Passeios de moto de neve', hotels: 'Hotéis', activities: 'Atividades', flights: 'Voos', cars: 'Carros', packages: 'Pacotes', summer: 'Verão', findJobs: 'Buscar vagas', seasonalWork: 'Trabalho sazonal', employers: 'Empregadores', movingToFinland: 'Mudar-se para a Finlândia', workingConditions: 'Condições de trabalho', livingInLapland: 'Viver na Lapônia' },
     about: { eyebrow: 'Sobre o LaplandVibes', body: 'O guia definitivo da Lapônia finlandesa, das auroras boreais ao sol da meia-noite. Experiências selecionadas, dicas locais e fontes citadas para planejar sua viagem ao Ártico.', badge: 'Mantido de forma independente · fontes à vista' },
@@ -658,7 +658,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: '獲取應用',
     networkBadge: '芬蘭拉普蘭站點網路',
     websiteBy: '網站製作：Yrityspaketit.fi',
-    groups: { stay: '住', eatDrink: '吃喝', do: '玩', explore: '探索', essentials: '實用資訊' },
+    groups: { stay: '住宿', eatDrink: '美食與飲品', do: '遊玩', explore: '探索', essentials: '實用資訊' },
     travelGuideKicker: '拉普蘭旅遊指南',
     pillars: { northernLights: '北極光', huskySafaris: '哈士奇雪橇', skiResorts: '滑雪場', whereToStay: '住宿', thingsToDo: '玩樂', natureParks: '自然與公園', destinations: '目的地', categories: '分類', snowmobileTours: '雪上摩托車之旅', hotels: '飯店', activities: '活動', flights: '航班', cars: '租車', packages: '套裝行程', summer: '夏季', findJobs: '查找工作', seasonalWork: '季節性工作', employers: '僱主', movingToFinland: '移居芬蘭', workingConditions: '工作條件', livingInLapland: '拉普蘭生活' },
     about: { eyebrow: '關於 LaplandVibes', body: '從北極光到午夜陽光，芬蘭拉普蘭的權威指南。精選體驗、本地建議與註明來源的資訊，助您規劃北極之旅。', badge: '獨立營運 · 來源公開' },
@@ -674,7 +674,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: '앱 받기',
     networkBadge: '핀란드 라플란드 네트워크',
     websiteBy: '웹사이트 제작: Yrityspaketit.fi',
-    groups: { stay: '숙박', eatDrink: '음식과 음료', do: '체험', explore: '둘러보기', essentials: '필수 정보' },
+    groups: { stay: '숙박', eatDrink: '식음료', do: '체험', explore: '탐험', essentials: '필수 정보' },
     travelGuideKicker: '라플란드 여행 가이드',
     pillars: { northernLights: '오로라', huskySafaris: '허스키 사파리', skiResorts: '스키장', whereToStay: '숙소', thingsToDo: '즐길 거리', natureParks: '자연과 공원', destinations: '목적지', categories: '카테고리', snowmobileTours: '스노우모빌 투어', hotels: '호텔', activities: '액티비티', flights: '항공', cars: '렌터카', packages: '패키지', summer: '여름', findJobs: '일자리 찾기', seasonalWork: '계절 노동', employers: '고용주', movingToFinland: '핀란드 이주', workingConditions: '근로 조건', livingInLapland: '라플란드 생활' },
     about: { eyebrow: 'LaplandVibes 소개', body: '오로라부터 백야까지, 핀란드 라플란드의 결정판 가이드. 엄선한 경험과 현지의 조언, 출처를 밝힌 정보로 북극 여행 계획을 돕습니다.', badge: '독립 운영 · 출처 명시' },
@@ -690,7 +690,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: "Obtenir l'app",
     networkBadge: 'Réseau Laponie finlandaise',
     websiteBy: 'Site réalisé par Yrityspaketit.fi',
-    groups: { stay: 'Où dormir', eatDrink: 'Manger & boire', do: 'À faire', explore: 'Explorer', essentials: 'L\'essentiel' },
+    groups: { stay: 'Se loger', eatDrink: 'Manger et boire', do: 'Faire', explore: 'Explorer', essentials: 'Essentiels' },
     travelGuideKicker: 'Guide de voyage Laponie',
     pillars: { northernLights: 'Aurores boréales', huskySafaris: 'Safaris en traîneau à chiens', skiResorts: 'Stations de ski', whereToStay: 'Hébergement', thingsToDo: 'Activités', natureParks: 'Nature et parcs', destinations: 'Destinations', categories: 'Catégories', snowmobileTours: 'Excursions en motoneige', hotels: 'Hôtels', activities: 'Activités', flights: 'Vols', cars: 'Location de voitures', packages: 'Forfaits', summer: 'Été', findJobs: 'Trouver un emploi', seasonalWork: 'Travail saisonnier', employers: 'Employeurs', movingToFinland: 'S\'installer en Finlande', workingConditions: 'Conditions de travail', livingInLapland: 'Vivre en Laponie' },
     about: { eyebrow: 'À propos de LaplandVibes', body: 'Le guide de référence pour la Laponie finlandaise, des aurores boréales au soleil de minuit. Expériences sélectionnées, conseils locaux et tout pour préparer votre voyage en Arctique.', badge: 'Géré indépendamment · sources citées' },
@@ -706,7 +706,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: "Scarica l'app",
     networkBadge: 'Rete della Lapponia finlandese',
     websiteBy: 'Sito realizzato da Yrityspaketit.fi',
-    groups: { stay: 'Dove dormire', eatDrink: 'Mangiare e bere', do: 'Da fare', explore: 'Esplorare', essentials: 'Informazioni utili' },
+    groups: { stay: 'Dormire', eatDrink: 'Mangiare e bere', do: 'Fare', explore: 'Esplorare', essentials: 'Essenziali' },
     travelGuideKicker: 'Guida di viaggio Lapponia',
     pillars: { northernLights: 'Aurora boreale', huskySafaris: 'Safari con husky', skiResorts: 'Stazioni sciistiche', whereToStay: 'Alloggi', thingsToDo: 'Cose da fare', natureParks: 'Natura e parchi', destinations: 'Destinazioni', categories: 'Categorie', snowmobileTours: 'Tour in motoslitta', hotels: 'Hotel', activities: 'Attività', flights: 'Voli', cars: 'Autonoleggio', packages: 'Pacchetti', summer: 'Estate', findJobs: 'Cerca lavoro', seasonalWork: 'Lavoro stagionale', employers: 'Datori di lavoro', movingToFinland: 'Trasferirsi in Finlandia', workingConditions: 'Condizioni di lavoro', livingInLapland: 'Vivere in Lapponia' },
     about: { eyebrow: 'Su LaplandVibes', body: 'La guida definitiva alla Lapponia finlandese, dalle aurore boreali al sole di mezzanotte. Esperienze selezionate, consigli locali e fonti citate per pianificare il Suo viaggio nell\'Artico.', badge: 'Gestita in modo indipendente · fonti citate' },
@@ -722,7 +722,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'Download de app',
     networkBadge: 'Netwerk Fins Lapland',
     websiteBy: 'Website door Yrityspaketit.fi',
-    groups: { stay: 'Verblijf', eatDrink: 'Eten & drinken', do: 'Beleven', explore: 'Ontdekken', essentials: 'Praktisch' },
+    groups: { stay: 'Overnachten', eatDrink: 'Eten en drinken', do: 'Doen', explore: 'Verkennen', essentials: 'Essentieel' },
     travelGuideKicker: 'Lapland-reisgids',
     pillars: { northernLights: 'Noorderlicht', huskySafaris: "Huskysafari's", skiResorts: 'Skigebieden', whereToStay: 'Overnachten', thingsToDo: 'Activiteiten', natureParks: 'Natuur en parken', destinations: 'Bestemmingen', categories: 'Categorieën', snowmobileTours: 'Sneeuwscootertochten', hotels: 'Hotels', activities: 'Activiteiten', flights: 'Vluchten', cars: 'Autoverhuur', packages: 'Pakketten', summer: 'Zomer', findJobs: 'Vacatures', seasonalWork: 'Seizoenswerk', employers: 'Werkgevers', movingToFinland: 'Verhuizen naar Finland', workingConditions: 'Arbeidsvoorwaarden', livingInLapland: 'Wonen in Lapland' },
     about: { eyebrow: 'Over LaplandVibes', body: 'De definitieve gids voor Fins Lapland, van het noorderlicht tot de middernachtzon. Geselecteerde ervaringen, lokale tips en duidelijke bronnen om uw arctische reis te plannen.', badge: 'Onafhankelijk beheerd · bronnen zichtbaar' },
@@ -738,7 +738,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'Hämta appen',
     networkBadge: 'Nätverket för finska Lappland',
     websiteBy: 'Webbplats av Yrityspaketit.fi',
-    groups: { stay: 'Bo', eatDrink: 'Ät & drick', do: 'Gör', explore: 'Upptäck', essentials: 'Praktiskt' },
+    groups: { stay: 'Boende', eatDrink: 'Mat & dryck', do: 'Göra', explore: 'Utforska', essentials: 'Praktiskt' },
     travelGuideKicker: 'Lapplands reseguide',
     pillars: { northernLights: 'Norrsken', huskySafaris: 'Huskysafarier', skiResorts: 'Skidorter', whereToStay: 'Boende', thingsToDo: 'Att göra', natureParks: 'Natur och parker', destinations: 'Resmål', categories: 'Kategorier', snowmobileTours: 'Snöskotersafarier', hotels: 'Hotell', activities: 'Aktiviteter', flights: 'Flyg', cars: 'Bilar', packages: 'Paket', summer: 'Sommar', findJobs: 'Hitta jobb', seasonalWork: 'Säsongsarbete', employers: 'Arbetsgivare', movingToFinland: 'Flytta till Finland', workingConditions: 'Arbetsvillkor', livingInLapland: 'Bo i Lappland' },
     about: { eyebrow: 'Om LaplandVibes', body: 'Reseguiden till finska Lappland, från norrsken till midnattssol. Handplockade upplevelser, lokal kunskap och tydliga källor för att planera din arktiska resa.', badge: 'Oberoende drivet · källor redovisade' },
@@ -871,7 +871,6 @@ function buildSiteGroups(d: typeof DEFAULT_DICT) {
     {
       title: d.groups.stay,
       links: [
-        { name: s.hotelDeals, url: 'https://laplandhoteldeals.com' },
         { name: s.staysCabins, url: 'https://laplandstays.com' },
         { name: s.luxuryVillas, url: 'https://laplandluxuryvillas.com' },
         { name: s.whereToStay, url: 'https://stayinlapland.com' },
@@ -891,7 +890,6 @@ function buildSiteGroups(d: typeof DEFAULT_DICT) {
       title: d.groups.do,
       links: [
         { name: s.activities, url: 'https://laplandactivities.fi' },
-        { name: s.tours, url: 'https://laplandtours.online' },
         { name: s.huskySafaris, url: 'https://laplandhuskysafaris.com' },
         { name: s.skiResorts, url: 'https://laplandskiresorts.com' },
         { name: s.snowmobileTours, url: 'https://laplandsnowmobile.com' },
@@ -956,9 +954,8 @@ export const HAHMOT: Record<string, { error: string; partner: string; press: str
 const LVF_TYYLI = `
 @font-face{font-family:"Schibsted Grotesk";font-weight:400 900;font-display:swap;src:url(/fonts/SchibstedGrotesk-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Schibsted Grotesk";font-weight:400 900;font-display:swap;src:url(/fonts/SchibstedGrotesk-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
-:where(.lvf){--lvf-reuna:16px;--lvf-max:1472px;font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+:where(.lvf){--lvf-reuna:16px;--lvf-max:var(--ev-max,1472px);font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
 @media (min-width:640px){:where(.lvf){--lvf-reuna:32px}}
-@media (min-width:1720px) and (max-width:2079.98px){:where(.lvf){--lvf-max:1280px}}
 .lvf{position:relative}
 .lvf *,.lvf *::before,.lvf *::after{box-sizing:border-box}
 /* Nollaukset vain alaosan omiin osiin: yhteydenottoikkuna (ContactModal) on saman <footer>in sisällä ja pitää omat tyylinsä. */
@@ -972,6 +969,9 @@ const LVF_TYYLI = `
 .lvf-sini :is(a,button):focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
 .lvf-val :is(a,button):focus-visible{outline:3px solid #DB2777;outline-offset:3px;border-radius:6px}
 .lvf-yla{padding-top:14px;padding-bottom:20px}
+.lvf:lang(ja){line-break:strict;word-break:auto-phrase}
+@media (min-width:768px) and (max-width:799.98px){.lvf:lang(ja){word-break:normal}}
+.lvf:lang(ko){word-break:keep-all;overflow-wrap:break-word}
 .lvf-logo{display:block;width:300px;max-width:100%;height:auto}
 .lvf-esittely{margin-top:14px!important;max-width:34ch;font-size:17px;line-height:1.45;color:#E3ECF8;text-wrap:pretty}
 .lvf .lvf-app{display:inline-flex;align-items:center;justify-content:center;min-height:50px;margin-top:18px;padding:8px 24px;border-radius:999px;background:#DB2777;color:#fff;font-weight:700;transition:background .15s}
@@ -1120,11 +1120,19 @@ interface SharedFooterProps {
 
 // In-page contact form modal. Replaces the old mailto: links (which opened the
 // OS "choose an app" dialog). Posts to the hub send-contact-email edge function.
+/**
+ * Kesken jäänyt viesti säilyy (25.12.2026). Ikkuna sulkeutuu ohi painamalla, Escillä ja ruksista, ja ennen kirjoitettu
+ * teksti katosi samalla. Nyt se odottaa samassa aiheessa, kun ikkuna avataan uudelleen, myös toisella sivulla.
+ * Vain muistissa, ei evästettä eikä selaimen tallennustilaa: sivun lataus tai välilehden sulkeminen tyhjentää sen, ja
+ * lähetetty viesti poistaa luonnoksensa. `subject` on null, kun lukija ei ole muuttanut valmista aihetta.
+ */
+const contactDrafts: Partial<Record<ContactKind, { name: string; email: string; subject: string | null; message: string }>> = {};
+
 function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; title: string; c: ContactFormCopy; lang: string; onClose: () => void }) {
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [subject, setSubject] = useState(c.subj[kind]);
-  const [message, setMessage] = useState('');
+  const [name, setName] = useState(contactDrafts[kind]?.name ?? '');
+  const [email, setEmail] = useState(contactDrafts[kind]?.email ?? '');
+  const [subject, setSubject] = useState(contactDrafts[kind]?.subject ?? c.subj[kind]);
+  const [message, setMessage] = useState(contactDrafts[kind]?.message ?? '');
   const [website, setWebsite] = useState(''); // honeypot, humans leave blank
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [err, setErr] = useState('');
@@ -1134,6 +1142,11 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
   const funnelData = { kind };
   const startTracked = useRef(false);
   useEffect(() => { track('contact_view', { kind }); }, [kind]);
+  const ownSubject = subject === c.subj[kind] ? null : subject;
+  useEffect(() => {
+    if (status === 'success' || !(name || email || message || ownSubject)) delete contactDrafts[kind];
+    else contactDrafts[kind] = { name, email, subject: ownSubject, message };
+  }, [kind, name, email, ownSubject, message, status]);
   const trackStart = () => {
     verify.start();
     if (startTracked.current) return;
@@ -1206,7 +1219,7 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
     }
   }
 
-  const inputStyle: React.CSSProperties = { width: '100%', padding: '10px 12px', borderRadius: 8, border: '1.5px solid rgba(0,47,108,0.25)', fontSize: 14, color: '#1f2937', background: '#fff', outline: 'none' };
+  const inputStyle: React.CSSProperties = { width: '100%', padding: '10px 12px', borderRadius: 8, border: '1.5px solid rgba(0,47,108,0.25)', fontSize: 16 /* alle 16 px saa iPhonen zoomaamaan sivun */, color: '#1f2937', background: '#fff', outline: 'none' };
   const labelStyle: React.CSSProperties = { fontSize: 12, fontWeight: 600, color: BLUE, marginBottom: 4, display: 'block' };
 
   return (
@@ -1259,7 +1272,7 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
               />
               <div ref={verify.ref} />
               {verify.failed && <TurnstileFallback lang={lang} form="contact" subject={subject.trim()} body={message.trim()} />}
-              {status === 'error' && <p style={{ color: '#dc2626', fontSize: 13, marginBottom: 12 }}>{err}</p>}
+              {status === 'error' && <p role="alert" style={{ color: '#B91C1C', fontSize: 15, lineHeight: 1.45, marginBottom: 12 }}>{err}</p>}
               <button
                 type="submit" disabled={status === 'sending'}
                 style={{ width: '100%', background: status === 'sending' ? PINK_FILL_HOVER : PINK_FILL, color: '#fff', border: 'none', borderRadius: 999, padding: '13px', fontSize: 14, fontWeight: 700, cursor: status === 'sending' ? 'wait' : 'pointer', minHeight: 48 }}

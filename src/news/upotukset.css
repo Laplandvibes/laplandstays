@@ -39,7 +39,10 @@
 @media (min-width: 1280px) {
   .nwa.nwa > .nwa-sailio { box-sizing: border-box; width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; }
   .nwa.nwa .nwa-palstat { grid-template-columns: minmax(0, 880px) minmax(280px, 1fr); }
+  .nw > .nwa.nwa + .nw-morepages > .nw-wrap { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; }
 }
+/* Sivulinkkien pohja liukuu alaosan aallon taustaan, joten sivun loppuun ei jää terävää reunaa. */
+.nw > .nwa.nwa + .nw-morepages { background: linear-gradient(180deg, #EDF3FB 0, var(--ev-lumi) 82%); }
 @media (min-width: 1600px) { .nwa.nwl .nw-grid.nw-grid-2 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 /* Jutun yläkuva ei täytä koko näyttöä leveällä ruudulla. */
 @media (min-width: 1600px) { .nwa.nwa > .nwa-sailio > .nwa-kuva img, .nwa.nwa > .nwa-sailio figure.nwa-kuva:not(.nwa-kuva--tekstissa) img { aspect-ratio: auto; height: 620px; } }

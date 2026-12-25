@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'Glasiglus und Polarlicht-Hütten gibt es nur in begrenzter Zahl, und die Wochen um Weihnachten, Neujahr und die Winterferien sind zuerst ausgebucht. Sehen Sie sich jetzt die freien Termine an.',
     primaryCta: 'Preise & Verfügbarkeit ansehen',
     secondaryCta: 'Mit Levi beginnen',
-    bestTimeLabel: 'Hütten für die Winterferien werden im Schnitt vier Monate im Voraus gebucht',
+    bestTimeLabel: 'Hütten für die Winterferien werden im Schnitt vier Monate im Voraus gebucht.',
     statsLabel: '7 Reiseziele · über 12 bekannte Unterkünfte',
     trust: [
       { title: 'Der Preis für Ihre Daten', body: 'Sie sehen immer den Preis des Buchungsdienstes für Ihre gewählten Daten. Wir nennen hier keine Preise, die schnell veralten.' },

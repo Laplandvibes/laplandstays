@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'Igloo di vetro e chalet aurora sono in numero limitato, e le settimane di Natale, Capodanno e delle vacanze scolastiche invernali si riempiono per prime. Controlli ora le date libere.',
     primaryCta: 'Vedi prezzi e disponibilità',
     secondaryCta: 'Cominciare da Levi',
-    bestTimeLabel: 'Gli chalet per le vacanze scolastiche invernali si prenotano in media quattro mesi prima',
+    bestTimeLabel: 'Gli chalet per le vacanze scolastiche invernali si prenotano in media quattro mesi prima.',
     statsLabel: '7 mete · oltre 12 strutture citate',
     trust: [
       { title: 'Il prezzo per le sue date', body: 'Vede sempre il prezzo del servizio di prenotazione per le date scelte. Qui non pubblichiamo tariffe che invecchiano.' },

@@ -1,29 +1,29 @@
 import type { Copy } from './PropertyTypes.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'La collezione',
+    eyebrow: 'Tipi di alloggio',
     h2: 'Quattro tipi di alloggio in Lapponia',
-    lead: "Igloo di vetro, chalet aurora, chalet sulle piste o lodge di design in mezzo alla natura, scelga la notte che è venuto a cercare. Prezzi aggiornati e disponibilità per le Sue date arrivano direttamente dai nostri partner di prenotazione.",
+    lead: "Un igloo di vetro, uno chalet sul lago, un appartamento sulle piste o una casa sull'albero? Scelga il tipo di notte che desidera. Prezzi e date libere li vede sul sito del nostro partner di prenotazione.",
     checkAvailability: 'Verifica disponibilità',
     types: [
       {
         title: 'Igloo di vetro & chalet aurora',
         short: "Si addormenti sotto l'aurora boreale.",
-        body: "L'igloo di vetro della Lapponia nella sua forma più pura, stanze con tetto in vetro a Kakslauttanen, Levin Iglut, Star Arctic e Aurora Village, costruite per chi insegue le previsioni dell'aurora.",
+        body: "Camere con tetto di vetro, dove si vede il cielo dal letto. Si trovano a Kakslauttanen, Levin Iglut, Star Arctic e Aurora Village.",
       },
       {
         title: "Chalet aurora sul lago",
-        short: 'Sauna, lago ghiacciato, silenzio.',
-        body: "Classici soggiorni in chalet della Lapponia, case in legno in riva al lago con sauna privata, pineta davanti alla porta e vista libera sull'aurora sopra le acque artiche immobili.",
+        short: 'Sauna, lago ghiacciato e silenzio.',
+        body: "Uno chalet in tronchi tradizionale con sauna privata e la riva proprio davanti alla porta. La vista sul lago arriva lontano, quindi si vede molto cielo.",
       },
       {
         title: 'Chalet sulle piste & hotel di Lapponia',
-        short: 'Si svegli sulla pista.',
+        short: 'Si svegli a bordo pista.',
         body: 'Chalet e appartamenti nelle stazioni sciistiche di Levi, Ylläs e Pyhä. Da alcuni si arriva in pista con gli sci ai piedi, e i ristoranti sono vicini.',
       },
       {
         title: 'Case sull\'albero artiche & lodge di design',
-        short: 'Lusso silenzioso nella natura.',
+        short: 'Una bella camera in mezzo al bosco.',
         body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka e Wilderness Hotel Nellim sono progettati intorno al paesaggio. Tanto legno, grandi finestre e bosco tutto intorno.',
       },
     ],

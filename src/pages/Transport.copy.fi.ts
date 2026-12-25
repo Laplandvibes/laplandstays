@@ -48,7 +48,7 @@ const copy: PageCopy = {
       'Haluat ajaa selkeän taivaan perässä revontulia katsomaan',
     ],
     compareHelsinki: 'Vertaa hintoja Helsingistä',
-    noTitle: 'Pärjäät ilman autoa, jos',
+    noTitle: 'Jätä auto vuokraamatta, jos',
     noList: [
       'Yövyt Levin kylässä, jossa kaikki on kävelymatkan päässä ja safarit hakevat ovelta',
       'Hotelli järjestää kuljetuksen lentokentältä, kysy sitä varatessasi',

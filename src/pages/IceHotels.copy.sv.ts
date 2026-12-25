@@ -27,7 +27,7 @@ const sv: IceHotelsCopy = {
   h1: 'Ishotell i Finland',
   lead:
     'Vintern 2026–27 finns det tre ställen i finska Lappland där du kan sova i ett rum byggt av snö: Arctic SnowHotel nära Rovaniemi, SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL i Jukkasjärvi, ligger i Sverige. Här får du veta vad som ingår i en natt på varje ställe och var du kan göra ett besök utan att övernatta.',
-  heroAlt: 'En svit av snö på Arctic SnowHotel nära Rovaniemi: en säng med pälsfällar bland isskulpturer och en fågel med utbredda vingar utskuren i snöväggen',
+  heroAlt: 'En snösvit på Arctic SnowHotel nära Rovaniemi, med klara ispelare under snövalv, en säng med pälsfällar bakom dem och en renfäll i förgrunden',
 
   staysEyebrow: 'Snöhotell i Lappland',
   staysH2: 'Här kan du sova i snö',
@@ -57,7 +57,7 @@ const sv: IceHotelsCopy = {
     facts: [
       'Öppet från den 25 december 2026 till den 4 april 2027, varje dag kl. 10.00–22.00.',
       'Har byggts upp från grunden av snö och naturis varje år sedan 2001. Temat för vintern 2026–27 är Ice Age, efter filmserien.',
-      'Övernattning finns bara i en enda lyxig issvit för två, som säljs som ett paket med guidad tur, middag i isrestaurangen, en kåta med bastu och badtunna samt frukost i en varm restaurang. Sviten bokas hos SnowVillage via e-post, och sidan om den beskriver fortfarande vintern 2025–26.',
+      'Övernattning finns bara i en enda snösvit för två, som säljs som ett paket med guidad tur, middag i isrestaurangen, en kåta med bastu och badtunna samt frukost i en varm restaurang. Sviten bokas hos SnowVillage via e-post, och sidan om den beskriver fortfarande vintern 2025–26.',
       'Under öppettiderna går det buss varje dag från Levi och Ylläs.',
     ],
   },
@@ -75,7 +75,7 @@ const sv: IceHotelsCopy = {
   nightEyebrow: 'Innan du bokar',
   nightH2: 'Så är det att sova i snö',
   night: [
-    { title: 'Under noll hela natten', body: 'På Arctic SnowHotel ligger rummet mellan 0 och −5 °C hela natten, och på Lucky Ranch är det alltid under 0 °C. Kylan är själva poängen: ett uppvärmt rum är en glasigloo, inte ett snöhotell.' },
+    { title: 'Under noll hela natten', body: 'På Arctic SnowHotel är det mellan 0 och −5 °C i rummet hela natten, och på Lucky Ranch är det alltid under 0 °C. Kylan hör till. Vill du ha ett uppvärmt rum väljer du en glasigloo.' },
     { title: 'Sovsäcken håller dig varm', body: 'Arctic SnowHotel ger dig sovsäckar gjorda för extrem kyla, och Lucky Ranch varma sovsäckar och värmeflaskor. Du behöver inte ta med någon egen.' },
     { title: 'Ett varmt rum alldeles intill', body: 'Arctic SnowHotel har den varma Snowhotel Lounge och en bastu, Lucky Ranch ett varmt basläger bredvid igloorna. Blir natten för kall har du någonstans att ta vägen.' },
     { title: 'Barn', body: 'Arctic SnowHotel avråder från en natt i snörummen för barn under 5 år. Lucky Ranch rekommenderar sina igloor för friska vuxna och barn. SnowVillage anger ingen åldersgräns, så fråga innan du bokar.' },
@@ -91,7 +91,7 @@ const sv: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, 26 km från centrum',
       season: '15 december – 31 mars, varje dag kl. 10.00–20.00',
-      what: 'Dagsbiljett till snö- och iskonsten, iskapellet, isrestaurangen och isbaren; en guidad tur på 45 minuter är ett tillval.',
+      what: 'Dagsbiljett till snö- och iskonsten, iskapellet, isrestaurangen och isbaren. Du kan lägga till en guidad tur på 45 minuter.',
     },
     {
       name: 'Lapland Hotels SnowVillage',

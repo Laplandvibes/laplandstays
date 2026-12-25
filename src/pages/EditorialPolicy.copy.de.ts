@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "Wofür sie verwendet wird",
     "reviewerEyebrow": "Wer das pflegt",
     "reviewerH2": "Hinter LaplandStays",
-    "reviewerRole": "Redakteur · Betreiber · LaPeso Oy",
+    "reviewerRole": "Redakteur und Herausgeber, LaPeso Oy",
     "reviewerBody1": "Vesa Pesola ist Gründer von LaPeso Oy und verantwortet die Inhalte von LaplandStays und der anderen Seiten im Netzwerk LaplandVibes. Fragen, Partneranfragen und Korrekturen senden Sie bitte an",
     "reviewerBody2": "wir antworten meist am selben Tag.",
     "corrEyebrow": "Wenn etwas falsch ist",

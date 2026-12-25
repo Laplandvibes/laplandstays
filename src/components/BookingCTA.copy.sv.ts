@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'Antalet glasigloor och norrskensstugor är begränsat, och veckorna kring jul, nyår och sportloven fylls först. Kolla lediga datum nu.',
     primaryCta: 'Se priser och tillgänglighet',
     secondaryCta: 'Börja med Levi',
-    bestTimeLabel: 'Stugor till sportloven bokas i snitt fyra månader i förväg',
+    bestTimeLabel: 'Stugor till sportloven bokas i snitt fyra månader i förväg.',
     statsLabel: '7 resmål · över 12 kända boenden',
     trust: [
       { title: 'Priset för dina datum', body: 'Du ser alltid bokningstjänstens pris för de datum du väljer. Vi skriver inga priser här som blir gamla.' },

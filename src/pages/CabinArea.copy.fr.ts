@@ -48,7 +48,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets et maisons de vacances à Saariselkä. Chalets en rondins et appartements autour du village et vers Kakslauttanen, avec capacité, chambres et surface.',
       },
       h1: 'Chalets à Saariselkä',
-      intro: 'Lomarengas propose {count} chalets à louer autour de Saariselkä et du Kaunispää, en bordure du parc national Urho Kekkonen. C’est la plus septentrionale des quatre grandes stations de ski, et donc celle où les nuits d’aurores boréales sont les plus sombres. Chaque fiche indique le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {count} chalets à louer autour de Saariselkä et du Kaunispää, en bordure du parc national Urho Kekkonen. C’est la plus septentrionale des quatre stations de ski, et donc celle où les nuits d’hiver sont les plus sombres. Chaque fiche indique le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Saariselkä et alentours',
         nearNote: 'Chalets dans le village de Saariselkä et dans un rayon de 10 km alentour.',
@@ -220,7 +220,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Photos et informations issues des données produits de Lomarengas. Le prix et les semaines libres figurent sur le site de Lomarengas, où se fait la réservation. Lomarengas n’est disponible qu’en finnois et en anglais ; les liens ouvrent la version anglaise.',
   distance: 'à environ {km} km {from}',
   distanceUnder1: 'à moins de 1 km {from}',
-  distanceNote: 'Les distances sont mesurées à vol d’oiseau, de l’emplacement du chalet (tel qu’indiqué sur sa page Lomarengas) jusqu’au point de référence le plus proche (village, centre-ville ou station), puis arrondies au kilomètre ; par la route, le trajet est plus long.',
+  distanceNote: 'Les distances sont mesurées à vol d’oiseau, de l’emplacement du chalet (tel qu’indiqué sur sa page Lomarengas) jusqu’au point de référence le plus proche (village, centre-ville ou station), puis arrondies au kilomètre. Par la route, le trajet est plus long.',
   otherAreasH2: 'Chalets dans d’autres destinations',
   destinationLink: 'Hôtels, igloos et guide',
   breadcrumbHome: 'Accueil',

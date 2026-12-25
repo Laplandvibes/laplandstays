@@ -25,7 +25,7 @@ const nl: IceHotelsCopy = {
   h1: 'IJshotels in Fins Lapland',
   lead:
     'In de winter van 2026–27 zijn er in Fins Lapland drie plekken waar u in een kamer van sneeuw kunt slapen: Arctic SnowHotel bij Rovaniemi, SnowVillage bij Ylläs en de sneeuwiglo’s van Lucky Ranch bij Pyhä. Het bekendste ijshotel, het ICEHOTEL, staat in Zweden. Op deze pagina leest u wat er bij elke overnachting hoort en waar u een kijkje kunt nemen zonder er te slapen.',
-  heroAlt: 'Een sneeuwsuite in Arctic SnowHotel bij Rovaniemi: een bed met vachten tussen ijssculpturen en een vogel met gespreide vleugels die in de sneeuwwand is uitgesneden',
+  heroAlt: 'Een sneeuwsuite in Arctic SnowHotel bij Rovaniemi, met heldere ijspilaren onder sneeuwbogen, daarachter een bed met vachten en ervoor een rendiervel',
 
   staysEyebrow: 'Sneeuwhotels in Lapland',
   staysH2: 'Waar u in de sneeuw kunt slapen',
@@ -55,7 +55,7 @@ const nl: IceHotelsCopy = {
     facts: [
       'Open van 25 december 2026 tot 4 april 2027, dagelijks 10.00–22.00 uur.',
       'Sinds 2001 elk jaar helemaal opnieuw gebouwd van sneeuw en natuurijs. Het thema voor de winter van 2026–27 is Ice Age, naar de filmreeks.',
-      'Overnachten kan alleen in één luxe ijssuite voor twee personen, verkocht als pakket met een rondleiding, een diner in het ijsrestaurant, een kotahut met sauna en hottub, en een ontbijt in een warm restaurant. De suite boekt u per e-mail bij SnowVillage, en de pagina erover beschrijft nog de winter van 2025–26.',
+      'Overnachten kan alleen in één sneeuwsuite voor twee personen, verkocht als pakket met een rondleiding, een diner in het ijsrestaurant, een kotahut met sauna en hottub, en een ontbijt in een warm restaurant. De suite boekt u per e-mail bij SnowVillage, en de pagina erover beschrijft nog de winter van 2025–26.',
       'Tijdens de openingstijden rijdt er dagelijks een bus vanuit Levi en Ylläs.',
     ],
   },
@@ -73,7 +73,7 @@ const nl: IceHotelsCopy = {
   nightEyebrow: 'Voordat u boekt',
   nightH2: 'Zo is een nacht in de sneeuw',
   night: [
-    { title: 'Het blijft onder nul', body: 'Bij Arctic SnowHotel is het in de kamer de hele nacht tussen 0 en −5 °C; bij Lucky Ranch altijd onder 0 °C. Die kou is juist de bedoeling: een verwarmde kamer is een glazen iglo, geen sneeuwhotel.' },
+    { title: 'Het blijft onder nul', body: 'Bij Arctic SnowHotel is het in de kamer de hele nacht tussen 0 en −5 °C, en bij Lucky Ranch is het altijd onder 0 °C. De kou hoort erbij. Wilt u een verwarmde kamer, kies dan een glazen iglo.' },
     { title: 'De slaapzak doet het werk', body: 'Arctic SnowHotel stelt slaapzakken voor extreme kou ter beschikking, Lucky Ranch warme slaapzakken en warmwaterkruiken. U hoeft er zelf geen mee te nemen.' },
     { title: 'Een warme ruimte vlakbij', body: 'Arctic SnowHotel heeft de warme Snowhotel Lounge en een sauna, Lucky Ranch een warm basiskamp naast de iglo’s. Wordt het ’s nachts te koud, dan kunt u ergens terecht.' },
     { title: 'Kinderen', body: 'Arctic SnowHotel raadt een nacht in de sneeuwkamers af voor kinderen onder de 5 jaar. Lucky Ranch raadt zijn iglo’s aan voor gezonde volwassenen en kinderen. SnowVillage noemt geen leeftijdsgrens, dus vraag ernaar voordat u boekt.' },
@@ -89,7 +89,7 @@ const nl: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, 26 km van het centrum',
       season: '15 december – 31 maart, dagelijks 10.00–20.00 uur',
-      what: 'Dagticket voor de sneeuw- en ijskunst, de ijskapel, het ijsrestaurant en de ijsbar; een rondleiding van 45 minuten kunt u erbij boeken.',
+      what: 'Dagticket voor de sneeuw- en ijskunst, de ijskapel, het ijsrestaurant en de ijsbar. Een rondleiding van 45 minuten kunt u erbij boeken.',
     },
     {
       name: 'Lapland Hotels SnowVillage',

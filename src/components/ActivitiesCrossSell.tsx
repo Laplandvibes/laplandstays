@@ -24,16 +24,16 @@ import { sido } from './osat/apu'
 const L: Record<Lang, { heading: string; blurb: string; cta: string }> = {
   'en':    { heading: 'Things to do near your stay', blurb: 'Husky safaris, aurora trips and snowmobile tours from local companies.', cta: 'Browse activities' },
   'fi':    { heading: 'Tekemistä majoituksesi lähellä', blurb: 'Huskysafarit, revontuliretket ja moottorikelkkasafarit paikallisilta yrityksiltä.', cta: 'Selaa aktiviteetteja' },
-  'de':    { heading: 'Aktivitäten in der Nähe Ihrer Unterkunft', blurb: 'Husky-Safaris, Polarlichtjagden und Schneemobiltouren. Buchen Sie top bewertete Lappland-Erlebnisse bei zuverlässigen lokalen Anbietern.', cta: 'Aktivitäten entdecken' },
-  'ja':    { heading: '宿泊先周辺のアクティビティ', blurb: 'ハスキーサファリ、オーロラ鑑賞、スノーモービルツアーなど、ラップランドの人気体験を信頼できる現地事業者から予約できます。', cta: 'アクティビティを見る' },
-  'es':    { heading: 'Qué hacer cerca de su alojamiento', blurb: 'Reserve safaris en trineo de huskies, salidas en busca de auroras y excursiones en motonieve, las experiencias mejor valoradas de Laponia, con operadores locales de confianza.', cta: 'Ver actividades' },
-  'pt-BR': { heading: 'O que fazer perto da sua hospedagem', blurb: 'Safáris de huskies, caça à aurora e passeios de snowmobile, reserve as melhores experiências da Lapônia com operadores locais confiáveis.', cta: 'Ver atividades' },
-  'zh-CN': { heading: '住宿附近的活動', blurb: '哈士奇雪橇、追極光和雪上摩托車之旅，向值得信賴的當地業者預訂拉普蘭備受好評的體驗。', cta: '瀏覽活動' },
-  'ko':    { heading: '숙소 근처 즐길 거리', blurb: '허스키 사파리, 오로라 헌팅, 스노모빌 투어 등 신뢰할 수 있는 현지 업체의 라플란드 인기 체험을 예약하세요.', cta: '액티비티 둘러보기' },
-  'fr':    { heading: 'À faire près de votre hébergement', blurb: 'Safaris en traîneau à chiens, chasses aux aurores et motoneige, réservez les meilleures expériences de Laponie auprès d’opérateurs locaux de confiance.', cta: 'Voir les activités' },
-  'it':    { heading: 'Cosa fare vicino al Suo alloggio', blurb: 'Safari con gli husky, caccia all’aurora e tour in motoslitta, prenoti le migliori esperienze della Lapponia con operatori locali affidabili.', cta: 'Scopra le attività' },
-  'nl':    { heading: 'Activiteiten in de buurt van uw verblijf', blurb: 'Huskysafari’s, noorderlichttochten en sneeuwscootertours, boek topervaringen in Lapland bij vertrouwde lokale aanbieders.', cta: 'Activiteiten bekijken' },
-  'sv':    { heading: 'Saker att göra nära ditt boende', blurb: 'Huskysafarier, norrskensturer och skotersafarier. Boka Lapplands mest omtyckta upplevelser hos pålitliga lokala arrangörer.', cta: 'Bläddra bland aktiviteter' },
+  'de':    { heading: 'Aktivitäten in der Nähe Ihrer Unterkunft', blurb: 'Husky-Safaris, Polarlicht-Ausflüge und Schneemobiltouren von lokalen Anbietern.', cta: 'Aktivitäten entdecken' },
+  'ja':    { heading: '宿泊先周辺のアクティビティ', blurb: '地元の会社が案内するハスキーサファリ、オーロラツアー、スノーモービルツアーです。', cta: 'アクティビティを見る' },
+  'es':    { heading: 'Qué hacer cerca de su alojamiento', blurb: 'Safaris en trineo de huskies, salidas para ver auroras y excursiones en motonieve con empresas locales.', cta: 'Ver actividades' },
+  'pt-BR': { heading: 'O que fazer perto da sua hospedagem', blurb: 'Safáris de huskies, passeios de snowmobile e saídas para ver a aurora com empresas locais.', cta: 'Ver atividades' },
+  'zh-CN': { heading: '住宿附近的活動', blurb: '由當地業者帶領的哈士奇雪橇、極光和雪上摩托車行程。', cta: '瀏覽活動' },
+  'ko':    { heading: '숙소 근처 즐길 거리', blurb: '현지 업체가 운영하는 허스키 사파리, 오로라 투어, 스노모빌 투어입니다.', cta: '액티비티 둘러보기' },
+  'fr':    { heading: 'À faire près de votre hébergement', blurb: 'Safaris en traîneau à chiens, sorties aurores et excursions en motoneige avec des entreprises locales.', cta: 'Voir les activités' },
+  'it':    { heading: 'Cosa fare vicino al Suo alloggio', blurb: 'Safari con gli husky, uscite per l’aurora e tour in motoslitta con operatori locali.', cta: 'Scopra le attività' },
+  'nl':    { heading: 'Activiteiten in de buurt van uw verblijf', blurb: 'Huskysafari’s, noorderlichttochten en sneeuwscootertours van lokale aanbieders.', cta: 'Activiteiten bekijken' },
+  'sv':    { heading: 'Saker att göra nära ditt boende', blurb: 'Huskysafarier, norrskensturer och skotersafarier med lokala arrangörer.', cta: 'Bläddra bland aktiviteter' },
 }
 
 const GYG_PARTNER_ID = 'VRMKD7N'

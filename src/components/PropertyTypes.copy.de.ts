@@ -1,20 +1,20 @@
 import type { Copy } from './PropertyTypes.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Die Auswahl',
+    eyebrow: 'Unterkunftsarten',
     h2: 'Vier Arten von Lappland-Unterkünften',
-    lead: 'Glasiglus, Nordlicht-Hütten, Pisten-Chalets oder Designer-Lodges in der Wildnis. Wählen Sie die Art von Nacht, für die Sie kommen. Aktuelle Preise und Verfügbarkeit für Ihre Reisedaten kommen direkt von unseren Buchungspartnern.',
+    lead: 'Ein Glasiglu, eine Seehütte, ein Pisten-Apartment oder ein Baumhaus? Wählen Sie, wie Sie übernachten möchten. Preise und freie Termine sehen Sie auf der Seite unseres Buchungspartners.',
     checkAvailability: 'Verfügbarkeit prüfen',
     types: [
       {
         title: 'Glasiglus & Polarlicht-Hütten',
         short: 'Schlafen Sie ein unter den Nordlichtern.',
-        body: 'Glasiglus in Lappland in Reinform. Zimmer mit Glasdach in Kakslauttanen, Levin Iglut, Star Arctic und Aurora Village, gebaut für Reisende, die der Polarlicht-Prognose folgen.',
+        body: 'Zimmer mit Glasdach, in denen Sie den Himmel vom Bett aus sehen. Es gibt sie in Kakslauttanen, Levin Iglut, Star Arctic und Aurora Village.',
       },
       {
         title: 'Nordlicht-Hütten am See',
-        short: 'Sauna, gefrorener See, Stille.',
-        body: 'Klassischer Hüttenurlaub in Lappland. Blockhäuser am Wasser mit eigener Sauna, Kiefernwald vor der Tür und freier Sicht auf Polarlichter über stillem arktischem Wasser.',
+        short: 'Sauna, gefrorener See und Stille.',
+        body: 'Eine traditionelle Blockhütte mit eigener Sauna und dem Ufer direkt vor der Tür. Sie sehen weit über den See und haben deshalb viel Himmel im Blick.',
       },
       {
         title: 'Pisten-Chalets & Lappland-Hotels',
@@ -23,7 +23,7 @@ const copy: Copy = {
       },
       {
         title: 'Arktische Baumhäuser & Designer-Lodges',
-        short: 'Stille Eleganz in der Wildnis.',
+        short: 'Ein schönes Zimmer mitten im Wald.',
         body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka und Wilderness Hotel Nellim sind auf die Landschaft hin entworfen. Viel Holz, große Fenster und Wald ringsum.',
       },
     ],

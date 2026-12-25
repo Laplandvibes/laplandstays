@@ -25,7 +25,7 @@ const it: IceHotelsCopy = {
   h1: "Hotel di ghiaccio nella Lapponia finlandese",
   lead:
     "Nell'inverno 2026–27 ci sono tre posti nella Lapponia finlandese dove si può dormire in una camera costruita con la neve: l'Arctic SnowHotel vicino a Rovaniemi, lo SnowVillage nei pressi di Ylläs e gli igloo di neve del Lucky Ranch vicino a Pyhä. L'hotel di ghiaccio più famoso, l'ICEHOTEL, si trova invece in Svezia. Questa pagina spiega che cosa comprende ogni notte e quali luoghi si possono visitare anche senza pernottare.",
-  heroAlt: "Una suite di neve all'Arctic SnowHotel, vicino a Rovaniemi: un letto con coperte di pelliccia tra sculture di ghiaccio e un uccello ad ali spiegate scolpito nella parete di neve",
+  heroAlt: "Una suite di neve all'Arctic SnowHotel, vicino a Rovaniemi, con pilastri di ghiaccio trasparente sotto archi di neve, dietro un letto con coperte di pelliccia e davanti una pelle di renna",
 
   staysEyebrow: "Hotel di neve in Lapponia",
   staysH2: "Dove si può dormire nella neve",
@@ -55,7 +55,7 @@ const it: IceHotelsCopy = {
     facts: [
       "Aperto dal 25 dicembre 2026 al 4 aprile 2027, tutti i giorni dalle 10:00 alle 22:00.",
       "Dal 2001 viene ricostruito da zero ogni anno con neve e ghiaccio naturale. Il tema dell'inverno 2026–27 è L'era glaciale, ispirato alla serie di film.",
-      "I pernottamenti si limitano a una sola suite di ghiaccio di lusso per due persone, venduta in pacchetto con visita guidata, cena nel ristorante di ghiaccio, una capanna kota con sauna e vasca idromassaggio, e colazione in un ristorante riscaldato. Si prenota scrivendo un'e-mail allo SnowVillage, e la sua pagina descrive ancora l'inverno 2025–26.",
+      "I pernottamenti si limitano a una sola suite di neve per due persone, venduta in pacchetto con visita guidata, cena nel ristorante di ghiaccio, una capanna kota con sauna e vasca idromassaggio, e colazione in un ristorante riscaldato. Si prenota scrivendo un'e-mail allo SnowVillage, e la sua pagina descrive ancora l'inverno 2025–26.",
       "Durante l'orario di apertura un autobus parte ogni giorno da Levi e da Ylläs.",
     ],
   },
@@ -73,7 +73,7 @@ const it: IceHotelsCopy = {
   nightEyebrow: "Prima di prenotare",
   nightH2: "Com'è una notte nella neve",
   night: [
-    { title: "La camera resta sotto zero", body: "All'Arctic SnowHotel la camera resta tra 0 e −5 °C per tutta la notte; al Lucky Ranch è sempre sotto 0 °C. Il senso dell'esperienza è proprio il freddo: una camera riscaldata è un igloo di vetro, non un hotel di neve." },
+    { title: "La camera resta sotto zero", body: "All'Arctic SnowHotel la camera resta tra 0 e −5 °C per tutta la notte, e al Lucky Ranch è sempre sotto 0 °C. Il freddo fa parte della notte. Se vuole una camera riscaldata, scelga un igloo di vetro." },
     { title: "Il lavoro lo fa il sacco a pelo", body: "L'Arctic SnowHotel fornisce sacchi a pelo pensati per il freddo estremo, il Lucky Ranch sacchi a pelo caldi e borse dell'acqua calda. Non occorre portare il proprio." },
     { title: "Accanto c'è un ambiente caldo", body: "L'Arctic SnowHotel ha la Snowhotel Lounge riscaldata e una sauna, il Lucky Ranch un campo base riscaldato accanto agli igloo. Se la notte si fa troppo fredda, c'è un posto dove rifugiarsi." },
     { title: "Bambini", body: "L'Arctic SnowHotel sconsiglia una notte nelle sue camere di neve ai bambini sotto i 5 anni. Il Lucky Ranch consiglia i suoi igloo ad adulti e bambini in buona salute. Lo SnowVillage non indica limiti di età: chieda prima di prenotare." },
@@ -89,7 +89,7 @@ const it: IceHotelsCopy = {
       name: "Arctic SnowHotel",
       place: "Rovaniemi, a 26 km dal centro",
       season: "15 dicembre – 31 marzo, tutti i giorni 10:00–20:00",
-      what: "Biglietto giornaliero per le opere di neve e ghiaccio, la cappella, il ristorante e il bar di ghiaccio; la visita guidata di 45 minuti è un extra.",
+      what: "Biglietto giornaliero per le opere di neve e ghiaccio, la cappella, il ristorante e il bar di ghiaccio. Può aggiungere una visita guidata di 45 minuti.",
     },
     {
       name: "Lapland Hotels SnowVillage",

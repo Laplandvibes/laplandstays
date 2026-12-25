@@ -208,6 +208,8 @@ const NB_UNIT = /(\d) (?=(?:km²|km|m²|m|cm|min|h|kg|°C|°|%|€)(?![A-Za-zÀ-
 const nb = (t: string) => sidoLuvut(t.replace(NB_GROUP, '$1\u00A0').replace(NB_UNIT, '$1\u00A0'))
 
 /** Kohteen oma korttikuva: johdannon vieressä ja muiden sivujen "Muut kohteet" -korteissa. */
+/** Saapumisohjeen rivit, joiden tieto ei ole kulkuvälineiden riveillä: Ylläkselle myös Rovaniemen kautta, autolla eteenpäin, vuokra-auton tarve. */
+const OMAT_SAAPUMISRIVIT: Record<string, number[]> = { yllas: [1], rovaniemi: [2], saariselka: [2], inari: [1, 2] }
 const KORTTIKUVA: Record<string, Korttikuva> = {
   '/destinations/levi': kohdekuva('levi'),
   '/destinations/yllas': kohdekuva('yllas'),
@@ -446,12 +448,20 @@ export default function DestinationPage(p: DestinationPageProps) {
     },
   }
 
+  /** "Kaikki alueen majoitukset" on valmis hakulinkki: lisää siihen valitut päivät ja vieraat kuten hotellien omiin linkkeihin. */
+  const paivilla = (href: string): string => {
+    const u = new URL(href)
+    if (!u.pathname.endsWith('/go/hotels')) return href
+    for (const [avain, arvo] of Object.entries({ checkin: stayDates.checkin, checkout: stayDates.checkout, adults: stayDates.adults })) if (arvo) u.searchParams.set(avain, String(arvo))
+    return u.toString()
+  }
+
   /** One named-property row of the "where to stay" list (flat list and area groups share it). */
   const renderAnchor = (a: DestinationAnchor) => {
     // A named property gets its OWN booking page via the partner's property id; `?ss=` carries the TOWN. Rows with an explicit
     // `href` are the city-search row, and a query that is not in the registry keeps the old city behaviour rather than guessing an id.
     const booking = a.href ? null : bookingForQuery(a.propertyQuery ?? a.name)
-    const finalHref = a.href ?? (booking
+    const finalHref = a.href ? paivilla(a.href) : (booking
       ? propertyLodgingLink(booking, a.sid, lang, stayDates)
       : buildAffiliateUrl({
         partner: 'hotels',
@@ -490,6 +500,8 @@ export default function DestinationPage(p: DestinationPageProps) {
   const hotelleja = [...(b.anchorGroups?.flatMap((g) => g.items) ?? []), ...anchors].filter((a) => !a.href).length
   const pitkaLista = hotelleja > 8 && !kaikkiHotellit
   const overviewPhoto = KORTTIKUVA[`/destinations/${p.slug}`]
+  /** Saapumisohjeesta näkyvät vain rivit, joita kulkuvälineiden rivit eivät jo kerro (SAANNOT 78). Rivit ovat samassa järjestyksessä joka kielellä. */
+  const saapumisohje = rivit(kt(b.howToGet)).filter((_, i) => (b.transport?.length ?? 0) === 0 || (OMAT_SAAPUMISRIVIT[p.slug] ?? []).includes(i))
 
   /** Sivun osiot etukortin linkeissä samassa järjestyksessä kuin sivulla. */
   const osiot = [
@@ -580,7 +592,7 @@ export default function DestinationPage(p: DestinationPageProps) {
               {b.guide.sections.map((s) => {
                 const cta = s.cta && {
                   ...s.cta,
-                  href: buildAffiliateUrl({ partner: s.cta.kind === 'cars' ? 'discovercars' : 'hotels', sid: s.cta.sid, destination: s.cta.destination, lang }),
+                  href: buildAffiliateUrl({ partner: s.cta.kind === 'cars' ? 'discovercars' : 'hotels', sid: s.cta.sid, destination: s.cta.destination, lang, ...(s.cta.kind === 'cars' ? {} : { query: { checkin: stayDates.checkin, checkout: stayDates.checkout, adults: stayDates.adults } }) }),
                 }
                 return (
                   <article key={s.h3} className="st-paneeli st-opaskohta">
@@ -689,14 +701,13 @@ export default function DestinationPage(p: DestinationPageProps) {
 
         {/* SAAPUMINEN: ohje, kulkuvälineet ja vuokra-auto yhdessä paikassa. */}
         <Osio id="getting-there">
-          <div className="st-paneeli st-paneeli--jako">
-            <div>
+          <div className="st-paneeli">
+            <div className="st-paneeli-otsake">
               <h2>{sido(ui.gettingThereH2(nimi))}</h2>
-              <ul className="st-pallot st-pallot--sini mt-5">{rivit(kt(b.howToGet)).map((t) => <li key={t}>{t}</li>)}</ul>
-              {(b.transport?.length ?? 0) > 0 && <p className="st-pieni mt-5">{ui.transportLead}</p>}
+              {saapumisohje.length > 0 && <div className="st-teksti">{saapumisohje.map((t) => <p key={t}>{t}</p>)}</div>}
             </div>
             {((b.transport?.length ?? 0) > 0 || b.carRental) && (
-              <div className="st-rivikortti">
+              <div className="st-rivikortti st-rivikortti--palstat">
                 {b.transport?.map((t) => (
                   <div key={t.label} className="st-rivi st-rivi--tieto"><span><b>{kt(t.label)}</b>{pilkuin(kt(t.detail), lang)}</span></div>
                 ))}
@@ -708,6 +719,7 @@ export default function DestinationPage(p: DestinationPageProps) {
                 )}
               </div>
             )}
+            {(b.transport?.length ?? 0) > 0 && <p className="st-pieni mt-4">{ui.transportLead}</p>}
           </div>
         </Osio>
 

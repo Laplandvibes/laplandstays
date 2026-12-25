@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Des lieux nommés",
-        "body": "Nous donnons toujours le vrai nom de l'établissement, par exemple Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka ou Arctic TreeHouse Hotel. Vous n'avez jamais à deviner de quel cinq étoiles il s'agit."
+        "body": "Nous donnons toujours le vrai nom de l'établissement, par exemple Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka ou Arctic TreeHouse Hotel. Vous savez tout de suite de quel lieu nous parlons."
       },
       {
         "title": "Le prix du service de réservation",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Les petits détails qui comptent",
-        "body": "La navette de l'aéroport coûte 13 € depuis Kittilä, 15 € depuis Ivalo et 8 € depuis Rovaniemi. Nous vous disons aussi où l'on rentre skis aux pieds, quels lacs s'ouvrent vers le nord et quels mois se remplissent en premier."
+        "body": "La navette de l'aéroport coûte 13 € de Kittilä à Levi, 15 € d'Ivalo à Saariselkä et 8 € de l'aéroport de Rovaniemi au centre-ville. Nous vous disons aussi où l'on rentre skis aux pieds et quels mois se remplissent en premier."
       }
     ],
     "ctaH2": "Prêts quand vous l'êtes",

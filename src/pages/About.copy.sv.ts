@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Boenden vid namn",
-        "body": "Vi använder alltid boendets eget namn, till exempel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka eller Arctic TreeHouse Hotel. Du behöver aldrig gissa vilket femstjärnigt boende vi menar."
+        "body": "Vi använder alltid boendets eget namn, till exempel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka eller Arctic TreeHouse Hotel. Då vet du direkt vilket boende vi menar."
       },
       {
         "title": "Priset från bokningstjänsten",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Småsakerna som avgör",
-        "body": "Flygbussen kostar 13 € från Kittilä, 15 € från Ivalo och 8 € från Rovaniemi. Vi berättar också var du kan åka skidor ända till dörren, vilka sjöar som ligger öppna mot norr och vilka månader som fylls först."
+        "body": "Flygbussen kostar 13 € från Kittilä till Levi, 15 € från Ivalo till Saariselkä och 8 € från Rovaniemi flygplats till centrum. Vi berättar också var du kan åka skidor ända till dörren och vilka månader som fylls först."
       }
     ],
     "ctaH2": "När du är redo",

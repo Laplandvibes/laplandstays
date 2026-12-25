@@ -15,11 +15,11 @@ const copy: PageCopy = {
 
     whyEyebrow: 'Pourquoi un chalet',
     whyH2: "Ce qu'un mökki vous offre et qu'un hôtel ne peut pas vous offrir",
-    whyLead: 'Le mökki est le chalet de vacances finlandais, et il a ses propres rituels. Quatre raisons de le préférer à une chambre d\'hôtel pour une semaine dans le nord :',
+    whyLead: 'Un mökki est un chalet de vacances finlandais. Voici quatre raisons de le préférer à une chambre d\'hôtel pour une semaine.',
     whyCards: [
       {
         title: 'Votre propre sauna',
-        body: 'La plupart des chalets de location comprennent un sauna privé, et dans les meilleurs il est chauffé au bois. Ski, sauna, dîner, observation des aurores : voilà le rythme quotidien d\'une semaine en chalet finlandais.',
+        body: 'La plupart des chalets de location comprennent un sauna privé, et dans les meilleurs il est chauffé au bois. Skier, aller au sauna, cuisiner et guetter les aurores, voilà une semaine en chalet.',
       },
       {
         title: 'De la place pour tout le groupe',
@@ -31,14 +31,14 @@ const copy: PageCopy = {
       },
       {
         title: 'Le silence',
-        body: "Descendez du perron et vous êtes dans la neige, sous les étoiles, souvent avec l'aurore au-dessus de vous. Pas de couloirs, pas de hall, pas d'autres clients. Ce silence, c'est tout l'intérêt.",
+        body: "Vous descendez du perron directement dans la neige, sous les étoiles. Par nuit claire, vous verrez peut-être des aurores. Il n'y a ni couloirs, ni hall, ni autres clients.",
       },
     ],
 
     partnerEyebrow: 'Où nous cherchons en premier',
     partnerH2: 'Recherche de chalets sur Lomarengas',
     partnerBody: "Lomarengas est une agence finlandaise de location de chalets avec plus de 4 400 maisons de vacances référencées dans tout le pays, des chalets de ski au pied des pistes de Levi aux cabanes au bord d'un lac dans le Grand Nord. Les annonces montrent des photos, des emplacements précis et des prix semaine par semaine, et chaque chalet indique ce qui est inclus.",
-    partnerNote: "Les liens ci-dessous mènent à lomarengas.fi, où la recherche, les prix et la réservation sont gérés par Lomarengas. Si vous réservez via ces liens, LaplandStays perçoit une commission fixe, sans coût supplémentaire pour vous.",
+    partnerNote: "Les liens ci-dessous mènent à lomarengas.fi, où la recherche, les prix et la réservation sont gérés par Lomarengas. Si vous réservez via ces liens, LaplandStays perçoit une commission et cela ne vous coûte rien.",
     partnerCta: 'Voir les chalets',
 
     areasEyebrow: 'Les quatre classiques',
@@ -47,10 +47,10 @@ const copy: PageCopy = {
     areas: [
       {
         name: 'Levi',
-        tagline: 'La station tout confort',
+        tagline: 'Tous les services sur place',
         body: "L'une des stations de ski les plus fréquentées de Finlande, avec le slalom de Coupe du monde chaque novembre et un village où restaurants, boutiques de location et départs de safaris sont accessibles à pied. Les chalets entourent le fjäll, vous pouvez donc choisir entre un emplacement skis aux pieds près de la télécabine et des coins plus calmes à quelques kilomètres.",
         bullets: [
-          "Idéal pour : les premières visites et les groupes qui veulent restaurants et vie nocturne près du chalet",
+          "Idéal pour une première visite et pour les groupes qui veulent restaurants et vie nocturne près du chalet",
           'Les services du village à pied depuis les zones de chalets les plus proches',
           "L'aéroport de Kittilä est à environ 15 minutes, le transfert le plus court des quatre",
         ],
@@ -59,11 +59,11 @@ const copy: PageCopy = {
       },
       {
         name: 'Ylläs',
-        tagline: 'Le pays tranquille des fjälls',
-        body: "Les pistes les plus longues de Finlande sur un seul fjäll, deux villages paisibles (Äkäslompolo et Ylläsjärvi) à son pied, et le parc national Pallas-Yllästunturi qui commence au bord du réseau de pistes de fond. Ici, la vie en chalet consiste plutôt à chausser les skis dès la porte qu'à faire de l'après-ski.",
+        tagline: 'Un fjäll calme et deux villages',
+        body: "Les pistes les plus longues de Finlande, deux villages paisibles (Äkäslompolo et Ylläsjärvi) au pied du fjäll et le parc national Pallas-Yllästunturi juste à côté des pistes de fond. Ici, vous chaussez les skis dès la porte du chalet et il y a peu d'après-ski.",
         bullets: [
-          'Idéal pour : les fondeurs, les familles et tous ceux qui fuient la foule',
-          "Deux villages, donc commerces et restaurants sans l'agitation d'une station",
+          'Idéal pour les fondeurs, les familles et tous ceux qui fuient la foule',
+          "Deux villages avec commerces et restaurants, sans l'agitation d'une station",
           "Le même aéroport de Kittilä que Levi, transfert d'environ 50 minutes",
         ],
         note: '',
@@ -74,20 +74,20 @@ const copy: PageCopy = {
         tagline: 'La saison commence en octobre',
         body: "Ruka ouvre en octobre et on y skie jusqu'en mai, l'une des plus longues saisons de Finlande, et dans son village compact au pied des pistes, tout est à portée de main. En contrebas du fjäll, le pays des lacs de Kuusamo est une région traditionnelle de chalets, avec le parc national d'Oulanka et le sentier Karhunkierros à proximité pour les jours sans ski.",
         bullets: [
-          'Idéal pour : le ski en début et fin de saison, les randonnées de la ruska en automne, les pêcheurs',
+          'Idéal pour le ski en début et en fin de saison, les randonnées d\'automne et la pêche',
           "L'aéroport de Kuusamo est à environ 30 minutes des pistes",
-          'Un choix immense de chalets au bord des lacs dans la campagne de Kuusamo',
+          'Beaucoup de chalets au bord des lacs dans la campagne de Kuusamo',
         ],
-        note: "À strictement parler, Ruka se trouve à Kuusamo, juste au sud de la frontière administrative de la Laponie. La neige ne semble pas s'en soucier, et les locataires de chalets non plus.",
+        note: "À strictement parler, Ruka se trouve à Kuusamo, juste au sud de la frontière administrative de la Laponie. Il y a tout autant de neige.",
         cta: 'Chalets à Ruka · Lomarengas',
       },
       {
         name: 'Saariselkä',
-        tagline: "La base aurores du Grand Nord",
+        tagline: "La plus au nord des quatre",
         body: "La plus septentrionale des quatre, à environ 68°N. Les aurores y apparaissent environ une nuit claire sur deux, aussi souvent qu'à Levi et à Ylläs et environ deux fois plus souvent qu'à Kuusamo. Le village est compact, et le parc national Urho Kekkonen commence juste derrière. Vers l'est, les fjälls continuent sur des dizaines de kilomètres sans une seule route.",
         bullets: [
-          'Idéal pour : les chasseurs d\'aurores, les amateurs de raquettes et de nature sauvage, les secondes visites',
-          "L'aéroport d'Ivalo est à environ 25 minutes",
+          'Idéal pour les aurores, les raquettes et ceux qui connaissent déjà la Laponie',
+          "L'aéroport d'Ivalo est à 25 km, environ 25 minutes",
           'Le sommet de Kaunispää et la plus longue piste de luge de Finlande dominent le village',
         ],
         note: '',
@@ -97,32 +97,32 @@ const copy: PageCopy = {
 
     practicalEyebrow: 'Avant de réserver',
     practicalH2: 'Comment lire une annonce de chalet',
-    practicalLead: 'Les annonces de chalets finlandaises sont honnêtes mais laconiques. Voici les détails à vérifier avant de vous engager pour une semaine :',
+    practicalLead: 'Les annonces de chalets finlandaises sont souvent courtes. Vérifiez ces points avant de réserver une semaine.',
     checkTitle: "À vérifier dans l'annonce",
     checkList: [
-      "Le type de sauna : au bois, c'est l'expérience complète ; électrique, la version quotidienne",
-      'Linge de lit et ménage final : souvent facturés à part, ajoutez-les avant de comparer les totaux',
-      "La distance jusqu'aux pistes, aux pistes de fond et à l'épicerie la plus proche, en kilomètres et non en adjectifs",
-      "Cheminée et bois de chauffage : généralement inclus, mais vérifiez-le si vous y tenez",
-      "L'accès routier en hiver et le stationnement, surtout pour les chalets hors des villages",
+      "Le type de sauna. Un poêle à bois donne une vapeur plus douce, un poêle électrique est plus simple",
+      'Le linge de lit et le ménage final. Vous les payez souvent à part, ajoutez-les donc pour comparer les prix',
+      "La distance en kilomètres jusqu'aux pistes, aux pistes de fond et à l'épicerie la plus proche",
+      "La cheminée et le bois de chauffage. Ils sont généralement inclus, mais vérifiez avant de réserver",
+      "Le déneigement de la route et le stationnement, surtout pour les chalets hors des villages",
     ],
     knowTitle: 'Bon à savoir',
     knowList: [
       "Une voiture vaut la peine pour les chalets éloignés d'un village, voir notre guide transport",
       'En haute saison, les semaines de chalet vont généralement du samedi au samedi',
       'De décembre à mars, c\'est la haute saison ; réservez les semaines prisées plusieurs mois à l\'avance',
-      'La ruska de septembre et le soleil de minuit de juin sont les bonnes affaires de la saison calme',
-      'Apportez des chaussons. Le chalet finlandais est une zone sans chaussures, et les planchers le savent.',
+      'La ruska de septembre et le soleil de minuit de juin conviennent bien si vous voulez éviter la foule',
+      'Apportez des chaussons. Dans un chalet finlandais, on se déchausse en entrant.',
     ],
 
     seasonEyebrow: 'Le bon moment',
     seasonH2: 'Quand prendre votre semaine en chalet',
-    seasonLead: "Il n'y a pas de mauvaise saison pour un mökki, seulement des saisons différentes :",
+    seasonLead: "Chaque saison se prête à un séjour en chalet, mais il est à chaque fois différent.",
     seasons: [
       { period: 'Décembre à mars', body: "Plein hiver. En décembre, les pistes de ski et de fond ouvrent peu à peu, selon l'enneigement, et les nuits sont assez sombres pour voir les aurores. Les chalets sont très demandés, alors réservez tôt si vous voulez avoir le choix." },
-      { period: 'Avril', body: 'Ski de printemps : journées longues, neige compacte, lunettes de soleil en terrasse. Les habitants parlent du secret le mieux gardé de l\'année de ski.' },
-      { period: 'Juin à août', body: "Lumière d'été : randonnée, pêche et baignade depuis le ponton du chalet. Le soleil de minuit dure jusqu'à la mi-juillet et les soirées restent claires jusqu'au cœur du mois d'août. Les chalets au bord des lacs sont à leur meilleur." },
-      { period: 'Septembre à octobre', body: "La ruska, la saison des couleurs d'automne : les fjälls virent au rouge et à l'or, l'air est vif et les premières aurores reviennent dans des ciels sombres." },
+      { period: 'Avril', body: 'Ski de printemps, longues journées, neige compacte et lunettes de soleil en terrasse. Beaucoup trouvent que c\'est le meilleur moment de la saison de ski.' },
+      { period: 'Juin à août', body: "L'été est lumineux. Vous pouvez randonner, pêcher et vous baigner depuis le ponton du chalet. Le soleil de minuit dure jusqu'à la mi-juillet et les soirées restent claires jusqu'au cœur du mois d'août. Les chalets au bord des lacs sont à leur meilleur." },
+      { period: 'Septembre à octobre', body: "Avec les couleurs d'automne, que les Finlandais appellent ruska, les fjälls virent au rouge et à l'or, l'air est vif et les premières aurores reviennent quand les nuits s'assombrissent." },
     ],
 
     ctaH2: "Choisissez d'abord votre fjäll, puis votre chalet",

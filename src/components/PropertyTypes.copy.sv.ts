@@ -1,20 +1,20 @@
 import type { Copy } from './PropertyTypes.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Samlingen',
+    eyebrow: 'Boendetyper',
     h2: 'Fyra typer av boende i Lappland',
-    lead: 'Glasigloor, norrskensstugor, ski-in-stugor eller designade vildmarkslodger. Välj den sorts natt du kom för. Aktuella priser och tillgänglighet för dina datum kommer direkt från våra bokningspartner.',
+    lead: 'En glasigloo, en stuga vid sjön, en lägenhet vid pisten eller en trädkoja? Välj vilken sorts natt du vill ha. Priser och lediga datum ser du på vår bokningspartners webbplats.',
     checkAvailability: 'Se tillgänglighet',
     types: [
       {
         title: 'Glasigloor och norrskensstugor',
         short: 'Somna under norrskenet.',
-        body: 'Glasigloor i Lappland i sin renaste form: rum med glastak på Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village, byggda för resenärer som följer norrskensprognosen.',
+        body: 'Rum med glastak där du ser himlen från sängen. Du hittar dem på Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village.',
       },
       {
         title: 'Norrskensstugor vid sjön',
-        short: 'Bastu, frusen sjö, tystnad.',
-        body: 'Klassiskt stugboende i Lappland: timmerstugor vid vattnet med egen bastu, tallskog utanför dörren och fri sikt mot norrskenet över stilla arktiskt vatten.',
+        short: 'Bastu, frusen sjö och tystnad.',
+        body: 'En traditionell timmerstuga med egen bastu och stranden precis utanför dörren. Du ser långt ut över sjön, så det finns gott om himmel att titta på.',
       },
       {
         title: 'Ski-in-stugor och Lapplandshotell',
@@ -23,7 +23,7 @@ const copy: Copy = {
       },
       {
         title: 'Arktiska trädkojor och designlodger',
-        short: 'Stillsam lyx i vildmarken.',
+        short: 'Ett vackert rum mitt i skogen.',
         body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka och Wilderness Hotel Nellim är ritade för landskapet. Mycket trä, stora fönster och skog runt omkring.',
       },
     ],

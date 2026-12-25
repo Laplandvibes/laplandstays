@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'Hay un número limitado de iglús de cristal y cabañas de aurora, y las semanas de Navidad, Año Nuevo y las vacaciones escolares de invierno se llenan primero. Consulte ahora las fechas libres.',
     primaryCta: 'Ver precios y disponibilidad',
     secondaryCta: 'Empezar por Levi',
-    bestTimeLabel: 'Las cabañas para las vacaciones escolares de invierno se reservan, de media, cuatro meses antes',
+    bestTimeLabel: 'Las cabañas para las vacaciones escolares de invierno se reservan, de media, cuatro meses antes.',
     statsLabel: '7 destinos · más de 12 alojamientos citados',
     trust: [
       { title: 'El precio para sus fechas', body: 'Siempre ve el precio del servicio de reservas para las fechas que elige. Aquí no publicamos precios que se quedan anticuados.' },

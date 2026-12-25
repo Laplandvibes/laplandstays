@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalet e case vacanza a Saariselkä. Baite di tronchi e appartamenti intorno al paese e verso Kakslauttanen, con persone, camere da letto e superficie.',
       },
       h1: 'Chalet a Saariselkä',
-      intro: "Lomarengas propone {count} chalet in affitto intorno a Saariselkä e al Kaunispää, ai margini del parco nazionale Urho Kekkonen. È la più settentrionale delle quattro stazioni sciistiche, per cui qui le notti dell'aurora sono le più buie. Ogni scheda indica il numero di persone, le camere da letto, la superficie e le stelle. Il prezzo settimanale e le settimane libere si trovano su Lomarengas.",
+      intro: "Lomarengas propone {count} chalet in affitto intorno a Saariselkä e al Kaunispää, ai margini del parco nazionale Urho Kekkonen. È la più settentrionale delle quattro stazioni sciistiche, per cui qui le notti d'inverno sono le più buie. Ogni scheda indica il numero di persone, le camere da letto, la superficie e le stelle. Il prezzo settimanale e le settimane libere si trovano su Lomarengas.",
       split: {
         nearH2: 'Saariselkä e dintorni',
         nearNote: 'Chalet nel paese di Saariselkä e fino a 10 km di distanza.',
@@ -217,7 +217,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Foto e dati dal catalogo prodotti di Lomarengas. Il prezzo e le settimane libere si trovano sul sito di Lomarengas, dove si effettua la prenotazione. Lomarengas è disponibile in finlandese e in inglese; i link aprono la versione inglese.',
   distance: 'a circa {km} km {from}',
   distanceUnder1: 'a meno di 1 km {from}',
-  distanceNote: "Le distanze sono misurate in linea d'aria dalla posizione dello chalet (indicata sulla sua pagina Lomarengas) al paese, al centro o alla stazione sciistica più vicini e arrotondate al chilometro; su strada il percorso è più lungo.",
+  distanceNote: "Le distanze sono misurate in linea d'aria dalla posizione dello chalet (indicata sulla sua pagina Lomarengas) al paese, al centro o alla stazione sciistica più vicini e arrotondate al chilometro. Su strada il percorso è più lungo.",
   otherAreasH2: 'Chalet in altre zone',
   destinationLink: 'Hotel, igloo e guida',
   breadcrumbHome: 'Home',

@@ -18,44 +18,44 @@ const TEXT: Record<Lang, { compact: string; full: string }> = {
     full: 'This page has affiliate links. If you book through them, LaplandStays earns a small commission, and it costs you nothing.',
   },
   de: {
-    compact: 'Partnerlinks: Wir erhalten eine kleine Provision ohne Mehrkosten für Sie, wenn Sie buchen.',
-    full: 'Diese Seite enthält Partnerlinks. Wenn Sie darüber buchen, erhält LaplandStays möglicherweise eine Provision ohne Mehrkosten für Sie.',
+    compact: 'Diese Seite enthält Partnerlinks. Bei Buchungen erhalten wir eine kleine Provision. Das kostet Sie nichts.',
+    full: 'Diese Seite enthält Partnerlinks. Wenn Sie darüber buchen, erhält LaplandStays eine kleine Provision. Das kostet Sie nichts.',
   },
   ja: {
-    compact: 'アフィリエイトリンク：ご予約いただくと追加費用なしで手数料を受け取ります。',
-    full: 'このページにはアフィリエイトリンクが含まれます。リンク経由でご予約いただいた場合、追加費用なしでLaplandStaysに手数料が支払われることがあります。',
+    compact: 'アフィリエイトリンクを含みます。予約で少額の手数料を得ますが、追加費用はありません。',
+    full: 'このページにはアフィリエイトリンクが含まれます。リンク経由でご予約いただくと、LaplandStaysが少額の手数料を受け取ります。お客様に追加費用はかかりません。',
   },
   es: {
-    compact: 'Enlaces de afiliación: recibimos una pequeña comisión sin coste adicional cuando reserva.',
-    full: 'Esta página contiene enlaces de afiliación. Si reserva a través de ellos, LaplandStays puede recibir una comisión sin coste adicional para usted.',
+    compact: 'Esta página tiene enlaces de afiliación. Si reserva, recibimos una pequeña comisión sin coste para usted.',
+    full: 'Esta página contiene enlaces de afiliación. Si reserva a través de ellos, LaplandStays recibe una pequeña comisión y a usted no le cuesta nada.',
   },
   'pt-BR': {
-    compact: 'Links de afiliados: recebemos uma pequena comissão sem custo extra quando você reserva.',
-    full: 'Esta página contém links de afiliados. Se você reservar por eles, o LaplandStays pode receber uma comissão sem custo adicional para você.',
+    compact: 'Esta página tem links de afiliados. Ganhamos uma pequena comissão na sua reserva, sem custo para você.',
+    full: 'Esta página contém links de afiliados. Se você reservar por eles, o LaplandStays recebe uma pequena comissão, sem custo para você.',
   },
   'zh-CN': {
-    compact: '聯盟行銷連結：您預訂時我們獲得少量佣金，您不會有額外費用。',
-    full: '本頁面包含聯盟行銷連結。如果您透過這些連結預訂，LaplandStays可能獲得佣金，您不會產生額外費用。',
+    compact: '本頁有聯盟行銷連結。您預訂時我們會獲得少量佣金，您不必多付費用。',
+    full: '本頁面包含聯盟行銷連結。如果您透過這些連結預訂，LaplandStays會獲得少量佣金，您不必多付任何費用。',
   },
   ko: {
-    compact: '제휴 링크: 예약 시 추가 비용 없이 소액의 수수료를 받습니다.',
-    full: '이 페이지에는 제휴 링크가 포함되어 있습니다. 이 링크를 통해 예약하시면 귀하에게 추가 비용이 발생하지 않으며, LaplandStays가 수수료를 받습니다.',
+    compact: '제휴 링크가 있습니다. 예약 시 추가 비용 없이 소액의 수수료를 받습니다.',
+    full: '이 페이지에는 제휴 링크가 있습니다. 이 링크로 예약하시면 LaplandStays가 소액의 수수료를 받으며, 추가 비용은 들지 않습니다.',
   },
   fr: {
-    compact: "Liens d'affiliation : nous percevons une petite commission sans coût supplémentaire lorsque vous réservez.",
-    full: "Cette page contient des liens d'affiliation. Si vous réservez via ces liens, LaplandStays peut percevoir une commission sans coût supplémentaire pour vous.",
+    compact: "Cette page contient des liens d'affiliation. Nous touchons une petite commission si vous réservez, et cela ne vous coûte rien.",
+    full: "Cette page contient des liens d'affiliation. Si vous réservez via ces liens, LaplandStays touche une petite commission et cela ne vous coûte rien.",
   },
   it: {
-    compact: 'Link di affiliazione: riceviamo una piccola commissione senza costi aggiuntivi quando prenota.',
-    full: 'Questa pagina contiene link di affiliazione. Se prenota tramite questi link, LaplandStays può ricevere una commissione senza costi aggiuntivi per Lei.',
+    compact: 'Questa pagina contiene link di affiliazione. Se prenota, riceviamo una piccola commissione. Non Le costa nulla.',
+    full: 'Questa pagina contiene link di affiliazione. Se prenota tramite questi link, LaplandStays riceve una piccola commissione. Non Le costa nulla.',
   },
   nl: {
-    compact: 'Affiliatelinks: we ontvangen een kleine commissie zonder extra kosten wanneer u boekt.',
-    full: 'Deze pagina bevat affiliatelinks. Als u via deze links boekt, kan LaplandStays een commissie ontvangen zonder extra kosten voor u.',
+    compact: 'Deze pagina bevat affiliatelinks. Als u boekt, krijgen we een kleine commissie. Dat kost u niets.',
+    full: 'Deze pagina bevat affiliatelinks. Als u via deze links boekt, krijgt LaplandStays een kleine commissie. Dat kost u niets.',
   },
   sv: {
-    compact: 'Affiliatelänkar: vi får en liten provision utan extra kostnad när du bokar.',
-    full: 'Den här sidan innehåller affiliatelänkar. Om du bokar via dem kan LaplandStays få en provision utan extra kostnad för dig.',
+    compact: 'Sidan har affiliatelänkar. Vi får en liten provision när du bokar, utan kostnad för dig.',
+    full: 'Den här sidan innehåller affiliatelänkar. Om du bokar via dem får LaplandStays en liten provision, utan extra kostnad för dig.',
   },
 }
 

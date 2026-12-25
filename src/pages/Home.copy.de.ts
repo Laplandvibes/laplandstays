@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Welches Reiseziel in Lappland eignet sich am besten für Erstbesucher?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi ist der einfachste Einstieg. Es gibt direkte Winterflüge nach Kittilä, Restaurants und Geschäfte in Gehweite, Zimmer und Apartments von Lapland Hotels im Ort und viele verschiedene Safaris ab dem Dorf. Ylläs bietet einen ruhigeren, naturnäheren Aufenthalt, während Saariselkä und Inari am besten für Reisende geeignet sind, die tiefere Wildnis und eine größere Auswahl an Glasiglus suchen."
+          "text": "Levi ist der einfachste Einstieg. Im Winter gibt es aus vielen Städten Direktflüge nach Kittilä, und Restaurants, Geschäfte und Safaris erreichen Sie zu Fuß. Ylläs ist ruhiger. Saariselkä und Inari passen zu Ihnen, wenn Sie tiefer in die Wildnis möchten oder unter einem Glasdach schlafen wollen."
         }
       }
     ]

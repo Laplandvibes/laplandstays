@@ -7,6 +7,7 @@ import Footer from './components/Footer'
 import KuvienTekijat from './components/KuvienTekijat'
 import { ALAOSA_TEKSTIT } from './components/alaosaTekstit'
 import Evastelippu from './shared/evasteet/Evastelippu';
+import OsioonVieritys from './shared/OsioonVieritys';
 import { EVASTEET } from './evasteasetukset';
 import MobileStickyCta from './components/MobileStickyCta'
 import NewsletterPopup from './components/NewsletterPopup'
@@ -154,6 +155,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <AnalyticsBootstrap />

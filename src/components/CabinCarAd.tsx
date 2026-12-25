@@ -65,7 +65,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Många av Lomarengas stugor ligger på en fjällsluttning eller vid en sjöstrand, och affären, backen och restaurangen ligger en bilresa bort. Hämta bilen på flygplatsen och lämna den på samma ställe.',
     pick: 'Hämta på flygplatsen:',
     airports: ['Kittilä · Levi och Ylläs', 'Rovaniemi · Pyhä och Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: 'Biluthyrarnas priser jämförs, slutpriset visas innan du bokar.',
+    note: 'Du jämför biluthyrarna sida vid sida och ser slutpriset innan du bokar.',
   },
   de: {
     adLabel: 'Anzeige',
@@ -74,7 +74,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Viele Lomarengas-Hütten stehen am Fjällhang oder am Seeufer, und Laden, Piste und Restaurant sind eine Autofahrt entfernt. Auto am Flughafen abholen und dort wieder abgeben.',
     pick: 'Abholung am Flughafen:',
     airports: ['Kittilä · Levi und Ylläs', 'Rovaniemi · Pyhä und Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: 'Autovermieter im Vergleich, der Endpreis wird vor der Buchung angezeigt.',
+    note: 'Sie vergleichen die Autovermieter und sehen den Endpreis, bevor Sie buchen.',
   },
   fr: {
     adLabel: 'Publicité',
@@ -83,7 +83,7 @@ const COPY: Record<Lang, Copy> = {
     body: "Beaucoup de chalets Lomarengas sont à flanc de fjäll ou au bord d'un lac, et il faut prendre la voiture pour aller au magasin, aux pistes ou au restaurant. Récupérez la voiture à l'aéroport et rendez-la au même endroit.",
     pick: "Retrait à l'aéroport :",
     airports: ['Kittilä · Levi et Ylläs', 'Rovaniemi · Pyhä et Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: "Loueurs comparés, le prix final s'affiche avant la réservation.",
+    note: "Vous comparez les loueurs et voyez le prix final avant de réserver.",
   },
   it: {
     adLabel: 'Pubblicità',
@@ -92,7 +92,7 @@ const COPY: Record<Lang, Copy> = {
     body: "Molti chalet Lomarengas sono sulle pendici di un fjäll o in riva a un lago, e per andare al negozio, alle piste e al ristorante serve l'auto. Ritiri l'auto in aeroporto e la riconsegni nello stesso posto.",
     pick: 'Ritiro in aeroporto:',
     airports: ['Kittilä · Levi e Ylläs', 'Rovaniemi · Pyhä e Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: 'Noleggiatori a confronto, il prezzo finale appare prima della prenotazione.',
+    note: 'Può confrontare i noleggiatori e vedere il prezzo finale prima di prenotare.',
   },
   es: {
     adLabel: 'Publicidad',
@@ -101,7 +101,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Muchas cabañas de Lomarengas están en la ladera de un fjäll o a orillas de un lago, y a la tienda, a las pistas y al restaurante hay que ir en coche. Recoja el coche en el aeropuerto y devuélvalo en el mismo sitio.',
     pick: 'Recogida en el aeropuerto:',
     airports: ['Kittilä · Levi e Ylläs', 'Rovaniemi · Pyhä y Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: 'Compañías de alquiler comparadas; el precio final se muestra antes de reservar.',
+    note: 'Compare las compañías de alquiler y vea el precio final antes de reservar.',
   },
   nl: {
     adLabel: 'Advertentie',
@@ -110,7 +110,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Veel huisjes van Lomarengas staan op een fjällhelling of aan een meer, en de winkel, de piste en het restaurant zijn een stukje rijden. Haal de auto op het vliegveld op en lever hem op dezelfde plek weer in.',
     pick: 'Ophalen op het vliegveld:',
     airports: ['Kittilä · Levi en Ylläs', 'Rovaniemi · Pyhä en Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: 'Verhuurders vergeleken; de eindprijs ziet u vóór het boeken.',
+    note: 'U vergelijkt de verhuurders en ziet de eindprijs voordat u boekt.',
   },
   'pt-BR': {
     adLabel: 'Anúncio',
@@ -119,7 +119,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Muitas cabanas da Lomarengas ficam na encosta de um monte ou à beira de um lago, e o mercado, as pistas de esqui e o restaurante ficam a uma curta viagem de carro. Retire o carro no aeroporto e devolva no mesmo lugar.',
     pick: 'Retirada no aeroporto:',
     airports: ['Kittilä · Levi e Ylläs', 'Rovaniemi · Pyhä e Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: 'Locadoras comparadas; o preço final aparece antes de reservar.',
+    note: 'Compare as locadoras lado a lado e veja o preço final antes de reservar.',
   },
   ja: {
     adLabel: '広告',
@@ -128,7 +128,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Lomarengasのコテージの多くは山の斜面や湖畔にあり、店・ゲレンデ・レストランへは車で移動します。空港で借りて、同じ場所に返却できます。',
     pick: '空港で受け取り：',
     airports: ['キッティラ · レヴィ、ユッラス', 'ロヴァニエミ · ピュハ、ルオスト', 'イヴァロ · サーリセルカ', 'クーサモ · ルカ'],
-    note: 'レンタカー会社を比較、最終料金は予約前に表示されます。',
+    note: 'レンタカー会社を並べて比較し、予約前に最終料金を確認できます。',
   },
   ko: {
     adLabel: '광고',
@@ -137,7 +137,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Lomarengas 캐빈 상당수는 산비탈이나 호숫가에 있어 상점, 슬로프, 식당까지 차로 이동합니다. 공항에서 차를 받고 같은 곳에 반납하세요.',
     pick: '공항에서 차량 수령:',
     airports: ['키틸래 · 레비, 윌래스', '로바니에미 · 퓌해, 루오스토', '이발로 · 사리셀카', '쿠사모 · 루카'],
-    note: '렌터카 업체 비교, 최종 요금은 예약 전에 표시됩니다.',
+    note: '렌터카 업체를 나란히 비교하고 예약 전에 최종 요금을 확인하세요.',
   },
   'zh-CN': {
     adLabel: '廣告',
@@ -146,7 +146,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Lomarengas 的許多小木屋位於山坡或湖畔，去商店、雪道和餐廳都要開車。在機場取車，同一地點還車。',
     pick: '機場取車：',
     airports: ['基蒂萊 · 萊維、於拉斯', '羅瓦涅米 · 皮哈、盧奧斯托', '伊瓦洛 · 薩利色爾卡', '庫薩莫 · 魯卡'],
-    note: '比較多家租車公司，最終價格在預訂前顯示。',
+    note: '並排比較多家租車公司，預訂前就能看到最終價格。',
   },
 }
 

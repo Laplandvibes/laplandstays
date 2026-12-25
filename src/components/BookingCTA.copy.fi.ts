@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: 'Lasi-igluja ja revontulimökkejä on rajallisesti, ja joulun, uudenvuoden ja hiihtolomien viikot täyttyvät ensin. Katso vapaat päivät nyt.',
     primaryCta: 'Katso hinnat ja saatavuus',
     secondaryCta: 'Aloita Leviltä',
-    bestTimeLabel: 'Hiihtolomaviikkojen mökit varataan keskimäärin neljä kuukautta etukäteen',
+    bestTimeLabel: 'Hiihtolomaviikkojen mökit varataan keskimäärin neljä kuukautta etukäteen.',
     statsLabel: '7 kohdetta · yli 12 nimettyä majoituspaikkaa',
     trust: [
       { title: 'Hinta omille päivillesi', body: 'Näet hinnan aina varauspalvelusta valitsemillesi päiville. Emme kirjoita tänne hintoja, jotka vanhenevat.' },

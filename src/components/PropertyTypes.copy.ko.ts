@@ -1,20 +1,20 @@
 import type { Copy } from './PropertyTypes.copy.types'
 
 const copy: Copy = {
-    eyebrow: '컬렉션',
+    eyebrow: '숙소 유형',
     h2: '라플란드의 네 가지 숙박 형태',
-    lead: '글래스 이글루, 오로라 캐빈, 스키 인 샬레, 또는 디자이너 윌더니스 로지. 원하시는 밤의 종류를 선택하세요. 원하시는 날짜의 최신 요금과 객실 현황은 예약 파트너 사이트에서 바로 확인하실 수 있습니다.',
+    lead: '글래스 이글루, 호숫가 캐빈, 슬로프 옆 아파트, 트리하우스 가운데 원하시는 밤을 골라 보세요. 요금과 예약 가능한 날짜는 예약 파트너 사이트에서 확인하실 수 있습니다.',
     checkAvailability: '객실 확인',
     types: [
       {
         title: '글래스 이글루 & 오로라 캐빈',
         short: '오로라 아래에서 잠드세요.',
-        body: '라플란드 글래스 이글루의 정수. Kakslauttanen, Levin Iglut, Star Arctic, Aurora Village의 유리 천장 객실. 오로라 예보를 좇는 여행자를 위해 지어졌습니다.',
+        body: '침대에서 하늘이 보이는 유리 지붕 객실입니다. Kakslauttanen, Levin Iglut, Star Arctic, Aurora Village에 있습니다.',
       },
       {
         title: '호숫가 오로라 캐빈',
-        short: '사우나, 얼어붙은 호수, 고요함.',
-        body: '전통적인 라플란드 캐빈. 전용 사우나가 있는 호숫가 통나무집, 문 앞에 펼쳐진 소나무 숲, 잔잔한 호수 위로 탁 트여 오로라가 잘 보이는 하늘.',
+        short: '사우나와 얼어붙은 호수, 고요함.',
+        body: '전용 사우나가 있고 문 앞이 바로 호숫가인 전통적인 통나무 캐빈입니다. 호수 너머 멀리까지 보여 하늘이 넓게 펼쳐집니다.',
       },
       {
         title: '스키 인 샬레 & 라플란드 호텔',
@@ -23,7 +23,7 @@ const copy: Copy = {
       },
       {
         title: '북극권 트리하우스 & 디자이너 로지',
-        short: '야생 속 조용한 럭셔리.',
+        short: '숲 한가운데 아름다운 객실.',
         body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka, Wilderness Hotel Nellim은 풍경을 살려 설계한 숙소입니다. 나무를 넉넉히 쓰고, 창은 크고, 주변은 숲입니다.',
       },
     ],

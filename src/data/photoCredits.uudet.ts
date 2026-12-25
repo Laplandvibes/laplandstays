@@ -178,6 +178,13 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
       retrieved: '2026-12-25', priceEur: 0,
     },
   },
+  'mukavuus-palju': {
+    place: { latin: "Karjalohja, Lohja" },
+    receipt: {
+      source: "Unsplash", id: "DMV8OT6YzQM", url: "https://unsplash.com/photos/a-small-cabin-with-a-hot-tub-in-the-snow-DMV8OT6YzQM", license: "Unsplash License", author: "Artturi Jalli", date: "julkaistu 2022-03-12",
+      retrieved: '2026-12-25', priceEur: 0,
+    },
+  },
   'iglut-hero': {
     credit: { author: "Macro Monster", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%8A%AC%E8%98%AD%E7%8E%BB%E7%92%83%E5%B1%8B%E5%8C%97%E6%A5%B5_(49529994982).jpg" },
     place: { latin: "Rovaniemi" },
@@ -197,14 +204,6 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
   'tyyppi-rantamokki': {
     receipt: {
       source: "Pexels", id: "pexels:35728990", url: "https://www.pexels.com/photo/35728990/", license: "Pexels License", author: "Ivan Dražić", date: "kuvattu 2026-01-18, julkaistu 2026-01-18",
-      retrieved: '2026-12-25', priceEur: 0,
-    },
-  },
-  'tyyppi-rinne': {
-    credit: { author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ruka_Cottage_(6636501879).jpg" },
-    place: { latin: "Ruka, Kuusamo" },
-    receipt: {
-      source: "Wikimedia Commons", id: "Ruka Cottage (6636501879).jpg", url: "https://commons.wikimedia.org/wiki/File:Ruka_Cottage_(6636501879).jpg", license: "CC BY-SA 2.0", author: "Timo Newton-Syms", date: "2012-01-04",
       retrieved: '2026-12-25', priceEur: 0,
     },
   },

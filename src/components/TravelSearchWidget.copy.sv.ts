@@ -14,7 +14,7 @@ const copy: Copy = {
     searchHotels: 'Sök hotell & stugor',
     searchFlights: 'Sök flyg',
     compareCars: 'Jämför hyrbilar',
-    poweredBy: (provider: string) => `Tillhandahålls av ${provider}. Du bokar säkert på deras webbplats`,
+    poweredBy: (provider: string) => `Tillhandahålls av ${provider}. Du bokar säkert på deras webbplats.`,
     guestSingular: 'gäst',
     guestPlural: 'gäster',
     destOptions: {

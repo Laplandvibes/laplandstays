@@ -14,7 +14,7 @@ const copy: Copy = {
     searchHotels: 'ホテルとコテージを検索',
     searchFlights: '航空券を検索',
     compareCars: 'レンタカーを比較',
-    poweredBy: (provider: string) => `${provider}より提供。同社のプラットフォームから安全にご予約いただけます`,
+    poweredBy: (provider: string) => `${provider}より提供。同社のプラットフォームから安全にご予約いただけます。`,
     guestSingular: '名',
     guestPlural: '名',
     destOptions: {

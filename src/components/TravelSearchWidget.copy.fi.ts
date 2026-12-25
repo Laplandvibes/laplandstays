@@ -14,7 +14,7 @@ const copy: Copy = {
     searchHotels: 'Hae hotelleja ja mökkejä',
     searchFlights: 'Hae lentoja',
     compareCars: 'Vertaa vuokra-autoja',
-    poweredBy: (provider: string) => `Tarjoaa ${provider}, varaat turvallisesti heidän sivuillaan`,
+    poweredBy: (provider: string) => `Haun tarjoaa ${provider}. Varaat turvallisesti sen omilla sivuilla.`,
     guestSingular: 'vieras',
     guestPlural: 'vierasta',
     destOptions: {

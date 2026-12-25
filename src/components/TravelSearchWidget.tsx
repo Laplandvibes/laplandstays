@@ -91,10 +91,10 @@ const CAR_TOWNS = [
 // Flights tab (Trip.com): Helsinki → Lapland airport. Trip.com handles the
 // fare comparison and booking. SID: snake_case, no domain prefix. Labels are
 // proper nouns only, so they read correctly in all 12 locales.
-const FLIGHT_DESTINATIONS = [
+const FLIGHT_DESTINATIONS: { label: string; /** Kylät, joihin kentältä mennään: "Levi ja Ylläs" lukijan kielellä. */ lahella?: string[]; iata: string; sid: string }[] = [
   { label: 'Rovaniemi (RVN)', iata: 'rvn', sid: 'hero_widget_flight_hel_rvn' },
-  { label: 'Kittilä (KTT), Levi & Ylläs', iata: 'ktt', sid: 'hero_widget_flight_hel_ktt' },
-  { label: 'Ivalo (IVL), Saariselkä & Inari', iata: 'ivl', sid: 'hero_widget_flight_hel_ivl' },
+  { label: 'Kittilä (KTT)', lahella: ['Levi', 'Ylläs'], iata: 'ktt', sid: 'hero_widget_flight_hel_ktt' },
+  { label: 'Ivalo (IVL)', lahella: ['Saariselkä', 'Inari'], iata: 'ivl', sid: 'hero_widget_flight_hel_ivl' },
   { label: 'Enontekiö (ENF)', iata: 'enf', sid: 'hero_widget_flight_hel_enf' },
   { label: 'Kemi-Tornio (KEM)', iata: 'kem', sid: 'hero_widget_flight_hel_kem' },
 ]
@@ -243,7 +243,7 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
           <div className="st-kentat st-kentat--3">
             <Kentta nimi={wc.helsinkiTo} valitsin>
               <select value={flightDest} onChange={(e) => setFlightDest(e.target.value)}>
-                {FLIGHT_DESTINATIONS.map((d) => <option key={d.iata} value={d.iata}>{d.label}</option>)}
+                {FLIGHT_DESTINATIONS.map((d) => <option key={d.iata} value={d.iata}>{d.lahella ? `${d.label}, ${new Intl.ListFormat(lang === 'zh-CN' ? 'zh-Hant' : lang, { type: 'conjunction' }).format(d.lahella)}` : d.label}</option>)}
               </select>
             </Kentta>
             <Kentta nimi={wc.depart}>

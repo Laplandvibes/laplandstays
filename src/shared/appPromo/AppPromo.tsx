@@ -65,6 +65,7 @@ import { Fragment, useEffect, useState, type CSSProperties } from 'react';
 import { useLocation } from 'react-router-dom';
 import { CalendarDays, CloudSun, Car, ChevronRight, Download, MapPin, Mountain, Phone as PhoneIcon, Route, Sun, Ticket, TreePine, Wrench, X, type LucideIcon } from 'lucide-react';
 import APP_STATS from '../appStats';
+import { merkitseNosto, odotettava, seuraaOmaaVieritysta, VALI_MS } from '../nostot';
 import { COPY, UNIT_COPY, type Copy, type TextFocus } from './copy';
 import { FOCUS_SCREENS, SCREEN_TAB, shotSrc, type Focus, type Screen } from './screens';
 
@@ -169,6 +170,9 @@ const CSS = `
 .lvap-logo{display:block;width:auto;height:22px;margin:0;max-width:none}
 .lvap-slogan{font-size:15px;font-weight:600;line-height:1.3;color:rgba(249,250,251,.85)}
 .lvap-title{margin:18px 0 0;font-family:inherit;font-weight:750;font-size:clamp(20px,6.4cqi,26px);line-height:1.14;letter-spacing:-.02em;color:#F9FAFB;text-wrap:balance;text-transform:none}
+/* Leipäteksti: korean sana ei katkea keskeltä, japani katkeaa sanojen väliin. */
+.lvap:lang(ko) .lvap-in{word-break:keep-all;overflow-wrap:break-word}
+.lvap:lang(ja) .lvap-in{word-break:auto-phrase}
 .lvap-cjk .lvap-title,.lvap-cjk .lvap-lab{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:0;line-height:1.15;font-weight:700}
 .lvap-cjk .lvap-title{font-size:23px}
 .lvap-s{display:inline-block}
@@ -575,6 +579,7 @@ export function AppPromoNudge({ focus }: Props) {
     }
     let done = false;
     let retry = 0;
+    let puolivali = 0;
     // 🔴 Ei koskaan kahta pyyntöä yhtä aikaa: uutiskirjepopup on oikea modaali (60 s / 60 %), tämä laukeaa aiemmin.
     const modalUp = () => Boolean(document.querySelector('[role="dialog"][aria-modal="true"]'));
     const fire = () => {
@@ -582,7 +587,8 @@ export function AppPromoNudge({ focus }: Props) {
       // Sivulla on jo kiinteä lohko (revontuli- tai hätäyksikkö): sama sääntö kuin etusivulla, yksi pyyntö per ruutu.
       // Laukaisijat jäävät kuuntelemaan, joten kortti voi tulla, kun lukija siirtyy sivulle jolla lohkoa ei ole.
       if (document.querySelector('.lvap')) return;
-      if (modalUp()) {
+      // Uutiskirjeen jälkeen pidetään tauko: kaksi pyyntöä heti peräkkäin on lukijalle sama kuin kaksi yhtä aikaa.
+      if (modalUp() || odotettava('sovellus') > 0) {
         if (retry++ > 20) return cleanup();
         window.setTimeout(fire, 6_000);
         return;
@@ -593,17 +599,20 @@ export function AppPromoNudge({ focus }: Props) {
     };
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max >= 0.5) fire();
+      // Hetken viive: nopeasti sivun loppuun vierittävä saa uutiskirjeen, ei molempia.
+      if (!puolivali && max > 0 && window.scrollY / max >= 0.5) puolivali = window.setTimeout(fire, 2_500);
     };
     const onExit = (e: MouseEvent) => {
       if (e.clientY <= 0) fire();
     };
     const timer = window.setTimeout(fire, 45_000);
-    window.addEventListener('scroll', onScroll, { passive: true });
+    // Vain lukijan oma vieritys lasketaan, ei linkin hyppyä sivun osioon.
+    const lopetaVieritys = seuraaOmaaVieritysta(onScroll);
     document.addEventListener('mouseleave', onExit);
     function cleanup() {
       window.clearTimeout(timer);
-      window.removeEventListener('scroll', onScroll);
+      window.clearTimeout(puolivali);
+      lopetaVieritys();
       document.removeEventListener('mouseleave', onExit);
     }
     return cleanup;
@@ -614,11 +623,24 @@ export function AppPromoNudge({ focus }: Props) {
   const [modalUp, setModalUp] = useState(false);
   useEffect(() => {
     if (!show) return;
-    const check = () => setModalUp(Boolean(document.querySelector('[role="dialog"][aria-modal="true"]')));
+    merkitseNosto('sovellus');
+    let paluu = 0;
+    let oliAuki = false;
+    const check = () => {
+      if (document.querySelector('[role="dialog"][aria-modal="true"]')) {
+        window.clearTimeout(paluu);
+        paluu = 0;
+        oliAuki = true;
+        setModalUp(true);
+      } else if (oliAuki && !paluu) {
+        // Kortti palaa vasta tauon jälkeen, ei samalla hetkellä kun ikkuna suljetaan.
+        paluu = window.setTimeout(() => { oliAuki = false; paluu = 0; setModalUp(false); }, VALI_MS);
+      }
+    };
     check();
     const mo = new MutationObserver(check);
     mo.observe(document.body, { childList: true, subtree: true });
-    return () => mo.disconnect();
+    return () => { mo.disconnect(); window.clearTimeout(paluu); merkitseNosto('sovellus'); };
   }, [show]);
 
   const close = () => {

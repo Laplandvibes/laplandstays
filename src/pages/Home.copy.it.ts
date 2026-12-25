@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Quale destinazione della Lapponia è la migliore per una prima visita?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi è l'introduzione più semplice: voli invernali diretti per Kittilä, ristoranti e negozi a piedi, camere e appartamenti Lapland Hotels in centro e un programma completo di safari dal paese. Ylläs offre un soggiorno più tranquillo e più vicino alla natura, mentre Saariselkä e Inari sono ideali per chi cerca una natura più selvaggia e più igloo di vetro."
+          "text": "Levi è la più semplice. In inverno ci sono voli diretti per Kittilä da molte città, e ristoranti, negozi e safari si raggiungono a piedi. Ylläs è più tranquilla. Saariselkä e Inari sono adatte se vuole andare più a fondo nella natura selvaggia o dormire sotto un tetto di vetro."
         }
       }
     ]

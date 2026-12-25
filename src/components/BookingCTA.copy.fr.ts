@@ -6,7 +6,7 @@ const copy: Copy = {
     lead: "Les igloos de verre et les chalets aurores sont en nombre limité, et les semaines de Noël, du Nouvel An et des vacances scolaires d'hiver se remplissent en premier. Consultez dès maintenant les dates libres.",
     primaryCta: 'Voir prix et disponibilités',
     secondaryCta: 'Commencer par Levi',
-    bestTimeLabel: 'Les chalets des vacances scolaires d\'hiver se réservent en moyenne quatre mois à l\'avance',
+    bestTimeLabel: 'Les chalets des vacances scolaires d\'hiver se réservent en moyenne quatre mois à l\'avance.',
     statsLabel: '7 destinations · plus de 12 adresses citées',
     trust: [
       { title: 'Le prix pour vos dates', body: "Vous voyez toujours le prix du service de réservation pour les dates choisies. Nous n'affichons pas ici de tarifs vite périmés." },

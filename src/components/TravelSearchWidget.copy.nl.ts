@@ -14,7 +14,7 @@ const copy: Copy = {
     searchHotels: 'Hotels & huisjes zoeken',
     searchFlights: 'Vluchten zoeken',
     compareCars: 'Autoverhuur vergelijken',
-    poweredBy: (provider: string) => `Aangeboden door ${provider}, u boekt veilig op hun platform`,
+    poweredBy: (provider: string) => `Aangeboden door ${provider}, u boekt veilig op hun platform.`,
     guestSingular: 'gast',
     guestPlural: 'gasten',
     destOptions: {

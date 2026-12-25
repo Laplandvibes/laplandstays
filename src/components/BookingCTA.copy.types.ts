@@ -17,7 +17,7 @@ export const en = {
     lead: 'There is a limited number of glass igloos and northern lights cabins, and the weeks around Christmas, New Year and the winter school holidays fill up first. Check the free dates now.',
     primaryCta: 'See prices & availability',
     secondaryCta: 'Start with Levi',
-    bestTimeLabel: 'Cabins for the winter school holidays are booked four months ahead on average',
+    bestTimeLabel: 'Cabins for the winter school holidays are booked four months ahead on average.',
     statsLabel: '7 destinations · 12+ named places to stay',
     trust: [
       { title: 'The price for your dates', body: 'You always see the price from the booking service for the dates you pick. We do not print rates here that go out of date.' },

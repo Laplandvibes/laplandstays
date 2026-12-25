@@ -175,8 +175,8 @@ Das Skigebiet hat 41 Pisten und 22 Lifte, und diese Saison läuft vom 2. Oktober
     { title: 'Karhunkierros, 81 km', body: 'Der beliebteste Wanderweg Finnlands beginnt und endet in Saarua in Ost-Ruka, wo Sie kostenlos parken. Er führt durch den Oulanka-Nationalpark und wird von Ende Mai bis Oktober begangen; im Winter ist der Weg nicht sicher begehbar.' },
     { title: 'Oulanka-Nationalpark', body: 'Gegründet 1956, 286 km² groß und 30 km von Ruka entfernt. Mit 187.400 Besuchen im Jahr 2024 ist er der meistbesuchte der Nationalparks rund um Kuusamo.' },
     { title: 'Riisitunturi und der Schnee in den Baumkronen', body: 'Der Riisitunturi-Nationalpark liegt 30 km von Ruka entfernt. Ab Oktober sammeln sich Schnee und Raureif auf den Fichten, und von Januar bis März können die Bäume ganz eingeschneit sein. Mildes oder windiges Wetter kann den Schnee schnell herunterholen. Auf dem Gipfel des Fjälls steht eine offene Wildnishütte. Zum Park fahren keine öffentlichen Verkehrsmittel.' },
-    { title: 'Wo Sie das Polarlicht beobachten', body: 'Ruka selbst nennt den Juhannuskallio, den Sie mit dem Auto erreichen, sowie das Gebiet um Valtavaara und Konttainen. Von August bis November kann das Polarlicht an See- und Teichufern rund um Kuusamo zweimal zu sehen sein: am Himmel und auf dem Wasser.' },
-    { title: 'Sommer: Bikepark und Mitternachtssonne', body: 'Vier Lifte bedienen den Ruka Bike Park, und in der Gegend gibt es 300 km Wanderwege und 180 km Mountainbike-Strecken. In Kuusamo dauert die Mitternachtssonne von Mitte Juni bis Monatsende.' },
+    { title: 'Wo Sie das Polarlicht beobachten', body: 'Ruka empfiehlt den Juhannuskallio, den Sie mit dem Auto erreichen, sowie das Gebiet um Valtavaara und Konttainen. Von August bis November kann das Polarlicht an See- und Teichufern rund um Kuusamo zweimal zu sehen sein, am Himmel und auf dem Wasser.' },
+    { title: 'Im Sommer Bikepark und Mitternachtssonne', body: 'Vier Lifte bedienen den Ruka Bike Park, und in der Gegend gibt es 300 km Wanderwege und 180 km Mountainbike-Strecken. In Kuusamo dauert die Mitternachtssonne von Mitte Juni bis Monatsende.' },
   ],
   whenToGo: `Die Skisaison läuft vom 2. Oktober 2026 bis zum 2. Mai 2027; von Dezember bis Mitte April gibt es freitags Nachtskifahren von 19 bis 23 Uhr.
 Polarlichter brauchen dunkle Nächte, also Herbst bis Vorfrühling; von August bis November können sie sich an Seeufern im offenen Wasser spiegeln.
@@ -185,7 +185,7 @@ Auf dem Karhunkierros wird von Ende Mai bis Oktober gewandert; Juli und Septembe
 Der Flughafenbus wartet auf jeden Linienflug. Reservieren Sie einen Platz im Voraus, spätestens 24 Stunden vorher; ohne Reservierung fahren Sie nur mit, wenn Platz frei ist.
 Mit der Bahn nehmen Sie den Nachtzug von Helsinki nach Kemijärvi und den Anschlussbus nach Ruka. Mit dem Auto sind es ab Helsinki etwas über 800 km auf der Staatsstraße 5.`,
   stayTypes: [
-    'Apartments im autofreien Dorf, wenige Schritte von den Liften; jedes Apartment im Ski-Inn RukaVillage hat eine Sauna und einen Trockenschrank für die Skiausrüstung.',
+    'Apartments im autofreien Dorf, direkt bei den Liften. Jedes Apartment im Ski-Inn RukaVillage hat eine Sauna und einen Trockenschrank für die Skiausrüstung.',
     'Hotels am Fjäll, vom Berghotel mit Ski-in/Ski-out bis zu Zimmern mit Blick auf den Juhannuskallio.',
     'Ferienhäuser rund um das Fjäll und an den Seen von Kuusamo.',
     'Abseits der Pisten: ein Gutshaus am See sowie ein Hotel mit Wasserpark und Spa nahe der Stadt Kuusamo, 22 km entfernt.',
@@ -251,7 +251,7 @@ const ja: DestinationBody = {
     { title: 'Oulanka国立公園', body: '1956年に設立され、面積は286 km²、ルカから30 km。2024年の来訪数は187,400回で、クーサモ周辺の国立公園で最も多くの人が訪れています。' },
     { title: 'Riisitunturiと樹氷', body: 'Riisitunturi国立公園はルカから30kmです。トウヒの木には10月から雪と霧氷がつき始め、1月から3月まで木々が真っ白に覆われることもあります。暖かい日や風の強い日には、雪が一気に落ちることもあります。山頂には誰でも使える無人小屋があります。公園へ行く公共交通機関はありません。' },
     { title: 'オーロラを見る場所', body: 'リゾートが挙げているのは、車で行けるJuhannuskallioと、ValtavaaraとKonttainenのエリアです。8月から11月には、クーサモ周辺の湖や池のほとりで、空と水面の二か所にオーロラが現れることがあります。' },
-    { title: '夏：バイクパークと白夜', body: 'Ruka Bike Parkには四基のリフトがあり、エリアには300 kmのハイキングルートと180 kmのマウンテンバイクルートがあります。クーサモの白夜は6月中旬から月末まで続きます。' },
+    { title: '夏のバイクパークと白夜', body: 'Ruka Bike Parkには四基のリフトがあり、エリアには300 kmのハイキングルートと180 kmのマウンテンバイクルートがあります。クーサモの白夜は6月中旬から月末まで続きます。' },
   ],
   whenToGo: `スキーシーズンは2026年10月2日から2027年5月2日まで。12月から4月中旬までは、毎週金曜日の午後7時〜11時にナイタースキーができます。
 オーロラには暗い夜が必要なので、見られるのは秋から早春です。8月〜11月は、湖岸で凍っていない水面にオーロラが映ることがあります。
@@ -325,8 +325,8 @@ Skidorten har 41 backar och 22 liftar, och den här säsongen pågår från den 
     { title: 'Karhunkierros, 81 km', body: 'Finlands populäraste vandringsled börjar och slutar i Saarua i östra Ruka, där parkeringen är gratis. Leden går genom Oulanka nationalpark och vandras från slutet av maj till oktober; på vintern är leden inte säker att använda.' },
     { title: 'Oulanka nationalpark', body: 'Grundad 1956, 286 km² och 30 km från Ruka. Med 187 400 besök 2024 är det den mest besökta nationalparken runt Kuusamo.' },
     { title: 'Riisitunturi och de snötyngda granarna', body: 'Riisitunturi nationalpark ligger 30 km från Ruka. I oktober börjar snö och rimfrost byggas upp på granarna, och från januari till mars kan träden vara helt täckta. Milt eller blåsigt väder kan få snön att falla av snabbt. På fjälltoppen står en öppen vildmarksstuga. Det går ingen kollektivtrafik till parken.' },
-    { title: 'Här ser du norrskenet', body: 'Skidorten tipsar själv om Juhannuskallio, dit du kan köra bil, och om området kring Valtavaara och Konttainen. Från augusti till november kan du vid sjöar och tjärnar runt Kuusamo se norrskenet två gånger: på himlen och i vattnet.' },
-    { title: 'Sommar: cykelpark och midnattssol', body: 'Fyra liftar går till Ruka Bike Park, och området har 300 km vandringsleder och 180 km mountainbikeleder. I Kuusamo varar midnattssolen från mitten av juni till slutet av månaden.' },
+    { title: 'Här ser du norrskenet', body: 'Skidorten tipsar själv om Juhannuskallio, dit du kan köra bil, och om området kring Valtavaara och Konttainen. Från augusti till november kan du vid sjöar och tjärnar runt Kuusamo se norrskenet två gånger, på himlen och i vattnet.' },
+    { title: 'Cykelpark och midnattssol på sommaren', body: 'Fyra liftar går till Ruka Bike Park, och området har 300 km vandringsleder och 180 km mountainbikeleder. I Kuusamo varar midnattssolen från mitten av juni till slutet av månaden.' },
   ],
   whenToGo: `Skidsäsongen pågår från den 2 oktober 2026 till den 2 maj 2027, med kvällsåkning på fredagar kl. 19.00–23.00 från december till mitten av april.
 Norrskenet kräver mörka nätter, alltså från hösten till tidig vår; från augusti till november kan det speglas i det öppna vattnet vid sjöstränderna.
@@ -335,7 +335,7 @@ Karhunkierros vandras från slutet av maj till oktober; juli och september, med 
 Flygbussen väntar in varje reguljärt flyg. Boka plats i förväg, senast 24 timmar före resan; utan bokning kommer du bara med om det finns plats.
 Med tåg tar du nattåget från Helsingfors till Kemijärvi och anslutningsbussen till Ruka. Med bil är det drygt 800 km från Helsingfors längs riksväg 5.`,
   stayTypes: [
-    'Lägenheter i den bilfria byn, några steg från liftarna; varje lägenhet på Ski-Inn RukaVillage har bastu och torkskåp för skidutrustningen.',
+    'Lägenheter i den bilfria byn, alldeles intill liftarna. Varje lägenhet på Ski-Inn RukaVillage har bastu och torkskåp för skidutrustningen.',
     'Hotell på fjället, från ett fjällhotell med ski in/ski out till rum med utsikt mot Juhannuskallio.',
     'Semesterstugor runt fjället och vid Kuusamos sjöar.',
     'En bit från backarna: en herrgård vid en sjö, och ett hotell med äventyrsbad och spa strax utanför Kuusamo centrum, 22 km bort.',
@@ -400,8 +400,8 @@ La estación tiene 41 pistas y 22 remontes, y esta temporada va del 2 de octubre
     { title: 'Karhunkierros, 81 km', body: 'La ruta de senderismo más popular de Finlandia empieza y termina en Saarua, en el este de Ruka, donde el aparcamiento es gratuito. Atraviesa el Parque Nacional de Oulanka y se recorre de finales de mayo a octubre; en invierno la ruta no es segura.' },
     { title: 'Parque Nacional de Oulanka', body: 'Fundado en 1956, tiene 286 km² y está a 30 km de Ruka. Con 187.400 visitas en 2024, es el parque nacional más concurrido de los alrededores de Kuusamo.' },
     { title: 'Riisitunturi y los abetos cargados de nieve', body: 'El Parque Nacional de Riisitunturi está a 30 km de Ruka. La nieve y la escarcha empiezan a acumularse en los abetos en octubre, y los árboles pueden seguir cubiertos de enero a marzo. El tiempo suave o ventoso puede hacer caer esa nieve enseguida. En la cima del fjäll hay un refugio libre. Al parque no llega el transporte público.' },
-    { title: 'Dónde ver la aurora boreal', body: 'La estación recomienda Juhannuskallio, al que se llega en coche, y la zona de Valtavaara y Konttainen. De agosto a noviembre, en las orillas de los lagos y estanques de Kuusamo la aurora puede verse dos veces: en el cielo y en el agua.' },
-    { title: 'Verano: bike park y sol de medianoche', body: 'Cuatro remontes dan servicio al Ruka Bike Park, y la zona tiene 300 km de rutas de senderismo y 180 km de rutas de bicicleta de montaña. En Kuusamo, el sol de medianoche dura de mediados de junio a finales de mes.' },
+    { title: 'Dónde ver la aurora boreal', body: 'La estación recomienda Juhannuskallio, al que se llega en coche, y la zona de Valtavaara y Konttainen. De agosto a noviembre, en las orillas de los lagos y estanques de Kuusamo la aurora puede verse dos veces, en el cielo y en el agua.' },
+    { title: 'Bike park y sol de medianoche en verano', body: 'Cuatro remontes dan servicio al Ruka Bike Park, y la zona tiene 300 km de rutas de senderismo y 180 km de rutas de bicicleta de montaña. En Kuusamo, el sol de medianoche dura de mediados de junio a finales de mes.' },
   ],
   whenToGo: `La temporada de esquí va del 2 de octubre de 2026 al 2 de mayo de 2027, con esquí nocturno los viernes de 19:00 a 23:00 entre diciembre y mediados de abril.
 La aurora boreal necesita noches oscuras, así que la época va del otoño a principios de la primavera; de agosto a noviembre, en las orillas de los lagos puede reflejarse en el agua aún sin helar.
@@ -475,8 +475,8 @@ A estação tem 41 pistas e 22 teleféricos, e esta temporada vai de 2 de outubr
     { title: 'Karhunkierros, 81 km', body: 'A trilha de caminhada mais popular da Finlândia começa e termina em Saarua, no leste de Ruka, onde o estacionamento é gratuito. Ela atravessa o Parque Nacional Oulanka e é percorrida do fim de maio a outubro; no inverno, não é seguro usar a trilha.' },
     { title: 'Parque Nacional Oulanka', body: 'Criado em 1956, tem 286 km² e fica a 30 km de Ruka. Com 187.400 visitas em 2024, é o mais visitado dos parques nacionais da região de Kuusamo.' },
     { title: 'Riisitunturi e a neve sobre os abetos', body: 'O Parque Nacional Riisitunturi fica a 30 km de Ruka. A neve e a geada começam a se acumular nos abetos em outubro, e as árvores podem ficar cobertas de janeiro a março. Tempo ameno ou com vento pode derrubar essa neve rapidamente. No topo do fjäll há um abrigo aberto para caminhantes. Não há transporte público até o parque.' },
-    { title: 'Onde ver a aurora boreal', body: 'A estação de esqui indica Juhannuskallio, aonde se chega de carro, e a área de Valtavaara e Konttainen. De agosto a novembro, nas margens dos lagos e lagoas de Kuusamo, a aurora pode aparecer duas vezes: no céu e na água.' },
-    { title: 'Verão: bike park e sol da meia-noite', body: 'Quatro teleféricos atendem o Ruka Bike Park, e a região tem 300 km de trilhas de caminhada e 180 km de trilhas de mountain bike. Em Kuusamo, o sol da meia-noite dura de meados de junho ao fim do mês.' },
+    { title: 'Onde ver a aurora boreal', body: 'A estação de esqui indica Juhannuskallio, aonde se chega de carro, e a área de Valtavaara e Konttainen. De agosto a novembro, nas margens dos lagos e lagoas de Kuusamo, a aurora pode aparecer duas vezes, no céu e na água.' },
+    { title: 'Bike park e sol da meia-noite no verão', body: 'Quatro teleféricos atendem o Ruka Bike Park, e a região tem 300 km de trilhas de caminhada e 180 km de trilhas de mountain bike. Em Kuusamo, o sol da meia-noite dura de meados de junho ao fim do mês.' },
   ],
   whenToGo: `A temporada de esqui vai de 2 de outubro de 2026 a 2 de maio de 2027, com esqui noturno às sextas-feiras, das 19h às 23h, de dezembro a meados de abril.
 A aurora boreal precisa de noites escuras, ou seja, do outono ao início da primavera; de agosto a novembro, ela pode se refletir na água ainda sem gelo, nas margens dos lagos.
@@ -485,7 +485,7 @@ A Karhunkierros é percorrida do fim de maio a outubro; julho e setembro, com as
 O ônibus do aeroporto espera todos os voos regulares. Reserve o lugar com pelo menos 24 horas de antecedência; sem reserva, você só embarca se houver vaga.
 De trem, pegue o trem noturno de Helsinque a Kemijärvi e o ônibus de conexão até Ruka. De carro, são pouco mais de 800 km a partir de Helsinque, pela rodovia 5.`,
   stayTypes: [
-    'Apartamentos no vilarejo sem carros, a poucos passos dos teleféricos; todos os apartamentos do Ski-Inn RukaVillage têm sauna e armário de secagem para o equipamento de esqui.',
+    'Apartamentos no vilarejo sem carros, a poucos passos dos teleféricos. Todos os apartamentos do Ski-Inn RukaVillage têm sauna e armário de secagem para o equipamento de esqui.',
     'Hotéis no fjäll, de um hotel de montanha ao pé da pista a quartos com vista para Juhannuskallio.',
     'Cabanas de temporada ao redor do fjäll e à beira dos lagos de Kuusamo.',
     'Longe das pistas: um solar à beira do lago e um hotel com parque aquático e spa perto da cidade de Kuusamo, a 22 km.',
@@ -551,7 +551,7 @@ const ko: DestinationBody = {
     { title: 'Oulanka 국립공원', body: '1956년에 지정되었고 면적은 286km², 루카에서 30km 거리입니다. 2024년 방문 횟수는 187,400회로, 쿠사모 주변 국립공원 가운데 가장 많습니다.' },
     { title: 'Riisitunturi와 눈 덮인 가문비나무', body: 'Riisitunturi 국립공원은 루카에서 30km 떨어져 있습니다. 10월부터 가문비나무에 눈과 상고대가 쌓이기 시작하고, 1월부터 3월까지 나무가 하얗게 덮여 있기도 합니다. 날씨가 포근하거나 바람이 불면 눈이 금세 떨어질 수 있습니다. 산 정상에는 누구나 이용할 수 있는 야생 오두막이 있습니다. 공원까지 가는 대중교통은 없습니다.' },
     { title: '오로라는 어디서 볼까', body: '리조트가 꼽는 곳은 차로 갈 수 있는 Juhannuskallio, 그리고 Valtavaara와 Konttainen 일대입니다. 8월부터 11월까지는 쿠사모 주변의 호숫가와 연못가에서 오로라를 두 번 볼 수도 있습니다. 한 번은 하늘에서, 또 한 번은 물 위에서입니다.' },
-    { title: '여름: 바이크 파크와 백야', body: 'Ruka Bike Park에는 리프트 네 기가 운행되며, 이 지역에는 하이킹 코스 300km와 산악자전거 코스 180km가 있습니다. 쿠사모의 백야는 6월 중순부터 6월 말까지 이어집니다.' },
+    { title: '여름의 바이크 파크와 백야', body: 'Ruka Bike Park에는 리프트 네 기가 운행되며, 이 지역에는 하이킹 코스 300km와 산악자전거 코스 180km가 있습니다. 쿠사모의 백야는 6월 중순부터 6월 말까지 이어집니다.' },
   ],
   whenToGo: `스키 시즌은 2026년 10월 2일부터 2027년 5월 2일까지이며, 12월부터 4월 중순까지는 매주 금요일 저녁 7시부터 밤 11시까지 야간 스키를 탈 수 있습니다.
 오로라는 어두운 밤이 있어야 보이므로 가을부터 이른 봄까지가 적기입니다. 8월부터 11월까지는 얼지 않은 호수 수면에 오로라가 비치기도 합니다.
@@ -625,8 +625,8 @@ La station compte 41 pistes et 22 remontées mécaniques, et cette saison s’
     { title: 'Karhunkierros, 81 km', body: 'Le sentier de randonnée le plus populaire de Finlande commence et se termine à Saarua, à l’est de Ruka ; le stationnement y est gratuit. Il traverse le parc national d’Oulanka et se parcourt de fin mai à octobre ; en hiver, le sentier n’est pas sûr.' },
     { title: 'Parc national d’Oulanka', body: 'Créé en 1956, il couvre 286 km² et se trouve à 30 km de Ruka. Avec 187 400 visites en 2024, c’est le plus fréquenté des parcs nationaux de la région de Kuusamo.' },
     { title: 'Riisitunturi et ses épicéas chargés de neige', body: 'Le parc national de Riisitunturi est à 30 km de Ruka. La neige et le givre commencent à s’accumuler sur les épicéas en octobre, et les arbres peuvent en rester couverts de janvier à mars. Un temps doux ou venteux peut vite faire tomber cette neige. Un refuge en libre accès se dresse au sommet du fjäll. Aucun transport en commun ne dessert le parc.' },
-    { title: 'Où observer les aurores boréales', body: 'La station cite Juhannuskallio, accessible en voiture, ainsi que le secteur de Valtavaara et de Konttainen. D’août à novembre, au bord des lacs et des étangs de Kuusamo, l’aurore peut apparaître deux fois : dans le ciel et sur l’eau.' },
-    { title: 'L’été : bike park et soleil de minuit', body: 'Quatre remontées desservent le Ruka Bike Park, et le secteur compte 300 km d’itinéraires de randonnée et 180 km de pistes de VTT. À Kuusamo, le soleil de minuit dure de la mi-juin à la fin du mois.' },
+    { title: 'Où observer les aurores boréales', body: 'La station recommande Juhannuskallio, accessible en voiture, ainsi que le secteur de Valtavaara et de Konttainen. D’août à novembre, au bord des lacs et des étangs de Kuusamo, l’aurore peut apparaître deux fois, dans le ciel et sur l’eau.' },
+    { title: 'Bike park et soleil de minuit en été', body: 'Quatre remontées desservent le Ruka Bike Park, et le secteur compte 300 km d’itinéraires de randonnée et 180 km de pistes de VTT. À Kuusamo, le soleil de minuit dure de la mi-juin à la fin du mois.' },
   ],
   whenToGo: `La saison de ski s’étend du 2 octobre 2026 au 2 mai 2027, avec du ski nocturne le vendredi de 19 h à 23 h, de décembre à la mi-avril.
 Les aurores boréales demandent des nuits noires, donc de l’automne au début du printemps ; d’août à novembre, au bord des lacs, l’eau encore libre de glace peut les refléter.
@@ -635,7 +635,7 @@ Le Karhunkierros se parcourt de fin mai à octobre ; les mois les plus fréquen
 Le bus de l’aéroport attend chaque vol régulier. Réservez votre place à l’avance, au plus tard 24 heures avant ; sans réservation, vous ne montez que s’il reste de la place.
 En train, prenez le train de nuit d’Helsinki à Kemijärvi, puis le bus en correspondance jusqu’à Ruka. En voiture, comptez un peu plus de 800 km depuis Helsinki par la route 5.`,
   stayTypes: [
-    'Appartements dans le village sans voitures, à quelques pas des remontées ; tous les appartements du Ski-Inn RukaVillage ont un sauna et une armoire de séchage pour l’équipement de ski.',
+    'Appartements dans le village sans voitures, à quelques pas des remontées. Tous les appartements du Ski-Inn RukaVillage ont un sauna et une armoire de séchage pour l’équipement de ski.',
     'Hôtels sur le fjäll, d’un hôtel de montagne skis aux pieds à des chambres avec vue sur Juhannuskallio.',
     'Chalets de vacances autour du fjäll et au bord des lacs de Kuusamo.',
     'À l’écart des pistes : un manoir au bord d’un lac, et un hôtel avec parc aquatique et spa près de la ville de Kuusamo, à 22 km.',
@@ -700,8 +700,8 @@ Il comprensorio conta 41 piste e 22 impianti di risalita, e questa stagione va d
     { title: 'Karhunkierros, 81 km', body: "Il sentiero escursionistico più frequentato della Finlandia parte e arriva a Saarua, nella parte est di Ruka, dove il parcheggio è gratuito. Attraversa il parco nazionale di Oulanka e si percorre da fine maggio a ottobre; in inverno il sentiero non è sicuro." },
     { title: 'Parco nazionale di Oulanka', body: 'Fondato nel 1956, si estende su 286 km² ed è a 30 km da Ruka. Con 187.400 visite nel 2024 è il più visitato dei parchi nazionali intorno a Kuusamo.' },
     { title: 'Riisitunturi e la neve sugli abeti', body: "Il parco nazionale di Riisitunturi è a 30 km da Ruka. Neve e galaverna iniziano ad accumularsi sugli abeti a ottobre, e da gennaio a marzo gli alberi possono restarne coperti. Con tempo mite o ventoso la neve può cadere in fretta. In cima al fjäll c'è un rifugio aperto a tutti. Il parco non è servito dai mezzi pubblici." },
-    { title: "Dove guardare l'aurora boreale", body: "Il comprensorio indica Juhannuskallio, raggiungibile in auto, e la zona di Valtavaara e Konttainen. Da agosto a novembre, sulle rive dei laghi e degli stagni intorno a Kuusamo, l'aurora può comparire due volte: in cielo e sull'acqua." },
-    { title: 'Estate: bike park e sole di mezzanotte', body: 'Quattro impianti servono il Ruka Bike Park, e la zona ha 300 km di sentieri escursionistici e 180 km di percorsi per mountain bike. A Kuusamo il sole di mezzanotte dura da metà giugno alla fine del mese.' },
+    { title: "Dove guardare l'aurora boreale", body: "Il comprensorio consiglia Juhannuskallio, raggiungibile in auto, e la zona di Valtavaara e Konttainen. Da agosto a novembre, sulle rive dei laghi e degli stagni intorno a Kuusamo, l'aurora può comparire due volte, in cielo e sull'acqua." },
+    { title: 'D\'estate bike park e sole di mezzanotte', body: 'Quattro impianti servono il Ruka Bike Park, e la zona ha 300 km di sentieri escursionistici e 180 km di percorsi per mountain bike. A Kuusamo il sole di mezzanotte dura da metà giugno alla fine del mese.' },
   ],
   whenToGo: `La stagione sciistica va dal 2 ottobre 2026 al 2 maggio 2027, con sci notturno il venerdì dalle 19 alle 23 tra dicembre e metà aprile.
 L'aurora boreale ha bisogno di notti buie, quindi dall'autunno all'inizio della primavera; da agosto a novembre le rive dei laghi possono rifletterla sull'acqua non ancora ghiacciata.
@@ -775,8 +775,8 @@ Het skigebied heeft 41 pistes en 22 liften, en dit seizoen loopt van 2 oktober 2
     { title: 'Karhunkierros, 81 km', body: 'De populairste wandelroute van Finland begint en eindigt in Saarua in Oost-Ruka, waar parkeren gratis is. De route loopt door het nationaal park Oulanka en wordt gelopen van eind mei tot oktober; in de winter is de route niet veilig te gebruiken.' },
     { title: 'Nationaal park Oulanka', body: 'Opgericht in 1956, 286 km² groot en 30 km van Ruka. Met 187.400 bezoeken in 2024 is Oulanka het meest bezochte nationale park rond Kuusamo.' },
     { title: 'Riisitunturi en de besneeuwde sparren', body: 'Het nationaal park Riisitunturi ligt 30 km van Ruka. In oktober beginnen sneeuw en rijp zich op de sparren op te hopen, en van januari tot maart kunnen de bomen er helemaal mee bedekt zijn. Bij zacht of winderig weer kan de sneeuw er snel af vallen. Boven op de fjäll staat een open wildernishut. Er is geen openbaar vervoer naar het park.' },
-    { title: 'Waar u het noorderlicht kunt zien', body: 'Het skigebied raadt Juhannuskallio aan, dat met de auto bereikbaar is, en het gebied rond Valtavaara en Konttainen. Van augustus tot november kunt u het noorderlicht aan de oevers van meren en vennen rond Kuusamo twee keer zien: aan de hemel en in het water.' },
-    { title: 'Zomer: bikepark en middernachtzon', body: 'Vier liften bedienen Ruka Bike Park, en het gebied heeft 300 km wandelroutes en 180 km mountainbikeroutes. In Kuusamo duurt de middernachtzon van half juni tot het eind van de maand.' },
+    { title: 'Waar u het noorderlicht kunt zien', body: 'Het skigebied raadt Juhannuskallio aan, dat met de auto bereikbaar is, en het gebied rond Valtavaara en Konttainen. Van augustus tot november kunt u het noorderlicht aan de oevers van meren en vennen rond Kuusamo twee keer zien, aan de hemel en in het water.' },
+    { title: 'Bikepark en middernachtzon in de zomer', body: 'Vier liften bedienen Ruka Bike Park, en het gebied heeft 300 km wandelroutes en 180 km mountainbikeroutes. In Kuusamo duurt de middernachtzon van half juni tot het eind van de maand.' },
   ],
   whenToGo: `Het skiseizoen loopt van 2 oktober 2026 tot 2 mei 2027, met avondskiën op vrijdag, van 19.00 tot 23.00 uur, van december tot half april.
 Het noorderlicht vraagt om donkere nachten, dus van de herfst tot het vroege voorjaar; van augustus tot november kan het aan de oevers van meren weerspiegelen in open water.
@@ -785,7 +785,7 @@ De Karhunkierros wordt gelopen van eind mei tot oktober; juli en september zijn 
 De luchthavenbus wacht op elke lijnvlucht. Reserveer vooraf een plaats, uiterlijk 24 uur van tevoren; zonder reservering kunt u alleen mee als er plaats is.
 Per trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende bus naar Ruka. Met de auto is het vanuit Helsinki iets meer dan 800 km via weg 5.`,
   stayTypes: [
-    'Appartementen in het autovrije dorp, vlak bij de liften; alle appartementen van Ski-Inn RukaVillage hebben een sauna en een droogkast voor skispullen.',
+    'Appartementen in het autovrije dorp, vlak bij de liften. Alle appartementen van Ski-Inn RukaVillage hebben een sauna en een droogkast voor skispullen.',
     'Hotels op de fjäll, van een berghotel met ski-in, ski-out tot kamers met uitzicht op Juhannuskallio.',
     'Vakantiehuisjes rond de fjäll en aan de meren van Kuusamo.',
     'Buiten de pistes: een landhuis aan een meer, en een hotel met waterpark en spa net buiten het centrum van Kuusamo, op 22 km.',
@@ -850,8 +850,8 @@ const zhCN: DestinationBody = {
     { title: 'Karhunkierros步道，81公里', body: '芬蘭最熱門的健行步道，起點和終點都在魯卡東側的Saarua，那裡可以免費停車。步道穿越Oulanka國家公園，健行季從5月底到10月；冬季走這條步道並不安全。' },
     { title: 'Oulanka國家公園', body: '1956年成立，面積286平方公里，距魯卡30公里。2024年的造訪人次達187,400，是庫薩莫周邊國家公園中造訪人次最多的一座。' },
     { title: 'Riisitunturi與樹冰', body: 'Riisitunturi國家公園距魯卡30公里。10月起，雪和霧凇開始堆積在雲杉上，1月到3月間樹木可能整棵被覆蓋。遇到回暖或颳風，積雪可能很快掉落。山頂有一間對外開放的荒野小屋。公園沒有大眾運輸可以抵達。' },
-    { title: '在哪裡看極光', body: '度假區推薦開車就能到的Juhannuskallio，以及Valtavaara和Konttainen一帶。8月到11月，庫薩莫周邊的湖岸與池畔有機會同時看到兩道極光：一道在天空，一道在水面上。' },
-    { title: '夏季：單車公園與午夜陽光', body: 'Ruka Bike Park有四座纜車可用，這一帶另有300公里的健行路線和180公里的登山車路線。庫薩莫的午夜陽光從6月中旬持續到月底。' },
+    { title: '在哪裡看極光', body: '度假區推薦開車就能到的Juhannuskallio，以及Valtavaara和Konttainen一帶。8月到11月，庫薩莫周邊的湖岸與池畔有機會同時看到兩道極光，一道在天空，一道在水面上。' },
+    { title: '夏季的單車公園與午夜陽光', body: 'Ruka Bike Park有四座纜車可用，這一帶另有300公里的健行路線和180公里的登山車路線。庫薩莫的午夜陽光從6月中旬持續到月底。' },
   ],
   whenToGo: `雪季從2026年10月2日到2027年5月2日；12月至4月中旬，每週五晚上7點到11點開放夜間滑雪。
 看極光需要漆黑的夜晚，也就是秋季到早春；8月到11月，在湖岸還可能看到極光倒映在尚未結冰的水面上。
@@ -860,7 +860,7 @@ Karhunkierros步道的健行季從5月底到10月；7月和有秋色可賞的9�
 機場巴士會等候每一班定期航班。請提前預訂座位，最晚在出發前24小時；沒有預訂的話，只有在還有空位時才能上車。
 搭火車的話，從赫爾辛基搭夜車到凱米耶爾維，再轉乘接駁巴士到魯卡。開車則從赫爾辛基走5號公路，800公里出頭。`,
   stayTypes: [
-    '無車村莊裡的公寓，走幾步就到纜車；Ski-Inn RukaVillage的公寓每間都有桑拿和滑雪裝備烘乾櫃。',
+    '無車村莊裡的公寓，走幾步就到纜車。Ski-Inn RukaVillage的公寓每間都有桑拿和滑雪裝備烘乾櫃。',
     '山上的飯店：從可直接滑雪進出的山區飯店，到看得見Juhannuskallio的客房都有。',
     '山區周圍與庫薩莫湖畔的度假木屋。',
     '遠離雪道的選擇：湖畔莊園，以及位於22公里外庫薩莫市區附近、附設水上樂園與水療中心的飯店。',

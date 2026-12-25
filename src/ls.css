@@ -283,6 +283,14 @@
 .st-rivi--tieto { font-size: 16px; line-height: 1.5; color: #334155; }
 .st-rivi--tieto b { margin-bottom: 2px; }
 .st-paneeli--jako > .st-rivikortti { align-self: start; }
+/* Saapuminen: kulkuvälineet kahdessa palstassa, vuokra-auto koko leveydellä niiden alla. */
+@media (min-width: 900px) {
+  .st-rivikortti--palstat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-rivikortti--palstat > .st-rivi { align-items: start; padding: 18px 26px 20px; }
+  .st-rivikortti--palstat > .st-rivi:nth-child(2) { border-top: 0; }
+  .st-rivikortti--palstat > .st-rivi:nth-child(even) { border-left: 1px solid #DBE6F2; }
+  .st-rivikortti--palstat > .st-rivi:last-child:nth-child(odd) { grid-column: 1 / -1; align-items: center; }
+}
 
 /* ── Matkaohjelma numeroituina päivinä ── */
 .st-askeleet { display: grid; gap: 20px 56px; }
@@ -290,7 +298,7 @@
 .st-askeleet h3 { margin-bottom: 3px; font-family: var(--font-body); font-size: 19px; font-weight: 740; line-height: 1.28; letter-spacing: -.016em; color: #0F172A; }
 .st-askeleet .st-numero { margin-top: -5px; }
 @media (min-width: 1024px) { .st-askeleet { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 56px; } .st-askeleet > li { font-size: 17px; } .st-askeleet h3 { font-size: 21px; } }
-.st-juttu { margin-top: var(--ev-rako); transition: border-color .2s ease; }
+.st-juttu { margin-top: var(--ev-vali); transition: border-color .2s ease; }
 .st-juttu:hover { border-color: #7F9CBF; }
 .st-juttu .ev-h2 { font-size: clamp(24px, 20px + 1.1vw, 38px); }
 @media (min-width: 1024px) { .st-juttu.ev-jako { min-height: 360px; } }
@@ -421,9 +429,6 @@
 
 @media (min-width: 1024px) { .st-jaksot--leveat > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); } }
 
-/* Uutiskirjekortti samassa leveydessä kuin muu sisältö myös 1920 px:n näytöllä: täällä ei ole hubin sivumainoksia (sama kuin .lvf, st.css). */
-@media (min-width: 1720px) and (max-width: 2079.98px) { .lvuk.lvuk.lvuk { --lvuk-max: 1472px; } }
-
 /* ── Kuvakatsauksen korjaukset 24.12.2026 ── */
 /* Otsikko pysyy yhdellä rivillä, kun se mahtuu. Kahdella rivillä viimeinen sana ei jää yksin. */
 @media (min-width: 1024px) { .ev-ots h2 { text-wrap: balance; } }
@@ -456,6 +461,7 @@
 }
 /* Sivu ilman uutiskirjettä: viimeinen osio ei osu alaosan aaltoon. */
 .st-main:not(:has(section.lvuk)) { padding-bottom: clamp(44px, 6vw, 92px); }
+.st-main:not(:has(section.lvuk)) .st-sivu > .ev-osio:last-child { --ala: var(--ev-lumi) !important; }
 /* Lakisivujen omat tyhjät reunat pois: ylhäällä on jo yläpalkin tila. */
 
 /* Puhelimen napit: pitkä teksti mahtuu useammin yhdelle riville, ja kaksirivisessä nuoli pysyy tekstin vieressä. */
@@ -474,7 +480,7 @@
 
 /* ── Etusivu puhelimella: noin 15 ruutua (SAANNOT 53). Tekstit pysyvät sivulla, pitkät johdannot näkyvät tabletista ylöspäin. ── */
 @media (max-width: 639.98px) {
-  .st-etusivu { --ev-vali: 46px; }
+  .st-etusivu { --ev-vali: 40px; }
   .st-etusivu :is(.st-otsake .ev-ots-johdanto, .st-vain-iso, .st-hintapaneeli .st-teksti, .st-hintapaneeli .st-vinkki, .st-valintarivi) { display: none; }
   .st-etusivu :is(.st-hintarivi, .st-ankkurit) small { display: none; }
   .st-etusivu .st-otsake .ev-ots { margin-bottom: 20px; }
@@ -490,13 +496,14 @@
   .st-etusivu .ev-jako-teksti { gap: 14px; padding: 22px 18px 22px; }
   .st-etusivu .st-ankkurit > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); align-items: baseline; gap: 12px; padding-block: 10px 11px; }
   .st-etusivu .st-ankkurit dd { font-size: 16.5px; }
-  .st-etusivu .st-lupaukset { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; padding-block: 15px 16px; }
-  .st-etusivu .st-lupaukset b { margin: 0; font-size: 15.5px; line-height: 1.3; }
+  .st-etusivu .st-lupaukset { display: none; }
+  /* Perustelupaneeli jää puhelimella pois, joten sitä seuraavan osion tausta jatkaa edellisen väristä. */
+  .st-etusivu .st-vain-iso + .ev-osio { --yla: var(--ev-lumi) !important; }
   .st-etusivu .st-automainos-sisus > .st-osakuva { display: none; }
   .st-etusivu .st-lentoasemat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .st-etusivu .st-lentoasemat > * { min-height: 58px; padding-inline: 12px; }
   .st-etusivu .st-muistot .ev-kortti { display: grid; grid-template-columns: 112px minmax(0, 1fr); border-radius: 18px; }
-  .st-etusivu .st-muistot .ev-kortti-kuva { aspect-ratio: auto; min-height: 118px; }
+  .st-etusivu .st-muistot .ev-kortti-kuva { aspect-ratio: auto; min-height: 98px; }
   .st-etusivu .st-muistot .ev-kortti-teksti { justify-content: center; gap: 4px; padding: 13px 14px 14px; }
   .st-etusivu .st-muistot .ev-kortti h3 { font-size: 18px; }
 }

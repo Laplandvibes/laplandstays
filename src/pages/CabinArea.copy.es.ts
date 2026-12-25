@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Cabañas y casas de vacaciones en Saariselkä. Cabañas de troncos y apartamentos en el pueblo y hacia Kakslauttanen, con capacidad, dormitorios y superficie.',
       },
       h1: 'Cabañas en Saariselkä',
-      intro: 'Lomarengas ofrece {count} cabañas de alquiler en torno a Saariselkä y el Kaunispää, en el límite del parque nacional Urho Kekkonen. Es la más septentrional de las cuatro estaciones de esquí, así que aquí las noches de auroras son las más oscuras. Cada ficha indica el número de personas, los dormitorios, la superficie y la categoría en estrellas. El precio semanal y las semanas libres se consultan en Lomarengas.',
+      intro: 'Lomarengas ofrece {count} cabañas de alquiler en torno a Saariselkä y el Kaunispää, en el límite del parque nacional Urho Kekkonen. Es la más septentrional de las cuatro estaciones de esquí, así que aquí las noches de invierno son las más oscuras. Cada ficha indica el número de personas, los dormitorios, la superficie y la categoría en estrellas. El precio semanal y las semanas libres se consultan en Lomarengas.',
       split: {
         nearH2: 'Saariselkä y alrededores',
         nearNote: 'Cabañas en el pueblo de Saariselkä y a un máximo de 10 km de él.',
@@ -217,7 +217,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Fotos y datos del catálogo de productos de Lomarengas. El precio y las semanas libres están en el sitio web de Lomarengas, donde se hace la reserva. Lomarengas está en finlandés y en inglés; los enlaces abren la versión en inglés.',
   distance: 'a unos {km} km {from}',
   distanceUnder1: 'a menos de 1 km {from}',
-  distanceNote: 'Las distancias se miden en línea recta desde la ubicación de la cabaña (la que figura en su página de Lomarengas) hasta el pueblo, el centro urbano o la estación de esquí más cercanos, y se redondean al kilómetro; por carretera, la distancia es mayor.',
+  distanceNote: 'Las distancias se miden en línea recta desde la ubicación de la cabaña (la que figura en su página de Lomarengas) hasta el pueblo, el centro urbano o la estación de esquí más cercanos, y se redondean al kilómetro. Por carretera, la distancia es mayor.',
   otherAreasH2: 'Cabañas en otras zonas',
   destinationLink: 'Hoteles, iglús y guía',
   breadcrumbHome: 'Inicio',
