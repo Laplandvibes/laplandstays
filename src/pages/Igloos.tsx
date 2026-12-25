@@ -206,7 +206,7 @@ const BOOKING_ROWS = [
   },
   {
     period: 'Tammi–maaliskuu',
-    body: 'Lunta on varmimmin, lumihotellit ovat auki (Arctic SnowHotel 15.12.–31.3.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
+    body: 'Lunta on varmimmin, ja lumihotellit ovat auki (Arctic SnowHotel 15.12.–31.3.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
   },
   {
     period: 'Huhtikuusta eteenpäin',

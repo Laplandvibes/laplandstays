@@ -47,7 +47,7 @@ export const en = {
       {
         title: 'Outdoor hot tub',
         body: 'The water is about 40 °C, even when it is 20 degrees below zero outside. On a clear evening you may see the northern lights from the tub. Ask when you book whether the tub is heated before you arrive.',
-        lookForIn: 'Many slope-side apartments and lakeside cabins, and some wilderness hotels. On Finnish booking pages look for the word "palju". The photo is from Arctic SnowHotel.',
+        lookForIn: 'Many slope-side apartments and lakeside cabins, and some wilderness hotels. On Finnish booking pages look for the word "palju".',
         exampleNames: ['Levi slope-side apartments', 'Apukka Resort'],
       },
       {

@@ -25,7 +25,7 @@ export const en = {
     searchHotels: 'Search Hotels & Cabins',
     searchFlights: 'Search Flights',
     compareCars: 'Compare Car Rentals',
-    poweredBy: (provider: string) => `Provided by ${provider}. You book securely on their site.`,
+    poweredBy: (provider: string) => `Provided by ${provider}. You book securely on their site`,
     guestSingular: 'Guest',
     guestPlural: 'Guests',
     destOptions: {
