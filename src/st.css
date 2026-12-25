@@ -144,6 +144,7 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-ukk details { border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #fff; box-shadow: var(--ev-varjo); }
 .st-ukk summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 14px 18px; list-style: none; cursor: pointer; font-size: 17.5px; font-weight: 700; line-height: 1.3; letter-spacing: -.01em; color: #0F172A; }
 .st-ukk summary::-webkit-details-marker { display: none; }
+.st-ukk summary > span:has(> wbr) { word-break: keep-all; overflow-wrap: break-word; }
 .st-ukk summary i { position: relative; flex: none; width: 34px; height: 34px; border-radius: 50%; background: #DCE9F7; }
 .st-ukk summary i::before, .st-ukk summary i::after { content: ""; position: absolute; left: 10px; top: 16px; width: 14px; height: 2.4px; border-radius: 2px; background: #002F6C; transition: transform .2s ease; }
 .st-ukk summary i::after { transform: rotate(90deg); }

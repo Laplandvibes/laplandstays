@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { CSSProperties, ReactNode } from 'react';
 import { johdantoPitka } from '../../shared/uusiIlme/johdanto';
+import { fraasiLapset } from '../../shared/cjk/otsikko';
 import { YLAKUVAT, type Korttikuva, type Ylakuva, type YlakuvaTunnus } from '../../data/kuvat';
 import { KuvanTekija } from '../KuvienTekijat';
 import { pisinPala, sido, sidoLuvut, taustat, toistaa, type Vari } from './apu';
@@ -49,6 +50,9 @@ export function Osio({ id, yla = 'lumi', ala = 'lumi', luokka = '', otsikko, joh
   );
 }
 
+/** Kiinan kysymys katkeaa vain fraasien välistä (st.css .st-ukk). Japanille ja korealle selaimen oma sanarivitys riittää. */
+const kiinaksi = (t: string): ReactNode => (/[\u4e00-\u9fff]/.test(t) && !/[\u3040-\u30ff\uac00-\ud7af]/.test(t) ? fraasiLapset(t) : t);
+
 /** Usein kysytyt: kaksi palstaa. Parittomassa määrässä ensimmäinen on koko leveä ja valmiiksi auki, joten viimeinen rivi on täysi. */
 export function Kysymykset({ items }: { items: readonly { q: string; a: ReactNode }[] }) {
   const pariton = items.length % 2 === 1;
@@ -56,7 +60,7 @@ export function Kysymykset({ items }: { items: readonly { q: string; a: ReactNod
     <div className="st-ukk">
       {items.map((f, i) => (
         <details key={f.q} className={pariton && i === 0 ? 'st-ukk-leve' : undefined} open={pariton && i === 0 ? true : undefined}>
-          <summary><span>{f.q}</span><i aria-hidden="true" /></summary>
+          <summary><span>{kiinaksi(f.q)}</span><i aria-hidden="true" /></summary>
           <div>{typeof f.a === 'string' ? <p>{sidoLuvut(f.a)}</p> : f.a}</div>
         </details>
       ))}

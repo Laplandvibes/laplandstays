@@ -594,7 +594,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
     trust: '只在有值得分享的內容時傳送。隨時可取消。我們絕不分享您的電子郵件。',
     errorGeneric: '出錯了，請重試。',
     socialLead: '在此期間，看看我在拉普蘭的動態：',
-    founderAlt: 'LaplandVibes創始人Vesa',
+    founderAlt: 'LaplandVibes創辦人Vesa',
     consent: `我同意 LaplandVibes 向我填寫的電子郵件地址傳送訂閱郵件，內容包括拉普蘭旅行建議、季節資訊和優惠資訊，並確認本人已年滿18週歲。`,
     privacy: `隱私權政策`,
   },

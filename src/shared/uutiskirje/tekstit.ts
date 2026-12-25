@@ -159,9 +159,9 @@ export const TEKSTIT: Record<Kieli, KortinTekstit> = {
     letterLanguage: '訂閱郵件以英語傳送。',
     consent: '我同意 LaplandVibes 向我填寫的電子郵件地址傳送訂閱郵件，內容包括拉普蘭旅行建議、季節資訊和優惠資訊，並確認本人已年滿18週歲。',
     privacy: '隱私權政策',
-    founder: 'Vesa，LaplandVibes創始人',
+    founder: 'Vesa，LaplandVibes創辦人',
     founderNote: '這些信由我親自撰寫。',
-    founderAlt: 'LaplandVibes創始人Vesa',
+    founderAlt: 'LaplandVibes創辦人Vesa',
   },
   ko: {
     headline: '라플란드 소식을 받아보세요',

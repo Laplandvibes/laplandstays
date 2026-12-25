@@ -167,7 +167,7 @@
   .st-kohdekortit .st-napit { gap: 2px; padding-top: 4px; }
   .st-kohdekortit .st-napit .ev-nappi { min-height: 44px; padding: 8px 14px; font-size: 15px; }
 }
-@media (min-width: 640px) { .st-kohdekortti .st-napit .ev-nappi { min-height: 46px; padding: 9px 20px; } }
+@media (min-width: 640px) { .st-kohdekortti .st-napit { flex-direction: column; align-items: flex-start; gap: 12px; } .st-kohdekortti .st-napit .ev-nappi { min-height: 46px; padding: 9px 20px; } } /* linkki napin alla jokaisessa kortissa */
 @media (min-width: 640px) and (max-width: 1279.98px) {
   .st-kohdekortit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .st-kohdekortit .ev-kortti { display: flex; }

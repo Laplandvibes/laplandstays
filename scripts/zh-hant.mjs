@@ -149,6 +149,7 @@ const TW_TERMS = [
   ['運營的芬蘭拉普蘭', '營運的芬蘭拉普蘭'],
   ['標準合同條款', '標準契約條款'], // GDPR SCC (國發會); paljas 合同 osuisi muotoon 適合同行
   ['旅遊服務合同', '旅遊服務契約'],
+  ['創始人', '創辦人'], // yrityksen perustaja Taiwanissa (25.12.2026, sama sana uutiskirjekortissa ja -ikkunassa)
   ['親子游', '親子遊'], ['游玩', '遊玩'], // 游 = uida, 遊 = matkailla (25.12.2026, yhteinen alaosa)
   ['買賣合同', '買賣契約'],
   ['、合同', '、契約'], // työpaikkavariantin luettelot (申請、合同或…, 薪資、合同、許可)
