@@ -33,3 +33,5 @@
   .nwa.nwa h1.nwa-otsikko:is(:lang(de), :lang(es), :lang(pt), :lang(fr), :lang(it), :lang(nl)) { --nwa-koko: 32px; }
   .nwa.nwa h1.nwa-otsikko:is(:lang(ja), :lang(zh), :lang(ko)) { --nwa-koko: 30px; }
 }
+/* Tietolaatikon pitkä sana tavutetaan puhelimella (kunnan-hallituksessa), ei katkaista keskeltä. */
+@media (max-width: 479.98px) { .nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact dd { hyphens: auto; } }
