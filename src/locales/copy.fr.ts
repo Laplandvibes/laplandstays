@@ -42,7 +42,7 @@ const copy: ChromeCopy = {
     ariaLabel: 'Mentions éditoriales',
   },
   networkHub: {
-    huskySafaris: 'Safaris en huskies',
+    huskySafaris: 'Safaris en traîneau à chiens',
     skiResorts: 'Stations de ski',
   },
   mobileStickyCta: {
