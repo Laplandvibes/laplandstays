@@ -92,6 +92,15 @@ for (const [kieli, [kansio]] of Object.entries(KIELET)) {
 // Suomen iglusivu on oma sivunsa ilman kielitiedostoa.
 const iglut = /otsikko="([^"]+)"/.exec(readFileSync('src/pages/Igloos.tsx', 'utf8').split('<Ylaosa')[1] ?? '')?.[1];
 if (iglut) vaihda('iglumajoitus', 'fi', iglut); else viat.push('fi /iglumajoitus: otsikkoa ei löydy');
+// Lakisivut: näkyvä H1 tulee shared/Legal-komponentin COPY-taulusta (ei title-sivun otsikkoa).
+const LAKISIVUT = { privacy: 'shared/Legal/PrivacyContent.tsx', terms: 'shared/Legal/TermsContent.tsx', 'cookie-policy': 'shared/Legal/CookieContent.tsx' };
+for (const [kieli, [kansio]] of Object.entries(KIELET)) {
+  for (const [reitti, tiedosto] of Object.entries(LAKISIVUT)) {
+    const h1 = tekstit(tiedosto, null).get(`${kieli} h1`);
+    if (!h1) viat.push(`${kieli} /${reitti}: h1 puuttuu (${tiedosto})`);
+    else vaihda(reitti, kansio, h1);
+  }
+}
 
 if (viat.length) { console.error(`[nakyvat-h1] ${viat.join('\n')}`); process.exit(1); }
 console.log(`[nakyvat-h1] OK, muutettu ${muutettu}, ennallaan ${sama}, ${Object.keys(KIELET).length} kieltä`);
