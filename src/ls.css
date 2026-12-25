@@ -55,6 +55,7 @@
   /* Hakukortti näkyy ensimmäisessä ruudussa: yläosa on matalampi ja kortti nousee kuvan häipyvän alareunan päälle. */
   .st-kaari--haku > .st-hero--iso { min-height: min(690px, calc(100svh - 170px)); }
   .st-kaari--haku > .st-hero--iso .st-levy { padding: 30px 0 150px; }
+  .st-kaari--haku { background: var(--ev-jaa); } /* kortin sivuilla sama väri kuin yläosan häivytyksessä ja seuraavassa osiossa */
   .st-kaari--haku > .st-haku-osio { margin-top: -104px; background: none; }
 }
 
