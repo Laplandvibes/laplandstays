@@ -1,0 +1,22 @@
+name: Linkkitarkistus (ei julkaise)
+on:
+  push:
+    branches: [kielet-esikatselu]
+concurrency:
+  group: kielet
+  cancel-in-progress: true
+jobs:
+  linkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    env:
+      URL: https://uusi-ilme-20261225.laplandstays.pages.dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp .github/kuvat/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node kielet.mjs "$URL"
