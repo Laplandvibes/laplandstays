@@ -138,7 +138,7 @@ const copy = {
       sizeLabel: 'size',
       viewCabin: 'View cabin',
       browseAll: 'Browse all {count} cabins in the area',
-      dataNote: 'Photos: Lomarengas product data, updated daily.',
+      dataNote: 'Photos come from Lomarengas product data and are updated daily.',
     },
   },
 }

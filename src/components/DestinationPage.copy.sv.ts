@@ -25,7 +25,7 @@ const copy: Copy = {
     rentCarLabel: 'Hyr bil · DiscoverCars',
     sampleItinerary: 'Exempel på resplan',
     dayPlanH2: (n: number, name: string) => `En resplan på ${n} dagar i ${name}`,
-    dayPlanLead: 'Så ser en typisk resa under norrskenssäsongen ut. Anpassa efter din nivå – det här är utgångspunkter, inte regler.',
+    dayPlanLead: 'Så ser en typisk resa under norrskenssäsongen ut. Anpassa efter din nivå. Det här är utgångspunkter, inte regler.',
     moreLapland: 'Mer Lappland',
     otherDestinations: 'Andra destinationer',
     seeStays: 'Se boenden',

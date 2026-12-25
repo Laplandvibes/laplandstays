@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: '面積',
       viewCabin: '查看木屋',
       browseAll: '瀏覽該地區全部 {count} 棟木屋',
-      dataNote: '照片：Lomarengas 產品資料，每日更新。',
+      dataNote: '照片來自 Lomarengas 的產品資料，每日更新。',
     },
   },
 }

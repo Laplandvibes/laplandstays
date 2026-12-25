@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: 'storlek',
       viewCabin: 'Se stugan',
       browseAll: 'Bläddra bland områdets alla {count} stugor',
-      dataNote: 'Bilder: Lomarengas produktdata, uppdateras dagligen.',
+      dataNote: 'Bilderna kommer från Lomarengas produktdata och uppdateras dagligen.',
     },
   },
 }

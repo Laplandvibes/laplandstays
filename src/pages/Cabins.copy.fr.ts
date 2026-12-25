@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: 'surface',
       viewCabin: 'Voir le chalet',
       browseAll: 'Voir les {count} chalets de la région',
-      dataNote: 'Photos : données produits Lomarengas, mises à jour chaque jour.',
+      dataNote: 'Les photos proviennent des données produits de Lomarengas et sont mises à jour chaque jour.',
     },
   },
 }

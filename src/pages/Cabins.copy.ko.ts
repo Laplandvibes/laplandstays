@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: '면적',
       viewCabin: '코티지 보기',
       browseAll: '지역의 코티지 {count}곳 모두 보기',
-      dataNote: '사진: Lomarengas 상품 데이터, 매일 업데이트됩니다.',
+      dataNote: '사진은 Lomarengas 상품 데이터에서 가져오며 매일 업데이트됩니다.',
     },
   },
 }

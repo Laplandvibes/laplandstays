@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: 'Größe',
       viewCabin: 'Hütte ansehen',
       browseAll: 'Alle {count} Hütten der Region ansehen',
-      dataNote: 'Fotos: Lomarengas-Produktdaten, täglich aktualisiert.',
+      dataNote: 'Die Fotos stammen aus den Produktdaten von Lomarengas und werden täglich aktualisiert.',
     },
   },
 }

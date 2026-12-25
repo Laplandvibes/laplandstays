@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: 'área',
       viewCabin: 'Ver cabana',
       browseAll: 'Ver todas as {count} cabanas da região',
-      dataNote: 'Fotos: dados de produto da Lomarengas, atualizados diariamente.',
+      dataNote: 'As fotos vêm dos dados de produto da Lomarengas e são atualizadas diariamente.',
     },
   },
 }

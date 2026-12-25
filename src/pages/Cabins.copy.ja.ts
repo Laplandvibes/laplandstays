@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: '広さ',
       viewCabin: 'コテージを見る',
       browseAll: 'この地域の全{count}件のコテージを見る',
-      dataNote: '写真:Lomarengasの商品データ（毎日更新）。',
+      dataNote: '写真はLomarengasの商品データのもので、毎日更新しています。',
     },
   },
 }

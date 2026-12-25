@@ -140,7 +140,7 @@ const copy: PageCopy = {
       sizeLabel: 'oppervlakte',
       viewCabin: 'Bekijk het huisje',
       browseAll: 'Bekijk alle {count} huisjes in het gebied',
-      dataNote: 'Foto’s: Lomarengas-productdata, dagelijks bijgewerkt.',
+      dataNote: 'De foto’s komen uit de productdata van Lomarengas en worden dagelijks bijgewerkt.',
     },
   },
 }
