@@ -103,7 +103,7 @@ export const cabinAreas = {
       "Ylläskumpu 1, Ylläsjärvi (Kolari), 윌래스야르비에서 약 2km: 최대 8명, 침실 2개, 75 m², 별 4개.",
       "Helmi, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 7명, 침실 2개, 82 m², 별 4개.",
       "Kukasrakka 3 B 8, Äkäslompolo (Kolari), 애캐슬롬폴로에서 1km 이내: 최대 7명, 침실 2개, 72 m², 별 4개.",
-      "Aihki C/O Villa Armas 50, Äkäslompolo (Kolari), 애캐슬롬폴로에서 1km 이내: 최대 6명, 침실 2개, 59 m², 별 4개.",
+      "Aihki c/o Villa Armas 50, Äkäslompolo (Kolari), 애캐슬롬폴로에서 1km 이내: 최대 6명, 침실 2개, 59 m², 별 4개.",
       "Eki-ylläs B, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 6명, 침실 3개, 85 m², 별 4개.",
       "Hil-lak-ka II as 5, Äkäslompolo (Kolari), 애캐슬롬폴로에서 1km 이내: 최대 6명, 침실 2개, 55 m², 별 4개.",
       "Hillankukka 5, Äkäslompolo (Kolari), 애캐슬롬폴로에서 1km 이내: 최대 6명, 침실 2개, 77 m², 별 4개.",
@@ -198,7 +198,7 @@ export const cabinAreas = {
       "Honka 1A, Ruka (Kuusamo), 루카에서 약 2km: 최대 7명, 침실 2개, 130 m², 별 4개.",
       "Villa Rytilampi B, Ruka (Kuusamo), 루카에서 약 2km: 최대 8명, 침실 3개, 105 m², 별 4개.",
       "Karhunvartijan Tupa A4, Ruka (Kuusamo), 루카에서 1km 이내: 최대 7명, 침실 3개, 64 m², 별 4개.",
-      "Kesäjärventie 41 AS.3, Ruka (Kuusamo), 루카에서 약 2km: 최대 7명, 침실 3개, 74 m², 별 4개."
+      "Kesäjärventie 41 as. 3, Ruka (Kuusamo), 루카에서 약 2km: 최대 7명, 침실 3개, 74 m², 별 4개."
     ]
   },
   "saariselka": {

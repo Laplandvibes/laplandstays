@@ -103,7 +103,7 @@ export const cabinAreas = {
       "Ylläskumpu 1, Ylläsjärvi (Kolari), noin 2 km Ylläsjärveltä: 8 vierasta, 2 makuuhuonetta, 75 m², 4 tähteä.",
       "Helmi, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 7 vierasta, 2 makuuhuonetta, 82 m², 4 tähteä.",
       "Kukasrakka 3 B 8, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 7 vierasta, 2 makuuhuonetta, 72 m², 4 tähteä.",
-      "Aihki C/O Villa Armas 50, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 59 m², 4 tähteä.",
+      "Aihki c/o Villa Armas 50, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 59 m², 4 tähteä.",
       "Eki-ylläs B, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 6 vierasta, 3 makuuhuonetta, 85 m², 4 tähteä.",
       "Hil-lak-ka II as 5, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 55 m², 4 tähteä.",
       "Hillankukka 5, Äkäslompolo (Kolari), alle 1 km Äkäslompolosta: 6 vierasta, 2 makuuhuonetta, 77 m², 4 tähteä.",
@@ -198,7 +198,7 @@ export const cabinAreas = {
       "Honka 1A, Ruka (Kuusamo), noin 2 km Rukalta: 7 vierasta, 2 makuuhuonetta, 130 m², 4 tähteä.",
       "Villa Rytilampi B, Ruka (Kuusamo), noin 2 km Rukalta: 8 vierasta, 3 makuuhuonetta, 105 m², 4 tähteä.",
       "Karhunvartijan Tupa A4, Ruka (Kuusamo), alle 1 km Rukalta: 7 vierasta, 3 makuuhuonetta, 64 m², 4 tähteä.",
-      "Kesäjärventie 41 AS.3, Ruka (Kuusamo), noin 2 km Rukalta: 7 vierasta, 3 makuuhuonetta, 74 m², 4 tähteä."
+      "Kesäjärventie 41 as. 3, Ruka (Kuusamo), noin 2 km Rukalta: 7 vierasta, 3 makuuhuonetta, 74 m², 4 tähteä."
     ]
   },
   "saariselka": {

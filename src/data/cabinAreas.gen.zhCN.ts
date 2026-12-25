@@ -103,7 +103,7 @@ export const cabinAreas = {
       "Ylläskumpu 1，Ylläsjärvi（Kolari），距於拉斯耶爾維約2公里：可住8人，2間臥室，75 m²，4星。",
       "Helmi，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住7人，2間臥室，82 m²，4星。",
       "Kukasrakka 3 B 8，Äkäslompolo（Kolari），距阿卡斯隆波洛不到1公里：可住7人，2間臥室，72 m²，4星。",
-      "Aihki C/O Villa Armas 50，Äkäslompolo（Kolari），距阿卡斯隆波洛不到1公里：可住6人，2間臥室，59 m²，4星。",
+      "Aihki c/o Villa Armas 50，Äkäslompolo（Kolari），距阿卡斯隆波洛不到1公里：可住6人，2間臥室，59 m²，4星。",
       "Eki-ylläs B，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住6人，3間臥室，85 m²，4星。",
       "Hil-lak-ka II as 5，Äkäslompolo（Kolari），距阿卡斯隆波洛不到1公里：可住6人，2間臥室，55 m²，4星。",
       "Hillankukka 5，Äkäslompolo（Kolari），距阿卡斯隆波洛不到1公里：可住6人，2間臥室，77 m²，4星。",
@@ -198,7 +198,7 @@ export const cabinAreas = {
       "Honka 1A，Ruka（Kuusamo），距魯卡約2公里：可住7人，2間臥室，130 m²，4星。",
       "Villa Rytilampi B，Ruka（Kuusamo），距魯卡約2公里：可住8人，3間臥室，105 m²，4星。",
       "Karhunvartijan Tupa A4，Ruka（Kuusamo），距魯卡不到1公里：可住7人，3間臥室，64 m²，4星。",
-      "Kesäjärventie 41 AS.3，Ruka（Kuusamo），距魯卡約2公里：可住7人，3間臥室，74 m²，4星。"
+      "Kesäjärventie 41 as. 3，Ruka（Kuusamo），距魯卡約2公里：可住7人，3間臥室，74 m²，4星。"
     ]
   },
   "saariselka": {

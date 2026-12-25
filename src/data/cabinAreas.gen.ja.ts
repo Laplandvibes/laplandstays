@@ -103,7 +103,7 @@ export const cabinAreas = {
       "Ylläskumpu 1、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約2 km：定員8名、寝室2室、75 m²、4つ星。",
       "Helmi、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員7名、寝室2室、82 m²、4つ星。",
       "Kukasrakka 3 B 8、Äkäslompolo（Kolari）、アカスロンポロから1 km未満：定員7名、寝室2室、72 m²、4つ星。",
-      "Aihki C/O Villa Armas 50、Äkäslompolo（Kolari）、アカスロンポロから1 km未満：定員6名、寝室2室、59 m²、4つ星。",
+      "Aihki c/o Villa Armas 50、Äkäslompolo（Kolari）、アカスロンポロから1 km未満：定員6名、寝室2室、59 m²、4つ星。",
       "Eki-ylläs B、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員6名、寝室3室、85 m²、4つ星。",
       "Hil-lak-ka II as 5、Äkäslompolo（Kolari）、アカスロンポロから1 km未満：定員6名、寝室2室、55 m²、4つ星。",
       "Hillankukka 5、Äkäslompolo（Kolari）、アカスロンポロから1 km未満：定員6名、寝室2室、77 m²、4つ星。",
@@ -198,7 +198,7 @@ export const cabinAreas = {
       "Honka 1A、Ruka（Kuusamo）、ルカから約2 km：定員7名、寝室2室、130 m²、4つ星。",
       "Villa Rytilampi B、Ruka（Kuusamo）、ルカから約2 km：定員8名、寝室3室、105 m²、4つ星。",
       "Karhunvartijan Tupa A4、Ruka（Kuusamo）、ルカから1 km未満：定員7名、寝室3室、64 m²、4つ星。",
-      "Kesäjärventie 41 AS.3、Ruka（Kuusamo）、ルカから約2 km：定員7名、寝室3室、74 m²、4つ星。"
+      "Kesäjärventie 41 as. 3、Ruka（Kuusamo）、ルカから約2 km：定員7名、寝室3室、74 m²、4つ星。"
     ]
   },
   "saariselka": {

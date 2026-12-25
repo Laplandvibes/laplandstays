@@ -103,7 +103,7 @@ export const cabinAreas = {
       "Ylläskumpu 1, Ylläsjärvi (Kolari), about 2 km from Ylläsjärvi: sleeps 8, 2 bedrooms, 75 m², 4 stars.",
       "Helmi, Äkäslompolo (Kolari), about 2 km from Äkäslompolo: sleeps 7, 2 bedrooms, 82 m², 4 stars.",
       "Kukasrakka 3 B 8, Äkäslompolo (Kolari), under 1 km from Äkäslompolo: sleeps 7, 2 bedrooms, 72 m², 4 stars.",
-      "Aihki C/O Villa Armas 50, Äkäslompolo (Kolari), under 1 km from Äkäslompolo: sleeps 6, 2 bedrooms, 59 m², 4 stars.",
+      "Aihki c/o Villa Armas 50, Äkäslompolo (Kolari), under 1 km from Äkäslompolo: sleeps 6, 2 bedrooms, 59 m², 4 stars.",
       "Eki-ylläs B, Äkäslompolo (Kolari), about 2 km from Äkäslompolo: sleeps 6, 3 bedrooms, 85 m², 4 stars.",
       "Hil-lak-ka II as 5, Äkäslompolo (Kolari), under 1 km from Äkäslompolo: sleeps 6, 2 bedrooms, 55 m², 4 stars.",
       "Hillankukka 5, Äkäslompolo (Kolari), under 1 km from Äkäslompolo: sleeps 6, 2 bedrooms, 77 m², 4 stars.",
@@ -198,7 +198,7 @@ export const cabinAreas = {
       "Honka 1A, Ruka (Kuusamo), about 2 km from Ruka: sleeps 7, 2 bedrooms, 130 m², 4 stars.",
       "Villa Rytilampi B, Ruka (Kuusamo), about 2 km from Ruka: sleeps 8, 3 bedrooms, 105 m², 4 stars.",
       "Karhunvartijan Tupa A4, Ruka (Kuusamo), under 1 km from Ruka: sleeps 7, 3 bedrooms, 64 m², 4 stars.",
-      "Kesäjärventie 41 AS.3, Ruka (Kuusamo), about 2 km from Ruka: sleeps 7, 3 bedrooms, 74 m², 4 stars."
+      "Kesäjärventie 41 as. 3, Ruka (Kuusamo), about 2 km from Ruka: sleeps 7, 3 bedrooms, 74 m², 4 stars."
     ]
   },
   "saariselka": {

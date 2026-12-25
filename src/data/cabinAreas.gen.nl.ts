@@ -103,7 +103,7 @@ export const cabinAreas = {
       "Ylläskumpu 1, Ylläsjärvi (Kolari), ongeveer 2 km van Ylläsjärvi: 8 personen, 2 slaapkamers, 75 m², 4 sterren.",
       "Helmi, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 7 personen, 2 slaapkamers, 82 m², 4 sterren.",
       "Kukasrakka 3 B 8, Äkäslompolo (Kolari), minder dan 1 km van Äkäslompolo: 7 personen, 2 slaapkamers, 72 m², 4 sterren.",
-      "Aihki C/O Villa Armas 50, Äkäslompolo (Kolari), minder dan 1 km van Äkäslompolo: 6 personen, 2 slaapkamers, 59 m², 4 sterren.",
+      "Aihki c/o Villa Armas 50, Äkäslompolo (Kolari), minder dan 1 km van Äkäslompolo: 6 personen, 2 slaapkamers, 59 m², 4 sterren.",
       "Eki-ylläs B, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 6 personen, 3 slaapkamers, 85 m², 4 sterren.",
       "Hil-lak-ka II as 5, Äkäslompolo (Kolari), minder dan 1 km van Äkäslompolo: 6 personen, 2 slaapkamers, 55 m², 4 sterren.",
       "Hillankukka 5, Äkäslompolo (Kolari), minder dan 1 km van Äkäslompolo: 6 personen, 2 slaapkamers, 77 m², 4 sterren.",
@@ -198,7 +198,7 @@ export const cabinAreas = {
       "Honka 1A, Ruka (Kuusamo), ongeveer 2 km van Ruka: 7 personen, 2 slaapkamers, 130 m², 4 sterren.",
       "Villa Rytilampi B, Ruka (Kuusamo), ongeveer 2 km van Ruka: 8 personen, 3 slaapkamers, 105 m², 4 sterren.",
       "Karhunvartijan Tupa A4, Ruka (Kuusamo), minder dan 1 km van Ruka: 7 personen, 3 slaapkamers, 64 m², 4 sterren.",
-      "Kesäjärventie 41 AS.3, Ruka (Kuusamo), ongeveer 2 km van Ruka: 7 personen, 3 slaapkamers, 74 m², 4 sterren."
+      "Kesäjärventie 41 as. 3, Ruka (Kuusamo), ongeveer 2 km van Ruka: 7 personen, 3 slaapkamers, 74 m², 4 sterren."
     ]
   },
   "saariselka": {
