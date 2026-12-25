@@ -52,7 +52,7 @@ const copy: ChromeCopy = {
   newsletter: {
     eyebrow: 'LaplandStays Insider',
     h2: 'Pianifichi il Suo viaggio in Lapponia con noi',
-    lead: "Scriviamo solo quando c'è qualcosa da raccontare, per esempio come si presenta la stagione, quando igloo e chalet di solito si esauriscono e che cosa prenotare per primo. Lei sceglie i giorni e prepara i calzini di lana.",
+    lead: "Scriviamo solo quando c'è qualcosa da raccontare, per esempio come si presenta la stagione, quando igloo e chalet di solito sono al completo e che cosa prenotare per primo. Lei sceglie i giorni e prepara i calzini di lana.",
     emailPlaceholder: 'sua@email.com',
     emailLabel: 'Indirizzo email',
     submit: 'Riceva la prossima e-mail',

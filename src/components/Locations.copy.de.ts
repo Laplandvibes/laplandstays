@@ -10,8 +10,8 @@ const copy: Copy = {
       {
         name: 'Levi',
         tagline: 'Alles zu Fuß erreichbar',
-        description: 'Eines der größten Skizentren Finnlands mit einem Dorf am Fuß der Pisten. Sie haben die Wahl zwischen einem Hotel oder Apartment im Zentrum, einer Wohnung an der Piste und einem Glasiglu von Levin Iglut auf dem Fjäll. Restaurants erreichen Sie zu Fuß, und für Polarlichter genügt eine kurze Fahrt ins Dunkle.',
-        highlights: ['Wohnungen an der Piste', 'Restaurants & Nachtleben', 'Safaris ab dem Dorf'],
+        description: 'Eines der größten Skigebiete Finnlands mit einem Dorf am Fuß der Pisten. Sie haben die Wahl zwischen einem Hotel oder Apartment im Zentrum, einer Wohnung an der Piste und einem Glasiglu von Levin Iglut auf dem Fjäll. Restaurants erreichen Sie zu Fuß, und für Polarlichter genügt eine kurze Fahrt ins Dunkle.',
+        highlights: ['Pisten-Apartments', 'Restaurants & Nachtleben', 'Safaris ab dem Dorf'],
       },
       {
         name: 'Ylläs',

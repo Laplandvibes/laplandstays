@@ -52,7 +52,7 @@ const copy: ChromeCopy = {
   newsletter: {
     eyebrow: 'LaplandStays Insider',
     h2: '저희와 함께 라플란드 여행을 계획하세요',
-    lead: '시즌 전망, 이글루와 통나무집이 보통 언제 매진되는지, 무엇을 먼저 예약할지처럼 전할 소식이 있을 때만 보냅니다. 여러분은 날짜를 고르고 양모 양말만 챙기시면 됩니다.',
+    lead: '시즌 전망, 이글루와 캐빈이 보통 언제 매진되는지, 무엇을 먼저 예약할지처럼 전할 소식이 있을 때만 보냅니다. 여러분은 날짜를 고르고 양모 양말만 챙기시면 됩니다.',
     emailPlaceholder: 'your@email.com',
     emailLabel: '이메일 주소',
     submit: '다음 메일 받기',

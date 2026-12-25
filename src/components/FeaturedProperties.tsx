@@ -90,7 +90,7 @@ const COPY = {
   'zh-CN': {
     eyebrow: '為何拉普蘭、為何現在',
     h2: '留下回憶的住宿',
-    lead: '許多人只會去拉普蘭一次。住對地方，這趟旅行多年後您還會津津樂道。以下是我們如何幫您挑選。',
+    lead: '許多人只會去拉普蘭一次。住對地方，這趟旅行多年後您還會津津樂道。我們是這樣幫您挑選的。',
     cta: '檢視可訂住宿',
     reasons: [
       { title: '編輯精選', body: '我們介紹值得專程飛一趟的小屋、別墅和旅館，普通的住宿不列入。' },
@@ -170,7 +170,7 @@ const COPY = {
     reasons: [
       { title: 'Utvalt av vår redaktion', body: 'Vi skriver om de stugor, villor och lodger som är värda flygresan. Vanliga boenden tar vi inte med.' },
       { title: 'Boende som passar din resa', body: 'En glasstuga för norrskenet, en lägenhet vid pisten för skidåkare och en sjöstuga för lugn och ro. Vi berättar vad som passar vem.' },
-      { title: 'Boka hos en tjänst du känner till', body: 'Sökningen öppnas på vår bokningspartners webbplats. Där ser du priset och avbokningsvillkoren innan du betalar.' },
+      { title: 'Boka via en tjänst du känner till', body: 'Sökningen öppnas på vår bokningspartners webbplats. Där ser du priset och avbokningsvillkoren innan du betalar.' },
     ],
   },
 }

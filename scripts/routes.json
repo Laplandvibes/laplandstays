@@ -9,20 +9,65 @@
     "ogImage": "/og/about.jpg",
     "ogCard": {
       "hero": "/images/hero-about-1920.webp",
-      "line": "Who runs this guide and how it works"
+      "focus": "50% 60%",
+      "line": "About LaplandStays / Independent Lapland Stays Guide",
+      "lineFi": "Tietoa LaplandStaysistä / Riippumaton Lapin majoitusopas",
+      "lines": {
+        "sv": "Om LaplandStays / Oberoende boendeguide för Lappland",
+        "de": "Über LaplandStays / Unabhängiger Unterkunftsführer",
+        "es": "Sobre LaplandStays / Guía de alojamiento en Laponia",
+        "fr": "À propos de LaplandStays / Guide d'hébergement en Laponie",
+        "it": "Chi siamo / Guida agli alloggi in Lapponia",
+        "nl": "Over LaplandStays / Onafhankelijke gids voor Lapland",
+        "pt-BR": "Sobre LaplandStays / Guia de hospedagem na Lapônia",
+        "ja": "LaplandStaysについて / ラップランドの宿泊独立ガイド",
+        "ko": "LaplandStays 소개 / 라플란드 숙소 독립 가이드",
+        "zh-CN": "關於LaplandStays / 芬蘭拉普蘭住宿獨立指南"
+      }
     }
   },
   {
     "path": "/editorial-policy",
-    "copyFile": "src/pages/EditorialPolicy.copy.{lang}.ts"
+    "copyFile": "src/pages/EditorialPolicy.copy.{lang}.ts",
+    "ogImage": "/og/editorial-policy.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/toimitus-hero.webp",
+      "line": "Editorial Policy / Where Prices and Facts Come From",
+      "lineFi": "Toimituspolitiikka / Mistä hinnat ja tiedot tulevat",
+      "lines": {
+        "sv": "Redaktionell policy / Var priser och uppgifter kommer ifrån",
+        "de": "Redaktionsrichtlinien / Woher Preise und Angaben stammen",
+        "es": "Política editorial / De dónde vienen precios y datos",
+        "fr": "Charte éditoriale / D’où viennent prix et informations",
+        "it": "Politica editoriale / Da dove arrivano prezzi e dati",
+        "nl": "Redactioneel beleid / Waar onze gegevens vandaan komen",
+        "pt-BR": "Política editorial / De onde vêm preços e informações",
+        "ja": "編集方針 / 料金と情報の出どころ",
+        "ko": "편집 방침 / 요금과 정보의 출처",
+        "zh-CN": "編輯政策 / 價格與資訊來源"
+      }
+    }
   },
   {
     "path": "/property-types",
     "copyFile": "src/pages/PropertyTypesPage.copy.{lang}.ts",
     "ogImage": "/og/property-types.jpg",
     "ogCard": {
-      "hero": "/images/hero-alt-1200.webp",
-      "line": "Igloos, cabins, chalets and lodges"
+      "hero": "/images/hero-alt-2560.webp",
+      "line": "Lapland Accommodation Types / Igloos, Cabins and Lodges",
+      "lineFi": "Lapin majoitustyypit / Villat, mökit ja rinneasunnot",
+      "lines": {
+        "sv": "Boendetyper i Lappland / Glasigloor, stugor och lodger",
+        "de": "Unterkunftsarten in Lappland / Villen, Hütten und Lodges",
+        "es": "Tipos de alojamiento en Laponia / Villas, cabañas y lodges",
+        "fr": "Types d’hébergement en Laponie / Igloos, chalets et lodges",
+        "it": "Tipi di alloggio in Lapponia / Igloo, chalet e lodge",
+        "nl": "Soorten accommodatie in Lapland / Iglo’s, hutten en lodges",
+        "pt-BR": "Tipos de hospedagem na Lapônia / Vilas, cabanas e lodges",
+        "ja": "ラップランドの宿泊タイプ / ヴィラ、ロッジ、シャレー",
+        "ko": "라플란드 숙소 유형 / 이글루·캐빈·로지 비교",
+        "zh-CN": "拉普蘭住宿類型 / 別墅、小木屋與山莊"
+      }
     }
   },
   {
@@ -31,18 +76,71 @@
     "ogImage": "/og/transport.jpg",
     "ogCard": {
       "hero": "/images/og-transport-rovaniemi-station.webp",
-      "line": "Airports, night train, buses, taxis"
+      "focus": "50% 58%",
+      "line": "Getting to Levi, Ylläs and Saariselkä",
+      "lineFi": "Matka Leville, Ylläkselle ja Saariselälle",
+      "lines": {
+        "sv": "Så når du Levi, Ylläs och Saariselkä",
+        "de": "Anreise nach Levi, Ylläs und Saariselkä",
+        "es": "Cómo llegar a Levi, Ylläs y Saariselkä",
+        "fr": "Rejoindre Levi, Ylläs et Saariselkä",
+        "it": "Arrivare a Levi, Ylläs e Saariselkä",
+        "nl": "Naar Levi, Ylläs en Saariselkä",
+        "pt-BR": "Como chegar a Levi, Ylläs e Saariselkä",
+        "ja": "レヴィ、ユッラス、サーリセルカへの行き方",
+        "ko": "레비·윌래스·사리셀카 가는 법 / 공항과 이동",
+        "zh-CN": "前往萊維、於拉斯與薩利色爾卡"
+      }
     }
   },
   {
     "path": "/cabins",
-    "copyFile": "src/pages/Cabins.copy.{lang}.ts"
+    "copyFile": "src/pages/Cabins.copy.{lang}.ts",
+    "ogImage": "/og/cabins.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/uusi/tyyppi-rantamokki.webp",
+      "heroKesa": "/images/uusi/kausi-keskiyo.webp",
+      "focus": "50% 60%",
+      "line": "Lapland Cabin Holidays / Levi, Ylläs, Ruka, Saariselkä",
+      "lineFi": "Lapin mökkiloma / Levi, Ylläs, Ruka ja Saariselkä",
+      "lines": {
+        "sv": "Stugsemester i Lappland / Levi, Ylläs, Ruka, Saariselkä",
+        "de": "Hüttenurlaub in Lappland / Levi, Ylläs, Ruka, Saariselkä",
+        "es": "Cabañas en Laponia / Levi, Ylläs, Ruka y Saariselkä",
+        "fr": "Chalets en Laponie / Levi, Ylläs, Ruka, Saariselkä",
+        "it": "Chalet in Lapponia / Levi, Ylläs, Ruka, Saariselkä",
+        "nl": "Vakantiehuisjes in Lapland / Levi, Ylläs, Ruka, Saariselkä",
+        "pt-BR": "Cabanas na Lapônia / Levi, Ylläs, Ruka e Saariselkä",
+        "ja": "ラップランドのコテージ / レヴィ・ユッラス・ルカ・サーリセルカ",
+        "ko": "라플란드 코티지 휴가 / 레비·윌래스·루카·사리셀카",
+        "zh-CN": "拉普蘭木屋度假 / 萊維、於拉斯、魯卡、薩利色爾卡"
+      }
+    }
   },
   {
     "path": "/cabins/levi",
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "levi"
+    },
+    "ogImage": "/og/cabins-levi.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/kohde-levi-talvi.webp",
+      "focus": "50% 45%",
+      "line": "Levi cabins / Log cabins and chalets to rent",
+      "lineFi": "Levin mökit / Vuokramökit Lomarenkaalta",
+      "lines": {
+        "sv": "Stugor i Levi / Timmerstugor och villor",
+        "de": "Levi Ferienhäuser / Hütten und Chalets mieten",
+        "es": "Cabañas en Levi / Casas de troncos y chalets en alquiler",
+        "fr": "Chalets à Levi / Chalets en rondins et villas à louer",
+        "it": "Chalet a Levi / Baite di tronchi e ville in affitto",
+        "nl": "Vakantiehuisjes in Levi / Blokhutten en chalets huren",
+        "pt-BR": "Cabanas em Levi / Chalés e cabanas para alugar",
+        "ja": "レヴィのコテージ・貸別荘 / ログキャビンとシャレー",
+        "ko": "레비 숙소 / 통나무집과 샬레 임대",
+        "zh-CN": "萊維木屋住宿 / 原木木屋與度假屋出租"
+      }
     }
   },
   {
@@ -50,6 +148,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "yllas"
+    },
+    "ogImage": "/og/cabins-yllas.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/mokit-yllas.webp",
+      "focus": "50% 45%",
+      "line": "Ylläs cabins / Äkäslompolo and Ylläsjärvi",
+      "lineFi": "Ylläksen mökit / Äkäslompolo ja Ylläsjärvi",
+      "lines": {
+        "sv": "Stugor i Ylläs / Boende i Äkäslompolo och Ylläsjärvi",
+        "de": "Ylläs Ferienhäuser / Äkäslompolo und Ylläsjärvi",
+        "es": "Cabañas en Ylläs / Äkäslompolo e Ylläsjärvi",
+        "fr": "Chalets à Ylläs / Äkäslompolo et Ylläsjärvi",
+        "it": "Chalet a Ylläs / Äkäslompolo e Ylläsjärvi",
+        "nl": "Vakantiehuisjes in Ylläs / Äkäslompolo en Ylläsjärvi",
+        "pt-BR": "Cabanas em Ylläs / Äkäslompolo e Ylläsjärvi",
+        "ja": "ユッラスのコテージ / アカスロンポロとユッラスヤルヴィ",
+        "ko": "윌래스 숙소 / 애캐슬롬폴로·윌래스야르비 코티지",
+        "zh-CN": "於拉斯木屋住宿 / 阿卡斯隆波洛與於拉斯耶爾維"
+      }
     }
   },
   {
@@ -57,6 +174,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "ruka"
+    },
+    "ogImage": "/og/cabins-ruka.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/kohde-ruka-talvi.webp",
+      "focus": "50% 40%",
+      "line": "Ruka cabins / Holiday homes around Rukatunturi",
+      "lineFi": "Rukan mökit ja Kuusamon järviseudun vuokramökit",
+      "lines": {
+        "sv": "Stugor i Ruka / Boende vid Rukatunturi",
+        "de": "Ruka Ferienhäuser / Hütten rund um den Rukatunturi",
+        "es": "Cabañas en Ruka / Casas de vacaciones en Rukatunturi",
+        "fr": "Chalets à Ruka / Maisons de vacances à Rukatunturi",
+        "it": "Chalet a Ruka / Case vacanza intorno al Rukatunturi",
+        "nl": "Vakantiehuisjes in Ruka / Rond de Rukatunturi",
+        "pt-BR": "Cabanas em Ruka / Casas de temporada em Rukatunturi",
+        "ja": "ルカのコテージ・貸別荘 / ルカトゥントゥリ周辺",
+        "ko": "루카 숙소 / 루카툰투리 주변 코티지",
+        "zh-CN": "魯卡木屋住宿 / 魯卡山周邊的度假屋"
+      }
     }
   },
   {
@@ -64,6 +200,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "saariselka"
+    },
+    "ogImage": "/og/cabins-saariselka.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/jako-saariselka.webp",
+      "focus": "50% 100%",
+      "line": "Saariselkä cabins / Holiday homes below Kaunispää",
+      "lineFi": "Saariselän mökit / Vuokramökit Kaunispään juurella",
+      "lines": {
+        "sv": "Stugor i Saariselkä / Boende nedanför Kaunispää",
+        "de": "Saariselkä Ferienhäuser / Hütten am Kaunispää",
+        "es": "Cabañas en Saariselkä / Alquiler al pie del Kaunispää",
+        "fr": "Chalets à Saariselkä / Location au pied du Kaunispää",
+        "it": "Chalet a Saariselkä / Case vacanza ai piedi del Kaunispää",
+        "nl": "Vakantiehuisjes in Saariselkä / Aan de voet van Kaunispää",
+        "pt-BR": "Cabanas em Saariselkä / Casas de temporada no Kaunispää",
+        "ja": "サーリセルカのコテージ・貸別荘 / カウニスパーの麓",
+        "ko": "사리셀카 숙소 / 카우니스패 아래 코티지",
+        "zh-CN": "薩利色爾卡木屋住宿 / 考尼斯帕山下的度假屋"
+      }
     }
   },
   {
@@ -71,6 +226,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "pyha-luosto"
+    },
+    "ogImage": "/og/cabins-pyha-luosto.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/mokit-pyha-luosto.webp",
+      "focus": "50% 72%",
+      "line": "Pyhä and Luosto cabins / Holiday homes to rent",
+      "lineFi": "Pyhän ja Luoston mökit / Vuokramökit",
+      "lines": {
+        "sv": "Stugor i Pyhä och Luosto / Hyr stuga vid nationalparken",
+        "de": "Pyhä und Luosto Ferienhäuser / Hütten mieten",
+        "es": "Cabañas en Pyhä y Luosto / Casas de vacaciones en alquiler",
+        "fr": "Chalets à Pyhä et à Luosto / Maisons de vacances à louer",
+        "it": "Chalet a Pyhä e Luosto / Case vacanza in affitto",
+        "nl": "Vakantiehuisjes huren in Pyhä en Luosto",
+        "pt-BR": "Cabanas em Pyhä e Luosto / Casas de temporada para alugar",
+        "ja": "ピュハとルオストの / コテージ・貸別荘",
+        "ko": "퓌해·루오스토 숙소 / 휴가용 코티지 임대",
+        "zh-CN": "皮哈與盧奧斯托木屋住宿 / 度假屋出租"
+      }
     }
   },
   {
@@ -78,6 +252,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "rovaniemi"
+    },
+    "ogImage": "/og/cabins-rovaniemi.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/mokit-rovaniemi.webp",
+      "focus": "50% 72%",
+      "line": "Rovaniemi cabins / Holiday homes on the Arctic Circle",
+      "lineFi": "Rovaniemen mökit / Vuokramökit napapiirillä",
+      "lines": {
+        "sv": "Stugor i Rovaniemi / Boende vid polcirkeln",
+        "de": "Rovaniemi Ferienhäuser / Hütten am Polarkreis",
+        "es": "Cabañas en Rovaniemi / Alojamiento en el Círculo Polar",
+        "fr": "Chalets à Rovaniemi / Hébergement sur le cercle polaire",
+        "it": "Chalet a Rovaniemi / Case vacanza sul Circolo Polare Artico",
+        "nl": "Vakantiehuisjes in Rovaniemi / Op de poolcirkel",
+        "pt-BR": "Cabanas em Rovaniemi / Casas de temporada no Círculo Polar",
+        "ja": "ロヴァニエミのコテージ・貸別荘 / 北極圏線上の街",
+        "ko": "로바니에미 숙소 / 북극권의 휴가용 코티지",
+        "zh-CN": "羅瓦涅米木屋住宿 / 北極圈上的度假屋"
+      }
     }
   },
   {
@@ -85,6 +278,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "inari"
+    },
+    "ogImage": "/og/cabins-inari.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/mokit-inari.webp",
+      "focus": "50% 75%",
+      "line": "Cabins in Inari / Inari village, Ivalo and beyond",
+      "lineFi": "Inarin mökit / Vuokramökit Inarista ja Ivalosta",
+      "lines": {
+        "sv": "Stugor i Inari / Inari by, Ivalo och hela kommunen",
+        "de": "Ferienhäuser in Inari / Inari und Ivalo",
+        "es": "Cabañas en Inari / Pueblo de Inari, Ivalo y alrededores",
+        "fr": "Chalets à Inari / Village d’Inari, Ivalo et au-delà",
+        "it": "Chalet a Inari / Il paese di Inari, Ivalo e dintorni",
+        "nl": "Vakantiehuisjes in Inari / Het dorp Inari, Ivalo en verder",
+        "pt-BR": "Cabanas em Inari / Vilarejo de Inari, Ivalo e arredores",
+        "ja": "フィンランド・イナリのコテージ / イナリ村・イヴァロほか",
+        "ko": "이나리 숙소 / 이나리 마을·이발로와 주변 코티지",
+        "zh-CN": "伊納里木屋住宿 / 伊納里村、伊瓦洛及周邊"
+      }
     }
   },
   {
@@ -92,6 +304,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "enontekio"
+    },
+    "ogImage": "/og/cabins-enontekio.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/eksynyt.webp",
+      "focus": "50% 72%",
+      "line": "Cabins in Enontekiö / Kilpisjärvi, Hetta and Raattama",
+      "lineFi": "Kilpisjärven ja Hetan mökit / Majoitus Enontekiöllä",
+      "lines": {
+        "sv": "Stugor i Enontekiö / Boende i Kilpisjärvi, Hetta, Raattama",
+        "de": "Ferienhäuser in Enontekiö / Kilpisjärvi, Hetta, Raattama",
+        "es": "Cabañas en Enontekiö / Kilpisjärvi, Hetta y Raattama",
+        "fr": "Chalets à Enontekiö / Kilpisjärvi, Hetta et Raattama",
+        "it": "Chalet a Enontekiö / Kilpisjärvi, Hetta e Raattama",
+        "nl": "Vakantiehuisjes in Enontekiö / Kilpisjärvi, Hetta, Raattama",
+        "pt-BR": "Cabanas em Enontekiö / Kilpisjärvi, Hetta e Raattama",
+        "ja": "エノンテキオのコテージ / キルピスヤルヴィ・ヘッタ・ラーッタマ",
+        "ko": "에논테키외 숙소 / 킬피스야르비·헤타·라타마 코티지",
+        "zh-CN": "埃農泰基厄木屋住宿 / 基爾皮斯耶爾維、赫塔、拉塔馬"
+      }
     }
   },
   {
@@ -99,6 +330,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "utsjoki"
+    },
+    "ogImage": "/og/cabins-utsjoki.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/alue-utsjoki.webp",
+      "focus": "50% 55%",
+      "line": "Cabins in Utsjoki / Utsjoki, Nuorgam and Karigasniemi",
+      "lineFi": "Utsjoen mökit / Nuorgam, Karigasniemi ja Utsjoki",
+      "lines": {
+        "sv": "Stugor i Utsjoki / Utsjoki by, Nuorgam och Karigasniemi",
+        "de": "Ferienhäuser in Utsjoki / Ort Utsjoki, Nuorgam, Karigasniemi",
+        "es": "Cabañas en Utsjoki / Utsjoki, Nuorgam y Karigasniemi",
+        "fr": "Chalets à Utsjoki / Utsjoki, Nuorgam et Karigasniemi",
+        "it": "Chalet a Utsjoki / Utsjoki, Nuorgam e Karigasniemi",
+        "nl": "Vakantiehuisjes in Utsjoki / Nuorgam en Karigasniemi",
+        "pt-BR": "Cabanas em Utsjoki / Utsjoki, Nuorgam e Karigasniemi",
+        "ja": "ウツヨキのコテージ / ヌオルガムとカリガスニエミ",
+        "ko": "우츠요키 숙소 / 우츠요키·누오르감·카리가스니에미",
+        "zh-CN": "烏茨約基木屋住宿 / 努奧爾加姆與Karigasniemi"
+      }
     }
   },
   {
@@ -106,6 +356,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "muonio"
+    },
+    "ogImage": "/og/cabins-muonio.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/kausi-ruska.webp",
+      "focus": "50% 62%",
+      "line": "Cabins in Muonio / Olos and Muonio",
+      "lineFi": "Muonion mökit / Majoitus Oloksella ja Muoniossa",
+      "lines": {
+        "sv": "Stugor i Muonio / Olos och Muonio centrum",
+        "de": "Ferienhäuser in Muonio / Olos und Muonio",
+        "es": "Cabañas en Muonio / Olos y el pueblo de Muonio",
+        "fr": "Chalets à Muonio / Olos et le village de Muonio",
+        "it": "Chalet a Muonio / Olos e Muonio",
+        "nl": "Vakantiehuisjes in Muonio / Olos en het dorp Muonio",
+        "pt-BR": "Cabanas em Muonio / Olos e Muonio",
+        "ja": "ムオニオのコテージ / オロスとムオニオ村",
+        "ko": "무오니오 숙소 / 올로스와 무오니오 코티지",
+        "zh-CN": "穆奧尼奧木屋住宿 / Olos滑雪場與穆奧尼奧村"
+      }
     }
   },
   {
@@ -113,6 +382,26 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "kittila"
+    },
+    "ogImage": "/og/cabins-kittila.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/uusi/alue-kittila-talvi.webp",
+      "heroKesa": "/images/uusi/alue-kittila.webp",
+      "focus": "50% 45%",
+      "line": "Cabins in Kittilä / Raattama and the villages",
+      "lineFi": "Kittilän mökit / Raattama ja Kittilän kylät",
+      "lines": {
+        "sv": "Stugor i Kittilä / Raattama och byarna utanför Levi",
+        "de": "Ferienhäuser in Kittilä / Raattama und die Dörfer",
+        "es": "Cabañas en Kittilä / Raattama y otros pueblos",
+        "fr": "Chalets à Kittilä / Raattama et les villages",
+        "it": "Chalet a Kittilä / Raattama e gli altri paesi",
+        "nl": "Vakantiehuisjes in Kittilä / Raattama en de dorpen",
+        "pt-BR": "Cabanas em Kittilä / Raattama e os vilarejos",
+        "ja": "キッティラのコテージ / ラーッタマと周辺の村",
+        "ko": "키틸래 숙소 / 라타마와 주변 마을 코티지",
+        "zh-CN": "基蒂萊木屋住宿 / 拉塔馬與周邊村莊"
+      }
     }
   },
   {
@@ -120,6 +409,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "sodankyla"
+    },
+    "ogImage": "/og/cabins-sodankyla.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/alue-sodankyla.webp",
+      "focus": "50% 78%",
+      "line": "Cabins in Sodankylä / Rentals outside Luosto and Saariselkä",
+      "lineFi": "Sodankylän mökit / Majoitus vuokramökeissä",
+      "lines": {
+        "sv": "Stugor i Sodankylä utanför Luosto och Saariselkä",
+        "de": "Ferienhäuser in Sodankylä",
+        "es": "Cabañas en Sodankylä / Fuera de Luosto y Saariselkä",
+        "fr": "Chalets à Sodankylä / En dehors de Luosto et de Saariselkä",
+        "it": "Chalet a Sodankylä / Fuori da Luosto e Saariselkä",
+        "nl": "Vakantiehuisjes in Sodankylä / Buiten Luosto en Saariselkä",
+        "pt-BR": "Cabanas em Sodankylä / Opções fora de Luosto e Saariselkä",
+        "ja": "ソダンキュラのコテージ / ルオスト・サーリセルカ以外の貸別荘",
+        "ko": "소단퀼래 숙소 / 루오스토·사리셀카 밖의 코티지",
+        "zh-CN": "索丹屈萊木屋住宿 / 盧奧斯托、薩利色爾卡以外的房源"
+      }
     }
   },
   {
@@ -127,6 +435,25 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "salla"
+    },
+    "ogImage": "/og/cabins-salla.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/alue-salla.webp",
+      "focus": "50% 25%",
+      "line": "Cabins in Salla / Rental cabins at Sallatunturi",
+      "lineFi": "Sallan mökit / Majoitus Sallatunturilla ja Sallassa",
+      "lines": {
+        "sv": "Stugor i Salla / Hyr stuga vid Sallatunturi",
+        "de": "Ferienhäuser in Salla / Sallatunturi und Ort Salla",
+        "es": "Cabañas en Salla / Alquiler de cabañas en Sallatunturi",
+        "fr": "Chalets à Salla / Location à Sallatunturi",
+        "it": "Chalet a Salla / Case vacanza a Sallatunturi",
+        "nl": "Vakantiehuisjes in Salla en bij Sallatunturi",
+        "pt-BR": "Cabanas em Salla / Para alugar no Sallatunturi",
+        "ja": "サッラのコテージ / サッラトゥントゥリの貸別荘",
+        "ko": "살라 숙소 / 살라툰투리의 임대 코티지",
+        "zh-CN": "薩拉木屋住宿 / 薩拉通圖里的出租木屋"
+      }
     }
   },
   {
@@ -134,6 +461,26 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "kemijarvi"
+    },
+    "ogImage": "/og/cabins-kemijarvi.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/uusi/alue-kemijarvi-talvi.webp",
+      "heroKesa": "/images/uusi/alue-kemijarvi.webp",
+      "focus": "50% 100%",
+      "line": "Cabins in Kemijärvi / Suomu and Kemijärvi",
+      "lineFi": "Kemijärven mökit / Majoitus Suomulla ja Kemijärvellä",
+      "lines": {
+        "sv": "Stugor i Kemijärvi / Suomu och Kemijärvi",
+        "de": "Ferienhäuser in Kemijärvi / Suomu und Kemijärvi",
+        "es": "Cabañas en Kemijärvi / Suomu y el centro de Kemijärvi",
+        "fr": "Chalets à Kemijärvi / Suomu et Kemijärvi",
+        "it": "Chalet a Kemijärvi / Suomu e Kemijärvi",
+        "nl": "Vakantiehuisjes in Kemijärvi en bij Suomu",
+        "pt-BR": "Cabanas em Kemijärvi / Suomu e Kemijärvi",
+        "ja": "ケミヤルヴィのコテージ / スオムとケミヤルヴィ市街",
+        "ko": "케미야르비 숙소 / 수오무와 케미야르비 코티지",
+        "zh-CN": "凱米耶爾維木屋住宿 / Suomu與凱米耶爾維市區"
+      }
     }
   },
   {
@@ -141,6 +488,26 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "posio"
+    },
+    "ogImage": "/og/cabins-posio.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/uusi/alue-posio-talvi.webp",
+      "heroKesa": "/images/uusi/alue-posio.webp",
+      "focus": "50% 65%",
+      "line": "Cabins in Posio / Village and countryside rentals",
+      "lineFi": "Posion mökit / Majoitus vuokramökeissä Posiolla",
+      "lines": {
+        "sv": "Stugor i Posio / Hyr stuga i byn eller på landsbygden",
+        "de": "Ferienhäuser in Posio",
+        "es": "Cabañas en Posio / Alquiler en el pueblo y en el campo",
+        "fr": "Chalets à Posio / Au village et à la campagne",
+        "it": "Chalet a Posio / In paese e in campagna",
+        "nl": "Vakantiehuisjes in Posio / Rond het dorp en daarbuiten",
+        "pt-BR": "Cabanas em Posio / No vilarejo e no interior",
+        "ja": "ポシオのコテージ / 村と周辺の貸別荘",
+        "ko": "포시오 숙소 / 마을과 시골의 임대 코티지",
+        "zh-CN": "波西奧木屋住宿 / 村莊與鄉間的出租木屋"
+      }
     }
   },
   {
@@ -148,11 +515,49 @@
     "harvestRecord": {
       "file": "src/data/cabinAreas.gen.{lang}.ts",
       "key": "pello"
+    },
+    "ogImage": "/og/cabins-pello.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/alue-pello.webp",
+      "focus": "50% 72%",
+      "line": "Cabins in Pello / Rentals from Lomarengas",
+      "lineFi": "Pellon mökit / Majoitus vuokramökeissä Pellossa",
+      "lines": {
+        "sv": "Stugor i Pello / Hyr stuga vid Torne älv",
+        "de": "Ferienhäuser in Pello",
+        "es": "Cabañas en Pello / Alquiler a través de Lomarengas",
+        "fr": "Chalets à Pello / Location chez Lomarengas",
+        "it": "Chalet a Pello / In affitto su Lomarengas",
+        "nl": "Vakantiehuisjes in Pello",
+        "pt-BR": "Cabanas em Pello / Aluguel de temporada na Lomarengas",
+        "ja": "ペッロのコテージ / Lomarengasの貸別荘",
+        "ko": "펠로 숙소 / Lomarengas 임대 코티지",
+        "zh-CN": "佩洛木屋住宿 / Lomarengas出租木屋"
+      }
     }
   },
   {
     "path": "/when-to-go",
-    "copyFile": "src/pages/WhenToGo.copy.{lang}.ts"
+    "copyFile": "src/pages/WhenToGo.copy.{lang}.ts",
+    "ogImage": "/og/when-to-go.jpg",
+    "ogCard": {
+      "hero": "/images/hero-whentogo-1920.webp",
+      "focus": "50% 62%",
+      "line": "When to Visit Lapland / Month by Month",
+      "lineFi": "Milloin Lappiin / Kuukausi kuukaudelta",
+      "lines": {
+        "sv": "När du ska åka till Lappland / Månad för månad",
+        "de": "Wann nach Lappland / Monat für Monat",
+        "es": "Cuándo ir a Laponia / Mes a mes",
+        "fr": "Quand partir en Laponie / Mois par mois",
+        "it": "Quando partire in Lapponia / Mese per mese",
+        "nl": "Wanneer naar Lapland / Maand voor maand",
+        "pt-BR": "Quando ir à Lapônia / Mês a mês",
+        "ja": "ラップランドのベストシーズン / 月ごとガイド",
+        "ko": "언제 라플란드에 갈까 / 월별 가이드",
+        "zh-CN": "何時去拉普蘭 / 逐月指南"
+      }
+    }
   },
   {
     "path": "/iglumajoitus",
@@ -162,7 +567,15 @@
     "harvestFiles": [
       "src/pages/Igloos.tsx"
     ],
-    "hreflangCluster": "glass-igloos"
+    "hreflangCluster": "glass-igloos",
+    "ogImage": "/og/iglumajoitus.jpg",
+    "ogCard": {
+      "hero": "/images/hero-glass-igloos-1920.webp",
+      "focus": "50% 58%",
+      "line": "Iglumajoitus Lapissa / Lasi-iglu, lumi-iglu vai igluhotelli",
+      "lineFi": "Iglumajoitus Lapissa / Lasi-iglu, lumi-iglu vai igluhotelli",
+      "lines": {}
+    }
   },
   {
     "path": "/glass-igloos",
@@ -184,7 +597,21 @@
     "ogImage": "/og/glass-igloos.jpg",
     "ogCard": {
       "hero": "/images/hero-glass-igloos-1920.webp",
-      "line": "Glass igloos in Finland, compared"
+      "focus": "50% 58%",
+      "line": "Glass Igloos in Finland / Lapland Igloo Hotels Compared",
+      "lineFi": "Glass Igloos in Finland / Lapland Igloo Hotels Compared",
+      "lines": {
+        "sv": "Glasigloo i Finland / Igloohotell i Lappland jämförda",
+        "de": "Glasiglu in Finnland / Iglu-Hotels in Lappland im Vergleich",
+        "es": "Hoteles iglú en Finlandia / Iglús de cristal en Laponia",
+        "fr": "Igloos de verre en Laponie / Hôtels igloo comparés",
+        "it": "Igloo di vetro in Lapponia / Hotel igloo a confronto",
+        "nl": "Glazen iglo’s in Lapland / Iglohotels in Finland vergeleken",
+        "pt-BR": "Iglu de vidro na Finlândia / Hotéis da Lapônia comparados",
+        "ja": "ガラスイグルー比較 / 料金・場所・予約時期でわかる選び方",
+        "ko": "핀란드 이글루 호텔 / 라플란드 유리 이글루 비교",
+        "zh-CN": "芬蘭玻璃屋 / 拉普蘭極光屋與度假村比較"
+      }
     }
   },
   {
@@ -193,7 +620,20 @@
     "ogImage": "/og/ice-hotels.jpg",
     "ogCard": {
       "hero": "/images/hero-ice-hotels-1920.webp",
-      "line": "Where to sleep in snow in Lapland"
+      "line": "Ice Hotels in Finnish Lapland / Where to Sleep in the Snow",
+      "lineFi": "Jäähotellit Lapissa / Missä voi nukkua lumessa",
+      "lines": {
+        "sv": "Ishotell i Finland / Här kan du sova i snö i Lappland",
+        "de": "Eishotels in Finnland / Übernachten im Schnee in Lappland",
+        "es": "Hoteles de hielo en Laponia / Finlandia. Dormir en la nieve",
+        "fr": "Hôtel de glace en Laponie finlandaise / Dormir dans la neige",
+        "it": "Hotel di ghiaccio in Lapponia / Notti nella neve",
+        "nl": "IJshotels in Fins Lapland / Overnachten in de sneeuw",
+        "pt-BR": "Hotel de gelo na Finlândia / Onde dormir na neve da Lapônia",
+        "ja": "アイスホテル・氷のホテル / フィンランドで雪の部屋に泊まる",
+        "ko": "핀란드 아이스 호텔 / 라플란드 눈 속에서 하룻밤",
+        "zh-CN": "芬蘭冰旅館 / 拉普蘭哪裡能在雪屋過夜"
+      }
     }
   },
   {
@@ -201,28 +641,105 @@
     "pageFile": "src/pages/Levi.tsx",
     "harvestFiles": [
       "src/pages/Levi.tsx"
-    ]
+    ],
+    "ogImage": "/og/destinations-levi.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/uusi/levi-talvi.webp",
+      "heroKesa": "/images/uusi/levi-kesa.webp",
+      "focus": "50% 60%",
+      "line": "Levi Accommodation / Hotels, Cabins & Igloos",
+      "lineFi": "Levin majoitus / Hotellit, mökit ja iglut",
+      "lines": {
+        "sv": "Boende i Levi / Hotell, stugor och igloor",
+        "de": "Levi-Unterkünfte / Hotels, Hütten & Iglus",
+        "es": "Alojamiento en Levi / Hoteles, cabañas e iglús",
+        "fr": "Hébergements à Levi / Hôtels et igloos",
+        "it": "Alloggi a Levi / Hotel, chalet e igloo",
+        "nl": "Levi-accommodatie / Hotels, hutten en iglo's",
+        "pt-BR": "Hospedagem em Levi / Hotéis, cabanas e iglus",
+        "ja": "レヴィの宿泊 / ホテル、キャビン、イグルー",
+        "ko": "레비 숙박 / 호텔, 캐빈, 이글루",
+        "zh-CN": "萊維住宿 / 飯店、小木屋與極光玻璃屋"
+      }
+    }
   },
   {
     "path": "/destinations/yllas",
     "pageFile": "src/pages/Yllas.tsx",
     "harvestFiles": [
       "src/pages/Yllas.tsx"
-    ]
+    ],
+    "ogImage": "/og/destinations-yllas.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/yllas-talvi.webp",
+      "focus": "50% 55%",
+      "line": "Ylläs Accommodation / Log Cabins & Chalets",
+      "lineFi": "Ylläksen majoitus / Hirsimökit ja chaletit",
+      "lines": {
+        "sv": "Boende i Ylläs / Timmerstugor och chalets",
+        "de": "Ylläs-Unterkünfte / Blockhütten & Chalets",
+        "es": "Alojamiento en Ylläs / Cabañas y chalets",
+        "fr": "Hébergements à Ylläs / Chalets et villas",
+        "it": "Alloggi a Ylläs / Chalet in tronchi e ville",
+        "nl": "Ylläs-accommodatie / Hutten en chalets",
+        "pt-BR": "Hospedagem em Ylläs / Cabanas e chalés",
+        "ja": "ユッラスの宿泊 / ログキャビン&シャレー",
+        "ko": "윌래스 숙박 / 통나무 캐빈과 샬레",
+        "zh-CN": "於拉斯住宿 / 原木小屋與滑雪木屋"
+      }
+    }
   },
   {
     "path": "/destinations/saariselka",
     "pageFile": "src/pages/Saariselka.tsx",
     "harvestFiles": [
       "src/pages/Saariselka.tsx"
-    ]
+    ],
+    "ogImage": "/og/destinations-saariselka.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/jako-saariselka.webp",
+      "focus": "50% 70%",
+      "line": "Saariselkä Glass Igloos & Accommodation",
+      "lineFi": "Saariselän lasi-iglut / ja majoitus",
+      "lines": {
+        "sv": "Glasigloor och boende i Saariselkä",
+        "de": "Saariselkä-Glasiglus & Unterkünfte",
+        "es": "Iglús de cristal y alojamiento en Saariselkä",
+        "fr": "Igloos de verre et hébergements à Saariselkä",
+        "it": "Igloo di vetro e alloggi a Saariselkä",
+        "nl": "Glasiglo's en accommodaties in Saariselkä",
+        "pt-BR": "Iglus de vidro e hospedagem em Saariselkä",
+        "ja": "サーリセルカの / ガラスイグルー&宿泊",
+        "ko": "사리셀카 글래스 이글루와 숙박",
+        "zh-CN": "薩利色爾卡住宿 / 極光玻璃屋與荒野飯店"
+      }
+    }
   },
   {
     "path": "/destinations/inari",
     "pageFile": "src/pages/Inari.tsx",
     "harvestFiles": [
       "src/pages/Inari.tsx"
-    ]
+    ],
+    "ogImage": "/og/destinations-inari.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/inari-talvi.webp",
+      "focus": "50% 85%",
+      "line": "Inari Accommodation / Lakeside Cabins & Aurora Villas",
+      "lineFi": "Inarin majoitus / Rantamökit ja revontuli-villat",
+      "lines": {
+        "sv": "Boende i Inari / Stugor vid sjön och norrskensvillor",
+        "de": "Inari-Unterkünfte / Seehütten & Polarlicht-Villen",
+        "es": "Alojamiento en Inari / Cabañas junto al lago y villas aurora",
+        "fr": "Hébergements à Inari / Chalets au lac et villas aurores",
+        "it": "Alloggi a Inari / Chalet sul lago e ville aurora",
+        "nl": "Inari-accommodatie / Hutten aan het meer en aurora-villa's",
+        "pt-BR": "Hospedagem em Inari / Cabanas à beira do lago e vilas aurora",
+        "ja": "イナリの宿泊 / 湖畔キャビン&オーロラ・ヴィラ",
+        "ko": "이나리 숙박 / 호숫가 캐빈과 오로라 빌라",
+        "zh-CN": "伊納里住宿 / 湖畔小木屋與極光別墅"
+      }
+    }
   },
   {
     "path": "/destinations/ruka",
@@ -232,8 +749,22 @@
     ],
     "ogImage": "/og/destinations-ruka.jpg",
     "ogCard": {
-      "hero": "/images/ruka-hero.webp",
-      "line": "Where to stay in Ruka"
+      "hero": "/images/uusi/ruka-talvi.webp",
+      "focus": "50% 60%",
+      "line": "Where to Stay in Ruka / Finland. Hotels, Apartments, Cabins",
+      "lineFi": "Rukan majoitus / Hotellit, huoneistot ja mökit",
+      "lines": {
+        "sv": "Boende i Ruka",
+        "de": "Unterkünfte in Ruka",
+        "es": "Alojamiento en Ruka",
+        "fr": "Où loger à Ruka",
+        "it": "Dove dormire a Ruka",
+        "nl": "Overnachten in Ruka",
+        "pt-BR": "Onde ficar em Kuusamo e Ruka",
+        "ja": "ルカ（フィンランド）の宿泊 / ホテル・アパートメント・コテージ",
+        "ko": "핀란드 루카 숙소 / 호텔, 아파트, 코티지",
+        "zh-CN": "魯卡住宿 / 芬蘭庫薩莫的飯店、公寓與木屋"
+      }
     }
   },
   {
@@ -244,8 +775,23 @@
     ],
     "ogImage": "/og/destinations-pyha-luosto.jpg",
     "ogCard": {
-      "hero": "/images/pyha-luosto-hero.webp",
-      "line": "Where to stay in Pyhä and Luosto"
+      "heroTalvi": "/images/uusi/kohde-pyha-luosto-talvi.webp",
+      "heroKesa": "/images/uusi/kohde-pyha-luosto.webp",
+      "focus": "50% 45%",
+      "line": "Pyhä and Luosto Hotels / Where to Stay in Two Fell Villages",
+      "lineFi": "Pyhän ja Luoston majoitus / Hotellit, iglut ja mökit",
+      "lines": {
+        "sv": "Boende i Pyhätunturi och Luosto",
+        "de": "Unterkünfte in Pyhä und Luosto",
+        "es": "Alojamiento en Luosto y Pyhätunturi",
+        "fr": "Où loger à Luosto et Pyhä",
+        "it": "Dove dormire a Pyhä e Luosto",
+        "nl": "Overnachten in Luosto en Pyhä",
+        "pt-BR": "Onde ficar em Pyhä e Luosto",
+        "ja": "ピュハとルオストの宿泊 / 二つのフェルの村のホテル",
+        "ko": "핀란드 퓌해·루오스토 숙소 / 두 펠 마을의 호텔",
+        "zh-CN": "皮哈與盧奧斯托住宿 / 芬蘭拉普蘭兩座山村的飯店與玻璃屋"
+      }
     }
   },
   {
@@ -254,7 +800,26 @@
     "harvestFiles": [
       "src/pages/Rovaniemi.tsx",
       "src/pages/Rovaniemi.hotels.{lang}.ts"
-    ]
+    ],
+    "ogImage": "/og/destinations-rovaniemi.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/rovaniemi-pajakyla.webp",
+      "focus": "50% 88%",
+      "line": "Rovaniemi Accommodation / Hotels and Cabins, Area by Area",
+      "lineFi": "Rovaniemen hotellit ja majoitus alueittain",
+      "lines": {
+        "sv": "Hotell och boende i Rovaniemi / Område för område",
+        "de": "Hotels und Unterkünfte in Rovaniemi nach Lage",
+        "es": "Alojamiento en Rovaniemi / Hoteles y cabañas por zona",
+        "fr": "Hôtels à Rovaniemi / Hébergements, secteur par secteur",
+        "it": "Hotel a Rovaniemi / Dove dormire, zona per zona",
+        "nl": "Hotels in Rovaniemi / Overnachten per gebied",
+        "pt-BR": "Hotéis em Rovaniemi / Onde ficar, por região",
+        "ja": "ロヴァニエミのホテル / エリア別に選ぶ宿泊先",
+        "ko": "로바니에미 숙소와 호텔 / 지역별 안내",
+        "zh-CN": "羅瓦涅米住宿 / 飯店依地區整理"
+      }
+    }
   },
   {
     "path": "/privacy",
@@ -345,7 +910,7 @@
     "fallbackDescription": "Lapland Hotels says WhatsApp messages about bookings sent in its name are not from the chain. Bookings stay valid, and the links should not be opened.",
     "ogImage": "/og/news-lapland-hotels-whatsapp-scam-messages-warning.jpg",
     "ogCard": {
-      "hero": "/images/news/saariselka-village-dusk-october-2026-1600.webp",
+      "hero": "/images/news/levi-apartment-house-october-2026-1600.webp",
       "line": "Lapland Hotels warns of WhatsApp scam"
     },
     "harvestRecord": {

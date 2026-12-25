@@ -3,17 +3,24 @@ import { dedupeHeadLinks } from '../shared/seo/dedupeHeadLinks'
 import { useLang } from '../i18n/useLang'
 
 const SITE_URL = 'https://laplandstays.com'
-const DEFAULT_OG = 'https://laplandstays.com/og-default.jpg'
-// Bump when the og-*.jpg cards are regenerated so social/CDN scrapers re-fetch
-// instead of serving a stale cached card. 2026-06-24: OG cards re-composed
-// centre-safe (no longer clipped by Google's square thumbnail crop).
-const OG_VERSION = '20260624'
+
+/**
+ * Sivun oma jakokortti lukijan kielellä. Nimet ovat samat, jotka rakennuksen viimeinen vaihe (scripts/og-jako.mjs) kirjoittaa
+ * valmiille sivuille: /og/<polku viivoilla>[-kieli].jpg, ja sivustokortti /og.jpg tai /og/etusivu-<kieli>.jpg. Kauden valitsee
+ * functions/og. Tätä käytetään, kun lukija siirtyy sivulta toiselle. Avatulla osoitteella voittaa valmiin sivun oma arvo (LANDED).
+ */
+const SIVUSTOKORTTI = new Set(['/', '/privacy', '/terms', '/cookie-policy', '/404'])
+function jakokortti(polku: string, lang: string): string {
+  const kieli = lang === 'en' ? '' : `-${lang.toLowerCase()}`
+  const p = polku.replace(/\/+$/, '') || '/'
+  if (SIVUSTOKORTTI.has(p)) return kieli ? `${SITE_URL}/og/etusivu${kieli}.jpg` : `${SITE_URL}/og.jpg`
+  return `${SITE_URL}/og/${p.slice(1).replace(/\//g, '-')}${kieli}.jpg`
+}
 
 interface SEOProps {
   title: string
   description: string
   canonicalPath: string
-  ogImage?: string
   keywords?: string[]
   jsonLd?: object | object[]
   /**
@@ -56,13 +63,10 @@ function upsertLink(rel: string, href: string) {
 
 // 🔴 The share card the PRERENDERER wrote for the URL the visitor landed on.
 // Since 2026-09-21 the prerenderer gives key pages their own card
-// (routes.json ogImage -> /og/<slug>.jpg, summer/winter). This component used
-// to overwrite og:image with its `ogImage` prop right after load, so Google,
-// which runs this code, saw og-default.jpg / og-property-types.jpg instead of
-// the page card (found 23.9.2026 on /about, /transport, /property-types).
-// Captured at module load, before any effect runs: on the landed URL the
-// prerendered value wins; after a client-side navigation there is none, and
-// the prop is used as before.
+// (routes.json ogImage -> /og/<slug>.jpg, summer/winter), with a content hash
+// in ?v=. Captured at module load, before any effect runs: on the landed URL
+// the prerendered value wins; after a client-side navigation the name comes
+// from jakokortti() above.
 const LANDED =
   typeof document === 'undefined'
     ? null
@@ -136,7 +140,6 @@ export default function SEO({
   title,
   description,
   canonicalPath,
-  ogImage = DEFAULT_OG,
   keywords,
   jsonLd,
   hreflangLangs,
@@ -232,10 +235,7 @@ export default function SEO({
     upsertMeta('meta[property="og:title"]', 'property', 'og:title', title)
     upsertMeta('meta[property="og:description"]', 'property', 'og:description', description)
     upsertMeta('meta[property="og:url"]', 'property', 'og:url', canonical)
-    const ogImageV =
-      LANDED?.og && LANDED.path === window.location.pathname
-        ? LANDED.og
-        : ogImage.includes('?') ? ogImage : `${ogImage}?v=${OG_VERSION}`
+    const ogImageV = LANDED?.og && LANDED.path === window.location.pathname ? LANDED.og : jakokortti(canonicalPath, lang)
     upsertMeta('meta[property="og:image"]', 'property', 'og:image', ogImageV)
     upsertMeta('meta[property="og:image:width"]', 'property', 'og:image:width', '1200')
     upsertMeta('meta[property="og:image:height"]', 'property', 'og:image:height', '630')
@@ -247,7 +247,7 @@ export default function SEO({
     upsertMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description)
     upsertMeta('meta[name="twitter:image"]', 'name', 'twitter:image', ogImageV)
     upsertMeta('meta[name="twitter:site"]', 'name', 'twitter:site', '@laplandvibes')
-  }, [title, description, canonicalPath, ogImage, keywords, localePrefix, ogLocale, bcp47, hreflangLangs, hreflangPaths])
+  }, [title, description, canonicalPath, lang, keywords, localePrefix, ogLocale, bcp47, hreflangLangs, hreflangPaths])
 
   return (
     <>

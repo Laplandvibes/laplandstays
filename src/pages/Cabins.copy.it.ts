@@ -27,7 +27,7 @@ const copy: PageCopy = {
       },
       {
         title: 'La Sua cucina',
-        body: 'I prezzi dei ristoranti delle stazioni sciistiche si sommano in fretta in una settimana. Con una cucina nello chalet può fare colazione con calma, preparare il pranzo al sacco per le piste e fare una sola grande spesa al supermercato del paese.',
+        body: 'In una settimana i conti dei ristoranti nelle stazioni sciistiche salgono in fretta. Con una cucina nello chalet può fare colazione con calma, preparare il pranzo al sacco per le piste e fare una sola grande spesa al supermercato del paese.',
       },
       {
         title: 'Il silenzio',
@@ -120,7 +120,7 @@ const copy: PageCopy = {
     seasonLead: 'Ogni stagione va bene per una vacanza in chalet, ma ogni volta è diversa.',
     seasons: [
       { period: 'Da dicembre a marzo', body: "Pieno inverno. A dicembre le piste da discesa e da fondo aprono man mano che la neve lo permette, e le notti sono abbastanza buie per vedere l'aurora. Gli chalet sono molto richiesti, quindi prenoti presto se vuole poter scegliere." },
-      { period: 'Aprile', body: 'Sci primaverile, giornate lunghe, neve compatta e occhiali da sole in terrazza. Per molti è il momento migliore dell\'anno sciistico.' },
+      { period: 'Aprile', body: 'Sci primaverile, giornate lunghe, neve compatta e occhiali da sole in terrazza. Per molti è il momento migliore della stagione sciistica.' },
       { period: 'Da giugno ad agosto', body: 'Con la luce dell\'estate può fare escursioni, pescare e nuotare dal pontile dello chalet. Il sole di mezzanotte dura fino a metà luglio e le serate restano chiare fino ad agosto inoltrato. Gli chalet in riva al lago danno il meglio di sé.' },
       { period: 'Da settembre a ottobre', body: "Con i colori dell'autunno, che i finlandesi chiamano ruska, i fjäll si tingono di rosso e oro. L'aria è tersa, e le prime aurore tornano con le notti più buie." },
     ],

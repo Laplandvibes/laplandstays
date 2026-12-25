@@ -26,14 +26,14 @@ const L: Record<Lang, { heading: string; blurb: string; cta: string }> = {
   'fi':    { heading: 'Tekemistä majoituksesi lähellä', blurb: 'Huskysafarit, revontuliretket ja moottorikelkkasafarit paikallisilta yrityksiltä.', cta: 'Selaa aktiviteetteja' },
   'de':    { heading: 'Aktivitäten in der Nähe Ihrer Unterkunft', blurb: 'Husky-Safaris, Polarlicht-Ausflüge und Schneemobiltouren von lokalen Anbietern.', cta: 'Aktivitäten entdecken' },
   'ja':    { heading: '宿泊先周辺のアクティビティ', blurb: '地元の会社が案内するハスキーサファリ、オーロラツアー、スノーモービルツアーです。', cta: 'アクティビティを見る' },
-  'es':    { heading: 'Qué hacer cerca de su alojamiento', blurb: 'Safaris en trineo de huskies, salidas para ver auroras y excursiones en motonieve con empresas locales.', cta: 'Ver actividades' },
+  'es':    { heading: 'Qué hacer cerca de su alojamiento', blurb: 'Safaris en trineo de huskys, salidas para ver auroras y excursiones en motonieve con empresas locales.', cta: 'Ver actividades' },
   'pt-BR': { heading: 'O que fazer perto da sua hospedagem', blurb: 'Safáris de huskies, passeios de snowmobile e saídas para ver a aurora com empresas locais.', cta: 'Ver atividades' },
   'zh-CN': { heading: '住宿附近的活動', blurb: '由當地業者帶領的哈士奇雪橇、極光和雪上摩托車行程。', cta: '瀏覽活動' },
   'ko':    { heading: '숙소 근처 즐길 거리', blurb: '현지 업체가 운영하는 허스키 사파리, 오로라 투어, 스노모빌 투어입니다.', cta: '액티비티 둘러보기' },
   'fr':    { heading: 'À faire près de votre hébergement', blurb: 'Safaris en traîneau à chiens, sorties aurores et excursions en motoneige avec des entreprises locales.', cta: 'Voir les activités' },
   'it':    { heading: 'Cosa fare vicino al Suo alloggio', blurb: 'Safari con gli husky, uscite per l’aurora e tour in motoslitta con operatori locali.', cta: 'Scopra le attività' },
   'nl':    { heading: 'Activiteiten in de buurt van uw verblijf', blurb: 'Huskysafari’s, noorderlichttochten en sneeuwscootertours van lokale aanbieders.', cta: 'Activiteiten bekijken' },
-  'sv':    { heading: 'Saker att göra nära ditt boende', blurb: 'Huskysafarier, norrskensturer och skotersafarier med lokala arrangörer.', cta: 'Bläddra bland aktiviteter' },
+  'sv':    { heading: 'Saker att göra nära ditt boende', blurb: 'Hundspannssafarier, norrskensturer och skotersafarier med lokala arrangörer.', cta: 'Bläddra bland aktiviteter' },
 }
 
 const GYG_PARTNER_ID = 'VRMKD7N'

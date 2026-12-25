@@ -523,18 +523,12 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-ehdot p[class*="uppercase"] { font-size: 15px; letter-spacing: 0; text-transform: none; color: #002F6C; }
 @media (min-width: 640px) { .st-ehdot > * > div { padding: 36px 32px 40px; } }
 @media (min-width: 1024px) { .st-ehdot > * > div { padding-inline: 56px; } .st-ehdot :is(p, li) { max-width: 110ch; } }
-/* ── Etusivun otsikot puhelimella vasemmalla (johdannot ovat neljä riviä, SAANNOT 94), tabletilla keskellä kuten hubissa ── */
-@media (max-width: 639.98px) {
+/* ── Etusivun otsikot vasemmalla kaikilla leveyksillä: johdannot ovat neljä riviä (SAANNOT 94), ja sivulla on yksi tasaus ── */
+@media (max-width: 1023.98px) {
   .ev-ots { align-items: flex-start; text-align: left; }
   .ev-ots h2::after { margin-inline: 0; }
   .ev-ots-johdanto { margin-inline: 0; text-align: left; text-wrap: pretty; }
   .ev-ots-oikea { justify-content: flex-start; }
-}
-@media (min-width: 640px) and (max-width: 1023.98px) {
-  :not(.st-otsake) > .ev-ots--vasen { align-items: center; text-align: center; }
-  :not(.st-otsake) > .ev-ots--vasen h2::after { margin-inline: auto; }
-  :not(.st-otsake) > .ev-ots--vasen .ev-ots-johdanto { margin-inline: auto; text-align: center; text-wrap: balance; }
-  :not(.st-otsake) > .ev-ots--vasen .ev-ots-oikea { justify-content: center; }
 }
 
 /* ── Uutiskirjelohko kuten hubin etusivulla: puhelimella teksti keskellä, tietokoneella perustaja samassa vasemmassa reunassa ── */

@@ -48,7 +48,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Vakantiehuisjes in Saariselkä. Blokhutten en appartementen rond het dorp en richting Kakslauttanen, met aantal personen, slaapkamers en oppervlakte.',
       },
       h1: 'Vakantiehuisjes in Saariselkä',
-      intro: 'Lomarengas biedt {count} huurhuisjes aan rond Saariselkä en Kaunispää, aan de rand van het nationaal park Urho Kekkonen. Het is de noordelijkste van de vier skigebieden, dus de winternachten zijn hier het donkerst. Bij elk huisje ziet u het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
+      intro: 'Lomarengas biedt {count} huurhuisjes aan rond Saariselkä en Kaunispää, aan de rand van het nationaal park Urho Kekkonen. Het is het noordelijkste van de vier skigebieden, dus de winternachten zijn hier het donkerst. Bij elk huisje ziet u het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
       split: {
         nearH2: 'Saariselkä en omgeving',
         nearNote: 'Huisjes in het dorp Saariselkä en tot 10 km daarvandaan.',

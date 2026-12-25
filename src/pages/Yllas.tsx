@@ -215,7 +215,7 @@ const ko: DestinationBody = {
     { title: '330km 크로스컨트리 트랙', body: '클래식과 스케이팅 트랙이 국립공원을 가로지르며 윌래스야르비, 애캐슬롬폴로, 그리고 팔라스를 잇습니다.' },
     { title: '팔라스-윌래스툰투리 국립공원', body: '핀란드에서 세 번째로 큰 국립공원입니다. 나무 없는 산과 오래된 숲이 이어집니다.' },
     { title: '고요한 숲속 캐빈', body: '이곳의 캐빈은 숲속에 띄엄띄엄 흩어져 있습니다. 이웃과의 거리는 저마다 다르니 캐빈 지도에서 확인하세요.' },
-    { title: '애캐슬롬폴로 얼음 위의 오로라', body: '호수가 북쪽으로 트여 있고 마을 불빛은 등 뒤에 있어, 얼음 위에서 오로라가 잘 보입니다.' },
+    { title: '애캐슬롬폴로 호수 얼음 위에서 보는 오로라', body: '호수가 북쪽으로 트여 있고 마을 불빛은 등 뒤에 있어, 얼음 위에서 오로라가 잘 보입니다.' },
     { title: '여름의 봉우리 트레킹', body: '윌래스와 팔라스를 잇는 하이킹 코스는 길이가 약 70km입니다. 산 세 곳을 오르고 그 사이의 넓은 숲을 가로지릅니다. 7월에는 밤새 환하고, 9월에는 단풍과 오로라를 볼 수 있습니다.' },
   ],
   whenToGo: `12월부터 3월까지는 한겨울입니다. 눈이 넉넉하고, 맑은 밤이면 오로라가 나타납니다.
@@ -256,7 +256,7 @@ const ko: DestinationBody = {
   },
   dayPlan: [
     { day: '01', title: '도착과 사우나', body: '키틸래나 콜라리에서 애캐슬롬폴로 또는 윌래스야르비까지 트랜스퍼로 이동합니다. 캐빈에서 가볍게 저녁을 먹고 사우나를 합니다. 다른 일정은 필요 없습니다.' },
-    { day: '02', title: '크로스컨트리 또는 슬로프에서 보내는 하루', body: '크로스컨트리 코스가 330km에 이릅니다. Aakenustunturi 산을 도는 코스를 달리거나, 곤돌라로 Yllästunturi에 올라 다운힐을 즐기세요. 보온병도 챙기세요.' },
+    { day: '02', title: '크로스컨트리 코스나 슬로프에서 보내는 하루', body: '크로스컨트리 코스가 330km에 이릅니다. Aakenustunturi 산을 도는 코스를 달리거나, 곤돌라로 Yllästunturi에 올라 다운힐을 즐기세요. 보온병도 챙기세요.' },
     { day: '03', title: '국립공원과 순록', body: '오전에는 스노슈를 신고 팔라스-윌래스툰투리 국립공원으로 들어갑니다. 오후에는 순록 농장을 방문하고, 저녁에는 캐빈 북쪽에서 오로라를 찾아보세요.' },
     { day: '04', title: '느긋한 아침과 귀갓길', body: '마지막으로 사우나를 하고 아침을 먹은 뒤 트랜스퍼로 돌아갑니다. 부활절에는 하루 더 머물며 봄 햇살 속에서 스키를 탈 만합니다.' },
   ],
@@ -357,7 +357,7 @@ Settembre porta i colori dell'autunno. Da inizio estate a metà luglio il sole n
 Va bene anche l'aeroporto di Rovaniemi (RVN), a circa 175 km, cioè due ore e mezza d'auto.
 La stazione ferroviaria di Kolari è a circa mezz'ora d'auto. Il treno notturno da Helsinki trasporta anche l'auto.`,
   stayTypes: [
-    'Chalet in tronchi ai piedi del fjäll per 4–8 ospiti. Con sauna a legna, camino e spesso una vasca idromassaggio.',
+    'Chalet in tronchi ai piedi del fjäll per 4–8 ospiti. Con sauna a legna, camino e spesso una vasca esterna riscaldata.',
     'Ville sulle rive dei laghi Äkäslompolo e Kesänkijärvi. Con riva privata e, in inverno, un foro nel ghiaccio.',
     'Chalet e appartamenti accanto al comprensorio sciistico, dal lato di Ylläsjärvi, con meno gente che a Levi. Da entrambi i paesi le piste distano circa 4 km.',
     'Lodge progettati da architetti, ai margini del parco nazionale. Fuori c\'è silenzio, e dentro c\'è ogni comfort.',
@@ -442,8 +442,8 @@ Het station van Kolari ligt op ongeveer een half uur rijden. De nachttrein vanui
   ],
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Dezelfde luchthaven als voor Levi. Äkäslompolo ligt op 50 km, ongeveer 50 minuten, en Ylläsjärvi op 35 km, ongeveer 35 minuten.' },
-    { mode: 'bus', label: 'KTT-luchthavenbus naar Ylläs', detail: '€ 22–26 enkele reis, ongeveer 50 minuten. In de winter sluit de bus aan op de vluchten.' },
-    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'In de nachttrein van VR kunt u een eigen slaapcabine boeken, vanaf € 59. Vanaf Kolari is het 40 km naar Äkäslompolo, met de bus of een taxi.' },
+    { mode: 'bus', label: 'KTT-luchthavenbus naar Ylläs', detail: '€ 22–26 enkele reis, ongeveer 50 minuten. In de winter sluit de bus aan op de vluchten.' },
+    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'In de nachttrein van VR kunt u een eigen slaapcabine boeken, vanaf € 59. Vanaf Kolari is het 40 km naar Äkäslompolo, met de bus of een taxi.' },
     { mode: 'car', label: 'Taxi vanaf KTT', detail: 'Ongeveer € 100–120 naar Ylläsjärvi en € 140–150 naar Äkäslompolo. De prijs is hetzelfde voor één tot vier personen.' },
   ],
   carRental: {
@@ -489,7 +489,7 @@ const ja: DestinationBody = {
 ロヴァニエミ空港（RVN）も利用できます。車で約175km、2時間半の道のりです。
 鉄道の駅はコラリにあり、車で約30分です。ヘルシンキからの夜行列車には、車も載せられます。`,
   stayTypes: [
-    '山の麓のログキャビン、4〜8名用です。薪サウナと暖炉があり、ホットタブ付きも多くあります。',
+    'フェルの麓のログキャビン、4〜8名用です。薪サウナと暖炉があり、ホットタブ付きも多くあります。',
     'アカスロンポロ湖とケサンキ湖のほとりに建つヴィラ。専用の湖岸があり、冬はアイススイミングも。',
     'ユッラスヤルヴィ側のスキー場に隣接するコテージとアパートメント。レヴィよりも空いています。どちらの村からもゲレンデまでは約4kmです。',
     '国立公園の縁に建つ、建築家設計のロッジ。外は静かで、中には快適な設備がひととおり整っています。',
@@ -640,7 +640,7 @@ A estação ferroviária de Kolari fica a cerca de meia hora de carro. O trem no
   ],
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Kittilä (KTT)', detail: 'O mesmo aeroporto de Levi. Äkäslompolo fica a 50 km, cerca de 50 minutos, e Ylläsjärvi, a 35 km, cerca de 35 minutos.' },
-    { mode: 'bus', label: 'Ônibus do aeroporto KTT para Ylläs', detail: '€ 22–26 só ida, cerca de 50 minutos. No inverno, o ônibus sai de acordo com os voos.' },
+    { mode: 'bus', label: 'Ônibus do aeroporto KTT para Ylläs', detail: '€ 22–26 só ida, cerca de 50 minutos. No inverno, o ônibus sai de acordo com os voos.' },
     { mode: 'train', label: 'Trem noturno para Kolari', detail: 'A VR vende cabines inteiras no trem noturno, a partir de € 59. De Kolari são 40 km até Äkäslompolo, de ônibus ou táxi.' },
     { mode: 'car', label: 'Táxi a partir de KTT', detail: 'Cerca de € 100–120 até Ylläsjärvi e € 140–150 até Äkäslompolo. O preço é o mesmo de uma a quatro pessoas.' },
   ],
@@ -674,7 +674,7 @@ const zhCN: DestinationBody = {
   ],
   highlights: [
     { title: '芬蘭最長的下山雪道', body: '這條3公里長的雪道從沒有樹木的山頂穿過森林，一路滑到山谷。萊維最長的雪道是2.5公里，魯卡是1.3公里。' },
-    { title: '330公里越野滑雪道', body: '傳統式和滑步式雪道穿過國家公園，連接於拉斯耶爾維、阿卡斯隆波洛和帕拉斯。' },
+    { title: '330公里越野滑雪道', body: '傳統式和自由式的越野滑雪道穿過國家公園，把於拉斯耶爾維、阿卡斯隆波洛和帕拉斯連在一起。' },
     { title: '帕拉斯-於拉斯通圖里國家公園', body: '芬蘭第三大國家公園，有光禿的山峰和古老的森林。' },
     { title: '靜寂的森林小屋', body: '這裡的小屋散佈在森林中。與鄰居的距離各有不同，請在小屋的地圖上確認。' },
     { title: '在阿卡斯隆波洛湖冰上看極光', body: '湖面朝北敞開，村莊燈光落在身後，在冰面上就能清楚看到極光。' },
@@ -753,7 +753,7 @@ I september kommer höstfärgerna. Från försommaren till mitten av juli går s
 Rovaniemi flygplats (RVN) fungerar också. Därifrån är det omkring 175 km, eller två och en halv timme med bil.
 Kolari järnvägsstation ligger ungefär en halvtimme bort med bil. På nattåget från Helsingfors kan du också ta med bilen.`,
   stayTypes: [
-    'Timmerstugor vid foten av fjället för 4–8 gäster. Vedeldad bastu, öppen spis och ofta en badtunna.',
+    'Timmerstugor vid foten av fjället för 4–8 gäster. Vedeldad bastu, eldstad och ofta en badtunna.',
     'Villor vid sjöarna Äkäslompolo och Kesänkijärvi. Egen strand, och på vintern en isvak.',
     'Stugor och lägenheter intill skidanläggningen på Ylläsjärvi-sidan, med mindre folk än i Levi. Från båda byarna är det ungefär 4 km till backarna.',
     'Arkitektritade lodger i kanten av nationalparken. Ute är det tyst, och inne har du alla bekvämligheter.',
@@ -799,7 +799,6 @@ export default function Yllas() {
       slug="yllas"
       name="Ylläs"
       hero="yllas"
-      ogImage="https://laplandstays.com/og-yllas.jpg"
       seoKeywords={['yllas accommodation', 'ylläs cabin', 'ylläs log cabin', 'ylläs hotel', 'äkäslompolo villa', 'pallas-yllästunturi accommodation', 'ylläs chalet', 'where to stay in ylläs']}
       body={{ en, fi, de, ja, es, 'pt-BR': ptBR, 'zh-CN': zhCN, ko, fr, it, nl, sv }}
       highlightLinks={{

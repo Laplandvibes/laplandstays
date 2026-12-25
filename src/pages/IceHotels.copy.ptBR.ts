@@ -89,7 +89,7 @@ const ptBR: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, a 26 km do centro',
       season: 'De 15 de dezembro a 31 de março, todos os dias, das 10h às 20h',
-      what: 'Ingresso para ver a arte em neve e gelo, a capela de gelo, o Restaurante de Gelo e o Bar de Gelo. Você pode acrescentar uma visita guiada de 45 minutos.',
+      what: 'Ingresso diurno para ver a arte em neve e gelo, a capela de gelo, o Restaurante de Gelo e o Bar de Gelo. Você pode acrescentar uma visita guiada de 45 minutos.',
     },
     {
       name: 'Lapland Hotels SnowVillage',

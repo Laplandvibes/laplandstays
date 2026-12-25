@@ -35,7 +35,7 @@ const copy: Copy = {
       {
         title: 'Außenwhirlpool',
         body: 'Das Wasser hat etwa 40 °C, selbst bei 20 Grad unter null. An einem klaren Abend sehen Sie vom Whirlpool aus vielleicht Polarlichter. Fragen Sie bei der Buchung, ob er vor Ihrer Ankunft aufgeheizt wird.',
-        lookForIn: 'Vielen Pisten-Apartments und Seehütten sowie einigen Wildnis-Hotels. Suchen Sie auf finnischen Buchungsseiten nach „palju“. Das Foto stammt aus dem Arctic SnowHotel.',
+        lookForIn: 'Vielen Pisten-Apartments und Seehütten sowie einigen Wildnis-Hotels. Suchen Sie auf finnischen Buchungsseiten nach „palju“.',
         exampleNames: ['Pisten-Apartments in Levi', 'Apukka Resort'],
       },
       {

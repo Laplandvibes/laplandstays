@@ -160,7 +160,7 @@ Sie können auch den Nachtzug von Helsinki nach Rovaniemi nehmen und von dort dr
 Ein Mietwagen ist praktisch, denn die Unterkünfte mit dem dunkelsten Himmel liegen eine kurze Fahrt vom Dorf entfernt.`,
   stayTypes: [
     'Hütten mit Glasdach für 2–4 Personen am Rand des Nationalparks. Ringsum gibt es nur wenige Lichter, deshalb ist der Himmel dunkel.',
-    'Blockvillen auf der Kakslauttanen-Seite für 6–10 Gäste. Mit eigener Sauna, Kamin und stillem Wald ringsum.',
+    'Blockvillen in der Gegend um Kakslauttanen für 6–10 Gäste. Mit eigener Sauna, Kamin und stillem Wald ringsum.',
     'Apartments und Hütten im Dorf. Restaurants und Kaunispää-Lift sind zu Fuß erreichbar, das ist gut für Familien.',
     'Größere Villen in Richtung Ivalo, mit eigenem Grundstück und mehr Abstand zu den Nachbarn.',
   ],
@@ -289,7 +289,7 @@ De décembre à mars, c'est le plein hiver. En décembre, les journées sont cou
 Le soleil ne se couche pas de fin mai au 20 juillet environ. Juillet et août sont faits pour la randonnée et le canoë et, en septembre, les moustiques ont disparu.`,
   howToGet: `Prenez l'avion pour Ivalo (IVL). Saariselkä est à environ 25 minutes de l'aéroport. Il y a des vols quotidiens depuis Helsinki et, en hiver, des vols directs depuis le Royaume-Uni et l'Europe centrale.
 Vous pouvez aussi prendre le train de nuit d'Helsinki à Rovaniemi, puis rouler trois heures.
-Une voiture de location est pratique, car les hébergements au ciel le plus noir sont à quelques minutes de route du village.`,
+Une voiture de location est pratique, car les hébergements où le ciel est le plus noir sont à quelques minutes de route du village.`,
   stayTypes: [
     'Des chalets à toit vitré pour 2 à 4 personnes, en lisière du parc national. Il y a peu de lumières alentour, le ciel est donc bien noir.',
     'Villas en rondins côté Kakslauttanen, pour 6 à 10 personnes. Un sauna privatif, une cheminée et le calme de la forêt.',
@@ -297,7 +297,7 @@ Une voiture de location est pratique, car les hébergements au ciel le plus noir
     'Des villas plus grandes vers Ivalo, avec leur propre terrain et des voisins plus éloignés.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Plus au nord sur le grand lac, le centre de la culture sámi.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Plus au nord, au bord d\'un grand lac, le centre de la culture sámi.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale de la Laponie, le Village du Père Noël et plus de services.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Un grand village de ski, facile d\'accès.' },
     { name: 'Igloos de verre comparés', href: '/glass-igloos', blurb: '11 resorts à igloos de verre, par région et par aéroport.' },
@@ -306,7 +306,7 @@ Une voiture de location est pratique, car les hébergements au ciel le plus noir
     { name: 'Kakslauttanen Arctic Resort', propertyQuery: 'Kakslauttanen Arctic Resort', sid: 'destination_saariselka_kakslauttanen', note: 'C\'est ici qu\'a commencé l\'histoire de l\'igloo de verre. Réservez tôt vos nuits d\'hiver.' },
     { name: 'Star Arctic Hotel', propertyQuery: 'Star Arctic Hotel', sid: 'destination_saariselka_star_arctic', note: 'Sur le fjäll Kaunispää, avec des chambres à toit vitré et une vue sur le village de Saariselkä.' },
     { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_saariselka_muotka', note: 'Des chambres, des chalets en rondins et des Aurora Cabins à toit vitré, dans la forêt au bord d\'une rivière. L\'hôtel organise aussi des safaris.' },
-    { name: 'Tous les hébergements de Saariselkä', href: HOTEL_SEARCH_FOR('fr').saariselka, sid: 'destination_saariselka_all_search', note: 'Parcourez les hôtels et chalets de Saariselkä sur Trip.com.' },
+    { name: 'Tous les hébergements de Saariselkä', href: HOTEL_SEARCH_FOR('fr').saariselka, sid: 'destination_saariselka_all_search', note: 'Parcourez tous les hôtels et chalets de Saariselkä sur Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'Depuis l\'aéroport d\'Ivalo (IVL)', detail: 'Vols depuis Helsinki toute l\'année et, en hiver, aussi depuis Londres-Gatwick et Paris, par exemple. Le village de Saariselkä est à 25 km au sud, soit environ 25 minutes en voiture.' },
@@ -358,12 +358,12 @@ Può anche prendere il treno notturno da Helsinki a Rovaniemi e da lì guidare p
 Un'auto a noleggio è comoda, perché gli alloggi con il cielo più buio sono a pochi minuti d'auto dal paese.`,
   stayTypes: [
     'Chalet con tetto di vetro per 2–4 persone, ai margini del parco nazionale. Intorno ci sono poche luci, quindi il cielo è buio.',
-    'Ville in tronchi sul versante di Kakslauttanen per 6–10 ospiti. Con sauna privata, camino e un bosco silenzioso intorno.',
+    'Ville in tronchi nella zona di Kakslauttanen per 6–10 ospiti. Con sauna privata, camino e un bosco silenzioso intorno.',
     'Appartamenti e chalet in paese. Ristoranti e impianto di Kaunispää si raggiungono a piedi, quindi vanno bene per le famiglie.',
     'Ville più grandi verso Ivalo, con un terreno proprio e i vicini più lontani.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Più a nord su un grande lago, il centro della cultura sámi.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Più a nord, in riva a un grande lago, il centro della cultura sámi.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capitale della Lapponia e il Villaggio di Babbo Natale, con più servizi.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Un grande paese sciistico, facile da raggiungere.' },
     { name: 'Igloo di vetro a confronto', href: '/glass-igloos', blurb: '11 resort con igloo di vetro, per zona e aeroporto.' },
@@ -424,7 +424,7 @@ U kunt ook de nachttrein van Helsinki naar Rovaniemi nemen en vandaar drie uur r
 Een huurauto is handig, want de verblijven met de donkerste hemel liggen op korte rijafstand van het dorp.`,
   stayTypes: [
     'Huisjes met glazen dak voor 2–4 personen aan de rand van het nationaal park. Er is weinig licht in de omgeving, dus de hemel is donker.',
-    'Houten villa\'s aan de Kakslauttanen-zijde voor 6–10 gasten. Een eigen sauna, een open haard en een stil bos.',
+    'Houten villa\'s in de omgeving van Kakslauttanen voor 6–10 gasten. Een eigen sauna, een open haard en de stilte van het bos.',
     'Appartementen en huisjes in het dorp. Restaurants en de Kaunispää-lift liggen op loopafstand, dus ze zijn geschikt voor gezinnen.',
     'Grotere villa\'s richting Ivalo, met een eigen erf en de buren op wat meer afstand.',
   ],
@@ -476,7 +476,7 @@ const ja: DestinationBody = {
   ],
   highlights: [
     { title: '村から始まる国立公園', body: 'ウルホ・ケッコネン国立公園は、フィンランドで2番目に大きな国立公園です。サーリセルカとキーロパーの周辺には、標識のあるルートが約200kmあります。その先の原野には標識がなく、地図とコンパスが必要です。' },
-    { title: 'カウニスパー山の展望', body: '村の上にある山の頂上へは、車かリフトで上がれます。頂上からは、冬はオーロラ、夏は真夜中の太陽が見えます。' },
+    { title: 'カウニスパー山の展望', body: '村の上にあるフェルの頂上へは、車かリフトで上がれます。頂上からは、冬はオーロラ、夏は真夜中の太陽が見えます。' },
     { title: 'ハスキーとトナカイの飼育場', body: '村から20分ほどの範囲に飼育場があり、約2時間または半日のそりツアーに参加できます。' },
     { title: 'オーロラが見える頻度', body: '北へ行くほど、オーロラは見えやすくなります。サーリセルカの緯度では、晴れた夜のおよそ2日に1日で現れます。クーサモではもっと少なくなります。' },
     { title: 'タンカヴァーラ・ゴールドビレッジ', body: '南へ車で30分です。ゴールド博物館があり、夏は自分で砂金採りもできます。' },
@@ -490,7 +490,7 @@ const ja: DestinationBody = {
 レンタカーがあると便利です。空が最も暗い宿は、村から車で少し走った場所にあるからです。`,
   stayTypes: [
     '国立公園の縁に建つ、2〜4名用のガラス屋根のキャビン。周囲の明かりは少なく、夜空は暗いままです。',
-    'カクスラウッタネン側のログヴィラ、6〜10名用です。専用サウナと暖炉があり、周りは静かな森です。',
+    'カクスラウッタネン方面のログヴィラ、6〜10名用です。専用サウナと暖炉があり、周りは静かな森です。',
     '村のアパートメントとキャビン。レストランもカウニスパーのリフトも徒歩圏内で、家族向きです。',
     'イヴァロ方面にある大きめのヴィラ。専用の庭があり、隣家とも離れています。',
   ],
@@ -557,12 +557,12 @@ También puede tomar el tren nocturno de Helsinki a Rovaniemi y conducir tres ho
 Un coche de alquiler viene bien, porque los alojamientos con el cielo más oscuro están a un corto trayecto del pueblo.`,
   stayTypes: [
     'Cabañas con techo de cristal para 2–4 personas, al borde del parque nacional. Alrededor hay pocas luces, así que el cielo es oscuro.',
-    'Villas de troncos en el lado de Kakslauttanen para 6–10 huéspedes. Sauna privada, chimenea y un bosque tranquilo.',
+    'Villas de troncos en la zona de Kakslauttanen para 6–10 huéspedes. Sauna privada, chimenea y un bosque tranquilo.',
     'Apartamentos y cabañas en el pueblo. Los restaurantes y el remonte de Kaunispää quedan a un paseo, así que van bien para familias.',
     'Villas más grandes hacia Ivalo, con terreno propio y los vecinos más lejos.',
   ],
   siblings: [
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Más al norte, junto al gran lago, centro de la cultura sami.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Más al norte, a orillas de un gran lago, el centro de la cultura sami.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'La capital de Laponia, el Pueblo de Papá Noel y más servicios.' },
     { name: 'Levi', href: '/destinations/levi', blurb: 'Un gran pueblo de esquí al que es fácil llegar.' },
     { name: 'Hoteles iglú comparados', href: '/glass-igloos', blurb: '11 complejos con iglús de cristal, por zona y aeropuerto.' },
@@ -618,12 +618,12 @@ A vila é pequena, e os hotéis, os restaurantes e a pista de esqui ficam perto 
   whenToGo: `Com céu limpo, a aurora pode ser vista do fim de agosto ao início de abril. O Instituto Meteorológico da Finlândia recomenda março, porque na primavera há em média menos nuvens.
 De dezembro a março é pleno inverno. Em dezembro os dias são curtos e azulados, e em março o sol já brilha por muitas horas.
 O sol da meia-noite vai do fim de maio até por volta de 20 de julho. Julho e agosto são meses de caminhada e canoagem, e em setembro os mosquitos já se foram.`,
-  howToGet: `Voe até Ivalo (IVL). Saariselkä fica a cerca de 25 minutos do aeroporto. Há voos diários de Helsinque e, no inverno, também voos diretos do Reino Unido e da Europa central.
+  howToGet: `Voe até Ivalo (IVL). Saariselkä fica a cerca de 25 minutos do aeroporto. Há voos diários de Helsinque e, no inverno, também voos diretos do Reino Unido e da Europa Central.
 Outra opção é o trem noturno de Helsinque a Rovaniemi e, de lá, três horas de carro.
 Um carro alugado é prático, porque as hospedagens com o céu mais escuro ficam a poucos minutos de carro da vila.`,
   stayTypes: [
     'Cabanas com teto de vidro para 2–4 pessoas, na borda do parque nacional. Há poucas luzes em volta, então o céu é escuro.',
-    'Villas de tronco no lado de Kakslauttanen, para 6–10 hóspedes. Sauna privativa, lareira e uma floresta tranquila.',
+    'Villas de tronco na região de Kakslauttanen, para 6–10 hóspedes. Sauna privativa, lareira e uma floresta tranquila.',
     'Apartamentos e cabanas na vila. Dá para ir a pé aos restaurantes e ao teleférico de Kaunispää, então são bons para famílias.',
     'Villas maiores na direção de Ivalo, com quintal próprio e vizinhos mais distantes.',
   ],
@@ -683,8 +683,8 @@ const zhCN: DestinationBody = {
   ],
   whenToGo: `8月下旬至4月初，天空晴朗時看得到極光。芬蘭氣象研究所推薦3月，因為春天的雲平均比較少。
 隆冬從12月持續到3月。12月白晝短暫、天色泛藍，3月的日照時間已經很長。
-極晝從5月下旬持續到7月20日左右。7月和8月是健行和獨木舟的季節，到了9月就沒有蚊子了。`,
-  howToGet: `飛往伊瓦洛(IVL)，從機場到薩利色爾卡約25分鐘。每天都有赫爾辛基航班，冬季還有來自英國和中歐的直飛航班。
+永晝從5月下旬持續到7月20日左右。7月和8月是健行和獨木舟的季節，到了9月就沒有蚊子了。`,
+  howToGet: `飛往伊瓦洛（IVL），從機場到薩利色爾卡約25分鐘。每天都有赫爾辛基航班，冬季還有來自英國和中歐的直飛航班。
 也可以從赫爾辛基搭夜車到羅瓦涅米，再開車3小時。
 有租車會比較方便，因為夜空最暗的住宿距村莊有一小段車程。`,
   stayTypes: [
@@ -718,7 +718,7 @@ const zhCN: DestinationBody = {
     blurb: '到薩利色爾卡25分鐘，去伊納里也方便',
   },
   dayPlan: [
-    { day: '01', title: '抵達玻璃屋', body: '飛機下午降落在伊瓦洛，半小時就能到住處。入住Kakslauttanen、Star Arctic或Muotka。享受桑拿、吃過晚餐，再打開極光警報。' },
+    { day: '01', title: '抵達玻璃屋', body: '飛機下午降落在伊瓦洛，半小時就能到住處。入住Kakslauttanen、Star Arctic或Muotka。享受桑拿、吃過晚餐，再打開極光提醒。' },
     { day: '02', title: '烏爾霍·凱科寧國家公園雪鞋健行', body: '由嚮導帶領，在烏爾霍·凱科寧國家公園進行半日雪鞋健行。在飯店用午餐，其餘時間自由活動。' },
     { day: '03', title: '哈士奇與馴鹿', body: '上午參加哈士奇探險，下午到農場搭馴鹿雪橇。晚上享受桑拿，再到冰洞裡泡一下，天空晴朗就出門找極光。' },
     { day: '04', title: '經伊納里返家', body: '早上往北開車約50分鐘到伊納里湖，參觀Siida博物館。傍晚從伊瓦洛搭機，或在伊納里多住一晚。' },
@@ -755,7 +755,7 @@ Du kan också ta nattåget från Helsingfors till Rovaniemi och köra tre timmar
 En hyrbil är praktisk, eftersom boendena med mörkast himmel ligger en kort bilresa från byn.`,
   stayTypes: [
     'Stugor med glastak för 2–4 personer i kanten av nationalparken. Det finns få ljus runt omkring, så himlen är mörk.',
-    'Timmervillor på Kakslauttanen-sidan för 6–10 gäster. Egen bastu, eldstad och en tyst skog.',
+    'Timmervillor i trakten av Kakslauttanen för 6–10 gäster. Egen bastu, eldstad och en tyst skog.',
     'Lägenheter och stugor i byn. Restaurangerna och liften upp till Kaunispää ligger på gångavstånd, så de passar familjer.',
     'Större villor åt Ivalohållet, med egen tomt och längre till grannarna.',
   ],
@@ -800,7 +800,6 @@ export default function Saariselka() {
       slug="saariselka"
       name="Saariselkä"
       hero="saariselka"
-      ogImage="https://laplandstays.com/og-saariselka.jpg"
       seoKeywords={['saariselka accommodation', 'saariselkä glass igloo', 'kakslauttanen', 'star arctic hotel', 'muotka wilderness lodge', 'where to stay in saariselkä', 'ukk park accommodation', 'ivalo cabin']}
       body={{ en, fi, de, ja, es, 'pt-BR': ptBR, 'zh-CN': zhCN, ko, fr, it, nl, sv }}
       highlightLinks={{

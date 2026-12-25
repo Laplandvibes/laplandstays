@@ -324,7 +324,7 @@ const COPY: Record<Lang, CookieCopy> = {
   },
   es: {
     kicker: 'Legal',
-    h1: 'Política de Cookies',
+    h1: 'Política de cookies',
     lastUpdated: 'Última actualización: diciembre de 2026',
     whatAreTitle: '¿Qué son las cookies?',
     whatAreBody: 'Las cookies son pequeños archivos de texto que se almacenan en su dispositivo cuando visita un sitio web. Permiten que los sitios recuerden sus preferencias y entiendan cómo utiliza la página. Puede gestionar las cookies en la configuración de su navegador o en nuestros ajustes de cookies.',
@@ -375,7 +375,7 @@ const COPY: Record<Lang, CookieCopy> = {
   },
   'pt-BR': {
     kicker: 'Aspectos legais',
-    h1: 'Política de Cookies',
+    h1: 'Política de cookies',
     lastUpdated: 'Última atualização: dezembro de 2026',
     whatAreTitle: 'O que são cookies?',
     whatAreBody: 'Cookies são pequenos arquivos de texto armazenados no seu dispositivo quando você visita um site. Eles ajudam os sites a lembrar suas preferências e a entender como você utiliza a página. Você pode controlar os cookies pelas configurações do navegador ou pelas nossas configurações de cookies.',
@@ -528,7 +528,7 @@ const COPY: Record<Lang, CookieCopy> = {
   },
   fr: {
     kicker: 'Mentions légales',
-    h1: 'Politique de Cookies',
+    h1: 'Politique de cookies',
     lastUpdated: 'Dernière mise à jour : décembre 2026',
     whatAreTitle: 'Que sont les cookies ?',
     whatAreBody: 'Les cookies sont de petits fichiers texte stockés sur votre appareil lorsque vous visitez un site web. Ils aident les sites à mémoriser vos préférences et à comprendre comment vous utilisez le site. Vous pouvez gérer les cookies dans les paramètres de votre navigateur ou dans les paramètres des cookies de ce site.',
@@ -579,7 +579,7 @@ const COPY: Record<Lang, CookieCopy> = {
   },
   it: {
     kicker: 'Note legali',
-    h1: 'Informativa sui Cookie',
+    h1: 'Informativa sui cookie',
     lastUpdated: 'Ultimo aggiornamento: dicembre 2026',
     whatAreTitle: 'Cosa sono i cookie?',
     whatAreBody: 'I cookie sono piccoli file di testo memorizzati sul Suo dispositivo quando visita un sito web. Aiutano i siti a ricordare le Sue preferenze e a comprendere come Lei utilizza la pagina. Può gestire i cookie nelle impostazioni del browser o nelle nostre impostazioni dei cookie.',

@@ -44,7 +44,7 @@ const articleJsonLd = {
   dateModified: '2026-04-26',
   mainEntityOfPage: 'https://laplandstays.com/property-types',
 
-  image: "https://laplandstays.com/og/property-types-1200x630.jpg",
+  image: "https://laplandstays.com/images/hero-alt.webp",
 }
 
 interface Anchor {
@@ -232,7 +232,6 @@ export default function PropertyTypesPage() {
         title={seo.title}
         description={seo.description}
         canonicalPath="/property-types"
-        ogImage="https://laplandstays.com/og-property-types.jpg"
         keywords={['Lapland aurora villa', 'Finnish log cabin', 'ski-in chalet Finland', 'designer lodge Lapland', 'glass igloo Finland']}
         jsonLd={[localizeArticle(articleJsonLd, seo)]}
       />

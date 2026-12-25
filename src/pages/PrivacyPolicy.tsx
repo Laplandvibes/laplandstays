@@ -74,7 +74,6 @@ export default function PrivacyPolicy() {
         title={meta.title}
         description={meta.description}
         canonicalPath="/privacy"
-        ogImage="https://laplandstays.com/og-privacy.jpg"
       />
       <div className="st-ehdot"><PrivacyContent siteName="LaplandStays" lang={lang} /></div>
     </>

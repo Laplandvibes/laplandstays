@@ -102,7 +102,7 @@ const copy: PageCopy = {
     checkList: [
       'El tipo de sauna. Una estufa de leña da un vapor más suave, una eléctrica es más cómoda',
       'La ropa de cama y la limpieza final. A menudo se pagan aparte, así que súmelas al comparar precios',
-      'La distancia en kilómetros a las pistas, a las pistas de fondo y al supermercado más cercano',
+      'La distancia en kilómetros a las pistas de esquí alpino, a las de fondo y al supermercado más cercano',
       'La chimenea y la leña. Suelen estar incluidas, pero compruébelo antes de reservar',
       'La retirada de nieve en la carretera y el aparcamiento, sobre todo en cabañas fuera de los pueblos',
     ],

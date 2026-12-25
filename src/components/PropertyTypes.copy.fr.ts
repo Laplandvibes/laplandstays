@@ -14,7 +14,7 @@ const copy: Copy = {
       {
         title: 'Chalets aurores au bord du lac',
         short: 'Sauna, lac gelé et silence.',
-        body: 'Un chalet en rondins traditionnel, avec son propre sauna et la rive juste devant la porte. La vue porte loin sur le lac, il y a donc beaucoup de ciel.',
+        body: 'Un chalet en rondins traditionnel, avec son propre sauna et la rive juste devant la porte. La vue porte loin sur le lac, vous avez donc un large pan de ciel devant vous.',
       },
       {
         title: 'Chalets skis aux pieds & hôtels de Laponie',

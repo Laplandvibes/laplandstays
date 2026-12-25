@@ -59,7 +59,7 @@ const copy: PageCopy = {
       },
       {
         name: 'Ylläs',
-        tagline: 'Een rustig fjäll en twee dorpen',
+        tagline: 'Een rustige fjäll en twee dorpen',
         body: 'De langste pistes van Finland op één fjäll, twee rustige dorpen (Äkäslompolo en Ylläsjärvi) aan de voet en het nationaal park Pallas-Yllästunturi dat aan de rand van het loipenetwerk begint. Het huisjesleven draait hier meer om skiën vanaf de deur en minder om après-ski.',
         bullets: [
           'Ideaal voor langlaufers, gezinnen en iedereen die drukte wil vermijden',
@@ -72,7 +72,7 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'Het seizoen begint in oktober',
-        body: 'Ruka opent in oktober en er wordt geskied tot in mei, een van de langste seizoenen van Finland, en het compacte pistedorp houdt alles dichtbij. Onder de fjäll is het merengebied van Kuusamo van oudsher een huisjesstreek, met het nationaal park Oulanka en het wandelpad Karhunkierros in de buurt voor de dagen zonder ski’s.',
+        body: 'Ruka opent in oktober en de pistes blijven open tot in mei. Dat is een van de langste seizoenen van Finland. In het compacte dorp aan de piste ligt alles dicht bij elkaar. Aan de voet van de fjäll ligt het merengebied van Kuusamo, van oudsher een huisjesstreek. Het nationaal park Oulanka en het wandelpad Karhunkierros zijn dichtbij voor de dagen zonder ski’s.',
         bullets: [
           'Ideaal voor skiën vroeg en laat in het seizoen, herfstwandelingen en vissen',
           'De luchthaven van Kuusamo ligt op zo’n 30 minuten van de pistes',
@@ -111,7 +111,7 @@ const copy: PageCopy = {
       'Een auto loont voor huisjes buiten loopafstand van een dorp, zie onze vervoersgids',
       'Huisjesweken lopen in het hoogseizoen meestal van zaterdag tot zaterdag',
       'December tot maart is hoogseizoen; boek populaire weken vele maanden vooruit',
-      'De ruska in september en de middernachtzon in juni zijn goede momenten als u drukte wilt vermijden',
+      'De herfstkleuren (ruska) in september en de middernachtzon in juni zijn goede momenten als u drukte wilt vermijden',
       'Neem sloffen mee. In Finse huisjes doet u binnen uw schoenen uit.',
     ],
 

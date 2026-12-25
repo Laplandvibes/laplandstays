@@ -15,7 +15,7 @@ const copy: PageCopy = {
 
     whyEyebrow: 'Por que uma cabana',
     whyH2: 'O que um mökki oferece que um hotel não consegue',
-    whyLead: 'O mökki é a cabana de férias finlandesa. Aqui estão quatro motivos para passar a semana em um deles, e não em um quarto de hotel.',
+    whyLead: 'Um mökki é uma cabana de férias finlandesa. Aqui estão quatro motivos para passar a semana em um mökki, e não em um quarto de hotel.',
     whyCards: [
       {
         title: 'Sua própria sauna',
@@ -72,7 +72,7 @@ const copy: PageCopy = {
       {
         name: 'Ruka',
         tagline: 'A temporada começa em outubro',
-        body: 'Ruka abre em outubro e o esqui vai até maio, uma das temporadas mais longas da Finlândia, e o vilarejo compacto junto às pistas mantém tudo perto. Abaixo do fjäll, a região de lagos de Kuusamo é uma área tradicional de cabanas, com o parque nacional de Oulanka e a trilha Karhunkierros por perto para os dias sem esqui.',
+        body: 'Ruka abre em outubro e o esqui vai até maio, uma das temporadas mais longas da Finlândia. O vilarejo junto às pistas é compacto, e tudo fica perto. Abaixo do fjäll, a região de lagos de Kuusamo é uma área tradicional de cabanas, com o Parque Nacional de Oulanka e a trilha Karhunkierros por perto para os dias sem esqui.',
         bullets: [
           'Ideal para esquiar no início e no fim da temporada, caminhar no outono e pescar',
           'O aeroporto de Kuusamo fica a uns 30 minutos das pistas',
@@ -117,12 +117,12 @@ const copy: PageCopy = {
 
     seasonEyebrow: 'Época',
     seasonH2: 'Quando fazer sua semana de cabana',
-    seasonLead: 'Toda estação combina com férias na cabana, mas cada uma é diferente.',
+    seasonLead: 'Toda época do ano combina com férias na cabana, mas cada vez é diferente.',
     seasons: [
       { period: 'Dezembro a março', body: 'Inverno pleno. Em dezembro, as pistas de descida e de cross-country ainda vão abrindo conforme a neve permite, e as noites são escuras o bastante para a aurora. A procura por cabanas é grande, então reserve cedo se quiser escolher.' },
       { period: 'Abril', body: 'Esqui de primavera, dias longos, neve firme e óculos de sol no terraço. Para muita gente, é a melhor época do ano para esquiar.' },
-      { period: 'Junho a agosto', body: 'No verão claro, dá para caminhar, pescar e nadar a partir do deque da cabana. O sol da meia-noite vai até meados de julho, e as noites seguem claras por boa parte de agosto. As cabanas à beira de lago estão no melhor momento.' },
-      { period: 'Setembro a outubro', body: 'Na ruska, como os finlandeses chamam as cores de outono, os fjäll ficam vermelhos e dourados, o ar é cortante e as primeiras auroras voltam com as noites mais escuras.' },
+      { period: 'Junho a agosto', body: 'No verão, com tanta luz, dá para caminhar, pescar e nadar a partir do deque da cabana. O sol da meia-noite vai até meados de julho, e as noites seguem claras por boa parte de agosto. As cabanas à beira de lago estão no melhor momento.' },
+      { period: 'Setembro a outubro', body: 'Na ruska, como os finlandeses chamam as cores de outono, os fjäll ficam vermelhos e dourados, o ar é fresco e as primeiras auroras voltam com as noites mais escuras.' },
     ],
 
     ctaH2: 'Escolha primeiro o fjäll, depois a cabana',

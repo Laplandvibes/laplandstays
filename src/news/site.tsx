@@ -84,7 +84,6 @@ export function useNewsHead(m: {
   title: string
   description: string
   path: string
-  image?: string
   breadcrumbs: { name: string; path: string }[]
   jsonLd?: unknown[]
 }): ReactNode {
@@ -93,7 +92,6 @@ export function useNewsHead(m: {
       title={m.title}
       description={m.description}
       canonicalPath={m.path}
-      ogImage={m.image}
       jsonLd={(m.jsonLd ?? []) as object[]}
     />
   )

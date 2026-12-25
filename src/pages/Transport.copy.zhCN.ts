@@ -35,7 +35,7 @@ const copy: PageCopy = {
     compareTrains: '在Trip.com上比較赫爾辛基–羅瓦涅米的火車',
     orCoach: '或赫爾辛基–羅瓦涅米長途巴士',
     comboKicker: '火車+租車組合',
-    comboBody: '許多旅客搭夜車到羅瓦涅米，在車站取租車，再開到小屋。不必搭飛機，整個假期也都有車可用。',
+    comboBody: '許多旅客搭夜車到羅瓦涅米，在車站租車，再開到小屋。不必搭飛機，整個假期也都有車可用。',
     carAtRvn: '羅瓦涅米租車',
     carsVia: '租車服務由 DiscoverCars 提供',
     carEyebrow: '開車',

@@ -27,7 +27,7 @@ const articleJsonLd = {
   dateModified: '2026-04-26',
   mainEntityOfPage: 'https://laplandstays.com/editorial-policy',
 
-  image: "https://laplandstays.com/og/editorial-policy-1200x630.jpg",
+  image: "https://laplandstays.com/images/uusi/toimitus-hero.webp",
 }
 
 // ---------- copy (lazy-loaded per locale) ----------
@@ -67,7 +67,6 @@ export default function EditorialPolicy() {
         title={seo.title}
         description={seo.description}
         canonicalPath="/editorial-policy"
-        ogImage="https://laplandstays.com/og-default.jpg"
         keywords={['laplandstays editorial policy', 'how laplandstays works', 'lapland accommodation guide standards', 'affiliate independence', 'correction policy']}
         jsonLd={[localizeArticle(articleJsonLd, seo)]}
       />

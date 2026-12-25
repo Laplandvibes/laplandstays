@@ -113,7 +113,6 @@ export default function IceHotels() {
         title={c.seo.title}
         description={c.seo.description}
         canonicalPath={PAGE_PATH}
-        ogImage="https://laplandstays.com/og-default.jpg"
         keywords={c.keywords}
         jsonLd={[localizeArticle(articleJsonLd, c.seo), breadcrumbJsonLd]}
       />

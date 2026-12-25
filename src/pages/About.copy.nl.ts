@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "De kleine dingen die tellen",
-        "body": "De luchthavenbus kost € 13 van Kittilä naar Levi, € 15 van Ivalo naar Saariselkä en € 8 van de luchthaven van Rovaniemi naar het centrum. We vertellen ook waar u op ski's tot aan de deur komt en welke maanden het eerst vol raken."
+        "body": "De luchthavenbus kost € 13 van Kittilä naar Levi, € 15 van Ivalo naar Saariselkä en € 8 van de luchthaven van Rovaniemi naar het centrum. We vertellen ook waar u op ski's tot aan de deur komt en welke maanden het eerst vol raken."
       }
     ],
     "ctaH2": "Klaar wanneer u dat bent",

@@ -50,7 +50,7 @@ const copy: PageCopy = {
     compareHelsinki: 'Confronta tariffe Helsinki',
     noTitle: 'Meglio senza auto se',
     noList: [
-      'Soggiorna nel paese di Levi, dove tutto si raggiunge a piedi e i safari passano a prenderLa',
+      'Soggiorna nel paese di Levi, dove tutto si raggiunge a piedi e i safari passano a prenderLa alla porta',
       'L\'hotel organizza il transfer dall\'aeroporto, lo chieda quando prenota',
       'Viaggia in due e resta in un solo posto, perché allora bastano bus e taxi',
       'Non ha mai guidato in inverno. Le strade possono essere ghiacciate, con 30 gradi sotto zero',

@@ -65,7 +65,6 @@ export default function About() {
         title={seo.title}
         description={seo.description}
         canonicalPath="/about"
-        ogImage="https://laplandstays.com/og-default.jpg"
         keywords={['about laplandstays', 'lapeso oy', 'lapland accommodation guide', 'who runs laplandstays']}
         jsonLd={[aboutPageJsonLd]}
       />

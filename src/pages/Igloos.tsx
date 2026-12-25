@@ -64,7 +64,7 @@ const articleJsonLd = {
   datePublished: '2026-08-15',
   dateModified: '2026-08-15',
   mainEntityOfPage: PAGE_URL,
-  image: 'https://laplandstays.com/og-default.jpg',
+  image: 'https://laplandstays.com/images/uusi/iglut-hero.webp',
 }
 
 const breadcrumbJsonLd = {
@@ -235,7 +235,6 @@ export default function Igloos() {
         title={seo.title}
         description={seo.description}
         canonicalPath="/iglumajoitus"
-        ogImage="https://laplandstays.com/og-default.jpg"
         keywords={['iglumajoitus', 'iglumajoitus lappi', 'lasi-iglu', 'lumi-iglu', 'igluhotelli', 'iglu levi', 'iglu saariselkä', 'iglu rovaniemi', 'iglu kilpisjärvi']}
         jsonLd={[localizeArticle(articleJsonLd, seo), breadcrumbJsonLd]}
         hreflangPaths={IGLOO_PATHS}

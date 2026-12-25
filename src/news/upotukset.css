@@ -13,7 +13,7 @@
 .nw .nw-wk-school { background: var(--wk); }
 .nw .nw-wk-stay { margin: 9px 0 0; font-size: 16px; line-height: 1.45; color: #334155; text-wrap: balance; }
 .nw .nw-weeks-legend { margin: 2px 2px 0; font-size: 16px; line-height: 1.5; color: #334155; }
-@media (min-width: 900px) { .nw .nw-weeks { grid-template-columns: repeat(3, minmax(0, 1fr)); } .nw .nw-weeks-legend { grid-column: 1 / -1; } .nw .nw-wk-stay { min-height: 2.9em; } }
+@media (min-width: 900px) { .nw .nw-weeks { grid-template-columns: repeat(3, minmax(0, 1fr)); } .nw .nw-wk-head { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; } .nw .nw-weeks-legend { grid-column: 1 / -1; } .nw .nw-wk-stay { min-height: 2.9em; } }
 .nw .nw-stats { margin: 6px 0 24px; padding: 20px 18px; border: 1px solid #B4C7DD; border-radius: 20px; background: #EFF5FC; }
 .nw .nw-stats-title { margin: 0 0 12px; font: 700 18px/1.35 var(--font-body); color: #0F172A; }
 .nw .nw-stats-grid { display: grid; gap: 14px; margin: 0; }

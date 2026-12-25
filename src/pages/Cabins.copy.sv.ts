@@ -111,7 +111,7 @@ const copy: PageCopy = {
       'Bil lönar sig för stugor utanför gångavstånd från en by, se vår transportguide',
       'Stugveckor löper under högsäsong oftast från lördag till lördag',
       'December till mars är högsäsong; boka populära veckor många månader i förväg',
-      'Ruska i september och midnattssol i juni passar om du vill slippa trängsel',
+      'Höstfärgerna i september och midnattssolen i juni passar bra om du vill slippa trängsel',
       'Ta med tofflor. I finska stugor tar man av sig skorna inomhus.',
     ],
 

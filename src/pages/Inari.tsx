@@ -186,7 +186,7 @@ Dieselbe Straße führt weiter nach Norden bis Utsjoki und zur norwegischen Gren
     blurb: '45 min bis ins Dorf Inari, für Nellim und die Hütten am See brauchen Sie ein Auto',
   },
   dayPlan: [
-    { day: '01', title: 'Ankunft in der Hütte', body: 'Mittags Flug nach Ivalo, dann mit dem Auto ins Dorf Inari oder nach Nellim. Sauna und ein Spaziergang am Ufer. An die Stille gewöhnt man sich in etwa einer Stunde.' },
+    { day: '01', title: 'Ankunft in der Seehütte', body: 'Mittags Flug nach Ivalo, dann mit dem Auto ins Dorf Inari oder nach Nellim. Sauna und ein Spaziergang am Ufer. An die Stille gewöhnt man sich in etwa einer Stunde.' },
     { day: '02', title: 'Siida und die Sámi-Kultur', body: 'Den Vormittag verbringen Sie im Sámi-Museum Siida, zu Mittag essen Sie im Dorf Inari. Nachmittags geht es zum Eisangeln oder auf einen geführten Spaziergang im Wald.' },
     { day: '03', title: 'Inarisee per Schneemobil', body: 'Mit einem Guide geht es hinaus auf das Eis des Sees. Am Horizont liegt die heilige Insel Ukonkivi, betreten wird sie nicht. Mitten im Winter wird es schon am Nachmittag dunkel, Sie sind also rechtzeitig für die Polarlichter zurück in der Hütte.' },
     { day: '04', title: 'Ruhige Abreise', body: 'Besuch auf einer Rentierfarm, eine letzte Sauna und die Fahrt zum Flughafen Ivalo. Wenn Sie können, bleiben Sie zwei Tage länger.' },
@@ -278,7 +278,7 @@ Les chalets sont éloignés les uns des autres. À dix minutes de voiture du vil
     { title: 'Aurores au-dessus du lac', body: 'Depuis la rive, vous voyez le ciel d\'un horizon à l\'autre. En automne, les aurores se reflètent dans l\'eau et, en hiver, elles illuminent la glace.' },
     { title: 'Cuisine sámi', body: 'Du renne sauté, de l\'omble chevalier fumé et des mûres arctiques au dessert. Les ingrédients viennent des environs.' },
     { title: 'Randonnée sur les fjälls ouverts', body: 'Au nord d\'Inari, la forêt s\'éclaircit et laisse place au fjäll ouvert. Sur les sentiers de Kevo et d\'Utsjoki, vous pouvez avoir le paysage pour vous, même en été.' },
-    { title: 'Huskys et motoneige sur la glace', body: 'En hiver, des sorties en traîneau de huskies et en motoneige partent sur la glace du lac Inari. Dans cet espace ouvert, la vue porte loin.' },
+    { title: 'Huskies et motoneige sur la glace du lac', body: 'En hiver, des sorties en traîneau de huskies et en motoneige partent sur la glace du lac Inari. Dans cet espace ouvert, la vue porte loin.' },
   ],
   whenToGo: `Vous pouvez voir des aurores de fin août à début avril, quand le ciel est dégagé.
 De fin mai à fin juillet, le soleil ne se couche pas du tout.
@@ -301,7 +301,7 @@ La même route mène plus au nord, à Utsjoki et à la frontière norvégienne.`
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'Sur la rive est du lac Inari, loin des lumières des villages. Pêche, saunas et sorties aurores sur le lac gelé.' },
     { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: 'À 15 minutes de l\'aéroport d\'Ivalo. Des chalets à toit vitré, avec des alertes aurores via une application.' },
     { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'Au sud de Saariselkä, à environ 45 minutes de l\'aéroport d\'Ivalo. Des chambres, des chalets en rondins et des Aurora Cabins à toit vitré.' },
-    { name: 'Tous les hébergements d\'Inari', href: HOTEL_SEARCH_FOR('fr').inari, sid: 'destination_inari_all_search', note: 'Parcourez les hôtels et chalets d\'Inari sur Trip.com.' },
+    { name: 'Tous les hébergements d\'Inari', href: HOTEL_SEARCH_FOR('fr').inari, sid: 'destination_inari_all_search', note: 'Parcourez tous les hôtels et chalets d\'Inari sur Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: "Depuis l'aéroport d'Ivalo (IVL)", detail: 'Vols depuis Helsinki toute l\'année et, en hiver, aussi depuis Londres-Gatwick et Paris, par exemple. Le village d\'Inari est à 50 km au nord, soit environ 45 minutes.' },
@@ -343,7 +343,7 @@ Gli chalet sono lontani l'uno dall'altro. A dieci minuti d'auto dal paese si pu�
     { title: 'L\'aurora sopra il lago', body: 'Dalla riva si vede il cielo da un orizzonte all\'altro. In autunno l\'aurora si riflette nell\'acqua, in inverno illumina il ghiaccio.' },
     { title: 'Cucina sámi', body: 'Renna saltata, salmerino affumicato e more artiche per dessert. Gli ingredienti vengono dai dintorni.' },
     { title: 'Escursioni sui fjäll aperti', body: 'A nord di Inari la foresta si dirada e diventa fjäll aperto. Sui sentieri di Kevo e di Utsjoki si può avere il paesaggio tutto per sé anche in estate.' },
-    { title: 'Husky e motoslitte sul ghiaccio', body: 'In inverno si organizzano uscite con gli husky e in motoslitta sul ghiaccio del lago Inari. In quello spazio aperto si vede lontano.' },
+    { title: 'Husky e motoslitte sul lago ghiacciato', body: 'In inverno si organizzano uscite con gli husky e in motoslitta sul ghiaccio del lago Inari. In quello spazio aperto si vede lontano.' },
   ],
   whenToGo: `L'aurora si può vedere da fine agosto a inizio aprile, quando il cielo è sereno.
 Da fine maggio a fine luglio il sole non tramonta mai.
@@ -787,7 +787,6 @@ export default function Inari() {
       slug="inari"
       name="Inari"
       hero="inari"
-      ogImage="https://laplandstays.com/og-inari.jpg"
       seoKeywords={['inari accommodation', 'inari cabin', 'lake inari villa', 'aurora village ivalo', 'nellim wilderness hotel', 'where to stay in inari', 'sami cabin lapland', 'inarijärvi accommodation']}
       body={{ en, fi, de, ja, es, 'pt-BR': ptBR, 'zh-CN': zhCN, ko, fr, it, nl, sv }}
       highlightLinks={{

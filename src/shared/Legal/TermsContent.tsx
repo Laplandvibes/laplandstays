@@ -337,7 +337,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   es: {
     kicker: 'Legal',
-    h1: 'Términos de Uso',
+    h1: 'Términos de uso',
     lastUpdated: 'Última actualización: octubre de 2026 · Operado por LaPeso Oy',
     s1Title: '1. Sobre este sitio',
     s1P1: (siteName, siteUrl) => (
@@ -407,7 +407,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   'pt-BR': {
     kicker: 'Aspectos legais',
-    h1: 'Termos de Uso',
+    h1: 'Termos de uso',
     lastUpdated: 'Última atualização: outubro de 2026 · Operado pela LaPeso Oy',
     s1Title: '1. Sobre este site',
     s1P1: (siteName, siteUrl) => (
@@ -607,7 +607,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   fr: {
     kicker: 'Mentions légales',
-    h1: 'Conditions d\'Utilisation',
+    h1: 'Conditions d\'utilisation',
     lastUpdated: 'Dernière mise à jour : octobre 2026 · Exploité par LaPeso Oy',
     s1Title: '1. À propos de ce site',
     s1P1: (siteName, siteUrl) => (
@@ -678,7 +678,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   it: {
     kicker: 'Note legali',
-    h1: 'Termini di Utilizzo',
+    h1: 'Termini di utilizzo',
     lastUpdated: 'Ultimo aggiornamento: ottobre 2026 · Gestito da LaPeso Oy',
     s1Title: '1. Informazioni su questo sito',
     s1P1: (siteName, siteUrl) => (

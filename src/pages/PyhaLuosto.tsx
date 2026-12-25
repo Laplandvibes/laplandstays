@@ -511,7 +511,7 @@ De carro, de Rovaniemi a Luosto são cerca de 115 km (rodovia 4 rumo ao norte e,
       items: [
         { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'No centro de Pyhä, com 46 quartos duplos, cinco quartos superiores e um quarto panorâmico. Café da manhã, sauna e academia estão incluídos.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Quartos com teto de vidro em forma de iglu no centro da estação de esqui, cada um com entrada própria pelo lado de fora.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algumas cabanas têm teto de vidro logo acima da cama. Também há sauna, ofurô e traslados do aeroporto de Rovaniemi.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algumas cabanas têm teto de vidro logo acima da cama. Também há sauna, banheira externa e traslados do aeroporto de Rovaniemi.' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Às margens do lago Pyhäjärvi, ao lado do parque nacional. As Aamu Suites acomodam de uma a quatro pessoas.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suítes no lodge principal, junto ao lago Pyhäjärvi, aquecidas com energia geotérmica do lago.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Quartos de hotel e apartamentos em sete tamanhos, perto das pistas e do parque nacional.' },
@@ -742,7 +742,7 @@ In auto, da Rovaniemi a Luosto sono circa 115 km (strada nazionale 4 verso nord,
       items: [
         { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Nel centro di Pyhä, con 46 camere doppie, cinque camere superior e una camera panoramica. Colazione, sauna e palestra sono incluse.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: "Camere con un soffitto di vetro simile a un igloo nel centro della stazione sciistica, ognuna con un proprio ingresso dall'esterno." },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: "Alcuni chalet hanno il tetto di vetro proprio sopra il letto. Ci sono anche sauna, vasca idromassaggio e transfer dall'aeroporto di Rovaniemi." },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: "Alcuni chalet hanno il tetto di vetro proprio sopra il letto. Ci sono anche sauna, vasca riscaldata e transfer dall'aeroporto di Rovaniemi." },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Sulla riva del lago Pyhäjärvi, accanto al parco nazionale. Le Aamu Suites ospitano da una a quattro persone.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: "17 suite nell'edificio principale accanto al lago Pyhäjärvi, riscaldate con l'energia geotermica del lago." },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: "Camere d'hotel e appartamenti di sette dimensioni diverse, vicino alle piste e al parco nazionale." },
@@ -790,7 +790,7 @@ Geen van beide dorpen is een groot vakantieoord. Pyhä heeft 15 pistes en Luosto
   ],
   highlights: [
     { title: 'De kloof Isokuru en de waterval', body: 'Isokuru, de grootste kloof van het park, is 220 m diep. Een waterval van 17 meter stort in het heldere meertje Pyhänkasteenlampi, dat 12 m diep is; zwemmen in het meertje en het naderen van de waterval zijn verboden.' },
-    { title: 'Amethistmijn Lampivaara', body: 'Een van de weinige edelsteenmijnen ter wereld die open zijn voor bezoekers, ongeveer 5 km van Luosto, en elke bezoeker graaft er zelf een amethist op. De winterrondleidingen lopen van 1 november 2026 tot 18 april 2027. Vanaf de parkeerplaats Ukko-Luosto kost een rondleiding € 78 per volwassene, met het eigen vervoer van de mijn, want privéauto’s zijn er niet toegestaan.' },
+    { title: 'Amethistmijn Lampivaara', body: 'Deze mijn, ongeveer 5 km van Luosto, is een van de weinige edelsteenmijnen ter wereld die open zijn voor bezoekers. Elke bezoeker graaft er zelf een amethist op. De winterrondleidingen lopen van 1 november 2026 tot 18 april 2027. Vanaf de parkeerplaats Ukko-Luosto kost een rondleiding € 78 per volwassene, inclusief het eigen vervoer van de mijn, want privéauto’s zijn er niet toegestaan.' },
     { title: 'Twee skigebieden op één fjällketen', body: 'Pyhä heeft 15 pistes, 9 liften en 280 m hoogteverschil. Luosto heeft 10 pistes en 4 liften. Het seizoen begint eind november en loopt in Pyhä tot begin mei, in Luosto tot begin april.' },
     { title: 'Noorderlichtalarm in Luosto', body: 'Luosto heeft een eigen noorderlichtsensor met een gratis realtime-alarm, en een camera boven op de fjäll Luosto zendt de hemel de klok rond live uit.' },
     { title: 'Oud bos op Ukko-Luosto', body: 'Op de zuidwestflank van Ukko-Luosto en Lampivaara is het bos nooit gekapt, en de bomen zijn tot 400 jaar oud.' },
@@ -867,7 +867,7 @@ const zhCN: DestinationBody = {
   ],
   highlights: [
     { title: 'Isokuru峽谷與瀑布', body: '公園內最大的峽谷Isokuru深220公尺。一道17公尺高的瀑布落入清澈的Pyhänkasteenlampi池，池深12公尺；禁止在池中游泳，也禁止靠近瀑布。' },
-    { title: 'Lampivaara紫水晶礦', body: '世界上少數開放參觀的寶石礦場之一，距盧奧斯托約5公里，每位遊客都能親手挖一顆屬於自己的紫水晶。冬季導覽從2026年11月1日到2027年4月18日。從Ukko-Luosto停車場出發，成人每人78歐元，搭乘礦場自己的接駁車前往，因為私人汽車不得進入。' },
+    { title: 'Lampivaara紫水晶礦', body: '世界上少數開放參觀的寶石礦場之一，距盧奧斯托約5公里，每位遊客都能親手挖一顆屬於自己的紫水晶。冬季導覽從2026年11月1日到2027年4月18日。從Ukko-Luosto停車場出發的導覽，成人每人78歐元，已含礦場自己的接駁車，因為私人汽車不得進入。' },
     { title: '同一條山嶺上的兩座滑雪場', body: '皮哈有15條雪道、9座纜車，垂直落差280公尺。盧奧斯托有10條雪道和4座纜車。雪季從11月下旬開始，皮哈持續到5月初，盧奧斯托持續到4月初。' },
     { title: '盧奧斯托的極光警報', body: '盧奧斯托有自己的極光感測器，提供免費的即時警報；盧奧斯托山頂的攝影機也全天候直播天空。' },
     { title: 'Ukko-Luosto的老森林', body: 'Ukko-Luosto和Lampivaara西南坡的森林從未遭到砍伐，樹齡最高可達400年。' },
@@ -938,7 +938,6 @@ export default function PyhaLuosto() {
       name="Pyhä–Luosto"
       searchName="Pyhätunturi"
       hero="pyha-luosto"
-      ogImage="/og/destinations-pyha-luosto.jpg"
       seoKeywords={['pyha luosto accommodation', 'luosto hotel', 'pyhätunturi majoitus', 'luosto majoitus', 'pyha ski resort', 'pyha-luosto national park', 'lapland hotels luostotunturi', 'amethyst mine luosto']}
       body={{ en, fi, de, ja, es, 'pt-BR': ptBR, 'zh-CN': zhCN, ko, fr, it, nl, sv }}
     />

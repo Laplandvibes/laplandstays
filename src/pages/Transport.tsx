@@ -41,7 +41,7 @@ const articleJsonLd = {
   dateModified: '2026-04-26',
   mainEntityOfPage: 'https://laplandstays.com/transport',
 
-  image: "https://laplandstays.com/og/transport-1200x630.jpg",
+  image: "https://laplandstays.com/images/hero-transport-1920.webp",
 }
 
 // ---------- copy (lazy-loaded per locale) ----------
@@ -103,7 +103,6 @@ export default function Transport() {
         title={seo.title}
         description={seo.description}
         canonicalPath="/transport"
-        ogImage="https://laplandstays.com/og-default.jpg"
         keywords={['how to get to lapland', 'flights to lapland', 'kittila airport', 'rovaniemi airport', 'ivalo airport', 'helsinki rovaniemi train', 'lapland car rental', 'lapland transport']}
         jsonLd={[localizeArticle(articleJsonLd, seo)]}
       />

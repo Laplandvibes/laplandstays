@@ -37,13 +37,13 @@ const copy: PageCopy = {
 
     partnerEyebrow: 'Wo wir zuerst suchen',
     partnerH2: 'Hüttensuche bei Lomarengas',
-    partnerBody: 'Lomarengas ist eine finnische Ferienhaus-Agentur mit über 4.400 Ferienunterkünften im ganzen Land, von Hütten an den Pisten von Levi bis zu Seehütten im hohen Norden. Die Inserate zeigen Fotos, genaue Lagen und die Preise Woche für Woche, und bei jeder Hütte steht, was im Preis enthalten ist.',
+    partnerBody: 'Lomarengas ist eine finnische Ferienhaus-Agentur mit über 4.400 Ferienunterkünften im ganzen Land, von Hütten an den Pisten von Levi bis zu Seehütten im hohen Norden. Die Inserate zeigen Fotos, die genaue Lage und die Preise Woche für Woche, und bei jeder Hütte steht, was im Preis enthalten ist.',
     partnerNote: 'Die Links unten führen zu lomarengas.fi, wo Suche, Preise und Buchung über Lomarengas laufen. Wenn Sie über diese Links buchen, erhält LaplandStays eine Provision. Das kostet Sie nichts.',
     partnerCta: 'Lappland-Hütten ansehen',
 
     areasEyebrow: 'Die vier Klassiker',
     areasH2: 'Levi, Ylläs, Ruka oder Saariselkä?',
-    areasLead: 'Alle vier bieten Pisten, Loipen und Hütten in kurzer Fahrdistanz zu einem Dorf. Der Unterschied liegt in der Stimmung und darin, wie viel Dorfleben Sie vor der Hüttentür haben möchten.',
+    areasLead: 'Alle vier bieten Pisten, Loipen und Hütten nur eine kurze Fahrt von einem Dorf entfernt. Der Unterschied liegt in der Stimmung und darin, wie viel Dorfleben Sie vor der Hüttentür haben möchten.',
     areas: [
       {
         name: 'Levi',
@@ -122,7 +122,7 @@ const copy: PageCopy = {
       { period: 'Dezember bis März', body: 'Tiefer Winter. Im Dezember öffnen Pisten und Loipen noch je nach Schneelage, und die Nächte sind dunkel genug für Polarlichter. Hütten sind stark gefragt, buchen Sie also früh, wenn Sie die Wahl haben möchten.' },
       { period: 'April', body: 'Skifahren im Frühling, lange Tage, fester Schnee und Sonnenbrille auf der Terrasse. Viele halten das für die beste Zeit des Skijahres.' },
       { period: 'Juni bis August', body: 'Im hellen Sommer können Sie wandern, angeln und vom Hüttensteg aus schwimmen. Die Mitternachtssonne scheint bis Mitte Juli, und die Abende bleiben bis weit in den August hell. Hütten am See zeigen sich von ihrer besten Seite.' },
-      { period: 'September bis Oktober', body: 'In der herbstlichen Farbsaison, die auf Finnisch Ruska heißt, färben sich die Fjälls rot und golden. Die Luft ist klar, und mit den dunkleren Nächten kehren die ersten Polarlichter zurück.' },
+      { period: 'September bis Oktober', body: 'Während der Herbstfärbung, die auf Finnisch Ruska heißt, leuchten die Fjälls rot und golden. Die Luft ist klar, und mit den dunkleren Nächten kehren die ersten Polarlichter zurück.' },
     ],
 
     ctaH2: 'Wählen Sie erst Ihr Fjäll, dann Ihre Hütte',

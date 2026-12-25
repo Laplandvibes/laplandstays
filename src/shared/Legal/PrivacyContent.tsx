@@ -428,7 +428,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'クッキーポリシー →',
   },
   es: {
-    h1: 'Política de Privacidad',
+    h1: 'Política de privacidad',
     lastUpdated: 'Última actualización: diciembre de 2026',
     s1Title: '1. Responsable del Tratamiento',
     s1Body: () => <>LaPeso Oy (ID 3309136-7), Finlandia. Correo electrónico: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -508,7 +508,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'Política de Cookies →',
   },
   'pt-BR': {
-    h1: 'Política de Privacidade',
+    h1: 'Política de privacidade',
     lastUpdated: 'Última atualização: dezembro de 2026',
     s1Title: '1. Controlador',
     s1Body: () => <>LaPeso Oy (registro 3309136-7), Finlândia. E-mail: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -748,7 +748,7 @@ const COPY: Record<Lang, {
     cookiePolicy: '쿠키 정책 →',
   },
   fr: {
-    h1: 'Politique de Confidentialité',
+    h1: 'Politique de confidentialité',
     lastUpdated: 'Dernière mise à jour : décembre 2026',
     s1Title: '1. Responsable du traitement',
     s1Body: () => <>LaPeso Oy (n° 3309136-7), Finlande. Courriel : <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -828,7 +828,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'Politique de Cookies →',
   },
   it: {
-    h1: 'Informativa sulla Privacy',
+    h1: 'Informativa sulla privacy',
     lastUpdated: 'Ultimo aggiornamento: dicembre 2026',
     s1Title: '1. Titolare del trattamento',
     s1Body: () => <>LaPeso Oy (ID 3309136-7), Finlandia. Email: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,

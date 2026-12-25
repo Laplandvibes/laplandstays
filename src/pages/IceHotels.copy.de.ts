@@ -72,7 +72,7 @@ const de: IceHotelsCopy = {
   nightEyebrow: 'Vor der Buchung',
   nightH2: 'Was Sie in einer Nacht im Schnee erwartet',
   night: [
-    { title: 'Es bleibt unter null', body: 'Im Arctic SnowHotel liegt die Temperatur im Zimmer die ganze Nacht zwischen 0 und −5 °C, bei der Lucky Ranch immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, wählen Sie ein Glasiglu.' },
+    { title: 'Es bleibt unter null', body: 'Im Arctic SnowHotel liegt die Temperatur im Zimmer die ganze Nacht zwischen 0 und −5 °C, auf der Lucky Ranch immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, wählen Sie ein Glasiglu.' },
     { title: 'Der Schlafsack hält warm', body: 'Das Arctic SnowHotel stellt Schlafsäcke für extreme Kälte bereit, die Lucky Ranch warme Schlafsäcke und Wärmflaschen. Einen eigenen Schlafsack müssen Sie nicht mitbringen.' },
     { title: 'Ein warmer Raum gleich nebenan', body: 'Das Arctic SnowHotel hat die warme Snowhotel Lounge und eine Sauna, die Lucky Ranch ein warmes Basecamp neben den Iglus. Wird es Ihnen nachts zu kalt, können Sie dorthin ausweichen.' },
     { title: 'Kinder', body: 'Das Arctic SnowHotel rät von einer Nacht in seinen Schneezimmern mit Kindern unter 5 Jahren ab. Die Lucky Ranch empfiehlt ihre Iglus gesunden Erwachsenen und Kindern. Das SnowVillage nennt keine Altersgrenze, fragen Sie also vor der Buchung nach.' },

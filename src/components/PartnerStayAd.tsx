@@ -246,7 +246,7 @@ const CARS_COPY: Record<Lang, AdCopy> = {
     adLabel: 'Anuncio',
     eyebrow: 'Su propio ritmo en Laponia',
     headline: 'Un coche de alquiler desde el aeropuerto, a los montes y las auroras cuando quiera',
-    sub: 'En Laponia las distancias son largas y hay pocos autobuses. Con su propio coche puede ir cuando quiera del hotel a la estación de esquí, a la granja de huskies o a un lugar oscuro para ver auroras. Puede recoger el coche en el aeropuerto y, en invierno, lleva neumáticos de invierno.',
+    sub: 'En Laponia las distancias son largas y hay pocos autobuses. Con su propio coche puede ir cuando quiera del hotel a la estación de esquí, a la granja de huskys o a un lugar oscuro para ver auroras. Puede recoger el coche en el aeropuerto y, en invierno, lleva neumáticos de invierno.',
     trust: ['Recogida en el aeropuerto', 'Neumáticos de invierno incluidos', 'Compare empresas de alquiler'],
     cta: 'Ver coches de alquiler',
     poweredBy: 'Alquiler de coches vía DiscoverCars',

@@ -143,7 +143,6 @@ export interface DestinationPageProps {
   name: string
   /** Yläosan kuva (data/kuvat.ts). Tekijä ja lisenssi ovat alaosan luettelossa. */
   hero: YlakuvaTunnus
-  ogImage?: string
   /**
    * Region line for a destination outside Lapland (Ruka is in Kuusamo, North Ostrobothnia, 22.10.2026): replaces
    * "Finnish Lapland" in the hero, the image alt text and the structured data. `schema` is the English region name.
@@ -524,7 +523,6 @@ export default function DestinationPage(p: DestinationPageProps) {
         title={b.seoTitle}
         description={b.seoDescription}
         canonicalPath={`/destinations/${p.slug}`}
-        ogImage={p.ogImage ?? YLAKUVAT[p.hero].src}
         keywords={p.seoKeywords}
         jsonLd={[breadcrumbJsonLd, touristDestinationJsonLd, cityJsonLd]}
       />

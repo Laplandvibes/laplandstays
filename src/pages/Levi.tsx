@@ -135,8 +135,8 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
 }
 
 const de: DestinationBody = {
-  tagline: 'Eines der größten Skizentren Finnlands. Restaurants und Safaris sind im Dorf, die Polarlicht-Hütten eine kurze Autofahrt von den Pisten entfernt.',
-  description: `Levi liegt in der Gemeinde Kittilä, rund 140 km nördlich des Polarkreises. Aus einem einzigen Lift in den 1960er Jahren ist eines der größten Skizentren Finnlands geworden. Es gibt 44 Pisten und 28 Lifte, und an ihrem Fuß liegt ein kompaktes Dorf, in dem alles zu Fuß erreichbar ist.
+  tagline: 'Eines der größten Skigebiete Finnlands. Restaurants und Safaris sind im Dorf, die Polarlicht-Hütten eine kurze Autofahrt von den Pisten entfernt.',
+  description: `Levi liegt in der Gemeinde Kittilä, rund 140 km nördlich des Polarkreises. Aus einem einzigen Lift in den 1960er Jahren ist eines der größten Skigebiete Finnlands geworden. Es gibt 44 Pisten und 28 Lifte, und an ihrem Fuß liegt ein kompaktes Dorf, in dem alles zu Fuß erreichbar ist.
 
 Levi ist ein einfacher Einstieg in den Lappland-Urlaub. Der Flughafen Kittilä ist 15 Minuten entfernt, die Slalomsaison des Weltcups beginnt jeden November auf der Levi Black, und Hütten gibt es sowohl am Dorfrand als auch hinter dem Fjäll. Zum Abendessen gehen Sie zu Fuß, und für Polarlichter genügt eine kurze Fahrt ins Dunkle.`,
   facts: [
@@ -151,7 +151,7 @@ Levi ist ein einfacher Einstieg in den Lappland-Urlaub. Der Flughafen Kittilä i
     { title: 'Safaris starten im Dorf', body: 'Husky-Touren, Schneemobile, Rentiere, Polarlicht-Ausflüge und Eisbaden starten alle von Abholpunkten im Dorf.' },
     { title: 'Dunkler Himmel, 15 Minuten entfernt', body: 'Fahren Sie 15 Minuten aus dem Dorf hinaus, dann haben Sie die Lichter hinter sich. Levin Iglut zum Beispiel liegt an einem Fjällhang, etwa 10 km von den Lichtern des Zentrums entfernt.' },
     { title: 'Radfahren unter der Mitternachtssonne', body: 'Von Ende Mai bis Mitte Juli geht die Sonne nicht unter. Die Gondelbahn fährt, und es gibt Strecken für Downhill und Cross-Country mit dem Mountainbike.' },
-    { title: 'Weltcup-Slalom im November', body: 'Die Slalomsaison des alpinen FIS-Weltcups beginnt auf der Piste Levi Black. In der Rennwoche sind Zimmer gefragt, buchen Sie also früh.' },
+    { title: 'Weltcup-Slalom jeden November', body: 'Die Slalomsaison des alpinen FIS-Weltcups beginnt auf der Piste Levi Black. In der Rennwoche sind Zimmer gefragt, buchen Sie also früh.' },
   ],
   whenToGo: `Hauptsaison ist von Dezember bis März, dann sind die Nächte dunkel genug für Polarlichter. Ab Oktober öffnen erste Pisten auf eingelagertem Schnee, und Husky-Safaris beginnen, sobald genug Naturschnee liegt.
 Von Ende August bis Oktober sehen Sie die Herbstfarben und die ersten Polarlichter, und das ohne Gedränge.
@@ -217,7 +217,7 @@ const ko: DestinationBody = {
     { title: '마을 출발 사파리', body: '허스키, 스노모빌, 순록 썰매, 오로라 투어, 얼음 구멍 입수까지 모두 마을 안 픽업 포인트에서 출발합니다.' },
     { title: '15분 거리의 어두운 밤하늘', body: '마을에서 차로 15분만 나가면 불빛을 벗어납니다. 예를 들어 Levin Iglut은 중심부 불빛에서 약 10km 떨어진 산비탈에 있습니다.' },
     { title: '여름 산악자전거와 백야', body: '5월 말부터 7월 중순까지는 해가 지지 않습니다. 곤돌라가 운행하고, 다운힐과 크로스컨트리 산악자전거 코스가 있습니다.' },
-    { title: '11월의 월드컵 슬랄롬', body: 'FIS 알파인 스키 월드컵의 슬랄롬 시즌이 Levi Black 슬로프에서 시작됩니다. 대회 주간에는 객실 수요가 많으니 일찍 예약하세요.' },
+    { title: '매년 11월 월드컵 슬랄롬', body: 'FIS 알파인 스키 월드컵의 슬랄롬 시즌이 Levi Black 슬로프에서 시작됩니다. 대회 주간에는 객실 수요가 많으니 일찍 예약하세요.' },
   ],
   whenToGo: `성수기는 12월부터 3월까지로, 오로라를 보기 좋은 어두운 밤이 이어집니다. 슬로프는 저장해 둔 눈으로 10월부터 열리고, 허스키 사파리는 자연설이 충분히 쌓이면 시작됩니다.
 8월 말부터 10월까지는 인파 없이 단풍과 첫 오로라를 볼 수 있습니다.
@@ -280,7 +280,7 @@ Levi est un endroit facile pour commencer des vacances en Laponie. L'aéroport d
   highlights: [
     { title: 'Chalets skis aux pieds sur le Levitunturi', body: 'De l\'appartement, vous passez directement à la télécabine et aux longues pistes bleues et rouges qui font le tour du fjäll.' },
     { title: 'Un village où l\'on se passe de voiture', body: 'Dans le centre, restaurants, cafés et boutiques se rejoignent à pied. Levi compte plus de 60 restaurants.' },
-    { title: 'Safaris depuis le village', body: 'Traîneau à chiens, motoneige, rennes, sorties aurores et baignade dans un trou de glace, tout part de points de rendez-vous dans le village même.' },
+    { title: 'Safaris depuis le village', body: 'Traîneau à chiens, motoneige, rennes, sorties aurores et baignade en eau glacée, tout part de points de rendez-vous dans le village même.' },
     { title: 'Un ciel noir à 15 minutes', body: 'En 15 minutes de voiture, vous laissez les lumières du village derrière vous. Levin Iglut, par exemple, se trouve à flanc de fjäll, à environ 10 km du centre et de ses lumières.' },
     { title: 'L\'été à vélo sous le soleil de minuit', body: 'De fin mai à la mi-juillet, le soleil ne se couche pas. La télécabine fonctionne, et il y a des parcours de VTT pour la descente et le cross-country.' },
     { title: 'Slalom de Coupe du monde chaque novembre', body: 'C\'est sur la piste Levi Black que commence la saison de slalom de la Coupe du monde FIS de ski alpin. Pendant la semaine de course, les chambres sont très demandées, alors réservez tôt.' },
@@ -293,7 +293,7 @@ Le village de Levi est à 15 km de l'aéroport. Vous y allez en bus, en taxi ou 
 Vous pouvez aussi prendre le train de nuit d'Helsinki à Kolari, à environ une heure de Levi.`,
   stayTypes: [
     'Igloos et villas à toit de verre où vous voyez les aurores depuis votre lit. En général pour 2 à 4 personnes.',
-    'Appartements au pied des pistes sur le fjäll, pour 6 à 10 personnes. Un sauna privatif, souvent un bain nordique extérieur et un local de séchage.',
+    'Appartements au pied des pistes sur le fjäll, pour 6 à 10 personnes. Un sauna privatif, souvent un bain nordique extérieur et un local de séchage pour le matériel.',
     'Chalets au bord du lac Immeljärvi. Un cadre calme en forêt, à quelques minutes en voiture du village.',
     'Appartements au centre du village. Vous allez au restaurant à pied, ce qui convient bien à une première visite.',
   ],
@@ -324,7 +324,7 @@ Vous pouvez aussi prendre le train de nuit d'Helsinki à Kolari, à environ une 
   dayPlan: [
     { day: '01', title: 'Arrivée et première descente', body: 'Votre avion atterrit à Kittilä l\'après-midi et le bus vous emmène au village. Louez votre matériel chez Zero Point et descendez une piste facile avant le soir.' },
     { day: '02', title: 'Journée de ski et sauna le soir', body: 'Les remontées ouvrent à 9 h 30. Déjeuner au Tuikku, au sommet de Levi, retour en bas pour 15 h et sauna au chalet. Activez une alerte aurores avant d\'aller vous coucher.' },
-    { day: '03', title: 'Safari en traîneau de huskies et dîner au village', body: 'Safari en traîneau de huskies le matin, à réserver bien à l\'avance. Après-midi au village, puis du renne pour le dîner au restaurant Ämmilä. Par nuit claire, guettez les aurores depuis le sommet de Levi.' },
+    { day: '03', title: 'Safari en traîneau à chiens et dîner au village', body: 'Safari en traîneau de huskies le matin, à réserver bien à l\'avance. Après-midi au village, puis du renne pour le dîner au restaurant Ämmilä. Par nuit claire, guettez les aurores depuis le sommet de Levi.' },
     { day: '04', title: 'Dernière nuit dans un igloo de verre', body: 'Roulez 15 minutes jusqu\'à Utsuvaara et passez la dernière nuit dans un igloo de verre. Sauna et repos dans la journée, puis un vol matinal pour rentrer le lendemain.' },
   ],
   heroH1: 'Hébergements à Levi',
@@ -336,7 +336,7 @@ const it: DestinationBody = {
   tagline: 'Una delle più grandi stazioni sciistiche della Finlandia. Ristoranti e safari sono in paese, e gli chalet per l\'aurora sono a pochi minuti d\'auto dalle piste.',
   description: `Levi si trova nel comune di Kittilä, circa 140 km a nord del Circolo Polare. Da un solo impianto degli anni Sessanta è nata una delle più grandi stazioni sciistiche della Finlandia. Ci sono 44 piste e 28 impianti, e alla loro base c'è un paese compatto dove tutto si raggiunge a piedi.
 
-Levi è un posto facile da cui cominciare una vacanza in Lapponia. L'aeroporto di Kittilä è a 15 minuti, la stagione dello slalom di Coppa del Mondo si apre ogni novembre sulla Levi Black, e ci sono chalet sia ai margini del paese sia dietro il fjäll. A cena si va a piedi, e per l'aurora basta un breve tragitto in auto verso il buio.`,
+Levi è un posto facile da cui cominciare una vacanza in Lapponia. L'aeroporto di Kittilä è a 15 minuti, la stagione dello slalom di Coppa del Mondo si apre ogni novembre sulla Levi Black, e ci sono chalet sia ai margini del paese sia dietro il fjäll. A cena si va a piedi, e per l'aurora bastano pochi minuti d'auto, lontano dalle luci.`,
   facts: [
     { label: 'A nord del Circolo Polare', value: '~140 km' },
     { label: 'Aeroporto più vicino', value: 'KTT 15 min' },
@@ -359,7 +359,7 @@ Il paese di Levi è a 15 km dall'aeroporto. Ci si arriva in bus, in taxi o con u
 Da Helsinki si può prendere anche il treno notturno per Kolari, a circa un'ora da Levi.`,
   stayTypes: [
     'Igloo e ville con tetto di vetro, dove l\'aurora si vede dal letto. Di solito per 2–4 ospiti.',
-    'Appartamenti sulle piste del fjäll per 6–10 ospiti. Con sauna privata, locale per asciugare l\'attrezzatura e spesso vasca esterna.',
+    'Appartamenti sulle piste del fjäll per 6–10 ospiti. Con sauna privata, locale per asciugare l\'attrezzatura e spesso vasca esterna riscaldata.',
     'Chalet in riva al lago Immeljärvi. Un posto tranquillo nel bosco, a pochi minuti d\'auto dal paese.',
     'Appartamenti nel centro del paese. Ai ristoranti si va a piedi, quindi vanno bene per una prima visita.',
   ],
@@ -412,7 +412,7 @@ Levi is een makkelijk begin voor een vakantie in Lapland. De luchthaven van Kitt
   highlights: [
     { title: 'Ski-in huisjes op de Levitunturi', body: 'Vanuit het appartement bent u direct bij de gondel en de lange blauwe en rode pistes rond de fjäll.' },
     { title: 'Een dorp waar u geen auto nodig hebt', body: 'In het centrum liggen restaurants, cafés en winkels op loopafstand van elkaar. Levi telt meer dan 60 restaurants.' },
-    { title: 'Safari\'s vanuit het dorp', body: 'Huskytochten, sneeuwscooters, rendieren, noorderlichttochten en ijszwemmen vertrekken allemaal vanaf ophaalpunten in het dorp.' },
+    { title: 'Safari\'s vanuit het dorp', body: 'Tochten met husky\'s, sneeuwscooters en rendieren, noorderlichttochten en ijszwemmen beginnen allemaal bij ophaalpunten in het dorp.' },
     { title: 'Donkere hemel op 15 minuten rijden', body: 'Rijd 15 minuten het dorp uit en u laat de lichten achter u. Levin Iglut ligt bijvoorbeeld op een fjällhelling, ongeveer 10 km van de lichten van het centrum.' },
     { title: 'In de zomer fietsen onder de middernachtzon', body: 'Van eind mei tot half juli gaat de zon niet onder. De gondel draait en er zijn mountainbikeroutes voor downhill en crosscountry.' },
     { title: 'Wereldbekerslalom elke november', body: 'Op Levi Black begint het slalomseizoen van de FIS-wereldbeker alpineskiën. In de wedstrijdweek is er veel vraag naar kamers, dus boek op tijd.' },
@@ -436,7 +436,7 @@ U kunt ook de nachttrein van Helsinki naar Kolari nemen, ongeveer een uur van Le
   ],
   anchorProperties: [
     { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glazen iglo\'s op de fjäll. Voor Kerst en Nieuwjaar boeken veel gasten maanden vooruit, soms zelfs een jaar.' },
-    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Op de helling van de Levi-fjäll. De gondel stopt voor de deur, en u kunt vanaf het erf gaan skiën.' },
+    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'Op de helling van de Levi-fjäll. De gondel stopt voor de deur, en u kunt direct vanaf het hotel gaan skiën.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Kamers en appartementen in Levi, elk met eigen sauna, op ongeveer 500 m van de pistes.' },
     { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Designvilla\'s in Taalovaara bij Levi, met 24/7 conciërge en op verzoek een privékok.' },
     { name: 'Alle Levi-accommodaties', href: HOTEL_SEARCH_FOR('nl').levi, sid: 'destination_levi_all_search', note: 'Vergelijk alle Levi-hotels en chalets op Trip.com.' },
@@ -445,7 +445,7 @@ U kunt ook de nachttrein van Helsinki naar Kolari nemen, ongeveer een uur van Le
     { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Het hele jaar vluchten vanuit Helsinki, in de winter ook rechtstreeks vanuit Londen, Parijs, Amsterdam, Frankfurt en Zürich. Het dorp Levi ligt op 15 km, ongeveer 15 minuten.' },
     { mode: 'bus', label: 'KTT-luchthavenbus', detail: '€ 13 enkele reis, ongeveer 25 minuten. De bus rijdt op de tijden van de vluchten. Tussen 22.00 en 8.00 uur rijdt hij alleen als u hem vooraf hebt besteld.' },
     { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: 'Ongeveer € 55–90 naar het dorp, afhankelijk van het bedrijf. Vraag bij uw accommodatie na of een transfer is inbegrepen.' },
-    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'In de nachttrein van VR kunt u een eigen slaapcabine boeken, vanaf € 59. Vanaf Kolari is het ongeveer een uur naar Levi.' },
+    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'In de nachttrein van VR kunt u een eigen slaapcabine boeken, vanaf € 59. Vanaf Kolari is het ongeveer een uur naar Levi.' },
   ],
   carRental: {
     href: CARS_FOR('nl').fromKittila,
@@ -534,7 +534,7 @@ const es: DestinationBody = {
   tagline: 'Una de las estaciones de esquí más grandes de Finlandia. Los restaurantes y los safaris están en el pueblo, y las cabañas para ver auroras, a pocos minutos en coche de las pistas.',
   description: `Levi se encuentra en el municipio de Kittilä, a unos 140 km al norte del Círculo Polar Ártico. De un único remonte en los años sesenta creció hasta convertirse en una de las mayores estaciones de esquí de Finlandia. Tiene 44 pistas y 28 remontes, y a sus pies hay un pueblo compacto donde se va a pie a todas partes.
 
-En Levi es fácil empezar unas vacaciones en Laponia. El aeropuerto de Kittilä queda a 15 minutos, la temporada de eslalon de la Copa del Mundo empieza cada noviembre en Levi Black, y hay cabañas tanto al borde del pueblo como detrás del fjäll. A cenar se va a pie, y un corto trayecto en coche le lleva a la oscuridad para ver auroras.`,
+En Levi es fácil empezar unas vacaciones en Laponia. El aeropuerto de Kittilä queda a 15 minutos, la temporada de eslalon de la Copa del Mundo empieza cada noviembre en Levi Black, y hay cabañas tanto al borde del pueblo como detrás del fjäll. A cenar se va a pie, y un corto trayecto en coche le lleva a un lugar oscuro para ver auroras.`,
   facts: [
     { label: 'Al norte del Círculo Polar', value: '~140 km' },
     { label: 'Aeropuerto más cercano', value: 'KTT 15 min' },
@@ -570,7 +570,7 @@ También puede tomar el tren nocturno de Helsinki a Kolari, a cerca de una hora 
     { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Iglús de cristal en el fjäll. Para Navidad y Año Nuevo muchos huéspedes reservan con meses de antelación, a veces un año antes.' },
     { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'En la ladera del fjäll de Levi. La telecabina para en la puerta y desde allí mismo se sale esquiando.' },
     { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Habitaciones y apartamentos en Levi, todos con sauna privada, a unos 500 m de las pistas.' },
-    { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Villas de diseño en Taalovaara. La conserjería atiende día y noche, y puede reservar un chef.' },
+    { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Villas de diseño en Taalovaara. La conserjería atiende día y noche, y puede reservar un chef para su villa.' },
     { name: 'Todos los alojamientos de Levi', href: HOTEL_SEARCH_FOR('es').levi, sid: 'destination_levi_all_search', note: 'Compare todos los hoteles y chalets de Levi en Trip.com.' },
   ],
   transport: [
@@ -679,7 +679,7 @@ const zhCN: DestinationBody = {
     { title: '從村裡出發的活動', body: '哈士奇、雪上摩托車、馴鹿雪橇、極光行程和冰洞游泳，全部從村內接送點出發。' },
     { title: '15分鐘車程外的黑暗夜空', body: '從村裡開車15分鐘，燈光就被拋在身後。以Levin Iglut為例，它位於山坡上，距離村中心的燈光約10公里。' },
     { title: '夏季登山車與午夜陽光', body: '5月下旬至7月中旬，太陽不會落下。纜車仍然運行，也有下坡與越野登山車路線。' },
-    { title: '11月世界盃迴轉賽', body: 'FIS高山滑雪世界盃的迴轉賽季在Levi Black雪道揭開序幕。比賽週住宿需求很高，請提早預訂。' },
+    { title: '每年11月的世界盃迴轉賽', body: 'FIS高山滑雪世界盃的迴轉賽季在Levi Black雪道揭開序幕。比賽週住宿需求很高，請提早預訂。' },
   ],
   whenToGo: `12月至3月是旺季，夜晚夠暗，適合看極光。雪道從10月起利用儲存的雪陸續開放，哈士奇探險則要等天然積雪足夠後才開始。
 8月下旬至10月可以欣賞ruska（秋色）和入秋後的第一批極光，又能避開人潮。
@@ -800,7 +800,6 @@ export default function Levi() {
       slug="levi"
       name="Levi"
       hero={isSummerSeason() ? 'levi-kesa' : 'levi-talvi'}
-      ogImage="https://laplandstays.com/og-levi.jpg"
       seoKeywords={['levi accommodation', 'levi hotel', 'levi cabin rental', 'levi glass igloo', 'levin iglut', 'levi ski chalet', 'kittilä cabin', 'luxury levi accommodation']}
       body={{ en, fi, de, ja, es, 'pt-BR': ptBR, 'zh-CN': zhCN, ko, fr, it, nl, sv }}
       highlightLinks={{

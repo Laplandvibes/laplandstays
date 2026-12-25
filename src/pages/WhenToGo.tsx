@@ -36,7 +36,7 @@ const articleJsonLd = {
   dateModified: '2026-04-26',
   mainEntityOfPage: 'https://laplandstays.com/when-to-go',
 
-  image: "https://laplandstays.com/og/when-to-go-1200x630.jpg",
+  image: "https://laplandstays.com/images/hero-whentogo-1920.webp",
 }
 
 // ---------- copy (lazy-loaded per locale) ----------
@@ -81,7 +81,6 @@ export default function WhenToGo() {
         title={seo.title}
         description={seo.description}
         canonicalPath="/when-to-go"
-        ogImage="https://laplandstays.com/og-default.jpg"
         keywords={['when to visit lapland', 'best time lapland', 'aurora season finland', 'midnight sun lapland', 'lapland weather by month', 'lapland march', 'lapland new year']}
         jsonLd={[localizeArticle(articleJsonLd, seo)]}
       />

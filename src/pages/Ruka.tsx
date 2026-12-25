@@ -175,7 +175,7 @@ Das Skigebiet hat 41 Pisten und 22 Lifte, und diese Saison läuft vom 2. Oktober
     { title: 'Karhunkierros, 81 km', body: 'Der beliebteste Wanderweg Finnlands beginnt und endet in Saarua in Ost-Ruka, wo Sie kostenlos parken. Er führt durch den Oulanka-Nationalpark und wird von Ende Mai bis Oktober begangen; im Winter ist der Weg nicht sicher begehbar.' },
     { title: 'Oulanka-Nationalpark', body: 'Gegründet 1956, 286 km² groß und 30 km von Ruka entfernt. Mit 187.400 Besuchen im Jahr 2024 ist er der meistbesuchte der Nationalparks rund um Kuusamo.' },
     { title: 'Riisitunturi und der Schnee in den Baumkronen', body: 'Der Riisitunturi-Nationalpark liegt 30 km von Ruka entfernt. Ab Oktober sammeln sich Schnee und Raureif auf den Fichten, und von Januar bis März können die Bäume ganz eingeschneit sein. Mildes oder windiges Wetter kann den Schnee schnell herunterholen. Auf dem Gipfel des Fjälls steht eine offene Wildnishütte. Zum Park fahren keine öffentlichen Verkehrsmittel.' },
-    { title: 'Wo Sie das Polarlicht beobachten', body: 'Ruka empfiehlt den Juhannuskallio, den Sie mit dem Auto erreichen, sowie das Gebiet um Valtavaara und Konttainen. Von August bis November kann das Polarlicht an See- und Teichufern rund um Kuusamo zweimal zu sehen sein, am Himmel und auf dem Wasser.' },
+    { title: 'Wo Sie das Polarlicht beobachten', body: 'Ruka empfiehlt den Juhannuskallio, den Sie mit dem Auto erreichen, sowie das Gebiet um Valtavaara und Konttainen. Von August bis November kann das Polarlicht an See- und Teichufern rund um Kuusamo doppelt zu sehen sein, am Himmel und auf dem Wasser.' },
     { title: 'Im Sommer Bikepark und Mitternachtssonne', body: 'Vier Lifte bedienen den Ruka Bike Park, und in der Gegend gibt es 300 km Wanderwege und 180 km Mountainbike-Strecken. In Kuusamo dauert die Mitternachtssonne von Mitte Juni bis Monatsende.' },
   ],
   whenToGo: `Die Skisaison läuft vom 2. Oktober 2026 bis zum 2. Mai 2027; von Dezember bis Mitte April gibt es freitags Nachtskifahren von 19 bis 23 Uhr.
@@ -325,7 +325,7 @@ Skidorten har 41 backar och 22 liftar, och den här säsongen pågår från den 
     { title: 'Karhunkierros, 81 km', body: 'Finlands populäraste vandringsled börjar och slutar i Saarua i östra Ruka, där parkeringen är gratis. Leden går genom Oulanka nationalpark och vandras från slutet av maj till oktober; på vintern är leden inte säker att använda.' },
     { title: 'Oulanka nationalpark', body: 'Grundad 1956, 286 km² och 30 km från Ruka. Med 187 400 besök 2024 är det den mest besökta nationalparken runt Kuusamo.' },
     { title: 'Riisitunturi och de snötyngda granarna', body: 'Riisitunturi nationalpark ligger 30 km från Ruka. I oktober börjar snö och rimfrost byggas upp på granarna, och från januari till mars kan träden vara helt täckta. Milt eller blåsigt väder kan få snön att falla av snabbt. På fjälltoppen står en öppen vildmarksstuga. Det går ingen kollektivtrafik till parken.' },
-    { title: 'Här ser du norrskenet', body: 'Skidorten tipsar själv om Juhannuskallio, dit du kan köra bil, och om området kring Valtavaara och Konttainen. Från augusti till november kan du vid sjöar och tjärnar runt Kuusamo se norrskenet två gånger, på himlen och i vattnet.' },
+    { title: 'Här ser du norrskenet', body: 'Skidorten tipsar själv om Juhannuskallio, dit du kan köra bil, och om området kring Valtavaara och Konttainen. Från augusti till november kan du vid sjöar och tjärnar runt Kuusamo se norrskenet dubbelt, på himlen och i vattnet.' },
     { title: 'Cykelpark och midnattssol på sommaren', body: 'Fyra liftar går till Ruka Bike Park, och området har 300 km vandringsleder och 180 km mountainbikeleder. I Kuusamo varar midnattssolen från mitten av juni till slutet av månaden.' },
   ],
   whenToGo: `Skidsäsongen pågår från den 2 oktober 2026 till den 2 maj 2027, med kvällsåkning på fredagar kl. 19.00–23.00 från december till mitten av april.
@@ -775,7 +775,7 @@ Het skigebied heeft 41 pistes en 22 liften, en dit seizoen loopt van 2 oktober 2
     { title: 'Karhunkierros, 81 km', body: 'De populairste wandelroute van Finland begint en eindigt in Saarua in Oost-Ruka, waar parkeren gratis is. De route loopt door het nationaal park Oulanka en wordt gelopen van eind mei tot oktober; in de winter is de route niet veilig te gebruiken.' },
     { title: 'Nationaal park Oulanka', body: 'Opgericht in 1956, 286 km² groot en 30 km van Ruka. Met 187.400 bezoeken in 2024 is Oulanka het meest bezochte nationale park rond Kuusamo.' },
     { title: 'Riisitunturi en de besneeuwde sparren', body: 'Het nationaal park Riisitunturi ligt 30 km van Ruka. In oktober beginnen sneeuw en rijp zich op de sparren op te hopen, en van januari tot maart kunnen de bomen er helemaal mee bedekt zijn. Bij zacht of winderig weer kan de sneeuw er snel af vallen. Boven op de fjäll staat een open wildernishut. Er is geen openbaar vervoer naar het park.' },
-    { title: 'Waar u het noorderlicht kunt zien', body: 'Het skigebied raadt Juhannuskallio aan, dat met de auto bereikbaar is, en het gebied rond Valtavaara en Konttainen. Van augustus tot november kunt u het noorderlicht aan de oevers van meren en vennen rond Kuusamo twee keer zien, aan de hemel en in het water.' },
+    { title: 'Waar u het noorderlicht kunt zien', body: 'Het skigebied raadt Juhannuskallio aan, dat met de auto bereikbaar is, en het gebied rond Valtavaara en Konttainen. Van augustus tot en met november kunt u het noorderlicht aan de oevers van meren en vennen rond Kuusamo twee keer zien, aan de hemel en in het water.' },
     { title: 'Bikepark en middernachtzon in de zomer', body: 'Vier liften bedienen Ruka Bike Park, en het gebied heeft 300 km wandelroutes en 180 km mountainbikeroutes. In Kuusamo duurt de middernachtzon van half juni tot het eind van de maand.' },
   ],
   whenToGo: `Het skiseizoen loopt van 2 oktober 2026 tot 2 mei 2027, met avondskiën op vrijdag, van 19.00 tot 23.00 uur, van december tot half april.
@@ -932,7 +932,6 @@ export default function Ruka() {
       name="Ruka"
       hero="ruka"
       region={{ label: RUKA_REGION, schema: 'North Ostrobothnia' }}
-      ogImage="/og/destinations-ruka.jpg"
       seoKeywords={['ruka accommodation', 'ruka hotels', 'rukan majoitus', 'ruka finland', 'kuusamo hotels', 'ruka ski resort', 'ruka village apartments', 'karhunkierros accommodation']}
       body={{ en, fi, de, ja, es, 'pt-BR': ptBR, 'zh-CN': zhCN, ko, fr, it, nl, sv }}
     />

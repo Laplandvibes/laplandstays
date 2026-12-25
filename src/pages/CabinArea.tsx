@@ -358,7 +358,6 @@ export default function CabinArea() {
         title={c.seo.title}
         description={c.seo.description}
         canonicalPath={`/cabins/${slug}`}
-        ogImage="https://laplandstays.com/og-default.jpg"
         jsonLd={{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs }}
       />
 

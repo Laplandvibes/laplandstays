@@ -19,7 +19,7 @@ const copy: PageCopy = {
     whyCards: [
       {
         title: 'Votre propre sauna',
-        body: 'La plupart des chalets de location comprennent un sauna privé, et dans les meilleurs il est chauffé au bois. Skier, aller au sauna, cuisiner et guetter les aurores, voilà une semaine en chalet.',
+        body: 'La plupart des chalets de location comprennent un sauna privatif, et dans les meilleurs il est chauffé au bois. Skier, aller au sauna, cuisiner et guetter les aurores, voilà une semaine en chalet.',
       },
       {
         title: 'De la place pour tout le groupe',
@@ -102,7 +102,7 @@ const copy: PageCopy = {
     checkList: [
       "Le type de sauna. Un poêle à bois donne une vapeur plus douce, un poêle électrique est plus simple",
       'Le linge de lit et le ménage final. Vous les payez souvent à part, ajoutez-les donc pour comparer les prix',
-      "La distance en kilomètres jusqu'aux pistes, aux pistes de fond et à l'épicerie la plus proche",
+      "La distance en kilomètres jusqu'aux pistes de descente, aux pistes de fond et à l'épicerie la plus proche",
       "La cheminée et le bois de chauffage. Ils sont généralement inclus, mais vérifiez avant de réserver",
       "Le déneigement de la route et le stationnement, surtout pour les chalets hors des villages",
     ],
@@ -121,7 +121,7 @@ const copy: PageCopy = {
     seasons: [
       { period: 'Décembre à mars', body: "Plein hiver. En décembre, les pistes de ski et de fond ouvrent peu à peu, selon l'enneigement, et les nuits sont assez sombres pour voir les aurores. Les chalets sont très demandés, alors réservez tôt si vous voulez avoir le choix." },
       { period: 'Avril', body: 'Ski de printemps, longues journées, neige compacte et lunettes de soleil en terrasse. Beaucoup trouvent que c\'est le meilleur moment de la saison de ski.' },
-      { period: 'Juin à août', body: "L'été est lumineux. Vous pouvez randonner, pêcher et vous baigner depuis le ponton du chalet. Le soleil de minuit dure jusqu'à la mi-juillet et les soirées restent claires jusqu'au cœur du mois d'août. Les chalets au bord des lacs sont à leur meilleur." },
+      { period: 'Juin à août', body: "L'été est lumineux. Vous pouvez randonner, pêcher et vous baigner depuis le ponton du chalet. Le soleil de minuit dure jusqu'à la mi-juillet et les soirées restent claires jusqu'au cœur du mois d'août. C'est la meilleure saison pour les chalets au bord des lacs." },
       { period: 'Septembre à octobre', body: "Avec les couleurs d'automne, que les Finlandais appellent ruska, les fjälls virent au rouge et à l'or, l'air est vif et les premières aurores reviennent quand les nuits s'assombrissent." },
     ],
 

@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder i Saariselkä. Timmerstugor och lägenheter i byn och mot Kakslauttanen med antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Saariselkä',
-      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så här är vinternätterna mörkast. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så vinternätterna är mörkast här. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
       split: {
         nearH2: 'Saariselkä med omnejd',
         nearNote: 'Stugor i byn Saariselkä och upp till 10 km därifrån.',

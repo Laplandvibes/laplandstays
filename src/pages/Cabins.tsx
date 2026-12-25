@@ -38,7 +38,7 @@ const articleJsonLd = {
   datePublished: '2026-07-23',
   dateModified: '2026-07-23',
   mainEntityOfPage: 'https://laplandstays.com/cabins',
-  image: 'https://laplandstays.com/og-default.jpg',
+  image: 'https://laplandstays.com/images/hero-cabins-1920.webp',
 }
 
 // ---------- copy (lazy-loaded per locale) ----------
@@ -122,7 +122,6 @@ export default function Cabins() {
         title={seo.title}
         description={seo.description}
         canonicalPath="/cabins"
-        ogImage="https://laplandstays.com/og-default.jpg"
         keywords={['lapland cabin holiday', 'lapland log cabin', 'levi cabin', 'yllas cabin', 'ruka cabin', 'saariselka cabin', 'finnish mokki', 'lomarengas lapland']}
         jsonLd={[localizeArticle(articleJsonLd, seo)]}
       />

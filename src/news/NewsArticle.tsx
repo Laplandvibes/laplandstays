@@ -42,7 +42,6 @@ function ArticleView({ meta }: { meta: NewsMeta }) {
     title: text.seoTitle ?? text.title,
     description: text.description,
     path,
-    image,
     breadcrumbs: [
       { name: ui.ui.home, path: to('/') },
       { name: ui.section, path: to(SITE.path) },

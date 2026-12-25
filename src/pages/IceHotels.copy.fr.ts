@@ -94,7 +94,7 @@ const fr: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, à 26 km du centre',
       season: 'Du 15 décembre au 31 mars, tous les jours de 10 h à 20 h',
-      what: 'Billet d’entrée pour les œuvres de neige et de glace, la chapelle de glace, le restaurant de glace et le bar de glace. Vous pouvez ajouter une visite guidée de 45 minutes.',
+      what: 'Billet pour la journée donnant accès aux œuvres de neige et de glace, à la chapelle de glace, au restaurant de glace et au bar de glace. Vous pouvez ajouter une visite guidée de 45 minutes.',
     },
     {
       name: 'Lapland Hotels SnowVillage',
