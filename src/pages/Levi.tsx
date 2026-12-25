@@ -72,7 +72,7 @@ const fi: DestinationBody = {
   facts: [
     { label: 'Napa\u00ADpiiriltä', value: '~140 km' },
     { label: 'Lähin lentoasema', value: 'KTT 15 min' },
-    { label: 'Rinteitä', value: '44' },
+    { label: 'Rinnettä', value: '44' },
     { label: 'Pujottelun maailmancup', value: 'Joka marraskuu' },
   ],
   highlights: [
