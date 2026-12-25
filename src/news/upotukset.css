@@ -41,3 +41,5 @@
   .nwa.nwa .nwa-palstat { grid-template-columns: minmax(0, 880px) minmax(280px, 1fr); }
 }
 @media (min-width: 1600px) { .nwa.nwl .nw-grid.nw-grid-2 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* Jutun yläkuva ei täytä koko näyttöä leveällä ruudulla. */
+@media (min-width: 1600px) { .nwa.nwa > .nwa-sailio > .nwa-kuva img, .nwa.nwa > .nwa-sailio figure.nwa-kuva:not(.nwa-kuva--tekstissa) img { aspect-ratio: auto; height: 620px; } }

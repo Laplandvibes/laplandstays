@@ -170,6 +170,8 @@ const linkinNimi = (alue: CabinAreaSlug, h1: string) => (h1.length > 34 && alue 
 const PAGE = 24
 /** Puhelimella ensin kahdeksan mökkiä: 24 korttia allekkain olisi yli kymmenen ruutua (SAANNOT 53). */
 const alkuun = () => (window.matchMedia('(max-width: 639.98px)').matches ? 8 : PAGE)
+/** Korttien palstat ruudulla (ls.css .st-mokit--lista): vajaata riviä ei näytetä, kun listasta näkyy vain osa. */
+const PALSTOJA = () => (window.matchMedia('(min-width: 1440px)').matches ? 4 : window.matchMedia('(min-width: 1024px)').matches ? 3 : window.matchMedia('(min-width: 640px)').matches ? 2 : 1)
 
 // Daily "week from" price for EVERY cabin (Worker /_cabins?prices=1, 2026-09-17), not only
 // the 12/group of the showcase feed. The dated note under the grid says when the prices were
@@ -320,7 +322,8 @@ export default function CabinArea() {
 
   const grid = (list: Cabin[], pyydetty: number, more: () => void) => {
     // Aluksi vain mökit, joilla on oma kuva: saman pihapiirin samakuvaiset tulevat näkyviin Näytä lisää -napista.
-    const n = pyydetty === alkuun() ? Math.max(6, Math.min(pyydetty, eriKuvia(list, kuvaNyt))) : pyydetty
+    const eri = eriKuvia(list, kuvaNyt)
+    const n = pyydetty === alkuun() && eri < Math.min(pyydetty, list.length) ? Math.max(PALSTOJA(), eri - (eri % PALSTOJA())) : pyydetty
     return (
     <>
       <div className="st-mokit st-mokit--lista">{list.slice(0, n).map(card)}</div>

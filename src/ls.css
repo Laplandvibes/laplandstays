@@ -457,7 +457,6 @@
 /* Sivu ilman uutiskirjettä: viimeinen osio ei osu alaosan aaltoon. */
 .st-main:not(:has(section.lvuk)) { padding-bottom: clamp(44px, 6vw, 92px); }
 /* Lakisivujen omat tyhjät reunat pois: ylhäällä on jo yläpalkin tila. */
-.st-ehdot > :is(main, div) > div { padding-block: 0; }
 
 /* Puhelimen napit: pitkä teksti mahtuu useammin yhdelle riville, ja kaksirivisessä nuoli pysyy tekstin vieressä. */
 @media (max-width: 639.98px) {
