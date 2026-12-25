@@ -132,7 +132,7 @@ export function KuvaLinkki({ kuva, alt, sijainti, nimi, kausi, teksti, linkki, k
 export function OsaKuva({ kuva, alt, sijainti, koot = '(max-width: 1023px) 100vw, 720px' }: { kuva: Korttikuva; alt: string; sijainti?: string; koot?: string }) {
   return (
     <div className="st-osakuva">
-      <img src={kuva.src} srcSet={kuva.srcSet} sizes={koot} alt={alt} style={sijainti ? { objectPosition: sijainti } : undefined} loading="lazy" decoding="async" />
+      <img src={kuva.src} srcSet={kuva.srcSet} sizes={koot} alt={alt} style={sijainti ?? kuva.kapea ? { objectPosition: sijainti ?? kuva.kapea } : undefined} loading="lazy" decoding="async" />
       <KuvanTekija src={kuva.src} />
     </div>
   );

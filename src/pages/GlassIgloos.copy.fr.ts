@@ -259,7 +259,7 @@ const fr: GlassIgloosCopy = {
       'Les temps de transfert vers chaque resort figurent dans les sections par région ci-dessus. À titre de repère, RVN est à 10 km du centre de Rovaniemi, KTT à 15 km de Levi et IVL à 28 km de Saariselkä.',
     ],
     [
-      'Si vous ne voulez pas prendre l’avion, le train de nuit de VR, les chemins de fer finlandais, relie Helsinki à Rovaniemi et peut aussi transporter votre voiture. Saariselkä est encore à quatre heures environ de Rovaniemi en bus : pour les resorts du nord, un vol jusqu’à Ivalo est donc plus rapide. Certains resorts vendent des transferts depuis l’aéroport, en forfait ou en option ; les autres solutions sont dans le ',
+      'Si vous ne voulez pas prendre l’avion, le train de nuit de VR, les chemins de fer finlandais, relie Helsinki à Rovaniemi et peut aussi transporter votre voiture. Saariselkä est encore à trois ou quatre heures de Rovaniemi en bus : pour les resorts du nord, un vol jusqu’à Ivalo est donc plus rapide. Certains resorts vendent des transferts depuis l’aéroport, en forfait ou en option ; les autres solutions sont dans le ',
       { to: '/transport', label: 'guide des transports' },
       '.',
     ],

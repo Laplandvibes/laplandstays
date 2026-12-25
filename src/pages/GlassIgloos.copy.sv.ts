@@ -261,7 +261,7 @@ const sv: GlassIgloosCopy = {
       'Transfertiderna till varje anläggning finns i områdesavsnitten ovan. Som riktmärke ligger RVN 10 km från Rovaniemi centrum, KTT 15 km från Levi och IVL 28 km från Saariselkä.',
     ],
     [
-      'Vill du inte flyga går VR:s nattåg från Helsingfors till Rovaniemi, och du kan ta med bilen. Från Rovaniemi till Saariselkä är det ytterligare ungefär fyra timmar med buss, så till anläggningarna i norr går det snabbare att flyga till Ivalo. En del anläggningar säljer flygplatstransfer, antingen i ett paket eller som tillval; övriga alternativ finns i ',
+      'Vill du inte flyga går VR:s nattåg från Helsingfors till Rovaniemi, och du kan ta med bilen. Från Rovaniemi till Saariselkä är det ytterligare tre till fyra timmar med buss, så till anläggningarna i norr går det snabbare att flyga till Ivalo. En del anläggningar säljer flygplatstransfer, antingen i ett paket eller som tillval; övriga alternativ finns i ',
       { to: '/transport', label: 'transportguiden' },
       '.',
     ],

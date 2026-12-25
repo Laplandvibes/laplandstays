@@ -255,7 +255,7 @@ const de: GlassIgloosCopy = {
       'Die Fahrzeiten zu den einzelnen Resorts stehen in den Abschnitten zu den Regionen oben. Zur Orientierung: RVN liegt 10 km vom Zentrum Rovaniemis, KTT 15 km von Levi und IVL 28 km von Saariselkä.',
     ],
     [
-      'Ohne Flug fährt der Nachtzug der finnischen Bahn VR von Helsinki nach Rovaniemi und kann auch Ihr Auto mitnehmen. Von Rovaniemi nach Saariselkä sind es mit dem Bus noch rund vier Stunden, für die Resorts im Norden ist ein Flug nach Ivalo also schneller. Einige Resorts verkaufen Flughafentransfers, im Paket oder als Extra; die übrigen Möglichkeiten finden Sie im ',
+      'Ohne Flug fährt der Nachtzug der finnischen Bahn VR von Helsinki nach Rovaniemi und kann auch Ihr Auto mitnehmen. Von Rovaniemi nach Saariselkä sind es mit dem Bus noch drei bis vier Stunden, für die Resorts im Norden ist ein Flug nach Ivalo also schneller. Einige Resorts verkaufen Flughafentransfers, im Paket oder als Extra; die übrigen Möglichkeiten finden Sie im ',
       { to: '/transport', label: 'Ratgeber zur Anreise' },
       '.',
     ],

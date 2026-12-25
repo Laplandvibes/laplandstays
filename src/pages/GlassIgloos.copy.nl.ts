@@ -257,7 +257,7 @@ const nl: GlassIgloosCopy = {
       'De transfertijden naar elk resort staan hierboven bij de gebieden. Ter oriëntatie: RVN ligt 10 km van het centrum van Rovaniemi, KTT 15 km van Levi en IVL 28 km van Saariselkä.',
     ],
     [
-      'Zonder vliegtuig gaat de nachttrein van de Finse spoorwegen VR van Helsinki naar Rovaniemi, en die kan ook uw auto meenemen. Van Rovaniemi naar Saariselkä is het met de bus nog zo’n vier uur, dus voor de resorts in het noorden is een vlucht naar Ivalo sneller. Sommige resorts verkopen luchthaventransfers, in een pakket of als extra; de andere mogelijkheden staan in de ',
+      'Zonder vliegtuig gaat de nachttrein van de Finse spoorwegen VR van Helsinki naar Rovaniemi, en die kan ook uw auto meenemen. Van Rovaniemi naar Saariselkä is het met de bus nog drie tot vier uur, dus voor de resorts in het noorden is een vlucht naar Ivalo sneller. Sommige resorts verkopen luchthaventransfers, in een pakket of als extra; de andere mogelijkheden staan in de ',
       { to: '/transport', label: 'vervoersgids' },
       '.',
     ],

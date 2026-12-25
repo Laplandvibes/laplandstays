@@ -725,7 +725,7 @@ const zhCN: DestinationBody = {
   ],
   heroH1: '萊維住宿',
   seoTitle: '萊維住宿，飯店、小木屋與極光玻璃屋',
-  seoDescription: '拉普蘭萊維住宿指南。山上的Levin Iglut玻璃屋（旺季需提前10–12個月預訂）、村裡的Lapland Hotels與滑入式木屋。距基蒂萊機場15分鐘。',
+  seoDescription: '拉普蘭萊維住宿指南。山上的Levin Iglut玻璃屋、村裡的Lapland Hotels與滑入式木屋。距基蒂萊機場15分鐘。',
 }
 
 const sv: DestinationBody = {
