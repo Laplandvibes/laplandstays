@@ -14,7 +14,7 @@ const copy: Copy = {
     searchHotels: '호텔 & 캐빈 검색',
     searchFlights: '항공편 검색',
     compareCars: '렌터카 비교',
-    poweredBy: (provider: string) => `${provider} 제공. 해당 플랫폼에서 안전하게 예약하실 수 있습니다.`,
+    poweredBy: (provider: string) => `${provider} 제공. 해당 사이트에서 안전하게 예약하실 수 있습니다`,
     guestSingular: '명',
     guestPlural: '명',
     destOptions: {

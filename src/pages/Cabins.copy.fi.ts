@@ -88,7 +88,7 @@ const copy: PageCopy = {
         bullets: [
           'Sopii parhaiten revontulten ja lumikenkäilyn ystäville ja niille, jotka ovat käyneet Lapissa ennenkin',
           'Ivalon kenttä on 25 kilometrin eli noin 25 minuutin päässä',
-          'Kaunispään laki ja Suomen pisin kelkkamäki ovat heti kylän yläpuolella',
+          'Kaunispään laki ja pitkä kelkkamäki ovat heti kylän yläpuolella',
         ],
         note: '',
         cta: 'Saariselän mökit · Lomarengas',

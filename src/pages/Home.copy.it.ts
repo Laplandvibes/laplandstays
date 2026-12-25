@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Dove soggiornare in Lapponia per vedere l'aurora boreale?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Più si va a nord, più spesso appare l'aurora. Alla latitudine di Saariselkä appare all'incirca in una notte serena su due. Il buio è più intenso fuori dai paesi, per esempio a Kakslauttanen, Muotka e Star Arctic, vicino a Saariselkä, o a Nellim, sul lago Inari."
+          "text": "Più si va a nord, più spesso si vede l'aurora boreale. Alla latitudine di Saariselkä appare all'incirca in una notte serena su due. Il buio è più profondo fuori dai paesi, per esempio a Kakslauttanen, Muotka e Star Arctic vicino a Saariselkä, oppure a Nellim sul lago Inari."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Quale destinazione della Lapponia è la migliore per una prima visita?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi è la più semplice. In inverno ci sono voli diretti per Kittilä da molte città, e ristoranti, negozi e safari si raggiungono a piedi. Ylläs è più tranquilla. Saariselkä e Inari sono adatte se vuole addentrarsi di più nella natura selvaggia o dormire sotto un tetto di vetro."
+          "text": "Levi è la scelta più semplice. In inverno ci sono voli diretti per Kittilä da molte città, e ristoranti, negozi e safari si raggiungono a piedi. Ylläs è più tranquilla. Saariselkä e Inari sono adatte se vuole addentrarsi di più nella natura o dormire sotto un tetto di vetro."
         }
       }
     ]

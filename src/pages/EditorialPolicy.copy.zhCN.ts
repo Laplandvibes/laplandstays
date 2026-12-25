@@ -18,7 +18,7 @@ const copy: PageCopy = {
       },
       {
         "title": "以實名介紹住宿",
-        "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Aurora Village Ivalo、Wilderness Hotel Nellim與Muotka、Apukka Resort、Arctic TreeHouse Hotel、Nova Skyland、Lapland Hotels和Harriniva。我們一定說明是哪一間，而不會只寫「豪華小屋」。"
+        "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Aurora Village Ivalo、Wilderness Hotel Nellim與Muotka、Apukka Resort、Arctic TreeHouse Hotel、Nova Skyland、Lapland Hotels和Harriniva。我們一定說明是哪一間，絕不只寫「豪華小屋」。"
       },
       {
         "title": "佣金不左右推薦",
@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "用途",
     "reviewerEyebrow": "維護者",
     "reviewerH2": "LaplandStays背後",
-    "reviewerRole": "編輯兼發行人，LaPeso Oy",
+    "reviewerRole": "編輯與發行 · LaPeso Oy",
     "reviewerBody1": "Vesa Pesola是LaPeso Oy的創辦人，負責LaplandStays與LaplandVibes網路其他網站的內容。提問、合作與更正請寄至",
     "reviewerBody2": "我們通常當天回覆。",
     "corrEyebrow": "若發現錯誤",

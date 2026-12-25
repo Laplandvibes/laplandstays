@@ -2,7 +2,7 @@ import type { Copy } from './BookingCTA.copy.types'
 
 const copy: Copy = {
     eyebrow: 'Pronto quando você estiver',
-    h2: 'A aurora não espera',
+    h2: 'A aurora boreal não espera',
     lead: 'O número de iglus de vidro e cabanas de aurora é limitado, e as semanas do Natal, do Ano Novo e das férias escolares de inverno lotam primeiro. Confira agora as datas livres.',
     primaryCta: 'Ver preços e disponibilidade',
     secondaryCta: 'Começar por Levi',
@@ -16,7 +16,7 @@ const copy: Copy = {
     ],
     seasonAnchors: [
       { label: 'Iglus de vidro', value: 'Reserve cedo', sub: 'Kakslauttanen, Levin Iglut' },
-      { label: 'Cabanas de aurora', value: '4 destinos', sub: '' },
+      { label: 'Cabanas para aurora boreal', value: '4 destinos', sub: '' },
       { label: 'Hotéis da Lapônia', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],
   }

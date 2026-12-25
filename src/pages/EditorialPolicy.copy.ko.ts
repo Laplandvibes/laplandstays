@@ -18,7 +18,7 @@ const copy: PageCopy = {
       },
       {
         "title": "숙소는 실명으로",
-        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim과 Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels, Harriniva처럼 어느 숙소인지 항상 밝힙니다. 그냥 ‘럭셔리 캐빈’이라고만 쓰지 않습니다."
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim과 Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels, Harriniva. 어느 숙소인지 항상 밝히고, 그냥 ‘럭셔리 캐빈’이라고만 쓰지 않습니다."
       },
       {
         "title": "수수료가 추천을 정하지 않습니다",
@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "용도",
     "reviewerEyebrow": "운영자",
     "reviewerH2": "LaplandStays를 만드는 사람",
-    "reviewerRole": "편집자 겸 발행인, LaPeso Oy",
+    "reviewerRole": "편집 및 발행 · LaPeso Oy",
     "reviewerBody1": "Vesa Pesola는 LaPeso Oy의 창업자로, LaplandStays와 LaplandVibes 네트워크 사이트의 내용을 책임지고 있습니다. 질문, 제휴, 정정 요청은 이메일로 보내 주세요.",
     "reviewerBody2": "보통 당일에 답변드립니다.",
     "corrEyebrow": "잘못된 부분이 있을 때",

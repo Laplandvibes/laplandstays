@@ -14,7 +14,7 @@ const copy: Copy = {
     searchHotels: 'Buscar hotéis e cabanas',
     searchFlights: 'Buscar voos',
     compareCars: 'Comparar aluguel de carros',
-    poweredBy: (provider: string) => `Fornecido por ${provider}, você reserva com segurança na plataforma deles.`,
+    poweredBy: (provider: string) => `Oferecido por ${provider}. Você reserva com segurança no site deles`,
     guestSingular: 'hóspede',
     guestPlural: 'hóspedes',
     destOptions: {

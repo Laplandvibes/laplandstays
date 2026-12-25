@@ -29,7 +29,7 @@ const es: IceHotelsCopy = {
   adBadge: 'Contiene enlaces de afiliación',
   h1: 'Hoteles de hielo en Laponia',
   lead:
-    'En el invierno 2026–27 hay tres lugares de la Laponia finlandesa donde se puede dormir en una habitación construida con nieve: el Arctic SnowHotel, cerca de Rovaniemi; SnowVillage, cerca de Ylläs; y los iglús de nieve de Lucky Ranch, cerca de Pyhä. El hotel de hielo más conocido, el ICEHOTEL, está en Suecia. Esta página explica qué incluye cada noche y qué lugares se pueden visitar sin alojarse en ellos.',
+    'En el invierno 2026–27 hay tres lugares de la Laponia finlandesa donde se puede dormir en una habitación construida con nieve. Son el Arctic SnowHotel, cerca de Rovaniemi, SnowVillage, cerca de Ylläs, y los iglús de nieve de Lucky Ranch, cerca de Pyhä. El hotel de hielo más conocido, el ICEHOTEL, está en Suecia. Esta página explica qué incluye cada noche y qué lugares puede visitar sin quedarse a dormir.',
   heroAlt: 'Una suite de nieve del Arctic SnowHotel, cerca de Rovaniemi, con pilares de hielo transparente bajo arcos de nieve, una cama con mantas de piel detrás y una piel de reno delante',
 
   staysEyebrow: 'Hoteles de nieve en Laponia',
@@ -38,12 +38,12 @@ const es: IceHotelsCopy = {
     'Los tres se reconstruyen cada invierno, así que las habitaciones, las temáticas y las fechas cambian de un año a otro. Lo que sigue es lo que cada lugar anuncia en su propia web para la próxima temporada.',
   arctic: {
     name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi: a unos 26 km (30 min) del centro de la ciudad y del Pueblo de Papá Noel, y a 40 min del aeropuerto',
+    place: 'Lehtoahontie 27, Rovaniemi. A unos 26 km (30 min) del centro y del Pueblo de Papá Noel, y a 40 min del aeropuerto',
     facts: [
       'El hotel de nieve está abierto del 15 de diciembre al 31 de marzo.',
       'Dentro del hotel de nieve y hielo, la temperatura se mantiene entre 0 y −5 °C.',
       'La noche incluye sacos de dormir para frío extremo, acceso a la sala caldeada Snowhotel Lounge, sauna finlandesa compartida y desayuno bufé.',
-      'La habitación de nieve queda a su disposición en exclusiva desde las 21:00. La cena y los traslados desde Rovaniemi forman parte de los paquetes del complejo, no de la tarifa de la habitación.',
+      'La habitación de nieve es suya a partir de las 21 h. La cena y los traslados desde Rovaniemi no entran en el precio de la habitación. Forman parte de los paquetes del complejo.',
       'No se recomienda que los niños menores de 5 años pasen allí la noche.',
     ],
     glassNote: [
@@ -60,7 +60,7 @@ const es: IceHotelsCopy = {
     facts: [
       'Abre del 25 de diciembre de 2026 al 4 de abril de 2027, todos los días de 10:00 a 22:00.',
       'Desde 2001 se vuelve a levantar de cero cada año con nieve y hielo natural. La temática del invierno 2026–27 es Ice Age, inspirada en la serie de películas.',
-      'Solo se puede pasar la noche en una única suite de nieve para dos personas, que se vende en un paquete con visita guiada, cena en el restaurante de hielo, una cabaña kota con sauna y jacuzzi, y desayuno en un restaurante caldeado. Se reserva por correo electrónico directamente con SnowVillage, y su página todavía describe el invierno 2025–26.',
+      'Para dormir solo hay una suite de nieve, para dos personas, que se vende como paquete con visita guiada, cena en el restaurante de hielo, una cabaña kota con sauna y jacuzzi, y desayuno en un restaurante con calefacción. Se reserva por correo electrónico con SnowVillage, y su página web todavía describe el invierno 2025–26.',
       'Durante el horario de apertura hay un autobús diario desde Levi y desde Ylläs.',
     ],
   },
@@ -78,7 +78,7 @@ const es: IceHotelsCopy = {
   nightEyebrow: 'Antes de reservar',
   nightH2: 'Cómo es una noche en la nieve',
   night: [
-    { title: 'Toda la noche bajo cero', body: 'En el Arctic SnowHotel la habitación está entre 0 y −5 °C toda la noche, y en Lucky Ranch, siempre por debajo de 0 °C. El frío forma parte de la noche. Si quiere una habitación con calefacción, elija un iglú de cristal.' },
+    { title: 'Toda la noche bajo cero', body: 'En el Arctic SnowHotel la habitación está entre 0 y −5 °C toda la noche, y en Lucky Ranch siempre por debajo de 0 °C. El frío forma parte de la noche. Si quiere una habitación con calefacción, elija un iglú de cristal.' },
     { title: 'El saco de dormir es la clave', body: 'El Arctic SnowHotel proporciona sacos de dormir para frío extremo, y Lucky Ranch, sacos de abrigo y bolsas de agua caliente. No hace falta que lleve el suyo.' },
     { title: 'Hay un espacio caldeado al lado', body: 'El Arctic SnowHotel tiene la sala caldeada Snowhotel Lounge y una sauna; Lucky Ranch, un campamento base caldeado junto a los iglús. Si siente demasiado frío por la noche, tiene adónde ir.' },
     { title: 'Niños', body: 'El Arctic SnowHotel no recomienda que los niños menores de 5 años pasen la noche en sus habitaciones de nieve. Lucky Ranch recomienda sus iglús para adultos y niños con buena salud. SnowVillage no indica ninguna restricción de edad, así que pregunte antes de reservar.' },
@@ -87,20 +87,20 @@ const es: IceHotelsCopy = {
   visitsEyebrow: 'Sin pasar la noche',
   visitsH2: 'Nieve y hielo para visitar de día',
   visitsIntro:
-    'También se pueden recorrer salas de nieve y hielo sin dormir en ellas. El Arctic SnowHotel y SnowVillage venden entradas de día; Snowman World y el SnowCastle of Kemi solo se visitan de día.',
+    'También puede recorrer salas de nieve y hielo sin dormir allí. El Arctic SnowHotel y SnowVillage venden entradas de día. Snowman World y el castillo de nieve de Kemi solo se visitan, no se puede dormir allí.',
   visitHeaders: { name: 'Lugar', place: 'Dónde', season: 'Temporada', what: 'Qué se ve' },
   visits: [
     {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, a 26 km del centro',
       season: 'Del 15 de diciembre al 31 de marzo, todos los días de 10:00 a 20:00',
-      what: 'Entrada de día al arte en nieve y hielo, a la capilla de hielo, al restaurante de hielo y al bar de hielo. Puede añadir una visita guiada de 45 minutos.',
+      what: 'Entrada de día para ver el arte en nieve y hielo, la capilla de hielo, el restaurante de hielo y el bar de hielo. Puede añadir una visita guiada de 45 minutos.',
     },
     {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',
       season: 'Del 25 de diciembre de 2026 al 4 de abril de 2027, todos los días de 10:00 a 22:00',
-      what: 'Arte en nieve y hielo, el bar de hielo, un espacio para bodas, una suite de nieve, un cine y un tobogán de hielo. Las entradas solo se venden en la recepción; las visitas guiadas se reservan con antelación.',
+      what: 'Arte en nieve y hielo, el bar de hielo, un espacio para bodas, una suite de nieve, un cine y un tobogán de hielo. Las entradas se venden solo en recepción, y las visitas guiadas se reservan con antelación.',
     },
     {
       name: 'Snowman World',
@@ -111,7 +111,7 @@ const es: IceHotelsCopy = {
     {
       name: 'SnowCastle of Kemi',
       place: 'Kemi, a 8 km del aeropuerto de Kemi-Tornio',
-      season: 'Parque de invierno de enero a principios de abril (las fechas de 2027 aún no se han publicado); SnowExperience, todo el año',
+      season: 'Parque de invierno de enero a principios de abril (fechas de 2027 aún sin publicar), SnowExperience todo el año',
       what: 'El castillo de nieve propiamente dicho lleva años sin construirse y de momento no hay hotel de nieve. El espacio interior SnowExperience se mantiene a −5 °C todo el año.',
     },
   ],
@@ -139,7 +139,7 @@ const es: IceHotelsCopy = {
   ],
 
   checkedNote:
-    'Datos comprobados en la web de cada lugar el 22 de octubre de 2026. Los hoteles de nieve se reconstruyen cada invierno, así que las fechas y lo que incluye la noche pueden cambiar: confírmelo en la página del propio alojamiento antes de reservar.',
+    'Datos comprobados en la web de cada lugar el 22 de octubre de 2026. Los hoteles de nieve se reconstruyen cada invierno, así que las fechas y lo que incluye una noche pueden cambiar. Consulte la página del alojamiento antes de reservar.',
 }
 
 export default es

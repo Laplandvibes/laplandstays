@@ -14,7 +14,7 @@ const copy: Copy = {
     searchHotels: '搜尋飯店與小屋',
     searchFlights: '搜尋航班',
     compareCars: '比較租車',
-    poweredBy: (provider: string) => `由${provider}提供。您在其平臺上安全預訂。`,
+    poweredBy: (provider: string) => `由${provider}提供。您可在該網站上安全預訂`,
     guestSingular: '位客人',
     guestPlural: '位客人',
     destOptions: {

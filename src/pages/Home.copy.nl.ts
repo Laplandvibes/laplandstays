@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Waar verblijft u het beste in Lapland voor het noorderlicht?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Hoe noordelijker u gaat, hoe vaker het noorderlicht verschijnt. Op de hoogte van Saariselkä is het ongeveer elke tweede heldere nacht te zien. Het donkerst is het buiten de dorpen, bijvoorbeeld bij Kakslauttanen, Muotka en Star Arctic in de buurt van Saariselkä of bij Nellim aan het Inarimeer."
+          "text": "Hoe noordelijker u gaat, hoe vaker het noorderlicht verschijnt. Op de hoogte van Saariselkä is het in ongeveer één op de twee heldere nachten te zien. Het donkerst is het buiten de dorpen, bijvoorbeeld bij Kakslauttanen, Muotka en Star Arctic bij Saariselkä of in Nellim aan het Inarimeer."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Welke bestemming in Lapland is het beste voor wie er voor het eerst komt?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi is het makkelijkst. In de winter zijn er vanuit veel steden directe vluchten naar Kittilä, en restaurants, winkels en safari's liggen op loopafstand. Ylläs is rustiger. Saariselkä en Inari passen bij u als u dieper de wildernis in wilt of onder een glazen dak wilt slapen."
+          "text": "Levi is het makkelijkst. In de winter zijn er vanuit veel steden rechtstreekse vluchten naar Kittilä, en restaurants, winkels en safari's liggen op loopafstand. Ylläs is rustiger. Saariselkä en Inari passen bij u als u dieper de wildernis in wilt of onder een glazen dak wilt slapen."
         }
       }
     ]

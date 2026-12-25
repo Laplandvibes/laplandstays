@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "¿Cuál es el mejor lugar para alojarse en Laponia y ver auroras boreales?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cuanto más al norte, más a menudo aparecen las auroras. A la latitud de Saariselkä aparecen más o menos una de cada dos noches despejadas. Donde hay más oscuridad es fuera de los pueblos, por ejemplo en Kakslauttanen, Muotka y Star Arctic, cerca de Saariselkä, o en Nellim, junto al lago Inari."
+          "text": "Cuanto más al norte, más a menudo aparecen las auroras boreales. A la latitud de Saariselkä se ven más o menos una de cada dos noches despejadas. Donde más oscuro está es fuera de los pueblos, por ejemplo en Kakslauttanen, Muotka y Star Arctic, cerca de Saariselkä, o en Nellim, a orillas del lago Inari."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "¿Qué destino de Laponia es mejor para quienes viajan por primera vez?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi es el más fácil. En invierno hay vuelos directos a Kittilä desde muchas ciudades, y los restaurantes, las tiendas y los safaris quedan a un paseo. Ylläs es más tranquilo. Saariselkä e Inari le convienen si quiere adentrarse más en la naturaleza salvaje o dormir bajo un techo de cristal."
+          "text": "Levi es lo más fácil. En invierno hay vuelos directos a Kittilä desde muchas ciudades, y a los restaurantes, las tiendas y los safaris se llega a pie. Ylläs es más tranquilo. Saariselkä e Inari le convienen si quiere adentrarse más en la naturaleza o dormir bajo un techo de cristal."
         }
       }
     ]

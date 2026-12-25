@@ -32,25 +32,25 @@ const sv: GlassIgloosCopy = {
   typesEyebrow: 'Börja med typerna',
   typesH2: 'Vad som räknas som glasigloo',
   typesIntro:
-    'Tre olika saker säljs som ”igloo” i Lappland. Skillnaden i komfort beror mest på typen och storleken: en liten igloo för två eller tre gäster eller en stuga för hela familjen.',
+    'Tre olika saker säljs som ”igloo” i Lappland. Skillnaden i komfort beror mest på rummets typ och storlek. Det kan vara en liten igloo för två eller tre eller en stuga för hela familjen.',
   typeCards: [
     {
       title: 'Fristående glasigloo',
       tagline: 'En liten kupol eller stuga med tak helt i glas',
       body: 'En liten uppvärmd byggnad som står för sig själv i snön, med glas över sängen och ofta längs väggarna. Kakslauttanen Arctic Resort i Saariselkä och Golden Crown Levin Iglut nära Levi är av den här typen. Du ser himlen utan att gå upp ur sängen.',
-      forWho: 'Bäst för: par på norrskensresa och alla som vill fotografera från sängen.',
+      forWho: 'Passar bäst för par på norrskensresa och alla som vill fotografera från sängen.',
     },
     {
       title: 'Stuga eller rum med glastak',
       tagline: 'En stuga eller ett hotellrum med glastak',
       body: 'En vanlig stuga eller ett hotellrum där en del av taket är av glas. Wilderness Hotels kallar sina stugor Aurora Cabins och ger dem ett uppvärmt glastak, och Star Arctic Hotel på fjället Kaunispää har ett tredelat glastak ovanför sängen. Oftast är en mindre del av rummet av glas, vilket kan göra det lättare att hantera värme, mörker och avskildhet.',
-      forWho: 'Bäst för: resenärer som sätter komforten först, och längre vistelser.',
+      forWho: 'Passar bäst för den som sätter komforten först, och för längre vistelser.',
     },
     {
       title: 'Snöigloo (snöhotell)',
       tagline: 'Liknande namn, en annan produkt',
       body: 'Ett rum av snö och is som byggs upp på nytt varje vinter och där temperaturen ligger mellan 0 och −5 °C. Snöhotellet på Arctic SnowHotel & Glass Igloos nära Rovaniemi öppnar den 15 december varje år, och gästerna får sovsäckar gjorda för extrem kyla. Anläggningen avråder från att låta barn under 5 år övernatta där. En glasigloo är ett varmt rum med utsikt mot himlen; här är den kalla natten själva upplevelsen.',
-      forWho: 'Bäst för: en natts äventyr. För de flesta räcker en natt.',
+      forWho: 'Passar bäst för en natts äventyr. För de flesta räcker en natt.',
     },
   ],
   typesNote: [
@@ -61,7 +61,7 @@ const sv: GlassIgloosCopy = {
     ' på LaplandVibes.',
   ],
   kidsNote:
-    'Reser du med barn är det snöhotellet du ska titta närmare på: Arctic SnowHotel avråder från en natt i snörummen för barn under 5 år. Glasigloor är uppvärmda rum, men åldersgränserna och om ett barn får dela säng skiljer sig mellan anläggningarna, så fråga när du bokar.',
+    'Reser du med barn ska du kolla snöhotellet först. Arctic SnowHotel avråder från en natt i snörummen för barn under 5 år. Glasigloor är uppvärmda rum, men åldersgränserna och om ett barn får dela säng skiljer sig mellan anläggningarna, så fråga när du bokar.',
 
   seasonEyebrow: 'Säsongen börjar med mörkret, inte med snön',
   seasonH2: 'Glasigloosäsongen',
@@ -80,7 +80,7 @@ const sv: GlassIgloosCopy = {
       name: 'Kakslauttanen Arctic Resort',
       area: 'Saariselkä, 10 km söder om byn',
       airport: 'Ivalo (IVL), 35 km, ca 30 min',
-      feature: 'Glasigloor för upp till 3 eller 5 gäster, och Kelo-Glass Igloo: en timmerstuga ihopbyggd med en glasigloo',
+      feature: 'Glasigloor för upp till 3 eller 5 gäster och Kelo-Glass Igloo, där en timmerstuga är ihopbyggd med en glasigloo',
     },
     starArctic: {
       name: 'Star Arctic Hotel',
@@ -140,7 +140,7 @@ const sv: GlassIgloosCopy = {
       name: 'Northern Lights Ranch',
       area: 'Köngäs, 15 km från Levi',
       airport: 'Kittilä (KTT), 30 km',
-      feature: 'Sky View Cabins: stugor i igloostil med uppvärmt glastak, i sex utföranden',
+      feature: 'Sky View Cabins, stugor i igloostil med uppvärmt glastak, i sex utföranden',
     },
   },
   tableNote:
@@ -163,7 +163,7 @@ const sv: GlassIgloosCopy = {
         },
         {
           name: 'Santa’s Igloos Arctic Circle',
-          body: 'I Jultomtens by, 5 km från flygplatsen: 71 glasigloor med uppvärmt glastak.',
+          body: 'I Jultomtens by, 5 km från flygplatsen. Där finns 71 glasigloor med uppvärmt glastak.',
         },
       ],
       outro:
@@ -175,7 +175,7 @@ const sv: GlassIgloosCopy = {
       eyebrow: 'Om mörk himmel är viktigast',
       title: 'Åk norrut till Saariselkä, Ivalo och Inari',
       intro:
-        'Ivalo flygplats (IVL) ligger 25 km från Saariselkä och 11 km från Ivalo centrum. Inari ligger längre norrut: Wilderness Hotels anger cirka 45 minuter från flygplatsen till sina hotell i Inari och Nellim. Dagsljussiffrorna i vår guide månad för månad gäller Rovaniemi (66,5° N), och vintern i Saariselkä och Inari är ännu mörkare. Är norrskenet huvudskälet till resan är det därför du ska åka norrut.',
+        'Ivalo flygplats (IVL) ligger 25 km från Saariselkä och 11 km från Ivalo centrum. Inari ligger längre norrut, och Wilderness Hotels anger ungefär 45 minuter från flygplatsen till sina hotell i Inari och Nellim. Dagsljussiffrorna i vår guide månad för månad gäller Rovaniemi (66,5° N), och vintern i Saariselkä och Inari är ännu mörkare. Är norrskenet huvudskälet till resan är det därför du ska åka norrut.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -212,7 +212,7 @@ const sv: GlassIgloosCopy = {
       properties: [
         {
           name: 'Golden Crown Levin Iglut',
-          body: 'Glasigloor 10 km från Levi by, 340 m över havet och 15 minuter från Kittilä flygplats. Tre rumsklasser: Superior, Prime Superior och Suite. Igloosäsongen 2026/27 pågår från den 1 september till den 13 april; i september och oktober har anläggningen bara öppet tisdag till lördag.',
+          body: 'Glasigloor 10 km från Levi by, 340 m över havet, 15 minuter från Kittilä flygplats. Det finns tre rumsklasser, Superior, Prime Superior och Suite. Igloosäsongen 2026–27 pågår från den 1 september till den 13 april. I september och oktober har anläggningen bara öppet tisdag till lördag.',
         },
         {
           name: 'Northern Lights Ranch',
@@ -220,7 +220,7 @@ const sv: GlassIgloosCopy = {
         },
       ],
       outro:
-        'En natt i igloo är mer en guldkant än en bas för hela veckan, så det är sällan värt att sova i en varje natt. Bo i byn eller i en stuga nära backarna och lägg till en eller två igloonätter på slutet: skidor på dagen, sista natten under glas.',
+        'En natt i igloo är mer en guldkant än en bas för hela veckan, så det är sällan värt att sova i en varje natt. Bo i byn eller i en stuga nära backarna och lägg till en eller två igloonätter på slutet.',
       ctaLabel: 'Sök boende i Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Guide till Levi' }],
     },
@@ -232,22 +232,22 @@ const sv: GlassIgloosCopy = {
   questions: [
     {
       title: 'Hur många nätter har du?',
-      body: 'Har du tre nätter eller färre, börja med Rovaniemi: transfertiderna är kortast, så mindre av resan går åt till att ta sig fram. Med fyra nätter eller fler blir det realistiskt att flyga till Ivalo och åka norrut till Saariselkä eller Inari.',
+      body: 'Har du tre nätter eller färre börjar du med Rovaniemi. Där är transfertiderna kortast, så mindre av resan går åt till att ta sig fram. Med fyra nätter eller fler blir det realistiskt att flyga till Ivalo och åka norrut till Saariselkä eller Inari.',
     },
     {
       title: 'Handlar resan om norrsken eller om skidåkning?',
-      body: 'Är norrskenet viktigast, åk norrut: vintern i Saariselkä och Inari är mörkare än i Rovaniemi. Är skidåkningen viktigast, välj Levi. Vill du ha båda, kombinera en skidvecka i Levi med en natt eller två på Golden Crown Levin Iglut, eller åk norrut i mars när dagarna är längre.',
+      body: 'Är norrskenet viktigast åker du norrut. Vintern i Saariselkä och Inari är mörkare än i Rovaniemi. Är skidåkningen viktigast väljer du Levi. Vill du ha båda kan du kombinera en skidvecka i Levi med en natt eller två på Golden Crown Levin Iglut, eller åka norrut i mars när dagarna är längre.',
     },
     {
       title: 'Vad ska budgeten gå till?',
-      body: 'Samma pengar ger olika resor beroende på hur du fördelar dem: varje natt i en billigare igloo, eller vanliga rum och en natt i en bättre. Jämför totalpriset med måltider och transfer, inte priset per natt. Kakslauttanen säljer till exempel ett vinterpris med frukost och middag, så kolla vad varje prisalternativ omfattar.',
+      body: 'Samma pengar ger olika resor beroende på hur du fördelar dem. Du kan sova varje natt i en billigare igloo eller ta vanliga rum och en natt i en bättre. Jämför totalpriset inklusive måltider och transfer, inte priset per natt. Kakslauttanen säljer till exempel ett vinterpris där frukost och middag ingår, så kolla vad varje pris omfattar.',
     },
   ],
 
   cabinCombo: {
     eyebrow: 'En enkel plan',
     h2: 'En eller två nätter i igloo och en stuga resten av veckan',
-    body: 'En natt i igloo fungerar bättre som guldkant än som bas för en hel vecka. Ett sätt att planera Lapplandsresan är en eller två nätter i igloo och resten av veckan i en hyrstuga i samma område: hela sällskapet får plats, och du kan ha egen bastu och eget kök hela veckan. Sajten listar stugorna i varje område med avståndet till närmaste by.',
+    body: 'En natt i igloo fungerar bättre som guldkant än som bas för en hel vecka. Du kan sova en eller två nätter i igloo och resten av veckan i en hyrstuga i samma område. Hela sällskapet får plats, och ni kan ha egen bastu och eget kök hela veckan. Här på sajten finns stugorna i varje område med avståndet till närmaste by.',
     linkLabel: 'Stugor i finska Lappland per område',
   },
 
@@ -258,7 +258,7 @@ const sv: GlassIgloosCopy = {
       'Iglooanläggningarna på den här sidan nås via tre flygplatser: Rovaniemi (RVN), Kittilä (KTT) för Levi och Ivalo (IVL) för Saariselkä och Inari. Rovaniemi har flyg från Helsingfors året runt. På vintern har alla tre flygplatserna dessutom direktflyg från flera europeiska städer, och linjerna ändras från år till år, så kolla vad som gäller från din egen flygplats.',
     ],
     [
-      'Transfertiderna till varje anläggning finns i områdesavsnitten ovan. Som riktmärke ligger RVN 10 km från Rovaniemi centrum, KTT 15 km från Levi och IVL 25 km från Saariselkä.',
+      'Transfertiderna till varje anläggning finns i områdesavsnitten ovan. RVN ligger 10 km från Rovaniemi centrum, KTT 15 km från Levi och IVL 25 km från Saariselkä.',
     ],
     [
       'Vill du inte flyga går VR:s nattåg från Helsingfors till Rovaniemi, och du kan ta med bilen. Från Rovaniemi till Saariselkä är det ytterligare tre till fyra timmar med buss, så till anläggningarna i norr går det snabbare att flyga till Ivalo. En del anläggningar säljer flygplatstransfer, antingen i ett paket eller som tillval; övriga alternativ finns i ',
@@ -270,7 +270,7 @@ const sv: GlassIgloosCopy = {
   itinerariesEyebrow: 'Planering',
   itinerariesH2: 'Var igloonätterna passar in i resan',
   itinerariesIntro:
-    'Lägg igloonätterna i resans andra halva, av två skäl: första kvällen är du trött efter resan och orkar mer sällan vara uppe för norrskenet, och de senare nätterna blir en reserv om de första är molniga.',
+    'Lägg igloonätterna i resans andra halva, av två skäl. Första kvällen är du trött efter resan och orkar kanske inte vara uppe och vänta på norrskenet, och de senare nätterna blir en reserv om de första är molniga.',
   itineraries: [
     {
       title: '3 nätter i Rovaniemi',
@@ -307,7 +307,7 @@ const sv: GlassIgloosCopy = {
     },
   ],
   inclusionsNote:
-    'Vi ställer medvetet inte upp de här tre i en fast tabell: de ändras med varje prisalternativ, och en fast tabell skulle bli inaktuell snabbare än anläggningarnas egna sidor. Bekräfta alltid på anläggningens bokningssida.',
+    'Vi ställer medvetet inte upp de här tre i en fast tabell. De ändras med varje prisalternativ, och en fast tabell skulle bli inaktuell snabbare än anläggningarnas egna sidor. Kontrollera alltid på anläggningens bokningssida.',
 
   bookingEyebrow: 'Timing',
   bookingH2: 'När du ska boka en glasigloo',
@@ -333,7 +333,7 @@ const sv: GlassIgloosCopy = {
   cloudy: [
     {
       title: 'Boka mer än en natt',
-      body: 'En natt är ett lotteri; två eller tre förbättrar oddsen. Lägg igloonätterna sent i resan, så får du en ny chans om de tidigare nätterna var molniga.',
+      body: 'En natt kan vara molnig, och två eller tre ger bättre chanser. Lägg igloonätterna sent i resan, så får du en ny chans om de tidigare nätterna var molniga.',
     },
     {
       title: 'Ta hjälp av norrskenslarm',
@@ -341,7 +341,7 @@ const sv: GlassIgloosCopy = {
     },
     {
       title: 'Planera den molniga kvällen i förväg',
-      body: 'Bastu, middag på anläggningen, en promenad ute: en plan som fungerar under moln gör att natten inte känns bortkastad.',
+      body: 'Bastu, middag på anläggningen, en promenad ute. En plan som fungerar även när det är molnigt gör att natten inte känns bortkastad.',
     },
   ],
   cloudyOutro: [
@@ -356,7 +356,7 @@ const sv: GlassIgloosCopy = {
   ctaPrimary: 'När du ska åka',
   ctaSecondary: 'Boendetyper',
   checkedNote:
-    'Uppgifterna om anläggningarna kontrollerades på varje anläggnings egen webbplats den 18 oktober 2026. Säsonger, rum och vad ett pris inkluderar ändras: bekräfta på anläggningens webbplats och bokningssida.',
+    'Uppgifterna om anläggningarna kontrollerades på varje anläggnings egen webbplats den 18 oktober 2026. Säsonger, rum och vad som ingår i priset kan ändras. Kontrollera på anläggningens webbplats och bokningssida.',
 }
 
 export default sv

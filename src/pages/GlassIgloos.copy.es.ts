@@ -31,25 +31,25 @@ const es: GlassIgloosCopy = {
   typesEyebrow: 'Primero, los tipos',
   typesH2: 'Qué se considera un iglú de cristal',
   typesIntro:
-    'En Laponia se venden como «iglú» tres cosas distintas. Casi toda la diferencia en comodidad depende del tipo y del tamaño: un iglú pequeño para dos o tres huéspedes o una cabaña familiar.',
+    'En Laponia se venden como «iglú» tres cosas distintas. Casi toda la diferencia en comodidad depende del tipo y del tamaño de la habitación. Puede ser un iglú pequeño para dos o tres personas o una cabaña familiar.',
   typeCards: [
     {
       title: 'Iglú de cristal independiente',
       tagline: 'Una cúpula o cabaña pequeña con todo el techo de cristal',
       body: 'Un alojamiento con calefacción que se alza aislado en la nieve, con cristal sobre la cama y a menudo también en las paredes. El Kakslauttanen Arctic Resort de Saariselkä y el Golden Crown Levin Iglut, cerca de Levi, son de este tipo. El cielo se ve sin salir de la cama.',
-      forWho: 'Ideal para: parejas que viajan a ver auroras y quien quiera hacer fotos desde la cama.',
+      forWho: 'Ideal para parejas que viajan a ver auroras boreales y para quien quiera hacer fotos desde la cama.',
     },
     {
       title: 'Cabaña o habitación con techo de cristal',
       tagline: 'Una cabaña o habitación de hotel con techo acristalado',
       body: 'Una cabaña o habitación de hotel corriente con parte del techo de cristal. La cadena Wilderness Hotels llama Aurora Cabins a las suyas y les pone un techo de cristal calefactado, y el Star Arctic Hotel, en el fjäll Kaunispää, tiene sobre la cama un techo de cristal de tres paneles. Como suele haber menos cristal en la habitación, puede resultar más fácil mantener el calor, la oscuridad y la intimidad.',
-      forWho: 'Ideal para: viajeros que anteponen la comodidad y estancias más largas.',
+      forWho: 'Ideal para quienes anteponen la comodidad y para estancias más largas.',
     },
     {
       title: 'Iglú de nieve (hotel de nieve)',
       tagline: 'Nombre parecido, producto distinto',
       body: 'Una habitación de nieve y hielo que se reconstruye cada invierno y en la que la temperatura se mantiene entre 0 y −5 °C. El hotel de nieve del Arctic SnowHotel & Glass Igloos, cerca de Rovaniemi, abre cada año el 15 de diciembre, proporciona sacos de dormir para frío extremo y no recomienda que los niños menores de 5 años pasen allí la noche. Un iglú de cristal es una habitación caldeada con vistas al cielo; aquí, la experiencia es la propia noche fría.',
-      forWho: 'Ideal para: una noche de aventura. A la mayoría le basta con una.',
+      forWho: 'Ideal para una noche de aventura. A la mayoría le basta con una.',
     },
   ],
   typesNote: [
@@ -60,7 +60,7 @@ const es: GlassIgloosCopy = {
     '».',
   ],
   kidsNote:
-    'Si viaja con niños, lo que hay que revisar es el hotel de nieve: el Arctic SnowHotel no recomienda que los menores de 5 años pasen la noche en sus habitaciones de nieve. Los iglús de cristal son habitaciones con calefacción, pero las normas de edad y la posibilidad de que un niño comparta cama cambian según el complejo, así que pregunte al reservar.',
+    'Si viaja con niños, infórmese primero sobre el hotel de nieve. El Arctic SnowHotel no recomienda que los menores de 5 años pasen la noche en sus habitaciones de nieve. Los iglús de cristal son habitaciones con calefacción, pero las normas de edad y la posibilidad de que un niño comparta cama cambian según el complejo, así que pregunte al reservar.',
 
   seasonEyebrow: 'La temporada empieza con la oscuridad',
   seasonH2: 'Temporada de iglús de cristal',
@@ -79,7 +79,7 @@ const es: GlassIgloosCopy = {
       name: 'Kakslauttanen Arctic Resort',
       area: 'Saariselkä, 10 km al sur del pueblo',
       airport: 'Ivalo (IVL), 35 km, unos 30 min',
-      feature: 'Iglús de cristal para hasta 3 o 5 huéspedes y Kelo-Glass Igloo: un chalet de troncos unido a un iglú de cristal',
+      feature: 'Iglús de cristal para un máximo de 3 o 5 huéspedes y Kelo-Glass Igloos, en los que un chalet de troncos está unido a un iglú de cristal',
     },
     starArctic: {
       name: 'Star Arctic Hotel',
@@ -97,7 +97,7 @@ const es: GlassIgloosCopy = {
       name: 'Aurora Village Ivalo',
       area: 'Ivalo',
       airport: 'Ivalo (IVL), 15 min',
-      feature: 'Aurora Cabins de 28 m² con techo de cristal y avisos de auroras a través de una app',
+      feature: 'Aurora Cabins de 28 m² con techo de cristal y avisos de auroras boreales a través de una app',
     },
     nellim: {
       name: 'Wilderness Hotel Nellim',
@@ -139,7 +139,7 @@ const es: GlassIgloosCopy = {
       name: 'Northern Lights Ranch',
       area: 'Köngäs, a 15 km de Levi',
       airport: 'Kittilä (KTT), 30 km',
-      feature: 'Sky View Cabins: cabañas tipo iglú con techo de cristal calefactado, en seis estilos',
+      feature: 'Sky View Cabins, cabañas tipo iglú con techo de cristal calefactado, en seis estilos',
     },
   },
   tableNote:
@@ -162,7 +162,7 @@ const es: GlassIgloosCopy = {
         },
         {
           name: 'Santa’s Igloos Arctic Circle',
-          body: 'En el Pueblo de Papá Noel, a 5 km del aeropuerto: 71 iglús con techo de cristal calefactado.',
+          body: 'En el Pueblo de Papá Noel, a 5 km del aeropuerto. Tiene 71 iglús con techo de cristal calefactado.',
         },
       ],
       outro:
@@ -174,7 +174,7 @@ const es: GlassIgloosCopy = {
       eyebrow: 'Si lo primero es un cielo oscuro',
       title: 'Rumbo al norte, a Saariselkä, Ivalo e Inari',
       intro:
-        'El aeropuerto de Ivalo (IVL) está a 25 km de Saariselkä y a 11 km del centro de Ivalo. Inari queda más al norte: Wilderness Hotels calcula unos 45 minutos desde el aeropuerto hasta sus hoteles de Inari y Nellim. Los datos de luz diurna mes a mes de este sitio son de Rovaniemi (66,5° N), y en Saariselkä e Inari el invierno es aún más oscuro. Si la aurora es el motivo principal del viaje, esa es la razón para ir al norte.',
+        'El aeropuerto de Ivalo (IVL) está a 25 km de Saariselkä y a 11 km del centro de Ivalo. Inari queda más al norte, y Wilderness Hotels calcula unos 45 minutos desde el aeropuerto hasta sus hoteles de Inari y Nellim. Los datos de luz diurna mes a mes de esta web son de Rovaniemi (66,5° N), y en Saariselkä e Inari el invierno es aún más oscuro. Si las auroras boreales son el motivo principal del viaje, esa es la razón para ir al norte.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -211,7 +211,7 @@ const es: GlassIgloosCopy = {
       properties: [
         {
           name: 'Golden Crown Levin Iglut',
-          body: 'Iglús de cristal a 10 km del pueblo de Levi, a 340 m sobre el nivel del mar y a 15 minutos del aeropuerto de Kittilä. Tres categorías de habitación: Superior, Prime Superior y Suite. La temporada de iglús 2026–27 va del 1 de septiembre al 13 de abril; en septiembre y octubre el complejo solo abre de martes a sábado.',
+          body: 'Iglús de cristal a 10 km del pueblo de Levi, a 340 m sobre el nivel del mar y a 15 minutos del aeropuerto de Kittilä. Hay tres categorías de habitación, Superior, Prime Superior y Suite. La temporada de iglús 2026–27 va del 1 de septiembre al 13 de abril. En septiembre y octubre el complejo solo abre de martes a sábado.',
         },
         {
           name: 'Northern Lights Ranch',
@@ -219,7 +219,7 @@ const es: GlassIgloosCopy = {
         },
       ],
       outro:
-        'Una noche en un iglú es más un capricho que una base para toda la semana, así que rara vez tiene sentido dormir todas las noches en uno. Alójese en el pueblo o en un chalet cerca de las pistas y añada una o dos noches de iglú al final: esquí de día y la última noche bajo el cristal.',
+        'Una noche en un iglú es más un capricho que una base para toda la semana, así que rara vez tiene sentido dormir todas las noches en uno. Alójese en el pueblo o en un chalet cerca de las pistas y añada una o dos noches de iglú al final.',
       ctaLabel: 'Buscar alojamiento en Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Guía de Levi' }],
     },
@@ -231,22 +231,22 @@ const es: GlassIgloosCopy = {
   questions: [
     {
       title: '¿Cuántas noches tiene?',
-      body: 'Con tres noches o menos, empiece por Rovaniemi: los traslados son los más cortos, así que se pierde menos tiempo del viaje en desplazamientos. Con cuatro noches o más, volar a Ivalo y subir hacia el norte, a Saariselkä o a Inari, pasa a ser una opción realista.',
+      body: 'Con tres noches o menos, empiece por Rovaniemi. Los traslados son los más cortos, así que pasa menos tiempo del viaje en desplazamientos. Con cuatro noches o más, volar a Ivalo y subir hacia el norte, a Saariselkä o a Inari, pasa a ser una opción realista.',
     },
     {
-      title: '¿El viaje es por la aurora o por el esquí?',
-      body: 'Si lo primero es la aurora, vaya al norte: el invierno en Saariselkä e Inari es más oscuro que en Rovaniemi. Si lo primero es el esquí, elija Levi. Si quiere las dos cosas, combine una semana de esquí en Levi con una o dos noches en el Golden Crown Levin Iglut, o vaya al norte en marzo, cuando los días son más largos.',
+      title: '¿El viaje es por la aurora boreal o por el esquí?',
+      body: 'Si lo primero son las auroras boreales, vaya al norte. El invierno en Saariselkä e Inari es más oscuro que en Rovaniemi. Si lo primero es el esquí, elija Levi. Si quiere las dos cosas, combine una semana de esquí en Levi con una o dos noches en el Golden Crown Levin Iglut, o vaya al norte en marzo, cuando los días son más largos.',
     },
     {
       title: '¿En qué conviene gastar el presupuesto?',
-      body: 'El mismo dinero da para viajes distintos según cómo lo reparta: todas las noches en un iglú más económico, o habitaciones normales y una sola noche en uno mejor. Compare el total con comidas y traslados incluidos, no la tarifa por noche. Kakslauttanen, por ejemplo, vende una tarifa de invierno con desayuno y cena incluidos, así que compruebe qué cubre cada tarifa.',
+      body: 'El mismo dinero da para viajes distintos según cómo lo reparta. Puede dormir todas las noches en un iglú más barato, o reservar habitaciones normales y una sola noche en uno mejor. Compare el total con comidas y traslados incluidos, no la tarifa por noche. Kakslauttanen, por ejemplo, ofrece una tarifa de invierno con desayuno y cena incluidos, así que compruebe qué cubre cada tarifa.',
     },
   ],
 
   cabinCombo: {
     eyebrow: 'Un plan sencillo',
     h2: 'Una o dos noches de iglú y una cabaña para el resto de la semana',
-    body: 'Una noche de iglú funciona mejor como capricho que como base para toda una semana. Una forma de organizar el viaje a Laponia es pasar una o dos noches en un iglú y el resto de la semana en una cabaña de alquiler de la misma zona: cabe todo el grupo y puede disponer de sauna y cocina propias durante toda la semana. Este sitio reúne las cabañas de cada zona con la distancia al pueblo más cercano.',
+    body: 'Una noche de iglú funciona mejor como capricho que como base para toda una semana. Puede pasar una o dos noches en un iglú y el resto de la semana en una cabaña de alquiler de la misma zona. Cabe todo el grupo, y puede disponer de sauna y cocina propias durante la semana. Esta web reúne las cabañas de cada zona con la distancia al pueblo más cercano.',
     linkLabel: 'Cabañas en Laponia por zona',
   },
 
@@ -257,7 +257,7 @@ const es: GlassIgloosCopy = {
       'A los complejos de iglús de esta página se llega por tres aeropuertos: Rovaniemi (RVN), Kittilä (KTT) para Levi e Ivalo (IVL) para Saariselkä e Inari. Rovaniemi tiene vuelos desde Helsinki todo el año. En invierno, los tres aeropuertos reciben además vuelos directos desde varias ciudades europeas, y las rutas cambian de un año a otro, así que compruebe qué rutas hay desde su aeropuerto de salida.',
     ],
     [
-      'Los tiempos de traslado a cada complejo figuran en las secciones de zona de arriba. Como referencia, RVN está a 10 km del centro de Rovaniemi, KTT a 15 km de Levi e IVL a 25 km de Saariselkä.',
+      'Los tiempos de traslado a cada complejo figuran más arriba, en las secciones de cada zona. Como referencia, RVN está a 10 km del centro de Rovaniemi, KTT a 15 km de Levi e IVL a 25 km de Saariselkä.',
     ],
     [
       'Si prefiere no volar, el tren nocturno de los ferrocarriles finlandeses VR va de Helsinki a Rovaniemi y puede llevar también su coche. De Rovaniemi a Saariselkä quedan de tres a cuatro horas más en autobús, así que para los complejos del norte es más rápido volar a Ivalo. Algunos complejos venden traslados desde el aeropuerto, en paquete o como extra; las demás opciones están en la ',
@@ -269,7 +269,7 @@ const es: GlassIgloosCopy = {
   itinerariesEyebrow: 'Planificación',
   itinerariesH2: 'Dónde colocar las noches de iglú en el viaje',
   itinerariesIntro:
-    'Coloque las noches de iglú en la segunda mitad del viaje, por dos razones: la primera noche, con el cansancio del viaje, cuesta más quedarse despierto esperando la aurora, y las noches posteriores sirven de reserva si las primeras salen nubladas.',
+    'Deje las noches de iglú para la segunda mitad del viaje, por dos razones. La primera noche, con el cansancio del viaje, cuesta más aguantar en vela esperando las auroras boreales, y las noches posteriores sirven de reserva si las primeras salen nubladas.',
   itineraries: [
     {
       title: '3 noches en Rovaniemi',
@@ -306,7 +306,7 @@ const es: GlassIgloosCopy = {
     },
   ],
   inclusionsNote:
-    'No recogemos estos tres puntos en una tabla fija a propósito: cambian con cada plan tarifario, y una tabla fija quedaría desfasada antes que las páginas de los propios complejos. Confírmelo siempre en la página de reservas del complejo.',
+    'Hemos preferido no recoger estos tres puntos en una tabla fija. Cambian con cada tarifa, y una tabla fija quedaría desfasada antes que las páginas de los propios complejos. Confírmelo siempre en la página de reservas del complejo.',
 
   bookingEyebrow: '',
   bookingH2: 'Cuándo reservar un iglú de cristal',
@@ -332,15 +332,15 @@ const es: GlassIgloosCopy = {
   cloudy: [
     {
       title: 'Reserve más de una noche',
-      body: 'Una sola noche es una apuesta; dos o tres mejoran sus probabilidades. Si coloca las noches de iglú al final del viaje, tendrá otra oportunidad si las primeras noches estuvieron nubladas.',
+      body: 'Una noche puede salir nublada, y con dos o tres aumentan sus posibilidades. Si deja las noches de iglú para el final del viaje, tendrá otra oportunidad si las primeras estuvieron nubladas.',
     },
     {
-      title: 'Use un aviso de auroras',
+      title: 'Use un aviso de auroras boreales',
       body: 'Algunos complejos avisan cuando aparece la aurora: Aurora Village Ivalo lo hace a través de una app, y el Arctic SnowHotel incluye una alarma de auroras en sus iglús de cristal. Antes de reservar, compruebe si su complejo tiene una. Si sus fechas son flexibles, la aurora suele estar más activa en torno a los equinoccios, así que marzo es un buen mes.',
     },
     {
       title: 'Planifique de antemano la noche nublada',
-      body: 'Una sauna, una cena en el complejo, un paseo al aire libre: tener un plan que funcione con nubes evita que la noche parezca perdida.',
+      body: 'Una sauna, una cena en el complejo, un paseo al aire libre. Con un plan que funcione aunque haya nubes, la noche no parece perdida.',
     },
   ],
   cloudyOutro: [
@@ -355,7 +355,7 @@ const es: GlassIgloosCopy = {
   ctaPrimary: 'Cuándo ir',
   ctaSecondary: 'Tipos de alojamiento',
   checkedNote:
-    'Datos de los complejos comprobados en la web de cada uno el 18 de octubre de 2026. Las temporadas, las habitaciones y lo que incluye cada tarifa cambian: confírmelo en la web y en la página de reservas del complejo.',
+    'Datos de los complejos comprobados en la web de cada uno el 18 de octubre de 2026. Las temporadas, las habitaciones y lo que incluye cada tarifa cambian. Confírmelo en la web y en la página de reservas del complejo.',
 }
 
 export default es

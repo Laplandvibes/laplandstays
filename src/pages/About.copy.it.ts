@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Betulle cariche di neve contro un cielo dorato d'inverno a Saariselkä, in Lapponia finlandese, con abeti sotto",
     "intro": "LaplandStays è la guida agli alloggi che avremmo voluto avere quando gli amici ci chiedevano dove dormire in Lapponia.",
     "missionEyebrow": "Perché esiste",
-    "missionH2": "Una guida su dove dormire in Lapponia",
+    "missionH2": "Una guida per scegliere dove dormire in Lapponia",
     "missionP1": "LaplandStays è una piccola guida che chiama per nome i posti di cui parla. Non pubblichiamo prezzi a notte, perché un prezzo scritto su una pagina è vecchio dopo una settimana. Le diciamo invece quali strutture si riempiono con mesi di anticipo.",
     "missionP2": "Siamo una guida, non un servizio di prenotazione. Quando passa a un partner di prenotazione, il contratto è con lui, ed è lui a gestire prenotazione e pagamento. Riceviamo una commissione sulle prenotazioni fatte dai nostri link. Non aumenta il suo prezzo e non decide che cosa consigliamo.",
     "opEyebrow": "Gestore",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Strutture chiamate per nome",
-        "body": "Usiamo sempre il nome della struttura, per esempio Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka o Arctic TreeHouse Hotel. Così sa subito di quale posto parliamo."
+        "body": "Chiamiamo sempre ogni posto con il suo nome, per esempio Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka o Arctic TreeHouse Hotel. Così sa subito di quale parliamo."
       },
       {
         "title": "Il prezzo del servizio di prenotazione",
@@ -52,7 +52,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Per chi è adatto e per chi no",
-        "body": "Un igloo di vetro non è adatto a un gruppo numeroso, e uno chalet sulle piste non è una buona base se vuole solo vedere l'aurora. Per ogni tipo di alloggio diciamo a chi va bene e chi dovrebbe guardare altrove."
+        "body": "Un igloo di vetro non è adatto a un gruppo numeroso, e uno chalet sulle piste non è una buona base se vuole solo vedere l'aurora boreale. Per ogni tipo di alloggio diciamo a chi va bene e chi dovrebbe guardare altrove."
       },
       {
         "title": "I piccoli dettagli che contano",

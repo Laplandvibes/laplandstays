@@ -18,7 +18,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Alojamientos por su nombre",
-        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim y Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels y Harriniva. Decimos siempre de qué sitio hablamos, en lugar de escribir solo «una cabaña de lujo»."
+        "body": 'Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim y Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels y Harriniva. Siempre decimos a qué lugar nos referimos y nunca escribimos solo "una cabaña de lujo".'
       },
       {
         "title": "La comisión no decide",
@@ -59,7 +59,7 @@ const copy: PageCopy = {
       },
       {
         "label": "Instituto Meteorológico de Finlandia y SpaceWeatherLive",
-        "use": "Frecuencia de las auroras y previsiones"
+        "use": "Frecuencia de las auroras boreales y previsiones"
       },
       {
         "label": "Visit Finland y las regiones turísticas de Laponia",
@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "Para qué se usa",
     "reviewerEyebrow": "Quién lo mantiene",
     "reviewerH2": "Detrás de LaplandStays",
-    "reviewerRole": "Redactor y editor, LaPeso Oy",
+    "reviewerRole": "Redacción y edición · LaPeso Oy",
     "reviewerBody1": "Vesa Pesola es fundador de LaPeso Oy y responsable del contenido de LaplandStays y de los demás sitios de la red LaplandVibes. Envíe preguntas, propuestas de colaboración y correcciones a",
     "reviewerBody2": "solemos responder el mismo día.",
     "corrEyebrow": "Si algo está mal",

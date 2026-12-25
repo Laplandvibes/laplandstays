@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Wo übernachtet man in Lappland am besten, um Polarlichter zu sehen?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Je weiter nördlich Sie reisen, desto häufiger zeigen sich Polarlichter. Auf der Höhe von Saariselkä zeigen sie sich etwa in jeder zweiten klaren Nacht. Am dunkelsten ist es außerhalb der Dörfer, zum Beispiel bei Kakslauttanen, Muotka und Star Arctic in der Nähe von Saariselkä oder in Nellim am Inarisee."
+          "text": "Je weiter Sie nach Norden reisen, desto häufiger zeigen sich Polarlichter. Auf der Höhe von Saariselkä zeigen sie sich etwa in jeder zweiten klaren Nacht. Am dunkelsten ist es außerhalb der Dörfer, zum Beispiel bei Kakslauttanen, Muotka und Star Arctic in der Nähe von Saariselkä oder in Nellim am Inarisee."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Welches Reiseziel in Lappland eignet sich am besten für Erstbesucher?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi ist der einfachste Einstieg. Im Winter gibt es aus vielen Städten Direktflüge nach Kittilä, und Restaurants, Geschäfte und Safaris erreichen Sie zu Fuß. Ylläs ist ruhiger. Saariselkä und Inari passen zu Ihnen, wenn Sie tiefer in die Wildnis möchten oder unter einem Glasdach schlafen wollen."
+          "text": "Levi ist am einfachsten. Im Winter gibt es aus vielen Städten Direktflüge nach Kittilä, und Restaurants, Geschäfte und Safaris sind zu Fuß erreichbar. Ylläs ist ruhiger. Saariselkä und Inari passen, wenn Sie tiefer in die Wildnis fahren oder unter einem Glasdach schlafen möchten."
         }
       }
     ]

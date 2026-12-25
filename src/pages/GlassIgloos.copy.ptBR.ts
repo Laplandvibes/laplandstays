@@ -31,25 +31,25 @@ const ptBR: GlassIgloosCopy = {
   typesEyebrow: 'Primeiro, os tipos',
   typesH2: 'O que conta como iglu de vidro',
   typesIntro:
-    'Na Lapônia, três coisas diferentes são vendidas como “iglu”. A maior parte da diferença de conforto vem do tipo e do tamanho da unidade: um iglu pequeno para duas ou três pessoas ou uma cabana para a família.',
+    'Na Lapônia, três coisas diferentes são vendidas como “iglu”. A maior parte da diferença de conforto vem do tipo e do tamanho do quarto. Pode ser um iglu pequeno para duas ou três pessoas ou uma cabana para a família.',
   typeCards: [
     {
       title: 'Iglu de vidro independente',
       tagline: 'Cúpula ou cabana pequena, com o teto todo de vidro',
       body: 'Uma unidade aquecida, sozinha na neve, com vidro sobre a cama e muitas vezes também nas paredes. O Kakslauttanen Arctic Resort, em Saariselkä, e o Golden Crown Levin Iglut, perto de Levi, são desse tipo. Você vê o céu sem sair da cama.',
-      forWho: 'Ideal para: casais numa viagem atrás da aurora e quem quer fotografar o céu da cama.',
+      forWho: 'Ideal para casais numa viagem atrás da aurora boreal e para quem quer fotografar da cama.',
     },
     {
       title: 'Cabana ou quarto com teto de vidro',
       tagline: 'Cabana ou quarto de hotel com parte do teto em vidro',
       body: 'Uma cabana ou um quarto de hotel comum em que parte do teto é de vidro. A Wilderness Hotels chama as suas de Aurora Cabins, com teto de vidro aquecido, e o Star Arctic Hotel, no fjäll Kaunispää, tem um teto de vidro de três painéis sobre a cama. Em geral, uma parte menor do quarto é de vidro, o que pode facilitar o controle do calor, da escuridão e da privacidade.',
-      forWho: 'Ideal para: quem põe o conforto em primeiro lugar e estadias mais longas.',
+      forWho: 'Ideal para quem põe o conforto em primeiro lugar e para estadias mais longas.',
     },
     {
       title: 'Iglu de neve (hotel de neve)',
       tagline: 'Nome parecido, outro produto',
       body: 'Um quarto feito de neve e gelo, reconstruído todo inverno, onde a temperatura fica entre 0 e −5 °C. O hotel de neve do Arctic SnowHotel & Glass Igloos, perto de Rovaniemi, abre em 15 de dezembro de cada ano, fornece sacos de dormir feitos para frio extremo e não recomenda o pernoite para crianças menores de 5 anos. Um iglu de vidro é um quarto quente com vista para o céu; aqui, a experiência é a própria noite fria.',
-      forWho: 'Ideal para: uma noite de aventura. Para a maioria das pessoas, uma noite basta.',
+      forWho: 'Ideal para uma noite de aventura. Para a maioria das pessoas, uma noite basta.',
     },
   ],
   typesNote: [
@@ -60,7 +60,7 @@ const ptBR: GlassIgloosCopy = {
     '.',
   ],
   kidsNote:
-    'Com crianças, quem merece atenção é o hotel de neve: o Arctic SnowHotel não recomenda uma noite nos quartos de neve para crianças menores de 5 anos. Os iglus de vidro são quartos aquecidos, mas as regras de idade e a possibilidade de a criança dormir na mesma cama variam de hotel para hotel, então pergunte na hora de reservar.',
+    'Com crianças, informe-se primeiro sobre o hotel de neve. O Arctic SnowHotel não recomenda uma noite nos quartos de neve para crianças menores de 5 anos. Os iglus de vidro são quartos aquecidos, mas as regras de idade e a possibilidade de a criança dormir na mesma cama variam de hotel para hotel, então pergunte na hora de reservar.',
 
   seasonEyebrow: 'A temporada começa com a escuridão',
   seasonH2: 'Temporada dos iglus de vidro',
@@ -79,7 +79,7 @@ const ptBR: GlassIgloosCopy = {
       name: 'Kakslauttanen Arctic Resort',
       area: 'Saariselkä, 10 km ao sul do vilarejo',
       airport: 'Ivalo (IVL), 35 km, cerca de 30 min',
-      feature: 'Iglus de vidro para até 3 ou 5 hóspedes e Kelo-Glass Igloos: um chalé de troncos ligado a um iglu de vidro',
+      feature: 'Iglus de vidro para até 3 ou 5 hóspedes e Kelo-Glass Igloos, em que um chalé de troncos é ligado a um iglu de vidro',
     },
     starArctic: {
       name: 'Star Arctic Hotel',
@@ -97,7 +97,7 @@ const ptBR: GlassIgloosCopy = {
       name: 'Aurora Village Ivalo',
       area: 'Ivalo',
       airport: 'Ivalo (IVL), 15 min',
-      feature: 'Aurora Cabins de 28 m² com teto de vidro e alertas de aurora por aplicativo',
+      feature: 'Aurora Cabins de 28 m² com teto de vidro e alertas de aurora boreal por aplicativo',
     },
     nellim: {
       name: 'Wilderness Hotel Nellim',
@@ -139,7 +139,7 @@ const ptBR: GlassIgloosCopy = {
       name: 'Northern Lights Ranch',
       area: 'Köngäs, a 15 km de Levi',
       airport: 'Kittilä (KTT), 30 km',
-      feature: 'Sky View Cabins: cabanas em formato de iglu com teto de vidro aquecido, em seis estilos',
+      feature: 'Sky View Cabins, cabanas em formato de iglu com teto de vidro aquecido, em seis estilos',
     },
   },
   tableNote:
@@ -162,7 +162,7 @@ const ptBR: GlassIgloosCopy = {
         },
         {
           name: 'Santa’s Igloos Arctic Circle',
-          body: 'Na Vila do Papai Noel, a 5 km do aeroporto: 71 iglus de vidro com teto de vidro aquecido.',
+          body: 'Na Vila do Papai Noel, a 5 km do aeroporto. São 71 iglus de vidro com teto de vidro aquecido.',
         },
       ],
       outro:
@@ -174,7 +174,7 @@ const ptBR: GlassIgloosCopy = {
       eyebrow: 'Se o céu escuro vem primeiro',
       title: 'Saariselkä, Ivalo e Inari, mais ao norte',
       intro:
-        'O aeroporto de Ivalo (IVL) fica a 25 km de Saariselkä e a 11 km do centro de Ivalo. Inari fica mais ao norte: a Wilderness Hotels informa cerca de 45 minutos do aeroporto até os seus hotéis de Inari e Nellim. Os dados de luz do dia do guia mês a mês deste site são de Rovaniemi (66,5° N), e o inverno em Saariselkä e Inari é ainda mais escuro. Se a aurora é o grande motivo da viagem, é isso que justifica ir mais ao norte.',
+        'O aeroporto de Ivalo (IVL) fica a 25 km de Saariselkä e a 11 km do centro de Ivalo. Inari fica mais ao norte, e a Wilderness Hotels informa cerca de 45 minutos do aeroporto até os seus hotéis de Inari e Nellim. Os dados de luz do dia do guia mês a mês deste site são de Rovaniemi (66,5° N), e o inverno em Saariselkä e Inari é ainda mais escuro. Se a aurora boreal é o motivo principal da viagem, é isso que justifica ir mais ao norte.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -211,7 +211,7 @@ const ptBR: GlassIgloosCopy = {
       properties: [
         {
           name: 'Golden Crown Levin Iglut',
-          body: 'Iglus de vidro a 10 km do vilarejo de Levi, a 340 m acima do nível do mar e a 15 minutos do aeroporto de Kittilä. Três categorias de quarto: Superior, Prime Superior e Suite. A temporada de iglus 2026–27 vai de 1º de setembro a 13 de abril; em setembro e outubro, o hotel abre só de terça a sábado.',
+          body: 'Iglus de vidro a 10 km do vilarejo de Levi, a 340 m de altitude e a 15 minutos do aeroporto de Kittilä. Há três categorias de quarto, Superior, Prime Superior e Suite. A temporada de iglus 2026–27 vai de 1º de setembro a 13 de abril. Em setembro e outubro, o hotel abre só de terça a sábado.',
         },
         {
           name: 'Northern Lights Ranch',
@@ -219,7 +219,7 @@ const ptBR: GlassIgloosCopy = {
         },
       ],
       outro:
-        'Uma noite no iglu é mais um mimo do que uma base para a semana, então raramente faz sentido passar todas as noites em um. Fique no vilarejo ou num chalé perto das pistas e acrescente uma ou duas noites de iglu no fim: esqui de dia, a última noite sob o vidro.',
+        'Uma noite no iglu é mais um mimo do que uma base para a semana, então raramente faz sentido passar todas as noites em um. Fique no vilarejo ou num chalé perto das pistas e acrescente uma ou duas noites de iglu no fim.',
       ctaLabel: 'Hospedagem em Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Guia de Levi' }],
     },
@@ -231,22 +231,22 @@ const ptBR: GlassIgloosCopy = {
   questions: [
     {
       title: 'Quantas noites você tem?',
-      body: 'Com três noites ou menos, comece por Rovaniemi: os traslados são os mais curtos, então você gasta menos tempo da viagem em deslocamentos. Com quatro noites ou mais, voar até Ivalo e seguir para o norte, até Saariselkä ou Inari, passa a ser viável.',
+      body: 'Com três noites ou menos, comece por Rovaniemi. Os traslados são os mais curtos, então você gasta menos tempo da viagem em deslocamentos. Com quatro noites ou mais, voar até Ivalo e seguir para o norte, até Saariselkä ou Inari, passa a ser viável.',
     },
     {
-      title: 'A viagem é pela aurora ou pelo esqui?',
-      body: 'Se a aurora vem primeiro, vá para o norte: o inverno em Saariselkä e Inari é mais escuro que em Rovaniemi. Se o esqui vem primeiro, escolha Levi. Se você quer as duas coisas, combine uma semana de esqui em Levi com uma ou duas noites no Golden Crown Levin Iglut, ou vá para o norte em março, quando os dias são mais longos.',
+      title: 'A viagem é pela aurora boreal ou pelo esqui?',
+      body: 'Se a prioridade é a aurora boreal, vá para o norte. O inverno em Saariselkä e Inari é mais escuro que em Rovaniemi. Se a prioridade é o esqui, escolha Levi. Se você quer as duas coisas, combine uma semana de esqui em Levi com uma ou duas noites no Golden Crown Levin Iglut, ou vá para o norte em março, quando os dias são mais longos.',
     },
     {
       title: 'Onde gastar o orçamento?',
-      body: 'O mesmo dinheiro rende viagens diferentes conforme a forma de gastar: todas as noites num iglu mais barato, ou quartos comuns e uma noite num iglu melhor. Compare o total com refeições e traslados, não a diária. O Kakslauttanen, por exemplo, vende uma tarifa de inverno com café da manhã e jantar incluídos, então confira o que cada tarifa cobre.',
+      body: 'O mesmo dinheiro rende viagens diferentes dependendo de como você gasta. Você pode dormir todas as noites num iglu mais barato, ou ficar em quartos comuns e passar uma noite num iglu melhor. Compare o total com refeições e traslados, não a diária. O Kakslauttanen, por exemplo, vende uma tarifa de inverno com café da manhã e jantar incluídos, então confira o que cada tarifa cobre.',
     },
   ],
 
   cabinCombo: {
     eyebrow: 'Um plano simples',
     h2: 'Uma ou duas noites de iglu e uma cabana para o resto da semana',
-    body: 'Uma noite no iglu funciona melhor como um mimo do que como base para a semana inteira. Uma forma de planejar a Lapônia é passar uma ou duas noites num iglu e o resto da semana numa cabana de aluguel na mesma região: o grupo todo cabe, e você pode ter sauna e cozinha próprias a semana toda. Este site lista as cabanas de cada região com a distância até o vilarejo mais próximo.',
+    body: 'Uma noite no iglu funciona melhor como um mimo do que como base para a semana inteira. Você pode passar uma ou duas noites num iglu e o resto da semana numa cabana de aluguel na mesma região. O grupo todo cabe, e você pode ter sauna e cozinha próprias durante a semana. Este site lista as cabanas de cada região com a distância até o vilarejo mais próximo.',
     linkLabel: 'Cabanas na Lapônia por região',
   },
 
@@ -269,7 +269,7 @@ const ptBR: GlassIgloosCopy = {
   itinerariesEyebrow: 'Planejamento',
   itinerariesH2: 'Onde encaixar as noites de iglu na viagem',
   itinerariesIntro:
-    'Deixe as noites de iglu para a segunda metade da viagem, por dois motivos: na primeira noite, o cansaço da viagem pesa e é mais difícil ficar acordado até tarde esperando a aurora, e as noites do fim servem de reserva se as primeiras forem nubladas.',
+    'Deixe as noites de iglu para a segunda metade da viagem, por dois motivos. Na primeira noite o cansaço da viagem pesa e é mais difícil esperar pela aurora boreal até tarde, e as noites do fim servem de reserva se as primeiras forem nubladas.',
   itineraries: [
     {
       title: '3 noites em Rovaniemi',
@@ -306,7 +306,7 @@ const ptBR: GlassIgloosCopy = {
     },
   ],
   inclusionsNote:
-    'Não colocamos esses três itens numa tabela fixa de propósito: eles mudam a cada tarifa, e uma tabela fixa ficaria desatualizada antes das páginas dos próprios hotéis. Confirme sempre na página de reserva do hotel.',
+    'Não colocamos esses três itens numa tabela fixa de propósito. Eles mudam a cada tarifa, e uma tabela fixa ficaria desatualizada antes das páginas dos próprios hotéis. Confirme sempre na página de reserva do hotel.',
 
   bookingEyebrow: '',
   bookingH2: 'Quando reservar um iglu de vidro',
@@ -332,15 +332,15 @@ const ptBR: GlassIgloosCopy = {
   cloudy: [
     {
       title: 'Reserve mais de uma noite',
-      body: 'Uma noite é uma aposta; duas ou três aumentam as suas chances. Deixe as noites de iglu para o fim da viagem e elas darão outra oportunidade se as noites anteriores estiverem nubladas.',
+      body: 'Uma noite pode ser nublada, e com duas ou três as suas chances melhoram. Deixe as noites de iglu para o fim da viagem e elas darão outra oportunidade se as noites anteriores forem nubladas.',
     },
     {
-      title: 'Use um alerta de aurora',
+      title: 'Use um alerta de aurora boreal',
       body: 'Alguns hotéis avisam quando a aurora aparece: o Aurora Village Ivalo, por aplicativo, e o Arctic SnowHotel lista um alarme de aurora nos seus iglus de vidro. Antes de reservar, veja se o seu hotel tem esse recurso. Se as suas datas forem flexíveis, a aurora costuma ser mais ativa perto dos equinócios, por isso março é um bom mês.',
     },
     {
       title: 'Planeje a noite nublada com antecedência',
-      body: 'Uma sauna, um jantar no hotel, uma caminhada ao ar livre: ter um plano que funcione com o céu encoberto evita que a noite pareça perdida.',
+      body: 'Uma sauna, um jantar no hotel, uma caminhada ao ar livre. Com um plano que funciona mesmo com o céu encoberto, a noite não parece perdida.',
     },
   ],
   cloudyOutro: [
@@ -355,7 +355,7 @@ const ptBR: GlassIgloosCopy = {
   ctaPrimary: 'Quando ir',
   ctaSecondary: 'Tipos de hospedagem',
   checkedNote:
-    'Informações dos hotéis conferidas no site de cada hotel em 18 de outubro de 2026. Temporadas, quartos e o que cada tarifa inclui mudam: confirme no site e na página de reserva do hotel.',
+    'Informações dos hotéis conferidas no site de cada hotel em 18 de outubro de 2026. Temporadas, quartos e o que cada tarifa inclui mudam. Confirme no site e na página de reserva do hotel.',
 }
 
 export default ptBR

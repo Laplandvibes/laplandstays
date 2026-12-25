@@ -52,7 +52,7 @@ const copy: ChromeCopy = {
   newsletter: {
     eyebrow: 'LaplandStays Insider',
     h2: 'Suunnittele Lapin matkasi kanssamme',
-    lead: 'Kirjoitamme vain, kun on kerrottavaa, kuten miltä kausi näyttää, milloin iglut ja mökit yleensä myydään loppuun ja mitä kannattaa varata ensin. Sinä valitset päivät ja pakkaat villasukat.',
+    lead: 'Kirjoitamme vain, kun on kerrottavaa. Miltä kausi näyttää, milloin iglut ja mökit yleensä myydään loppuun ja mitä kannattaa varata ensin. Sinä valitset päivät ja pakkaat villasukat.',
     emailPlaceholder: 'sahkopostisi@esimerkki.fi',
     emailLabel: 'Sähköpostiosoite',
     submit: 'Liity listalle',

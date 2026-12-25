@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: '拉普蘭住宿價位',
   heading: '從最頂級到最平價',
-  lead: '拉普蘭的五種夜晚，從最貴到最便宜依序排列，並附上例子。價格會隨季節與週次變動，請在預訂網站查看您所選日期的價格。',
+  lead: '拉普蘭的五種夜晚，從最貴到最便宜，每種都附上例子。價格依季節和週次而定，請在訂房服務中查看您所選日期的價格。',
   scale: { low: '較平價', high: '較高價' },
   tiers: [
     {

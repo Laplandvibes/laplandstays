@@ -26,7 +26,7 @@ const sv: IceHotelsCopy = {
   adBadge: 'Innehåller reklamlänkar',
   h1: 'Ishotell i Finland',
   lead:
-    'Vintern 2026–27 finns det tre ställen i finska Lappland där du kan sova i ett rum byggt av snö: Arctic SnowHotel nära Rovaniemi, SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL i Jukkasjärvi, ligger i Sverige. Här får du veta vad som ingår i en natt på varje ställe och var du kan göra ett besök utan att övernatta.',
+    'Vintern 2026–27 finns det tre ställen i finska Lappland där du kan sova i ett rum byggt av snö. Det är Arctic SnowHotel nära Rovaniemi, SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL, ligger i Sverige. Här ser du vad som ingår i en natt på varje ställe och vilka du kan besöka utan att övernatta.',
   heroAlt: 'En snösvit på Arctic SnowHotel nära Rovaniemi, med klara ispelare under snövalv, en säng med pälsfällar bakom dem och en renfäll i förgrunden',
 
   staysEyebrow: 'Snöhotell i Lappland',
@@ -35,12 +35,12 @@ const sv: IceHotelsCopy = {
     'Alla tre byggs upp på nytt varje vinter, så rum, teman och datum ändras från år till år. Här nedan följer vad varje ställe skriver på sin egen webbplats om den kommande säsongen.',
   arctic: {
     name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi: cirka 26 km (30 min) från centrum och Jultomtens by, 40 min från flygplatsen',
+    place: 'Lehtoahontie 27, Rovaniemi. Cirka 26 km (30 min) från centrum och Jultomtens by och 40 min från flygplatsen',
     facts: [
       'Snöhotellet är öppet från den 15 december till den 31 mars.',
       'Inne i snö- och ishotellet ligger temperaturen mellan 0 och −5 °C.',
       'I övernattningen ingår sovsäckar gjorda för extrem kyla, tillgång till den varma Snowhotel Lounge, en gemensam finsk bastu och frukostbuffé.',
-      'Snörummet är ditt från kl. 21.00. Middag och transfer från Rovaniemi ingår i anläggningens paket, inte i rumspriset.',
+      'Snörummet är ditt från kl. 21. Middag och transfer från Rovaniemi ingår inte i rumspriset. De ingår i anläggningens paket.',
       'Övernattning rekommenderas inte för barn under 5 år.',
     ],
     glassNote: [
@@ -57,7 +57,7 @@ const sv: IceHotelsCopy = {
     facts: [
       'Öppet från den 25 december 2026 till den 4 april 2027, varje dag kl. 10.00–22.00.',
       'Har byggts upp från grunden av snö och naturis varje år sedan 2001. Temat för vintern 2026–27 är Ice Age, efter filmserien.',
-      'Övernattning finns bara i en enda snösvit för två, som säljs som ett paket med guidad tur, middag i isrestaurangen, en kåta med bastu och badtunna samt frukost i en varm restaurang. Sviten bokas hos SnowVillage via e-post, och sidan om den beskriver fortfarande vintern 2025–26.',
+      'Övernatta kan du bara i en enda snösvit för två, som säljs som ett paket med guidad tur, middag i isrestaurangen, en kåta med bastu och badtunna samt frukost i en varm restaurang. Du bokar den hos SnowVillage via e-post, och sidan om sviten beskriver fortfarande vintern 2025–26.',
       'Under öppettiderna går det buss varje dag från Levi och Ylläs.',
     ],
   },
@@ -84,7 +84,7 @@ const sv: IceHotelsCopy = {
   visitsEyebrow: 'Utan övernattning',
   visitsH2: 'Snö och is att besöka på dagen',
   visitsIntro:
-    'Du kan också gå genom rum av snö och is utan att sova där. Arctic SnowHotel och SnowVillage säljer dagsbiljetter; Snowman World och SnowCastle of Kemi tar bara emot dagsbesökare.',
+    'Du kan också gå genom rum av snö och is utan att sova där. Arctic SnowHotel och SnowVillage säljer dagsbiljetter. Snowman World och snöslottet i Kemi tar bara emot dagsbesökare.',
   visitHeaders: { name: 'Anläggning', place: 'Var', season: 'Säsong', what: 'Vad du ser' },
   visits: [
     {
@@ -97,7 +97,7 @@ const sv: IceHotelsCopy = {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',
       season: '25 december 2026 – 4 april 2027, varje dag kl. 10.00–22.00',
-      what: 'Snö- och iskonst, isbaren, en vigsellokal, en svit av snö, en biograf och en isrutschkana. Biljetter säljs bara i receptionen; guidade turer bokas i förväg.',
+      what: 'Snö- och iskonst, isbaren, en vigsellokal, en snösvit, en biograf och en isrutschkana. Biljetter säljs bara i receptionen, och guidade turer måste bokas i förväg.',
     },
     {
       name: 'Snowman World',
@@ -108,7 +108,7 @@ const sv: IceHotelsCopy = {
     {
       name: 'SnowCastle of Kemi',
       place: 'Kemi, 8 km från Kemi-Torneå flygplats',
-      season: 'Vinterparken januari – början av april (datumen för 2027 är inte publicerade än); SnowExperience året runt',
+      season: 'Vinterparken januari till början av april (datumen för 2027 är inte publicerade än), SnowExperience året runt',
       what: 'Själva snöslottet har inte byggts på flera år, och just nu finns det inget snöhotell. SnowExperience inomhus hålls på −5 °C året runt.',
     },
   ],
@@ -136,7 +136,7 @@ const sv: IceHotelsCopy = {
   ],
 
   checkedNote:
-    'Uppgifterna kontrollerades på varje anläggnings egen webbplats den 22 oktober 2026. Snöhotellen byggs upp på nytt varje vinter, så datum och vad som ingår i övernattningen kan ändras: bekräfta på anläggningens egen sida innan du bokar.',
+    'Uppgifterna kontrollerades på varje ställes egen webbplats den 22 oktober 2026. Snöhotell byggs upp på nytt varje vinter, så datum och vad som ingår i en natt kan ändras. Kolla ställets egen sida innan du bokar.',
 }
 
 export default sv

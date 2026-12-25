@@ -161,9 +161,7 @@ Yöjuna kulkee Helsingistä Kemijärvelle, josta on bussiyhteys Rukalle. Autolla
 
 const de: DestinationBody = {
   tagline: 'Ein autofreies Dorf am Fuß von 41 Pisten in Kuusamo, knapp südlich von Lappland, 30 km vom Oulanka-Nationalpark entfernt.',
-  description: `Ruka ist ein Fjäll- und Skiresort in Kuusamo, in der Region Koillismaa in Nordösterbotten. Der Ort liegt knapp außerhalb des Verwaltungsgebiets Lappland, aber der Schnee ist derselbe: Rund 200 Tage im Jahr ist der Boden weiß, von Ende Oktober bis Mitte Mai.
-
-Das Skigebiet hat 41 Pisten und 22 Lifte, und diese Saison läuft vom 2. Oktober 2026 bis zum 2. Mai 2027. Das Dorf Ruka liegt am Fuß der Pisten: ein autofreies Zentrum mit über 1.000 Gästebetten, 15 Restaurants und einer Tiefgarage. Der Großteil der Unterkünfte in der Gegend besteht aus Ferienwohnungen und Ferienhäusern, nicht aus Hotels: Kuusamo hat davon etwa 7.500.`,
+  description: `Ruka ist ein Fjäll- und Skigebiet in Kuusamo, in der Region Koillismaa in Nordösterbotten. Der Ort liegt knapp außerhalb des Verwaltungsgebiets Lappland, aber der Schnee ist derselbe. Rund 200 Tage im Jahr ist der Boden weiß, von Ende Oktober bis Mitte Mai.\n\nDas Skigebiet hat 41 Pisten und 22 Lifte, und diese Saison läuft vom 2. Oktober 2026 bis zum 2. Mai 2027. Das Dorf Ruka liegt am Fuß der Pisten. Es ist ein autofreies Zentrum mit über 1.000 Gästebetten, 15 Restaurants und einer Tiefgarage. Der Großteil der Unterkünfte in der Gegend besteht aus Ferienwohnungen und Ferienhäusern, nicht aus Hotels. Kuusamo hat davon etwa 7.500.`,
   facts: [
     { label: 'Pisten und Lifte', value: '41 · 22' },
     { label: 'Gipfelhöhe', value: '492 m' },
@@ -172,23 +170,19 @@ Das Skigebiet hat 41 Pisten und 22 Lifte, und diese Saison läuft vom 2. Oktober
   ],
   highlights: [
     { title: 'Ein autofreies Dorf an den Pisten', body: 'Die Autos bleiben in der Tiefgarage mit 320 Stellplätzen. Der SkiBus, der Flughafenbus und der Bus zum Wanderweg Karhunkierros halten an der Wendeschleife am Südrand des Dorfes, und die Gondelbahn Village-2-Valley fährt vom Dorf ins Ruka Valley.' },
-    { title: 'Karhunkierros, 81 km', body: 'Der beliebteste Wanderweg Finnlands beginnt und endet in Saarua in Ost-Ruka, wo Sie kostenlos parken. Er führt durch den Oulanka-Nationalpark und wird von Ende Mai bis Oktober begangen; im Winter ist der Weg nicht sicher begehbar.' },
+    { title: 'Karhunkierros, 81 km', body: 'Der beliebteste Wanderweg Finnlands beginnt und endet in Saarua in Ost-Ruka, wo Sie kostenlos parken. Er führt durch den Oulanka-Nationalpark und wird von Ende Mai bis Oktober begangen. Im Winter ist der Weg nicht sicher begehbar.' },
     { title: 'Oulanka-Nationalpark', body: 'Gegründet 1956, 286 km² groß und 30 km von Ruka entfernt. Mit 187.400 Besuchen im Jahr 2024 ist er der meistbesuchte der Nationalparks rund um Kuusamo.' },
     { title: 'Riisitunturi und der Schnee in den Baumkronen', body: 'Der Riisitunturi-Nationalpark liegt 30 km von Ruka entfernt. Ab Oktober sammeln sich Schnee und Raureif auf den Fichten, und von Januar bis März können die Bäume ganz eingeschneit sein. Mildes oder windiges Wetter kann den Schnee schnell herunterholen. Auf dem Gipfel des Fjälls steht eine offene Wildnishütte. Zum Park fahren keine öffentlichen Verkehrsmittel.' },
-    { title: 'Wo Sie das Polarlicht beobachten', body: 'Ruka empfiehlt den Juhannuskallio, den Sie mit dem Auto erreichen, sowie das Gebiet um Valtavaara und Konttainen. Von August bis November kann das Polarlicht an See- und Teichufern rund um Kuusamo doppelt zu sehen sein, am Himmel und auf dem Wasser.' },
-    { title: 'Im Sommer Bikepark und Mitternachtssonne', body: 'Vier Lifte bedienen den Ruka Bike Park, und in der Gegend gibt es 300 km Wanderwege und 180 km Mountainbike-Strecken. In Kuusamo dauert die Mitternachtssonne von Mitte Juni bis Monatsende.' },
+    { title: 'Wo Sie das Polarlicht beobachten', body: 'Das Skigebiet empfiehlt den Juhannuskallio, den Sie mit dem Auto erreichen, sowie das Gebiet um Valtavaara und Konttainen. Von August bis November können Sie das Polarlicht an See- und Teichufern rund um Kuusamo gleich doppelt sehen, am Himmel und auf dem Wasser.' },
+    { title: 'Bikepark und Mitternachtssonne im Sommer', body: 'Vier Lifte bedienen den Ruka Bike Park, und in der Gegend gibt es 300 km Wanderwege und 180 km Mountainbike-Strecken. In Kuusamo dauert die Mitternachtssonne von Mitte Juni bis Monatsende.' },
   ],
-  whenToGo: `Die Skisaison läuft vom 2. Oktober 2026 bis zum 2. Mai 2027; von Dezember bis Mitte April gibt es freitags Nachtskifahren von 19 bis 23 Uhr.
-Polarlichter brauchen dunkle Nächte, also Herbst bis Vorfrühling; von August bis November können sie sich an Seeufern im offenen Wasser spiegeln.
-Auf dem Karhunkierros wird von Ende Mai bis Oktober gewandert; Juli und September (mit Herbstfärbung) sind die meistbesuchten Monate.`,
-  howToGet: `Fliegen Sie nach Kuusamo (KAO): Finnair fliegt ganzjährig ab Helsinki (Flugzeit etwa eine Stunde), und im Winter 2026/27 gibt es 9 Direktflüge aus 8 europäischen Städten. Vom Flughafen nach Ruka sind es 30 Minuten mit dem Auto.
-Der Flughafenbus wartet auf jeden Linienflug. Reservieren Sie einen Platz im Voraus, spätestens 24 Stunden vorher; ohne Reservierung fahren Sie nur mit, wenn Platz frei ist.
-Mit der Bahn nehmen Sie den Nachtzug von Helsinki nach Kemijärvi und den Anschlussbus nach Ruka. Mit dem Auto sind es ab Helsinki etwas über 800 km auf der Staatsstraße 5.`,
+  whenToGo: `Die Skisaison läuft vom 2. Oktober 2026 bis zum 2. Mai 2027. Von Dezember bis Mitte April gibt es freitags Nachtskifahren von 19 bis 23 Uhr.\nPolarlichter brauchen dunkle Nächte, kommen Sie also zwischen Herbst und Vorfrühling. Von August bis November können sie sich im offenen Wasser der Seen spiegeln.\nAuf dem Karhunkierros wird von Ende Mai bis Oktober gewandert. Am meisten los ist im Juli und, wegen der Herbstfarben, im September.`,
+  howToGet: `Fliegen Sie nach Kuusamo (KAO). Finnair fliegt das ganze Jahr ab Helsinki, die Flugzeit beträgt etwa eine Stunde, und im Winter 2026/27 gibt es 9 Direktflüge aus 8 europäischen Städten. Vom Flughafen nach Ruka sind es 30 Minuten mit dem Auto.\nDer Flughafenbus wartet auf jeden Linienflug. Reservieren Sie einen Platz im Voraus, spätestens 24 Stunden vorher. Ohne Reservierung fahren Sie nur mit, wenn Platz frei ist.\nMit der Bahn nehmen Sie den Nachtzug von Helsinki nach Kemijärvi und den Anschlussbus nach Ruka. Mit dem Auto sind es ab Helsinki etwas über 800 km auf der Staatsstraße 5.`,
   stayTypes: [
-    'Apartments im autofreien Dorf, direkt bei den Liften. Jedes Apartment im Ski-Inn RukaVillage hat eine Sauna und einen Trockenschrank für die Skiausrüstung.',
+    'Apartments im autofreien Dorf, direkt neben den Liften. Jedes Apartment im Ski-Inn RukaVillage hat eine Sauna und einen Trockenschrank für die Skiausrüstung.',
     'Hotels am Fjäll, vom Berghotel mit Ski-in/Ski-out bis zu Zimmern mit Blick auf den Juhannuskallio.',
     'Ferienhäuser rund um das Fjäll und an den Seen von Kuusamo.',
-    'Abseits der Pisten: ein Gutshaus am See sowie ein Hotel mit Wasserpark und Spa nahe der Stadt Kuusamo, 22 km entfernt.',
+    'Abseits der Pisten gibt es ein Gutshaus am See sowie ein Hotel mit Wasserpark und Spa nahe der Stadt Kuusamo, 22 km entfernt.',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: 'Zwei Fjälldörfer in Ostlappland, 25 km voneinander entfernt.' },
@@ -201,8 +195,8 @@ Mit der Bahn nehmen Sie den Nachtzug von Helsinki nach Kemijärvi und den Anschl
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Ein Berghotel im Dorf mit Ski-in/Ski-out und einem Nachtclub.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Apartments mitten im Dorf, alle mit Sauna und Trockenschrank, einige mit Whirlpool.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'In Gehweite der Lifte; die größeren Einheiten (46–81,5 m²) haben eine eigene Sauna.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Einige Zimmer blicken auf den Juhannuskallio; das Restaurant serviert Fisch aus dem See Kitka und Rentier.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'In Gehweite der Lifte. Die größeren Einheiten (46–81,5 m²) haben eine eigene Sauna.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Einige Zimmer blicken auf den Juhannuskallio. Das Restaurant serviert Fisch aus dem See Kitka und Rentier.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Hotelzimmer und Apartments im Ruka Valley, auf der Saarua-Seite des Fjälls.' },
       ],
     },
@@ -218,7 +212,7 @@ Mit der Bahn nehmen Sie den Nachtzug von Helsinki nach Kemijärvi und den Anschl
     { name: 'Alle Unterkünfte in Ruka', href: HOTEL_SEARCH_FOR('de').ruka, sid: 'destination_ruka_all_search', note: 'Stöbern Sie in Hotels und Apartments in Ruka bei Sembo.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ab Flughafen Kuusamo (KAO)', detail: 'Finnair ganzjährig ab Helsinki, etwa 1 Std.; im Winter 2026/27 außerdem 9 Direktflüge aus 8 europäischen Städten. 30 Min. mit dem Auto nach Ruka.' },
+    { mode: 'plane', label: 'Ab Flughafen Kuusamo (KAO)', detail: 'Finnair ganzjährig ab Helsinki, etwa 1 Std. Im Winter 2026/27 außerdem 9 Direktflüge aus 8 europäischen Städten. 30 Min. mit dem Auto nach Ruka.' },
     { mode: 'bus', label: 'Flughafenbus ins Dorf Ruka', detail: 'Wartet auf jeden Linienflug. Reservieren Sie einen Platz im Voraus, spätestens 24 Std. vorher.' },
     { mode: 'train', label: 'Nachtzug nach Kemijärvi', detail: 'Täglich ab Helsinki, mit Busanschluss nach Ruka, der bei Verspätung bis zu 60 Min. auf den Zug wartet.' },
     { mode: 'car', label: 'Mit dem Auto ab Helsinki', detail: 'Etwas über 800 km auf der Staatsstraße 5. Im Dorf parken Sie in der Tiefgarage.' },
@@ -236,9 +230,7 @@ Mit der Bahn nehmen Sie den Nachtzug von Helsinki nach Kemijärvi und den Anschl
 
 const ja: DestinationBody = {
   tagline: 'ラップランドのすぐ南、クーサモ。41本のコースのふもとに車の入らない村があり、Oulanka国立公園までは30 kmです。',
-  description: `ルカは、北ポフヤンマー県コイリスマー地方のクーサモにある、フェル（山）とスキーのリゾートです。行政区分上のラップランドのすぐ外側にありますが、雪の条件は変わらず、10月下旬から5月中旬まで、年間約200日は地面が雪に覆われています。
-
-コースは41本、リフトは22基あり、今シーズンは2026年10月2日から2027年5月2日まで営業します。ルカの村はゲレンデのふもとにあり、車の乗り入れがない中心部に、観光客向けのベッドが1,000床以上、15軒のレストラン、地下駐車場がそろっています。この地域の宿の多くはホテルではなく、ホリデーアパートメントとコテージで、クーサモには約7,500軒あります。`,
+  description: `ルカは、北ポフヤンマー県コイリスマー地方のクーサモにある、フェル（山）とスキーのリゾートです。行政区分上のラップランドのすぐ外側にありますが、雪の多さは変わりません。10月下旬から5月中旬まで、年間約200日は地面が雪に覆われています。\n\nゲレンデは41本、リフトは22基で、今シーズンは2026年10月2日から2027年5月2日まで営業します。ルカ村はゲレンデの麓にあります。車の入らない中心部に、旅行者用のベッドが1,000以上、レストランが15軒、地下駐車場があります。この地域の宿の多くはホテルではなく、ホリデーアパートメントとコテージです。クーサモには約7,500軒あります。`,
   facts: [
     { label: 'コースとリフト', value: '41本・22基' },
     { label: '山頂の標高', value: '492 m' },
@@ -247,23 +239,19 @@ const ja: DestinationBody = {
   ],
   highlights: [
     { title: 'ゲレンデのふもとの、車の入らない村', body: '車は320台収容の地下駐車場に置きます。SkiBus、空港バス、トレイルバスは村の南端の転回場に停まり、Village-2-Valleyゴンドラが村からRuka Valleyまで運行しています。' },
-    { title: 'Karhunkierros（81 km）', body: 'フィンランドで最も人気のあるハイキングトレイルで、東ルカのSaaruaが起点と終点です。Saaruaの駐車場は無料です。トレイルはOulanka国立公園を通り、歩けるのは5月下旬から10月まで。冬のトレイルは安全に利用できません。' },
+    { title: 'Karhunkierros（81 km）', body: 'フィンランドで最も人気のあるハイキングトレイルで、東ルカのSaaruaが起点と終点です。Saaruaの駐車場は無料です。トレイルはOulanka国立公園を通り、歩けるのは5月下旬から10月までです。冬のトレイルは安全に利用できません。' },
     { title: 'Oulanka国立公園', body: '1956年に設立され、面積は286 km²、ルカから30 km。2024年の来訪数は187,400回で、クーサモ周辺の国立公園で最も多くの人が訪れています。' },
     { title: 'Riisitunturiと樹氷', body: 'Riisitunturi国立公園はルカから30kmです。トウヒの木には10月から雪と霧氷がつき始め、1月から3月まで木々が真っ白に覆われることもあります。暖かい日や風の強い日には、雪が一気に落ちることもあります。山頂には誰でも使える無人小屋があります。公園へ行く公共交通機関はありません。' },
-    { title: 'オーロラを見る場所', body: 'リゾートが挙げているのは、車で行けるJuhannuskallioと、ValtavaaraとKonttainenのエリアです。8月から11月には、クーサモ周辺の湖や池のほとりで、空と水面の二か所にオーロラが現れることがあります。' },
-    { title: '夏のバイクパークと白夜', body: 'Ruka Bike Parkには四基のリフトがあり、エリアには300 kmのハイキングルートと180 kmのマウンテンバイクルートがあります。クーサモの白夜は6月中旬から月末まで続きます。' },
+    { title: 'オーロラを見る場所', body: 'リゾートがすすめているのは、車で行けるJuhannuskallioと、ValtavaaraとKonttainenのエリアです。8月から11月には、クーサモ周辺の湖や池のほとりで、空と水面の両方にオーロラが見られることがあります。' },
+    { title: '夏はマウンテンバイクパークと白夜', body: 'Ruka Bike Parkには四基のリフトがあり、エリアには300 kmのハイキングルートと180 kmのマウンテンバイクルートがあります。クーサモの白夜は6月中旬から月末まで続きます。' },
   ],
-  whenToGo: `スキーシーズンは2026年10月2日から2027年5月2日まで。12月から4月中旬までは、毎週金曜日の午後7時〜11時にナイタースキーができます。
-オーロラには暗い夜が必要なので、見られるのは秋から早春です。8月〜11月は、湖岸で凍っていない水面にオーロラが映ることがあります。
-Karhunkierrosを歩けるのは5月下旬から10月まで。最も混み合うのは7月と、紅葉の9月です。`,
-  howToGet: `飛行機でクーサモ（KAO）へ。ヘルシンキからフィンエアーが通年運航しており所要約1時間、2026〜27年の冬はヨーロッパの8都市から9便の直行便もあります。空港からルカまでは車で30分です。
-空港バスは定期便ごとに到着を待って発車します。座席は事前に、遅くとも24時間前までに予約してください。予約がない場合は、空席があるときだけ乗車できます。
-鉄道なら、ヘルシンキからケミヤルヴィ行きの夜行列車に乗り、接続バスでルカへ。車ならヘルシンキから国道5号線で800 km強です。`,
+  whenToGo: `スキーシーズンは2026年10月2日から2027年5月2日までです。12月から4月中旬までは、毎週金曜日の19時から23時にナイタースキーができます。\nオーロラには暗い夜が必要なので、秋から早春のあいだにお越しください。8月から11月は、凍っていない湖の水面に映ることがあります。\nKarhunkierrosを歩けるのは5月下旬から10月までです。最も混むのは7月と、紅葉の9月です。`,
+  howToGet: `飛行機でクーサモ（KAO）へ。ヘルシンキからフィンエアー（Finnair）が通年運航していて、所要約1時間です。2026〜27年の冬はヨーロッパの8都市から9便の直行便もあります。空港からルカまでは車で30分です。\n空港バスはすべての定期便の到着を待って発車します。座席は遅くとも24時間前までに予約してください。予約がない場合は、空席があるときだけ乗れます。\n鉄道なら、ヘルシンキからケミヤルヴィ行きの夜行列車に乗り、接続バスでルカへ向かいます。車なら、ヘルシンキから国道5号線で800 kmあまりです。`,
   stayTypes: [
-    '車の入らない村のアパートメント。リフトまですぐです。Ski-Inn RukaVillageのアパートメントには、すべてサウナとスキー用品の乾燥キャビネットがあります。',
+    '車の入らない村の、リフトのすぐ横にあるアパートメントです。Ski-Inn RukaVillageのアパートメントには、すべてサウナとスキー用品の乾燥キャビネットがあります。',
     '山のホテル。スキーイン・スキーアウトのマウンテンホテルから、Juhannuskallioを望む客室まで。',
     '山の周りやクーサモの湖畔に建つホリデーコテージ。',
-    'ゲレンデから離れた宿：湖畔のマナーハウスと、22 km離れたクーサモ市街近くのウォーターパーク・スパホテル。',
+    'ゲレンデから離れたところには、湖畔のマナーハウスのほか、22 km離れたクーサモ市街の近くにウォーターパークとスパのあるホテルもあります。',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: '東ラップランドにある、25 km離れた二つのフェルの村。' },
@@ -276,8 +264,8 @@ Karhunkierrosを歩けるのは5月下旬から10月まで。最も混み合う�
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: '村にあるマウンテンホテル。スキーイン・スキーアウトで、ナイトクラブもあります。' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: '村の中心にあるアパートメント。全室にサウナと乾燥キャビネットがあり、一部にはジャクージも付いています。' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'リフトまで徒歩圏内。広めのユニット（46〜81.5 m²）には専用サウナがあります。' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: '一部の客室からJuhannuskallioが見えます。レストランではKitka湖の魚とトナカイの料理を出しています。' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'リフトまで徒歩圏内です。広めの部屋（46〜81.5 m²）には専用サウナがあります。' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: '一部の客室からJuhannuskallioが見えます。レストランではトナカイとKitka湖の魚の料理を出しています。' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: '山のSaarua側、Ruka Valleyにあるホテル客室とアパートメント。' },
       ],
     },
@@ -293,7 +281,7 @@ Karhunkierrosを歩けるのは5月下旬から10月まで。最も混み合う�
     { name: 'ルカのすべての宿泊施設', href: HOTEL_SEARCH_FOR('ja').ruka, sid: 'destination_ruka_all_search', note: 'Trip.comでルカのホテルとアパートメントを閲覧できます。' },
   ],
   transport: [
-    { mode: 'plane', label: 'クーサモ空港（KAO）から', detail: 'ヘルシンキからフィンエアーが通年運航、約1時間。2026〜27年の冬はヨーロッパの8都市から9便の直行便もあります。ルカまで車で30分。' },
+    { mode: 'plane', label: 'クーサモ空港（KAO）から', detail: 'ヘルシンキからフィンエアー（Finnair）が通年運航、約1時間。2026〜27年の冬はヨーロッパの8都市から9便の直行便もあります。ルカまで車で30分。' },
     { mode: 'bus', label: 'ルカの村への空港バス', detail: '定期便すべてに接続します。座席は事前に、遅くとも24時間前までに予約してください。' },
     { mode: 'train', label: 'ケミヤルヴィ行きの夜行列車', detail: 'ヘルシンキから毎日運行。ルカ行きの接続バスは、列車が遅れた場合に最大60分待ちます。' },
     { mode: 'car', label: 'ヘルシンキから車で', detail: '国道5号線で800 km強。村では地下駐車場に車を置きます。' },
@@ -311,9 +299,7 @@ Karhunkierrosを歩けるのは5月下旬から10月まで。最も混み合う�
 
 const sv: DestinationBody = {
   tagline: 'En bilfri by vid foten av 41 backar i Kuusamo, strax söder om finska Lappland, med Oulanka nationalpark 30 km bort.',
-  description: `Ruka är en fjäll- och skidort i Kuusamo, i regionen Koillismaa i Norra Österbotten. Orten ligger strax utanför finska Lappland i administrativ mening, men snön är densamma: marken är vit omkring 200 dagar om året, från slutet av oktober till mitten av maj.
-
-Skidorten har 41 backar och 22 liftar, och den här säsongen pågår från den 2 oktober 2026 till den 2 maj 2027. Ruka by ligger vid foten av backarna: en bilfri bykärna med över 1 000 gästbäddar, 15 restauranger och ett underjordiskt parkeringsgarage. Det mesta av boendet i området är semesterlägenheter och stugor snarare än hotell: i Kuusamo finns det omkring 7 500 sådana.`,
+  description: `Ruka är en fjäll- och skidort i Kuusamo, i regionen Koillismaa i Norra Österbotten. Orten ligger strax utanför det administrativa Lappland, men snön är densamma. Marken är vit omkring 200 dagar om året, från slutet av oktober till mitten av maj.\n\nSkidorten har 41 backar och 22 liftar, och den här säsongen pågår från den 2 oktober 2026 till den 2 maj 2027. Ruka by ligger vid foten av backarna. Det är ett bilfritt centrum med över 1 000 gästbäddar, 15 restauranger och ett underjordiskt parkeringsgarage. Det mesta av boendet i området är semesterlägenheter och stugor snarare än hotell. I Kuusamo finns det omkring 7 500 sådana.`,
   facts: [
     { label: 'Backar och liftar', value: '41 · 22' },
     { label: 'Fjälltoppen', value: '492 m' },
@@ -322,23 +308,19 @@ Skidorten har 41 backar och 22 liftar, och den här säsongen pågår från den 
   ],
   highlights: [
     { title: 'En bilfri by vid backarna', body: 'Bilarna står i det underjordiska parkeringsgaraget med plats för 320 bilar. SkiBus, flygbussen och bussen till vandringsleden Karhunkierros stannar vid vändplanen i byns södra kant, och gondolen Village-2-Valley går från byn till Ruka Valley.' },
-    { title: 'Karhunkierros, 81 km', body: 'Finlands populäraste vandringsled börjar och slutar i Saarua i östra Ruka, där parkeringen är gratis. Leden går genom Oulanka nationalpark och vandras från slutet av maj till oktober; på vintern är leden inte säker att använda.' },
+    { title: 'Karhunkierros, 81 km', body: 'Finlands populäraste vandringsled börjar och slutar i Saarua i östra Ruka, där parkeringen är gratis. Leden går genom Oulanka nationalpark och vandras från slutet av maj till oktober. På vintern är leden inte säker att använda.' },
     { title: 'Oulanka nationalpark', body: 'Grundad 1956, 286 km² och 30 km från Ruka. Med 187 400 besök 2024 är det den mest besökta nationalparken runt Kuusamo.' },
     { title: 'Riisitunturi och de snötyngda granarna', body: 'Riisitunturi nationalpark ligger 30 km från Ruka. I oktober börjar snö och rimfrost byggas upp på granarna, och från januari till mars kan träden vara helt täckta. Milt eller blåsigt väder kan få snön att falla av snabbt. På fjälltoppen står en öppen vildmarksstuga. Det går ingen kollektivtrafik till parken.' },
-    { title: 'Här ser du norrskenet', body: 'Skidorten tipsar själv om Juhannuskallio, dit du kan köra bil, och om området kring Valtavaara och Konttainen. Från augusti till november kan du vid sjöar och tjärnar runt Kuusamo se norrskenet dubbelt, på himlen och i vattnet.' },
+    { title: 'Här ser du norrskenet', body: 'Skidorten rekommenderar Juhannuskallio, dit du kan köra bil, och området kring Valtavaara och Konttainen. Från augusti till november kan du vid sjöar och tjärnar runt Kuusamo se norrskenet dubbelt, på himlen och i vattnet.' },
     { title: 'Cykelpark och midnattssol på sommaren', body: 'Fyra liftar går till Ruka Bike Park, och området har 300 km vandringsleder och 180 km mountainbikeleder. I Kuusamo varar midnattssolen från mitten av juni till slutet av månaden.' },
   ],
-  whenToGo: `Skidsäsongen pågår från den 2 oktober 2026 till den 2 maj 2027, med kvällsåkning på fredagar kl. 19.00–23.00 från december till mitten av april.
-Norrskenet kräver mörka nätter, alltså från hösten till tidig vår; från augusti till november kan det speglas i det öppna vattnet vid sjöstränderna.
-Karhunkierros vandras från slutet av maj till oktober; juli och september, med höstfärgerna, är de mest besökta månaderna.`,
-  howToGet: `Flyg till Kuusamo (KAO): Finnair flyger från Helsingfors året runt på ungefär en timme, och vintern 2026–27 finns det 9 direktflyg från 8 europeiska städer. Från flygplatsen till Ruka är det 30 minuter med bil.
-Flygbussen väntar in varje reguljärt flyg. Boka plats i förväg, senast 24 timmar före resan; utan bokning kommer du bara med om det finns plats.
-Med tåg tar du nattåget från Helsingfors till Kemijärvi och anslutningsbussen till Ruka. Med bil är det drygt 800 km från Helsingfors längs riksväg 5.`,
+  whenToGo: `Skidsäsongen pågår från den 2 oktober 2026 till den 2 maj 2027, med kvällsåkning på fredagar kl. 19–23 från december till mitten av april.\nNorrskenet kräver mörka nätter, så kom mellan hösten och den tidiga våren. Från augusti till november kan det speglas i sjöarnas öppna vatten.\nKarhunkierros vandras från slutet av maj till oktober. Flest vandrare är det i juli och, tack vare höstfärgerna, i september.`,
+  howToGet: `Flyg till Kuusamo (KAO). Finnair flyger från Helsingfors året runt på ungefär en timme, och vintern 2026–27 finns det 9 direktflyg från 8 europeiska städer. Från flygplatsen till Ruka är det 30 minuter med bil.\nFlygbussen väntar in varje reguljärt flyg. Boka plats i förväg, senast 24 timmar innan. Utan bokning kommer du bara med om det finns plats.\nMed tåg tar du nattåget från Helsingfors till Kemijärvi och anslutningsbussen till Ruka. Med bil är det drygt 800 km från Helsingfors längs riksväg 5.`,
   stayTypes: [
     'Lägenheter i den bilfria byn, alldeles intill liftarna. Varje lägenhet på Ski-Inn RukaVillage har bastu och torkskåp för skidutrustningen.',
     'Hotell på fjället, från ett fjällhotell med ski in/ski out till rum med utsikt mot Juhannuskallio.',
     'Semesterstugor runt fjället och vid Kuusamos sjöar.',
-    'En bit från backarna: en herrgård vid en sjö, och ett hotell med äventyrsbad och spa strax utanför Kuusamo centrum, 22 km bort.',
+    'En bit från backarna ligger en herrgård vid en sjö och ett hotell med äventyrsbad och spa nära Kuusamo centrum, 22 km bort.',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: 'Två fjällbyar i östra finska Lappland, 25 km från varandra.' },
@@ -351,8 +333,8 @@ Med tåg tar du nattåget från Helsingfors till Kemijärvi och anslutningsbusse
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Fjällhotell i byn med ski in/ski out och nattklubb.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Lägenheter mitt i byn, alla med bastu och torkskåp, några med bubbelpool.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Gångavstånd till liftarna; de större enheterna (46–81,5 m²) har egen bastu.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'En del rum har utsikt mot Juhannuskallio; restaurangen serverar fisk från sjön Kitka och renkött.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'På gångavstånd från liftarna. De större (46–81,5 m²) har egen bastu.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'En del rum har utsikt mot Juhannuskallio. Restaurangen serverar fisk från sjön Kitka och renkött.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Hotellrum och lägenheter i Ruka Valley, på fjällets Saarua-sida.' },
       ],
     },
@@ -368,7 +350,7 @@ Med tåg tar du nattåget från Helsingfors till Kemijärvi och anslutningsbusse
     { name: 'Alla boenden i Ruka', href: HOTEL_SEARCH_FOR('sv').ruka, sid: 'destination_ruka_all_search', note: 'Bläddra bland hotell och lägenheter i Ruka på Sembo.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Från Kuusamo flygplats (KAO)', detail: 'Finnair från Helsingfors året runt, ca 1 h; vintern 2026–27 dessutom 9 direktflyg från 8 europeiska städer. 30 min med bil till Ruka.' },
+    { mode: 'plane', label: 'Från Kuusamo flygplats (KAO)', detail: 'Finnair från Helsingfors året runt, ungefär 1 h. Vintern 2026–27 dessutom 9 direktflyg från 8 europeiska städer. 30 min med bil till Ruka.' },
     { mode: 'bus', label: 'Flygbussen till Ruka by', detail: 'Väntar in varje reguljärt flyg. Boka plats i förväg, senast 24 h före.' },
     { mode: 'train', label: 'Nattåg till Kemijärvi', detail: 'Varje dag från Helsingfors, med bussanslutning till Ruka som väntar upp till 60 min på ett försenat tåg.' },
     { mode: 'car', label: 'Med bil från Helsingfors', detail: 'Drygt 800 km längs riksväg 5. I byn parkerar du i det underjordiska garaget.' },
@@ -386,9 +368,7 @@ Med tåg tar du nattåget från Helsingfors till Kemijärvi och anslutningsbusse
 
 const es: DestinationBody = {
   tagline: 'Un pueblo sin coches al pie de 41 pistas en Kuusamo, justo al sur de Laponia, con el Parque Nacional de Oulanka a 30 km.',
-  description: `Ruka es un fjäll y una estación de esquí en Kuusamo, en la región de Koillismaa, en Ostrobotnia del Norte. Queda justo fuera de la Laponia administrativa, pero la nieve es la misma: el suelo está blanco unos 200 días al año, de finales de octubre a mediados de mayo.
-
-La estación tiene 41 pistas y 22 remontes, y esta temporada va del 2 de octubre de 2026 al 2 de mayo de 2027. El pueblo de Ruka está al pie de las pistas: un centro sin coches con más de 1.000 camas turísticas, 15 restaurantes y un aparcamiento subterráneo. La mayor parte del alojamiento de la zona no son hoteles, sino apartamentos y cabañas de vacaciones: en Kuusamo hay unos 7.500.`,
+  description: `Ruka es un fjäll y una estación de esquí en Kuusamo, en la región de Koillismaa, en Ostrobotnia del Norte. Queda justo fuera de la Laponia administrativa, pero la nieve es la misma. El suelo está blanco unos 200 días al año, de finales de octubre a mediados de mayo.\n\nLa estación tiene 41 pistas y 22 remontes, y esta temporada va del 2 de octubre de 2026 al 2 de mayo de 2027. El pueblo de Ruka está al pie de las pistas. Es un centro sin coches con más de 1.000 camas turísticas, 15 restaurantes y un aparcamiento subterráneo. La mayor parte del alojamiento de la zona son apartamentos y cabañas de vacaciones, no hoteles. En Kuusamo hay unos 7.500 alojamientos de este tipo.`,
   facts: [
     { label: 'Pistas y remontes', value: '41 · 22' },
     { label: 'Cima del fjäll', value: '492 m' },
@@ -397,23 +377,19 @@ La estación tiene 41 pistas y 22 remontes, y esta temporada va del 2 de octubre
   ],
   highlights: [
     { title: 'Un pueblo sin coches junto a las pistas', body: 'Los coches se quedan en el aparcamiento subterráneo de 320 plazas. El SkiBus, el autobús del aeropuerto y el autobús de la ruta de senderismo paran en la zona de giro del extremo sur del pueblo, y la telecabina Village-2-Valley une el pueblo con Ruka Valley.' },
-    { title: 'Karhunkierros, 81 km', body: 'La ruta de senderismo más popular de Finlandia empieza y termina en Saarua, en el este de Ruka, donde el aparcamiento es gratuito. Atraviesa el Parque Nacional de Oulanka y se recorre de finales de mayo a octubre; en invierno la ruta no es segura.' },
+    { title: 'Karhunkierros, 81 km', body: 'La ruta de senderismo más popular de Finlandia empieza y termina en Saarua, en el este de Ruka, donde el aparcamiento es gratuito. Atraviesa el Parque Nacional de Oulanka y se recorre de finales de mayo a octubre. En invierno la ruta no es segura.' },
     { title: 'Parque Nacional de Oulanka', body: 'Fundado en 1956, tiene 286 km² y está a 30 km de Ruka. Con 187.400 visitas en 2024, es el parque nacional más concurrido de los alrededores de Kuusamo.' },
     { title: 'Riisitunturi y los abetos cargados de nieve', body: 'El Parque Nacional de Riisitunturi está a 30 km de Ruka. La nieve y la escarcha empiezan a acumularse en los abetos en octubre, y los árboles pueden seguir cubiertos de enero a marzo. El tiempo suave o ventoso puede hacer caer esa nieve enseguida. En la cima del fjäll hay un refugio libre. Al parque no llega el transporte público.' },
-    { title: 'Dónde ver la aurora boreal', body: 'La estación recomienda Juhannuskallio, al que se llega en coche, y la zona de Valtavaara y Konttainen. De agosto a noviembre, en las orillas de los lagos y estanques de Kuusamo la aurora puede verse dos veces, en el cielo y en el agua.' },
+    { title: 'Dónde ver la aurora boreal', body: 'La estación recomienda Juhannuskallio, al que se llega en coche, y la zona de Valtavaara y Konttainen. De agosto a noviembre, en las orillas de los lagos y estanques de los alrededores de Kuusamo, las auroras boreales pueden verse dos veces, en el cielo y en el agua.' },
     { title: 'Bike park y sol de medianoche en verano', body: 'Cuatro remontes dan servicio al Ruka Bike Park, y la zona tiene 300 km de rutas de senderismo y 180 km de rutas de bicicleta de montaña. En Kuusamo, el sol de medianoche dura de mediados de junio a finales de mes.' },
   ],
-  whenToGo: `La temporada de esquí va del 2 de octubre de 2026 al 2 de mayo de 2027, con esquí nocturno los viernes de 19:00 a 23:00 entre diciembre y mediados de abril.
-La aurora boreal necesita noches oscuras, así que la época va del otoño a principios de la primavera; de agosto a noviembre, en las orillas de los lagos puede reflejarse en el agua aún sin helar.
-El Karhunkierros se recorre de finales de mayo a octubre; julio y septiembre, este último con los colores del otoño, son los meses con más senderistas.`,
-  howToGet: `Vuele a Kuusamo (KAO): Finnair vuela desde Helsinki todo el año en aproximadamente una hora, y en el invierno 2026–27 hay 9 vuelos directos desde 8 ciudades europeas. Ruka está a 30 minutos en coche del aeropuerto.
-El autobús del aeropuerto espera a todos los vuelos regulares. Reserve plaza con antelación, como muy tarde 24 horas antes; sin reserva, solo podrá subir si hay sitio.
-Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús de conexión a Ruka. En coche son algo más de 800 km desde Helsinki por la carretera 5.`,
+  whenToGo: `La temporada de esquí va del 2 de octubre de 2026 al 2 de mayo de 2027, con esquí nocturno los viernes de 19 a 23 h entre diciembre y mediados de abril.\nLas auroras boreales necesitan noches oscuras, así que venga entre el otoño y el principio de la primavera. De agosto a noviembre pueden reflejarse en el agua sin helar de los lagos.\nEl Karhunkierros se recorre de finales de mayo a octubre. Los meses con más gente son julio y, por los colores del otoño, septiembre.`,
+  howToGet: `Vuele a Kuusamo (KAO). Finnair vuela desde Helsinki todo el año en aproximadamente una hora, y en el invierno 2026–27 hay 9 vuelos directos desde 8 ciudades europeas. Ruka está a 30 minutos en coche del aeropuerto.\nEl autobús del aeropuerto espera a todos los vuelos regulares. Reserve plaza con antelación, como muy tarde 24 horas antes. Sin reserva, solo podrá subir si hay sitio.\nSi viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús de conexión a Ruka. En coche son algo más de 800 km desde Helsinki por la carretera 5.`,
   stayTypes: [
-    'Apartamentos en el pueblo sin coches, a unos pasos de los remontes. Todos los apartamentos de Ski-Inn RukaVillage tienen sauna y armario de secado para el equipo de esquí.',
+    'Apartamentos en el pueblo sin coches, justo al lado de los remontes. Todos los apartamentos de Ski-Inn RukaVillage tienen sauna y armario de secado para el equipo de esquí.',
     'Hoteles en el fjäll, desde un hotel de montaña a pie de pista hasta habitaciones con vistas a Juhannuskallio.',
     'Cabañas de vacaciones alrededor del fjäll y a orillas de los lagos de Kuusamo.',
-    'Lejos de las pistas: una casa señorial junto a un lago y un hotel con parque acuático y spa en la localidad de Kuusamo, a 22 km.',
+    'Lejos de las pistas hay una casa señorial junto a un lago y un hotel con parque acuático y spa cerca de la ciudad de Kuusamo, a 22 km.',
   ],
   siblings: [
     { name: 'Pyhä y Luosto', href: '/destinations/pyha-luosto', blurb: 'Dos pueblos de fjäll en el este de Laponia, a 25 km uno del otro.' },
@@ -427,7 +403,7 @@ Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús 
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Hotel de montaña en el pueblo, con acceso directo a las pistas y discoteca.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Apartamentos en pleno centro del pueblo, todos con sauna y armario de secado, algunos con jacuzzi.' },
         { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'A poca distancia a pie de los remontes. Los alojamientos más grandes (46–81,5 m²) tienen sauna privada.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Algunas habitaciones tienen vistas a Juhannuskallio; el restaurante sirve pescado del lago Kitka y carne de reno.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Algunas habitaciones tienen vistas a Juhannuskallio. El restaurante sirve reno y pescado del lago Kitka.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Habitaciones de hotel y apartamentos en Ruka Valley, en la vertiente del fjäll que da a Saarua.' },
       ],
     },
@@ -443,7 +419,7 @@ Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús 
     { name: 'Todos los alojamientos de Ruka', href: HOTEL_SEARCH_FOR('es').ruka, sid: 'destination_ruka_all_search', note: 'Consulte los hoteles y apartamentos de Ruka en Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Desde el aeropuerto de Kuusamo (KAO)', detail: 'Finnair desde Helsinki todo el año, aprox. 1 h; en el invierno 2026–27, también 9 vuelos directos desde 8 ciudades europeas. 30 min en coche hasta Ruka.' },
+    { mode: 'plane', label: 'Desde el aeropuerto de Kuusamo (KAO)', detail: 'Finnair desde Helsinki todo el año, aprox. 1 h. En el invierno 2026–27, también 9 vuelos directos desde 8 ciudades europeas. 30 min en coche hasta Ruka.' },
     { mode: 'bus', label: 'Autobús del aeropuerto al pueblo de Ruka', detail: 'Espera a todos los vuelos regulares. Reserve plaza con antelación, como muy tarde 24 h antes.' },
     { mode: 'train', label: 'Tren nocturno a Kemijärvi', detail: 'Diario desde Helsinki, con autobús de conexión a Ruka que espera hasta 60 min si el tren llega con retraso.' },
     { mode: 'car', label: 'En coche desde Helsinki', detail: 'Algo más de 800 km por la carretera 5. En el pueblo, deje el coche en el aparcamiento subterráneo.' },
@@ -461,9 +437,7 @@ Si viaja en tren, tome el nocturno de Helsinki a Kemijärvi y allí el autobús 
 
 const ptBR: DestinationBody = {
   tagline: 'Um vilarejo sem carros ao pé de 41 pistas em Kuusamo, logo ao sul da Lapônia, com o Parque Nacional Oulanka a 30 km.',
-  description: `Ruka é um fjäll com estação de esqui em Kuusamo, na região de Koillismaa, na Ostrobótnia do Norte. Fica logo fora da Lapônia administrativa, mas a neve é a mesma: o chão fica branco cerca de 200 dias por ano, do fim de outubro a meados de maio.
-
-A estação tem 41 pistas e 22 teleféricos, e esta temporada vai de 2 de outubro de 2026 a 2 de maio de 2027. O vilarejo de Ruka fica ao pé das pistas: um centro sem carros, com mais de 1.000 leitos para visitantes, 15 restaurantes e um estacionamento subterrâneo. A maior parte da hospedagem da região é formada por apartamentos de temporada e cabanas, e não por hotéis: Kuusamo tem cerca de 7.500 deles.`,
+  description: `Ruka é um fjäll com estação de esqui em Kuusamo, na região de Koillismaa, na Ostrobótnia do Norte. Fica logo fora dos limites administrativos da Lapônia, mas a neve é a mesma. O chão fica branco cerca de 200 dias por ano, do fim de outubro a meados de maio.\n\nA estação tem 41 pistas e 22 teleféricos, e esta temporada vai de 2 de outubro de 2026 a 2 de maio de 2027. O vilarejo de Ruka fica ao pé das pistas. É um centro sem carros, com mais de 1.000 leitos para visitantes, 15 restaurantes e um estacionamento subterrâneo. A maior parte da hospedagem da região são apartamentos e cabanas de temporada, não hotéis. Kuusamo tem cerca de 7.500 apartamentos e cabanas desse tipo.`,
   facts: [
     { label: 'Pistas e teleféricos', value: '41 · 22' },
     { label: 'Topo do fjäll', value: '492 m' },
@@ -472,23 +446,19 @@ A estação tem 41 pistas e 22 teleféricos, e esta temporada vai de 2 de outubr
   ],
   highlights: [
     { title: 'Um vilarejo sem carros junto às pistas', body: 'Os carros ficam no estacionamento subterrâneo, com 320 vagas. O SkiBus, o ônibus do aeroporto e o ônibus da trilha param no balão de retorno, na borda sul do vilarejo, e a gôndola Village-2-Valley liga o vilarejo a Ruka Valley.' },
-    { title: 'Karhunkierros, 81 km', body: 'A trilha de caminhada mais popular da Finlândia começa e termina em Saarua, no leste de Ruka, onde o estacionamento é gratuito. Ela atravessa o Parque Nacional Oulanka e é percorrida do fim de maio a outubro; no inverno, não é seguro usar a trilha.' },
+    { title: 'Karhunkierros, 81 km', body: 'A trilha de caminhada mais popular da Finlândia começa e termina em Saarua, no leste de Ruka, onde o estacionamento é gratuito. Ela atravessa o Parque Nacional de Oulanka e é percorrida do fim de maio a outubro. No inverno, não é seguro usar a trilha.' },
     { title: 'Parque Nacional Oulanka', body: 'Criado em 1956, tem 286 km² e fica a 30 km de Ruka. Com 187.400 visitas em 2024, é o mais visitado dos parques nacionais da região de Kuusamo.' },
     { title: 'Riisitunturi e a neve sobre os abetos', body: 'O Parque Nacional Riisitunturi fica a 30 km de Ruka. A neve e a geada começam a se acumular nos abetos em outubro, e as árvores podem ficar cobertas de janeiro a março. Tempo ameno ou com vento pode derrubar essa neve rapidamente. No topo do fjäll há um abrigo aberto para caminhantes. Não há transporte público até o parque.' },
-    { title: 'Onde ver a aurora boreal', body: 'A estação de esqui indica Juhannuskallio, aonde se chega de carro, e a área de Valtavaara e Konttainen. De agosto a novembro, nas margens dos lagos e lagoas de Kuusamo, a aurora pode aparecer duas vezes, no céu e na água.' },
+    { title: 'Onde ver a aurora boreal', body: 'A estação de esqui recomenda Juhannuskallio, aonde se chega de carro, e a área de Valtavaara e Konttainen. De agosto a novembro, nas margens dos lagos e lagoas ao redor de Kuusamo, dá para ver a aurora boreal duas vezes, no céu e na água.' },
     { title: 'Bike park e sol da meia-noite no verão', body: 'Quatro teleféricos atendem o Ruka Bike Park, e a região tem 300 km de trilhas de caminhada e 180 km de trilhas de mountain bike. Em Kuusamo, o sol da meia-noite dura de meados de junho ao fim do mês.' },
   ],
-  whenToGo: `A temporada de esqui vai de 2 de outubro de 2026 a 2 de maio de 2027, com esqui noturno às sextas-feiras, das 19h às 23h, de dezembro a meados de abril.
-A aurora boreal precisa de noites escuras, ou seja, do outono ao início da primavera; de agosto a novembro, ela pode se refletir na água ainda sem gelo, nas margens dos lagos.
-A Karhunkierros é percorrida do fim de maio a outubro; julho e setembro, com as cores de outono, são os meses mais movimentados.`,
-  howToGet: `Voe até Kuusamo (KAO): a Finnair voa de Helsinque o ano todo, em cerca de uma hora, e no inverno de 2026–27 há 9 voos diretos de 8 cidades europeias. Ruka fica a 30 minutos de carro do aeroporto.
-O ônibus do aeroporto espera todos os voos regulares. Reserve o lugar com pelo menos 24 horas de antecedência; sem reserva, você só embarca se houver vaga.
-De trem, pegue o trem noturno de Helsinque a Kemijärvi e o ônibus de conexão até Ruka. De carro, são pouco mais de 800 km a partir de Helsinque, pela rodovia 5.`,
+  whenToGo: `A temporada de esqui vai de 2 de outubro de 2026 a 2 de maio de 2027, com esqui noturno às sextas-feiras, das 19h às 23h, de dezembro a meados de abril.\nA aurora boreal só aparece em noites escuras, então venha entre o outono e o início da primavera. De agosto a novembro, ela pode se refletir na água sem gelo dos lagos.\nA Karhunkierros é percorrida do fim de maio a outubro. Os meses mais movimentados são julho e, pelas cores do outono, setembro.`,
+  howToGet: `Voe até Kuusamo (KAO). A Finnair voa de Helsinque o ano todo, em cerca de uma hora, e no inverno de 2026–27 há 9 voos diretos de 8 cidades europeias. Ruka fica a 30 minutos de carro do aeroporto.\nO ônibus do aeroporto espera todos os voos regulares. Reserve o lugar com antecedência, no máximo até 24 horas antes da viagem. Sem reserva, você só embarca se houver lugar.\nDe trem, pegue o trem noturno de Helsinque a Kemijärvi e o ônibus de conexão até Ruka. De carro, são pouco mais de 800 km de Helsinque pela rodovia 5.`,
   stayTypes: [
-    'Apartamentos no vilarejo sem carros, a poucos passos dos teleféricos. Todos os apartamentos do Ski-Inn RukaVillage têm sauna e armário de secagem para o equipamento de esqui.',
+    'Apartamentos no vilarejo sem carros, bem ao lado dos teleféricos. Todos os apartamentos do Ski-Inn RukaVillage têm sauna e armário de secagem para o equipamento de esqui.',
     'Hotéis no fjäll, de um hotel de montanha ao pé da pista a quartos com vista para Juhannuskallio.',
     'Cabanas de temporada ao redor do fjäll e à beira dos lagos de Kuusamo.',
-    'Longe das pistas: um solar à beira do lago e um hotel com parque aquático e spa perto da cidade de Kuusamo, a 22 km.',
+    'Longe das pistas há um casarão à beira do lago e um hotel com parque aquático e spa perto da cidade de Kuusamo, a 22 km.',
   ],
   siblings: [
     { name: 'Pyhä e Luosto', href: '/destinations/pyha-luosto', blurb: 'Dois vilarejos de fjäll na Lapônia Oriental, a 25 km um do outro.' },
@@ -501,8 +471,8 @@ De trem, pegue o trem noturno de Helsinque a Kemijärvi e o ônibus de conexão 
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Hotel de montanha no vilarejo, com acesso direto às pistas e uma casa noturna.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Apartamentos no meio do vilarejo, todos com sauna e armário de secagem, alguns com banheira de hidromassagem.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Dá para ir a pé até os teleféricos; as unidades maiores (46–81,5 m²) têm sauna privativa.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Alguns quartos têm vista para Juhannuskallio; o restaurante serve peixe do lago Kitka e carne de rena.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Dá para ir a pé até os teleféricos. As unidades maiores (46–81,5 m²) têm sauna privativa.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Alguns quartos têm vista para Juhannuskallio. O restaurante serve carne de rena e peixe do lago Kitka.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Quartos de hotel e apartamentos em Ruka Valley, no lado do fjäll onde fica Saarua.' },
       ],
     },
@@ -518,7 +488,7 @@ De trem, pegue o trem noturno de Helsinque a Kemijärvi e o ônibus de conexão 
     { name: 'Todas as hospedagens de Ruka', href: HOTEL_SEARCH_FOR('pt-BR').ruka, sid: 'destination_ruka_all_search', note: 'Veja os hotéis e apartamentos de Ruka no Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Do Aeroporto de Kuusamo (KAO)', detail: 'Finnair de Helsinque o ano todo, cerca de 1 h; no inverno de 2026–27, também 9 voos diretos de 8 cidades europeias. 30 min de carro até Ruka.' },
+    { mode: 'plane', label: 'Do Aeroporto de Kuusamo (KAO)', detail: 'Finnair de Helsinque o ano todo, cerca de 1 h. No inverno de 2026–27, também 9 voos diretos de 8 cidades europeias. 30 min de carro até Ruka.' },
     { mode: 'bus', label: 'Ônibus do aeroporto até o vilarejo de Ruka', detail: 'Espera todos os voos regulares. Reserve o lugar com pelo menos 24 h de antecedência.' },
     { mode: 'train', label: 'Trem noturno para Kemijärvi', detail: 'Diário a partir de Helsinque, com conexão de ônibus até Ruka que espera até 60 min se o trem atrasar.' },
     { mode: 'car', label: 'De carro a partir de Helsinque', detail: 'Pouco mais de 800 km pela rodovia 5. No vilarejo, o carro fica no estacionamento subterrâneo.' },
@@ -536,9 +506,7 @@ De trem, pegue o trem noturno de Helsinque a Kemijärvi e o ônibus de conexão 
 
 const ko: DestinationBody = {
   tagline: '라플란드 바로 남쪽, 쿠사모의 슬로프 41개 아래에 자리한 차 없는 마을. Oulanka 국립공원까지는 30km입니다.',
-  description: `루카는 북포흐얀마주 코일리스마 지방의 쿠사모에 있는 산이자 스키 리조트입니다. 행정구역상으로는 라플란드 바로 바깥이지만 눈은 다르지 않습니다. 10월 말부터 5월 중순까지, 한 해 약 200일 동안 땅이 하얗게 덮여 있습니다.
-
-리조트에는 슬로프 41개와 리프트 22기가 있으며, 이번 시즌은 2026년 10월 2일부터 2027년 5월 2일까지입니다. 루카 마을은 슬로프 바로 아래에 있습니다. 차가 다니지 않는 마을 중심에 여행객용 침대 1,000개 이상, 레스토랑 15곳, 지하 주차장이 있습니다. 이 지역 숙소는 대부분 호텔이 아니라 휴가용 아파트와 코티지이며, 쿠사모에는 이런 숙소가 약 7,500곳 있습니다.`,
+  description: `루카는 북포흐얀마주 코일리스마 지방의 쿠사모에 있는 산이자 스키 리조트입니다. 행정구역상으로는 라플란드 바로 바깥이지만 눈은 똑같이 많습니다. 10월 말부터 5월 중순까지, 한 해 약 200일 동안 땅이 하얗게 덮여 있습니다.\n\n리조트에는 슬로프 41개와 리프트 22기가 있으며, 이번 시즌은 2026년 10월 2일부터 2027년 5월 2일까지입니다. 루카 마을은 슬로프 바로 아래에 있습니다. 차가 다니지 않는 마을 중심에 여행객용 침대 1,000개 이상, 레스토랑 15곳, 지하 주차장이 있습니다. 이 지역 숙소는 대부분 호텔이 아니라 휴가용 아파트와 코티지입니다. 쿠사모에는 이런 숙소가 약 7,500곳 있습니다.`,
   facts: [
     { label: '슬로프와 리프트', value: '41 · 22' },
     { label: '산 정상', value: '492m' },
@@ -550,20 +518,16 @@ const ko: DestinationBody = {
     { title: 'Karhunkierros 트레일, 81km', body: '핀란드에서 가장 인기 있는 하이킹 트레일로, 루카 동쪽의 Saarua에서 시작하고 끝나며 그곳 주차는 무료입니다. 트레일은 Oulanka 국립공원을 지나고, 걷는 시기는 5월 말부터 10월까지입니다. 겨울에는 트레일이 안전하지 않습니다.' },
     { title: 'Oulanka 국립공원', body: '1956년에 지정되었고 면적은 286km², 루카에서 30km 거리입니다. 2024년 방문 횟수는 187,400회로, 쿠사모 주변 국립공원 가운데 가장 많습니다.' },
     { title: 'Riisitunturi와 눈 덮인 가문비나무', body: 'Riisitunturi 국립공원은 루카에서 30km 떨어져 있습니다. 10월부터 가문비나무에 눈과 상고대가 쌓이기 시작하고, 1월부터 3월까지 나무가 하얗게 덮여 있기도 합니다. 날씨가 포근하거나 바람이 불면 눈이 금세 떨어질 수 있습니다. 산 정상에는 누구나 이용할 수 있는 야생 오두막이 있습니다. 공원까지 가는 대중교통은 없습니다.' },
-    { title: '오로라는 어디서 볼까', body: '리조트가 꼽는 곳은 차로 갈 수 있는 Juhannuskallio, 그리고 Valtavaara와 Konttainen 일대입니다. 8월부터 11월까지는 쿠사모 주변의 호숫가와 연못가에서 오로라를 두 번 볼 수도 있습니다. 한 번은 하늘에서, 또 한 번은 물 위에서입니다.' },
-    { title: '여름의 바이크 파크와 백야', body: 'Ruka Bike Park에는 리프트 네 기가 운행되며, 이 지역에는 하이킹 코스 300km와 산악자전거 코스 180km가 있습니다. 쿠사모의 백야는 6월 중순부터 6월 말까지 이어집니다.' },
+    { title: '오로라는 어디서 볼까', body: '리조트가 추천하는 곳은 차로 갈 수 있는 Juhannuskallio, 그리고 Valtavaara와 Konttainen 일대입니다. 8월부터 11월까지는 쿠사모 주변의 호숫가와 연못가에서 하늘의 오로라와 물에 비친 오로라를 함께 볼 수도 있습니다.' },
+    { title: '여름에는 자전거 파크와 백야', body: 'Ruka Bike Park에는 리프트 네 기가 운행되며, 이 지역에는 하이킹 코스 300km와 산악자전거 코스 180km가 있습니다. 쿠사모의 백야는 6월 중순부터 6월 말까지 이어집니다.' },
   ],
-  whenToGo: `스키 시즌은 2026년 10월 2일부터 2027년 5월 2일까지이며, 12월부터 4월 중순까지는 매주 금요일 저녁 7시부터 밤 11시까지 야간 스키를 탈 수 있습니다.
-오로라는 어두운 밤이 있어야 보이므로 가을부터 이른 봄까지가 적기입니다. 8월부터 11월까지는 얼지 않은 호수 수면에 오로라가 비치기도 합니다.
-Karhunkierros 트레일은 5월 말부터 10월까지 걸을 수 있으며, 가장 붐비는 달은 7월과 단풍철인 9월입니다.`,
-  howToGet: `비행기로는 쿠사모 공항(KAO)으로 갑니다. 핀에어가 헬싱키에서 연중 운항하며 한 시간 정도 걸리고, 2026–27년 겨울에는 유럽 8개 도시에서 오는 직항편 9개 노선도 있습니다. 공항에서 루카까지는 차로 30분입니다.
-공항버스는 정기 항공편마다 도착을 기다립니다. 좌석은 늦어도 24시간 전까지 미리 예약하세요. 예약하지 않으면 자리가 남을 때만 탈 수 있습니다.
-기차로는 헬싱키에서 케미야르비까지 야간열차를 타고, 연결 버스로 루카까지 갑니다. 자동차로는 헬싱키에서 5번 국도를 따라 800km가 조금 넘습니다.`,
+  whenToGo: `스키 시즌은 2026년 10월 2일부터 2027년 5월 2일까지이며, 12월부터 4월 중순까지는 매주 금요일 19시부터 23시까지 야간 스키를 탈 수 있습니다.\n오로라는 어두운 밤이 있어야 보이므로 가을과 이른 봄 사이에 오세요. 8월부터 11월까지는 얼지 않은 호수 수면에 오로라가 비치기도 합니다.\nKarhunkierros 트레일은 5월 말부터 10월까지 걸을 수 있습니다. 가장 붐비는 달은 7월과 단풍철인 9월입니다.`,
+  howToGet: `비행기로는 쿠사모 공항(KAO)으로 갑니다. 핀에어(Finnair)가 헬싱키에서 연중 운항하며 한 시간 정도 걸리고, 2026–27년 겨울에는 유럽 8개 도시에서 오는 직항편 9편도 있습니다. 공항에서 루카까지는 차로 30분입니다.\n공항버스는 정기 항공편마다 도착을 기다립니다. 좌석은 늦어도 24시간 전까지 미리 예약하세요. 예약하지 않으면 자리가 남을 때만 탈 수 있습니다.\n기차로는 헬싱키에서 케미야르비까지 야간열차를 타고, 연결 버스로 루카까지 갑니다. 자동차로는 헬싱키에서 5번 국도를 따라 800km가 조금 넘습니다.`,
   stayTypes: [
-    '리프트에서 몇 걸음 거리, 차 없는 마을 안의 아파트. Ski-Inn RukaVillage의 아파트에는 모두 사우나와 스키 장비 건조 캐비닛이 있습니다.',
+    '차 없는 마을 안, 리프트 바로 옆의 아파트. Ski-Inn RukaVillage의 아파트에는 모두 사우나와 스키 장비 건조 캐비닛이 있습니다.',
     '산 위의 호텔. 스키 인·스키 아웃이 되는 산악 호텔부터 Juhannuskallio가 보이는 객실까지 있습니다.',
     '산 주변과 쿠사모 호숫가의 휴가용 코티지.',
-    '슬로프에서 떨어진 곳: 호숫가의 저택, 그리고 22km 떨어진 쿠사모 시내 근처의 워터파크·스파 호텔.',
+    '슬로프에서 떨어진 곳에는 호숫가의 저택이 있고, 22km 떨어진 쿠사모 시내 근처에 워터파크와 스파를 갖춘 호텔이 있습니다.',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: '라플란드 동부의 산간 마을 두 곳, 서로 25km 거리.' },
@@ -577,7 +541,7 @@ Karhunkierros 트레일은 5월 말부터 10월까지 걸을 수 있으며, 가�
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: '마을 안의 산악 호텔로, 스키 인·스키 아웃이 되고 나이트클럽이 있습니다.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: '마을 한가운데의 아파트로, 모두 사우나와 건조 캐비닛을 갖췄고 일부에는 자쿠지가 있습니다.' },
         { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: '리프트까지 걸어갈 수 있는 거리입니다. 넓은 유닛(46–81.5m²)에는 전용 사우나가 있습니다.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: '일부 객실에서 Juhannuskallio가 보이며, 레스토랑에서는 Kitka 호수의 생선과 순록 요리를 냅니다.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: '일부 객실에서 Juhannuskallio가 보입니다. 레스토랑에서는 순록과 Kitka 호수의 생선 요리를 냅니다.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: '산의 Saarua 쪽, Ruka Valley에 있는 호텔 객실과 아파트입니다.' },
       ],
     },
@@ -593,7 +557,7 @@ Karhunkierros 트레일은 5월 말부터 10월까지 걸을 수 있으며, 가�
     { name: '루카 전체 숙소', href: HOTEL_SEARCH_FOR('ko').ruka, sid: 'destination_ruka_all_search', note: 'Trip.com에서 루카의 호텔과 아파트를 둘러보세요.' },
   ],
   transport: [
-    { mode: 'plane', label: '쿠사모 공항(KAO)에서', detail: '헬싱키발 핀에어 연중 운항, 약 1시간. 2026–27년 겨울에는 유럽 8개 도시발 직항편 9개 노선도 운항. 루카까지 차로 30분.' },
+    { mode: 'plane', label: '쿠사모 공항(KAO)에서', detail: '헬싱키발 핀에어(Finnair) 연중 운항, 약 1시간. 2026–27년 겨울에는 유럽 8개 도시발 직항편 9편도 운항. 루카까지 차로 30분.' },
     { mode: 'bus', label: '루카 마을행 공항버스', detail: '모든 정기 항공편에 맞춰 운행. 늦어도 24시간 전까지 좌석을 미리 예약하세요.' },
     { mode: 'train', label: '케미야르비행 야간열차', detail: '헬싱키에서 매일 운행. 루카행 연결 버스는 열차가 늦으면 최대 60분까지 기다립니다.' },
     { mode: 'car', label: '헬싱키에서 자동차로', detail: '5번 국도로 800km 남짓. 마을에서는 지하 주차장에 차를 세우세요.' },
@@ -611,9 +575,7 @@ Karhunkierros 트레일은 5월 말부터 10월까지 걸을 수 있으며, 가�
 
 const fr: DestinationBody = {
   tagline: 'Un village sans voitures au pied de 41 pistes, à Kuusamo, juste au sud de la Laponie, à 30 km du parc national d’Oulanka.',
-  description: `Ruka est un fjäll et une station de ski de Kuusamo, dans la région du Koillismaa, en Ostrobotnie du Nord. Elle se trouve juste en dehors de la Laponie administrative, mais l’enneigement est le même : le sol reste blanc environ 200 jours par an, de fin octobre à la mi-mai.
-
-La station compte 41 pistes et 22 remontées mécaniques, et cette saison s’étend du 2 octobre 2026 au 2 mai 2027. Le village de Ruka se trouve au pied des pistes : un centre sans voitures avec plus de 1 000 lits touristiques, 15 restaurants et un parking souterrain. L’essentiel de l’hébergement du secteur se compose d’appartements de vacances et de chalets plutôt que d’hôtels : Kuusamo en compte environ 7 500.`,
+  description: `Ruka est un fjäll et une station de ski de Kuusamo, dans la région du Koillismaa, en Ostrobotnie du Nord. Elle se trouve juste en dehors de la Laponie administrative, mais la neige est la même. Le sol reste blanc environ 200 jours par an, de fin octobre à la mi-mai.\n\nLa station compte 41 pistes et 22 remontées mécaniques, et cette saison s’étend du 2 octobre 2026 au 2 mai 2027. Le village de Ruka se trouve au pied des pistes. C’est un centre sans voitures avec plus de 1 000 lits touristiques, 15 restaurants et un parking souterrain. L’essentiel de l’hébergement du secteur se compose d’appartements et de chalets de vacances plutôt que d’hôtels. Kuusamo compte environ 7 500 logements de ce type.`,
   facts: [
     { label: 'Pistes et remontées', value: '41 · 22' },
     { label: 'Sommet du fjäll', value: '492 m' },
@@ -622,23 +584,19 @@ La station compte 41 pistes et 22 remontées mécaniques, et cette saison s’
   ],
   highlights: [
     { title: 'Un village sans voitures au pied des pistes', body: 'Les voitures restent dans le parking souterrain de 320 places. Le SkiBus, le bus de l’aéroport et le bus des randonneurs s’arrêtent à l’aire de retournement, en lisière sud du village, et la télécabine Village-2-Valley relie le village à Ruka Valley.' },
-    { title: 'Karhunkierros, 81 km', body: 'Le sentier de randonnée le plus populaire de Finlande commence et se termine à Saarua, à l’est de Ruka ; le stationnement y est gratuit. Il traverse le parc national d’Oulanka et se parcourt de fin mai à octobre ; en hiver, le sentier n’est pas sûr.' },
+    { title: 'Karhunkierros, 81 km', body: 'Le sentier de randonnée le plus populaire de Finlande commence et se termine à Saarua, dans la partie est de Ruka, où le stationnement est gratuit. Il traverse le parc national d’Oulanka et se parcourt de fin mai à octobre. En hiver, le sentier n’est pas sûr.' },
     { title: 'Parc national d’Oulanka', body: 'Créé en 1956, il couvre 286 km² et se trouve à 30 km de Ruka. Avec 187 400 visites en 2024, c’est le plus fréquenté des parcs nationaux de la région de Kuusamo.' },
     { title: 'Riisitunturi et ses épicéas chargés de neige', body: 'Le parc national de Riisitunturi est à 30 km de Ruka. La neige et le givre commencent à s’accumuler sur les épicéas en octobre, et les arbres peuvent en rester couverts de janvier à mars. Un temps doux ou venteux peut vite faire tomber cette neige. Un refuge en libre accès se dresse au sommet du fjäll. Aucun transport en commun ne dessert le parc.' },
-    { title: 'Où observer les aurores boréales', body: 'La station recommande Juhannuskallio, accessible en voiture, ainsi que le secteur de Valtavaara et de Konttainen. D’août à novembre, au bord des lacs et des étangs de Kuusamo, l’aurore peut apparaître deux fois, dans le ciel et sur l’eau.' },
+    { title: 'Où observer les aurores boréales', body: 'La station recommande Juhannuskallio, accessible en voiture, ainsi que le secteur de Valtavaara et de Konttainen. D’août à novembre, au bord des lacs et des étangs autour de Kuusamo, on peut voir les aurores boréales deux fois, dans le ciel et sur l’eau.' },
     { title: 'Bike park et soleil de minuit en été', body: 'Quatre remontées desservent le Ruka Bike Park, et le secteur compte 300 km d’itinéraires de randonnée et 180 km de pistes de VTT. À Kuusamo, le soleil de minuit dure de la mi-juin à la fin du mois.' },
   ],
-  whenToGo: `La saison de ski s’étend du 2 octobre 2026 au 2 mai 2027, avec du ski nocturne le vendredi de 19 h à 23 h, de décembre à la mi-avril.
-Les aurores boréales demandent des nuits noires, donc de l’automne au début du printemps ; d’août à novembre, au bord des lacs, l’eau encore libre de glace peut les refléter.
-Le Karhunkierros se parcourt de fin mai à octobre ; les mois les plus fréquentés sont juillet et septembre, le mois des couleurs d’automne.`,
-  howToGet: `En avion jusqu’à Kuusamo (KAO) : Finnair relie Helsinki toute l’année en une heure environ, et l’hiver 2026–27 compte 9 vols directs depuis 8 villes européennes. Ruka est à 30 minutes de route de l’aéroport.
-Le bus de l’aéroport attend chaque vol régulier. Réservez votre place à l’avance, au plus tard 24 heures avant ; sans réservation, vous ne montez que s’il reste de la place.
-En train, prenez le train de nuit d’Helsinki à Kemijärvi, puis le bus en correspondance jusqu’à Ruka. En voiture, comptez un peu plus de 800 km depuis Helsinki par la route 5.`,
+  whenToGo: `La saison de ski s’étend du 2 octobre 2026 au 2 mai 2027, avec du ski nocturne le vendredi de 19 h à 23 h, de décembre à la mi-avril.\nLes aurores boréales demandent des nuits sombres, venez donc entre l’automne et le début du printemps. D’août à novembre, l’eau libre des lacs peut les refléter.\nLe Karhunkierros se parcourt de fin mai à octobre. Les mois les plus fréquentés sont juillet et, pour ses couleurs d’automne, septembre.`,
+  howToGet: `Prenez l’avion pour Kuusamo (KAO). Finnair relie Helsinki à Kuusamo toute l’année en une heure environ et, pendant l’hiver 2026–27, il y a 9 vols directs depuis 8 villes européennes. Ruka est à 30 minutes de route de l’aéroport.\nLe bus de l’aéroport attend chaque vol régulier. Réservez votre place à l’avance, au plus tard 24 heures avant. Sans réservation, vous ne montez que s’il reste de la place.\nEn train, prenez le train de nuit d’Helsinki à Kemijärvi, puis le bus en correspondance jusqu’à Ruka. En voiture, comptez un peu plus de 800 km depuis Helsinki par la route 5.`,
   stayTypes: [
-    'Appartements dans le village sans voitures, à quelques pas des remontées. Tous les appartements du Ski-Inn RukaVillage ont un sauna et une armoire de séchage pour l’équipement de ski.',
+    'Appartements dans le village sans voitures, juste à côté des remontées. Chaque appartement du Ski-Inn RukaVillage a un sauna et une armoire de séchage pour l’équipement de ski.',
     'Hôtels sur le fjäll, d’un hôtel de montagne skis aux pieds à des chambres avec vue sur Juhannuskallio.',
     'Chalets de vacances autour du fjäll et au bord des lacs de Kuusamo.',
-    'À l’écart des pistes : un manoir au bord d’un lac, et un hôtel avec parc aquatique et spa près de la ville de Kuusamo, à 22 km.',
+    'À l’écart des pistes, il y a un manoir au bord d’un lac et un hôtel avec parc aquatique et spa près de la ville de Kuusamo, à 22 km.',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: 'Deux villages de fjäll en Laponie orientale, à 25 km l’un de l’autre.' },
@@ -651,8 +609,8 @@ En train, prenez le train de nuit d’Helsinki à Kemijärvi, puis le bus en cor
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Hôtel de montagne dans le village, skis aux pieds, avec une boîte de nuit.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Appartements au cœur du village, tous avec sauna et armoire de séchage, certains avec jacuzzi.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'À distance de marche des remontées ; les plus grands logements (46–81,5 m²) ont un sauna privatif.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Certaines chambres donnent sur Juhannuskallio ; le restaurant sert du poisson du lac Kitka et du renne.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Accessible à pied depuis les remontées. Les plus grands logements (46–81,5 m²) ont un sauna privatif.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Certaines chambres donnent sur Juhannuskallio. Le restaurant sert du renne et du poisson du lac Kitka.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Chambres d’hôtel et appartements à Ruka Valley, sur le versant du fjäll côté Saarua.' },
       ],
     },
@@ -668,7 +626,7 @@ En train, prenez le train de nuit d’Helsinki à Kemijärvi, puis le bus en cor
     { name: 'Tous les hébergements de Ruka', href: HOTEL_SEARCH_FOR('fr').ruka, sid: 'destination_ruka_all_search', note: 'Parcourez les hôtels et appartements de Ruka sur Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Depuis l’aéroport de Kuusamo (KAO)', detail: 'Finnair depuis Helsinki toute l’année, environ 1 h ; pendant l’hiver 2026–27, également 9 vols directs depuis 8 villes européennes. Ruka à 30 min en voiture.' },
+    { mode: 'plane', label: 'Depuis l’aéroport de Kuusamo (KAO)', detail: 'Finnair depuis Helsinki toute l’année, environ 1 h. Pendant l’hiver 2026–27, aussi 9 vols directs depuis 8 villes européennes. Ruka est à 30 min en voiture.' },
     { mode: 'bus', label: 'Bus de l’aéroport jusqu’au village de Ruka', detail: 'Attend chaque vol régulier. Réservez votre place à l’avance, au plus tard 24 h avant.' },
     { mode: 'train', label: 'Train de nuit jusqu’à Kemijärvi', detail: 'Tous les jours depuis Helsinki, avec un bus en correspondance pour Ruka qui attend jusqu’à 60 min un train en retard.' },
     { mode: 'car', label: 'En voiture depuis Helsinki', detail: 'Un peu plus de 800 km par la route 5. Au village, garez-vous dans le parking souterrain.' },
@@ -686,9 +644,7 @@ En train, prenez le train de nuit d’Helsinki à Kemijärvi, puis le bus en cor
 
 const it: DestinationBody = {
   tagline: 'Un villaggio senza auto ai piedi di 41 piste a Kuusamo, appena a sud della Lapponia, con il parco nazionale di Oulanka a 30 km.',
-  description: `Ruka è una località di fjäll e una stazione sciistica a Kuusamo, nella regione del Koillismaa, in Ostrobotnia settentrionale. Si trova appena fuori dalla Lapponia amministrativa, ma la neve è la stessa: il terreno resta bianco per circa 200 giorni all'anno, da fine ottobre a metà maggio.
-
-Il comprensorio conta 41 piste e 22 impianti di risalita, e questa stagione va dal 2 ottobre 2026 al 2 maggio 2027. Il villaggio di Ruka sorge ai piedi delle piste: un centro senza auto con oltre 1.000 posti letto per i visitatori, 15 ristoranti e un parcheggio sotterraneo. La maggior parte degli alloggi della zona non sono hotel, ma appartamenti per le vacanze e chalet: a Kuusamo ce ne sono circa 7.500.`,
+  description: `Ruka è una località di fjäll e una stazione sciistica a Kuusamo, nella regione del Koillismaa, nell'Ostrobotnia settentrionale. Si trova appena fuori dai confini amministrativi della Lapponia, ma la neve è la stessa. Il terreno resta bianco per circa 200 giorni all'anno, da fine ottobre a metà maggio.\n\nIl comprensorio conta 41 piste e 22 impianti di risalita, e questa stagione va dal 2 ottobre 2026 al 2 maggio 2027. Il villaggio di Ruka sorge ai piedi delle piste. È un centro senza auto con oltre 1.000 posti letto per i visitatori, 15 ristoranti e un parcheggio sotterraneo. La maggior parte degli alloggi della zona sono appartamenti e case per le vacanze, non hotel. A Kuusamo, tra appartamenti e case per le vacanze, se ne contano circa 7.500.`,
   facts: [
     { label: 'Piste e impianti', value: '41 · 22' },
     { label: 'Cima del fjäll', value: '492 m' },
@@ -697,23 +653,19 @@ Il comprensorio conta 41 piste e 22 impianti di risalita, e questa stagione va d
   ],
   highlights: [
     { title: 'Un villaggio senza auto ai piedi delle piste', body: "Le auto restano nel parcheggio sotterraneo da 320 posti. Lo SkiBus, il bus dell'aeroporto e il bus del Karhunkierros si fermano al piazzale di inversione sul margine sud del villaggio, e la cabinovia Village-2-Valley collega il villaggio a Ruka Valley." },
-    { title: 'Karhunkierros, 81 km', body: "Il sentiero escursionistico più frequentato della Finlandia parte e arriva a Saarua, nella parte est di Ruka, dove il parcheggio è gratuito. Attraversa il parco nazionale di Oulanka e si percorre da fine maggio a ottobre; in inverno il sentiero non è sicuro." },
+    { title: 'Karhunkierros, 81 km', body: "Il sentiero escursionistico più frequentato della Finlandia parte e arriva a Saarua, nella parte est di Ruka, dove il parcheggio è gratuito. Attraversa il parco nazionale di Oulanka e si percorre da fine maggio a ottobre. In inverno il sentiero non è sicuro." },
     { title: 'Parco nazionale di Oulanka', body: 'Fondato nel 1956, si estende su 286 km² ed è a 30 km da Ruka. Con 187.400 visite nel 2024 è il più visitato dei parchi nazionali intorno a Kuusamo.' },
     { title: 'Riisitunturi e la neve sugli abeti', body: "Il parco nazionale di Riisitunturi è a 30 km da Ruka. Neve e galaverna iniziano ad accumularsi sugli abeti a ottobre, e da gennaio a marzo gli alberi possono restarne coperti. Con tempo mite o ventoso la neve può cadere in fretta. In cima al fjäll c'è un rifugio aperto a tutti. Il parco non è servito dai mezzi pubblici." },
-    { title: "Dove guardare l'aurora boreale", body: "Il comprensorio consiglia Juhannuskallio, raggiungibile in auto, e la zona di Valtavaara e Konttainen. Da agosto a novembre, sulle rive dei laghi e degli stagni intorno a Kuusamo, l'aurora può comparire due volte, in cielo e sull'acqua." },
-    { title: 'D\'estate bike park e sole di mezzanotte', body: 'Quattro impianti servono il Ruka Bike Park, e la zona ha 300 km di sentieri escursionistici e 180 km di percorsi per mountain bike. A Kuusamo il sole di mezzanotte dura da metà giugno alla fine del mese.' },
+    { title: "Dove guardare l'aurora boreale", body: "Il comprensorio consiglia Juhannuskallio, raggiungibile in auto, e la zona di Valtavaara e Konttainen. Da agosto a novembre, sulle rive dei laghi e degli stagni intorno a Kuusamo, l'aurora boreale si può vedere due volte, in cielo e sull'acqua." },
+    { title: 'Bike park e sole di mezzanotte in estate', body: 'Quattro impianti servono il Ruka Bike Park, e la zona ha 300 km di sentieri escursionistici e 180 km di percorsi per mountain bike. A Kuusamo il sole di mezzanotte dura da metà giugno alla fine del mese.' },
   ],
-  whenToGo: `La stagione sciistica va dal 2 ottobre 2026 al 2 maggio 2027, con sci notturno il venerdì dalle 19 alle 23 tra dicembre e metà aprile.
-L'aurora boreale ha bisogno di notti buie, quindi dall'autunno all'inizio della primavera; da agosto a novembre le rive dei laghi possono rifletterla sull'acqua non ancora ghiacciata.
-Il Karhunkierros si percorre da fine maggio a ottobre; luglio e settembre, con i colori dell'autunno, sono i mesi più frequentati.`,
-  howToGet: `Voli per Kuusamo (KAO): Finnair vola da Helsinki tutto l'anno in circa un'ora, e nell'inverno 2026–27 ci sono 9 voli diretti da 8 città europee. Ruka è a 30 minuti d'auto dall'aeroporto.
-Il bus dell'aeroporto attende ogni volo di linea. Prenoti il posto in anticipo, al più tardi 24 ore prima; senza prenotazione si sale solo se c'è posto.
-In treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenza per Ruka. In auto sono poco più di 800 km da Helsinki sulla strada nazionale 5.`,
+  whenToGo: `La stagione sciistica va dal 2 ottobre 2026 al 2 maggio 2027, con sci notturno il venerdì dalle 19 alle 23 tra dicembre e metà aprile.\nPer l'aurora boreale servono notti buie, quindi venga tra l'autunno e l'inizio della primavera. Da agosto a novembre può riflettersi nell'acqua non ancora ghiacciata dei laghi.\nIl Karhunkierros si percorre da fine maggio a ottobre. I mesi più frequentati sono luglio e, per i colori dell'autunno, settembre.`,
+  howToGet: `Si vola su Kuusamo (KAO). Finnair vola da Helsinki tutto l'anno in circa un'ora, e nell'inverno 2026–27 ci sono 9 voli diretti da 8 città europee. Ruka è a 30 minuti d'auto dall'aeroporto.\nIl bus dell'aeroporto attende ogni volo di linea. Prenoti il posto in anticipo, al più tardi 24 ore prima. Senza prenotazione si sale solo se c'è posto.\nIn treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenza per Ruka. In auto sono poco più di 800 km da Helsinki sulla strada nazionale 5.`,
   stayTypes: [
-    "Appartamenti nel villaggio senza auto, a pochi passi dagli impianti. Tutti gli appartamenti dello Ski-Inn RukaVillage hanno la sauna e un armadio asciugatore per l'attrezzatura da sci.",
+    "Appartamenti nel villaggio senza auto, proprio accanto agli impianti. Tutti gli appartamenti dello Ski-Inn RukaVillage hanno la sauna e un armadio asciugatore per l'attrezzatura da sci.",
     'Hotel sul fjäll, da un hotel di montagna con accesso diretto alle piste a camere con vista su Juhannuskallio.',
     'Chalet per le vacanze intorno al fjäll e sulle rive dei laghi di Kuusamo.',
-    'Lontano dalle piste: una casa padronale in riva al lago e un hotel con parco acquatico e spa poco fuori dal centro di Kuusamo, a 22 km.',
+    'Lontano dalle piste ci sono una casa padronale in riva al lago e un hotel con parco acquatico e spa vicino alla città di Kuusamo, a 22 km.',
   ],
   siblings: [
     { name: 'Pyhä e Luosto', href: '/destinations/pyha-luosto', blurb: "Due villaggi di fjäll nella Lapponia orientale, a 25 km l'uno dall'altro." },
@@ -726,8 +678,8 @@ In treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenz
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Hotel di montagna nel villaggio, con accesso diretto alle piste e un nightclub.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Appartamenti nel centro del villaggio, tutti con sauna e armadio asciugatore, alcuni con jacuzzi.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Raggiungibili a piedi dagli impianti. Le unità più grandi (46–81,5 m²) hanno una sauna privata.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Alcune camere guardano verso Juhannuskallio; il ristorante serve pesce del lago Kitka e renna.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'A pochi passi dagli impianti. Le unità più grandi (46–81,5 m²) hanno una sauna privata.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Alcune camere guardano verso Juhannuskallio. Il ristorante serve carne di renna e pesce del lago Kitka.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: "Camere d'hotel e appartamenti a Ruka Valley, sul versante del fjäll verso Saarua." },
       ],
     },
@@ -743,7 +695,7 @@ In treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenz
     { name: 'Tutti gli alloggi di Ruka', href: HOTEL_SEARCH_FOR('it').ruka, sid: 'destination_ruka_all_search', note: 'Esplori hotel e appartamenti di Ruka su Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: "Dall'aeroporto di Kuusamo (KAO)", detail: "Finnair da Helsinki tutto l'anno, circa 1 h; nell'inverno 2026–27 anche 9 voli diretti da 8 città europee. 30 min in auto fino a Ruka." },
+    { mode: 'plane', label: "Dall'aeroporto di Kuusamo (KAO)", detail: "Finnair da Helsinki tutto l'anno, circa 1 h. Nell'inverno 2026–27 anche 9 voli diretti da 8 città europee. 30 min in auto fino a Ruka." },
     { mode: 'bus', label: "Bus dell'aeroporto per il villaggio di Ruka", detail: 'Attende ogni volo di linea. Prenoti il posto in anticipo, al più tardi 24 h prima.' },
     { mode: 'train', label: 'Treno notturno per Kemijärvi', detail: 'Ogni giorno da Helsinki, con un bus in coincidenza per Ruka che attende un treno in ritardo fino a 60 min.' },
     { mode: 'car', label: 'In auto da Helsinki', detail: "Poco più di 800 km sulla strada nazionale 5. Nel villaggio lasci l'auto nel parcheggio sotterraneo." },
@@ -761,9 +713,7 @@ In treno, prenda il notturno da Helsinki a Kemijärvi e poi il bus in coincidenz
 
 const nl: DestinationBody = {
   tagline: 'Een autovrij dorp aan de voet van 41 pistes in Kuusamo, net ten zuiden van Lapland, met het nationaal park Oulanka op 30 km.',
-  description: `Ruka is een fjäll- en skigebied in Kuusamo, in de streek Koillismaa in Noord-Österbotten. Het ligt net buiten de bestuurlijke regio Lapland, maar de sneeuw is dezelfde: de grond is ongeveer 200 dagen per jaar wit, van eind oktober tot half mei.
-
-Het skigebied heeft 41 pistes en 22 liften, en dit seizoen loopt van 2 oktober 2026 tot 2 mei 2027. Het dorp Ruka ligt aan de voet van de pistes: een autovrij centrum met ruim 1.000 bedden voor bezoekers, 15 restaurants en een ondergrondse parkeergarage. De meeste accommodatie in het gebied bestaat uit vakantieappartementen en -huisjes, niet uit hotels: Kuusamo heeft er ongeveer 7.500.`,
+  description: `Ruka is een fjäll- en skigebied in Kuusamo, in de streek Koillismaa in Noord-Österbotten. Het ligt net buiten de bestuurlijke regio Lapland, maar de sneeuw is dezelfde. De grond is ongeveer 200 dagen per jaar wit, van eind oktober tot half mei.\n\nHet skigebied heeft 41 pistes en 22 liften, en dit seizoen loopt van 2 oktober 2026 tot 2 mei 2027. Het dorp Ruka ligt aan de voet van de pistes. Het is een autovrij centrum met ruim 1.000 bedden voor bezoekers, 15 restaurants en een ondergrondse parkeergarage. De meeste accommodatie in de omgeving bestaat uit vakantieappartementen en huisjes, niet uit hotels. Kuusamo heeft er ongeveer 7.500.`,
   facts: [
     { label: 'Pistes en liften', value: '41 · 22' },
     { label: 'Top van de fjäll', value: '492 m' },
@@ -772,23 +722,19 @@ Het skigebied heeft 41 pistes en 22 liften, en dit seizoen loopt van 2 oktober 2
   ],
   highlights: [
     { title: 'Een autovrij dorp bij de pistes', body: 'Auto’s staan in de ondergrondse parkeergarage met 320 plaatsen. De SkiBus, de luchthavenbus en de Karhunkierros-bus stoppen bij de keerlus aan de zuidrand van het dorp, en de gondel Village-2-Valley rijdt van het dorp naar Ruka Valley.' },
-    { title: 'Karhunkierros, 81 km', body: 'De populairste wandelroute van Finland begint en eindigt in Saarua in Oost-Ruka, waar parkeren gratis is. De route loopt door het nationaal park Oulanka en wordt gelopen van eind mei tot oktober; in de winter is de route niet veilig te gebruiken.' },
+    { title: 'Karhunkierros, 81 km', body: 'De populairste wandelroute van Finland begint en eindigt in Saarua in Oost-Ruka, waar parkeren gratis is. De route loopt door het nationaal park Oulanka en wordt gelopen van eind mei tot oktober. In de winter is de route niet veilig te gebruiken.' },
     { title: 'Nationaal park Oulanka', body: 'Opgericht in 1956, 286 km² groot en 30 km van Ruka. Met 187.400 bezoeken in 2024 is Oulanka het meest bezochte nationale park rond Kuusamo.' },
     { title: 'Riisitunturi en de besneeuwde sparren', body: 'Het nationaal park Riisitunturi ligt 30 km van Ruka. In oktober beginnen sneeuw en rijp zich op de sparren op te hopen, en van januari tot maart kunnen de bomen er helemaal mee bedekt zijn. Bij zacht of winderig weer kan de sneeuw er snel af vallen. Boven op de fjäll staat een open wildernishut. Er is geen openbaar vervoer naar het park.' },
-    { title: 'Waar u het noorderlicht kunt zien', body: 'Het skigebied raadt Juhannuskallio aan, dat met de auto bereikbaar is, en het gebied rond Valtavaara en Konttainen. Van augustus tot en met november kunt u het noorderlicht aan de oevers van meren en vennen rond Kuusamo twee keer zien, aan de hemel en in het water.' },
+    { title: 'Waar u het noorderlicht kunt zien', body: 'Het skigebied raadt Juhannuskallio aan, dat met de auto bereikbaar is, en het gebied rond Valtavaara en Konttainen. Van augustus tot november kunt u het noorderlicht aan de oevers van meren en vennen rond Kuusamo dubbel zien, aan de hemel en in het water.' },
     { title: 'Bikepark en middernachtzon in de zomer', body: 'Vier liften bedienen Ruka Bike Park, en het gebied heeft 300 km wandelroutes en 180 km mountainbikeroutes. In Kuusamo duurt de middernachtzon van half juni tot het eind van de maand.' },
   ],
-  whenToGo: `Het skiseizoen loopt van 2 oktober 2026 tot 2 mei 2027, met avondskiën op vrijdag, van 19.00 tot 23.00 uur, van december tot half april.
-Het noorderlicht vraagt om donkere nachten, dus van de herfst tot het vroege voorjaar; van augustus tot november kan het aan de oevers van meren weerspiegelen in open water.
-De Karhunkierros wordt gelopen van eind mei tot oktober; juli en september zijn de drukste maanden, met in september de herfstkleuren.`,
-  howToGet: `Vlieg naar Kuusamo (KAO): Finnair vliegt het hele jaar vanuit Helsinki in ongeveer een uur, en in de winter van 2026–27 zijn er 9 rechtstreekse vluchten uit 8 Europese steden. Vanaf de luchthaven is het 30 minuten rijden naar Ruka.
-De luchthavenbus wacht op elke lijnvlucht. Reserveer vooraf een plaats, uiterlijk 24 uur van tevoren; zonder reservering kunt u alleen mee als er plaats is.
-Per trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende bus naar Ruka. Met de auto is het vanuit Helsinki iets meer dan 800 km via weg 5.`,
+  whenToGo: `Het skiseizoen loopt van 2 oktober 2026 tot 2 mei 2027, met avondskiën op vrijdag van 19 tot 23 uur, van december tot half april.\nHet noorderlicht vraagt om donkere nachten, dus kom tussen de herfst en het vroege voorjaar. Van augustus tot november kan het weerspiegelen in het open water van de meren.\nDe Karhunkierros wordt gelopen van eind mei tot oktober. De drukste maanden zijn juli en, vanwege de herfstkleuren, september.`,
+  howToGet: `Vlieg naar Kuusamo (KAO). Finnair vliegt het hele jaar vanuit Helsinki in ongeveer een uur, en in de winter van 2026–27 zijn er 9 rechtstreekse vluchten uit 8 Europese steden. Vanaf de luchthaven is het 30 minuten rijden naar Ruka.\nDe luchthavenbus wacht op elke lijnvlucht. Reserveer vooraf een plaats, uiterlijk 24 uur van tevoren. Zonder reservering kunt u alleen mee als er plaats is.\nPer trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende bus naar Ruka. Met de auto is het vanuit Helsinki iets meer dan 800 km over weg 5.`,
   stayTypes: [
-    'Appartementen in het autovrije dorp, vlak bij de liften. Alle appartementen van Ski-Inn RukaVillage hebben een sauna en een droogkast voor skispullen.',
+    'Appartementen in het autovrije dorp, vlak bij de liften. Elk appartement van Ski-Inn RukaVillage heeft een sauna en een droogkast voor skispullen.',
     'Hotels op de fjäll, van een berghotel met ski-in, ski-out tot kamers met uitzicht op Juhannuskallio.',
     'Vakantiehuisjes rond de fjäll en aan de meren van Kuusamo.',
-    'Buiten de pistes: een landhuis aan een meer, en een hotel met waterpark en spa net buiten het centrum van Kuusamo, op 22 km.',
+    'Verder van de pistes vindt u een landhuis aan een meer en een hotel met waterpark en spa bij de stad Kuusamo, op 22 km.',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: 'Twee fjälldorpen in Oost-Lapland, 25 km van elkaar.' },
@@ -801,8 +747,8 @@ Per trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende 
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: 'Een berghotel in het dorp met ski-in, ski-out en een nachtclub.' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: 'Appartementen midden in het dorp, allemaal met sauna en droogkast, sommige met jacuzzi.' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Op loopafstand van de liften. De grotere chalets (46–81,5 m²) hebben een eigen sauna.' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Een deel van de kamers kijkt uit op Juhannuskallio; het restaurant serveert vis uit het Kitkameer en rendier.' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: 'Op loopafstand van de liften. De grotere (46–81,5 m²) hebben een eigen sauna.' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: 'Een deel van de kamers kijkt uit op Juhannuskallio. Het restaurant serveert vis uit het Kitkameer en rendier.' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: 'Hotelkamers en appartementen in Ruka Valley, aan de Saarua-kant van de fjäll.' },
       ],
     },
@@ -818,7 +764,7 @@ Per trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende 
     { name: 'Alle accommodaties in Ruka', href: HOTEL_SEARCH_FOR('nl').ruka, sid: 'destination_ruka_all_search', note: 'Bekijk hotels en appartementen in Ruka op Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Vanaf luchthaven Kuusamo (KAO)', detail: 'Finnair het hele jaar vanuit Helsinki, ongeveer 1 uur; in de winter van 2026–27 ook 9 rechtstreekse vluchten uit 8 Europese steden. Met de auto 30 min naar Ruka.' },
+    { mode: 'plane', label: 'Vanaf luchthaven Kuusamo (KAO)', detail: 'Finnair het hele jaar vanuit Helsinki, ongeveer 1 uur. In de winter van 2026–27 ook 9 rechtstreekse vluchten uit 8 Europese steden. Met de auto 30 min naar Ruka.' },
     { mode: 'bus', label: 'Luchthavenbus naar het dorp Ruka', detail: 'Wacht op elke lijnvlucht. Reserveer vooraf een plaats, uiterlijk 24 uur van tevoren.' },
     { mode: 'train', label: 'Nachttrein naar Kemijärvi', detail: 'Dagelijks vanuit Helsinki, met een busaansluiting naar Ruka die bij een vertraagde trein tot 60 min wacht.' },
     { mode: 'car', label: 'Met de auto vanuit Helsinki', detail: 'Iets meer dan 800 km via weg 5. In het dorp parkeert u in de ondergrondse garage.' },
@@ -836,9 +782,7 @@ Per trein neemt u de nachttrein van Helsinki naar Kemijärvi en de aansluitende 
 
 const zhCN: DestinationBody = {
   tagline: '庫薩莫的一座無車村莊，位於41條雪道的山腳下，在拉普蘭邊界以南不遠處，距Oulanka國家公園30公里。',
-  description: `魯卡是位於庫薩莫的山區滑雪度假地，屬於北博滕區的Koillismaa一帶。它就在拉普蘭區的行政邊界之外，但雪況並無不同：每年約有200天地面被白雪覆蓋，從10月底一直到5月中旬。
-
-滑雪場有41條雪道和22座纜車，本季從2026年10月2日開放到2027年5月2日。魯卡村就在雪道的山腳下：村中心不開放汽車通行，有超過1,000張遊客床位、15家餐廳和一座地下停車場。這一帶的住宿大多是度假公寓和木屋，而不是飯店：庫薩莫約有7,500間。`,
+  description: `魯卡是位於庫薩莫的山區滑雪度假區，屬於北博滕區的Koillismaa一帶。它就在拉普蘭區的行政邊界之外，但雪一樣多。每年約有200天地面被白雪覆蓋，從10月底一直到5月中旬。\n\n滑雪場有41條雪道和22座纜車，本季從2026年10月2日開放到2027年5月2日。魯卡村就在雪道下方。村中心不開放汽車通行，有超過1,000張遊客床位、15家餐廳和一座地下停車場。這一帶的住宿大多是度假公寓和木屋，而不是飯店。庫薩莫約有7,500間。`,
   facts: [
     { label: '雪道與纜車', value: '41 · 22' },
     { label: '山頂海拔', value: '492公尺' },
@@ -847,23 +791,19 @@ const zhCN: DestinationBody = {
   ],
   highlights: [
     { title: '雪道旁的無車村莊', body: '汽車停放在可容納320輛車的地下停車場。SkiBus滑雪巴士、機場巴士和健行步道巴士都停靠在村莊南緣的迴車場，Village-2-Valley纜車則從村裡通往Ruka Valley。' },
-    { title: 'Karhunkierros步道，81公里', body: '芬蘭最熱門的健行步道，起點和終點都在魯卡東側的Saarua，那裡可以免費停車。步道穿越Oulanka國家公園，健行季從5月底到10月；冬季走這條步道並不安全。' },
+    { title: 'Karhunkierros步道，81公里', body: '芬蘭最熱門的健行步道，起點和終點都在魯卡東側的Saarua，那裡可以免費停車。步道穿越Oulanka國家公園，健行季從5月底到10月。冬季走這條步道並不安全。' },
     { title: 'Oulanka國家公園', body: '1956年成立，面積286平方公里，距魯卡30公里。2024年的造訪人次達187,400，是庫薩莫周邊國家公園中造訪人次最多的一座。' },
     { title: 'Riisitunturi與樹冰', body: 'Riisitunturi國家公園距魯卡30公里。10月起，雪和霧凇開始堆積在雲杉上，1月到3月間樹木可能整棵被覆蓋。遇到回暖或颳風，積雪可能很快掉落。山頂有一間對外開放的荒野小屋。公園沒有大眾運輸可以抵達。' },
-    { title: '在哪裡看極光', body: '度假區推薦開車就能到的Juhannuskallio，以及Valtavaara和Konttainen一帶。8月到11月，庫薩莫周邊的湖岸與池畔有機會同時看到兩道極光，一道在天空，一道在水面上。' },
-    { title: '夏季的單車公園與午夜陽光', body: 'Ruka Bike Park有四座纜車可用，這一帶另有300公里的健行路線和180公里的登山車路線。庫薩莫的午夜陽光從6月中旬持續到月底。' },
+    { title: '在哪裡看極光', body: '度假區推薦開車就能到的Juhannuskallio，以及Valtavaara和Konttainen一帶。8月到11月，在庫薩莫周邊的湖岸與池畔有機會同時看到天上的極光和水面的倒影。' },
+    { title: '夏天有單車公園和午夜陽光', body: 'Ruka Bike Park有四座纜車可用，這一帶另有300公里的健行路線和180公里的登山車路線。庫薩莫的午夜陽光從6月中旬持續到月底。' },
   ],
-  whenToGo: `雪季從2026年10月2日到2027年5月2日；12月至4月中旬，每週五晚上7點到11點開放夜間滑雪。
-看極光需要漆黑的夜晚，也就是秋季到早春；8月到11月，在湖岸還可能看到極光倒映在尚未結冰的水面上。
-Karhunkierros步道的健行季從5月底到10月；7月和有秋色可賞的9月是遊客最多的月份。`,
-  howToGet: `搭飛機到庫薩莫（KAO）：芬蘭航空全年都有赫爾辛基航班，飛行約一小時；2026–27年冬季另有來自8個歐洲城市的9個直飛航班。從機場開車到魯卡30分鐘。
-機場巴士會等候每一班定期航班。請提前預訂座位，最晚在出發前24小時；沒有預訂的話，只有在還有空位時才能上車。
-搭火車的話，從赫爾辛基搭夜車到凱米耶爾維，再轉乘接駁巴士到魯卡。開車則從赫爾辛基走5號公路，800公里出頭。`,
+  whenToGo: `雪季從2026年10月2日到2027年5月2日，12月至4月中旬的每週五19點到23點開放夜間滑雪。\n看極光需要漆黑的夜晚，所以請在秋季到早春之間前來。8月到11月，極光可能倒映在尚未結冰的湖面上。\nKarhunkierros步道的健行季從5月底到10月。遊客最多的是7月，以及有秋色可賞的9月。`,
+  howToGet: `搭飛機到庫薩莫（KAO）。芬蘭航空（Finnair）全年都有赫爾辛基航班，飛行約一小時，2026–27年冬季另有來自8個歐洲城市的9個直飛航班。從機場開車到魯卡30分鐘。\n機場巴士會等候每一班定期航班。請提前預訂座位，最晚在出發前24小時。沒有預訂的話，只有在還有空位時才能上車。\n搭火車的話，從赫爾辛基搭夜車到凱米耶爾維，再轉乘接駁巴士到魯卡。開車則從赫爾辛基走5號公路，800公里出頭。`,
   stayTypes: [
-    '無車村莊裡的公寓，走幾步就到纜車。Ski-Inn RukaVillage的公寓每間都有桑拿和滑雪裝備烘乾櫃。',
+    '無車村莊裡的公寓，就在纜車旁邊。Ski-Inn RukaVillage的公寓每間都有桑拿和滑雪裝備烘乾櫃。',
     '山上的飯店：從可直接滑雪進出的山區飯店，到看得見Juhannuskallio的客房都有。',
     '山區周圍與庫薩莫湖畔的度假木屋。',
-    '遠離雪道的選擇：湖畔莊園，以及位於22公里外庫薩莫市區附近、附設水上樂園與水療中心的飯店。',
+    '遠離雪道的選擇有湖畔莊園，以及位於22公里外庫薩莫市區附近、附設水上樂園與水療中心的飯店。',
   ],
   siblings: [
     { name: 'Pyhä–Luosto', href: '/destinations/pyha-luosto', blurb: '拉普蘭東部的兩座山村，相距25公里。' },
@@ -876,8 +816,8 @@ Karhunkierros步道的健行季從5月底到10月；7月和有秋色可賞的9�
       items: [
         { name: 'Scandic Rukahovi', propertyQuery: 'Scandic Rukahovi', sid: 'destination_ruka_rukahovi', note: '位於村中的山區飯店，可直接滑雪進出，館內設有夜店。' },
         { name: 'Ski-Inn RukaVillage', propertyQuery: 'Ski-Inn RukaVillage', sid: 'destination_ruka_rukavillage', note: '位於村莊中心的公寓，每間都有桑拿和烘乾櫃，部分附按摩浴缸。' },
-        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: '步行就能到纜車；較大的房型（46–81.5 m²）附私人桑拿。' },
-        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: '部分客房可眺望Juhannuskallio；餐廳供應馴鹿肉和Kitka湖的魚。' },
+        { name: 'Ruka Ski Chalets', propertyQuery: 'Ruka Ski Chalets', sid: 'destination_ruka_ski_chalets', note: '步行就能到纜車。較大的房型（46–81.5 m²）附私人桑拿。' },
+        { name: 'Hotel Royal Ruka', propertyQuery: 'Hotel Royal Ruka', sid: 'destination_ruka_royal', note: '部分客房可眺望Juhannuskallio。餐廳供應馴鹿肉和Kitka湖的魚。' },
         { name: 'Ski-Inn RukaValley', propertyQuery: 'Ski-Inn RukaValley', sid: 'destination_ruka_rukavalley', note: '位於Ruka Valley的飯店客房與公寓，在山的Saarua那一側。' },
       ],
     },
@@ -893,7 +833,7 @@ Karhunkierros步道的健行季從5月底到10月；7月和有秋色可賞的9�
     { name: '魯卡全部住宿', href: HOTEL_SEARCH_FOR('zh-CN').ruka, sid: 'destination_ruka_all_search', note: '在Trip.com瀏覽魯卡的飯店與公寓。' },
   ],
   transport: [
-    { mode: 'plane', label: '從庫薩莫機場（KAO）出發', detail: '芬蘭航空全年有赫爾辛基航班，約1小時；2026–27年冬季另有來自8個歐洲城市的9個直飛航班。開車到魯卡30分鐘。' },
+    { mode: 'plane', label: '從庫薩莫機場（KAO）出發', detail: '芬蘭航空（Finnair）全年有赫爾辛基航班，約1小時。2026–27年冬季另有來自8個歐洲城市的9個直飛航班。開車到魯卡30分鐘。' },
     { mode: 'bus', label: '機場巴士到魯卡村', detail: '銜接每一班定期航班。請提前預訂座位，最晚在出發前24小時。' },
     { mode: 'train', label: '夜車到凱米耶爾維', detail: '每天從赫爾辛基發車，再轉乘開往魯卡的巴士；火車誤點時，巴士最多等候60分鐘。' },
     { mode: 'car', label: '從赫爾辛基開車', detail: '走5號公路，800公里出頭。到了村裡，請把車停在地下停車場。' },

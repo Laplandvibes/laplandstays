@@ -18,7 +18,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Accommodaties bij naam",
-        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim en Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels en Harriniva. We zeggen altijd welke plek we bedoelen en schrijven niet alleen “een luxe huisje”."
+        "body": 'Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim en Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels en Harriniva. We zeggen altijd welke plek we bedoelen en schrijven nooit alleen "een luxe huisje".'
       },
       {
         "title": "De commissie beslist niet",
@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "Waarvoor gebruikt",
     "reviewerEyebrow": "Wie het onderhoudt",
     "reviewerH2": "Achter LaplandStays",
-    "reviewerRole": "Redacteur en uitgever, LaPeso Oy",
+    "reviewerRole": "Redactie en uitgever · LaPeso Oy",
     "reviewerBody1": "Vesa Pesola is oprichter van LaPeso Oy en verantwoordelijk voor de inhoud van LaplandStays en de andere sites van het LaplandVibes-netwerk. Stuur vragen, samenwerkingsvoorstellen en correcties naar",
     "reviewerBody2": "we antwoorden meestal dezelfde dag.",
     "corrEyebrow": "Als iets niet klopt",

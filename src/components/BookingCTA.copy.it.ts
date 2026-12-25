@@ -2,7 +2,7 @@ import type { Copy } from './BookingCTA.copy.types'
 
 const copy: Copy = {
     eyebrow: 'Pronti quando vuole',
-    h2: "L'aurora non aspetta",
+    h2: "L'aurora boreale non aspetta",
     lead: 'Igloo di vetro e chalet aurora sono in numero limitato, e le settimane di Natale, Capodanno e delle vacanze scolastiche invernali si riempiono per prime. Controlli ora le date libere.',
     primaryCta: 'Vedi prezzi e disponibilità',
     secondaryCta: 'Cominciare da Levi',
@@ -16,7 +16,7 @@ const copy: Copy = {
     ],
     seasonAnchors: [
       { label: 'Igloo di vetro', value: 'Prenoti presto', sub: 'Kakslauttanen, Levin Iglut' },
-      { label: 'Chalet aurora', value: '4 mete', sub: '' },
+      { label: "Chalet per l'aurora boreale", value: '4 mete', sub: '' },
       { label: 'Hotel di Lapponia', value: 'Levi · Ylläs · Saariselkä', sub: '' },
     ],
   }

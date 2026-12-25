@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Accommodaties in Lapland op prijs',
   heading: 'Van duur naar goedkoop',
-  lead: 'Vijf soorten overnachtingen in Lapland, van de duurste tot de goedkoopste, met voorbeelden van elke soort. De prijs hangt af van het seizoen en de week, dus die ziet u bij de boekingsdienst voor uw eigen data.',
+  lead: 'Vijf soorten nachten in Lapland, van de duurste tot de goedkoopste, met voorbeelden van elk. De prijs hangt af van het seizoen en de week, dus die ziet u bij de boekingsdienst voor uw eigen data.',
   scale: { low: 'Goedkoper', high: 'Duurder' },
   tiers: [
     {

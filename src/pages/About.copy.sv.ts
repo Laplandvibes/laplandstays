@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Snötyngda björkar mot en gyllene vinterhimmel i Saariselkä i finska Lappland, med granar nedanför",
     "intro": "LaplandStays är boendeguiden vi själva saknade när vänner frågade var man ska bo i Lappland.",
     "missionEyebrow": "Varför den finns",
-    "missionH2": "En guide till var du sover i Lappland",
+    "missionH2": "En guide till var du kan bo i Lappland",
     "missionP1": "LaplandStays är en liten guide som nämner boendena vid namn. Vi skriver inga nattpriser, eftersom ett pris på en sida är gammalt efter en vecka. Däremot berättar vi vilka ställen som blir fullbokade flera månader i förväg.",
     "missionP2": "Vi är en guide, inte en bokningstjänst. När du går vidare till en bokningspartner ingår du avtalet med den, och den sköter bokningen och betalningen. Vi får provision på bokningar som görs via våra länkar. Den höjer inte ditt pris och avgör inte vad vi rekommenderar.",
     "opEyebrow": "Operatör",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Boenden vid namn",
-        "body": "Vi använder alltid boendets eget namn, till exempel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka eller Arctic TreeHouse Hotel. Då vet du direkt vilket boende vi menar."
+        "body": "Vi använder alltid ställets eget namn, till exempel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka eller Arctic TreeHouse Hotel. Du vet direkt vilket ställe vi menar."
       },
       {
         "title": "Priset från bokningstjänsten",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Småsakerna som avgör",
-        "body": "Flygbussen kostar 13 € från Kittilä till Levi, 15 € från Ivalo till Saariselkä och 8 € från Rovaniemi flygplats till centrum. Vi berättar också var du kan åka skidor ända till dörren och vilka månader som fylls först."
+        "body": "Flygbussen kostar 13 € från Kittilä till Levi, 15 € från Ivalo till Saariselkä och 8 € från Rovaniemi flygplats till centrum. Vi berättar också var du kan åka skidor ända till dörren och vilka månader som blir fullbokade först."
       }
     ],
     "ctaH2": "När du är redo",

@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: '라플란드 숙소 가격대',
   heading: '비싼 순서대로',
-  lead: '라플란드의 밤 다섯 가지를 가장 비싼 것부터 가장 저렴한 것까지, 예시 숙소와 함께 소개합니다. 요금은 계절과 주에 따라 달라지므로, 원하시는 날짜의 요금은 예약 서비스에서 확인하실 수 있습니다.',
+  lead: '라플란드의 밤 다섯 가지를 가장 비싼 것부터 가장 저렴한 것까지, 예시와 함께 정리했습니다. 요금은 시즌과 주에 따라 달라지므로, 원하는 날짜의 요금은 예약 서비스에서 확인할 수 있습니다.',
   scale: { low: '저렴한 편', high: '비싼 편' },
   tiers: [
     {

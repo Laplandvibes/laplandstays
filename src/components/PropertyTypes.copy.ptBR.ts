@@ -3,18 +3,18 @@ import type { Copy } from './PropertyTypes.copy.types'
 const copy: Copy = {
     eyebrow: 'Tipos de hospedagem',
     h2: 'Quatro tipos de hospedagem na Lapônia',
-    lead: 'Um iglu de vidro, uma cabana à beira do lago, um apartamento junto às pistas ou uma casa na árvore? Escolha o tipo de noite que você quer. Os preços e as datas livres você vê no site do nosso parceiro de reservas.',
+    lead: 'Um iglu de vidro, uma cabana à beira do lago, um apartamento junto à pista ou uma casa na árvore? Escolha o tipo de noite que você quer. Preços e datas livres estão no site do nosso parceiro de reservas.',
     checkAvailability: 'Ver disponibilidade',
     types: [
       {
-        title: 'Iglus de vidro e cabanas de aurora',
-        short: 'Durma sob a aurora boreal.',
-        body: 'Quartos com teto de vidro em que você vê o céu da cama. Ficam no Kakslauttanen, no Levin Iglut, no Star Arctic e no Aurora Village.',
+        title: 'Iglus de vidro e cabanas para ver a aurora boreal',
+        short: 'Adormeça sob a aurora boreal.',
+        body: 'Quartos com teto de vidro para ver o céu sem sair da cama. Eles ficam no Kakslauttanen, no Levin Iglut, no Star Arctic e no Aurora Village.',
       },
       {
-        title: 'Cabanas à beira do lago com aurora',
-        short: 'Sauna, lago congelado e silêncio.',
-        body: 'Uma cabana de troncos tradicional, com sauna própria e a margem do lago logo em frente à porta. Dá para ver longe sobre o lago, então sobra céu.',
+        title: 'Cabanas à beira do lago para ver a aurora boreal',
+        short: 'Sauna, um lago congelado e silêncio.',
+        body: 'Uma cabana de troncos tradicional, com sauna própria e a margem logo em frente à porta. A vista alcança longe sobre o lago, e dá para ver bastante céu.',
       },
       {
         title: 'Chalés ao pé das pistas e hotéis da Lapônia',
@@ -23,8 +23,8 @@ const copy: Copy = {
       },
       {
         title: 'Casas na árvore árticas e lodges de design',
-        short: 'Um belo quarto em plena floresta.',
-        body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka e Wilderness Hotel Nellim foram projetados para a paisagem. Muita madeira, janelas grandes e floresta ao redor.',
+        short: 'Um quarto bonito no meio da floresta.',
+        body: 'Arctic TreeHouse Hotel, Muotka e Nellim foram projetados em função da paisagem. Muita madeira, janelas grandes e floresta ao redor.',
       },
     ],
   }

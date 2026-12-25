@@ -35,7 +35,7 @@ const copy = {
 
     partnerEyebrow: 'Where we look first',
     partnerH2: 'Cabin search with Lomarengas',
-    partnerBody: 'Lomarengas is a Finnish cabin rental agency with more than 4,400 holiday homes around the country, from ski cabins by the Levi slopes to lakeside cabins in the far north. Listings show photos, exact locations and week-by-week pricing, and every cabin lists what is included.',
+    partnerBody: 'Lomarengas is a Finnish cabin rental agency with places all over the country, from ski cabins by the Levi slopes to lakeside cabins in the far north. Listings show photos, exact locations and week-by-week pricing, and every cabin lists what is included.',
     partnerNote: 'The links below take you to lomarengas.fi, where the search, prices and booking are handled by Lomarengas. If you book through these links, LaplandStays earns a commission, and it costs you nothing.',
     partnerCta: 'Browse Lapland cabins',
 
@@ -86,7 +86,7 @@ const copy = {
         bullets: [
           'Best for the northern lights, snowshoeing and people who have been to Lapland before',
           'Ivalo airport is 25 km away, about 25 minutes',
-          'The top of Kaunispää and Finland’s longest toboggan run are right above the village',
+          'The top of Kaunispää and a long toboggan run are right above the village',
         ],
         note: '',
         cta: 'Saariselkä cabins · Lomarengas',

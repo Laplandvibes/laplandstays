@@ -25,7 +25,7 @@ const zhCN: IceHotelsCopy = {
   adBadge: '包含聯盟連結',
   h1: '芬蘭冰旅館',
   lead:
-    '2026–27年冬季，芬蘭拉普蘭有三個地方能讓您睡在用雪砌成的房間裡：羅瓦涅米附近的Arctic SnowHotel、於拉斯附近的SnowVillage，以及皮哈附近Lucky Ranch的雪屋。名氣最大的冰旅館ICEHOTEL其實在瑞典。本頁說明每個地方的住宿包含哪些內容，以及不過夜也能參觀的地點。',
+    '2026–27年冬季，芬蘭拉普蘭有三個地方能讓您睡在用雪砌成的房間裡。分別是羅瓦涅米附近的Arctic SnowHotel、於拉斯附近的SnowVillage，以及皮哈附近Lucky Ranch的雪屋。名氣最大的冰旅館ICEHOTEL在瑞典。本頁說明每個地方的住宿包含哪些內容，以及不過夜也能參觀的地點。',
   heroAlt: '羅瓦涅米附近Arctic SnowHotel的雪屋套房，雪拱下立著透明冰柱，後方是鋪著毛皮的床，前方放著馴鹿皮',
 
   staysEyebrow: '拉普蘭雪飯店',
@@ -34,12 +34,12 @@ const zhCN: IceHotelsCopy = {
     '這三處每年冬天都會重建，所以房間、主題和日期年年不同。以下是各家官網針對即將到來的這一季所做的說明。',
   arctic: {
     name: 'Arctic SnowHotel & Glass Igloos',
-    place: '羅瓦涅米，Lehtoahontie 27：距市中心與聖誕老人村約26公里（30分鐘），距機場40分鐘',
+    place: '羅瓦涅米，Lehtoahontie 27。距市中心與聖誕老人村約26公里（30分鐘），距機場40分鐘',
     facts: [
       '冰雪飯店的營業期間為12月15日至3月31日。',
       '冰雪飯店內的溫度維持在0至−5°C之間。',
       '住宿含專為極寒設計的睡袋和自助式早餐，並可使用溫暖的Snowhotel Lounge和共用的芬蘭桑拿。',
-      '雪屋客房從21:00起由您專用。晚餐和從羅瓦涅米出發的接駁包含在度假村的套裝行程中，房價本身不含。',
+      '雪屋客房從21點起由您使用。房價不含晚餐和從羅瓦涅米出發的接駁，這些包含在度假村的套裝行程中。',
       '不建議未滿5歲的兒童在此過夜。',
     ],
     glassNote: [
@@ -56,7 +56,7 @@ const zhCN: IceHotelsCopy = {
     facts: [
       '開放期間為2026年12月25日至2027年4月4日，每天10:00–22:00。',
       '自2001年起，每年都用雪和天然冰從頭打造。2026–27年冬季以電影系列《冰原歷險記》（Ice Age）為主題。',
-      '能過夜的只有一間雙人雪屋套房，以套裝行程販售，內容包括導覽、在冰餐廳享用晚餐、一間附桑拿與熱水浴缸的拉普蘭傳統小屋（kota），以及在溫暖的餐廳吃早餐。這間套房需以電子郵件向SnowVillage預訂，而且套房頁面上寫的仍是2025–26年冬季的內容。',
+      '能過夜的只有一間雙人雪屋套房，以套裝行程販售，內容包括導覽、在冰餐廳享用晚餐、一間附桑拿與熱水浴缸的傳統小屋（kota），以及在溫暖的餐廳吃早餐。請以電子郵件向SnowVillage預訂，套房的網頁上寫的仍是2025–26年冬季的內容。',
       '開放時間內，每天都有巴士從萊維和於拉斯開往這裡。',
     ],
   },
@@ -74,7 +74,7 @@ const zhCN: IceHotelsCopy = {
   nightEyebrow: '訂房之前',
   nightH2: '在雪屋過夜是什麼感覺',
   night: [
-    { title: '整夜都在零度以下', body: 'Arctic SnowHotel的房間整夜維持在0至−5°C之間，Lucky Ranch的雪屋則始終低於0°C。寒冷也是這一晚的一部分。想要有暖氣的房間，請選玻璃屋。' },
+    { title: '整夜都在零度以下', body: 'Arctic SnowHotel的房間整夜在0至−5°C之間，Lucky Ranch則始終低於0°C。寒冷也是體驗的一部分。想要有暖氣的房間，請選玻璃屋。' },
     { title: '保暖靠睡袋', body: 'Arctic SnowHotel提供專為極寒設計的睡袋，Lucky Ranch則提供保暖睡袋和熱水袋。您不必自備。' },
     { title: '溫暖的地方就在隔壁', body: 'Arctic SnowHotel有溫暖的Snowhotel Lounge和桑拿，Lucky Ranch的雪屋旁則有溫暖的休息小屋。夜裡如果太冷，隨時有地方可去。' },
     { title: '兒童', body: 'Arctic SnowHotel不建議未滿5歲的兒童在雪屋客房過夜。Lucky Ranch推薦身體健康的大人和小孩入住雪屋。SnowVillage沒有說明年齡規定，請在訂房前先詢問。' },
@@ -83,20 +83,20 @@ const zhCN: IceHotelsCopy = {
   visitsEyebrow: '不過夜也能去',
   visitsH2: '白天就能參觀的冰雪景點',
   visitsIntro:
-    '不在雪屋過夜，也能走進冰雪打造的空間參觀。Arctic SnowHotel和SnowVillage都有販售日間門票；Snowman World與SnowCastle of Kemi（凱米冰雪城堡）則只能白天參觀。',
+    '不過夜也能走進冰雪打造的空間參觀。Arctic SnowHotel和SnowVillage都有販售日間門票。Snowman World和凱米的冰雪城堡只供參觀，不能過夜。',
   visitHeaders: { name: '地點', place: '位置', season: '開放期間', what: '參觀內容' },
   visits: [
     {
       name: 'Arctic SnowHotel',
       place: '羅瓦涅米，距市中心26公里',
       season: '12月15日–3月31日，每天10:00–20:00',
-      what: '日間門票可參觀冰雪藝術、冰教堂、冰餐廳和冰吧，也可以加購45分鐘的導覽。',
+      what: '日間門票可參觀冰雪藝術、冰教堂、冰餐廳和冰吧。可以加購45分鐘的導覽。',
     },
     {
       name: 'Lapland Hotels SnowVillage',
       place: '基蒂萊的Lainio',
       season: '2026年12月25日–2027年4月4日，每天10:00–22:00',
-      what: '冰雪藝術、冰吧、婚禮場地、雪屋套房、電影院和冰滑梯。門票只在櫃檯販售；導覽需事先預約。',
+      what: '冰雪藝術、冰吧、婚禮場地、雪屋套房、電影院和冰滑梯。門票只在櫃檯販售，導覽必須事先預約。',
     },
     {
       name: 'Snowman World',
@@ -107,7 +107,7 @@ const zhCN: IceHotelsCopy = {
     {
       name: 'SnowCastle of Kemi',
       place: '凱米，距凱米-托爾尼奧機場8公里',
-      season: '冬季樂園1月–4月初（2027年的日期尚未公佈）；SnowExperience全年開放',
+      season: '冬季樂園1月至4月初開放（2027年的日期尚未公布），SnowExperience全年開放',
       what: '雪堡本身已經多年沒有再建造，目前也沒有冰雪飯店。室內的SnowExperience全年維持在−5°C。',
     },
   ],
@@ -135,7 +135,7 @@ const zhCN: IceHotelsCopy = {
   ],
 
   checkedNote:
-    '各地點資訊已於2026年10月22日在各家官網查核。冰雪飯店每年冬天重建，日期和住宿包含的內容都可能變動，訂房前請以各家官網為準。',
+    '各地點資訊已於2026年10月22日在各家官網查核。冰雪飯店每年冬天重建，日期和一晚包含的內容都可能變動。訂房前請查看該住宿自己的頁面。',
 }
 
 export default zhCN

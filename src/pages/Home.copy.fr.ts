@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Où séjourner en Laponie pour observer les aurores boréales ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Plus vous allez vers le nord, plus les aurores boréales sont fréquentes. À la latitude de Saariselkä, elles apparaissent environ une nuit claire sur deux. C'est hors des villages qu'il fait le plus sombre, par exemple à Kakslauttanen, à Muotka et à Star Arctic près de Saariselkä, ou à Nellim au bord du lac Inari."
+          "text": "Plus vous allez vers le nord, plus les aurores boréales sont fréquentes. À la latitude de Saariselkä, elles apparaissent environ une nuit dégagée sur deux. C'est hors des villages qu'il fait le plus sombre, par exemple à Kakslauttanen, à Muotka et à Star Arctic près de Saariselkä, ou à Nellim au bord du lac Inari."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Quelle destination de Laponie convient le mieux à un premier voyage ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi est la plus simple. En hiver, des vols directs relient Kittilä à de nombreuses villes, et les restaurants, les boutiques et les safaris sont accessibles à pied. Ylläs est plus calme. Saariselkä et Inari vous conviennent si vous voulez aller plus loin dans la nature sauvage ou dormir sous un toit de verre."
+          "text": "Levi est le choix le plus simple. En hiver, des vols directs relient Kittilä à de nombreuses villes, et restaurants, boutiques et safaris sont accessibles à pied. Ylläs est plus calme. Saariselkä et Inari vous conviennent si vous voulez aller plus loin dans la nature ou dormir sous un toit de verre."
         }
       }
     ]

@@ -23,7 +23,7 @@ const de: IceHotelsCopy = {
   adBadge: 'Enthält Werbelinks',
   h1: 'Eishotels in Finnland',
   lead:
-    'Im Winter 2026/27 können Sie in Finnisch-Lappland an drei Orten in einem Zimmer aus Schnee übernachten: im Arctic SnowHotel bei Rovaniemi, im SnowVillage bei Ylläs und in den Schneeiglus der Lucky Ranch bei Pyhä. Das bekannteste Eishotel, das ICEHOTEL, liegt in Schweden. Hier lesen Sie, was zu jeder Übernachtung gehört und welche Orte Sie auch ohne Übernachtung besuchen können.',
+    'Im Winter 2026/27 können Sie in Finnisch-Lappland an drei Orten in einem Zimmer aus Schnee übernachten. Das sind das Arctic SnowHotel bei Rovaniemi, das SnowVillage bei Ylläs und die Schneeiglus der Lucky Ranch bei Pyhä. Das bekannteste Eishotel, das ICEHOTEL, liegt in Schweden. Hier lesen Sie, was zu jeder Übernachtung gehört und welche Orte Sie auch ohne Übernachtung besuchen können.',
   heroAlt: 'Eine Schneesuite im Arctic SnowHotel bei Rovaniemi, mit klaren Eissäulen unter Schneebögen, einem Bett mit Felldecken dahinter und einem Rentierfell davor',
 
   staysEyebrow: 'Schneehotels in Lappland',
@@ -32,12 +32,12 @@ const de: IceHotelsCopy = {
     'Alle drei werden jeden Winter neu gebaut, deshalb ändern sich Zimmer, Themen und Termine von Jahr zu Jahr. Die Angaben unten stammen jeweils von der eigenen Website des Ortes und beziehen sich auf die kommende Saison.',
   arctic: {
     name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi: etwa 26 km (30 Min.) vom Stadtzentrum und vom Weihnachtsmanndorf, 40 Min. vom Flughafen',
+    place: 'Lehtoahontie 27, Rovaniemi. Etwa 26 km (30 Min.) vom Stadtzentrum und vom Weihnachtsmanndorf, 40 Min. vom Flughafen',
     facts: [
       'Das Schneehotel ist vom 15. Dezember bis zum 31. März geöffnet.',
       'Im Schnee- und Eishotel bleibt die Temperatur zwischen 0 und −5 °C.',
       'Zu einer Übernachtung gehören Schlafsäcke für extreme Kälte, Zugang zur warmen Snowhotel Lounge, eine gemeinsame finnische Sauna und ein Frühstücksbuffet.',
-      'Ihr Schneezimmer steht Ihnen ab 21:00 Uhr allein zur Verfügung. Abendessen und Transfers ab Rovaniemi sind in den Paketen des Resorts enthalten, nicht im Zimmerpreis.',
+      'Das Schneezimmer gehört Ihnen ab 21 Uhr. Abendessen und Transfers ab Rovaniemi sind nicht im Zimmerpreis enthalten. Sie gehören zu den Paketen des Resorts.',
       'Für Kinder unter 5 Jahren wird eine Übernachtung nicht empfohlen.',
     ],
     glassNote: [
@@ -54,7 +54,7 @@ const de: IceHotelsCopy = {
     facts: [
       'Geöffnet vom 25. Dezember 2026 bis zum 4. April 2027, täglich 10:00–22:00 Uhr.',
       'Seit 2001 wird es jedes Jahr von Grund auf aus Schnee und Natureis neu gebaut. Das Thema für den Winter 2026/27 ist Ice Age, nach der gleichnamigen Filmreihe.',
-      'Übernachten können Sie nur in einer einzigen Schneesuite für zwei Personen. Die Suite gibt es als Paket mit Führung, Abendessen im Eisrestaurant, einer Kota-Hütte mit Sauna und Whirlpool sowie Frühstück in einem warmen Restaurant. Gebucht wird sie per E-Mail beim SnowVillage, und ihre Seite beschreibt noch den Winter 2025/26.',
+      'Übernachten können Sie nur in einer einzigen Schneesuite für zwei Personen. Es gibt sie als Paket mit Führung, Abendessen im Eisrestaurant, einer Kota-Hütte mit Sauna und Whirlpool sowie Frühstück in einem warmen Restaurant. Sie buchen sie per E-Mail beim SnowVillage, und die Webseite zur Suite beschreibt noch den Winter 2025/26.',
       'Während der Öffnungszeiten fährt täglich ein Bus ab Levi und Ylläs.',
     ],
   },
@@ -72,7 +72,7 @@ const de: IceHotelsCopy = {
   nightEyebrow: 'Vor der Buchung',
   nightH2: 'Was Sie in einer Nacht im Schnee erwartet',
   night: [
-    { title: 'Es bleibt unter null', body: 'Im Arctic SnowHotel liegt die Temperatur im Zimmer die ganze Nacht zwischen 0 und −5 °C, auf der Lucky Ranch immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, wählen Sie ein Glasiglu.' },
+    { title: 'Es bleibt unter null', body: 'Im Arctic SnowHotel liegt die Temperatur im Zimmer die ganze Nacht zwischen 0 und −5 °C, auf der Lucky Ranch immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, nehmen Sie ein Glasiglu.' },
     { title: 'Der Schlafsack hält warm', body: 'Das Arctic SnowHotel stellt Schlafsäcke für extreme Kälte bereit, die Lucky Ranch warme Schlafsäcke und Wärmflaschen. Einen eigenen Schlafsack müssen Sie nicht mitbringen.' },
     { title: 'Ein warmer Raum gleich nebenan', body: 'Das Arctic SnowHotel hat die warme Snowhotel Lounge und eine Sauna, die Lucky Ranch ein warmes Basecamp neben den Iglus. Wird es Ihnen nachts zu kalt, können Sie dorthin ausweichen.' },
     { title: 'Kinder', body: 'Das Arctic SnowHotel rät von einer Nacht in seinen Schneezimmern mit Kindern unter 5 Jahren ab. Die Lucky Ranch empfiehlt ihre Iglus gesunden Erwachsenen und Kindern. Das SnowVillage nennt keine Altersgrenze, fragen Sie also vor der Buchung nach.' },
@@ -81,7 +81,7 @@ const de: IceHotelsCopy = {
   visitsEyebrow: 'Ohne Übernachtung',
   visitsH2: 'Schnee und Eis für einen Tagesbesuch',
   visitsIntro:
-    'Räume aus Schnee und Eis können Sie auch besichtigen, ohne dort zu übernachten. Das Arctic SnowHotel und das SnowVillage verkaufen Tagestickets; Snowman World und das SnowCastle of Kemi können Sie nur tagsüber besuchen.',
+    'Räume aus Schnee und Eis können Sie auch besichtigen, ohne dort zu übernachten. Das Arctic SnowHotel und das SnowVillage verkaufen Tagestickets. Snowman World und die Schneeburg von Kemi können Sie nur besichtigen, übernachten können Sie dort nicht.',
   visitHeaders: { name: 'Ort', place: 'Lage', season: 'Saison', what: 'Was Sie sehen' },
   visits: [
     {
@@ -94,7 +94,7 @@ const de: IceHotelsCopy = {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',
       season: '25. Dezember 2026 – 4. April 2027, täglich 10:00–22:00 Uhr',
-      what: 'Schnee- und Eiskunst, die Eisbar, ein Raum für Trauungen, eine Schneesuite, ein Kino und eine Eisrutsche. Tickets gibt es nur an der Rezeption; Führungen werden im Voraus gebucht.',
+      what: 'Schnee- und Eiskunst, die Eisbar, ein Raum für Trauungen, eine Schneesuite, ein Kino und eine Eisrutsche. Tickets gibt es nur an der Rezeption, und Führungen müssen Sie im Voraus buchen.',
     },
     {
       name: 'Snowman World',
@@ -105,7 +105,7 @@ const de: IceHotelsCopy = {
     {
       name: 'SnowCastle of Kemi',
       place: 'Kemi, 8 km vom Flughafen Kemi-Tornio',
-      season: 'Winterpark Januar – Anfang April (Termine für 2027 noch nicht veröffentlicht); SnowExperience ganzjährig',
+      season: 'Winterpark Januar bis Anfang April (Termine für 2027 noch nicht veröffentlicht), SnowExperience ganzjährig',
       what: 'Das eigentliche Schneeschloss wird seit Jahren nicht mehr gebaut, und ein Schneehotel gibt es derzeit nicht. Die SnowExperience im Innenbereich wird das ganze Jahr auf −5 °C gehalten.',
     },
   ],
@@ -133,7 +133,7 @@ const de: IceHotelsCopy = {
   ],
 
   checkedNote:
-    'Angaben am 22. Oktober 2026 auf der eigenen Website des jeweiligen Ortes geprüft. Schneehotels werden jeden Winter neu gebaut, deshalb können sich Termine und Leistungen einer Nacht ändern: Bitte prüfen Sie vor der Buchung die eigene Seite der Unterkunft.',
+    'Angaben am 22. Oktober 2026 auf der eigenen Website des jeweiligen Ortes geprüft. Schneehotels werden jeden Winter neu gebaut, deshalb können sich Termine und Leistungen ändern. Sehen Sie vor der Buchung auf der Seite der Unterkunft nach.',
 }
 
 export default de

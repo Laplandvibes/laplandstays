@@ -26,25 +26,25 @@ const de: GlassIgloosCopy = {
   typesEyebrow: 'Erst die Typen kennen',
   typesH2: 'Was als Glasiglu gilt',
   typesIntro:
-    'Unter dem Namen „Iglu“ werden in Lappland drei verschiedene Dinge verkauft. Der Unterschied beim Komfort kommt vor allem vom Typ und von der Größe: ein kleines Iglu für zwei oder drei Gäste oder eine Hütte für die Familie.',
+    'Unter dem Namen „Iglu“ werden in Lappland drei verschiedene Dinge verkauft. Der Komfort hängt vor allem von Art und Größe des Zimmers ab. Es kann ein kleines Iglu für zwei oder drei sein oder eine Hütte für die ganze Familie.',
   typeCards: [
     {
       title: 'Freistehendes Glasiglu',
       tagline: 'Kleine Kuppel oder Hütte, Dach ganz aus Glas',
       body: 'Eine beheizte Einheit, die für sich im Schnee steht, mit Glas über dem Bett und oft auch an den Wänden. Das Kakslauttanen Arctic Resort in Saariselkä und Golden Crown Levin Iglut bei Levi gehören zu diesem Typ. Sie sehen den Himmel, ohne aufzustehen.',
-      forWho: 'Ideal für: Paare auf Polarlichtreise und alle, die vom Bett aus fotografieren wollen.',
+      forWho: 'Ideal für Paare auf Polarlichtreise und alle, die vom Bett aus fotografieren wollen.',
     },
     {
       title: 'Hütte oder Zimmer mit Glasdach',
       tagline: 'Eine Hütte oder ein Hotelzimmer mit Glasdach',
       body: 'Eine gewöhnliche Hütte oder ein Hotelzimmer, bei dem ein Teil des Dachs aus Glas ist. Wilderness Hotels nennen ihre Hütten Aurora Cabins und geben ihnen ein beheiztes Glasdach; das Star Arctic Hotel auf dem Fjäll Kaunispää hat ein dreiteiliges Glasdach über dem Bett. Weil meist weniger vom Raum aus Glas ist, lassen sich Wärme, Dunkelheit und Privatsphäre oft leichter regeln.',
-      forWho: 'Ideal für: alle, denen Komfort wichtiger ist, und längere Aufenthalte.',
+      forWho: 'Ideal für alle, denen Komfort am wichtigsten ist, und für längere Aufenthalte.',
     },
     {
       title: 'Schneeiglu (Schneehotel)',
       tagline: 'Ähnlicher Name, anderes Produkt',
       body: 'Ein Zimmer aus Schnee und Eis, das jeden Winter neu gebaut wird und in dem die Temperatur zwischen 0 und −5 °C bleibt. Das Schneehotel des Arctic SnowHotel & Glass Igloos bei Rovaniemi öffnet jedes Jahr am 15. Dezember, stellt Schlafsäcke für extreme Kälte bereit und rät von einer Übernachtung mit Kindern unter 5 Jahren ab. Ein Glasiglu ist ein warmes Zimmer mit Blick in den Himmel; hier ist die kalte Nacht selbst das Erlebnis.',
-      forWho: 'Ideal für: eine Nacht Abenteuer. Den meisten reicht eine Nacht.',
+      forWho: 'Ideal für eine Nacht Abenteuer. Den meisten reicht eine Nacht.',
     },
   ],
   typesNote: [
@@ -55,7 +55,7 @@ const de: GlassIgloosCopy = {
     ' von LaplandVibes.',
   ],
   kidsNote:
-    'Mit Kindern sollten Sie vor allem beim Schneehotel genau hinsehen: Das Arctic SnowHotel rät von einer Nacht in den Schneezimmern mit Kindern unter 5 Jahren ab. Glasiglus sind beheizte Zimmer, aber Altersregeln und die Frage, ob ein Kind im Bett der Eltern schlafen darf, sind je nach Resort verschieden. Fragen Sie bei der Buchung nach.',
+    'Mit Kindern sollten Sie sich zuerst über das Schneehotel informieren. Das Arctic SnowHotel rät von einer Nacht in den Schneezimmern mit Kindern unter 5 Jahren ab. Glasiglus sind beheizte Zimmer, aber Altersregeln und die Frage, ob ein Kind im Bett der Eltern schlafen darf, sind je nach Resort verschieden. Fragen Sie bei der Buchung nach.',
 
   seasonEyebrow: 'Die Saison beginnt mit der Dunkelheit',
   seasonH2: 'Glasiglu-Saison',
@@ -74,7 +74,7 @@ const de: GlassIgloosCopy = {
       name: 'Kakslauttanen Arctic Resort',
       area: 'Saariselkä, 10 km südlich des Ortes',
       airport: 'Ivalo (IVL), 35 km, etwa 30 Min.',
-      feature: 'Glasiglus für bis zu 3 oder 5 Gäste und Kelo-Glasiglus: ein Blockhaus mit angebautem Glasiglu',
+      feature: 'Glasiglus für bis zu 3 oder 5 Gäste und Kelo-Glasiglus, bei denen ein Blockhaus mit einem Glasiglu verbunden ist',
     },
     starArctic: {
       name: 'Star Arctic Hotel',
@@ -134,7 +134,7 @@ const de: GlassIgloosCopy = {
       name: 'Northern Lights Ranch',
       area: 'Köngäs, 15 km von Levi',
       airport: 'Kittilä (KTT), 30 km',
-      feature: 'Sky View Cabins: Hütten im Iglu-Stil mit beheiztem Glasdach, in sechs Varianten',
+      feature: 'Sky View Cabins, Hütten im Iglu-Stil mit beheiztem Glasdach, in sechs Varianten',
     },
   },
   tableNote:
@@ -157,7 +157,7 @@ const de: GlassIgloosCopy = {
         },
         {
           name: 'Santa’s Igloos Arctic Circle',
-          body: 'Im Weihnachtsmanndorf, 5 km vom Flughafen: 71 Glasiglus mit beheizter Glasdecke.',
+          body: 'Im Weihnachtsmanndorf, 5 km vom Flughafen. Es gibt 71 Glasiglus mit beheizter Glasdecke.',
         },
       ],
       outro:
@@ -169,7 +169,7 @@ const de: GlassIgloosCopy = {
       eyebrow: 'Wenn der dunkle Himmel zählt',
       title: 'Saariselkä, Ivalo und Inari im Norden',
       intro:
-        'Der Flughafen Ivalo (IVL) liegt 25 km von Saariselkä und 11 km vom Zentrum Ivalos. Inari liegt weiter nördlich: Wilderness Hotels nennen vom Flughafen zu ihren Hotels in Inari und Nellim etwa 45 Minuten. Die Tageslichtwerte im Monatsüberblick dieser Website gelten für Rovaniemi (66,5° N), und der Winter in Saariselkä und Inari ist noch dunkler. Wenn das Polarlicht der Hauptgrund der Reise ist, ist das der Grund, nach Norden zu fahren.',
+        'Der Flughafen Ivalo (IVL) liegt 25 km von Saariselkä und 11 km vom Zentrum Ivalos. Inari liegt weiter nördlich, und Wilderness Hotels geben für die Fahrt vom Flughafen zu ihren Hotels in Inari und Nellim etwa 45 Minuten an. Die Tageslichtwerte im Monatsüberblick dieser Website gelten für Rovaniemi (66,5° N), und der Winter in Saariselkä und Inari ist noch dunkler. Wenn das Polarlicht der Hauptgrund der Reise ist, spricht das für den Norden.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -206,7 +206,7 @@ const de: GlassIgloosCopy = {
       properties: [
         {
           name: 'Golden Crown Levin Iglut',
-          body: 'Glasiglus 10 km vom Ort Levi, 340 m über dem Meer, 15 Minuten vom Flughafen Kittilä. Drei Zimmerklassen: Superior, Prime Superior und Suite. Die Iglu-Saison 2026/27 läuft vom 1. September bis zum 13. April; im September und Oktober ist das Resort nur dienstags bis samstags geöffnet.',
+          body: 'Glasiglus 10 km vom Ort Levi, 340 m über dem Meeresspiegel, 15 Minuten vom Flughafen Kittilä. Es gibt drei Zimmerklassen, Superior, Prime Superior und Suite. Die Iglu-Saison 2026/27 läuft vom 1. September bis zum 13. April. Im September und Oktober ist das Resort nur dienstags bis samstags geöffnet.',
         },
         {
           name: 'Northern Lights Ranch',
@@ -214,7 +214,7 @@ const de: GlassIgloosCopy = {
         },
       ],
       outro:
-        'Eine Iglu-Nacht ist eher ein Höhepunkt als eine Unterkunft für die ganze Woche, deshalb lohnt es sich selten, jede Nacht in einem Iglu zu verbringen. Wohnen Sie im Ort oder in einem Chalet nahe der Piste und hängen Sie ein oder zwei Iglu-Nächte ans Ende: tagsüber Ski, die letzte Nacht unter Glas.',
+        'Eine Iglu-Nacht ist eher ein Höhepunkt als eine Unterkunft für die ganze Woche, deshalb lohnt es sich selten, jede Nacht in einem Iglu zu verbringen. Wohnen Sie im Ort oder in einem Chalet nahe der Piste und hängen Sie ein oder zwei Iglu-Nächte ans Ende.',
       ctaLabel: 'Unterkünfte in Levi suchen',
       guideLinks: [{ to: '/destinations/levi', label: 'Reiseführer Levi' }],
     },
@@ -226,22 +226,22 @@ const de: GlassIgloosCopy = {
   questions: [
     {
       title: 'Wie viele Nächte haben Sie?',
-      body: 'Bei drei Nächten oder weniger beginnen Sie mit Rovaniemi: Die Transfers sind am kürzesten, also geht weniger Zeit für die Anreise verloren. Ab vier Nächten wird es realistisch, nach Ivalo zu fliegen und in den Norden nach Saariselkä oder Inari zu fahren.',
+      body: 'Bei drei Nächten oder weniger beginnen Sie mit Rovaniemi. Dort sind die Transfers am kürzesten, also geht weniger Zeit für Fahrten verloren. Ab vier Nächten wird es realistisch, nach Ivalo zu fliegen und in den Norden nach Saariselkä oder Inari zu fahren.',
     },
     {
       title: 'Geht es um Polarlichter oder ums Skifahren?',
-      body: 'Wenn das Polarlicht an erster Stelle steht, fahren Sie nach Norden: Der Winter in Saariselkä und Inari ist dunkler als in Rovaniemi. Wenn das Skifahren an erster Stelle steht, wählen Sie Levi. Wenn Sie beides möchten, verbinden Sie eine Skiwoche in Levi mit ein oder zwei Nächten bei Golden Crown Levin Iglut, oder Sie fahren im März in den Norden, wenn die Tage länger sind.',
+      body: 'Wenn das Polarlicht an erster Stelle steht, fahren Sie nach Norden. Der Winter in Saariselkä und Inari ist dunkler als in Rovaniemi. Wenn das Skifahren an erster Stelle steht, wählen Sie Levi. Wenn Sie beides möchten, verbinden Sie eine Skiwoche in Levi mit ein oder zwei Nächten bei Golden Crown Levin Iglut, oder Sie fahren im März in den Norden, wenn die Tage länger sind.',
     },
     {
       title: 'Wofür geben Sie das Budget aus?',
-      body: 'Mit demselben Geld wird die Reise eine andere, je nachdem, ob Sie jede Nacht in einem günstigeren Iglu verbringen oder normale Zimmer buchen und dazu eine Nacht in einem besseren. Vergleichen Sie den Gesamtpreis mit Essen und Transfers, nicht den Preis pro Nacht. Kakslauttanen bietet zum Beispiel eine Winterrate mit Frühstück und Abendessen an, prüfen Sie also, was jede Rate enthält.',
+      body: 'Mit demselben Geld wird die Reise eine andere, je nachdem, wie Sie es ausgeben. Sie können jede Nacht in einem günstigeren Iglu schlafen oder normale Zimmer buchen und dazu eine Nacht in einem besseren. Vergleichen Sie den Gesamtpreis inklusive Essen und Transfers, nicht den Preis pro Nacht. Kakslauttanen verkauft zum Beispiel einen Wintertarif mit Frühstück und Abendessen, prüfen Sie also, was jeder Tarif enthält.',
     },
   ],
 
   cabinCombo: {
     eyebrow: 'Ein einfacher Plan',
     h2: 'Ein oder zwei Iglu-Nächte und eine Hütte für den Rest der Woche',
-    body: 'Eine Iglu-Nacht ist eher ein Höhepunkt als eine Unterkunft für die ganze Woche. Eine Möglichkeit ist deshalb, ein oder zwei Nächte im Iglu zu verbringen und den Rest der Woche in einem Ferienhaus in derselben Gegend: Die ganze Gruppe hat Platz, und Sie können eine Woche lang eigene Sauna und Küche haben. Diese Website listet die Ferienhäuser je Region mit der Entfernung zum nächsten Ort.',
+    body: 'Eine Iglu-Nacht ist eher ein Höhepunkt als eine Unterkunft für die ganze Woche. Sie können ein oder zwei Nächte im Iglu verbringen und den Rest der Woche in einem Ferienhaus in derselben Gegend. Die ganze Gruppe hat Platz, und Sie können die Woche über eine eigene Sauna und Küche haben. Diese Website listet die Ferienhäuser je Region mit der Entfernung zum nächsten Ort.',
     linkLabel: 'Ferienhäuser in Lappland nach Region',
   },
 
@@ -252,7 +252,7 @@ const de: GlassIgloosCopy = {
       'Die Iglu-Resorts auf dieser Seite werden über drei Flughäfen erreicht: Rovaniemi (RVN), Kittilä (KTT) für Levi und Ivalo (IVL) für Saariselkä und Inari. Rovaniemi wird das ganze Jahr von Helsinki aus angeflogen. Im Winter haben alle drei Flughäfen zusätzlich Direktflüge aus mehreren europäischen Städten; die Verbindungen ändern sich von Jahr zu Jahr, prüfen Sie also Ihren eigenen Abflughafen.',
     ],
     [
-      'Die Fahrzeiten zu den einzelnen Resorts stehen in den Abschnitten zu den Regionen oben. Zur Orientierung: RVN liegt 10 km vom Zentrum Rovaniemis, KTT 15 km von Levi und IVL 25 km von Saariselkä.',
+      'Die Fahrzeiten zu den einzelnen Resorts stehen oben in den Abschnitten zu den Regionen. RVN liegt 10 km vom Zentrum Rovaniemis entfernt, KTT 15 km von Levi und IVL 25 km von Saariselkä.',
     ],
     [
       'Ohne Flug fährt der Nachtzug der finnischen Bahn VR von Helsinki nach Rovaniemi und kann auch Ihr Auto mitnehmen. Von Rovaniemi nach Saariselkä sind es mit dem Bus noch drei bis vier Stunden, für die Resorts im Norden ist ein Flug nach Ivalo also schneller. Einige Resorts verkaufen Flughafentransfers, im Paket oder als Extra; die übrigen Möglichkeiten finden Sie im ',
@@ -264,7 +264,7 @@ const de: GlassIgloosCopy = {
   itinerariesEyebrow: 'Planung',
   itinerariesH2: 'Wo die Iglu-Nächte in die Reise passen',
   itinerariesIntro:
-    'Legen Sie die Iglu-Nächte in die zweite Hälfte der Reise, aus zwei Gründen: Am ersten Abend sind Sie von der Anreise müde und bleiben seltener für das Polarlicht wach, und spätere Nächte sind eine Reserve, falls die ersten bewölkt sind.',
+    'Legen Sie die Iglu-Nächte in die zweite Hälfte der Reise, und zwar aus zwei Gründen. Am ersten Abend sind Sie von der Anreise müde und bleiben eher nicht für das Polarlicht wach, und spätere Nächte sind eine Reserve, falls die ersten bewölkt sind.',
   itineraries: [
     {
       title: '3 Nächte in Rovaniemi',
@@ -301,7 +301,7 @@ const de: GlassIgloosCopy = {
     },
   ],
   inclusionsNote:
-    'Diese drei Punkte stehen hier mit Absicht nicht in einer festen Tabelle: Sie ändern sich mit jedem Tarif, und eine feste Tabelle wäre schneller veraltet als die Seiten der Resorts. Prüfen Sie es immer auf der Buchungsseite des Resorts.',
+    'Diese drei Punkte stehen hier mit Absicht nicht in einer festen Tabelle. Sie ändern sich mit jedem Tarif, und eine feste Tabelle wäre schneller veraltet als die Seiten der Resorts. Prüfen Sie die Angaben immer auf der Buchungsseite des Resorts.',
 
   bookingEyebrow: 'Zeitpunkt',
   bookingH2: 'Wann Sie ein Glasiglu buchen sollten',
@@ -327,7 +327,7 @@ const de: GlassIgloosCopy = {
   cloudy: [
     {
       title: 'Mehr als eine Nacht buchen',
-      body: 'Eine Nacht ist ein Glücksspiel, zwei oder drei verbessern Ihre Chancen. Legen Sie die Iglu-Nächte ans Ende der Reise, dann haben Sie eine weitere Chance, falls die ersten Nächte bewölkt waren.',
+      body: 'Eine Nacht kann bewölkt sein, mit zwei oder drei stehen die Chancen besser. Legen Sie die Iglu-Nächte ans Ende der Reise, dann haben Sie eine weitere Chance, falls die ersten Nächte bewölkt waren.',
     },
     {
       title: 'Einen Polarlicht-Alarm nutzen',
@@ -335,7 +335,7 @@ const de: GlassIgloosCopy = {
     },
     {
       title: 'Den bewölkten Abend vorher planen',
-      body: 'Sauna, ein Abendessen im Resort, ein Spaziergang draußen: Ein Plan, der auch unter Wolken funktioniert, macht den Abend nicht zur verlorenen Nacht.',
+      body: 'Sauna, ein Abendessen im Resort, ein Spaziergang draußen. Mit einem Plan, der auch unter Wolken funktioniert, fühlt sich der Abend nicht verloren an.',
     },
   ],
   cloudyOutro: [
@@ -350,7 +350,7 @@ const de: GlassIgloosCopy = {
   ctaPrimary: 'Beste Reisezeit',
   ctaSecondary: 'Unterkunftsarten',
   checkedNote:
-    'Angaben zu den Resorts am 18. Oktober 2026 auf der eigenen Website des jeweiligen Resorts geprüft. Saisonzeiten, Zimmer und Tarifinhalte ändern sich: Bitte auf der Website und Buchungsseite des Resorts bestätigen.',
+    'Angaben zu den Resorts am 18. Oktober 2026 auf der eigenen Website des jeweiligen Resorts geprüft. Saisonzeiten, Zimmer und Tarifinhalte ändern sich. Sehen Sie auf der Website und der Buchungsseite des Resorts nach.',
 }
 
 export default de

@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Schneebedeckte Birken vor goldenem Winterhimmel in Saariselkä, Finnisch-Lappland, darunter Fichten",
     "intro": "LaplandStays ist der Unterkunftsführer, den wir uns gewünscht hätten, als Freunde fragten, wo man in Lappland übernachtet.",
     "missionEyebrow": "Warum es das gibt",
-    "missionH2": "Ein Leitfaden, wo Sie in Lappland schlafen",
+    "missionH2": "Ein Wegweiser zu Unterkünften in Lappland",
     "missionP1": "LaplandStays ist ein kleiner Führer, der Unterkünfte beim Namen nennt. Wir nennen keine Übernachtungspreise, weil ein Preis auf einer Webseite nach einer Woche veraltet ist. Dafür sagen wir Ihnen, welche Häuser Monate im Voraus ausgebucht sind.",
     "missionP2": "Wir sind ein Reiseführer, kein Buchungsportal. Wenn Sie zu einem Buchungspartner wechseln, schließen Sie den Vertrag mit ihm, und er wickelt Buchung und Zahlung ab. Für Buchungen über unsere Links erhalten wir eine Provision. Sie erhöht Ihren Preis nicht und entscheidet nicht, was wir empfehlen.",
     "opEyebrow": "Betreiber",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Unterkünfte beim Namen",
-        "body": "Wir nennen jedes Haus bei seinem eigenen Namen, zum Beispiel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka oder Arctic TreeHouse Hotel. So wissen Sie sofort, welches Haus gemeint ist."
+        "body": "Wir nennen jede Unterkunft bei ihrem eigenen Namen, zum Beispiel Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka oder Arctic TreeHouse Hotel. So wissen Sie sofort, welche gemeint ist."
       },
       {
         "title": "Der Preis vom Buchungsdienst",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Die kleinen Dinge, die zählen",
-        "body": "Der Flughafenbus kostet von Kittilä nach Levi 13 €, von Ivalo nach Saariselkä 15 € und vom Flughafen Rovaniemi ins Zentrum 8 €. Wir sagen Ihnen auch, wo Sie auf Skiern bis vor die Tür fahren und welche Monate zuerst ausgebucht sind."
+        "body": "Der Flughafenbus kostet von Kittilä nach Levi 13 €, von Ivalo nach Saariselkä 15 € und vom Flughafen Rovaniemi ins Zentrum 8 €. Wir sagen Ihnen auch, wo Sie auf Skiern bis vor die Tür fahren können und welche Monate zuerst ausgebucht sind."
       }
     ],
     "ctaH2": "Bereit, wenn Sie es sind",

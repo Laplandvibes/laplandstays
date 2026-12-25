@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Hébergements de Laponie par prix',
   heading: 'Du plus cher au plus abordable',
-  lead: "Cinq sortes de nuits en Laponie, de la plus chère à la moins chère, avec des exemples pour chacune. Le prix dépend de la saison et de la semaine, vous le verrez donc sur le site de réservation, pour vos propres dates.",
+  lead: "Cinq sortes de nuits en Laponie, de la plus chère à la moins chère, avec des exemples pour chacune. Le prix dépend de la saison et de la semaine, consultez-le donc sur le site de réservation pour vos dates.",
   scale: { low: 'Plus abordable', high: 'Plus cher' },
   tiers: [
     {

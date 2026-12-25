@@ -52,7 +52,7 @@ const copy: ChromeCopy = {
   newsletter: {
     eyebrow: 'LaplandStays Insider',
     h2: 'Plan Your Lapland Trip With Us',
-    lead: 'We write only when there is something to tell you, such as how the season looks, when the igloos and cabins usually sell out and what to book first. You pick the days and pack the wool socks.',
+    lead: 'We write only when there is something to tell you. How the season looks, when the igloos and cabins usually sell out and what to book first. You pick the days and pack the wool socks.',
     emailPlaceholder: 'your@email.com',
     emailLabel: 'Email address',
     submit: 'Get the next email',

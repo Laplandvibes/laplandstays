@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Besneeuwde berken tegen een gouden winterlucht in Saariselkä, Fins Lapland, met sparren eronder",
     "intro": "LaplandStays is de accommodatiegids die we zelf misten toen vrienden vroegen waar je in Lapland kunt overnachten.",
     "missionEyebrow": "Waarom dit bestaat",
-    "missionH2": "Een gids voor waar u in Lapland slaapt",
+    "missionH2": "Een gids voor overnachten in Lapland",
     "missionP1": "LaplandStays is een kleine gids die accommodaties bij naam noemt. We vermelden geen nachtprijzen, want een prijs op een pagina is na een week verouderd. Wel vertellen we welke plekken maanden van tevoren vol raken.",
     "missionP2": "We zijn een gids, geen boekingsdienst. Als u doorgaat naar een boekingspartner, sluit u het contract met die partner, en die regelt de reservering en de betaling. We krijgen commissie over boekingen via onze links. Die maakt uw prijs niet hoger en bepaalt niet wat we aanbevelen.",
     "opEyebrow": "Beheerder",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Accommodaties bij naam",
-        "body": "We gebruiken altijd de eigen naam van een plek, bijvoorbeeld Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka of Arctic TreeHouse Hotel. U weet meteen welke plek we bedoelen."
+        "body": "We noemen een plek altijd bij de eigen naam, zoals Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka of Arctic TreeHouse Hotel. U weet meteen welke plek we bedoelen."
       },
       {
         "title": "De prijs van de boekingsdienst",

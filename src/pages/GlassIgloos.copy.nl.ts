@@ -28,25 +28,25 @@ const nl: GlassIgloosCopy = {
   typesEyebrow: 'Eerst de soorten',
   typesH2: 'Wat geldt als een glazen iglo',
   typesIntro:
-    'In Lapland worden drie verschillende dingen als “iglo” verkocht. Het verschil in comfort zit vooral in het type en de grootte: een kleine iglo voor twee of drie gasten, of een hut voor het hele gezin.',
+    'In Lapland worden drie verschillende dingen als “iglo” verkocht. Het verschil in comfort zit vooral in het type en de grootte van de kamer. Het kan een kleine iglo voor twee of drie zijn of een huisje voor het hele gezin.',
   typeCards: [
     {
       title: 'Vrijstaande glazen iglo',
       tagline: 'Een kleine koepel of hut met een dak helemaal van glas',
       body: 'Een verwarmde accommodatie die los in de sneeuw staat, met glas boven het bed en vaak ook in de wanden. Kakslauttanen Arctic Resort in Saariselkä en Golden Crown Levin Iglut bij Levi zijn van dit type. Wie in bed ligt, ziet de hemel zonder op te staan.',
-      forWho: 'Ideaal voor: stellen op noorderlichtreis en iedereen die vanuit bed wil fotograferen.',
+      forWho: 'Ideaal voor stellen op noorderlichtreis en iedereen die vanuit bed wil fotograferen.',
     },
     {
       title: 'Hut of kamer met glazen dak',
       tagline: 'Een hut of hotelkamer met een dak van glas',
       body: 'Een gewone hut of hotelkamer waarvan een deel van het dak van glas is. Wilderness Hotels noemen hun hutten Aurora Cabins en geven ze een verwarmd glazen dak, en Star Arctic Hotel op de fjäll Kaunispää heeft een glazen dak van drie panelen boven het bed. Meestal is een kleiner deel van de kamer van glas, waardoor warmte, duisternis en privacy makkelijker te regelen kunnen zijn.',
-      forWho: 'Ideaal voor: reizigers voor wie comfort voorop staat, en langere verblijven.',
+      forWho: 'Ideaal voor wie comfort vooropstelt en voor langere verblijven.',
     },
     {
       title: 'Sneeuwiglo (sneeuwhotel)',
       tagline: 'Een soortgelijke naam, een ander product',
       body: 'Een kamer van sneeuw en ijs die elke winter opnieuw wordt gebouwd en waar de temperatuur tussen 0 en −5 °C blijft. Het sneeuwhotel van Arctic SnowHotel & Glass Igloos bij Rovaniemi gaat elk jaar op 15 december open, stelt slaapzakken voor extreme kou ter beschikking en raadt een overnachting af voor kinderen onder de 5 jaar. Een glazen iglo is een warme kamer met uitzicht op de hemel; hier is de koude nacht zelf de belevenis.',
-      forWho: 'Ideaal voor: één nacht avontuur. Voor de meeste mensen is één nacht genoeg.',
+      forWho: 'Ideaal voor één nacht avontuur. Voor de meeste mensen is één nacht genoeg.',
     },
   ],
   typesNote: [
@@ -57,7 +57,7 @@ const nl: GlassIgloosCopy = {
     '.',
   ],
   kidsNote:
-    'Reist u met kinderen, kijk dan vooral goed naar het sneeuwhotel: Arctic SnowHotel raadt een nacht in de sneeuwkamers af voor kinderen onder de 5 jaar. Glazen iglo’s zijn verwarmde kamers, maar de leeftijdsregels en of een kind een bed mag delen verschillen per resort, dus vraag ernaar bij het boeken.',
+    'Reist u met kinderen, kijk dan eerst naar het sneeuwhotel. Arctic SnowHotel raadt een nacht in de sneeuwkamers af voor kinderen onder de 5 jaar. Glazen iglo’s zijn verwarmde kamers, maar de leeftijdsregels en of een kind een bed mag delen verschillen per resort, dus vraag ernaar bij het boeken.',
 
   seasonEyebrow: 'Het seizoen begint met het donker',
   seasonH2: 'Seizoen van de glazen iglo’s',
@@ -76,7 +76,7 @@ const nl: GlassIgloosCopy = {
       name: 'Kakslauttanen Arctic Resort',
       area: 'Saariselkä, 10 km ten zuiden van het dorp',
       airport: 'Ivalo (IVL), 35 km, ongeveer 30 min',
-      feature: 'Glazen iglo’s voor maximaal 3 of 5 gasten, en Kelo-Glass Igloos: een blokhut die met een glazen iglo verbonden is',
+      feature: 'Glazen iglo’s voor maximaal 3 of 5 gasten, en Kelo-Glass Igloos, waarbij een blokhut met een glazen iglo verbonden is',
     },
     starArctic: {
       name: 'Star Arctic Hotel',
@@ -136,7 +136,7 @@ const nl: GlassIgloosCopy = {
       name: 'Northern Lights Ranch',
       area: 'Köngäs, 15 km van Levi',
       airport: 'Kittilä (KTT), 30 km',
-      feature: 'Sky View Cabins: hutten in iglostijl met verwarmd glazen dak, in zes uitvoeringen',
+      feature: 'Sky View Cabins, huisjes in iglostijl met een verwarmd glazen dak, in zes uitvoeringen',
     },
   },
   tableNote:
@@ -159,7 +159,7 @@ const nl: GlassIgloosCopy = {
         },
         {
           name: 'Santa’s Igloos Arctic Circle',
-          body: 'In het Kerstmandorp, 5 km van de luchthaven: 71 glazen iglo’s met een verwarmd glazen plafond.',
+          body: 'In het Kerstmandorp, 5 km van de luchthaven. Er staan 71 glazen iglo’s met een verwarmd glazen plafond.',
         },
       ],
       outro:
@@ -171,7 +171,7 @@ const nl: GlassIgloosCopy = {
       eyebrow: 'Als een donkere hemel voorop staat',
       title: 'Noordwaarts, naar Saariselkä, Ivalo en Inari',
       intro:
-        'De luchthaven van Ivalo (IVL) ligt 25 km van Saariselkä en 11 km van het centrum van Ivalo. Inari ligt verder naar het noorden: volgens Wilderness Hotels is het ongeveer 45 minuten van de luchthaven naar hun hotels in Inari en Nellim. De daglichtcijfers per maand op deze site gelden voor Rovaniemi (66,5° N), en de winter is in Saariselkä en Inari nog donkerder. Komt u vooral voor het noorderlicht, dan is dat de reden om naar het noorden te gaan.',
+        'De luchthaven van Ivalo (IVL) ligt 25 km van Saariselkä en 11 km van het centrum van Ivalo. Inari ligt verder naar het noorden, en volgens Wilderness Hotels is het ongeveer 45 minuten van de luchthaven naar hun hotels in Inari en Nellim. De daglichtcijfers per maand op deze site gelden voor Rovaniemi (66,5° N), en de winter is in Saariselkä en Inari nog donkerder. Komt u vooral voor het noorderlicht, dan is dat de reden om naar het noorden te gaan.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -208,7 +208,7 @@ const nl: GlassIgloosCopy = {
       properties: [
         {
           name: 'Golden Crown Levin Iglut',
-          body: 'Glazen iglo’s 10 km van het dorp Levi, 340 m boven zeeniveau, 15 minuten van de luchthaven van Kittilä. Drie kamerklassen: Superior, Prime Superior en Suite. Het igloseizoen 2026–27 loopt van 1 september tot 13 april; in september en oktober is het resort alleen van dinsdag tot en met zaterdag open.',
+          body: 'Glazen iglo’s 10 km van het dorp Levi, 340 m boven zeeniveau, 15 minuten van de luchthaven van Kittilä. Er zijn drie kamerklassen, Superior, Prime Superior en Suite. Het igloseizoen 2026–27 loopt van 1 september tot 13 april. In september en oktober is het resort alleen van dinsdag tot en met zaterdag open.',
         },
         {
           name: 'Northern Lights Ranch',
@@ -216,7 +216,7 @@ const nl: GlassIgloosCopy = {
         },
       ],
       outro:
-        'Een iglonacht is eerder een traktatie dan een uitvalsbasis voor de hele week, dus het is zelden zinvol om er elke nacht in te slapen. Verblijf in het dorp of in een chalet bij de pistes en voeg aan het eind een of twee iglonachten toe: overdag skiën, de laatste nacht onder glas.',
+        'Een iglonacht is eerder een extraatje dan een uitvalsbasis voor de hele week, dus het is zelden zinvol om er elke nacht in te slapen. Verblijf in het dorp of in een chalet bij de pistes en voeg aan het eind een of twee iglonachten toe.',
       ctaLabel: 'Accommodatie in Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Levi-gids' }],
     },
@@ -228,22 +228,22 @@ const nl: GlassIgloosCopy = {
   questions: [
     {
       title: 'Hoeveel nachten hebt u?',
-      body: 'Met drie nachten of minder begint u bij Rovaniemi: daar zijn de transfers het kortst, dus u bent minder tijd kwijt aan reizen. Met vier nachten of meer wordt het realistisch om naar Ivalo te vliegen en verder naar het noorden te gaan, naar Saariselkä of Inari.',
+      body: 'Met drie nachten of minder begint u bij Rovaniemi. Daar zijn de transfers het kortst, dus u bent minder tijd kwijt aan reizen. Met vier nachten of meer wordt het realistisch om naar Ivalo te vliegen en verder naar het noorden te gaan, naar Saariselkä of Inari.',
     },
     {
       title: 'Draait de reis om het noorderlicht of om skiën?',
-      body: 'Staat het noorderlicht voorop, ga dan naar het noorden: de winter is in Saariselkä en Inari donkerder dan in Rovaniemi. Staat skiën voorop, kies dan Levi. Wilt u allebei, combineer dan een skiweek in Levi met een of twee nachten bij Golden Crown Levin Iglut, of ga in maart naar het noorden, als de dagen langer zijn.',
+      body: 'Staat het noorderlicht voorop, ga dan naar het noorden. De winter is in Saariselkä en Inari donkerder dan in Rovaniemi. Staat skiën voorop, kies dan Levi. Wilt u allebei, combineer dan een skiweek in Levi met een of twee nachten bij Golden Crown Levin Iglut, of ga in maart naar het noorden, als de dagen langer zijn.',
     },
     {
       title: 'Waar gaat het budget naartoe?',
-      body: 'Met hetzelfde geld maakt u een andere reis, afhankelijk van hoe u het besteedt: elke nacht in een goedkopere iglo, of gewone kamers plus één nacht in een betere. Vergelijk het totaal inclusief maaltijden en transfers, niet de prijs per nacht. Kakslauttanen verkoopt bijvoorbeeld een wintertarief met ontbijt en diner inbegrepen, dus kijk wat elk tarief dekt.',
+      body: 'Met hetzelfde geld maakt u een andere reis, afhankelijk van hoe u het besteedt. U kunt elke nacht in een goedkopere iglo slapen, of gewone kamers nemen plus één nacht in een betere. Vergelijk het totaal inclusief maaltijden en transfers, niet de prijs per nacht. Kakslauttanen verkoopt bijvoorbeeld een wintertarief met ontbijt en diner inbegrepen, dus kijk wat elk tarief dekt.',
     },
   ],
 
   cabinCombo: {
     eyebrow: 'Een eenvoudig plan',
     h2: 'Een of twee iglonachten, en een huisje voor de rest van de week',
-    body: 'Een iglonacht werkt beter als traktatie dan als uitvalsbasis voor een hele week. Een manier om Lapland te plannen is een of twee nachten in een iglo en de rest van de week in een huurhuisje in hetzelfde gebied: de hele groep past erin, en u kunt de hele week uw eigen sauna en keuken hebben. Deze site toont de huisjes per gebied, met de afstand tot het dichtstbijzijnde dorp.',
+    body: 'Een iglonacht werkt beter als extraatje dan als uitvalsbasis voor een hele week. U kunt een of twee nachten in een iglo slapen en de rest van de week in een huurhuisje in hetzelfde gebied. De hele groep past erin, en u kunt die week uw eigen sauna en keuken hebben. Deze site toont de huisjes per gebied, met de afstand tot het dichtstbijzijnde dorp.',
     linkLabel: 'Vakantiehuisjes in Lapland per gebied',
   },
 
@@ -254,7 +254,7 @@ const nl: GlassIgloosCopy = {
       'De resorts met glazen iglo’s op deze pagina zijn bereikbaar via drie luchthavens: Rovaniemi (RVN), Kittilä (KTT) voor Levi en Ivalo (IVL) voor Saariselkä en Inari. Rovaniemi heeft het hele jaar vluchten vanuit Helsinki. In de winter krijgen alle drie de luchthavens daarnaast rechtstreekse vluchten uit verschillende Europese steden, en de routes veranderen van jaar tot jaar, dus kijk wat er vanaf uw eigen luchthaven vliegt.',
     ],
     [
-      'De transfertijden naar elk resort staan hierboven bij de gebieden. Ter oriëntatie: RVN ligt 10 km van het centrum van Rovaniemi, KTT 15 km van Levi en IVL 25 km van Saariselkä.',
+      'De transfertijden naar elk resort staan hierboven bij de gebieden. RVN ligt 10 km van het centrum van Rovaniemi, KTT 15 km van Levi en IVL 25 km van Saariselkä.',
     ],
     [
       'Zonder vliegtuig gaat de nachttrein van de Finse spoorwegen VR van Helsinki naar Rovaniemi, en die kan ook uw auto meenemen. Van Rovaniemi naar Saariselkä is het met de bus nog drie tot vier uur, dus voor de resorts in het noorden is een vlucht naar Ivalo sneller. Sommige resorts verkopen luchthaventransfers, in een pakket of als extra; de andere mogelijkheden staan in de ',
@@ -266,7 +266,7 @@ const nl: GlassIgloosCopy = {
   itinerariesEyebrow: 'Planning',
   itinerariesH2: 'Waar de iglonachten in uw reis passen',
   itinerariesIntro:
-    'Plan de iglonachten in de tweede helft van de reis, om twee redenen: op de eerste avond bent u moe van de reis en blijft u minder snel op voor het noorderlicht, en latere nachten zijn een reserve als de eerste bewolkt zijn.',
+    'Plan de iglonachten in de tweede helft van de reis, om twee redenen. Op de eerste avond bent u moe van de reis en blijft u minder snel op voor het noorderlicht, en latere nachten zijn een reserve als de eerste bewolkt zijn.',
   itineraries: [
     {
       title: '3 nachten in Rovaniemi',
@@ -303,7 +303,7 @@ const nl: GlassIgloosCopy = {
     },
   ],
   inclusionsNote:
-    'Deze drie zetten we bewust niet in een vaste tabel: ze verschillen per tarief, en een vaste tabel zou eerder verouderd zijn dan de eigen pagina’s van de resorts. Controleer het altijd op de boekingspagina van het resort.',
+    'Deze drie zetten we bewust niet in een vaste tabel. Ze verschillen per tarief, en een vaste tabel zou eerder verouderd zijn dan de eigen pagina’s van de resorts. Controleer het altijd op de boekingspagina van het resort.',
 
   bookingEyebrow: 'Timing',
   bookingH2: 'Wanneer een glazen iglo boeken',
@@ -329,7 +329,7 @@ const nl: GlassIgloosCopy = {
   cloudy: [
     {
       title: 'Boek meer dan één nacht',
-      body: 'Eén nacht is een gok; twee of drie vergroten uw kansen. Plan de iglonachten laat in de reis, dan hebt u nog een kans als de eerdere nachten bewolkt waren.',
+      body: 'Eén nacht kan bewolkt zijn, en met twee of drie zijn uw kansen groter. Plan de iglonachten laat in de reis, dan hebt u nog een kans als de eerdere nachten bewolkt waren.',
     },
     {
       title: 'Gebruik een noorderlichtalarm',
@@ -337,7 +337,7 @@ const nl: GlassIgloosCopy = {
     },
     {
       title: 'Plan de bewolkte avond vooraf',
-      body: 'Een sauna, een diner in het resort, een wandeling buiten: één plan dat ook onder een wolkendek werkt, voorkomt dat de nacht als verspild aanvoelt.',
+      body: 'Een sauna, een diner in het resort, een wandeling buiten. Met een plan dat ook onder een wolkendek werkt, voelt de nacht niet verspild.',
     },
   ],
   cloudyOutro: [
@@ -352,7 +352,7 @@ const nl: GlassIgloosCopy = {
   ctaPrimary: 'Wanneer te gaan',
   ctaSecondary: 'Accommodatietypes',
   checkedNote:
-    'De gegevens van de resorts zijn op 18 oktober 2026 gecontroleerd op hun eigen websites. Seizoenen, kamers en wat een tarief omvat veranderen: controleer het op de website en de boekingspagina van het resort.',
+    'De gegevens van de resorts zijn op 18 oktober 2026 gecontroleerd op hun eigen websites. Seizoenen, kamers en wat een tarief omvat veranderen. Controleer het op de website en de boekingspagina van het resort.',
 }
 
 export default nl

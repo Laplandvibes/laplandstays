@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "芬蘭拉普蘭薩利色爾卡，掛滿積雪的樺樹映著金色的冬日天空，樹下是雲杉",
     "intro": "朋友問我們在拉普蘭該住哪裡時，我們一直希望有這樣一本住宿指南。",
     "missionEyebrow": "為何存在",
-    "missionH2": "一本拉普蘭住宿指南",
+    "missionH2": "拉普蘭住宿指南",
     "missionP1": "LaplandStays是一本小型指南，每間住宿都以實名介紹。我們不刊出每晚房價，因為寫在網頁上的價格一週後就過時了。我們會告訴您哪些住宿提前幾個月就會訂滿。",
     "missionP2": "我們是指南，不是訂房服務。當您前往預訂合作夥伴的網頁時，合約由您與對方簽訂，預訂和付款也由對方處理。透過我們的連結完成的預訂會為我們帶來佣金。這不會提高您的價格，也不會左右我們的推薦。",
     "opEyebrow": "營運方",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "以實名介紹住宿",
-        "body": "我們一律使用住宿的實際名稱，例如Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Nellim、Apukka或Arctic TreeHouse Hotel。您一看就知道我們說的是哪一間。"
+        "body": "我們一律使用住宿自己的名稱，例如Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Nellim、Apukka或Arctic TreeHouse Hotel。您馬上就知道我們說的是哪一間。"
       },
       {
         "title": "價格以預訂服務為準",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "關鍵的小細節",
-        "body": "機場巴士票價為基蒂萊到萊維13歐元、伊瓦洛到薩利色爾卡15歐元、羅瓦涅米機場到市中心8歐元。我們也會告訴您哪裡可以滑雪直達門口，以及哪些月份最先訂滿。"
+        "body": "機場巴士從基蒂萊到萊維13歐元，從伊瓦洛到薩利色爾卡15歐元，從羅瓦涅米機場到市中心8歐元。我們也會告訴您哪裡可以滑雪直達門口，以及哪些月份最先訂滿。"
       }
     ],
     "ctaH2": "隨時為您準備好",

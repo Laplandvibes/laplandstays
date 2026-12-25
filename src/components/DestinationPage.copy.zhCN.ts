@@ -25,7 +25,7 @@ const copy: Copy = {
     rentCarLabel: '租車 · DiscoverCars',
     sampleItinerary: '行程範例',
     dayPlanH2: (n: number, name: string) => `${name}的${n}日行程`,
-    dayPlanLead: '這是極光季一般行程的範例，請依自己的程度調整。',
+    dayPlanLead: '極光季裡一趟普通旅程的例子。請依自己的程度調整。',
     moreLapland: '更多拉普蘭',
     otherDestinations: '其他目的地',
     seeStays: '檢視住宿',

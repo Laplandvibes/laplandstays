@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Vilket resmål i Lappland passar bäst för förstagångsbesökare?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi är enklast. På vintern går det direktflyg till Kittilä från många städer, och restauranger, butiker och safarier finns på gångavstånd. Ylläs är lugnare. Saariselkä och Inari passar dig som vill djupare in i vildmarken eller sova under glastak."
+          "text": "Levi är enklast. På vintern går det direktflyg till Kittilä från många städer, och restauranger, butiker och safarier ligger på gångavstånd. Ylläs är lugnare. Saariselkä och Inari passar om du vill längre ut i vildmarken eller sova under glastak."
         }
       }
     ]

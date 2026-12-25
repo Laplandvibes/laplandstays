@@ -18,7 +18,7 @@ const copy: PageCopy = {
       },
       {
         "title": "宿は実名で紹介",
-        "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Aurora Village Ivalo、Wilderness Hotel Nellim、Wilderness Hotel Muotka、Apukka Resort、Arctic TreeHouse Hotel、Nova Skyland、Lapland Hotels、Harrinivaなど、どの宿のことか必ず明記します。「高級コテージ」とだけ書くことはありません。"
+        "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Aurora Village Ivalo、Wilderness Hotel Nellim、Wilderness Hotel Muotka、Apukka Resort、Arctic TreeHouse Hotel、Nova Skyland、Lapland Hotels、Harriniva。どの宿のことかを必ず書き、「高級コテージ」とだけ書くことはありません。"
       },
       {
         "title": "手数料でおすすめは変わりません",
@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "用途",
     "reviewerEyebrow": "このサイトの管理者",
     "reviewerH2": "LaplandStaysを運営する人",
-    "reviewerRole": "編集者兼運営者（LaPeso Oy）",
+    "reviewerRole": "編集・発行 · LaPeso Oy",
     "reviewerBody1": "Vesa PesolaはLaPeso Oyの創業者で、LaplandStaysとLaplandVibesネットワークの各サイトの内容に責任を負っています。ご質問、提携、訂正のご連絡はこちらへ。",
     "reviewerBody2": "通常は当日中にお返事します。",
     "corrEyebrow": "誤りがあった場合",

@@ -31,7 +31,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder i Ruka. Skidbyn och Kuusamos sjölandskap med antal personer, sovrum och storlek på en sida. Bokning på Lomarengas.',
       },
       h1: 'Stugor i Ruka',
-      intro: 'Lomarengas har {near} hyrstugor i Ruka och inom 10 km från byn Ruka, och ytterligare {far} längre ut i Kuusamos sjölandskap. Ruka öppnar sina backar bland de första på hösten och säsongen håller i sig in på våren, så det finns stugveckor att få under en lång period. Varje kort visar avståndet till Ruka, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor i Ruka och inom 10 km från byn Ruka, och ytterligare {far} längre ut i Kuusamos sjölandskap. Ruka öppnar sina backar bland de första på hösten och säsongen håller i sig in på våren, så det finns stugveckor att välja på under en lång period. På varje kort ser du avståndet till Ruka, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Ruka med omnejd',
         nearNote: 'Stugor i skidbyn Ruka och upp till 10 km därifrån.',
@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder i Saariselkä. Timmerstugor och lägenheter i byn och mot Kakslauttanen med antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Saariselkä',
-      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så vinternätterna är mörkast här. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så vinternätterna är mörkast här. På varje kort ser du antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Saariselkä med omnejd',
         nearNote: 'Stugor i byn Saariselkä och upp till 10 km därifrån.',
@@ -67,7 +67,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder i Rovaniemi. Älvnära stugor och vildmarksstugor längs Ounasjoki och Kemi älv med antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Rovaniemi',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Rovaniemi centrum och ytterligare {far} längre ut i byarna runt Rovaniemi. Från stugorna nära centrum är det en kort bilresa till Jultomtens by och stadens service. Varje kort visar avståndet till centrum, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Rovaniemi centrum och ytterligare {far} längre ut i byarna runt Rovaniemi. Från stugorna nära centrum är det en kort bilresa till Jultomtens by och stadens service. På varje kort ser du avståndet till centrum, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Rovaniemi med omnejd',
         nearNote: 'Stugor upp till 10 km från Rovaniemi centrum.',
@@ -81,7 +81,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Inari från Lomarengas. Inari by, Ivalo och resten av kommunen, med avstånd, antal personer, sovrum och storlek för varje stuga.',
       },
       h1: 'Stugor i Inari',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Inari by eller Ivalo och ytterligare {far} längre ut i vildmarken och byarna i Finlands till ytan största kommun. Inari by ligger vid Inarisjöns strand, och där finns Samemuseet Siida; Ivalo flygplats är Finlands nordligaste. Saariselkä har en egen sida. Varje kort visar avståndet till Inari by eller Ivalo, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Inari by eller Ivalo och ytterligare {far} längre ut i vildmarken och byarna i Finlands till ytan största kommun. Inari by ligger vid Inarisjöns strand, och där finns samemuseet Siida. Ivalo flygplats är Finlands nordligaste. Saariselkä har en egen sida. På varje kort ser du avståndet till Inari by eller Ivalo, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Inari by och Ivalo med omnejd',
         nearNote: 'Stugor upp till 10 km från Inari by eller Ivalo.',
@@ -95,7 +95,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Enontekiö från Lomarengas. Stugor nära Kilpisjärvi, Hetta och Raattama med avstånd, antal personer, sovrum och storlek på en sida.',
       },
       h1: 'Stugor i Enontekiö',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Kilpisjärvi, Hetta eller Raattama och ytterligare {far} längre ut i byarna i Enontekiö. Kilpisjärvi är fjällbyn vid foten av Saana längst i nordvästra Finland, Hetta kommunens centralort vid norra änden av Pallas-Yllästunturi nationalpark och Raattama en by vid Ounasjoki. Varje kort visar avståndet till den närmaste av de här byarna, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Kilpisjärvi, Hetta eller Raattama och ytterligare {far} längre ut i byarna i Enontekiö. Kilpisjärvi är fjällbyn vid foten av Saana längst i nordvästra Finland, Hetta kommunens centralort vid norra änden av Pallas-Yllästunturi nationalpark och Raattama en by vid Ounasjoki. På varje kort ser du avståndet till den närmaste av byarna, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Kilpisjärvi, Hetta och Raattama med omnejd',
         nearNote: 'Stugor upp till 10 km från någon av de här byarna.',
@@ -109,7 +109,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Utsjoki från Lomarengas. Stugor nära Utsjoki by, Nuorgam och Karigasniemi med avstånd, antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Utsjoki',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Utsjoki by, Nuorgam eller Karigasniemi och ytterligare {far} längre bort. Utsjoki är Finlands nordligaste kommun, vid Tana älv; Nuorgam är Finlands nordligaste by och Karigasniemi en by vid gränsen mot Norge. Varje kort visar avståndet till närmaste by, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Utsjoki by, Nuorgam eller Karigasniemi och ytterligare {far} längre bort. Utsjoki är Finlands nordligaste kommun och ligger vid Tana älv. Nuorgam är Finlands nordligaste by och Karigasniemi en by vid gränsen mot Norge. På varje kort ser du avståndet till närmaste by, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Utsjoki, Nuorgam och Karigasniemi med omnejd',
         nearNote: 'Stugor upp till 10 km från någon av de här byarna.',
@@ -123,7 +123,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Muonio från Lomarengas. Stugor i Olos och nära Muonio centrum med avstånd, antal personer, sovrum och storlek på en sida.',
       },
       h1: 'Stugor i Muonio',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från skidorten Olos eller Muonio centrum och ytterligare {far} längre bort. Muonio ligger vid Muonio älv på gränsen mot Sverige, och Pallasfjällen ligger i kommunen. Varje kort visar avståndet till Olos eller centrum, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från skidorten Olos eller Muonio centrum och ytterligare {far} längre bort. Muonio ligger vid Muonio älv på gränsen mot Sverige, och Pallasfjällen ligger i kommunen. På varje kort ser du avståndet till Olos eller centrum, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Olos och Muonio centrum med omnejd',
         nearNote: 'Stugor upp till 10 km från Olos eller Muonio centrum.',
@@ -137,7 +137,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Kittilä utanför skidbyn Levi från Lomarengas. Raattama och andra byar, med avstånd, antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Kittilä',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Raattama eller Levi och ytterligare {far} längre ut i byarna i Kittilä. Stugorna i skidbyn Levi har en egen sida. Raattama är en by vid Ounasjoki, och Kittilä flygplats ligger strax norr om Kittilä centrum. Varje kort visar avståndet till den närmaste av de här orterna, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Raattama eller Levi och ytterligare {far} längre ut i byarna i Kittilä. Stugorna i skidbyn Levi har en egen sida. Raattama är en by vid Ounasjoki, och Kittilä flygplats ligger strax norr om Kittilä centrum. På varje kort ser du avståndet till den närmaste av de här orterna, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Raattama och Levi med omnejd',
         nearNote: 'Stugor upp till 10 km från Raattama eller Levi.',
@@ -151,7 +151,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Sodankylä utanför Luosto och Saariselkä från Lomarengas. Avstånd, antal personer, sovrum och storlek för varje stuga.',
       },
       h1: 'Stugor i Sodankylä utanför Luosto och Saariselkä',
-      intro: 'Lomarengas har {count} hyrstugor i Sodankylä utanför Luosto och Saariselkä, som har egna sidor. I Sodankylä hålls Midnattssolens filmfestival varje juni. Varje kort visar avståndet till Sodankylä centrum, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor i Sodankylä utanför Luosto och Saariselkä, som har egna sidor. I Sodankylä hålls Midnattssolens filmfestival varje juni. På varje kort ser du avståndet till Sodankylä centrum, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
     },
     salla: {
       seo: {
@@ -159,7 +159,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Salla från Lomarengas. Stugor vid Sallatunturi och i Salla centrum med avstånd, antal personer, sovrum och storlek på en sida.',
       },
       h1: 'Stugor i Salla',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Sallatunturi eller Salla centrum och ytterligare {far} längre ut i byarna i Salla. Skidorten Sallatunturi ligger intill Salla nationalpark i östra delen av finska Lappland. Varje kort visar avståndet till Sallatunturi eller centrum, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Sallatunturi eller Salla centrum och ytterligare {far} längre ut i byarna i Salla. Skidorten Sallatunturi ligger intill Salla nationalpark i östra delen av finska Lappland. På varje kort ser du avståndet till Sallatunturi eller centrum, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Sallatunturi och Salla centrum med omnejd',
         nearNote: 'Stugor upp till 10 km från Sallatunturi eller Salla centrum.',
@@ -173,7 +173,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Kemijärvi från Lomarengas. Stugor i Suomu och nära centrum med avstånd, antal personer, sovrum och storlek på en sida.',
       },
       h1: 'Stugor i Kemijärvi',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från skidorten Suomu eller Kemijärvi centrum och ytterligare {far} längre bort. Kemijärvi är Finlands nordligaste stad, vid sjön med samma namn, och Suomutunturi ligger sydost om staden. Kemijärvis stugor nära Pyhätunturi finns på sidan om Pyhä och Luosto. Varje kort visar avståndet till Suomu eller centrum, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från skidorten Suomu eller Kemijärvi centrum och ytterligare {far} längre bort. Kemijärvi är Finlands nordligaste stad och ligger vid sjön med samma namn, och Suomutunturi ligger sydost om staden. Kemijärvis stugor nära Pyhätunturi finns på sidan om Pyhä och Luosto. På varje kort ser du avståndet till Suomu eller centrum, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Suomu och Kemijärvi med omnejd',
         nearNote: 'Stugor upp till 10 km från Suomu eller Kemijärvi centrum.',
@@ -187,7 +187,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Posio från Lomarengas, nära centrum och runt om i kommunen, med avstånd, antal personer, sovrum och storlek på en sida.',
       },
       h1: 'Stugor i Posio',
-      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Posio centrum och ytterligare {far} längre ut i byarna i Posio. I Posio finns Riisitunturi nationalpark och kanjonen Korouoma. Varje kort visar avståndet till Posio centrum, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {near} hyrstugor inom 10 km från Posio centrum och ytterligare {far} längre ut i byarna i Posio. I Posio finns Riisitunturi nationalpark och kanjonen Korouoma. På varje kort ser du avståndet till Posio centrum, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
       split: {
         nearH2: 'Posio centrum med omnejd',
         nearNote: 'Stugor upp till 10 km från Posio centrum.',
@@ -201,7 +201,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Hyrstugor i Pello från Lomarengas, med avståndet till Pello centrum, antal personer, sovrum och storlek för varje stuga.',
       },
       h1: 'Stugor i Pello',
-      intro: 'Lomarengas har {count} hyrstugor i Pello. Pello ligger vid Torne älv på gränsen mot Sverige. Varje kort visar avståndet till Pello centrum, antal personer, sovrum, storlek och stjärnklassning; veckopris och lediga veckor finns på Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor i Pello. Pello ligger vid Torne älv på gränsen mot Sverige. På varje kort ser du avståndet till Pello centrum, antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
     },
   },
   guestsLabel: 'personer',
@@ -210,14 +210,14 @@ const copy: CabinAreaPageCopy = {
   starsLabel: 'stjärnor',
   viewCabin: 'Se stugan',
   weekFrom: 'vecka från {price} €',
-  pricesDated: 'Veckopriserna hämtades den {date}; slutpriset beror på veckan.',
+  pricesDated: 'Veckopriserna hämtades den {date}, och slutpriset beror på veckan.',
   priceOnPartner: 'Pris och lediga veckor på Lomarengas',
   browseAll: 'Bläddra bland alla stugor i området på Lomarengas (på engelska)',
   showMore: 'Visa fler stugor',
   dataNote: 'Bilder och uppgifter ur Lomarengas produktdata. Pris och lediga veckor finns på Lomarengas webbplats, där du också bokar. Lomarengas finns på finska och engelska; länkarna öppnar den engelska versionen.',
   distance: 'cirka {km} km {from}',
   distanceUnder1: 'under 1 km {from}',
-  distanceNote: 'Avstånden är mätta fågelvägen från stugans läge (enligt dess sida på Lomarengas) till närmaste by, centrum eller skidort och avrundade till närmaste kilometer. Vägavståndet är längre.',
+  distanceNote: 'Avstånden är mätta fågelvägen från stugans läge (enligt dess sida hos Lomarengas) till närmaste by, centrum eller skidort och avrundade till närmaste kilometer. Med bil är avståndet längre.',
   otherAreasH2: 'Stugor på andra orter',
   destinationLink: 'Hotell, igloor och guide',
   breadcrumbHome: 'Hem',

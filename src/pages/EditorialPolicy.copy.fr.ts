@@ -18,7 +18,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Des lieux nommés",
-        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim et Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels et Harriniva. Nous disons toujours de quel lieu il s'agit au lieu d'écrire seulement « un chalet de luxe »."
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim et Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels et Harriniva. Nous disons toujours de quel lieu il s'agit et n'écrivons jamais simplement « un chalet de luxe »."
       },
       {
         "title": "La commission ne décide pas",
@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "Utilisation",
     "reviewerEyebrow": "Qui maintient le site",
     "reviewerH2": "Derrière LaplandStays",
-    "reviewerRole": "Rédacteur et éditeur, LaPeso Oy",
+    "reviewerRole": "Rédaction et édition · LaPeso Oy",
     "reviewerBody1": "Vesa Pesola a fondé LaPeso Oy et répond du contenu de LaplandStays et des autres sites du réseau LaplandVibes. Envoyez questions, propositions de partenariat et corrections à",
     "reviewerBody2": "nous répondons généralement le jour même.",
     "corrEyebrow": "Si quelque chose est faux",

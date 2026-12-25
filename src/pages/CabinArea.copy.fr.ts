@@ -34,7 +34,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets et maisons de vacances à Ruka. La station et le pays des lacs de Kuusamo, avec capacité, chambres et surface sur une page. Réservation sur Lomarengas.',
       },
       h1: 'Chalets à Ruka',
-      intro: 'Lomarengas propose {near} chalets à louer à Ruka et dans un rayon de 10 km autour du village de Ruka, et {far} autres plus loin, dans le pays des lacs de Kuusamo. Ruka est l’une des premières stations à ouvrir ses pistes en automne et la saison se prolonge jusqu’au printemps : des semaines de chalet sont donc disponibles sur une longue période. Chaque fiche indique la distance jusqu’à Ruka, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer à Ruka et dans un rayon de 10 km autour du village de Ruka, et {far} autres plus loin, dans le pays des lacs de Kuusamo. Ruka est l’une des premières stations à ouvrir ses pistes en automne et la saison se prolonge jusqu’au printemps, il y a donc des semaines de chalet disponibles sur une longue période. Chaque fiche indique la distance jusqu’à Ruka, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Ruka et alentours',
         nearNote: 'Chalets dans la station de Ruka et dans un rayon de 10 km alentour.',
@@ -70,7 +70,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à Rovaniemi. Chalets au bord de la rivière et cabanes en pleine nature le long de l’Ounasjoki et du Kemijoki, avec capacité, chambres et surface.',
       },
       h1: 'Chalets à Rovaniemi',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du centre de Rovaniemi, et {far} autres plus loin, dans les villages de Rovaniemi. Depuis les chalets proches du centre, le Village du Père Noël et les services de la ville sont à courte distance en voiture. Chaque fiche indique la distance jusqu’au centre, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du centre de Rovaniemi, et {far} autres plus loin, dans les villages de Rovaniemi. Depuis les chalets proches du centre, le Village du Père Noël et les services de la ville sont à courte distance en voiture. Chaque fiche indique la distance jusqu’au centre, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Rovaniemi et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour du centre de Rovaniemi.',
@@ -84,7 +84,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Inari chez Lomarengas. Le village d’Inari, Ivalo et le reste de la commune, avec distance, capacité, chambres et surface de chaque chalet.',
       },
       h1: 'Chalets à Inari',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village d’Inari ou d’Ivalo, et {far} autres plus loin, dans la nature sauvage et les villages de la plus grande commune de Finlande par sa superficie. Le village d’Inari, au bord du lac Inari, abrite le musée sámi Siida ; l’aéroport d’Ivalo est le plus septentrional de Finlande. Saariselkä a sa propre page. Chaque fiche indique la distance jusqu’au village d’Inari ou jusqu’à Ivalo, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village d’Inari ou d’Ivalo, et {far} autres plus loin, dans la nature sauvage et les villages de la plus grande commune de Finlande par sa superficie. Le village d’Inari se trouve au bord du lac Inari et abrite le musée sámi Siida. L’aéroport d’Ivalo est le plus septentrional de Finlande. Saariselkä a sa propre page. Chaque fiche indique la distance jusqu’au village d’Inari ou jusqu’à Ivalo, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Village d’Inari, Ivalo et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour du village d’Inari ou d’Ivalo.',
@@ -98,7 +98,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Enontekiö chez Lomarengas. Près de Kilpisjärvi, de Hetta et de Raattama, avec distance, capacité, chambres et surface sur une page.',
       },
       h1: 'Chalets à Enontekiö',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de Kilpisjärvi, de Hetta ou de Raattama, et {far} autres plus loin, dans les villages d’Enontekiö. Kilpisjärvi est le village de fjäll situé au pied du Saana, à l’extrême nord-ouest de la Finlande ; Hetta, le chef-lieu de la commune, se trouve à l’extrémité nord du parc national Pallas-Yllästunturi, et Raattama est un village au bord de l’Ounasjoki. Chaque fiche indique la distance jusqu’au plus proche de ces villages, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de Kilpisjärvi, de Hetta ou de Raattama, et {far} autres plus loin, dans les villages d’Enontekiö. Kilpisjärvi est le village de fjäll situé au pied du Saana, à l’extrême nord-ouest de la Finlande. Hetta, le chef-lieu de la commune, se trouve à l’extrémité nord du parc national Pallas-Yllästunturi, et Raattama est un village au bord de l’Ounasjoki. Chaque fiche indique la distance jusqu’au plus proche de ces villages, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Kilpisjärvi, Hetta, Raattama et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour de l’un de ces villages.',
@@ -112,7 +112,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Utsjoki chez Lomarengas. Près du village d’Utsjoki, de Nuorgam et de Karigasniemi, avec distance, capacité, chambres et surface.',
       },
       h1: 'Chalets à Utsjoki',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village d’Utsjoki, de Nuorgam ou de Karigasniemi, et {far} autres plus loin. Utsjoki, au bord du fleuve Teno, est la commune la plus septentrionale de Finlande ; Nuorgam est le village le plus au nord du pays et Karigasniemi un village à la frontière norvégienne. Chaque fiche indique la distance jusqu’au village le plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village d’Utsjoki, de Nuorgam ou de Karigasniemi, et {far} autres plus loin. Utsjoki, au bord du fleuve Teno, est la commune la plus septentrionale de Finlande. Nuorgam est le village le plus au nord du pays et Karigasniemi un village à la frontière norvégienne. Chaque fiche indique la distance jusqu’au village le plus proche, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Utsjoki, Nuorgam, Karigasniemi et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour de l’un de ces villages.',
@@ -126,7 +126,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Muonio chez Lomarengas. À Olos et près du village de Muonio, avec distance, capacité, chambres et surface sur une page.',
       },
       h1: 'Chalets à Muonio',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de la station de ski d’Olos ou du village de Muonio, et {far} autres plus loin. Muonio se trouve à la frontière suédoise, au bord de la rivière Muonionjoki, et les fjälls de Pallas sont sur son territoire. Chaque fiche indique la distance jusqu’à Olos ou jusqu’au village, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de la station de ski d’Olos ou du village de Muonio, et {far} autres plus loin. Muonio se trouve à la frontière suédoise, au bord de la rivière Muonionjoki, et les fjälls de Pallas sont sur son territoire. Chaque fiche indique la distance jusqu’à Olos ou jusqu’au village, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Olos, village de Muonio et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour d’Olos ou du village de Muonio.',
@@ -140,7 +140,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Kittilä hors de la station de Levi, chez Lomarengas. Raattama et d’autres villages, avec distance, capacité, chambres et surface.',
       },
       h1: 'Chalets à Kittilä',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de Raattama ou de Levi, et {far} autres plus loin, dans les villages de Kittilä. Les chalets de la station de Levi ont leur propre page. Raattama est un village au bord de l’Ounasjoki, et l’aéroport de Kittilä se trouve juste au nord du village de Kittilä. Chaque fiche indique la distance jusqu’au plus proche de ces lieux, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de Raattama ou de Levi, et {far} autres plus loin, dans les villages de Kittilä. Les chalets de la station de Levi ont leur propre page. Raattama est un village au bord de l’Ounasjoki, et l’aéroport de Kittilä se trouve juste au nord du village de Kittilä. Chaque fiche indique la distance jusqu’au plus proche de ces lieux, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Raattama, Levi et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour de Raattama ou de Levi.',
@@ -154,7 +154,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Sodankylä en dehors de Luosto et de Saariselkä, chez Lomarengas. Distance, capacité, chambres et surface de chaque chalet.',
       },
       h1: 'Chalets à Sodankylä',
-      intro: 'Lomarengas propose {count} chalets à louer à Sodankylä en dehors de Luosto et de Saariselkä : Saariselkä a sa propre page, et Luosto figure sur celle de Pyhä et Luosto. Sodankylä accueille chaque année, en juin, le festival de cinéma du soleil de minuit (Midnight Sun Film Festival). Chaque fiche indique la distance jusqu’au village de Sodankylä, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {count} chalets à louer à Sodankylä, en dehors de Luosto et de Saariselkä, qui ont leurs propres pages. Chaque année en juin, Sodankylä accueille le festival de cinéma du soleil de minuit (Midnight Sun Film Festival). Chaque fiche indique la distance jusqu’au village de Sodankylä, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
     },
     salla: {
       seo: {
@@ -162,7 +162,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Salla chez Lomarengas. À Sallatunturi et au village de Salla, avec distance, capacité, chambres et surface sur une page.',
       },
       h1: 'Chalets à Salla',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de Sallatunturi ou du village de Salla, et {far} autres plus loin, dans les villages de Salla. La station de ski de Sallatunturi jouxte le parc national de Salla, en Laponie orientale. Chaque fiche indique la distance jusqu’à Sallatunturi ou jusqu’au village, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de Sallatunturi ou du village de Salla, et {far} autres plus loin, dans les villages de Salla. La station de ski de Sallatunturi jouxte le parc national de Salla, en Laponie orientale. Chaque fiche indique la distance jusqu’à Sallatunturi ou jusqu’au village, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Sallatunturi, village de Salla et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour de Sallatunturi ou du village de Salla.',
@@ -176,7 +176,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Kemijärvi chez Lomarengas. À Suomu et près du centre-ville, avec distance, capacité, chambres et surface sur une page.',
       },
       h1: 'Chalets à Kemijärvi',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de la station de ski de Suomu ou du centre de Kemijärvi, et {far} autres plus loin. Kemijärvi, au bord du lac du même nom, est la ville la plus septentrionale de Finlande, et le Suomutunturi se trouve au sud-est. Les chalets de Kemijärvi proches du Pyhätunturi figurent sur la page Pyhä et Luosto. Chaque fiche indique la distance jusqu’à Suomu ou jusqu’au centre-ville, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour de la station de ski de Suomu ou du centre de Kemijärvi, et {far} autres plus loin. Kemijärvi, au bord du lac du même nom, est la ville la plus septentrionale de Finlande, et le Suomutunturi se trouve au sud-est. Les chalets de Kemijärvi proches du Pyhätunturi figurent sur la page Pyhä et Luosto. Chaque fiche indique la distance jusqu’à Suomu ou jusqu’au centre-ville, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Suomu, Kemijärvi et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour de Suomu ou du centre de Kemijärvi.',
@@ -190,7 +190,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Posio chez Lomarengas, près du village et dans toute la commune, avec distance, capacité, chambres et surface sur une page.',
       },
       h1: 'Chalets à Posio',
-      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village de Posio, et {far} autres plus loin, dans les villages de Posio. Le parc national de Riisitunturi et le canyon de Korouoma se trouvent à Posio. Chaque fiche indique la distance jusqu’au village de Posio, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {near} chalets à louer dans un rayon de 10 km autour du village de Posio, et {far} autres plus loin, dans les villages de Posio. Le parc national de Riisitunturi et le canyon de Korouoma se trouvent à Posio. Chaque fiche indique la distance jusqu’au village de Posio, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
       split: {
         nearH2: 'Village de Posio et alentours',
         nearNote: 'Chalets situés dans un rayon de 10 km autour du village de Posio.',
@@ -204,7 +204,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Chalets à louer à Pello chez Lomarengas, avec la distance jusqu’au village de Pello, la capacité, les chambres et la surface de chaque chalet.',
       },
       h1: 'Chalets à Pello',
-      intro: 'Lomarengas propose {count} chalets à louer à Pello. Pello se trouve au bord du fleuve Tornionjoki, à la frontière suédoise. Chaque fiche indique la distance jusqu’au village de Pello, le nombre de personnes, les chambres, la surface et le classement en étoiles ; le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
+      intro: 'Lomarengas propose {count} chalets à louer à Pello. Pello se trouve au bord du fleuve Tornionjoki, à la frontière suédoise. Chaque fiche indique la distance jusqu’au village de Pello, le nombre de personnes, les chambres, la surface et le classement en étoiles. Le prix à la semaine et les semaines libres se consultent sur Lomarengas.',
     },
   },
   guestsLabel: 'personnes',
@@ -213,14 +213,14 @@ const copy: CabinAreaPageCopy = {
   starsLabel: 'étoiles',
   viewCabin: 'Voir le chalet',
   weekFrom: 'semaine dès {price} €',
-  pricesDated: 'Prix à la semaine relevés le {date} ; le prix final dépend de la semaine choisie.',
+  pricesDated: 'Prix à la semaine relevés le {date}, le prix final dépend de la semaine.',
   priceOnPartner: 'Prix et semaines libres sur Lomarengas',
   browseAll: 'Voir tous les chalets de la région sur Lomarengas (site en anglais)',
   showMore: 'Afficher plus de chalets',
   dataNote: 'Photos et informations issues des données produits de Lomarengas. Le prix et les semaines libres figurent sur le site de Lomarengas, où se fait la réservation. Lomarengas n’est disponible qu’en finnois et en anglais ; les liens ouvrent la version anglaise.',
   distance: 'à environ {km} km {from}',
   distanceUnder1: 'à moins de 1 km {from}',
-  distanceNote: 'Les distances sont mesurées à vol d’oiseau, de l’emplacement du chalet (tel qu’indiqué sur sa page Lomarengas) jusqu’au point de référence le plus proche (village, centre-ville ou station), puis arrondies au kilomètre. Par la route, le trajet est plus long.',
+  distanceNote: 'Les distances sont mesurées à vol d’oiseau, de l’emplacement du chalet (tel qu’indiqué sur sa page Lomarengas) jusqu’au village, au centre-ville ou à la station les plus proches, puis arrondies au kilomètre. Par la route, le trajet est plus long.',
   otherAreasH2: 'Chalets dans d’autres destinations',
   destinationLink: 'Hôtels, igloos et guide',
   breadcrumbHome: 'Accueil',

@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Abedules cubiertos de nieve ante un cielo dorado de invierno en Saariselkä, Laponia finlandesa, con abetos debajo",
     "intro": "LaplandStays es la guía de alojamiento que echábamos en falta cuando los amigos nos preguntaban dónde alojarse en Laponia.",
     "missionEyebrow": "Por qué existe",
-    "missionH2": "Una guía sobre dónde dormir en Laponia",
+    "missionH2": "Una guía para saber dónde dormir en Laponia",
     "missionP1": "LaplandStays es una guía pequeña que llama a cada alojamiento por su nombre. No publicamos precios por noche, porque un precio escrito en una página queda anticuado en una semana. Lo que sí le contamos es qué sitios se llenan con meses de antelación.",
     "missionP2": "Somos una guía, no un servicio de reservas. Cuando pasa a un socio de reservas, el contrato es con él, y él gestiona la reserva y el pago. Recibimos una comisión por las reservas hechas desde nuestros enlaces. No encarece su precio ni decide lo que recomendamos.",
     "opEyebrow": "Operador",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Alojamientos por su nombre",
-        "body": "Usamos siempre el nombre propio del alojamiento, por ejemplo Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka o Arctic TreeHouse Hotel. Así sabe enseguida de qué sitio hablamos."
+        "body": "Siempre usamos el nombre propio de cada lugar, como Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka o Arctic TreeHouse Hotel. Así sabe enseguida a cuál nos referimos."
       },
       {
         "title": "El precio del servicio de reservas",
@@ -52,7 +52,7 @@ const copy: PageCopy = {
       },
       {
         "title": "A quién le va bien y a quién no",
-        "body": "Un iglú de cristal no es para un grupo grande, y un chalet a pie de pista no es buena base si solo quiere ver auroras. De cada tipo de alojamiento decimos a quién le conviene y quién debería mirar en otro sitio."
+        "body": "Un iglú de cristal no es para un grupo grande, y un chalet a pie de pista no es buena base si solo quiere ver auroras boreales. De cada tipo de alojamiento decimos a quién le conviene y quién debería mirar en otro sitio."
       },
       {
         "title": "Los pequeños detalles que cuentan",

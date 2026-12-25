@@ -84,7 +84,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Huurhuisjes van Lomarengas in Inari. Het dorp Inari, Ivalo en de rest van de gemeente, met afstand, aantal personen, slaapkamers en oppervlakte per huisje.',
       },
       h1: 'Vakantiehuisjes in Inari',
-      intro: 'Lomarengas biedt {near} huurhuisjes aan tot 10 km van het dorp Inari of van Ivalo, en nog {far} verder weg in de wildernis en de dorpen van de qua oppervlakte grootste gemeente van Finland. Het dorp Inari ligt aan het Inarimeer en daar staat ook het Samisch museum Siida. De luchthaven van Ivalo is de noordelijkste van Finland. Saariselkä heeft een eigen pagina. Bij elk huisje ziet u de afstand tot het dorp Inari of tot Ivalo, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
+      intro: 'Lomarengas biedt {near} huurhuisjes aan tot 10 km van het dorp Inari of van Ivalo, en nog {far} verder weg in de wildernis en de dorpen van de qua oppervlakte grootste gemeente van Finland. Het dorp Inari ligt aan het Inarimeer en daar staat ook het Sámi-museum Siida. De luchthaven van Ivalo is de noordelijkste van Finland. Saariselkä heeft een eigen pagina. Bij elk huisje ziet u de afstand tot het dorp Inari of tot Ivalo, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
       split: {
         nearH2: 'Het dorp Inari, Ivalo en omgeving',
         nearNote: 'Huisjes tot 10 km van het dorp Inari of van Ivalo.',
@@ -154,7 +154,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Huurhuisjes van Lomarengas in Sodankylä, buiten Luosto en Saariselkä. Per huisje de afstand, het aantal personen, de slaapkamers en de oppervlakte.',
       },
       h1: 'Vakantiehuisjes in Sodankylä',
-      intro: 'Lomarengas biedt {count} huurhuisjes aan in Sodankylä buiten Luosto en Saariselkä. Saariselkä heeft een eigen pagina en Luosto staat op de pagina van Pyhä en Luosto. In Sodankylä wordt elk jaar in juni het Midnight Sun Film Festival gehouden. Bij elk huisje ziet u de afstand tot het dorp Sodankylä, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
+      intro: 'Lomarengas biedt {count} huurhuisjes aan in Sodankylä buiten Luosto en Saariselkä, die een eigen pagina hebben. In Sodankylä wordt elk jaar in juni het Midnight Sun Film Festival gehouden. Bij elk huisje ziet u de afstand tot het dorp Sodankylä, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
     },
     salla: {
       seo: {
@@ -176,7 +176,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Huurhuisjes van Lomarengas in Kemijärvi. Huisjes in Suomu en bij het stadscentrum, met afstand, aantal personen, slaapkamers en oppervlakte op één pagina.',
       },
       h1: 'Vakantiehuisjes in Kemijärvi en bij Suomu',
-      intro: 'Lomarengas biedt {near} huurhuisjes aan tot 10 km van het skigebied Suomu of het centrum van Kemijärvi, en nog {far} verder weg. Kemijärvi is de noordelijkste stad van Finland, aan het gelijknamige meer, en de Suomutunturi ligt ten zuidoosten ervan. De huisjes in Kemijärvi bij de Pyhätunturi staan op de pagina van Pyhä en Luosto. Bij elk huisje ziet u de afstand tot Suomu of tot het stadscentrum, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
+      intro: 'Lomarengas biedt {near} huurhuisjes aan tot 10 km van het skigebied Suomu of het centrum van Kemijärvi, en nog {far} verder weg. Kemijärvi is de noordelijkste stad van Finland, aan het gelijknamige meer, en de Suomutunturi ligt ten zuidoosten ervan. De huisjes in Kemijärvi bij de Pyhätunturi staan op de pagina van Pyhä en Luosto. Bij elk huisje ziet u de afstand tot Suomu of tot het centrum, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie. De weekprijs en de vrije weken staan op Lomarengas.',
       split: {
         nearH2: 'Suomu, Kemijärvi en omgeving',
         nearNote: 'Huisjes tot 10 km van Suomu of het centrum van Kemijärvi.',
@@ -213,7 +213,7 @@ const copy: CabinAreaPageCopy = {
   starsLabel: 'sterren',
   viewCabin: 'Bekijk het huisje',
   weekFrom: 'week vanaf € {price}',
-  pricesDated: 'Weekprijzen opgehaald op {date}; de uiteindelijke prijs hangt af van de week.',
+  pricesDated: 'Weekprijzen opgehaald op {date}, de uiteindelijke prijs hangt af van de week.',
   priceOnPartner: 'Prijs en vrije weken op Lomarengas',
   browseAll: 'Bekijk alle huisjes in het gebied op Lomarengas (in het Engels)',
   showMore: 'Meer huisjes tonen',

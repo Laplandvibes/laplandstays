@@ -46,7 +46,7 @@ const copy = {
       "You want to drive to a clear sky to see the northern lights",
     ],
     compareHelsinki: 'Compare Helsinki rates',
-    noTitle: 'Skip the car if',
+    noTitle: 'You manage without a car if',
     noList: [
       "You are staying in Levi village, where everything is within walking distance and safaris pick you up at the door",
       "Your hotel arranges the airport transfer, so ask about it when you book",
