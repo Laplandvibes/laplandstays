@@ -1,7 +1,9 @@
 import type { ReactNode } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import { AppPromoNudge } from './components/AppPromo'
-import { useEffect, lazy, Suspense } from 'react'
+import { useEffect, Suspense } from 'react'
+import Latausraja from './components/Latausraja'
+import { sivu } from './lib/lataus'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
 import KuvienTekijat from './components/KuvienTekijat'
@@ -67,33 +69,33 @@ function FooterWrapper() {
   )
 }
 
-const Home = lazy(() => import('./pages/Home'))
-const Levi = lazy(() => import('./pages/Levi'))
-const Yllas = lazy(() => import('./pages/Yllas'))
-const Saariselka = lazy(() => import('./pages/Saariselka'))
-const Inari = lazy(() => import('./pages/Inari'))
-const Ruka = lazy(() => import('./pages/Ruka'))
-const PyhaLuosto = lazy(() => import('./pages/PyhaLuosto'))
-const Rovaniemi = lazy(() => import('./pages/Rovaniemi'))
-const CabinArea = lazy(() => import('./pages/CabinArea'))
-const PropertyTypesPage = lazy(() => import('./pages/PropertyTypesPage'))
-const About = lazy(() => import('./pages/About'))
-const WhenToGo = lazy(() => import('./pages/WhenToGo'))
-const Transport = lazy(() => import('./pages/Transport'))
-const Cabins = lazy(() => import('./pages/Cabins'))
+const Home = sivu(() => import('./pages/Home'))
+const Levi = sivu(() => import('./pages/Levi'))
+const Yllas = sivu(() => import('./pages/Yllas'))
+const Saariselka = sivu(() => import('./pages/Saariselka'))
+const Inari = sivu(() => import('./pages/Inari'))
+const Ruka = sivu(() => import('./pages/Ruka'))
+const PyhaLuosto = sivu(() => import('./pages/PyhaLuosto'))
+const Rovaniemi = sivu(() => import('./pages/Rovaniemi'))
+const CabinArea = sivu(() => import('./pages/CabinArea'))
+const PropertyTypesPage = sivu(() => import('./pages/PropertyTypesPage'))
+const About = sivu(() => import('./pages/About'))
+const WhenToGo = sivu(() => import('./pages/WhenToGo'))
+const Transport = sivu(() => import('./pages/Transport'))
+const Cabins = sivu(() => import('./pages/Cabins'))
 // FI-only vertailusivu — reitti on olemassa VAIN /fi/-puolella (ks. Igloos.tsx).
-const Igloos = lazy(() => import('./pages/Igloos'))
+const Igloos = sivu(() => import('./pages/Igloos'))
 // Lasi-iglusivu en + de + ja (18.10.2026; fi = /fi/iglumajoitus). Ks. GlassIgloos.tsx, i18n/pageClusters.ts.
-const GlassIgloos = lazy(() => import('./pages/GlassIgloos'))
+const GlassIgloos = sivu(() => import('./pages/GlassIgloos'))
 // Jää- ja lumihotellit kaikilla 12 kielellä (22.10.2026, tehtävä C). Ks. IceHotels.tsx.
-const IceHotels = lazy(() => import('./pages/IceHotels'))
-const NewsIndex = lazy(() => import('./news/NewsIndex'))
-const NewsArticle = lazy(() => import('./news/NewsArticle'))
-const EditorialPolicy = lazy(() => import('./pages/EditorialPolicy'))
-const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
-const Terms = lazy(() => import('./pages/Terms'))
-const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
-const NotFound = lazy(() => import('./pages/NotFound'))
+const IceHotels = sivu(() => import('./pages/IceHotels'))
+const NewsIndex = sivu(() => import('./news/NewsIndex'))
+const NewsArticle = sivu(() => import('./news/NewsArticle'))
+const EditorialPolicy = sivu(() => import('./pages/EditorialPolicy'))
+const PrivacyPolicy = sivu(() => import('./pages/PrivacyPolicy'))
+const Terms = sivu(() => import('./pages/Terms'))
+const CookiePolicy = sivu(() => import('./pages/CookiePolicy'))
+const NotFound = sivu(() => import('./pages/NotFound'))
 import { trackPageView, initScrollDepth, initOutboundTracking } from './lib/analytics'
 
 function ScrollToTop() {
@@ -166,6 +168,7 @@ export default function App() {
           {/* Reserve viewport height while the lazy route chunk loads, otherwise
               the app-level Footer pins to the viewport bottom and then jumps down
               a full page when content arrives (CLS up to 1.0). */}
+          <Latausraja>
           <Suspense fallback={<div className="min-h-screen" />}>
             <Routes>
             {/* EN routes */}
@@ -444,6 +447,7 @@ export default function App() {
             <Route path="*" element={<NotFound />} />
           </Routes>
           </Suspense>
+          </Latausraja>
         </MainOrDiv>
         <FooterWrapper />
       </div>

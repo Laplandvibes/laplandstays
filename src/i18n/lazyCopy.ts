@@ -1,4 +1,5 @@
 import { use } from 'react'
+import { lataaKerranUudelleen, odotaLatausta } from '../lib/lataus'
 import { langFromPath, type Lang } from './useLang'
 
 type Loaders<T> = Record<Lang, () => Promise<{ default: T }>>
@@ -13,9 +14,9 @@ const valmis = <T>(value: T): Promise<T> => Object.assign(new Promise<T>((ok) =>
 const pendingByCache = new WeakMap<object, Partial<Record<Lang, Promise<unknown>>>>()
 
 /**
- * Start (or reuse) the load of one locale's copy into `cache`. A chunk that fails
- * to load resolves to English rather than throwing: a page in the wrong language
- * is better than no page.
+ * Start (or reuse) the load of one locale's copy into `cache`. If a chunk fails to
+ * load, the page reloads once; after that it resolves to English rather than
+ * throwing: a page in the wrong language is better than no page.
  */
 export function loadLazyCopy<T>(lang: Lang, cache: Partial<Record<Lang, T>>, loaders: Loaders<T>): Promise<T> {
   const hit = cache[lang]
@@ -29,7 +30,7 @@ export function loadLazyCopy<T>(lang: Lang, cache: Partial<Record<Lang, T>>, loa
   if (!p) {
     p = loaders[lang]().then(
       (mod) => (cache[lang] = mod.default),
-      () => cache.en as T,
+      () => (lang !== 'en' && lataaKerranUudelleen() ? odotaLatausta() : (cache.en as T)),
     )
     pending[lang] = p
   }

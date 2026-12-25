@@ -16,6 +16,7 @@
  *   - `stats`  isot luvut tummalla paneelilla. items muodossa "luku: selite".
  */
 import type { ReactNode } from 'react'
+import { sido } from './sido'
 import type { NewsBlock, NewsMeta } from './types'
 
 type EmbedBlock = Extract<NewsBlock, { t: 'embed' }>
@@ -55,7 +56,7 @@ function Weeks({ block, cfg }: { block: EmbedBlock; cfg: Record<string, unknown>
           <div key={i} className={`nw-wk nw-wk-${(i % 3) + 1}`}>
             <div className="nw-wk-head">
               <span className="nw-wk-label serif">{label}</span>
-              <span className="nw-wk-dates">{dates}</span>
+              <span className="nw-wk-dates">{sido(dates)}</span>
             </div>
             <p className="nw-wk-cities">{cities}</p>
             {school && resort && (
@@ -64,7 +65,7 @@ function Weeks({ block, cfg }: { block: EmbedBlock; cfg: Record<string, unknown>
                 <i className="nw-wk-school" style={seg(school)} />
               </div>
             )}
-            <p className="nw-wk-stay">{stay}</p>
+            <p className="nw-wk-stay">{sido(stay)}</p>
           </div>
         )
       })}

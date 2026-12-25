@@ -521,6 +521,10 @@
 .st-eksynyt a[style] { border-color: transparent; color: #fff; }
 @media (min-width: 640px) { .st-eksynyt > div:not(.st-osakuva) > div { padding: 44px 48px 46px; } }
 
+/* Sivu ei latautunut: viesti ja nappi yläpalkin ja alaosan välissä. */
+.st-latausvirhe { display: grid; gap: 22px; align-content: center; justify-items: center; min-height: 64svh; padding: 48px var(--ev-reuna); text-align: center; }
+.st-latausvirhe h1 { font-family: var(--font-body); font-size: clamp(28px, 22px + 1.8vw, 46px); font-weight: 760; line-height: 1.1; letter-spacing: -.03em; color: #0F172A; text-wrap: balance; }
+
 /* Mainospaikka, jossa ei ole nyt mitään näytettävää, ei jätä tyhjää osiota. */
 :is(.ev-osio:has(> .ev-sisus.st-ads:empty), .ev-osio.st-ads:has(> .ev-sisus:empty)) { display: none; }
 /* Japanin pikkutekstit ja tietorivit katkeavat fraasien välistä kuten otsikot. */
