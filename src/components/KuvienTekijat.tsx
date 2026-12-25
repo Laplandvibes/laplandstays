@@ -52,6 +52,11 @@ const VAPAA: Record<Lang, string> = {
   en: 'Public domain', fi: 'Tekijänoikeuksista vapaa', sv: 'Allmän egendom', de: 'Gemeinfrei', es: 'Dominio público', fr: 'Domaine public',
   it: 'Pubblico dominio', nl: 'Publiek domein', ja: 'パブリックドメイン', ko: '퍼블릭 도메인', 'zh-CN': '公有領域', 'pt-BR': 'Domínio público',
 };
+// CC BY vaatii, että kuvaan tehty muutos mainitaan.
+const RAJATTU: Record<Lang, string> = {
+  en: 'cropped', fi: 'rajattu', sv: 'beskuren', de: 'zugeschnitten', es: 'recortada', fr: 'recadrée', it: 'ritagliata', nl: 'bijgesneden',
+  ja: 'トリミング済み', ko: '일부 잘라냄', 'zh-CN': '已裁切', 'pt-BR': 'recortada',
+};
 const LISENSSISIVU: Record<string, string> = {
   'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
   'Public domain': 'https://creativecommons.org/publicdomain/mark/1.0/',
@@ -75,6 +80,7 @@ function Rivi({ e, lang }: { e: PhotoEntry; lang: Lang }) {
       <a href={e.credit?.sourceUrl ?? e.receipt.url} target="_blank" rel="noopener">{e.credit?.author ?? e.receipt.author}</a>
       {vali}
       <a href={lisenssisivu} target="_blank" rel="license noopener">{lisenssi === 'Public domain' ? VAPAA[lang] : lisenssi}</a>
+      {e.credit?.cropped && <>{vali}{RAJATTU[lang]}</>}
     </li>
   );
 }

@@ -147,7 +147,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'kausi-keskiyo': {
-    credit: { author: "Tevfik Teker", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Midnight_Sun_in_Inari_-_panoramio_(2).jpg" },
+    credit: { author: "Tevfik Teker", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Midnight_Sun_in_Inari_-_panoramio_(2).jpg", cropped: true },
     place: { latin: "Inari" },
     receipt: {
       source: "Wikimedia Commons", id: "Midnight Sun in Inari - panoramio (2).jpg", url: "https://commons.wikimedia.org/wiki/File:Midnight_Sun_in_Inari_-_panoramio_(2).jpg", license: "CC BY 3.0", author: "Tevfik Teker", date: "2013-06-13",
@@ -187,7 +187,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'etusivu-kesa': {
-    credit: { author: "Tevfik Teker", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Inari,_Finland_-_panoramio_(9).jpg" },
+    credit: { author: "Tevfik Teker", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Inari,_Finland_-_panoramio_(9).jpg", cropped: true },
     place: { latin: "Inari" },
     receipt: {
       source: "Wikimedia Commons", id: "Inari, Finland - panoramio (9).jpg", url: "https://commons.wikimedia.org/wiki/File:Inari,_Finland_-_panoramio_(9).jpg", license: "CC BY 3.0", author: "Tevfik Teker", date: "2013-06-13",
@@ -336,7 +336,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'alue-posio-talvi': {
-    credit: { author: "Ninara", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49651957241.jpg" },
+    credit: { author: "Ninara", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49651957241.jpg", cropped: true },
     place: { latin: "Riisitunturi, Posio" },
     receipt: {
       source: "Wikimedia Commons", id: "Riisitunturi, Finland - 49651957241.jpg", url: "https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49651957241.jpg", license: "CC BY 2.0", author: "Ninara", date: "2020-02-20",
@@ -344,7 +344,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'alue-kittila-talvi': {
-    credit: { author: "Juha Kinnunen", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Lainio_tunturi_(49687498277).jpg" },
+    credit: { author: "Juha Kinnunen", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Lainio_tunturi_(49687498277).jpg", cropped: true },
     place: { latin: "Lainiotunturi, Kittilä" },
     receipt: {
       source: "Wikimedia Commons", id: "Lainio tunturi (49687498277).jpg", url: "https://commons.wikimedia.org/wiki/File:Lainio_tunturi_(49687498277).jpg", license: "CC BY 2.0", author: "Juha Kinnunen", date: "2020-03-20",
@@ -404,7 +404,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'mokit-inari': {
-    credit: { author: "Ninara from Helsinki, Finland", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Y1A9684_Lapland_(15620709279).jpg" },
+    credit: { author: "Ninara from Helsinki, Finland", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Y1A9684_Lapland_(15620709279).jpg", cropped: true },
     place: { latin: "Inari" },
     receipt: {
       source: "Wikimedia Commons", id: "Y1A9684 Lapland (15620709279).jpg", url: "https://commons.wikimedia.org/wiki/File:Y1A9684_Lapland_(15620709279).jpg", license: "CC BY 2.0", author: "Ninara from Helsinki, Finland", date: "2014-11-12",
@@ -419,7 +419,7 @@ export const UUDET_KUVAT: Record<string, PhotoEntry> = {
     },
   },
   'kohde-rovaniemi': {
-    credit: { author: "Richard Mortel", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_(6)_(36547217671).jpg" },
+    credit: { author: "Richard Mortel", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_(6)_(36547217671).jpg", cropped: true },
     place: { latin: "Rovaniemi" },
     receipt: {
       source: "Wikimedia Commons", id: "Rovaniemi, Finland (6) (36547217671).jpg", url: "https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_(6)_(36547217671).jpg", license: "CC BY 2.0", author: "Richard Mortel", date: "2017-07-16",

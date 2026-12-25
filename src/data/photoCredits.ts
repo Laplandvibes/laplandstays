@@ -14,7 +14,7 @@
  */
 import { UUDET_KUVAT } from './photoCredits.uudet'
 
-export type PhotoCreditData = { author: string; license: string; licenseUrl: string; sourceUrl: string }
+export type PhotoCreditData = { author: string; license: string; licenseUrl: string; sourceUrl: string; /** CC BY -kuvaa on rajattu: lisenssi vaatii, että muutos mainitaan. */ cropped?: true }
 export type PlaceNames = { latin: string } & Partial<Record<'ja' | 'ko' | 'zh-CN', string>>
 
 export type PhotoEntry = {
