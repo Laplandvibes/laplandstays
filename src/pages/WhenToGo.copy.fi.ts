@@ -29,7 +29,7 @@ const copy: PageCopy = {
     bulletStrong: ['Valoisaa ja pimeää on lähes yhtä paljon.', 'Hanki on paksuimmillaan.', 'Revontulet ovat vilkkaimmillaan', 'Hinnat laskevat'],
     catch: 'Pääsiäisviikko täyttyy kotimaisista lomailijoista. Se on maalis- tai huhtikuussa vuodesta riippuen, joten tarkista päivät ensin. Suomen koulujen hiihtolomat ovat viikoilla 8–10, joten niitäkin kannattaa välttää, jos haluat rauhaa.',
     ctaH2: 'Valitse kuukausi ja varaa päivät',
-    ctaLead: 'Levin Igluihin moni varaa paikan kuukausia, joskus vuotta etukäteen. Suosituimpia ovat joulu ja uusivuosi. Mitä aiemmin päätät, sitä enemmän on valinnanvaraa.',
+    ctaLead: 'Levin Igluihin moni varaa paikan kuukausia, joskus vuotta etukäteen. Kysyntä on erityisen suurta jouluna ja uutenavuotena. Mitä aiemmin päätät, sitä enemmän on valinnanvaraa.',
     ctaPrimary: 'Katso Lapin hinnat',
     ctaSecondary: 'Selaa majoitustyyppejä',
     months: [

@@ -174,7 +174,7 @@ const es: GlassIgloosCopy = {
       eyebrow: 'Si lo primero es un cielo oscuro',
       title: 'Rumbo al norte, a Saariselkä, Ivalo e Inari',
       intro:
-        'El aeropuerto de Ivalo (IVL) está a 28 km de Saariselkä y a 11 km del centro de Ivalo. Inari queda más al norte: Wilderness Hotels calcula unos 45 minutos desde el aeropuerto hasta sus hoteles de Inari y Nellim. Los datos de luz diurna mes a mes de este sitio son de Rovaniemi (66,5° N), y en Saariselkä e Inari el invierno es aún más oscuro. Si la aurora es el motivo principal del viaje, esa es la razón para ir al norte.',
+        'El aeropuerto de Ivalo (IVL) está a 25 km de Saariselkä y a 11 km del centro de Ivalo. Inari queda más al norte: Wilderness Hotels calcula unos 45 minutos desde el aeropuerto hasta sus hoteles de Inari y Nellim. Los datos de luz diurna mes a mes de este sitio son de Rovaniemi (66,5° N), y en Saariselkä e Inari el invierno es aún más oscuro. Si la aurora es el motivo principal del viaje, esa es la razón para ir al norte.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -257,7 +257,7 @@ const es: GlassIgloosCopy = {
       'A los complejos de iglús de esta página se llega por tres aeropuertos: Rovaniemi (RVN), Kittilä (KTT) para Levi e Ivalo (IVL) para Saariselkä e Inari. Rovaniemi tiene vuelos desde Helsinki todo el año. En invierno, los tres aeropuertos reciben además vuelos directos desde varias ciudades europeas, y las rutas cambian de un año a otro, así que compruebe qué rutas hay desde su aeropuerto de salida.',
     ],
     [
-      'Los tiempos de traslado a cada complejo figuran en las secciones de zona de arriba. Como referencia, RVN está a 10 km del centro de Rovaniemi, KTT a 15 km de Levi e IVL a 28 km de Saariselkä.',
+      'Los tiempos de traslado a cada complejo figuran en las secciones de zona de arriba. Como referencia, RVN está a 10 km del centro de Rovaniemi, KTT a 15 km de Levi e IVL a 25 km de Saariselkä.',
     ],
     [
       'Si prefiere no volar, el tren nocturno de los ferrocarriles finlandeses VR va de Helsinki a Rovaniemi y puede llevar también su coche. De Rovaniemi a Saariselkä quedan de tres a cuatro horas más en autobús, así que para los complejos del norte es más rápido volar a Ivalo. Algunos complejos venden traslados desde el aeropuerto, en paquete o como extra; las demás opciones están en la ',
@@ -311,7 +311,7 @@ const es: GlassIgloosCopy = {
   bookingEyebrow: '',
   bookingH2: 'Cuándo reservar un iglú de cristal',
   bookingIntro:
-    'No hay una regla fija sobre la antelación con la que hay que reservar, pero las semanas más solicitadas se agotan primero. Levin Iglut dice que muchos huéspedes reservan con meses de antelación, a veces un año antes, y que Navidad y Año Nuevo son las fechas con más demanda.',
+    'No hay una regla fija sobre la antelación con la que hay que reservar, pero las semanas más solicitadas se agotan primero. Levin Iglut dice que muchos huéspedes reservan con meses de antelación, a veces un año antes, y que la demanda es especialmente alta en Navidad y Año Nuevo.',
   bookingRows: [
     { period: 'Semana de Navidad', body: 'Uno de los dos periodos más solicitados. Reserve lo antes posible.' },
     { period: 'Año Nuevo', body: 'El otro periodo más solicitado. Si puede mover las fechas, compare las semanas de antes y de después.' },
@@ -325,7 +325,7 @@ const es: GlassIgloosCopy = {
     '. Si sus fechas de diciembre ya están completas, piense en marzo. Las noches siguen siendo oscuras, y los días son más largos.',
   ],
 
-  cloudyEyebrow: 'Con franqueza',
+  cloudyEyebrow: 'Tres formas de prepararse',
   cloudyH2: '¿Y si está nublado?',
   cloudyIntro:
     'La aurora solo se ve en noches despejadas, y un iglú de cristal no puede venderle el tiempo que hará. Ningún complejo incluye la aurora en el precio. Hay tres cosas prácticas que usted puede hacer.',

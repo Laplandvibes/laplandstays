@@ -14,33 +14,33 @@ type Widen<T> = T extends string ? string
 export const en = {
     eyebrow: 'Where to stay in Lapland',
     h2: 'Four destinations, four different trips',
-    lead: 'Levi for easy access and village life. Ylläs for silence. Saariselkä for glass igloos under the aurora. Inari for the far-north quiet most travellers never reach.',
+    lead: 'Levi is the easiest place to start, because everything is within walking distance. Ylläs is quieter. In Saariselkä you can sleep under a glass roof, and Inari is a long way from everything.',
     checkAvailability: 'Check availability',
     guideTo: (name: string) => `Guide to ${name}`,
     locations: [
       {
         name: 'Levi',
-        tagline: 'The heart of Lapland luxury',
-        description: "One of the biggest ski resorts in Finland, with a walkable village at the foot of the fell. Levi accommodation scatters outward from Lapland Hotels apartments in the centre to ski-in chalets and glass cabins at Levin Iglut, close enough for dinner in town, far enough for dark-sky aurora viewing.",
-        highlights: ['Ski-in chalets', 'Restaurants & nightlife', 'All kinds of safaris'],
+        tagline: 'Everything within walking distance',
+        description: "One of the biggest ski resorts in Finland, with a village at the foot of the slopes. You can choose a hotel or apartment in the centre, a flat next to the slope or a glass igloo at Levin Iglut on the fell. You can walk to restaurants, and a short drive takes you into the dark for the northern lights.",
+        highlights: ['Slope-side apartments', 'Restaurants & nightlife', 'Safaris from the village'],
       },
       {
         name: 'Ylläs',
-        tagline: 'Pristine Nordic wilderness',
+        tagline: 'Peace and long slopes',
         description: 'Two small villages, Finland’s longest ski runs and no shared centre. The cabins are in the forest on the edge of Pallas-Yllästunturi National Park. Ylläs suits you if ski tracks and quiet matter more than nightlife.',
-        highlights: ['Cross-country kingdom', 'Fell-view chalets', 'No crowds'],
+        highlights: ['330 km of ski tracks', 'Cabins with a fell view', 'No crowds'],
       },
       {
         name: 'Saariselkä',
-        tagline: 'Gateway to the Arctic',
+        tagline: 'Glass igloos next to the national park',
         description: "Next to Urho Kekkonen National Park, more than 200 km north of the Arctic Circle. Kakslauttanen, Star Arctic and Muotka are here, so Saariselkä is a natural choice if you want to sleep under a glass roof.",
-        highlights: ['Glass igloo country', 'National park access', 'Frequent northern lights'],
+        highlights: ['Glass igloos and glass roofs', 'National park next door', 'Frequent northern lights'],
       },
       {
         name: 'Inari',
-        tagline: 'Sámi culture, Arctic lakes',
+        tagline: 'Sámi culture on the shore of a big lake',
         description: 'The furthest from everything of the four. Inari village has the Sámi museum Siida, and the cabins are on the shores of Lake Inari. In Nellim and Ivalo there are hotels where you see the sky from your bed.',
-        highlights: ['Lake Inari', 'Sámi culture', 'Far-north remoteness'],
+        highlights: ['Lake Inari', 'Sámi culture', 'Far from everything'],
       },
     ],
   }

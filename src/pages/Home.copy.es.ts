@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "¿Cuál es el mejor lugar para alojarse en Laponia y ver auroras boreales?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Cuanto más al norte, más a menudo aparecen las auroras. En Saariselkä e Inari se producen unas 200 noches al año, y se ven cuando el cielo está despejado. Donde hay más oscuridad es fuera de los pueblos, por ejemplo en Kakslauttanen, Muotka y Star Arctic, cerca de Saariselkä, o en Nellim, junto al lago Inari."
+          "text": "Cuanto más al norte, más a menudo aparecen las auroras. A la latitud de Saariselkä aparecen más o menos una de cada dos noches despejadas. Donde hay más oscuridad es fuera de los pueblos, por ejemplo en Kakslauttanen, Muotka y Star Arctic, cerca de Saariselkä, o en Nellim, junto al lago Inari."
         }
       },
       {

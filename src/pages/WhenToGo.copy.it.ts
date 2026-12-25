@@ -29,7 +29,7 @@ const copy: PageCopy = {
     bulletStrong: ['Il giorno e la notte durano quasi lo stesso.', 'Il manto nevoso è al massimo.', 'L\'aurora è più attiva', 'I prezzi scendono'],
     catch: 'La settimana di Pasqua si riempie di vacanzieri finlandesi. Cade a marzo o ad aprile a seconda dell\'anno, meglio controllare prima le date. Le scuole finlandesi hanno le vacanze invernali nelle settimane 8–10 dell\'anno. Se cerca tranquillità, eviti anche quelle.',
     ctaH2: 'Scelga il mese, blocchi le date',
-    ctaLead: 'Molti ospiti prenotano Levin Iglut con mesi di anticipo, a volte un anno prima. Natale e Capodanno sono i periodi più richiesti. Prima decide, più ampia è la scelta.',
+    ctaLead: 'Molti ospiti prenotano Levin Iglut con mesi di anticipo, a volte un anno prima. La richiesta è particolarmente alta a Natale e Capodanno. Prima decide, più ampia è la scelta.',
     ctaPrimary: 'Vedi i prezzi in Lapponia',
     ctaSecondary: 'Sfoglia i tipi di alloggio',
     months: [

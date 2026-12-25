@@ -41,25 +41,25 @@ Here you find restaurants, the Arktikum science centre and museum, and a library
     { title: 'Arktikum museum', body: "A science centre and the Provincial Museum of Lapland in the same building on the bank of the Ounasjoki. You recognise it by the 172-metre glass corridor that points north." },
     { title: 'Ranua Wildlife Park', body: "80 km to the south. The park has about 50 northern and Arctic species, including polar bears, wolverines and lynx." },
     { title: 'Ounasvaara, right next to the city', body: 'Ski slopes, cross-country tracks and a summer bike park, about 10 minutes by car from the centre. The viewpoint is also a place to watch the northern lights.' },
-    { title: 'Flight connections', body: 'Rovaniemi airport has the widest winter network in Lapland. In winter there are direct scheduled flights from up to 36 airports abroad, including London, Paris, Frankfurt and Vienna.' },
+    { title: 'Direct flights', body: 'Rovaniemi airport has the widest winter network in Lapland. In winter there are direct scheduled flights from up to 36 airports abroad, including London, Paris, Frankfurt and Vienna.' },
     { title: 'Cabins by the rivers', body: 'On the Kemijoki riverside and Ounasvaara, restaurants and shops are 15 minutes away. The darkest sky is further from the city lights.' },
   ],
   whenToGo: `You can see the northern lights from September to the end of March. November to February is the darkest and coldest time.
 Rovaniemi has no true polar night. Even around Christmas the sun is up for a couple of hours, and the day is one long blue twilight.
 In June and early July the sun does not set. That is the time for river cruises and rafting trips.`,
-  howToGet: `Fly into Rovaniemi (RVN), the best-connected airport in Lapland.
-Finnish Railways runs overnight trains from Helsinki direct to Rovaniemi station, and you can take your car on the train.
-Rental cars are easy to find, and the city is a good starting point for road trips in inland Lapland.`,
+  howToGet: `Fly into Rovaniemi (RVN). In winter it has the most direct flights of all the Lapland airports.
+VR's night train runs from Helsinki straight to Rovaniemi, and you can take your car on the train.
+With a rental car you can go on to Levi, Ylläs, Pyhä and Saariselkä.`,
   stayTypes: [
-    'River-side log cabins on the Kemijoki and Ounasjoki, 4–8 guests, sauna, fireplace, open river views.',
-    'Glass aurora villas around Santa Claus Village, with bedrooms where you can watch the sky.',
-    'Designer apartments in the city centre, within walking distance of restaurants, a good base for day safaris.',
-    'Ounasvaara fell-side chalets, ski-in access in winter, bike trails in summer, an open view for the northern lights five minutes from the centre.',
+    'Log cabins along the Kemijoki and Ounasjoki rivers for 4–8 guests. A sauna, a fireplace and a view of the river.',
+    'Glass-roofed rooms and villas around Santa Claus Village. You can see the northern lights from bed.',
+    'Hotels and apartments in the city centre. You can walk to restaurants, and safaris pick you up at the door.',
+    'Cabins and hotels on Ounasvaara, five minutes from the centre. Slopes in winter, trails in summer.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'One of the biggest ski villages in Finland, 2 hours north.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'One of the biggest ski resorts in Finland, two hours north by car.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'A quieter fell resort, 2.5 hours by car to the north-west.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Gateway to the wilderness, 3 hours north.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'On the edge of Urho Kekkonen National Park, three hours north by car.' },
     { name: 'Glass igloos compared', href: '/glass-igloos', blurb: '11 glass igloo resorts around Rovaniemi and further north, sorted by area and airport.' },
     { name: 'Ice and snow hotels', href: '/ice-hotels', blurb: 'Arctic SnowHotel near Rovaniemi and two other places to sleep in the snow this winter.' },
   ],
@@ -81,10 +81,10 @@ Rental cars are easy to find, and the city is a good starting point for road tri
     blurb: '10 km to the city · cars available all year',
   },
   dayPlan: [
-    { day: '01', title: 'Arrive · Santa Claus Village', body: 'RVN 10 km from city. Drop bags, head straight to Santa Claus Village (open year-round). Cross the Arctic Circle line, post a card. Dinner in town at Nili.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Apukka or a nearby farm for a husky safari (book ahead). Afternoon dry-suit ice-floating on Ounasjoki, surprisingly warm, completely silent. In the evening, look for the northern lights from Ounasvaara.' },
-    { day: '03', title: 'Arktikum + city culture', body: 'Half a day at Arktikum and lunch in the city. The afternoon is free, and in winter you have time for a day visit to the snow hotel at Lehtojärvi, 26 km away.' },
-    { day: '04', title: 'Slow morning · onward', body: 'Last sauna, breakfast in town. Either fly home from RVN or rent a car and drive 2 hr north to Levi for the second half of the trip.' },
+    { day: '01', title: 'Arrival and Santa Claus Village', body: 'The airport is 10 km from the city. Drop your bags and go straight to Santa Claus Village. Step across the Arctic Circle, post a card and have dinner in the city centre.' },
+    { day: '02', title: 'Husky safari and floating in the ice', body: 'Book a husky safari in advance, for example at Apukka. In the afternoon you float in icy water in a dry suit that keeps you warm. In the evening, look for the northern lights from Ounasvaara.' },
+    { day: '03', title: 'Arktikum and the city', body: 'Half a day at Arktikum and lunch in the city. The afternoon is free, and in winter you have time for a day visit to the snow hotel at Lehtojärvi, 26 km away.' },
+    { day: '04', title: 'A slow morning and onwards', body: 'A last sauna and breakfast. Fly home from Rovaniemi or take a rental car to Levi, two hours away.' },
   ],
   heroH1: 'Rovaniemi Accommodation',
   seoTitle: 'Rovaniemi Accommodation. Hotels and Cabins, Area by Area',
@@ -148,7 +148,7 @@ Vuokra-autolla pääsee jatkamaan Leville, Ylläkselle, Pyhälle ja Saariseläll
   },
   dayPlan: [
     { day: '01', title: 'Saapuminen ja Joulupukin Pajakylä', body: 'Kentältä on 10 km kaupunkiin. Jätä laukut ja lähde suoraan Pajakylään. Astu napapiirin yli, lähetä kortti ja syö illalla keskustassa.' },
-    { day: '02', title: 'Huskysafari ja kellunta avannossa', body: 'Varaa huskysafari etukäteen esimerkiksi Apukasta. Iltapäivällä kellutaan kuivapuvussa jäisessä vedessä, eikä siinä palele. Illalla revontulia katsomaan Ounasvaaralle.' },
+    { day: '02', title: 'Huskysafari ja kellunta avannossa', body: 'Varaa huskysafari etukäteen esimerkiksi Apukasta. Iltapäivällä kellutaan jäisessä vedessä kuivapuvussa, joka pitää sinut lämpimänä. Illalla revontulia katsomaan Ounasvaaralle.' },
     { day: '03', title: 'Arktikum ja kaupunki', body: 'Puoli päivää Arktikumissa ja lounas kaupungissa. Iltapäivä on vapaa, ja talvella ehtii päiväkäynnille lumihotelliin Lehtojärvelle, jonne on 26 km.' },
     { day: '04', title: 'Rauhallinen aamu ja lähtö', body: 'Viimeinen sauna ja aamiainen. Lennä kotiin Rovaniemeltä tai jatka vuokra-autolla Leville, jonne on kaksi tuntia.' },
   ],
@@ -346,7 +346,7 @@ La location de voiture est simple ; la ville est un bon point de départ pour pa
   },
   dayPlan: [
     { day: '01', title: 'Arrivée · Village du Père Noël', body: 'RVN à 10 km de la ville. Dépose des bagages, cap sur le Village du Père Noël (ouvert toute l\'année). Franchissement de la ligne du cercle polaire arctique, carte postale. Dîner au Nili en ville.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Apukka ou une ferme voisine pour un safari en traîneau de huskies (à réserver). L\'après-midi, flottaison en combinaison étanche dans l\'eau glacée de l\'Ounasjoki, étonnamment au chaud et dans un silence total. Le soir, guettez les aurores depuis le fjäll Ounasvaara.' },
+    { day: '02', title: 'Husky safari and floating in the ice', body: 'Apukka ou une ferme voisine pour un safari en traîneau de huskies (à réserver). L\'après-midi, flottaison en combinaison étanche dans l\'eau glacée de l\'Ounasjoki, étonnamment au chaud et dans un silence total. Le soir, guettez les aurores depuis le fjäll Ounasvaara.' },
     { day: '03', title: 'Arktikum + culture en ville', body: 'Une demi-journée à l\'Arktikum et un déjeuner en ville. L\'après-midi est libre et, en hiver, vous avez le temps d\'une visite de jour à l\'hôtel de neige de Lehtojärvi, à 26 km.' },
     { day: '04', title: 'Matinée tranquille · suite du voyage', body: 'Dernier sauna, petit-déjeuner en ville. Vol retour depuis RVN ou location de voiture et 2 h de route au nord vers Levi pour une seconde étape.' },
   ],
@@ -412,7 +412,7 @@ Il noleggio auto è semplice; la città è una buona base per girare in auto l'i
   },
   dayPlan: [
     { day: '01', title: 'Arrivo · Villaggio di Babbo Natale', body: 'RVN a 10 km dal centro. Lasci i bagagli e vada subito al Villaggio di Babbo Natale (aperto tutto l\'anno). Attraversi la linea del Circolo Polare e spedisca una cartolina. Cena al Nili in centro.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Apukka o una fattoria vicina per un safari con husky (prenoti in anticipo). Nel pomeriggio, galleggiamento in muta stagna nell\'acqua gelida dell\'Ounasjoki, sorprendentemente caldo e totalmente silenzioso. La sera, caccia all\'aurora dal fjäll Ounasvaara.' },
+    { day: '02', title: 'Husky safari and floating in the ice', body: 'Apukka o una fattoria vicina per un safari con husky (prenoti in anticipo). Nel pomeriggio, galleggiamento in muta stagna nell\'acqua gelida dell\'Ounasjoki, sorprendentemente caldo e totalmente silenzioso. La sera, caccia all\'aurora dal fjäll Ounasvaara.' },
     { day: '03', title: 'Arktikum + cultura cittadina', body: 'Mezza giornata all\'Arktikum e pranzo in città. Il pomeriggio è libero, e in inverno c\'è tempo per una visita all\'hotel di neve di Lehtojärvi, a 26 km.' },
     { day: '04', title: 'Mattinata tranquilla · si riparte', body: 'Ultima sauna, colazione in centro. Volo da RVN per il ritorno, oppure auto a noleggio e 2 ore di guida a nord verso Levi per una seconda tappa.' },
   ],
@@ -478,7 +478,7 @@ Doorrijden met een huurauto is eenvoudig; de stad is de uitvalsbasis voor roadtr
   },
   dayPlan: [
     { day: '01', title: 'Aankomst · Kerstmandorp', body: 'RVN 10 km van het centrum. Tassen wegzetten en direct door naar het Kerstmandorp (heel jaar open). Steek de poolcirkel over, stuur een kaart. Diner in de stad bij Nili.' },
-    { day: '02', title: 'Husky + ice-floating', body: 'Naar Apukka of een boerderij in de buurt voor een huskysafari (vooraf boeken). \'s Middags drijven in een droogpak op de Ounasjoki, verrassend warm, volledig stil. Kans op noorderlicht vanaf de fjäll Ounasvaara.' },
+    { day: '02', title: 'Husky safari and floating in the ice', body: 'Naar Apukka of een boerderij in de buurt voor een huskysafari (vooraf boeken). \'s Middags drijven in een droogpak op de Ounasjoki, verrassend warm, volledig stil. Kans op noorderlicht vanaf de fjäll Ounasvaara.' },
     { day: '03', title: 'Arktikum + stadscultuur', body: 'Een halve dag Arktikum en lunch in de stad. De middag is vrij, en in de winter hebt u tijd voor een dagbezoek aan het sneeuwhotel in Lehtojärvi, 26 km verderop.' },
     { day: '04', title: 'Rustige ochtend · verder', body: 'Laatste sauna, ontbijt in de stad. Naar huis vanaf RVN of een huurauto nemen en 2 uur noordwaarts rijden naar Levi voor een tweede etappe.' },
   ],

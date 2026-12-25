@@ -29,7 +29,7 @@ const copy: PageCopy = {
     bulletStrong: ['Dag en nacht zijn bijna even lang.', 'De sneeuw ligt op zijn dikst.', 'Het noorderlicht is het actiefst', 'De prijzen dalen'],
     catch: 'De paasweek loopt vol met Finse vakantiegangers. Die week valt in maart of april, afhankelijk van het jaar, dus controleer eerst de data. Finse scholen hebben voorjaarsvakantie in week 8–10, dus mijd ook die weken als u rust zoekt.',
     ctaH2: 'Kies de maand, leg de data vast',
-    ctaLead: 'Bij Levin Iglut boeken veel gasten maanden vooruit, soms zelfs een jaar. Kerst en Nieuwjaar zijn het populairst. Hoe eerder u beslist, hoe meer er te kiezen valt.',
+    ctaLead: 'Bij Levin Iglut boeken veel gasten maanden vooruit, soms zelfs een jaar. Met Kerst en Nieuwjaar is de vraag extra groot. Hoe eerder u beslist, hoe meer er te kiezen valt.',
     ctaPrimary: 'Bekijk prijzen in Lapland',
     ctaSecondary: 'Bekijk accommodatietypes',
     months: [

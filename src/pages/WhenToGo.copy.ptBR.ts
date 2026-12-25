@@ -29,7 +29,7 @@ const copy: PageCopy = {
     bulletStrong: ['O dia e a noite têm quase a mesma duração.', 'É a época de neve mais funda.', 'A aurora é mais ativa', 'Os preços caem'],
     catch: 'A semana da Páscoa fica cheia de turistas finlandeses. Ela cai em março ou abril, dependendo do ano, então veja as datas primeiro. As escolas da Finlândia têm férias de inverno nas semanas 8–10 do calendário, entre fevereiro e março. Evite também essas semanas se quiser sossego.',
     ctaH2: 'Escolha o mês, trave as datas',
-    ctaLead: 'No Levin Iglut, muitos hóspedes reservam com meses, às vezes um ano, de antecedência. O Natal e o Ano Novo são as datas mais procuradas. Quanto antes você decidir, mais opções terá.',
+    ctaLead: 'No Levin Iglut, muitos hóspedes reservam com meses, às vezes um ano, de antecedência. A procura é especialmente alta no Natal e no Ano Novo. Quanto antes você decidir, mais opções terá.',
     ctaPrimary: 'Ver preços na Lapônia',
     ctaSecondary: 'Ver tipos de hospedagem',
     months: [

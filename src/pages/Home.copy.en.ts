@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Where is the best place to stay in Lapland for the Northern Lights?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The further north you go, the more often the northern lights appear. In Saariselkä and Inari they occur on about 200 nights a year, and you see them when the sky is clear. It is darkest outside the villages, for example at Kakslauttanen, Muotka and Star Arctic near Saariselkä or at Nellim on Lake Inari."
+          "text": "The further north you go, the more often the northern lights appear. At the latitude of Saariselkä they appear on about every second clear night. It is darkest outside the villages, for example at Kakslauttanen, Muotka and Star Arctic near Saariselkä or at Nellim on Lake Inari."
         }
       },
       {
@@ -55,7 +55,7 @@ const copy: PageCopy = {
         "name": "Which Lapland destination is best for first-time visitors?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Levi is the easiest place to start. In winter there are direct flights to Kittilä, restaurants and shops are within walking distance, Lapland Hotels has rooms and apartments in the centre, and many kinds of safaris leave from the village. Ylläs is quieter and closer to nature, while Saariselkä and Inari are best for travellers who want deeper wilderness and a wider choice of glass igloos."
+          "text": "Levi is the easiest. In winter there are direct flights to Kittilä from many cities, and restaurants, shops and safaris are within walking distance. Ylläs is quieter. Saariselkä and Inari suit you if you want to go deeper into the wilderness or sleep under a glass roof."
         }
       }
     ]

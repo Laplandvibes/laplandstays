@@ -31,7 +31,7 @@ export interface PriceGuideCopy {
 const copy: PriceGuideCopy = {
   eyebrow: 'Lapland stays by price',
   heading: 'Priciest to cheapest',
-  lead: 'Auroras drifting past your glass ceiling, a sauna already warm, a snow-silent forest outside the window at breakfast. Five kinds of Lapland night, ordered from the once-in-a-lifetime down to the everyday, with the properties behind each one. What a night costs swings with the season and the week, so the rate comes from the booking page, for your own dates.',
+  lead: 'Five kinds of Lapland night from the most expensive to the cheapest, with examples of each. The price depends on the season and the week, so you see it in the booking service for your own dates.',
   scale: { low: 'Cheaper', high: 'Pricier' },
   tiers: [
     {

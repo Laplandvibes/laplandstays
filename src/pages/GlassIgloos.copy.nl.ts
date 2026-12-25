@@ -171,7 +171,7 @@ const nl: GlassIgloosCopy = {
       eyebrow: 'Als een donkere hemel voorop staat',
       title: 'Noordwaarts, naar Saariselkä, Ivalo en Inari',
       intro:
-        'De luchthaven van Ivalo (IVL) ligt 28 km van Saariselkä en 11 km van het centrum van Ivalo. Inari ligt verder naar het noorden: volgens Wilderness Hotels is het ongeveer 45 minuten van de luchthaven naar hun hotels in Inari en Nellim. De daglichtcijfers per maand op deze site gelden voor Rovaniemi (66,5° N), en de winter is in Saariselkä en Inari nog donkerder. Komt u vooral voor het noorderlicht, dan is dat de reden om naar het noorden te gaan.',
+        'De luchthaven van Ivalo (IVL) ligt 25 km van Saariselkä en 11 km van het centrum van Ivalo. Inari ligt verder naar het noorden: volgens Wilderness Hotels is het ongeveer 45 minuten van de luchthaven naar hun hotels in Inari en Nellim. De daglichtcijfers per maand op deze site gelden voor Rovaniemi (66,5° N), en de winter is in Saariselkä en Inari nog donkerder. Komt u vooral voor het noorderlicht, dan is dat de reden om naar het noorden te gaan.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -254,7 +254,7 @@ const nl: GlassIgloosCopy = {
       'De resorts met glazen iglo’s op deze pagina zijn bereikbaar via drie luchthavens: Rovaniemi (RVN), Kittilä (KTT) voor Levi en Ivalo (IVL) voor Saariselkä en Inari. Rovaniemi heeft het hele jaar vluchten vanuit Helsinki. In de winter krijgen alle drie de luchthavens daarnaast rechtstreekse vluchten uit verschillende Europese steden, en de routes veranderen van jaar tot jaar, dus kijk wat er vanaf uw eigen luchthaven vliegt.',
     ],
     [
-      'De transfertijden naar elk resort staan hierboven bij de gebieden. Ter oriëntatie: RVN ligt 10 km van het centrum van Rovaniemi, KTT 15 km van Levi en IVL 28 km van Saariselkä.',
+      'De transfertijden naar elk resort staan hierboven bij de gebieden. Ter oriëntatie: RVN ligt 10 km van het centrum van Rovaniemi, KTT 15 km van Levi en IVL 25 km van Saariselkä.',
     ],
     [
       'Zonder vliegtuig gaat de nachttrein van de Finse spoorwegen VR van Helsinki naar Rovaniemi, en die kan ook uw auto meenemen. Van Rovaniemi naar Saariselkä is het met de bus nog drie tot vier uur, dus voor de resorts in het noorden is een vlucht naar Ivalo sneller. Sommige resorts verkopen luchthaventransfers, in een pakket of als extra; de andere mogelijkheden staan in de ',
@@ -308,7 +308,7 @@ const nl: GlassIgloosCopy = {
   bookingEyebrow: 'Timing',
   bookingH2: 'Wanneer een glazen iglo boeken',
   bookingIntro:
-    'Er is geen vaste regel voor hoe vroeg u moet boeken, maar de populaire weken zijn het eerst weg. Volgens Levin Iglut boeken veel gasten maanden vooruit, soms zelfs een jaar, en zijn Kerst en Nieuwjaar het populairst.',
+    'Er is geen vaste regel voor hoe vroeg u moet boeken, maar de populaire weken zijn het eerst weg. Volgens Levin Iglut boeken veel gasten maanden vooruit, soms zelfs een jaar, en is de vraag met Kerst en Nieuwjaar extra groot.',
   bookingRows: [
     { period: 'Kerstweek', body: 'Een van de twee populairste periodes. Boek zo vroeg als u kunt.' },
     { period: 'Oud en Nieuw', body: 'De andere topperiode. Kunt u schuiven met uw data, vergelijk dan de weken ervoor en erna.' },
@@ -322,7 +322,7 @@ const nl: GlassIgloosCopy = {
     '. Is december op uw data al volgeboekt, kijk dan naar maart. De avonden zijn dan nog donker en de dagen langer.',
   ],
 
-  cloudyEyebrow: 'Eerlijk gezegd',
+  cloudyEyebrow: 'Drie manieren om u voor te bereiden',
   cloudyH2: 'En als het bewolkt is?',
   cloudyIntro:
     'Noorderlicht is alleen in een heldere nacht te zien, en het weer is ook bij een glazen iglo niet te koop. Bij geen enkel resort is het noorderlicht bij de prijs inbegrepen. Er zijn drie praktische dingen die u kunt doen.',

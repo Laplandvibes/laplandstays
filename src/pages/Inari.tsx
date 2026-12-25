@@ -2,64 +2,64 @@ import DestinationPage, { type DestinationBody } from '../components/Destination
 import { HOTEL_SEARCH_FOR, CARS_FOR } from '../lib/affiliate'
 
 const en: DestinationBody = {
-  tagline: "The heart of Sámi culture, one of Finland’s largest lakes, and cabins with no neighbours in sight.",
-  description: `Inari is the centre of Sámi culture in Finland and the country’s largest municipality by area. Lake Inari is one of Finland’s largest lakes. It covers 1,083 square kilometres and has more than 3,300 islands.
+  tagline: "The centre of Sámi culture, one of Finland’s biggest lakes, and cabins with no neighbours in sight.",
+  description: `Inari is the centre of Sámi culture in Finland and the country’s largest municipality by area. Lake Inari is one of Finland’s biggest lakes. It covers 1,083 square kilometres and has more than 3,300 islands.
 
-The cabins are genuinely remote. A ten-minute drive from the village can take you to a shore where you do not see a single light. The Sámi museum Siida is in the village, and to the north the landscape opens into treeless fell towards Utsjoki.`,
+The cabins are far apart. A ten-minute drive from the village can take you to a shore where you do not see a single light. The Sámi museum Siida is in the village, and to the north the landscape opens into treeless fell towards Utsjoki.`,
   facts: [
     { label: 'Lake size', value: '1,083 km²' },
     { label: 'Islands in Lake Inari', value: '3,318' },
     { label: 'Sámi museum', value: 'Siida' },
-    { label: 'Nearest airport', value: 'IVL 40 min' },
+    { label: 'Nearest airport', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Your own shore on Lake Inari', body: 'The cabins and hotels on the shore are far apart. In winter you fish through the ice, and in summer boats take you past the sacred island of Ukonkivi. Landing on the island is no longer allowed.' },
-    { title: 'Siida Sámi museum and nature centre', body: 'European Museum of the Year 2024. Under one roof you learn about Sámi history, languages and northern nature.' },
+    { title: 'Sámi museum and nature centre Siida', body: 'European Museum of the Year 2024. Under one roof you learn about Sámi history, languages and northern nature.' },
     { title: 'Northern lights above the lake', body: 'From the shore you see the sky from one horizon to the other. In autumn the northern lights reflect in the water, and in winter they light up the ice.' },
-    { title: 'Sámi food traditions', body: 'Local kitchens serve poronkäristys (sautéed reindeer), cold-smoked Arctic char, cloudberry desserts, ingredients from the land around you.' },
+    { title: 'Sámi food', body: 'Sautéed reindeer, smoked Arctic char and cloudberries for dessert. The ingredients come from nearby.' },
     { title: 'Hiking on the open fells', body: 'North of Inari the forest thins out into open fell. On the trails of Kevo and Utsjoki you can have the landscape to yourself even in summer.' },
-    { title: 'Husky and snowmobile trips in winter', body: 'In winter there are husky and snowmobile trips out on the ice of Lake Inari. Out in the open you can see a long way.' },
+    { title: 'Huskies and snowmobiles on the lake ice', body: 'In winter there are husky and snowmobile trips out on the ice of Lake Inari. Out in the open you can see a long way.' },
   ],
-  whenToGo: `You can see the northern lights from late August to early April. On a clear night they are often straight overhead.
+  whenToGo: `You can see the northern lights from late August to early April when the sky is clear.
 From late May to late July the sun does not set at all.
 In early September the fells turn red and orange with the autumn colours.`,
-  howToGet: `Fly into Ivalo (IVL), 40 minutes from Inari village. There are daily flights from Helsinki, and in winter direct flights from the UK and Central Europe as well.
-Rent a car, because the best cabins are on side roads along the lake and there is no bus to them.
-For extended wilderness trips, the road continues to Utsjoki and the Norwegian border.`,
+  howToGet: `Fly into Ivalo (IVL). Inari village is about 45 minutes from the airport. There are daily flights from Helsinki, and in winter direct flights from the UK and Central Europe as well.
+You will usually need a rental car in Inari, because the cabins are at the end of side roads along the lake.
+The same road takes you north to Utsjoki and the Norwegian border.`,
   stayTypes: [
-    'Lakeside log cabins on Inarijärvi, 4–6 guests, private shore, wood-fired sauna, ice-fishing gear.',
-    'Remote wilderness villas, an off-grid feeling with full comfort, hours of untouched forest in every direction.',
-    'Sámi-family-run cabins, small, personal, often with reindeer-herding heritage and stories told by your hosts.',
+    'Lakeside cabins on Lake Inari for 4–6 guests. A private shore, a wood-fired sauna and a place to fish through the ice in winter.',
+    'Villas far from the villages. There is forest in every direction, and inside you have every comfort.',
+    'Cabins run by Sámi families. Small places where your hosts are happy to tell you about reindeer herding.',
     'Glass-roofed rooms and cabins around Inari and Ivalo. You watch the sky from your bed.',
   ],
   siblings: [
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Gateway to the wilds of Urho Kekkonen National Park, 50 min south.' },
-    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: "Lapland's capital and main arrival point." },
-    { name: 'Levi', href: '/destinations/levi', blurb: 'The big ski village with a walkable centre.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'On the edge of Urho Kekkonen National Park, 50 minutes south.' },
+    { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: "The capital of Lapland and the first stop for most visitors." },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'A big ski village where everything is within walking distance.' },
   ],
   anchorProperties: [
     { name: 'Wilderness Hotel Nellim', propertyQuery: 'Wilderness Hotel Nellim', sid: 'destination_inari_nellim', note: 'On the quiet eastern shore of Lake Inari, far from village lights. Fishing, saunas and aurora trips out on the lake ice.' },
     { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'destination_inari_aurora_village', note: '15 minutes from Ivalo airport. Glass-roofed cabins, with northern lights alerts through an app.' },
     { name: 'Wilderness Hotel Muotka', propertyQuery: 'Wilderness Hotel Muotka', sid: 'destination_inari_muotka', note: 'South of Saariselkä, about 45 minutes from Ivalo airport. Rooms, log cabins and glass-roofed Aurora Cabins.' },
-    { name: 'All Inari accommodation', href: HOTEL_SEARCH_FOR('en').inari, sid: 'destination_inari_all_search', note: 'Browse Inari properties on Sembo or Trip.com.' },
+    { name: 'All Inari accommodation', href: HOTEL_SEARCH_FOR('en').inari, sid: 'destination_inari_all_search', note: 'Browse all Inari hotels and cabins on Sembo or Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'From Ivalo Airport (IVL)', detail: 'Direct flights from Helsinki year-round; seasonal winter routes from e.g. London Gatwick and Paris. 50 km / 40 min north to Inari village.' },
-    { mode: 'bus', label: 'Airport transfer to Inari', detail: 'Pre-booked transfer or taxi from IVL (~40 min). The airport bus only runs towards Saariselkä.' },
+    { mode: 'plane', label: 'From Ivalo Airport (IVL)', detail: 'Flights from Helsinki all year, in winter also from London Gatwick and Paris, for example. Inari village is 50 km to the north, about 45 minutes.' },
+    { mode: 'bus', label: 'Airport transfer to Inari', detail: 'Book a transfer or taxi in advance. The ride takes about 45 minutes. The airport bus only runs to Saariselkä and further south.' },
     { mode: 'car', label: 'Taxi or pre-booked transfer', detail: 'About €130–140 from Ivalo airport to Inari village. A shared transfer is cheaper for one person, but you need to book it in advance.' },
-    { mode: 'car', label: 'Drive from Saariselkä', detail: '50 min along E75. An easy day trip if you are staying in Saariselkä, and many travellers spend nights in both.' },
+    { mode: 'car', label: 'Drive from Saariselkä', detail: 'About 50 minutes on the E75. You can visit Inari on a day trip from Saariselkä, or split your nights between the two.' },
   ],
   carRental: {
     href: CARS_FOR('en').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Pickup at Ivalo Airport (IVL)',
-    blurb: '40 min to Inari village · essential for Nellim and Lake Inari shore cabins',
+    blurb: '45 min to Inari village, you need a car for Nellim and the lakeside cabins',
   },
   dayPlan: [
-    { day: '01', title: 'Arrival · lakeside cabin', body: 'IVL midday flight, drive north to Inari village or further to Nellim. Settle, sauna, lake-edge walk. The Inari quiet sets in by hour two.' },
-    { day: '02', title: 'Sámi culture · Siida museum', body: 'The morning at the Sámi museum Siida and lunch in Inari village. In the afternoon, ice fishing or a guided walk in the forest.' },
-    { day: '03', title: 'Lake Inari by snowmobile', body: 'Head out onto the lake ice with a guide. The sacred island of Ukonkivi is on the horizon, but nobody lands there. In midwinter it gets dark in the afternoon, so you are back at the cabin in good time for the northern lights.' },
-    { day: '04', title: 'Slow departure', body: 'Reindeer farm visit, last sauna, drive back to IVL. Stay 2 days longer if you can. Inari is best without hurry.' },
+    { day: '01', title: 'Arrival at a lakeside cabin', body: 'A midday flight to Ivalo and then by car to Inari village or Nellim. Sauna and a walk on the shore. It takes about an hour to get used to the quiet.' },
+    { day: '02', title: 'Siida and Sámi culture', body: 'The morning at the Sámi museum Siida and lunch in Inari village. In the afternoon, ice fishing or a guided walk in the forest.' },
+    { day: '03', title: 'Onto Lake Inari by snowmobile', body: 'Head out onto the lake ice with a guide. The sacred island of Ukonkivi is on the horizon, but nobody lands there. In midwinter it gets dark in the afternoon, so you are back at the cabin in good time for the northern lights.' },
+    { day: '04', title: 'A slow last day', body: 'A visit to a reindeer farm, a last sauna and the drive to Ivalo airport. If you can, stay two more days.' },
   ],
   heroH1: 'Inari Accommodation',
   seoTitle: 'Inari Accommodation. Lakeside Cabins & Aurora Villas',
@@ -70,12 +70,12 @@ const fi: DestinationBody = {
   tagline: 'Saamelaiskulttuurin keskus, yksi Suomen suurimmista järvistä ja mökkejä, joista ei näy naapuria.',
   description: `Inari on saamelaiskulttuurin keskus ja pinta-alaltaan Suomen suurin kunta. Inarijärvi on yksi Suomen suurimmista järvistä. Sen pinta-ala on 1 083 neliökilometriä, ja siinä on yli 3 300 saarta.
 
-Mökit ovat oikeasti syrjässä. Kymmenen minuutin ajon päässä kylästä voi olla ranta, jolta ei näy yhtään valoa. Kylässä on saamelaismuseo Siida, ja pohjoiseen Utsjoen suuntaan maisema vaihtuu avotunturiksi.`,
+Mökit ovat kaukana toisistaan. Kymmenen minuutin ajon päässä kylästä voi olla ranta, jolta ei näy yhtään valoa. Kylässä on saamelaismuseo Siida, ja pohjoiseen Utsjoen suuntaan maisema vaihtuu avotunturiksi.`,
   facts: [
     { label: 'Järven koko', value: '1 083 km²' },
     { label: 'Saaria Inari\u00ADjärvessä', value: '3 318' },
     { label: 'Saamelais\u00ADmuseo', value: 'Siida' },
-    { label: 'Lähin lentoasema', value: 'IVL 40 min' },
+    { label: 'Lähin lentoasema', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Oma ranta Inarijärvellä', body: 'Rannan mökit ja hotellit ovat kaukana toisistaan. Talvella pilkitään, kesällä veneretket kulkevat pyhän Ukonkiven ohi. Saarelle ei enää saa nousta maihin.' },
@@ -85,15 +85,15 @@ Mökit ovat oikeasti syrjässä. Kymmenen minuutin ajon päässä kylästä voi 
     { title: 'Vaellusta avotunturissa', body: 'Inarista pohjoiseen metsä harvenee ja muuttuu avotunturiksi. Kevon ja Utsjoen reiteillä saa olla kesälläkin omissa oloissaan.' },
     { title: 'Huskyt ja moottorikelkat järven jäällä', body: 'Talvella järjestetään husky- ja moottorikelkkaretkiä Inarijärven jäälle. Aukealla näkee kauas.' },
   ],
-  whenToGo: `Revontulia näkee elokuun lopusta huhtikuun alkuun. Selkeänä yönä ne ovat usein suoraan pään yläpuolella.
+  whenToGo: `Revontulia näkee elokuun lopusta huhtikuun alkuun, kun taivas on selkeä.
 Toukokuun lopusta heinäkuun loppupuolelle aurinko ei laske lainkaan.
 Syyskuun alussa on ruska, ja tunturit ovat punaisia ja oransseja.`,
-  howToGet: `Lennä Ivaloon (IVL). Kentältä Inarin kylään on noin 40 minuuttia. Helsingistä lennetään joka päivä, talvella myös suoraan Britanniasta ja Keski-Euroopasta.
-Vuokra-auto on Inarissa lähes välttämätön, koska mökit ovat järven rannalla sivuteiden päässä.
+  howToGet: `Lennä Ivaloon (IVL). Kentältä Inarin kylään on noin 45 minuuttia. Helsingistä lennetään joka päivä, talvella myös suoraan Britanniasta ja Keski-Euroopasta.
+Tarvitset Inarissa yleensä vuokra-auton, koska mökit ovat järven rannalla sivuteiden päässä.
 Samaa tietä pääsee pohjoiseen Utsjoelle ja Norjan rajalle.`,
   stayTypes: [
     'Rantamökit Inarijärvellä 4–6 hengelle. Oma ranta, puusauna ja talvella pilkkipaikka.',
-    'Erämaahuvilat kaukana kylistä. Metsää joka suuntaan, mukavuuksista tinkimättä.',
+    'Erämaahuvilat kaukana kylistä. Ympärillä on metsää joka suuntaan, ja sisällä on kaikki mukavuudet.',
     'Saamelaisperheiden mökit. Pieniä paikkoja, joissa isäntäväki kertoo mielellään poronhoidosta.',
     'Lasikattoiset huoneet ja mökit Inarin ja Ivalon ympärillä. Taivasta voi katsella sängystä.',
   ],
@@ -109,8 +109,8 @@ Samaa tietä pääsee pohjoiseen Utsjoelle ja Norjan rajalle.`,
     { name: 'Kaikki Inarin majoitukset', href: HOTEL_SEARCH_FOR('fi').inari, sid: 'destination_inari_all_search', note: 'Selaa kaikkia Inarin hotelleja ja mökkejä Sembossa.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Inarin kylään on 50 km pohjoiseen eli 40 minuuttia.' },
-    { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Varaa kuljetus tai taksi etukäteen, matka kestää noin 40 minuuttia. Kenttäbussi ajaa vain Saariselälle.' },
+    { mode: 'plane', label: 'Ivalon lentokentältä (IVL)', detail: 'Lentoja Helsingistä ympäri vuoden, talvella myös esimerkiksi Lontoosta (Gatwick) ja Pariisista. Inarin kylään on 50 km pohjoiseen eli noin 45 minuuttia.' },
+    { mode: 'bus', label: 'Kenttäkuljetus Inariin', detail: 'Varaa kuljetus tai taksi etukäteen, matka kestää noin 45 minuuttia. Kenttäbussi kulkee vain Saariselälle ja siitä etelään.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 130–140 € Ivalon kentältä Inarin kylään. Yksin matkustavalle yhteiskuljetus on halvempi, mutta se pitää varata etukäteen.' },
     { mode: 'car', label: 'Ajo Saariselältä', detail: 'Noin 50 minuuttia E75-tietä. Inariin voi tehdä päiväretken Saariselältä, tai yöt voi jakaa kahteen paikkaan.' },
   ],
@@ -118,7 +118,7 @@ Samaa tietä pääsee pohjoiseen Utsjoelle ja Norjan rajalle.`,
     href: CARS_FOR('fi').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Nouto Ivalon lentokentältä (IVL)',
-    blurb: '40 min Inarin kylään · tarvitset auton Nellimiin ja järven rantamökeille.',
+    blurb: '45 min Inarin kylään, tarvitset auton Nellimiin ja järven rantamökeille',
   },
   dayPlan: [
     { day: '01', title: 'Saapuminen rantamökille', body: 'Keskipäivän lento Ivaloon ja siitä autolla Inarin kylään tai Nellimiin. Saunaan ja rantaan. Hiljaisuuteen tottuu tunnissa.' },
@@ -140,7 +140,7 @@ Die Hütten liegen wirklich abgeschieden. Zehn Autominuten vom Dorf können Sie 
     { label: 'Seegröße', value: '1.083 km²' },
     { label: 'Inseln im Inarisee', value: '3.318' },
     { label: 'Sámi-Museum', value: 'Siida' },
-    { label: 'Nächster Flughafen', value: 'IVL 40 min' },
+    { label: 'Nächster Flughafen', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Ein eigenes Ufer am Inarisee', body: 'Die Hütten und Hotels am Ufer liegen weit auseinander. Im Winter angeln Sie durch das Eis, im Sommer fahren Boote an der heiligen Insel Ukonkivi vorbei. Die Insel darf nicht mehr betreten werden.' },
@@ -150,12 +150,12 @@ Die Hütten liegen wirklich abgeschieden. Zehn Autominuten vom Dorf können Sie 
     { title: 'Wandern im offenen Fjäll', body: 'Nördlich von Inari lichtet sich der Wald und geht in offenes Fjäll über. Auf den Wegen von Kevo und Utsjoki können Sie die Landschaft selbst im Sommer für sich allein haben.' },
     { title: 'Husky- und Schneemobiltouren im Winter', body: 'Im Winter führen Husky- und Schneemobiltouren hinaus auf das Eis des Inarisees. Draußen auf der offenen Fläche sehen Sie weit.' },
   ],
-  whenToGo: `Polarlichter sehen Sie von Ende August bis Anfang April. In klaren Nächten stehen sie oft direkt über Ihnen.
+  whenToGo: `Polarlichter sehen Sie von Ende August bis Anfang April, wenn der Himmel klar ist.
 Von Ende Mai bis Ende Juli geht die Sonne überhaupt nicht unter.
 Anfang September färben sich die Fjälls herbstlich rot und orange.`,
-  howToGet: `Fliegen Sie nach Ivalo (IVL), von dort sind es 40 Minuten bis Inari. Täglich Flüge ab Helsinki, im Winter auch Direktflüge aus Großbritannien und Mitteleuropa.
-Nehmen Sie einen Mietwagen, denn die besten Hütten liegen an Nebenstraßen am Seeufer und sind nur mit dem Auto erreichbar.
-Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur norwegischen Grenze.`,
+  howToGet: `Fliegen Sie nach Ivalo (IVL). Vom Flughafen sind es etwa 45 Minuten bis ins Dorf Inari. Flüge ab Helsinki gibt es täglich, im Winter auch direkt aus Großbritannien und Mitteleuropa.
+In Inari brauchen Sie meist einen Mietwagen, denn die Hütten liegen an Nebenstraßen am See.
+Dieselbe Straße führt weiter nach Norden bis Utsjoki und zur norwegischen Grenze.`,
   stayTypes: [
     'Blockhütten am Ufer des Inarisees, 4–6 Gäste, eigenes Ufer, holzbeheizte Sauna, Ausrüstung zum Eisangeln.',
     'Abgelegene Wildnis-Villen, ganz für sich und doch mit vollem Komfort, ringsum weiter, unberührter Wald.',
@@ -174,8 +174,8 @@ Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur no
     { name: 'Alle Inari-Unterkünfte', href: HOTEL_SEARCH_FOR('de').inari, sid: 'destination_inari_all_search', note: 'Stöbern Sie in den Inari-Unterkünften bei Sembo.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Ab Flughafen Ivalo (IVL)', detail: 'Direktflüge ab Helsinki ganzjährig; im Winter Saisonrouten u. a. ab London-Gatwick und Paris. 50 km / 40 min nordwärts ins Dorf Inari.' },
-    { mode: 'bus', label: 'Flughafentransfer nach Inari', detail: 'Vorab gebuchter Transfer oder Taxi ab IVL (~40 min). Der Flughafenbus ohne Reservierung fährt nur Richtung Saariselkä.' },
+    { mode: 'plane', label: 'Ab Flughafen Ivalo (IVL)', detail: 'Flüge ab Helsinki das ganze Jahr, im Winter zum Beispiel auch aus London-Gatwick und Paris. Das Dorf Inari liegt 50 km nördlich, etwa 45 Minuten mit dem Auto.' },
+    { mode: 'bus', label: 'Flughafentransfer nach Inari', detail: 'Buchen Sie Transfer oder Taxi im Voraus, die Fahrt dauert etwa 45 Minuten. Der Flughafenbus fährt nur nach Saariselkä und weiter südlich.' },
     { mode: 'car', label: 'Taxi oder vorgebuchter Transfer', detail: 'Etwa 130–140 € vom Flughafen Ivalo ins Dorf Inari. Für eine Person ist ein Sammeltransfer günstiger, Sie müssen ihn aber im Voraus buchen.' },
     { mode: 'car', label: 'Anfahrt aus Saariselkä', detail: '50 min auf der E75. Ein leichter Tagesausflug ab Saariselkä. Viele Reisende übernachten an beiden Orten.' },
   ],
@@ -183,7 +183,7 @@ Für ausgedehnte Wildnisreisen führt die Straße weiter nach Utsjoki und zur no
     href: CARS_FOR('de').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Abholung am Flughafen Ivalo (IVL)',
-    blurb: '40 min ins Dorf Inari · unverzichtbar für Nellim und Hütten am Inarisee',
+    blurb: '45 min bis ins Dorf Inari, für Nellim und die Hütten am See brauchen Sie ein Auto',
   },
   dayPlan: [
     { day: '01', title: 'Landung · Seehütte', body: 'Mittagsflug nach IVL, Fahrt nordwärts ins Dorf Inari oder weiter nach Nellim. Auspacken, Sauna, Spaziergang am Ufer. Nach etwa zwei Stunden stellt sich die Ruhe von Inari ein.' },
@@ -205,7 +205,7 @@ const ko: DestinationBody = {
     { label: '호수 면적', value: '1,083 km²' },
     { label: '이나리 호수의 섬', value: '3,318개' },
     { label: '사미 박물관', value: 'Siida' },
-    { label: '가장 가까운 공항', value: 'IVL 40분' },
+    { label: '가장 가까운 공항', value: 'IVL 45분' },
   ],
   highlights: [
     { title: '이나리 호수, 나만의 호숫가', body: '호숫가의 캐빈과 호텔은 서로 멀리 떨어져 있습니다. 겨울에는 얼음낚시를 하고, 여름에는 배를 타고 신성한 우코 섬(Ukonkivi) 옆을 지납니다. 섬에 내리는 것은 더 이상 허용되지 않습니다.' },
@@ -215,12 +215,12 @@ const ko: DestinationBody = {
     { title: '탁 트인 산지 하이킹', body: '이나리 북쪽으로 가면 숲이 점점 성글어지다가 탁 트인 산지로 바뀝니다. Kevo와 Utsjoki의 트레일에서는 여름에도 풍경을 독차지할 수 있습니다.' },
     { title: '겨울 허스키 썰매와 스노모빌', body: '겨울에는 이나리 호수의 얼음 위를 달리는 허스키 썰매와 스노모빌 투어가 있습니다. 사방이 트여 있어 멀리까지 보입니다.' },
   ],
-  whenToGo: `오로라는 8월 말부터 4월 초까지 볼 수 있습니다. 맑은 밤에는 머리 바로 위에 나타날 때가 많습니다.
+  whenToGo: `오로라는 8월 말부터 4월 초까지, 하늘이 맑을 때 볼 수 있습니다.
 5월 말부터 7월 말까지는 해가 전혀 지지 않습니다.
 9월 초에는 단풍이 들어 산이 붉은빛과 주황빛으로 물듭니다.`,
-  howToGet: `비행기로 이발로(IVL)까지 간 뒤 공항에서 차로 40분입니다. 헬싱키에서 매일 항공편이 있고, 겨울에는 영국과 중부 유럽에서도 직항편이 다닙니다.
-렌터카를 권장합니다. 가장 좋은 캐빈은 호숫가의 좁은 길을 따라 있어 개인 차량이 필요합니다.
-더 긴 야생 여행을 원하시면 도로는 우츠요키와 노르웨이 국경까지 이어집니다.`,
+  howToGet: `이발로(IVL)로 가는 항공편을 이용하세요. 공항에서 이나리 마을까지는 약 45분입니다. 헬싱키에서 매일 항공편이 있고, 겨울에는 영국과 중부 유럽에서도 직항편이 다닙니다.
+이나리에서는 대개 렌터카가 필요합니다. 캐빈이 호숫가의 좁은 길 끝에 있기 때문입니다.
+같은 길을 따라 북쪽으로 가면 우츠요키와 노르웨이 국경에 닿습니다.`,
   stayTypes: [
     '이나리 호숫가의 통나무 캐빈. 4–6인용, 전용 호반, 장작 사우나, 얼음 낚시 장비.',
     '외딴 자연 속 빌라. 오프그리드 분위기에 편의시설은 완벽하고, 사람 손이 닿지 않은 숲이 사방으로 끝없이 이어집니다.',
@@ -239,8 +239,8 @@ const ko: DestinationBody = {
     { name: '이나리 전체 숙소', href: HOTEL_SEARCH_FOR('ko').inari, sid: 'destination_inari_all_search', note: 'Trip.com에서 이나리의 모든 숙소를 둘러보세요.' },
   ],
   transport: [
-    { mode: 'plane', label: '이발로 공항(IVL)에서', detail: '헬싱키발 직항은 연중 운항, 겨울에는 런던 개트윅·파리 등 시즌 노선. 이나리 마을까지 북쪽으로 50km / 40분.' },
-    { mode: 'bus', label: '이나리행 공항 교통', detail: 'IVL에서 사전 예약 트랜스퍼 또는 택시(약 40분). 예약 없이 타는 공항버스는 사리셀카 방면만 운행합니다.' },
+    { mode: 'plane', label: '이발로 공항(IVL)에서', detail: '헬싱키 노선은 연중 운항하고, 겨울에는 런던 개트윅과 파리 등에서도 항공편이 있습니다. 이나리 마을은 북쪽으로 50km, 약 45분 거리입니다.' },
+    { mode: 'bus', label: '이나리행 공항 교통', detail: '트랜스퍼나 택시를 미리 예약하세요. 약 45분 걸립니다. 공항버스는 사리셀카와 그 남쪽까지만 운행합니다.' },
     { mode: 'car', label: '택시 또는 사전 예약 트랜스퍼', detail: '이발로 공항에서 이나리 마을까지 약 130–140€입니다. 혼자라면 합승 트랜스퍼가 더 저렴하지만 미리 예약해야 합니다.' },
     { mode: 'car', label: '사리셀카에서 차로', detail: 'E75 도로로 50분. 사리셀카가 베이스라면 손쉬운 당일치기. 많은 여행자가 두 곳에 나누어 묵습니다.' },
   ],
@@ -248,7 +248,7 @@ const ko: DestinationBody = {
     href: CARS_FOR('ko').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: '이발로 공항(IVL)에서 차량 수령',
-    blurb: '이나리 마을까지 40분 · Nellim과 이나리 호수 캐빈 방문에 필수',
+    blurb: '이나리 마을까지 45분, 넬림과 호숫가 캐빈에 가려면 차가 필요합니다',
   },
   dayPlan: [
     { day: '01', title: '도착 · 호숫가 캐빈', body: 'IVL 정오 항공편, 북쪽으로 운전해 이나리 마을 또는 Nellim까지. 짐 정리, 사우나, 호반 산책. 두 시간이면 이나리의 고요가 몸에 스며듭니다.' },
@@ -270,7 +270,7 @@ Les chalets sont vraiment isolés. À dix minutes de voiture du village, vous po
     { label: 'Surface du lac', value: '1 083 km²' },
     { label: 'Îles du lac Inari', value: '3 318' },
     { label: 'Musée sámi', value: 'Siida' },
-    { label: 'Aéroport le plus proche', value: 'IVL 40 min' },
+    { label: 'Aéroport le plus proche', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Une rive rien qu\'à vous sur le lac Inari', body: 'Les chalets et les hôtels de la rive sont éloignés les uns des autres. En hiver, on pêche à travers la glace et, en été, des bateaux longent l\'île sacrée d\'Ukonkivi. Il n\'est plus permis d\'y débarquer.' },
@@ -280,12 +280,12 @@ Les chalets sont vraiment isolés. À dix minutes de voiture du village, vous po
     { title: 'Randonnée sur les fjälls ouverts', body: 'Au nord d\'Inari, la forêt s\'éclaircit et laisse place au fjäll ouvert. Sur les sentiers de Kevo et d\'Utsjoki, vous pouvez avoir le paysage pour vous, même en été.' },
     { title: 'Huskys et motoneige en hiver', body: 'En hiver, des sorties en traîneau de huskies et en motoneige partent sur la glace du lac Inari. Dans cet espace ouvert, la vue porte loin.' },
   ],
-  whenToGo: `Vous pouvez voir des aurores de fin août à début avril. Par nuit claire, elles sont souvent juste au-dessus de votre tête.
+  whenToGo: `Vous pouvez voir des aurores de fin août à début avril, quand le ciel est dégagé.
 De fin mai à fin juillet, le soleil ne se couche pas du tout.
 Début septembre, l'automne colore les fjälls de rouge et d'orange.`,
-  howToGet: `Vol vers Ivalo (IVL), puis 40 min de transfert. Vols quotidiens depuis Helsinki et, en hiver, vols directs depuis le Royaume-Uni et l'Europe centrale.
-Louez une voiture, car les meilleurs chalets se trouvent sur de petites routes au bord du lac, accessibles uniquement en voiture.
-Pour une virée plus longue dans la nature, la route continue jusqu'à Utsjoki et la frontière norvégienne.`,
+  howToGet: `Prenez l'avion pour Ivalo (IVL). De l'aéroport, comptez environ 45 minutes jusqu'au village d'Inari. Il y a des vols quotidiens depuis Helsinki et, en hiver, des vols directs depuis le Royaume-Uni et l'Europe centrale.
+À Inari, il faut en général une voiture de location, car les chalets se trouvent au bout de petites routes le long du lac.
+La même route mène plus au nord, à Utsjoki et à la frontière norvégienne.`,
   stayTypes: [
     'Chalets en rondins au bord de l\'Inarijärvi, 4 à 6 voyageurs, rive privée, sauna au bois, équipement de pêche sur glace.',
     'Villas isolées en pleine nature, loin de tout mais avec tout le confort, et une forêt vierge à perte de vue dans toutes les directions.',
@@ -304,8 +304,8 @@ Pour une virée plus longue dans la nature, la route continue jusqu'à Utsjoki e
     { name: 'Tous les hébergements d\'Inari', href: HOTEL_SEARCH_FOR('fr').inari, sid: 'destination_inari_all_search', note: 'Parcourez chaque adresse d\'Inari sur Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: "Depuis l'aéroport d'Ivalo (IVL)", detail: 'Vols directs depuis Helsinki toute l\'année ; en hiver, liaisons saisonnières depuis Londres-Gatwick et Paris notamment. 50 km / 40 min vers le nord jusqu\'au village d\'Inari.' },
-    { mode: 'bus', label: 'Transfert aéroport vers Inari', detail: 'Navette à réserver ou taxi depuis IVL (~40 min). Le bus sans réservation ne dessert que la direction de Saariselkä.' },
+    { mode: 'plane', label: "Depuis l'aéroport d'Ivalo (IVL)", detail: 'Vols depuis Helsinki toute l\'année et, en hiver, aussi depuis Londres-Gatwick et Paris, par exemple. Le village d\'Inari est à 50 km au nord, soit environ 45 minutes.' },
+    { mode: 'bus', label: 'Transfert aéroport vers Inari', detail: 'Réservez un transfert ou un taxi à l\'avance, le trajet dure environ 45 minutes. Le bus de l\'aéroport ne va qu\'à Saariselkä et plus au sud.' },
     { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: 'Environ 130 à 140 € de l\'aéroport d\'Ivalo au village d\'Inari. Pour une personne seule, un transfert partagé revient moins cher, mais il faut le réserver à l\'avance.' },
     { mode: 'car', label: 'Route depuis Saariselkä', detail: '50 min par la E75. Excursion facile à la journée depuis Saariselkä, et beaucoup de voyageurs dorment aux deux endroits.' },
   ],
@@ -313,7 +313,7 @@ Pour une virée plus longue dans la nature, la route continue jusqu'à Utsjoki e
     href: CARS_FOR('fr').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Prise en charge à l\'aéroport d\'Ivalo (IVL)',
-    blurb: '40 min jusqu\'au village d\'Inari · indispensable pour Nellim et les rives du lac',
+    blurb: '45 min jusqu\'au village d\'Inari, une voiture est nécessaire pour Nellim et les chalets du lac',
   },
   dayPlan: [
     { day: '01', title: 'Atterrissage · chalet au bord du lac', body: 'Vol IVL en début d\'après-midi, route vers le nord jusqu\'au village d\'Inari ou plus loin vers Nellim. Installation, sauna, marche au bord de l\'eau. Le silence d\'Inari s\'installe au bout de deux heures.' },
@@ -335,7 +335,7 @@ Gli chalet sono davvero isolati. A dieci minuti d'auto dal paese si può arrivar
     { label: 'Superficie del lago', value: '1.083 km²' },
     { label: 'Isole del lago Inari', value: '3.318' },
     { label: 'Museo sámi', value: 'Siida' },
-    { label: 'Aeroporto più vicino', value: 'IVL 40 min' },
+    { label: 'Aeroporto più vicino', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Una riva tutta per sé sul lago Inari', body: 'Chalet e hotel sulla riva sono lontani gli uni dagli altri. In inverno si pesca nel ghiaccio, in estate le barche passano accanto all\'isola sacra di Ukonkivi. Sbarcare sull\'isola non è più permesso.' },
@@ -345,12 +345,12 @@ Gli chalet sono davvero isolati. A dieci minuti d'auto dal paese si può arrivar
     { title: 'Escursioni sui fjäll aperti', body: 'A nord di Inari la foresta si dirada e diventa fjäll aperto. Sui sentieri di Kevo e di Utsjoki si può avere il paesaggio tutto per sé anche in estate.' },
     { title: 'Husky e motoslitta in inverno', body: 'In inverno si organizzano uscite con gli husky e in motoslitta sul ghiaccio del lago Inari. In quello spazio aperto si vede lontano.' },
   ],
-  whenToGo: `L'aurora si può vedere da fine agosto a inizio aprile. Nelle notti serene è spesso proprio sopra la testa.
+  whenToGo: `L'aurora si può vedere da fine agosto a inizio aprile, quando il cielo è sereno.
 Da fine maggio a fine luglio il sole non tramonta mai.
 A inizio settembre i fjäll si tingono di rosso e arancione con i colori dell'autunno.`,
-  howToGet: `Voli per Ivalo (IVL), poi 40 min di transfer. Voli quotidiani da Helsinki e, in inverno, anche voli diretti dal Regno Unito e dall'Europa centrale.
-Auto a noleggio, gli chalet migliori si trovano su strade laterali in riva al lago e richiedono mezzi propri.
-Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al confine norvegese.`,
+  howToGet: `Si vola su Ivalo (IVL). Dall'aeroporto ci vogliono circa 45 minuti per il paese di Inari. Ci sono voli quotidiani da Helsinki e, in inverno, anche voli diretti dal Regno Unito e dall'Europa centrale.
+A Inari serve di solito un'auto a noleggio, perché gli chalet si trovano in fondo a strade secondarie lungo il lago.
+La stessa strada porta più a nord, a Utsjoki e al confine norvegese.`,
   stayTypes: [
     'Chalet in tronchi sulla riva dell\'Inarijärvi, 4–6 ospiti, riva privata, sauna a legna, attrezzatura per la pesca sul ghiaccio.',
     'Ville isolate nella natura, lontano da tutto ma con ogni comfort, e foresta intatta a perdita d\'occhio in ogni direzione.',
@@ -369,8 +369,8 @@ Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al conf
     { name: 'Tutti gli alloggi di Inari', href: HOTEL_SEARCH_FOR('it').inari, sid: 'destination_inari_all_search', note: 'Esplori ogni struttura di Inari su Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Dall\'aeroporto di Ivalo (IVL)', detail: 'Voli diretti da Helsinki tutto l\'anno; in inverno rotte stagionali ad es. da Londra Gatwick e Parigi. 50 km / 40 min verso nord fino al paese di Inari.' },
-    { mode: 'bus', label: 'Transfer aeroporto–Inari', detail: 'Navetta su prenotazione o taxi da IVL (~40 min). Il bus senza prenotazione serve solo la direzione di Saariselkä.' },
+    { mode: 'plane', label: 'Dall\'aeroporto di Ivalo (IVL)', detail: 'Voli da Helsinki tutto l\'anno, in inverno per esempio anche da Londra Gatwick e Parigi. Il paese di Inari è a 50 km verso nord, circa 45 minuti.' },
+    { mode: 'bus', label: 'Transfer aeroporto–Inari', detail: 'Prenoti in anticipo un transfer o un taxi, il tragitto dura circa 45 minuti. Il bus dell\'aeroporto va solo a Saariselkä e più a sud.' },
     { mode: 'car', label: 'Taxi o transfer su prenotazione', detail: 'Circa 130–140 € dall\'aeroporto di Ivalo al paese di Inari. Per una persona sola il transfer condiviso costa meno, ma va prenotato in anticipo.' },
     { mode: 'car', label: 'Auto da Saariselkä', detail: '50 min lungo la E75. Gita facile in giornata da Saariselkä, e molti viaggiatori dormono in entrambi i posti.' },
   ],
@@ -378,7 +378,7 @@ Per viaggi più lunghi nella natura, la strada prosegue fino a Utsjoki e al conf
     href: CARS_FOR('it').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Ritiro all\'aeroporto di Ivalo (IVL)',
-    blurb: '40 min fino al paese di Inari · indispensabile per Nellim e per gli chalet in riva al lago',
+    blurb: '45 min fino al paese di Inari, per Nellim e gli chalet sul lago serve l\'auto',
   },
   dayPlan: [
     { day: '01', title: 'Atterraggio · chalet sul lago', body: 'Volo IVL a metà giornata, auto verso nord fino al paese di Inari o oltre, a Nellim. Sistemazione, sauna, passeggiata sulla riva. Dopo due ore il silenzio di Inari si fa già sentire.' },
@@ -400,7 +400,7 @@ De huisjes liggen echt afgelegen. Op tien minuten rijden van het dorp kunt u al 
     { label: 'Oppervlakte van het meer', value: '1.083 km²' },
     { label: 'Eilanden in het Inarimeer', value: '3.318' },
     { label: 'Sámi-museum', value: 'Siida' },
-    { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'IVL 40 min' },
+    { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Uw eigen oever aan het Inarimeer', body: 'De huisjes en hotels aan de oever liggen ver van elkaar. In de winter vist u door het ijs, in de zomer varen er boten langs het heilige eiland Ukonkivi. Aan land gaan mag daar niet meer.' },
@@ -410,12 +410,12 @@ De huisjes liggen echt afgelegen. Op tien minuten rijden van het dorp kunt u al 
     { title: 'Wandelen op de open fjälls', body: 'Ten noorden van Inari wordt het bos dunner en gaat het over in open fjäll. Op de routes van Kevo en Utsjoki kunt u het landschap zelfs in de zomer voor uzelf hebben.' },
     { title: 'Husky\'s en sneeuwscooter in de winter', body: 'In de winter gaan husky- en sneeuwscootertochten het ijs van het Inarimeer op. Op die open vlakte kunt u ver kijken.' },
   ],
-  whenToGo: `Van eind augustus tot begin april kunt u het noorderlicht zien. In een heldere nacht staat het vaak recht boven u.
+  whenToGo: `Van eind augustus tot begin april kunt u bij een heldere hemel het noorderlicht zien.
 Tussen eind mei en eind juli gaat de zon helemaal niet onder.
 Begin september kleurt de herfst de fjälls rood en oranje.`,
-  howToGet: `Vlieg naar Ivalo (IVL), daarna 40 min transfer. Dagelijks vluchten vanuit Helsinki, in de winter ook directe vluchten vanuit het Verenigd Koninkrijk en Centraal-Europa.
-Huur een auto, de mooiste huisjes liggen aan zijwegen langs de oever en zijn alleen met eigen vervoer bereikbaar.
-Voor langere wildernisreizen gaat de weg verder naar Utsjoki en de Noorse grens.`,
+  howToGet: `Vlieg naar Ivalo (IVL). Vanaf de luchthaven is het ongeveer 45 minuten naar het dorp Inari. Er zijn dagelijks vluchten vanuit Helsinki en in de winter ook directe vluchten vanuit het Verenigd Koninkrijk en Centraal-Europa.
+In Inari hebt u meestal een huurauto nodig, want de huisjes liggen aan het eind van zijwegen langs het meer.
+Dezelfde weg loopt verder naar het noorden, naar Utsjoki en de Noorse grens.`,
   stayTypes: [
     'Blokhutten aan het Inarimeer, 4–6 gasten, privé-oever, houtgestookte sauna, ijsvistuig.',
     'Afgelegen wildernisvilla\'s, ver van de bewoonde wereld maar met volledig comfort, uren ongerept bos in elke richting.',
@@ -434,8 +434,8 @@ Voor langere wildernisreizen gaat de weg verder naar Utsjoki en de Noorse grens.
     { name: 'Alle Inari-accommodaties', href: HOTEL_SEARCH_FOR('nl').inari, sid: 'destination_inari_all_search', note: 'Bekijk elke Inari-accommodatie op Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Vanaf luchthaven Ivalo (IVL)', detail: 'Directe vluchten vanaf Helsinki het hele jaar; in de winter seizoensroutes vanaf o.a. Londen Gatwick en Parijs. 50 km / 40 min noordwaarts naar het dorp Inari.' },
-    { mode: 'bus', label: 'Luchthaventransfer naar Inari', detail: 'Vooraf geboekte shuttle of taxi vanaf IVL (~40 min). De bus zonder reservering rijdt alleen richting Saariselkä.' },
+    { mode: 'plane', label: 'Vanaf luchthaven Ivalo (IVL)', detail: 'Het hele jaar vluchten vanuit Helsinki, in de winter bijvoorbeeld ook vanuit Londen Gatwick en Parijs. Het dorp Inari ligt 50 km naar het noorden, ongeveer 45 minuten.' },
+    { mode: 'bus', label: 'Luchthaventransfer naar Inari', detail: 'Boek vooraf een transfer of taxi, de rit duurt ongeveer 45 minuten. De luchthavenbus rijdt alleen naar Saariselkä en verder zuidelijk.' },
     { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: 'Ongeveer € 130–140 van de luchthaven van Ivalo naar het dorp Inari. Voor één persoon is een gedeelde transfer goedkoper, maar die moet u vooraf boeken.' },
     { mode: 'car', label: 'Rijden vanuit Saariselkä', detail: '50 min via de E75. Eenvoudige dagtrip als Saariselkä uw uitvalsbasis is, veel reizigers overnachten in beide plaatsen.' },
   ],
@@ -443,7 +443,7 @@ Voor langere wildernisreizen gaat de weg verder naar Utsjoki en de Noorse grens.
     href: CARS_FOR('nl').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Ophalen op luchthaven Ivalo (IVL)',
-    blurb: '40 min naar het dorp Inari · onmisbaar voor Nellim en huisjes aan het Inarimeer',
+    blurb: '45 min naar het dorp Inari, voor Nellim en de huisjes aan het meer hebt u een auto nodig',
   },
   dayPlan: [
     { day: '01', title: 'Aankomst · huisje aan het meer', body: 'IVL-vlucht rond het middaguur, noordwaarts naar het dorp Inari of door naar Nellim. Installeren, sauna, wandeling langs het water. Na twee uur is de Inari-stilte tot u doorgedrongen.' },
@@ -465,7 +465,7 @@ const ja: DestinationBody = {
     { label: '湖の面積', value: '1,083平方km' },
     { label: 'イナリ湖の島', value: '3,318島' },
     { label: 'サーミ博物館', value: 'Siida' },
-    { label: '最寄り空港', value: 'IVL 40分' },
+    { label: '最寄り空港', value: 'IVL 45分' },
   ],
   highlights: [
     { title: 'イナリ湖に自分だけの岸辺', body: '湖岸のキャビンやホテルは、互いに遠く離れています。冬は氷に穴を開けて釣りをし、夏は船で聖なる島ウコンキヴィのそばを通ります。島への上陸は、今は認められていません。' },
@@ -475,12 +475,12 @@ const ja: DestinationBody = {
     { title: '開けたフェルのハイキング', body: 'イナリから北へ行くと、森はまばらになり、開けたフェルへと変わります。ケヴォやウツヨキのトレイルでは、夏でも景色を独り占めできることがあります。' },
     { title: '冬のハスキー&スノーモービル', body: '冬は、犬ぞりやスノーモービルでイナリ湖の氷上に出るツアーがあります。さえぎるものがなく、遠くまで見渡せます。' },
   ],
-  whenToGo: `オーロラは8月下旬から4月初めまで見られます。晴れた夜には、頭の真上に現れることもよくあります。
+  whenToGo: `オーロラは8月下旬から4月初めまで、空が晴れていれば見られます。
 5月下旬から7月下旬までは、太陽がまったく沈みません。
 9月初めにはルスカ（紅葉）が訪れ、フェルが赤やオレンジに染まります。`,
-  howToGet: `飛行機でイヴァロ（IVL）へ。空港から送迎で40分です。ヘルシンキから毎日便があり、冬季にはイギリスや中央ヨーロッパからの直行便も運航します。
-レンタカーがおすすめです。とっておきのキャビンは湖畔の脇道沿いにあり、車がないと行けません。
-原野へさらに足を延ばすなら、道路はウツヨキとノルウェー国境まで続いています。`,
+  howToGet: `空路ならイヴァロ（IVL）へ。空港からイナリ村までは約45分です。ヘルシンキからは毎日便があり、冬にはイギリスや中央ヨーロッパからの直行便もあります。
+コテージは湖沿いの脇道の先にあるため、イナリではたいていレンタカーが必要です。
+同じ道を北へ進むと、ウツヨキとノルウェー国境に着きます。`,
   stayTypes: [
     'イナリ湖畔のログキャビン。4〜6名、専用の湖岸、薪サウナ、氷釣り装備付き。',
     '人里離れた原野のヴィラ。オフグリッドのような雰囲気でありながら、設備は快適そのもの。どの方角にも手つかずの森がどこまでも続きます。',
@@ -499,8 +499,8 @@ const ja: DestinationBody = {
     { name: 'イナリのすべての宿泊施設', href: HOTEL_SEARCH_FOR('ja').inari, sid: 'destination_inari_all_search', note: 'Trip.comでイナリの全宿を閲覧できます。' },
   ],
   transport: [
-    { mode: 'plane', label: 'イヴァロ空港（IVL）から', detail: 'ヘルシンキからは通年直行便。冬季はロンドン（ガトウィック）やパリなどから季節便。北へ50km / 40分でイナリ村。' },
-    { mode: 'bus', label: 'イナリへの空港送迎', detail: 'IVLから事前予約の送迎またはタクシー（約40分）。予約不要の空港バスはサーリセルカ方面のみ。' },
+    { mode: 'plane', label: 'イヴァロ空港（IVL）から', detail: 'ヘルシンキからは通年、冬はロンドン（ガトウィック）やパリなどからも便があります。イナリ村は北へ50km、約45分です。' },
+    { mode: 'bus', label: 'イナリへの空港送迎', detail: '送迎またはタクシーを事前に予約してください。所要時間は約45分です。空港バスはサーリセルカとその南の方面だけを走ります。' },
     { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: 'イヴァロ空港からイナリ村まで約130〜140ユーロ。一人なら乗り合いの送迎のほうが安く済みますが、事前の予約が必要です。' },
     { mode: 'car', label: 'サーリセルカから車で', detail: 'E75号線を50分。サーリセルカに泊まっていれば、気軽に日帰りできます。両方に泊まる旅行者も多くいます。' },
   ],
@@ -508,7 +508,7 @@ const ja: DestinationBody = {
     href: CARS_FOR('ja').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'イヴァロ空港（IVL）で受け取り',
-    blurb: 'イナリ村まで40分・ネリムとイナリ湖畔キャビンには必須',
+    blurb: 'イナリ村まで45分。ネリムや湖畔のコテージへは車が必要です',
   },
   dayPlan: [
     { day: '01', title: '到着・湖畔キャビン', body: '昼の便でIVLに到着し、車で北へ走ってイナリ村またはネリムへ。荷をほどき、サウナに入り、湖岸を散策。2時間もすれば、イナリの静けさが身体に染みてきます。' },
@@ -530,7 +530,7 @@ Las cabañas están realmente apartadas. A diez minutos en coche del pueblo pued
     { label: 'Tamaño del lago', value: '1.083 km²' },
     { label: 'Islas del lago Inari', value: '3.318' },
     { label: 'Museo sami', value: 'Siida' },
-    { label: 'Aeropuerto más cercano', value: 'IVL 40 min' },
+    { label: 'Aeropuerto más cercano', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Su propia orilla en el lago Inari', body: 'Las cabañas y los hoteles de la orilla están lejos unos de otros. En invierno se pesca en el hielo y en verano los barcos pasan junto a la isla sagrada de Ukonkivi. Ya no está permitido desembarcar en ella.' },
@@ -540,12 +540,12 @@ Las cabañas están realmente apartadas. A diez minutos en coche del pueblo pued
     { title: 'Senderismo en los fjäll abiertos', body: 'Al norte de Inari el bosque se va aclarando hasta dar paso al fjäll abierto. En los senderos de Kevo y Utsjoki puede tener el paisaje para usted solo incluso en verano.' },
     { title: 'Acceso a huskys y motonieves en invierno', body: 'En invierno se organizan salidas con huskys y en motonieve por el hielo del lago Inari. En ese espacio abierto se ve muy lejos.' },
   ],
-  whenToGo: `Las auroras se ven de finales de agosto a principios de abril. En una noche despejada, a menudo están justo encima de la cabeza.
+  whenToGo: `Las auroras se ven de finales de agosto a principios de abril, cuando el cielo está despejado.
 De finales de mayo a finales de julio el sol no se pone en ningún momento.
 A principios de septiembre los fjäll se tiñen de rojo y naranja con los colores del otoño.`,
-  howToGet: `Vuele a Ivalo (IVL), traslado de 40 min. Hay vuelos diarios desde Helsinki y, en invierno, también vuelos directos desde el Reino Unido y Europa central.
-Alquile un coche, las mejores cabañas están en caminos secundarios junto al lago y requieren transporte propio.
-Para viajes más largos por la naturaleza, la carretera continúa hasta Utsjoki y la frontera con Noruega.`,
+  howToGet: `Vuele a Ivalo (IVL). Desde el aeropuerto se tardan unos 45 minutos en llegar al pueblo de Inari. Hay vuelos diarios desde Helsinki y, en invierno, también directos desde el Reino Unido y Europa central.
+En Inari casi siempre hace falta un coche de alquiler, porque las cabañas están al final de caminos secundarios junto al lago.
+La misma carretera sigue hacia el norte hasta Utsjoki y la frontera con Noruega.`,
   stayTypes: [
     'Cabañas de troncos junto al Inarijärvi, 4–6 huéspedes, orilla privada, sauna de leña, equipo para pescar en el hielo.',
     'Villas remotas en la naturaleza, sensación de estar lejos de todo sin renunciar al confort, horas de bosque virgen en cualquier dirección.',
@@ -564,8 +564,8 @@ Para viajes más largos por la naturaleza, la carretera continúa hasta Utsjoki 
     { name: 'Todos los alojamientos de Inari', href: HOTEL_SEARCH_FOR('es').inari, sid: 'destination_inari_all_search', note: 'Consulte todos los alojamientos de Inari en Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Desde el aeropuerto de Ivalo (IVL)', detail: 'Vuelos directos desde Helsinki todo el año; en invierno rutas estacionales desde Londres-Gatwick y París, entre otras. 50 km / 40 min al norte hasta el pueblo de Inari.' },
-    { mode: 'bus', label: 'Traslado del aeropuerto a Inari', detail: 'Traslado reservado o taxi desde IVL (~40 min). El bus sin reserva solo va hacia Saariselkä.' },
+    { mode: 'plane', label: 'Desde el aeropuerto de Ivalo (IVL)', detail: 'Vuelos desde Helsinki todo el año y, en invierno, también desde Londres-Gatwick y París, por ejemplo. El pueblo de Inari está a 50 km al norte, unos 45 minutos.' },
+    { mode: 'bus', label: 'Traslado del aeropuerto a Inari', detail: 'Reserve con antelación un traslado o un taxi, el trayecto dura unos 45 minutos. El autobús del aeropuerto solo va a Saariselkä y más al sur.' },
     { mode: 'car', label: 'Taxi o traslado reservado', detail: 'Unos 130–140 € del aeropuerto de Ivalo al pueblo de Inari. Para una sola persona el traslado compartido sale más barato, pero hay que reservarlo con antelación.' },
     { mode: 'car', label: 'En coche desde Saariselkä', detail: '50 min por la E75. Excursión fácil si su base es Saariselkä, muchos viajeros reparten las noches entre los dos lugares.' },
   ],
@@ -573,7 +573,7 @@ Para viajes más largos por la naturaleza, la carretera continúa hasta Utsjoki 
     href: CARS_FOR('es').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Recogida en el aeropuerto de Ivalo (IVL)',
-    blurb: '40 min al pueblo de Inari · imprescindible para las cabañas de Nellim y la orilla del lago',
+    blurb: '45 min al pueblo de Inari, para Nellim y las cabañas del lago necesita coche',
   },
   dayPlan: [
     { day: '01', title: 'Aterrizaje · cabaña junto al lago', body: 'Vuelo al mediodía a IVL, conducir al norte hasta el pueblo de Inari o más lejos hasta Nellim. Acomodarse, sauna, paseo por la orilla. El silencio de Inari se asienta a la segunda hora.' },
@@ -595,7 +595,7 @@ As cabanas são remotas de verdade. Dez minutos de carro a partir da vila podem 
     { label: 'Tamanho do lago', value: '1.083 km²' },
     { label: 'Ilhas do Lago Inari', value: '3.318' },
     { label: 'Museu sámi', value: 'Siida' },
-    { label: 'Aeroporto mais próximo', value: 'IVL 40 min' },
+    { label: 'Aeroporto mais próximo', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Uma margem só sua no Lago Inari', body: 'As cabanas e os hotéis da margem ficam longe uns dos outros. No inverno você pesca no gelo e, no verão, os barcos passam pela ilha sagrada Ukonkivi. O desembarque na ilha não é mais permitido.' },
@@ -605,12 +605,12 @@ As cabanas são remotas de verdade. Dez minutos de carro a partir da vila podem 
     { title: 'Caminhadas no fjäll aberto', body: 'Ao norte de Inari, a floresta vai rareando até virar fjäll aberto. Nas trilhas de Kevo e Utsjoki, mesmo no verão, dá para ter a paisagem só para você.' },
     { title: 'Acesso a huskies e snowmobile no inverno', body: 'No inverno há passeios com huskies e de snowmobile no gelo do Lago Inari. Em espaço aberto, a vista vai longe.' },
   ],
-  whenToGo: `A aurora pode ser vista do fim de agosto ao início de abril. Em noites de céu limpo, muitas vezes ela está bem acima da sua cabeça.
+  whenToGo: `A aurora pode ser vista do fim de agosto ao início de abril, com céu limpo.
 Do fim de maio ao fim de julho, o sol não se põe em momento algum.
 No início de setembro, os fjäll ficam vermelhos e alaranjados com as cores do outono.`,
-  howToGet: `Voe até Ivalo (IVL), traslado de 40 min. Há voos diários de Helsinque e, no inverno, também voos diretos do Reino Unido e da Europa central.
-Alugue um carro, as melhores cabanas ficam em estradas secundárias à beira do lago e exigem transporte próprio.
-Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronteira com a Noruega.`,
+  howToGet: `Voe até Ivalo (IVL). Do aeroporto, são cerca de 45 minutos até a vila de Inari. Há voos diários de Helsinque e, no inverno, também voos diretos do Reino Unido e da Europa central.
+Em Inari, em geral é preciso alugar um carro, porque as cabanas ficam no fim de estradas secundárias à beira do lago.
+A mesma estrada segue para o norte, até Utsjoki e a fronteira com a Noruega.`,
   stayTypes: [
     'Cabanas de tronco à beira do Inarijärvi, 4–6 hóspedes, margem privativa, sauna a lenha, equipamento para pesca no gelo.',
     'Villas remotas na natureza, sensação de estar longe de tudo com todo o conforto, horas de floresta intocada em qualquer direção.',
@@ -629,8 +629,8 @@ Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronte
     { name: 'Todas as hospedagens de Inari', href: HOTEL_SEARCH_FOR('pt-BR').inari, sid: 'destination_inari_all_search', note: 'Veja todas as hospedagens de Inari no Trip.com.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Do Aeroporto de Ivalo (IVL)', detail: 'Voos diretos de Helsinque o ano todo; no inverno, rotas sazonais de Londres-Gatwick e Paris, entre outras. 50 km / 40 min ao norte até a vila de Inari.' },
-    { mode: 'bus', label: 'Transfer do aeroporto até Inari', detail: 'Transfer reservado ou táxi do IVL (~40 min). O ônibus sem reserva vai apenas na direção de Saariselkä.' },
+    { mode: 'plane', label: 'Do Aeroporto de Ivalo (IVL)', detail: 'Voos de Helsinque o ano todo e, no inverno, também de Londres (Gatwick) e Paris, por exemplo. A vila de Inari fica 50 km ao norte, cerca de 45 minutos.' },
+    { mode: 'bus', label: 'Transfer do aeroporto até Inari', detail: 'Reserve com antecedência um transfer ou táxi, o trajeto leva cerca de 45 minutos. O ônibus do aeroporto vai só até Saariselkä e mais ao sul.' },
     { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: 'Cerca de € 130–140 do aeroporto de Ivalo até a vila de Inari. Para uma pessoa só, o traslado compartilhado sai mais barato, mas é preciso reservar com antecedência.' },
     { mode: 'car', label: 'De carro a partir de Saariselkä', detail: '50 min pela E75. Bate-volta fácil se sua base for Saariselkä, muitos viajantes dividem as noites entre os dois lugares.' },
   ],
@@ -638,7 +638,7 @@ Para viagens prolongadas na natureza, a estrada continua até Utsjoki e a fronte
     href: CARS_FOR('pt-BR').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Retirada no Aeroporto de Ivalo (IVL)',
-    blurb: '40 min até a vila de Inari · essencial para Nellim e cabanas à beira do Lago Inari',
+    blurb: '45 min até a vila de Inari, para Nellim e as cabanas do lago você precisa de carro',
   },
   dayPlan: [
     { day: '01', title: 'Pouso · cabana à beira do lago', body: 'Voo do meio-dia para IVL, dirigir ao norte até a vila de Inari ou mais adiante até Nellim. Acomodar-se, sauna, caminhada à beira do lago. O silêncio de Inari se instala já na segunda hora.' },
@@ -660,7 +660,7 @@ const zhCN: DestinationBody = {
     { label: '湖面面積', value: '1,083平方公里' },
     { label: '伊納里湖島嶼', value: '3,318座' },
     { label: '薩米博物館', value: 'Siida' },
-    { label: '最近機場', value: 'IVL 40分鐘' },
+    { label: '最近機場', value: 'IVL 45分鐘' },
   ],
   highlights: [
     { title: '伊納里湖的專屬湖岸', body: '湖岸的小屋和飯店彼此相距很遠。冬天在冰上垂釣，夏天搭船經過神聖的Ukonkivi島。現在已不允許登島。' },
@@ -670,12 +670,12 @@ const zhCN: DestinationBody = {
     { title: '開闊山地健行', body: '從伊納里往北，森林漸漸稀疏，變成開闊的山地。在Kevo和烏茨約基的步道上，即使是夏天，也可能獨享整片風景。' },
     { title: '冬季哈士奇與雪上摩托車', body: '冬天可以參加哈士奇雪橇或雪上摩托車行程，前往伊納里湖的冰面。湖上開闊，視野很遠。' },
   ],
-  whenToGo: `8月下旬至4月初看得到極光。晴朗的夜晚，極光常常就在頭頂正上方。
+  whenToGo: `8月下旬至4月初，天空晴朗時看得到極光。
 從5月下旬到7月下旬，太陽完全不落。
 9月初迎來ruska（秋色），山地轉為紅色和橙色。`,
-  howToGet: `飛往伊瓦洛(IVL)，接送40分鐘。每日有赫爾辛基航班，冬季還有來自英國與中歐的直飛航班。
-建議租車，最棒的小屋位於湖畔小路旁，需要自行開車前往。
-若想深入荒野長途旅行，公路繼續通往烏茨約基及挪威邊境。`,
+  howToGet: `搭機前往伊瓦洛（IVL）。從機場到伊納里村約45分鐘。每天都有赫爾辛基航班，冬季還有來自英國和中歐的直飛航班。
+在伊納里通常需要租車，因為小屋都在湖邊小路的盡頭。
+沿同一條公路往北，可以到烏茨約基和挪威邊境。`,
   stayTypes: [
     '伊納里湖畔的原木小屋，可住4–6人，附私人湖岸、柴燒桑拿和冰釣裝備。',
     '偏遠的荒野別墅，彷彿與世隔絕，卻舒適齊備，四周都是走上幾小時也走不完的原始森林。',
@@ -694,8 +694,8 @@ const zhCN: DestinationBody = {
     { name: '伊納里全部住宿', href: HOTEL_SEARCH_FOR('zh-CN').inari, sid: 'destination_inari_all_search', note: '在Trip.com瀏覽伊納里所有住宿。' },
   ],
   transport: [
-    { mode: 'plane', label: '從伊瓦洛機場(IVL)出發', detail: '赫爾辛基直飛全年營運；冬季有倫敦蓋特威克、巴黎等季節性航線。北行50公里 / 40分鐘抵達伊納里村。' },
-    { mode: 'bus', label: '機場至伊納里接駁', detail: '從IVL搭乘預訂的接駁車或計程車（約40分鐘）。免預訂的機場巴士僅開往薩利色爾卡方向。' },
+    { mode: 'plane', label: '從伊瓦洛機場(IVL)出發', detail: '全年都有赫爾辛基航班，冬季還有倫敦蓋特威克、巴黎等地的航班。往北50公里就是伊納里村，約45分鐘。' },
+    { mode: 'bus', label: '機場至伊納里接駁', detail: '請事先預訂接送或計程車，車程約45分鐘。機場巴士只開往薩利色爾卡及更南邊的地方。' },
     { mode: 'car', label: '計程車或預訂接送', detail: '從伊瓦洛機場到伊納里村約130–140歐元。一個人搭共乘接駁比較便宜，但必須事先預約。' },
     { mode: 'car', label: '從薩利色爾卡自駕', detail: '沿E75行駛50分鐘。以薩利色爾卡為據點可輕鬆當日來回，許多旅客會在兩地各住幾晚。' },
   ],
@@ -703,7 +703,7 @@ const zhCN: DestinationBody = {
     href: CARS_FOR('zh-CN').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: '伊瓦洛機場(IVL)取車',
-    blurb: '至伊納里村40分鐘 · 前往Nellim與伊納里湖畔小屋必須有車',
+    blurb: '到伊納里村45分鐘，前往Nellim和湖畔小屋需要開車',
   },
   dayPlan: [
     { day: '01', title: '抵達 · 湖畔小屋', body: '中午抵達IVL，向北驅車至伊納里村或更遠的Nellim。安頓、桑拿、湖邊散步。第二個小時，伊納里的寂靜就會沉下來。' },
@@ -725,7 +725,7 @@ Stugorna ligger verkligen avsides. Tio minuter med bil från byn kan du stå på
     { label: 'Sjöns yta', value: '1 083 km²' },
     { label: 'Öar i Inarisjön', value: '3 318' },
     { label: 'Samiskt museum', value: 'Siida' },
-    { label: 'Närmaste flygplats', value: 'IVL 40 min' },
+    { label: 'Närmaste flygplats', value: 'IVL 45 min' },
   ],
   highlights: [
     { title: 'Egen strand vid Inarisjön', body: 'Stugorna och hotellen vid stranden ligger långt från varandra. På vintern pimplar du genom isen, och på sommaren går båtar förbi den heliga ön Ukonkivi. Det är inte längre tillåtet att gå i land på ön.' },
@@ -735,12 +735,12 @@ Stugorna ligger verkligen avsides. Tio minuter med bil från byn kan du stå på
     { title: 'Vandring på kalfjället', body: 'Norr om Inari glesnar skogen och övergår i kalfjäll. På lederna i Kevo och Utsjoki kan du ha landskapet för dig själv även på sommaren.' },
     { title: 'Hundspann och snöskoter på vintern', body: 'På vintern går det turer med hundspann och snöskoter ut på Inarisjöns is. Ute på det öppna ser du långt.' },
   ],
-  whenToGo: `Norrsken kan du se från slutet av augusti till början av april. En klar natt är det ofta rakt ovanför dig.
+  whenToGo: `Norrsken kan du se från slutet av augusti till början av april när himlen är klar.
 Från slutet av maj till slutet av juli går solen inte ner alls.
 I början av september kommer höstfärgerna, och fjällen blir röda och orange.`,
-  howToGet: `Flyg till Ivalo (IVL), sedan 40 min transfer. Dagliga flyg från Helsingfors och på vintern även direktflyg från Storbritannien och Centraleuropa.
-Hyr bil: de bästa stugorna ligger vid sidovägar längs sjöstranden och kräver egen transport.
-För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.`,
+  howToGet: `Flyg till Ivalo (IVL). Från flygplatsen är det ungefär 45 minuter till Inari by. Från Helsingfors går det flyg varje dag, och på vintern även direktflyg från Storbritannien och Centraleuropa.
+I Inari behöver du oftast en hyrbil, eftersom stugorna ligger längst in på sidovägar vid sjön.
+Samma väg leder vidare norrut till Utsjoki och norska gränsen.`,
   stayTypes: [
     'Timmerstugor vid Inarisjön, 4–6 gäster, egen strand, vedeldad bastu och pimpelutrustning.',
     'Avlägsna vildmarksvillor, känslan av att vara långt från allt men med full komfort, och orörd skog så långt du ser åt alla håll.',
@@ -759,8 +759,8 @@ För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.
     { name: 'Alla boenden i Inari', href: HOTEL_SEARCH_FOR('sv').inari, sid: 'destination_inari_all_search', note: 'Bläddra bland boenden i Inari på Sembo.' },
   ],
   transport: [
-    { mode: 'plane', label: 'Från Ivalo flygplats (IVL)', detail: 'Direktflyg från Helsingfors året runt; vintertid säsongsrutter från bl.a. London Gatwick och Paris. 50 km / 40 min norrut till Inari by.' },
-    { mode: 'bus', label: 'Flygplatstransfer till Inari', detail: 'Förbokad transfer eller taxi från IVL (~40 min). Flygbussen går bara mot Saariselkä.' },
+    { mode: 'plane', label: 'Från Ivalo flygplats (IVL)', detail: 'Flyg från Helsingfors året runt, på vintern även från till exempel London Gatwick och Paris. Inari by ligger 50 km norrut, ungefär 45 minuter.' },
+    { mode: 'bus', label: 'Flygplatstransfer till Inari', detail: 'Boka transfer eller taxi i förväg, resan tar ungefär 45 minuter. Flygbussen går bara till Saariselkä och vidare söderut.' },
     { mode: 'car', label: 'Taxi eller förbokad transfer', detail: 'Cirka 130–140 € från Ivalo flygplats till Inari by. För en ensam resenär är en delad transfer billigare, men den måste bokas i förväg.' },
     { mode: 'car', label: 'Bil från Saariselkä', detail: '50 min längs E75. En enkel dagsutflykt om du bor i Saariselkä, och många delar nätterna mellan orterna.' },
   ],
@@ -768,7 +768,7 @@ För längre vildmarksresor fortsätter vägen till Utsjoki och norska gränsen.
     href: CARS_FOR('sv').fromIvalo,
     sid: 'destination_inari_cars_ivl',
     airport: 'Upphämtning på Ivalo flygplats (IVL)',
-    blurb: '40 min till Inari by · nödvändigt för Nellim och stugorna vid Inarisjöns strand',
+    blurb: '45 min till Inari by, du behöver bil till Nellim och stugorna vid sjön',
   },
   dayPlan: [
     { day: '01', title: 'Landa · stuga vid sjön', body: 'Flyg till IVL mitt på dagen, kör norrut till Inari by eller vidare till Nellim. Packa upp, basta, gå en runda vid vattnet. Inaris tystnad sätter sig efter ungefär två timmar.' },

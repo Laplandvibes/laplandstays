@@ -26,7 +26,7 @@ const copy: PageCopy = {
     railBullets: [
       'Egen sovkupé från 59 €, och priset gäller hela kupén',
       'Biltransport finns, kör av din egen bil från tåget i Rovaniemi eller Kolari',
-      'Ändstationen Kolari ligger 35 km från Ylläs (bättre ingång än Rovaniemi till de västra fjällen)',
+      'Ändstationen Kolari ligger 40 km från Äkäslompolo, så till de västra fjällen är den närmare än Rovaniemi',
       'Restaurangvagn med både middag och frukost',
     ],
     railBulletStrong: ['Egen sovkupé från 59 €', 'Biltransport', 'Ändstationen Kolari', 'Restaurangvagn'],
@@ -73,7 +73,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Helsingfors året runt, på vintern även London, Paris, Barcelona och Madrid', busPrice: '8 € · 15 min', taxiPrice: 'Cirka 35–42 €' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Helsingfors året runt, på vintern även London, Paris, Amsterdam, Frankfurt och Zürich', busPrice: '13 € till Levi · 22–26 € till Ylläs', taxiPrice: 'Cirka 55–90 € till Levi · 100–120 € till Ylläsjärvi · 140–150 € till Äkäslompolo' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsingfors året runt, på vintern även London, Paris, Frankfurt, München, Wien och Zürich', busPrice: '15 € till Saariselkä · 19 € till Kakslauttanen · till Inari bara med förbokad transfer', taxiPrice: 'Cirka 80–90 € till Saariselkä · 130–140 € till Inari' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (25 km) · Inari (50 km)', routes: 'Helsingfors året runt, på vintern även London, Paris, Frankfurt, München, Wien och Zürich', busPrice: '15 € till Saariselkä · 19 € till Kakslauttanen · till Inari bara med förbokad transfer', taxiPrice: 'Cirka 80–90 € till Saariselkä · 130–140 € till Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) och fjällen längst i nordväst', routes: 'Charterflyg på vintern, inga reguljärflyg', busPrice: 'Endast förbokad transfer', taxiPrice: 'Fråga om priset när du bokar' },
     ],
   },

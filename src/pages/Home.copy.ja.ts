@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "オーロラを見るならラップランドのどこに泊まるのが一番ですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "北へ行くほど、オーロラはよく現れます。サーリセルカとイナリでは年間およそ200夜出現し、空が晴れていれば見られます。空が最も暗いのは村の外です。サーリセルカ周辺ならKakslauttanen、Muotka、Star Arctic、イナリ湖畔ならNellimがその例です。"
+          "text": "北へ行くほど、オーロラはよく現れます。サーリセルカの緯度では、晴れた夜のおよそ2日に1日で現れます。空が最も暗いのは村の外です。サーリセルカ周辺ならKakslauttanen、Muotka、Star Arctic、イナリ湖畔ならNellimがその例です。"
         }
       },
       {

@@ -29,7 +29,7 @@ const copy: PageCopy = {
     bulletStrong: ['Dag och natt är nästan lika långa.', 'Snön är som djupast.', 'Norrskenet är som mest aktivt', 'Priserna sjunker'],
     catch: 'Påskveckan fylls av finska semesterfirare. Den infaller i mars eller april beroende på år, så kolla datumen först. Finska skolor har sportlov vecka 8–10. Undvik de veckorna också om du vill ha lugn och ro.',
     ctaH2: 'Välj din månad och bestäm datumen',
-    ctaLead: 'På Levin Iglut bokar många gäster flera månader i förväg, ibland ett år. Populärast är jul och nyår. Ju tidigare du bestämmer dig, desto mer finns det att välja på.',
+    ctaLead: 'På Levin Iglut bokar många gäster flera månader i förväg, ibland ett år. Efterfrågan är särskilt stor kring jul och nyår. Ju tidigare du bestämmer dig, desto mer finns det att välja på.',
     ctaPrimary: 'Se priser i Lappland',
     ctaSecondary: 'Utforska boendetyper',
     months: [

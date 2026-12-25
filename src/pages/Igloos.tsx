@@ -89,22 +89,22 @@ const TYPE_CARDS = [
     title: 'Lasi-iglu',
     tagline: 'Lämmin huone, lasikatto',
     body:
-      'Lämmitetty huone, jonka katto tai koko yläosa on lasia. Revontulia ja tähtitaivasta katsotaan sängystä peiton alta. Varustelu vaihtelee pienestä makuukopista sviittiin, jossa on oma kylpyhuone, keittonurkka ja terassi. Tämä on se iglutyyppi, jota useimmat hakevat, ja myös kallein.',
-    forWho: 'Sopii pariskunnille ja revontulimatkalle, kun mukavuudesta ei haluta tinkiä.',
+      'Lämmitetty huone, jonka katto tai koko yläosa on lasia. Revontulia ja tähtitaivasta katsotaan sängystä peiton alta. Varustelu vaihtelee pienestä makuukopista sviittiin, jossa on oma kylpyhuone, keittonurkka ja terassi. Tämä on iglutyypeistä kallein.',
+    forWho: 'Sopii pariskunnille ja revontulimatkalle, kun haluat nukkua lämpimässä.',
   },
   {
     title: 'Lumi-iglu ja lumihotelli',
     tagline: 'Yö lumen sisällä',
     body:
-      'Huone on veistetty lumesta ja jäästä, ja se rakennetaan joka talvi uudelleen. Esimerkiksi Rovaniemen Arctic SnowHotelissa sisälämpötila pysyy 0 ja -5 asteen välissä ja talo antaa ääriolosuhteisiin suunnitellun makuupussin. Kokemus on ainutlaatuinen, mutta useimmille yksi yö riittää, eikä yöpymistä suositella alle 5-vuotiaille.',
-    forWho: 'Sopii elämyksen keräilijöille, jotka haluavat tarinan eivätkä sviittiä.',
+      'Huone on veistetty lumesta ja jäästä, ja se rakennetaan joka talvi uudelleen. Esimerkiksi Rovaniemen Arctic SnowHotelissa sisälämpötila pysyy 0 ja -5 asteen välissä ja saat kovaan pakkaseen tarkoitetun makuupussin. Useimmille yksi yö riittää. Yöpymistä ei suositella alle 5-vuotiaille.',
+    forWho: 'Sopii, jos haluat kokeilla yhden yön lumen sisällä.',
   },
   {
     title: 'Igluhotelli eli iglukylä',
-    tagline: 'Iglut + palvelut ympärillä',
+    tagline: 'Iglut ja palvelut samassa paikassa',
     body:
-      'Kokonainen lomakylä iglujen ympärillä. Vastaanotto, ravintola ja sauna ovat samassa pihassa, ja safarit lähtevät siitä. Kakslauttanen ja Levin Iglut ovat tätä mallia, ja Arctic SnowHotel yhdistää molemmat maailmat, sillä samalta tontilta saa sekä lasi-iglun että lumihuoneen. Maksat paketista, et vain katosta.',
-    forWho: 'Sopii ensikertalaisille ja perheille, joille valmis ohjelma on helpotus.',
+      'Kokonainen lomakylä iglujen ympärillä. Vastaanotto, ravintola ja sauna ovat samassa pihassa, ja safarit lähtevät siitä. Kakslauttanen ja Levin Iglut ovat tällaisia. Arctic SnowHotelissa on samassa paikassa sekä lasi-igluja että lumihuoneita.',
+    forWho: 'Sopii ensikertalaisille ja perheille, jotka haluavat valmista ohjelmaa.',
   },
 ]
 
@@ -114,7 +114,7 @@ const TABLE_ROWS: { label: string; glass: string; snow: string; village: string 
   {
     label: 'Lämpötila sisällä',
     glass: 'Normaali huonelämpö',
-    snow: '0…-5 °C (Arctic SnowHotel)',
+    snow: '0 ja −5 asteen välillä (Arctic SnowHotel)',
     village: 'Iglutyypin mukaan',
   },
   {
@@ -137,9 +137,9 @@ const TABLE_ROWS: { label: string; glass: string; snow: string; village: string 
   },
   {
     label: 'Hintataso',
-    glass: 'Kallein, katso Kakslauttasen esimerkit yltä',
+    glass: 'Kallein, esimerkki Kakslauttasesta on yllä',
     snow: 'Yleensä lasi-iglua edullisempi',
-    village: 'Laaja haitari huonetyypin mukaan',
+    village: 'Vaihtelee huonetyypin mukaan',
   },
 ]
 
@@ -156,7 +156,7 @@ const LOCATIONS: {
 }[] = [
   {
     name: 'Levi',
-    tagline: 'Iglut tunturin rinteessä, kylä kympin päässä',
+    tagline: 'Iglut tunturin rinteessä, kylään 10 km',
     body:
       'Levin Iglut sijaitsee noin 10 kilometrin päässä Levin kylästä, 340 metrin korkeudessa. Valosaastetta on vähemmän kuin keskustassa, ja rinteet ja ravintolat ovat silti lyhyen ajomatkan päässä. Huoneluokkia on kolme (Superior, Prime Superior ja Suite), ja kausi alkaa syyskuun alussa.',
     operators: [
@@ -165,9 +165,9 @@ const LOCATIONS: {
   },
   {
     name: 'Saariselkä',
-    tagline: 'Iglukylien klassikko',
+    tagline: 'Kaksi iglupaikkaa tunturissa',
     body:
-      'Vertailumme 11 lasi-iglukohteesta kuusi on Saariselän, Ivalon ja Inarin alueella. Kakslauttanen Arctic Resort on rakentanut kokonaisen kylän lasi- ja kelo-iglujen ympärille, ja resortin omalla hintasivulla talvimajoitus aamiaisella ja illallisella alkaa 501 eurosta per yö. Syksyn joustohinta alkaa 283 eurosta (tarkistettu joulukuussa 2026). Kaunispään tunturin laella Star Arctic Hotelilla on 15 Aurora Glass Cabin -huonetta, joissa on 20 neliötä ja pohjoiseen suunnattu lämmitetty lasikatto.',
+      'Vertailumme 11 lasi-iglukohteesta kuusi on Saariselän, Ivalon ja Inarin alueella. Kakslauttanen Arctic Resort on iso lomakylä, jossa on lasi-igluja ja keloiglumökkejä. Sen omalla hintasivulla talvimajoitus aamiaisella ja illallisella alkaa 501 eurosta per yö. Syksyn joustohinta alkaa 283 eurosta (tarkistettu 25.12.2026). Kaunispään tunturin laella Star Arctic Hotelilla on 15 Aurora Glass Cabin -huonetta, joissa on 20 neliötä ja pohjoiseen suunnattu lämmitetty lasikatto.',
     operators: [
       { name: 'Kakslauttanen Arctic Resort', note: 'iglukylä, hintaesimerkit yllä', sid: 'iglu_kakslauttanen', bookingKey: 'kakslauttanen' },
       { name: 'Star Arctic Hotel', note: '15 lasikattoista Aurora Glass Cabinia', sid: 'iglu_star_arctic', bookingKey: 'starArctic' },
@@ -177,19 +177,19 @@ const LOCATIONS: {
     name: 'Rovaniemi',
     tagline: 'Lasi-iglu ja lumihotelli samasta pihasta',
     body:
-      'Rovaniemen Lehtojärvellä Arctic SnowHotel & Glass Igloos tarjoaa molemmat vertailun ääripäät, lämmitetyt lasi-iglut syyskuusta alkaen ja joka talvi uudelleen veistettävän lumihotellin 15.12.–31.3. Jos et halua yöpyä lumessa, lumihotelliin pääsee myös päiväkäynnille (35 € aikuiset, 17 € lapset 2–12 v).',
+      'Rovaniemen Lehtojärvellä Arctic SnowHotel & Glass Igloosissa on sekä lasi-igluja että lumihotelli. Lämmitetyt lasi-iglut ovat auki syyskuusta alkaen, ja joka talvi uudelleen rakennettava lumihotelli 15.12.–31.3. Jos et halua yöpyä lumessa, lumihotelliin pääsee myös päiväkäynnille (35 € aikuiset, 17 € lapset 2–12 v).',
     operators: [
-      { name: 'Arctic SnowHotel & Glass Igloos', note: 'lasi-iglut + lumihotelli', sid: 'iglu_snowhotel', bookingKey: 'arcticSnowHotel' },
+      { name: 'Arctic SnowHotel & Glass Igloos', note: 'lasi-iglut ja lumihotelli', sid: 'iglu_snowhotel', bookingKey: 'arcticSnowHotel' },
     ],
   },
   {
     name: 'Kilpisjärvi',
     tagline: 'Iglut Saanan juurella',
     body:
-      'Käsivarren suurtuntureilla iglut ovat pieniä perhekohteita, eivät resortteja. Arctic Land Adventurella on neljä lasi-iglua porotilalla Peerajärven rannalla ja kuusi hirsimökkiä Kilpisjärven kylässä Saanan juurella, ja Tundrealla kolme kaksikerroksista iglutaloa 2–4 hengelle omalla saunalla ja keittiöllä. Molemmat varataan suoraan kohteen omilta sivuilta. Siksi tässä kortissa ei ole varauslinkkiä.',
+      'Käsivarren suurtuntureilla iglupaikat ovat pieniä. Arctic Land Adventurella on neljä lasi-iglua porotilalla Peerajärven rannalla ja kuusi hirsimökkiä Kilpisjärven kylässä Saanan juurella, ja Tundrealla kolme kaksikerroksista iglutaloa 2–4 hengelle omalla saunalla ja keittiöllä. Molemmat varataan suoraan kohteen omilta sivuilta. Siksi tässä kortissa ei ole varauslinkkiä.',
     operators: [],
     extraNote:
-      'Kilpisjärvelle ajaa Kittilän ja Rovaniemen kentiltä useita tunteja, joten iglu-yö kannattaa kytkeä pidempään Käsivarren-reissuun.',
+      'Kilpisjärvelle ajaa Kittilän ja Rovaniemen kentiltä useita tunteja, joten yhdistä iglu-yö pidempään Käsivarren matkaan.',
   },
 ]
 
@@ -198,15 +198,15 @@ const LOCATIONS: {
 const BOOKING_ROWS = [
   {
     period: 'Syys–marraskuu',
-    body: 'Revontulikausi alkaa jo syyskuussa, kun iglujen kaudet aukeavat (Levin Iglut ja Arctic SnowHotelin lasi-iglut syyskuun alusta). Kakslauttasen omat alkaen-hinnat kertovat suunnan. Syksyllä yö maksaa alkaen 283 € ja talvella alkaen 501 € puolihoidolla.',
+    body: 'Revontulikausi alkaa jo syyskuussa, kun iglujen kaudet aukeavat (Levin Iglut ja Arctic SnowHotelin lasi-iglut syyskuun alusta). Kakslauttasessa yö maksaa syksyllä alkaen 283 € ja talvella puolihoidolla alkaen 501 €.',
   },
   {
     period: 'Joulu ja uusivuosi',
-    body: 'Sesongin huippu. Varaa iglu-yö niin aikaisin kuin pystyt. Jos joulun viikot ovat jo täynnä tai hinnat karkaavat, tammikuu tarjoaa samat pimeät yöt pienemmällä tungoksella.',
+    body: 'Vuoden kysytyin aika. Varaa iglu-yö niin aikaisin kuin pystyt. Jos joulun viikot ovat jo täynnä tai liian kalliita, tammikuussa yöt ovat yhtä pimeitä ja väkeä on vähemmän.',
   },
   {
     period: 'Tammi–maaliskuu',
-    body: 'Pisin lumivarma jakso, jolloin lumihotellit ovat auki (Arctic SnowHotel 15.12.–31.3.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
+    body: 'Lunta on varmimmin, lumihotellit ovat auki (Arctic SnowHotel 15.12.–31.3.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
   },
   {
     period: 'Huhtikuusta eteenpäin',
@@ -248,7 +248,7 @@ export default function Igloos() {
           murut={<PageBreadcrumb nimi="Iglumajoitus" />}
           ylarivi="Sisältää mainoslinkkejä"
           otsikko="Iglumajoitus Lapissa"
-          johdanto="Lasi-iglu, lumi-iglu vai kokonainen iglukylä? Tässä vertailussa käydään läpi, miten kolme iglutyyppiä eroavat, missä iglut oikeasti sijaitsevat ja milloin yö kannattaa varata."
+          johdanto="Lasi-iglu, lumi-iglu vai kokonainen iglukylä? Täältä näet, miten kolme iglutyyppiä eroavat, missä iglut ovat ja milloin yö kannattaa varata."
         >
           <a href="#kohteet" className="ev-nappi ev-nappi--teko">Hinnat ja vapaat yöt<Nuoli suunta="alas" /></a>
         </Ylaosa>
@@ -259,7 +259,7 @@ export default function Igloos() {
             <div className="st-hotellikortti">
               <div className="st-hotellikortti-otsake">
                 <h2>Levi, Saariselkä, Rovaniemi ja Kilpisjärvi</h2>
-                <p>Iglut eivät ole hiihtokeskusten keskustoissa vaan niiden laidoilla, jossa taivas on pimeä. Aloita näistä neljästä suunnasta. Igluja on myös Inarissa, Pyhällä ja Luostolla.</p>
+                <p>Iglut ovat yleensä hiihtokeskusten laidoilla, koska siellä taivas on pimeämpi. Aloita näistä neljästä suunnasta. Igluja on myös Inarissa, Pyhällä ja Luostolla.</p>
               </div>
               <StayDateBar value={valitutPaivat} onChange={setDates} />
               <div className="st-suunnat">
@@ -290,7 +290,7 @@ export default function Igloos() {
           </div>
         </section>
 
-        <Osio otsikko="Kolme tapaa nukkua iglussa" johdanto={'Sana "iglu" kattaa Lapissa kolme aika erilaista yötä. Ennen kuin vertailet hintoja, päätä, oletko ostamassa lämmintä lasikattoa, yötä lumen sisällä vai valmista lomakylää.'}>
+        <Osio otsikko="Kolme tapaa nukkua iglussa" johdanto={'Lapissa iglu voi tarkoittaa kolmea erilaista yötä. Päätä ensin, haluatko lämpimän huoneen lasikaton alla, yön lumen sisällä vai valmiin lomakylän.'}>
           <div className="st-ruudukko st-tekstikortit">
             {TYPE_CARDS.map((card) => (
               <article key={card.title} className="ev-kortti">
@@ -313,11 +313,11 @@ export default function Igloos() {
         <Osio otsikko="Erot yhdellä silmäyksellä">
           <Vertailu otsikot={['', 'Lasi-iglu', 'Lumi-iglu', 'Igluhotelli']} palstat="1fr 1.1fr 1.1fr 1.1fr" rivit={TABLE_ROWS.map((r) => ({ nimi: r.label, solut: [r.glass, r.snow, r.village] }))} />
           <p className="st-pieni mt-3">
-            Lämpötila-, kausi- ja hintatiedot on tarkistettu kohteiden omilta sivuilta joulukuussa 2026. Iglukohteet eivät pääsääntöisesti julkaise kiinteitä hinnastoja, vaan yökohtainen hinta näkyy varauskalenterista.
+            Lämpötila-, kausi- ja hintatiedot on tarkistettu kohteiden omilta sivuilta joulukuussa 2026. Useimmat iglupaikat eivät julkaise hinnastoa. Yön hinnan näet varauskalenterista.
           </p>
         </Osio>
 
-        <Paneeli otsikko="Milloin iglu-yö kannattaa varata" pikku="Ajoitus" johdanto="Iglukausi seuraa pimeyttä, ei hiihtolomia. Nyrkkisääntö on, että mitä pimeämpi yö, sitä kovempi kysyntä lasikatoille.">
+        <Paneeli otsikko="Milloin iglu-yö kannattaa varata" pikku="Ajoitus" johdanto="Lasi-igluja varataan eniten silloin, kun yöt ovat pimeitä.">
           <Jaksot rivit={BOOKING_ROWS} />
         </Paneeli>
 
@@ -330,11 +330,11 @@ export default function Igloos() {
               </div>
               <div className="st-teksti">
                 <p>
-                  Iglu hinnoitellaan elämyksenä, ei viikkomajoituksena. Siksi toimivin Lapin-loma on usein yksi tai kaksi yötä iglussa ja loput mökissä saman alueen tuntumassa. Mökkiin mahtuu koko porukka, ja samalla rahalla saa oman saunan ja keittiön koko viikoksi. Lomarenkaan Lapin mökkihausta näet kohteiden kuvat, sijainnit ja viikkohinnat.
+                  Iglu-yö on kallis, joten moni nukkuu iglussa yhden tai kaksi yötä ja loput yöt mökissä samalla alueella. Mökkiin mahtuu koko porukka, ja samalla rahalla saa oman saunan ja keittiön koko viikoksi. Lomarenkaan Lapin mökkihausta näet kohteiden kuvat, sijainnit ja viikkohinnat.
                 </p>
               </div>
               <p className="st-pieni mt-4">
-                Linkki vie lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Jos varaat linkin kautta, LaplandStays saa kiinteän provision ilman lisäkustannuksia sinulle.
+                Linkki vie lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Jos varaat linkin kautta, LaplandStays saa provision, eikä se maksa sinulle mitään.
               </p>
               <div className="st-kohdat-linkit">
                 <a href={mokkiHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', 'iglu_mokki_lappi', mokkiHref)} className="ev-nappi">Selaa Lapin mökkejä<Nuoli suunta="ulos" /></a>

@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Bouleaux chargés de neige devant un ciel doré d'hiver à Saariselkä, en Laponie finlandaise, des épicéas en contrebas",
     "intro": "LaplandStays est le guide d'hébergement que nous aurions aimé avoir quand des amis nous demandaient où loger en Laponie.",
     "missionEyebrow": "Pourquoi ce site existe",
-    "missionH2": "Un guide honnête sur où dormir en Laponie",
+    "missionH2": "Un guide pour savoir où dormir en Laponie",
     "missionP1": "LaplandStays est un petit guide qui nomme les lieux dont il parle. Nous n'affichons aucun prix à la nuit, car un prix écrit sur une page est périmé au bout d'une semaine. En revanche, nous vous disons quels établissements se remplissent des mois à l'avance.",
     "missionP2": "Nous sommes un guide, pas un service de réservation. Quand vous passez chez un partenaire de réservation, le contrat est conclu avec lui, et c'est lui qui gère la réservation et le paiement. Nous touchons une commission sur les réservations faites via nos liens. Elle n'augmente pas votre prix et ne décide pas de ce que nous recommandons.",
     "opEyebrow": "Opérateur",

@@ -22,7 +22,7 @@ const copy: Copy = {
       },
       {
         title: 'Oikea takka',
-        body: 'Puut ovat valmiina takan vieressä. Sinä sytytät tulen, ja ilta on pelastettu.',
+        body: 'Puut ovat valmiina takan vieressä. Sinun tarvitsee vain sytyttää tuli.',
         lookForIn: 'Design-mökit ja rantamökit. Varaussivulla lukee yleensä takka tai tulisija.',
         exampleNames: ['Design-erämaakohteet', 'Wilderness Hotel Muotka'],
       },
@@ -34,7 +34,7 @@ const copy: Copy = {
       },
       {
         title: 'Ulkopalju',
-        body: 'Vesi on 40-asteista, ulkona on parikymmentä astetta pakkasta ja revontulet näkyvät pään yläpuolella. Kysy varatessasi, lämmitetäänkö palju valmiiksi ennen saapumista.',
+        body: 'Vesi on noin 40-asteista, vaikka ulkona olisi parikymmentä astetta pakkasta. Selkeänä iltana paljusta voi nähdä revontulia. Kysy varatessasi, lämmitetäänkö palju valmiiksi ennen saapumista.',
         lookForIn: 'Monet rinneasunnot ja rantamökit sekä osa erämaahotelleista. Etsi varaussivulta sanaa palju.',
         exampleNames: ['Levin rinneasunnot', 'Apukka Resort'],
       },

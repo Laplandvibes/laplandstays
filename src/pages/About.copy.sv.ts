@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Snötyngda björkar mot en gyllene vinterhimmel i Saariselkä i finska Lappland, med granar nedanför",
     "intro": "LaplandStays är boendeguiden vi själva saknade när vänner frågade var man ska bo i Lappland.",
     "missionEyebrow": "Varför den finns",
-    "missionH2": "En ärlig guide till var du sover i Lappland",
+    "missionH2": "En guide till var du sover i Lappland",
     "missionP1": "LaplandStays är en liten guide som nämner boendena vid namn. Vi skriver inga nattpriser, eftersom ett pris på en sida är gammalt efter en vecka. Däremot berättar vi vilka ställen som blir fullbokade flera månader i förväg.",
     "missionP2": "Vi är en guide, inte en bokningstjänst. När du går vidare till en bokningspartner ingår du avtalet med den, och den sköter bokningen och betalningen. Vi får provision på bokningar som görs via våra länkar. Den höjer inte ditt pris och avgör inte vad vi rekommenderar.",
     "opEyebrow": "Operatör",

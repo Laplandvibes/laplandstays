@@ -51,7 +51,7 @@ const fi: IceHotelsCopy = {
     facts: [
       'Auki 25.12.2026–4.4.2027 joka päivä kello 10–22.',
       'Kylä rakennetaan lumesta ja luonnonjäästä joka vuosi alusta asti, ja ensimmäinen rakennettiin vuonna 2001. Talven 2026–27 teemana on Ice Age, jääkaudesta kertova elokuvasarja.',
-      'Yöpyä voi vain yhdessä kahden hengen luksussviitissä. Se myydään pakettina, johon kuuluvat opastettu kierros, illallinen Jääravintolassa, kota saunoineen ja porealtaineen sekä aamiainen lämpimässä ravintolassa. Sviitti varataan sähköpostilla suoraan SnowVillagesta, ja sen esittelysivu kertoo yhä talvesta 2025–26.',
+      'Yöpyä voi vain yhdessä kahden hengen lumisviitissä. Se myydään pakettina, johon kuuluvat opastettu kierros, illallinen Jääravintolassa, kota saunoineen ja porealtaineen sekä aamiainen lämpimässä ravintolassa. Sviitti varataan sähköpostilla suoraan SnowVillagesta, ja sen esittelysivu kertoo yhä talvesta 2025–26.',
       'Leviltä ja Ylläkseltä kulkee bussi päivittäin aukioloaikoina.',
     ],
   },

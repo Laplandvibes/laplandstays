@@ -22,7 +22,7 @@ import { sido } from './osat/apu'
  * CTA below still gives the visitor somewhere to go — never an empty rectangle.
  */
 const L: Record<Lang, { heading: string; blurb: string; cta: string }> = {
-  'en':    { heading: 'Things to do near your stay', blurb: 'Husky safaris, aurora hunts and snowmobile tours, book top-rated Lapland experiences from trusted local operators.', cta: 'Browse activities' },
+  'en':    { heading: 'Things to do near your stay', blurb: 'Husky safaris, aurora trips and snowmobile tours from local companies.', cta: 'Browse activities' },
   'fi':    { heading: 'Tekemistä majoituksesi lähellä', blurb: 'Huskysafarit, revontuliretket ja moottorikelkkasafarit paikallisilta yrityksiltä.', cta: 'Selaa aktiviteetteja' },
   'de':    { heading: 'Aktivitäten in der Nähe Ihrer Unterkunft', blurb: 'Husky-Safaris, Polarlichtjagden und Schneemobiltouren. Buchen Sie top bewertete Lappland-Erlebnisse bei zuverlässigen lokalen Anbietern.', cta: 'Aktivitäten entdecken' },
   'ja':    { heading: '宿泊先周辺のアクティビティ', blurb: 'ハスキーサファリ、オーロラ鑑賞、スノーモービルツアーなど、ラップランドの人気体験を信頼できる現地事業者から予約できます。', cta: 'アクティビティを見る' },

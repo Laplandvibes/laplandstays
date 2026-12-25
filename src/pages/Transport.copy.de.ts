@@ -27,7 +27,7 @@ const copy: PageCopy = {
     railBullets: [
       'Eigenes Abteil ab 59 €, der Preis gilt für das ganze Abteil',
       'Autotransport verfügbar: In Rovaniemi oder Kolari fahren Sie Ihren eigenen Wagen vom Zug',
-      'Der Endbahnhof Kolari liegt 35 km von Ylläs entfernt (besseres Tor zu den westlichen Fjälls als Rovaniemi)',
+      'Der Endbahnhof Kolari liegt 40 km von Äkäslompolo entfernt und damit näher an den westlichen Fjälls als Rovaniemi',
       'Speisewagen mit Abendessen und Frühstück',
     ],
     railBulletStrong: ['Eigenes Abteil ab 59 €', 'Autotransport', 'Der Endbahnhof Kolari', 'Speisewagen'],
@@ -74,7 +74,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Ganzjährig Helsinki, im Winter auch London, Paris, Barcelona und Madrid', busPrice: '8 € · 15 min', taxiPrice: 'Etwa 35–42 €' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Ganzjährig Helsinki, im Winter auch London, Paris, Amsterdam, Frankfurt und Zürich', busPrice: '13 € nach Levi · 22–26 € nach Ylläs', taxiPrice: 'Etwa 55–90 € nach Levi · 100–120 € nach Ylläsjärvi · 140–150 € nach Äkäslompolo' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Ganzjährig Helsinki, im Winter auch London, Paris, Frankfurt, München, Wien und Zürich', busPrice: '15 € nach Saariselkä · 19 € nach Kakslauttanen · nach Inari nur mit vorgebuchtem Transfer', taxiPrice: 'Etwa 80–90 € nach Saariselkä · 130–140 € nach Inari' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (25 km) · Inari (50 km)', routes: 'Ganzjährig Helsinki, im Winter auch London, Paris, Frankfurt, München, Wien und Zürich', busPrice: '15 € nach Saariselkä · 19 € nach Kakslauttanen · nach Inari nur mit vorgebuchtem Transfer', taxiPrice: 'Etwa 80–90 € nach Saariselkä · 130–140 € nach Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) und die Fjälls im äußersten Nordwesten', routes: 'Im Winter Charterflüge, keine Linienflüge', busPrice: 'Nur vorgebuchter Transfer', taxiPrice: 'Preis bei der Buchung erfragen' },
     ],
   },

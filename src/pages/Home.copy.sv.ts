@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Var bor man bäst i Lappland för att se norrsken?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ju längre norrut du åker, desto oftare syns norrskenet. I Saariselkä och Inari förekommer det omkring 200 nätter om året, och du ser det när himlen är klar. Mörkast är det utanför byarna, till exempel på Kakslauttanen, Muotka och Star Arctic nära Saariselkä eller i Nellim vid Inarisjön."
+          "text": "Ju längre norrut du åker, desto oftare syns norrskenet. På Saariselkäs breddgrad syns det ungefär varannan klar natt. Mörkast är det utanför byarna, till exempel på Kakslauttanen, Muotka och Star Arctic nära Saariselkä eller i Nellim vid Inarisjön."
         }
       },
       {

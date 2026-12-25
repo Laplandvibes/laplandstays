@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Snow-laden birch trees against a golden winter sky in Saariselkä, Finnish Lapland, spruces below",
     "intro": "LaplandStays is the accommodation guide we wished we had when friends asked where to stay in Lapland.",
     "missionEyebrow": "Why this exists",
-    "missionH2": "One honest guide to where to sleep in Lapland",
+    "missionH2": "A guide to where to sleep in Lapland",
     "missionP1": "LaplandStays is a small guide that names the places it writes about. We print no nightly rates, because a rate typed into a page is out of date a week later. What we do tell you is which places fill up months ahead.",
     "missionP2": "We are a guide, not a booking service. When you move on to a booking partner, your contract is with them, and they handle the reservation and the payment. We earn a commission on bookings made through our links. It does not raise your price, and it does not decide what we recommend.",
     "opEyebrow": "Operator",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Places by name",
-        "body": "We always use a place's own name, such as Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka or Arctic TreeHouse Hotel. You never have to guess which five-star property we mean."
+        "body": "We always use a place's own name, such as Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka or Arctic TreeHouse Hotel. You know straight away which place we mean."
       },
       {
         "title": "Prices from the booking service",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "The small things that matter",
-        "body": "The airport bus costs €13 from Kittilä, €15 from Ivalo and €8 from Rovaniemi. We also tell you where you can ski to your door, which lakes open to the north and which months fill up first."
+        "body": "The airport bus costs €13 from Kittilä to Levi, €15 from Ivalo to Saariselkä and €8 from Rovaniemi airport to the centre. We also tell you where you can ski to your door and which months fill up first."
       }
     ],
     "ctaH2": "Ready when you are",

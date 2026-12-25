@@ -14,10 +14,10 @@ Ylläsjärvi is on the south side of the fell and Äkäslompolo on the north. Th
   ],
   highlights: [
     { title: "Finland's longest downhill runs", body: 'The 3 km run drops from the treeless top through the forest to the valley. Levi’s longest slope is 2.5 km and Ruka’s 1.3 km.' },
-    { title: '330 km of cross-country tracks', body: 'Groomed classic and skating tracks thread the national park and connect Ylläsjärvi, Äkäslompolo and Pallas.' },
+    { title: '330 km of cross-country tracks', body: 'Tracks for classic and skating run through the national park and link Ylläsjärvi, Äkäslompolo and Pallas.' },
     { title: 'Pallas-Yllästunturi National Park', body: "Finland’s third-largest national park, with bare fells and old forest." },
-    { title: 'Silent forest cabins', body: 'Cabins here are spread out in the forest. The distance to the neighbours varies, so check it on the cabin’s map.' },
-    { title: 'Äkäslompolo aurora shore', body: 'The lake opens to the north and the village lights stay behind you, so the northern lights show well from the ice.' },
+    { title: 'Cabins in a quiet forest', body: 'Cabins here are spread out in the forest. The distance to the neighbours varies, so check it on the cabin’s map.' },
+    { title: 'Northern lights from the ice of Lake Äkäslompolo', body: 'The lake opens to the north and the village lights stay behind you, so the northern lights show well from the ice.' },
     { title: 'Summer fell hiking', body: 'The hiking trail between Ylläs and Pallas is about 70 km long. It climbs three fells and crosses wide forests in between. In July it is light all night, and in September you see the autumn colours and the northern lights.' },
   ],
   whenToGo: `December to March is full winter. There is plenty of snow, and the northern lights show on clear nights.
@@ -25,29 +25,29 @@ In early April it is still winter, but with spring sunshine. The days are long, 
 September brings the autumn colours. From early summer to mid-July the sun does not set, and you can hike on the fells through the night.`,
   howToGet: `Fly into Kittilä (KTT). From the airport it is about 35 minutes to Ylläsjärvi and about 50 minutes to Äkäslompolo.
 Rovaniemi airport (RVN) also works, about 175 km or two and a half hours by car.
-Kolari railway station is 40 minutes away. The night train from Helsinki also takes your car.`,
+Kolari railway station is about half an hour away by car. You can also take your car on the night train from Helsinki.`,
   stayTypes: [
-    'Log cabins on the forest slopes of the fell, 4–8 guests, wood-burning sauna, fireplace, often with hot tub.',
-    'Lakeside villas on Äkäslompolo and Kesänkijärvi, private shore, ice-swim hole in winter.',
+    'Log cabins at the foot of the fell for 4–8 guests. A wood-fired sauna, a fireplace and often a hot tub.',
+    'Villas on the shores of Äkäslompolo and Kesänkijärvi. A private shore, and an ice hole in winter.',
     'Cabins and apartments next to the ski centre on the Ylläsjärvi side, with smaller crowds than Levi. From both villages the slopes are about 4 km away.',
-    'Architect-designed wilderness lodges on the edge of the national park. Quiet, without giving up comfort.',
+    'Architect-designed lodges on the edge of the national park. It is quiet outside, and inside you have every comfort.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'A bigger village with more restaurants, 50 minutes away by car.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Gateway to the wilds of Urho Kekkonen National Park further north.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Further north, on the edge of Urho Kekkonen National Park.' },
     { name: 'Rovaniemi', href: '/destinations/rovaniemi', blurb: 'The regional capital and Santa Claus Village.' },
   ],
   anchorProperties: [
-    { name: 'Lapland Hotels Saaga', propertyQuery: 'Lapland Hotels Saaga', sid: 'destination_yllas_saaga', note: 'Spa hotel in Ylläsjärvi on the south side, pool area and the gondola 300 m away.' },
+    { name: 'Lapland Hotels Saaga', propertyQuery: 'Lapland Hotels Saaga', sid: 'destination_yllas_saaga', note: 'A spa hotel in Ylläsjärvi, on the side of the southern slopes. The gondola is 300 m away.' },
     { name: 'Lapland Hotels Ylläskaltio', propertyQuery: 'Lapland Hotels Ylläskaltio', sid: 'destination_yllas_yllaskaltio', note: 'In Äkäslompolo village. Every room has its own sauna, and the restaurant looks out on the fells. The slopes are 4.5 km away.' },
     { name: 'Hotel Ylläshumina', propertyQuery: 'Hotel Ylläshumina', sid: 'destination_yllas_yllashumina', note: 'Family-run since 1945 on the north shore of Lake Äkäslompolo, looking across to the village and fells.' },
     { name: 'Harriniva (Muonio)', propertyQuery: 'Harriniva', sid: 'destination_yllas_harriniva', note: 'In Muonio, 58 km or just under an hour by car from Äkäslompolo. Husky safaris and cabins by the river.' },
-    { name: 'All Ylläs accommodation', href: HOTEL_SEARCH_FOR('en').yllas, sid: 'destination_yllas_all_search', note: 'Browse Ylläs cabins and chalets on Sembo or Trip.com.' },
+    { name: 'All Ylläs accommodation', href: HOTEL_SEARCH_FOR('en').yllas, sid: 'destination_yllas_all_search', note: 'Browse all Ylläs hotels and cabins on Sembo or Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'From Kittilä Airport (KTT)', detail: 'The same airport as for Levi. Äkäslompolo is 50 km away, about 50 minutes, and Ylläsjärvi 35 km, about 35 minutes.' },
-    { mode: 'bus', label: 'KTT airport bus to Ylläs', detail: '€22–26 one-way · 50 min · meets winter flights.' },
-    { mode: 'train', label: 'Overnight train to Kolari', detail: 'VR sells whole cabins on the night train, from €59. From Kolari it is 35 km to Ylläs by bus or taxi.' },
+    { mode: 'bus', label: 'KTT airport bus to Ylläs', detail: '€22–26 one way, about 50 minutes. In winter the bus leaves to match the flights.' },
+    { mode: 'train', label: 'Overnight train to Kolari', detail: 'You can book your own cabin on VR\'s night train, from €59. From Kolari it is 40 km to Äkäslompolo, and you can get there by bus or taxi.' },
     { mode: 'car', label: 'Taxi from KTT', detail: 'About €100–120 to Ylläsjärvi and €140–150 to Äkäslompolo. The price is the same for one to four people.' },
   ],
   carRental: {
@@ -57,10 +57,10 @@ Kolari railway station is 40 minutes away. The night train from Helsinki also ta
     blurb: '50 min to Äkäslompolo · 35 min to Ylläsjärvi',
   },
   dayPlan: [
-    { day: '01', title: 'Land · cabin · sauna', body: 'KTT or Kolari arrival, transfer to Äkäslompolo or Ylläsjärvi. Light dinner at the cabin, sauna, stretch from the flight. No agenda.' },
-    { day: '02', title: 'Cross-country ski day', body: "There are 330 km of cross-country tracks. Ski the track around Aakenustunturi fell, or take the gondola up Yllästunturi for downhill. Pack a thermos." },
-    { day: '03', title: 'National park hike + reindeer', body: "In the morning, snowshoe into Pallas-Yllästunturi National Park. In the afternoon, visit a reindeer farm. In the evening, look for the northern lights from the north side of the cabin." },
-    { day: '04', title: 'Slow morning · departure', body: 'Last sauna, breakfast, transfer back. If you come in Easter week, stay a day longer and ski in the spring sun.' },
+    { day: '01', title: 'Arrival and sauna', body: 'A transfer from Kittilä or Kolari to Äkäslompolo or Ylläsjärvi. A light dinner at the cabin and a sauna. You do not need any other plans.' },
+    { day: '02', title: 'A day on the tracks or the slopes', body: "There are 330 km of cross-country tracks. Ski the track around Aakenustunturi fell, or take the gondola up Yllästunturi for downhill. Pack a thermos." },
+    { day: '03', title: 'National park and reindeer', body: "In the morning, snowshoe into Pallas-Yllästunturi National Park. In the afternoon, visit a reindeer farm. In the evening, look for the northern lights from the north side of the cabin." },
+    { day: '04', title: 'A slow morning and home', body: 'A last sauna, breakfast and the transfer back. At Easter it is worth staying a day longer to ski in the spring sun.' },
   ],
   heroH1: 'Ylläs Accommodation',
   seoTitle: 'Ylläs Accommodation. Log Cabins & Chalets',
@@ -91,12 +91,12 @@ Huhtikuun alku on kevättalvea. Päivät ovat pitkiä, hanget kirkkaita ja rinte
 Syyskuussa näet ruskan. Alkukesästä heinäkuun puoliväliin aurinko ei laske, ja tuntureilla voi vaeltaa läpi yön.`,
   howToGet: `Lennä Kittilään (KTT). Kentältä on Ylläsjärvelle noin 35 minuuttia ja Äkäslompoloon noin 50 minuuttia.
 Myös Rovaniemen kenttä (RVN) käy, ajomatka on noin 175 km eli kaksi ja puoli tuntia.
-Kolarin juna-asemalta on 40 minuutin matka. Helsingistä tulevaan yöjunaan voi ottaa mukaan myös auton.`,
+Kolarin juna-asemalta on noin puolen tunnin ajomatka. Helsingistä tulevaan yöjunaan voi ottaa mukaan myös auton.`,
   stayTypes: [
     'Hirsimökit tunturin juurella 4–8 hengelle. Puusauna, takka ja usein palju.',
     'Huvilat Äkäslompolon ja Kesänkijärven rannalla. Oma ranta ja talvella avanto.',
     'Mökkejä ja huoneistoja hiihtokeskuksen vieressä Ylläsjärven puolella. Väkeä on vähemmän kuin Levillä. Kylistä rinteille on noin 4 km.',
-    'Arkkitehtien suunnittelemat erämaakohteet kansallispuiston reunalla. Hiljaisuutta mukavuuksista tinkimättä.',
+    'Arkkitehtien suunnittelemat erämaakohteet kansallispuiston reunalla. Ympärillä on hiljaista, ja sisällä on kaikki mukavuudet.',
   ],
   siblings: [
     { name: 'Levi', href: '/destinations/levi', blurb: 'Isompi kylä ja enemmän ravintoloita, 50 minuutin ajomatkan päässä.' },
@@ -113,7 +113,7 @@ Kolarin juna-asemalta on 40 minuutin matka. Helsingistä tulevaan yöjunaan voi 
   transport: [
     { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Sama kenttä kuin Levillä. Äkäslompoloon on 50 km eli noin 50 minuuttia ja Ylläsjärvelle 35 km eli noin 35 minuuttia.' },
     { mode: 'bus', label: 'Lentokenttäbussi Ylläkselle', detail: '22–26 € suuntaansa, noin 50 minuuttia. Talvella bussi lähtee lentojen mukaan.' },
-    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR myy yöjunaan kokonaisia hyttejä, hinta alkaen 59 €. Kolarista Ylläkselle on 35 km, ja perille pääsee bussilla tai taksilla.' },
+    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n yöjunasta voi varata oman hytin, ja se maksaa alkaen 59 €. Kolarista on Äkäslompoloon 40 km, ja perille pääsee bussilla tai taksilla.' },
     { mode: 'car', label: 'Taksi Kittilän kentältä', detail: 'Noin 100–120 € Ylläsjärvelle ja 140–150 € Äkäslompoloon. Hinta on sama 1–4 hengelle.' },
   ],
   carRental: {
@@ -157,7 +157,7 @@ Anfang April herrscht Frühlingswinter. Die Tage sind lang, der Schnee strahlt h
 Im September kommen die Herbstfarben. Vom Frühsommer bis Mitte Juli geht die Sonne nicht unter, und Sie können die ganze Nacht auf den Fjälls wandern.`,
   howToGet: `Fliegen Sie nach Kittilä (KTT). Vom Flughafen sind es etwa 35 Minuten nach Ylläsjärvi und etwa 50 Minuten nach Äkäslompolo.
 Auch der Flughafen Rovaniemi (RVN) ist möglich. Von dort sind es mit dem Auto rund 175 km oder zweieinhalb Stunden.
-Der Bahnhof Kolari ist 40 Minuten entfernt. Im Nachtzug aus Helsinki können Sie auch Ihr Auto mitnehmen.`,
+Vom Bahnhof Kolari ist es etwa eine halbe Stunde mit dem Auto. Im Nachtzug aus Helsinki können Sie auch Ihr Auto mitnehmen.`,
   stayTypes: [
     'Blockhütten an den bewaldeten Fjäll-Hängen, 4–8 Gäste, holzbeheizte Sauna, Kamin, oft mit Whirlpool.',
     'See-Villen am Äkäslompolo und am Kesänkijärvi, privates Ufer, Eisloch im Winter.',
@@ -179,7 +179,7 @@ Der Bahnhof Kolari ist 40 Minuten entfernt. Im Nachtzug aus Helsinki können Sie
   transport: [
     { mode: 'plane', label: 'Ab Flughafen Kittilä (KTT)', detail: 'Derselbe Flughafen wie für Levi. Nach Äkäslompolo sind es 50 km, etwa 50 Minuten, und nach Ylläsjärvi 35 km, etwa 35 Minuten.' },
     { mode: 'bus', label: 'KTT-Flughafenbus nach Ylläs', detail: '22–26 € einfach · 50 min · zu Winterflügen.' },
-    { mode: 'train', label: 'Nachtzug nach Kolari', detail: 'VR verkauft im Nachtzug ganze Abteile, ab 59 €. Von Kolari nach Ylläs sind es 35 km, mit dem Bus oder dem Taxi.' },
+    { mode: 'train', label: 'Nachtzug nach Kolari', detail: 'VR verkauft im Nachtzug ganze Abteile, ab 59 €. Von Kolari nach Äkäslompolo sind es 40 km, mit dem Bus oder dem Taxi.' },
     { mode: 'car', label: 'Taxi ab KTT', detail: 'Etwa 100–120 € nach Ylläsjärvi und 140–150 € nach Äkäslompolo. Der Preis ist für eine bis vier Personen gleich.' },
   ],
   carRental: {
@@ -223,7 +223,7 @@ const ko: DestinationBody = {
 9월에는 단풍이 듭니다. 초여름부터 7월 중순까지는 해가 지지 않아 밤새 산을 걸을 수 있습니다.`,
   howToGet: `키틸래(KTT)로 가는 항공편을 이용하세요. 공항에서 윌래스야르비까지는 약 35분, 애캐슬롬폴로까지는 약 50분입니다.
 로바니에미 공항(RVN)을 이용해도 됩니다. 거리는 약 175km이고 차로 2시간 반 걸립니다.
-콜라리 기차역까지는 40분입니다. 헬싱키발 야간열차에는 자동차도 실을 수 있습니다.`,
+콜라리 기차역에서는 차로 약 30분입니다. 헬싱키발 야간열차에는 자동차도 실을 수 있습니다.`,
   stayTypes: [
     '산비탈 숲속의 통나무 캐빈. 4–8인용, 장작 사우나, 벽난로, 핫텁이 있는 곳도 많습니다.',
     '애캐슬롬폴로와 Kesänkijärvi 호숫가 빌라. 전용 호반, 겨울철 얼음 입수 구멍 포함.',
@@ -245,7 +245,7 @@ const ko: DestinationBody = {
   transport: [
     { mode: 'plane', label: '키틸래 공항(KTT)에서', detail: '레비와 같은 공항을 이용합니다. 애캐슬롬폴로까지는 50km로 약 50분, 윌래스야르비까지는 35km로 약 35분 걸립니다.' },
     { mode: 'bus', label: 'KTT 공항버스(윌래스행)', detail: '편도 22–26€ · 50분 · 겨울 항공편에 맞춰 운행.' },
-    { mode: 'train', label: '콜라리행 야간열차', detail: 'VR은 야간열차 객실을 한 칸 단위로 판매하며, 요금은 59€부터입니다. 콜라리에서 윌래스까지는 35km이고, 버스나 택시로 갈 수 있습니다.' },
+    { mode: 'train', label: '콜라리행 야간열차', detail: 'VR은 야간열차 객실을 한 칸 단위로 판매하며, 요금은 59€부터입니다. 콜라리에서 애캐슬롬폴로까지는 40km이고, 버스나 택시로 갈 수 있습니다.' },
     { mode: 'car', label: 'KTT 택시', detail: '윌래스야르비까지 약 100–120€, 애캐슬롬폴로까지 약 140–150€입니다. 한 명부터 네 명까지 요금이 같습니다.' },
   ],
   carRental: {
@@ -289,7 +289,7 @@ Début avril, l'hiver prend des airs de printemps. Les journées sont longues, l
 Septembre apporte les couleurs d'automne. Du début de l'été à la mi-juillet, le soleil ne se couche pas et vous pouvez randonner sur les fjälls toute la nuit.`,
   howToGet: `Prenez l'avion pour Kittilä (KTT). De l'aéroport, comptez environ 35 minutes jusqu'à Ylläsjärvi et environ 50 minutes jusqu'à Äkäslompolo.
 L'aéroport de Rovaniemi (RVN) convient aussi. Il est à environ 175 km, soit deux heures et demie de route.
-La gare de Kolari est à 40 minutes. Le train de nuit depuis Helsinki transporte aussi votre voiture.`,
+La gare de Kolari est à environ une demi-heure en voiture. Le train de nuit depuis Helsinki transporte aussi votre voiture.`,
   stayTypes: [
     'Chalets en rondins sur les pentes boisées du fjäll, 4 à 8 voyageurs, sauna au bois, cheminée, souvent bain nordique.',
     'Villas au bord des lacs Äkäslompolo et Kesänkijärvi, rive privée, trou pour la baignade glacée en hiver.',
@@ -311,7 +311,7 @@ La gare de Kolari est à 40 minutes. Le train de nuit depuis Helsinki transporte
   transport: [
     { mode: 'plane', label: "Depuis l'aéroport de Kittilä (KTT)", detail: 'Le même aéroport que pour Levi. Äkäslompolo est à 50 km, soit environ 50 minutes, et Ylläsjärvi à 35 km, soit environ 35 minutes.' },
     { mode: 'bus', label: 'Bus aéroport KTT vers Ylläs', detail: '22 à 26 € l\'aller · 50 min · en correspondance avec les vols d\'hiver.' },
-    { mode: 'train', label: 'Train de nuit pour Kolari', detail: 'Dans le train de nuit, VR vend des cabines entières à partir de 59 €. De Kolari, il reste 35 km jusqu\'à Ylläs, en bus ou en taxi.' },
+    { mode: 'train', label: 'Train de nuit pour Kolari', detail: 'Dans le train de nuit, VR vend des cabines entières à partir de 59 €. De Kolari, il reste 40 km jusqu\'à Äkäslompolo, en bus ou en taxi.' },
     { mode: 'car', label: 'Taxi depuis KTT', detail: 'Environ 100 à 120 € jusqu\'à Ylläsjärvi et 140 à 150 € jusqu\'à Äkäslompolo. Le prix est le même pour une à quatre personnes.' },
   ],
   carRental: {
@@ -355,7 +355,7 @@ A inizio aprile l'inverno sa già di primavera. Le giornate sono lunghe, la neve
 Settembre porta i colori dell'autunno. Da inizio estate a metà luglio il sole non tramonta, e sui fjäll si può camminare tutta la notte.`,
   howToGet: `Si vola su Kittilä (KTT). Dall'aeroporto ci vogliono circa 35 minuti per Ylläsjärvi e circa 50 minuti per Äkäslompolo.
 Va bene anche l'aeroporto di Rovaniemi (RVN), a circa 175 km, cioè due ore e mezza d'auto.
-La stazione ferroviaria di Kolari è a 40 minuti. Il treno notturno da Helsinki trasporta anche l'auto.`,
+La stazione ferroviaria di Kolari è a circa mezz'ora d'auto. Il treno notturno da Helsinki trasporta anche l'auto.`,
   stayTypes: [
     'Chalet in tronchi sui versanti boschivi del fjäll, 4–8 ospiti, sauna a legna, camino, spesso vasca esterna.',
     'Ville sui laghi Äkäslompolo e Kesänkijärvi, riva privata, foro nel ghiaccio per il bagno invernale.',
@@ -377,7 +377,7 @@ La stazione ferroviaria di Kolari è a 40 minuti. Il treno notturno da Helsinki 
   transport: [
     { mode: 'plane', label: 'Dall\'aeroporto di Kittilä (KTT)', detail: 'Lo stesso aeroporto di Levi. Äkäslompolo è a 50 km, circa 50 minuti, e Ylläsjärvi a 35 km, circa 35 minuti.' },
     { mode: 'bus', label: 'Bus aeroporto KTT per Ylläs', detail: '22–26 € sola andata · 50 min · in coincidenza con i voli invernali.' },
-    { mode: 'train', label: 'Treno notturno per Kolari', detail: 'VR vende cabine intere sul treno notturno, a partire da 59 €. Da Kolari a Ylläs sono 35 km, in bus o in taxi.' },
+    { mode: 'train', label: 'Treno notturno per Kolari', detail: 'VR vende cabine intere sul treno notturno, a partire da 59 €. Da Kolari ad Äkäslompolo sono 40 km, in bus o in taxi.' },
     { mode: 'car', label: 'Taxi da KTT', detail: 'Circa 100–120 € per Ylläsjärvi e 140–150 € per Äkäslompolo. Il prezzo è lo stesso da una a quattro persone.' },
   ],
   carRental: {
@@ -421,7 +421,7 @@ Begin april gaat de winter over in de lente. De dagen zijn lang, de sneeuw schit
 September brengt de herfstkleuren. Van het begin van de zomer tot half juli gaat de zon niet onder en kunt u de hele nacht door op de fjälls wandelen.`,
   howToGet: `Vlieg naar Kittilä (KTT). Vanaf de luchthaven is het ongeveer 35 minuten naar Ylläsjärvi en ongeveer 50 minuten naar Äkäslompolo.
 Ook de luchthaven van Rovaniemi (RVN) is een mogelijkheid, op ongeveer 175 km of tweeënhalf uur rijden.
-Het station van Kolari ligt op 40 minuten. De nachttrein vanuit Helsinki neemt ook uw auto mee.`,
+Het station van Kolari ligt op ongeveer een half uur rijden. De nachttrein vanuit Helsinki neemt ook uw auto mee.`,
   stayTypes: [
     'Blokhutten op de beboste hellingen van de fjäll, 4–8 gasten, houtgestookte sauna, open haard, vaak een hottub.',
     'Villa\'s aan de meren Äkäslompolo en Kesänkijärvi, privé-oever, ijswak in de winter.',
@@ -443,7 +443,7 @@ Het station van Kolari ligt op 40 minuten. De nachttrein vanuit Helsinki neemt o
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Dezelfde luchthaven als voor Levi. Äkäslompolo ligt op 50 km, ongeveer 50 minuten, en Ylläsjärvi op 35 km, ongeveer 35 minuten.' },
     { mode: 'bus', label: 'KTT-luchthavenbus naar Ylläs', detail: '€ 22–26 enkele reis · 50 min · sluit aan op de wintervluchten.' },
-    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'In de nachttrein verkoopt VR hele slaapcabines vanaf € 59. Vanaf Kolari is het 35 km naar Ylläs, met de bus of een taxi.' },
+    { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'In de nachttrein verkoopt VR hele slaapcabines vanaf € 59. Vanaf Kolari is het 40 km naar Äkäslompolo, met de bus of een taxi.' },
     { mode: 'car', label: 'Taxi vanaf KTT', detail: 'Ongeveer € 100–120 naar Ylläsjärvi en € 140–150 naar Äkäslompolo. De prijs is hetzelfde voor één tot vier personen.' },
   ],
   carRental: {
@@ -487,7 +487,7 @@ const ja: DestinationBody = {
 9月にはルスカの紅葉が見られます。初夏から7月中旬までは太陽が沈まず、夜通しフェルを歩くこともできます。`,
   howToGet: `空路ならキッティラ（KTT）へ。空港からユッラスヤルヴィまでは約35分、アカスロンポロまでは約50分です。
 ロヴァニエミ空港（RVN）も利用できます。車で約175km、2時間半の道のりです。
-鉄道の駅はコラリにあり、40分の距離です。ヘルシンキからの夜行列車には、車も載せられます。`,
+鉄道の駅はコラリにあり、車で約30分です。ヘルシンキからの夜行列車には、車も載せられます。`,
   stayTypes: [
     '山の森のログキャビン。4〜8名、薪サウナ、暖炉、ホットタブ付きが多くあります。',
     'アカスロンポロ湖とケサンキ湖のほとりに建つヴィラ。専用の湖岸があり、冬はアイススイミングも。',
@@ -509,7 +509,7 @@ const ja: DestinationBody = {
   transport: [
     { mode: 'plane', label: 'キッティラ空港（KTT）から', detail: 'レヴィと同じ空港です。アカスロンポロまでは50km、約50分。ユッラスヤルヴィまでは35km、約35分です。' },
     { mode: 'bus', label: 'KTT空港バス（ユッラス行き）', detail: '片道22〜26ユーロ・50分・冬季便に接続します。' },
-    { mode: 'train', label: 'コラリ行き夜行列車', detail: 'フィンランド国鉄（VR）の夜行列車は個室単位の販売で、59ユーロからです。コラリからユッラスまでは35kmで、バスかタクシーで行けます。' },
+    { mode: 'train', label: 'コラリ行き夜行列車', detail: 'フィンランド国鉄（VR）の夜行列車は個室単位の販売で、59ユーロからです。コラリからアカスロンポロまでは40kmで、バスかタクシーで行けます。' },
     { mode: 'car', label: 'KTTからタクシー', detail: 'ユッラスヤルヴィまで約100〜120ユーロ、アカスロンポロまで約140〜150ユーロ。1〜4人なら料金は同じです。' },
   ],
   carRental: {
@@ -553,7 +553,7 @@ A principios de abril el invierno ya huele a primavera. Los días son largos, la
 Septiembre trae los colores del otoño. Desde principios del verano hasta mediados de julio el sol no se pone, y se puede caminar por los fjäll durante toda la noche.`,
   howToGet: `Vuele a Kittilä (KTT). Desde el aeropuerto se tardan unos 35 minutos en llegar a Ylläsjärvi y unos 50 minutos a Äkäslompolo.
 También sirve el aeropuerto de Rovaniemi (RVN), a unos 175 km, es decir, dos horas y media en coche.
-La estación de tren de Kolari está a 40 minutos. El tren nocturno desde Helsinki también lleva su coche.`,
+La estación de tren de Kolari está a una media hora en coche. El tren nocturno desde Helsinki también lleva su coche.`,
   stayTypes: [
     'Cabañas de troncos en las laderas boscosas del fjäll, 4–8 huéspedes, sauna de leña, chimenea y a menudo jacuzzi.',
     'Villas junto a los lagos Äkäslompolo y Kesänkijärvi, orilla privada y, en invierno, agujero en el hielo para bañarse.',
@@ -575,7 +575,7 @@ La estación de tren de Kolari está a 40 minutos. El tren nocturno desde Helsin
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Kittilä (KTT)', detail: 'El mismo aeropuerto que para Levi. Ylläsjärvi está a 35 km, unos 35 minutos, y Äkäslompolo a 50 km, unos 50 minutos.' },
     { mode: 'bus', label: 'Autobús de KTT a Ylläs', detail: '22–26 € ida · 50 min · enlaza con vuelos de invierno.' },
-    { mode: 'train', label: 'Tren nocturno a Kolari', detail: 'VR vende cabinas enteras en el tren nocturno, desde 59 €. De Kolari a Ylläs hay 35 km, en autobús o en taxi.' },
+    { mode: 'train', label: 'Tren nocturno a Kolari', detail: 'VR vende cabinas enteras en el tren nocturno, desde 59 €. De Kolari a Äkäslompolo hay 40 km, en autobús o en taxi.' },
     { mode: 'car', label: 'Taxi desde KTT', detail: 'Unos 100–120 € a Ylläsjärvi y 140–150 € a Äkäslompolo. El precio es el mismo de una a cuatro personas.' },
   ],
   carRental: {
@@ -619,7 +619,7 @@ O início de abril é um inverno com cara de primavera. Os dias são longos, a n
 Setembro traz as cores do outono. Do começo do verão a meados de julho o sol não se põe, e você pode caminhar pelos fjäll a noite toda.`,
   howToGet: `Voe até Kittilä (KTT). Do aeroporto, são cerca de 35 minutos até Ylläsjärvi e cerca de 50 minutos até Äkäslompolo.
 O aeroporto de Rovaniemi (RVN) também serve. São cerca de 175 km, ou duas horas e meia de carro.
-A estação ferroviária de Kolari fica a 40 minutos. O trem noturno de Helsinque também leva o seu carro.`,
+A estação ferroviária de Kolari fica a cerca de meia hora de carro. O trem noturno de Helsinque também leva o seu carro.`,
   stayTypes: [
     'Cabanas de tronco nas encostas florestadas do fjäll, 4–8 hóspedes, sauna a lenha, lareira, frequentemente com banheira externa.',
     'Villas à beira dos lagos Äkäslompolo e Kesänkijärvi, margem privativa e, no inverno, buraco no gelo para banho.',
@@ -641,7 +641,7 @@ A estação ferroviária de Kolari fica a 40 minutos. O trem noturno de Helsinqu
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Kittilä (KTT)', detail: 'O mesmo aeroporto de Levi. Äkäslompolo fica a 50 km, cerca de 50 minutos, e Ylläsjärvi, a 35 km, cerca de 35 minutos.' },
     { mode: 'bus', label: 'Ônibus do aeroporto KTT para Ylläs', detail: '€ 22–26 só ida · 50 min · em conexão com os voos de inverno.' },
-    { mode: 'train', label: 'Trem noturno para Kolari', detail: 'A VR vende cabines inteiras no trem noturno, a partir de € 59. De Kolari são 35 km até Ylläs, de ônibus ou táxi.' },
+    { mode: 'train', label: 'Trem noturno para Kolari', detail: 'A VR vende cabines inteiras no trem noturno, a partir de € 59. De Kolari são 40 km até Äkäslompolo, de ônibus ou táxi.' },
     { mode: 'car', label: 'Táxi a partir de KTT', detail: 'Cerca de € 100–120 até Ylläsjärvi e € 140–150 até Äkäslompolo. O preço é o mesmo de uma a quatro pessoas.' },
   ],
   carRental: {
@@ -685,7 +685,7 @@ const zhCN: DestinationBody = {
 9月可以看到ruska秋色。從初夏到7月中旬太陽不落，整夜都能在山上健行。`,
   howToGet: `搭機前往基蒂萊（KTT）。從機場到於拉斯耶爾維約35分鐘，到阿卡斯隆波洛約50分鐘。
 羅瓦涅米機場（RVN）也可以考慮，開車約175公里，需要兩個半小時。
-科拉里火車站在40分鐘車程外。從赫爾辛基出發的夜車也能託運汽車。`,
+科拉里火車站距離約半小時車程。從赫爾辛基出發的夜車也能託運汽車。`,
   stayTypes: [
     '山間林坡上的原木小屋，可住4–8人，有柴燒桑拿與壁爐，常配熱水浴缸。',
     '阿卡斯隆波洛與Kesänkijärvi湖畔的別墅，有私人湖岸，冬季可在冰洞游泳。',
@@ -707,7 +707,7 @@ const zhCN: DestinationBody = {
   transport: [
     { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '與萊維共用同一座機場。到阿卡斯隆波洛50公里，約50分鐘。到於拉斯耶爾維35公里，約35分鐘。' },
     { mode: 'bus', label: '至於拉斯的KTT機場巴士', detail: '單程22–26歐元 · 50分鐘 · 銜接冬季航班。' },
-    { mode: 'train', label: '至科拉里的夜班列車', detail: '芬蘭國鐵（VR）夜車的臥鋪包廂以整間出售，59歐元起。從科拉里到於拉斯35公里，可搭巴士或計程車。' },
+    { mode: 'train', label: '至科拉里的夜班列車', detail: '芬蘭國鐵（VR）夜車的臥鋪包廂以整間出售，59歐元起。從科拉里到阿卡斯隆波洛40公里，可搭巴士或計程車。' },
     { mode: 'car', label: 'KTT計程車', detail: '到於拉斯耶爾維約100–120歐元，到阿卡斯隆波洛約140–150歐元。一至四人價格相同。' },
   ],
   carRental: {
@@ -751,7 +751,7 @@ I början av april är det vårvinter. Dagarna är långa, snön lyser vit och b
 I september kommer höstfärgerna. Från försommaren till mitten av juli går solen inte ner, och du kan vandra på fjället hela natten.`,
   howToGet: `Flyg till Kittilä (KTT). Från flygplatsen är det ungefär 35 minuter till Ylläsjärvi och ungefär 50 minuter till Äkäslompolo.
 Rovaniemi flygplats (RVN) fungerar också. Därifrån är det omkring 175 km, eller två och en halv timme med bil.
-Kolari järnvägsstation ligger 40 minuter bort. På nattåget från Helsingfors kan du också ta med bilen.`,
+Kolari järnvägsstation ligger ungefär en halvtimme bort med bil. På nattåget från Helsingfors kan du också ta med bilen.`,
   stayTypes: [
     'Timmerstugor i skogssluttningarna på fjället, 4–8 gäster, vedeldad bastu, öppen spis, ofta med badtunna.',
     'Sjövillor vid Äkäslompolo och Kesänkijärvi, egen strand och isvak för vinterbad.',
@@ -773,7 +773,7 @@ Kolari järnvägsstation ligger 40 minuter bort. På nattåget från Helsingfors
   transport: [
     { mode: 'plane', label: 'Från Kittilä flygplats (KTT)', detail: 'Samma flygplats som för Levi. Till Äkäslompolo är det 50 km, ungefär 50 minuter, och till Ylläsjärvi 35 km, ungefär 35 minuter.' },
     { mode: 'bus', label: 'Flygbussen från KTT till Ylläs', detail: '22–26 € enkel resa · 50 min · möter vinterflygen.' },
-    { mode: 'train', label: 'Nattåg till Kolari', detail: 'VR säljer hela sovkupéer på nattåget, från 59 €. Från Kolari är det 35 km till Ylläs med buss eller taxi.' },
+    { mode: 'train', label: 'Nattåg till Kolari', detail: 'VR säljer hela sovkupéer på nattåget, från 59 €. Från Kolari är det 40 km till Äkäslompolo med buss eller taxi.' },
     { mode: 'car', label: 'Taxi från KTT', detail: 'Cirka 100–120 € till Ylläsjärvi och 140–150 € till Äkäslompolo. Priset är detsamma för en till fyra personer.' },
   ],
   carRental: {

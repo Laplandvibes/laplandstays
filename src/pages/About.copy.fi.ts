@@ -11,7 +11,7 @@ const copy: PageCopy = {
     "heroAlt": "Lumen peittämiä koivuja kultaisella talvitaivaalla Saariselällä Suomen Lapissa, alhaalla kuusia",
     "intro": "LaplandStays on majoitusopas, jollaista kaipasimme, kun ystävät kysyivät, missä Lapissa kannattaa yöpyä.",
     "missionEyebrow": "Miksi teemme tätä",
-    "missionH2": "Yksi rehellinen opas Lapin majoitukseen",
+    "missionH2": "Opas Lapin majoitukseen",
     "missionP1": "LaplandStays on pieni opas, joka mainitsee majoituspaikat nimeltä. Emme kirjoita sivuille yöhintoja, koska sivulle kirjoitettu hinta on viikon päästä vanha. Sen sijaan kerromme, mitkä paikat täyttyvät kuukausia etukäteen.",
     "missionP2": "Olemme opas, emme varauspalvelu. Kun siirryt varauskumppanin sivulle, teet sopimuksen sen kanssa, ja se hoitaa varauksen ja maksun. Saamme provision linkkiemme kautta tehdyistä varauksista. Se ei nosta hintaasi eikä ratkaise, mitä suosittelemme.",
     "opEyebrow": "Ylläpitäjä",
@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Paikat oikeilla nimillään",
-        "body": "Puhumme aina paikasta sen omalla nimellä, esimerkiksi Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka tai Arctic TreeHouse Hotel. Sinun ei tarvitse arvata, mitä viiden tähden kohdetta tarkoitamme."
+        "body": "Puhumme paikasta aina sen omalla nimellä, esimerkiksi Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka tai Arctic TreeHouse Hotel. Tiedät heti, mistä paikasta on kyse."
       },
       {
         "title": "Hinta varauspalvelusta",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Pienet asiat, jotka ratkaisevat",
-        "body": "Lentokenttäbussi maksaa Kittilästä 13 €, Ivalosta 15 € ja Rovaniemeltä 8 €. Kerromme myös, millä tuntureilla pääsee suksilla ovelle, mistä järven yli näkee pohjoiseen ja mitkä kuukaudet täyttyvät ensin."
+        "body": "Lentokenttäbussi maksaa Kittilästä Leville 13 €, Ivalosta Saariselälle 15 € ja Rovaniemen kentältä keskustaan 8 €. Kerromme myös, millä tuntureilla pääsee suksilla ovelle ja mitkä kuukaudet täyttyvät ensin."
       }
     ],
     "ctaH2": "Etsi oma majoituksesi",

@@ -8,20 +8,20 @@ const COPY = {
   en: {
     eyebrow: 'Why Lapland, why now',
     h2: 'A stay you will remember',
-    lead: 'Most travellers only get one shot at the Arctic. The right cabin turns it into the trip you talk about for a decade. Here is how we help you pick it.',
+    lead: 'Many people visit Lapland only once. A good place to stay makes it a trip you still talk about years later. This is how we help you choose.',
     cta: 'See available stays',
     reasons: [
       {
-        title: 'Editorially curated',
-        body: 'We leave out the forgettable properties. What is left are the cabins, villas and lodges worth the flight.',
+        title: 'Picked by our editors',
+        body: 'We write about the cabins, villas and lodges that are worth the flight. We leave the ordinary ones out.',
       },
       {
-        title: 'The right kind of room',
-        body: 'Glass cabin for the aurora, ski-in chalet for Levi, lakeside cottage for silence, matched to what the trip actually calls for.',
+        title: 'A place that suits your trip',
+        body: 'A glass cabin for the northern lights, a slope-side apartment for skiers and a lakeside cabin for peace and quiet. We tell you who each one suits.',
       },
       {
-        title: 'Booked on trusted platforms',
-        body: 'Every search opens directly with a trusted booking partner. Clear prices, free cancellation on many bookings, and the protections you already know.',
+        title: 'Book with a service you know',
+        body: 'The search opens on our booking partner\'s site. You see the price and the cancellation terms there before you pay.',
       },
     ],
   },
@@ -33,7 +33,7 @@ const COPY = {
     reasons: [
       {
         title: 'Toimituksen poiminta',
-        body: 'Unohdettavat paikat on jätetty pois. Jäljellä ovat mökit, villat ja erämaakohteet, joiden takia kannattaa lentää Lappiin.',
+        body: 'Kerromme mökeistä, villoista ja erämaakohteista, joiden takia kannattaa lentää Lappiin. Tavalliset paikat jätämme pois.',
       },
       {
         title: 'Paikka, joka sopii sinun matkaasi',

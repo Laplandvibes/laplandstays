@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Mikä on paras paikka nähdä revontulet Lapissa?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Mitä pohjoisemmas menet, sitä useammin revontulet näkyvät. Saariselällä ja Inarissa niitä esiintyy noin 200 yönä vuodessa, ja ne näkee, kun taivas on selkeä. Pimeintä on kylien ulkopuolella, esimerkiksi Kakslauttasessa, Muotkassa ja Star Arcticissa Saariselän suunnalla tai Nellimissä Inarijärven rannalla."
+          "text": "Mitä pohjoisemmas menet, sitä useammin revontulet näkyvät. Saariselän korkeudella niitä näkyy noin joka toisena selkeänä yönä. Pimeintä on kylien ulkopuolella, esimerkiksi Kakslauttasessa, Muotkassa ja Star Arcticissa Saariselän suunnalla tai Nellimissä Inarijärven rannalla."
         }
       },
       {

@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Où séjourner en Laponie pour observer les aurores boréales ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Plus vous allez vers le nord, plus les aurores boréales sont fréquentes. À Saariselkä et à Inari, il y en a environ 200 nuits par an, et vous les voyez quand le ciel est dégagé. C'est hors des villages qu'il fait le plus sombre, par exemple à Kakslauttanen, à Muotka et à Star Arctic près de Saariselkä, ou à Nellim au bord du lac Inari."
+          "text": "Plus vous allez vers le nord, plus les aurores boréales sont fréquentes. À la latitude de Saariselkä, elles apparaissent environ une nuit claire sur deux. C'est hors des villages qu'il fait le plus sombre, par exemple à Kakslauttanen, à Muotka et à Star Arctic près de Saariselkä, ou à Nellim au bord du lac Inari."
         }
       },
       {

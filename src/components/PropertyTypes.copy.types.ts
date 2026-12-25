@@ -12,30 +12,30 @@ type Widen<T> = T extends string ? string
   : T
 
 export const en = {
-    eyebrow: 'The collection',
+    eyebrow: 'Types of stay',
     h2: 'Four types of Lapland accommodation',
-    lead: 'Glass igloos, northern lights cabins, ski-in chalets or designer wilderness lodges. Pick the kind of night you came for. Current prices and availability for your dates come straight from our booking partners.',
+    lead: 'A glass igloo, a lakeside cabin, a slope-side apartment or a treehouse? Choose the kind of night you want. You see prices and free dates on our booking partner\'s site.',
     checkAvailability: 'Check availability',
     types: [
       {
         title: 'Glass Igloos & Aurora Cabins',
-        short: 'Fall asleep beneath the Northern Lights.',
-        body: 'Glass igloos at their purest: glass-roofed rooms at Kakslauttanen, Levin Iglut, Star Arctic and Aurora Village, built for travellers chasing the aurora forecast.',
+        short: 'Fall asleep under the northern lights.',
+        body: 'Glass-roofed rooms where you see the sky from bed. You find them at Kakslauttanen, Levin Iglut, Star Arctic and Aurora Village.',
       },
       {
         title: 'Lakeside Northern Lights Cabins',
-        short: 'Sauna, frozen lake, silence.',
-        body: 'Classic Lapland cabin stays: waterfront log cottages with private saunas, pine forest at the door and an open sky for the northern lights over the still water.',
+        short: 'A sauna, a frozen lake and quiet.',
+        body: 'A traditional log cabin with its own sauna and the shore right outside the door. You can see far across the lake, so there is plenty of sky.',
       },
       {
         title: 'Ski-in Chalets & Lapland Hotels',
-        short: 'Wake up on the slope.',
+        short: 'Wake up next to the slope.',
         body: 'Cabins and apartments at the Levi, Ylläs and Pyhä ski resorts. From some of them you ski straight onto the slope, and restaurants are close by.',
       },
       {
         title: 'Arctic Treehouses & Designer Lodges',
-        short: 'Quiet luxury in the wilderness.',
-        body: 'Arctic TreeHouse Hotel, Wilderness Hotel Muotka and Wilderness Hotel Nellim were designed around the landscape. Plenty of wood, big windows and forest all around.',
+        short: 'A beautiful room in the middle of the forest.',
+        body: 'Arctic TreeHouse Hotel, Muotka and Nellim were designed around the landscape. Plenty of wood, big windows and forest all around.',
       },
     ],
   }

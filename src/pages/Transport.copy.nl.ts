@@ -26,7 +26,7 @@ const copy: PageCopy = {
     railBullets: [
       'Een eigen slaapcabine vanaf € 59, en die prijs geldt voor de hele cabine',
       'Autotransport beschikbaar, rijd uw eigen auto van de trein in Rovaniemi of Kolari',
-      'Het eindpunt Kolari ligt op 35 km van Ylläs (betere toegang tot de westelijke fjälls dan Rovaniemi)',
+      'Het eindpunt Kolari ligt op 40 km van Äkäslompolo, dichter bij de westelijke fjälls dan Rovaniemi',
       'Restauratiewagen voor zowel het diner als het ontbijt',
     ],
     railBulletStrong: ['Een eigen slaapcabine vanaf € 59', 'Autotransport', 'Het eindpunt Kolari', 'Restauratiewagen'],
@@ -73,7 +73,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Helsinki het hele jaar, in de winter ook Londen, Parijs, Barcelona en Madrid', busPrice: '€ 8 · 15 min', taxiPrice: 'Ongeveer € 35–42' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Helsinki het hele jaar, in de winter ook Londen, Parijs, Amsterdam, Frankfurt en Zürich', busPrice: '€ 13 naar Levi · € 22–26 naar Ylläs', taxiPrice: 'Ongeveer € 55–90 naar Levi · € 100–120 naar Ylläsjärvi · € 140–150 naar Äkäslompolo' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsinki het hele jaar, in de winter ook Londen, Parijs, Frankfurt, München, Wenen en Zürich', busPrice: '€ 15 naar Saariselkä · € 19 naar Kakslauttanen · naar Inari alleen met vooraf geboekte transfer', taxiPrice: 'Ongeveer € 80–90 naar Saariselkä · € 130–140 naar Inari' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (25 km) · Inari (50 km)', routes: 'Helsinki het hele jaar, in de winter ook Londen, Parijs, Frankfurt, München, Wenen en Zürich', busPrice: '€ 15 naar Saariselkä · € 19 naar Kakslauttanen · naar Inari alleen met vooraf geboekte transfer', taxiPrice: 'Ongeveer € 80–90 naar Saariselkä · € 130–140 naar Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) en de fjälls van het uiterste noordwesten', routes: 'Chartervluchten in de winter, geen lijnvluchten', busPrice: 'Alleen vooraf geboekte transfer', taxiPrice: 'Vraag de prijs als u boekt' },
     ],
   },

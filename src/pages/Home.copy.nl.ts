@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Waar verblijft u het beste in Lapland voor het noorderlicht?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Hoe noordelijker u gaat, hoe vaker het noorderlicht verschijnt. In Saariselkä en Inari gebeurt dat in ongeveer 200 nachten per jaar, en u ziet het als de hemel helder is. Het donkerst is het buiten de dorpen, bijvoorbeeld bij Kakslauttanen, Muotka en Star Arctic in de buurt van Saariselkä of bij Nellim aan het Inarimeer."
+          "text": "Hoe noordelijker u gaat, hoe vaker het noorderlicht verschijnt. Op de hoogte van Saariselkä is het ongeveer elke tweede heldere nacht te zien. Het donkerst is het buiten de dorpen, bijvoorbeeld bij Kakslauttanen, Muotka en Star Arctic in de buurt van Saariselkä of bij Nellim aan het Inarimeer."
         }
       },
       {

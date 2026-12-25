@@ -9,7 +9,7 @@ import { HOTEL_SEARCH_FOR, CARS_FOR } from '../lib/affiliate'
  */
 const en: DestinationBody = {
   tagline: 'Two fell villages 25 km apart in Eastern Lapland, at either end of Pyhä-Luosto National Park, each with its own ski slopes.',
-  description: `Pyhä and Luosto are two small resort villages on road 962, 25 km apart: Pyhä in Pelkosenniemi and Luosto in Sodankylä. Between them runs a 35-kilometre chain of fells, Finland's southernmost area of great fells and the remnant of one of the world's oldest mountain ranges. It has been protected since 2005 as Pyhä-Luosto National Park, which grew out of Pyhätunturi National Park, founded in 1938.
+  description: `Pyhä and Luosto are two small resort villages on road 962, 25 km apart, Pyhä in Pelkosenniemi and Luosto in Sodankylä. Between them runs a 35-kilometre chain of fells, Finland's southernmost area of great fells and the remnant of one of the world's oldest mountain ranges. It has been protected since 2005 as Pyhä-Luosto National Park, which grew out of Pyhätunturi National Park, founded in 1938.
 
 Neither village is a large resort. Pyhä has 15 slopes and Luosto 10, each village has a handful of hotels, and the rest is apartments, log cabins and rooms with glass roofs. Rovaniemi is about 115 km from Luosto, and in winter buses run from the airport to both villages four times a day.`,
   facts: [
@@ -20,17 +20,17 @@ Neither village is a large resort. Pyhä has 15 slopes and Luosto 10, each villa
   ],
   highlights: [
     { title: 'Isokuru gorge and its waterfall', body: 'Isokuru, the largest gorge in the park, is 220 m deep. A 17-metre waterfall drops into Pyhänkasteenlampi, a clear pond 12 m deep. Swimming in the pond and going near the falls are both prohibited.' },
-    { title: 'Lampivaara Amethyst Mine', body: 'About 5 km from Luosto, this is one of the few gem mines in the world open to visitors, and everyone digs an amethyst of their own. Winter tours run from 1 November 2026 to 18 April 2027. A tour from the Ukko-Luosto car park costs €78 per adult, including the mine’s own transport: private cars are not allowed.' },
+    { title: 'Lampivaara Amethyst Mine', body: 'About 5 km from Luosto, this is one of the few gem mines in the world open to visitors, and everyone digs an amethyst of their own. Winter tours run from 1 November 2026 to 18 April 2027. A tour from the Ukko-Luosto car park costs €78 per adult, including the mine’s own transport, because private cars are not allowed.' },
     { title: 'Two ski areas on one chain of fells', body: 'Pyhä has 15 slopes, 9 lifts and a 280 m vertical drop. Luosto has 10 slopes and 4 lifts. The season runs from late November to early May in Pyhä and to early April in Luosto.' },
     { title: 'Aurora alert in Luosto', body: 'Luosto has its own aurora sensor with a free real-time alert, and a camera on top of Luosto fell streams the sky around the clock.' },
     { title: 'Old forest on Ukko-Luosto', body: 'On the south-west side of Ukko-Luosto and Lampivaara the forest has never been felled, and the trees are up to 400 years old.' },
     { title: 'The highest summits', body: 'Noitatunturi (540 m) and Ukko-Luosto (514 m) are the highest summits in the chain.' },
   ],
   whenToGo: `Both resorts open their slopes in late November. Pyhä’s season runs to early May and Luosto’s to early April.
-Statistically, the northern lights are most likely from mid-August to mid-April; Luosto’s aurora alert and fell-top camera tell you when to look up.
+Statistically, the northern lights are most likely from mid-August to mid-April. Luosto’s aurora alert and fell-top camera tell you when to look up.
 The Amethyst Mine’s winter tours run from 1 November 2026 to 18 April 2027, daily from 1 December to 28 March (closed on 24 December).`,
   howToGet: `Fly to Rovaniemi (RVN). Buses run from the airport to Luosto and on to Pyhä four times a day in winter and twice a day in summer.
-By train, take the night train from Helsinki to Kemijärvi; buses run from Kemijärvi station to Pyhä, about 47 km away.
+By train, take the night train from Helsinki to Kemijärvi. Buses run from Kemijärvi station to Pyhä, about 47 km away.
 By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from Torvinen), and Rovaniemi to Pyhä via Kemijärvi about 130 km. A bus also runs between the two villages.`,
   stayTypes: [
     'Rooms and igloos with glass roofs in both villages, for watching the sky from bed.',
@@ -47,10 +47,10 @@ By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'In the heart of Pyhä: 46 double rooms, five superior rooms and one panorama room; breakfast, sauna and gym are included.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'In the middle of Pyhä. It has 46 double rooms, five superior rooms and one panorama room. Breakfast, sauna and gym are included.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Rooms with an igloo-like glass ceiling in the centre of the ski resort, each with its own outside entrance.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Some cabins have a glass roof right above the bed; sauna, hot tub and transfers from Rovaniemi Airport.' },
-        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'On the shore of Lake Pyhäjärvi next to the national park; its Aamu Suites sleep one to four.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Some cabins have a glass roof right above the bed. There is also a sauna, a hot tub and transfers from Rovaniemi Airport.' },
+        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'On the shore of Lake Pyhäjärvi next to the national park. The Aamu Suites sleep one to four.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suites in the main lodge beside Lake Pyhäjärvi, heated with geothermal energy from the lake.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Hotel rooms and apartments in seven sizes, near the slopes and the national park.' },
       ],
@@ -58,7 +58,7 @@ By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from
     {
       title: 'Luosto',
       items: [
-        { name: 'Lapland Hotels Luostotunturi', propertyQuery: 'Lapland Hotels Luostotunturi', sid: 'destination_luosto_luostotunturi', note: 'In Luosto’s log village next to the national park: hotel rooms, apartments and log cabins, and the Amethyst Spa.' },
+        { name: 'Lapland Hotels Luostotunturi', propertyQuery: 'Lapland Hotels Luostotunturi', sid: 'destination_luosto_luostotunturi', note: 'In Luosto’s log village next to the national park. There are hotel rooms, apartments and log cabins, and the Amethyst Spa.' },
         { name: 'Santa’s Hotel Aurora & Igloos', propertyQuery: 'Santa’s Hotel Aurora & Igloos', sid: 'destination_luosto_aurora', note: 'Every hotel room has a private sauna, and each of the ten glass igloos connected to the hotel has an aurora alert.' },
       ],
     },
@@ -69,7 +69,7 @@ By car, Rovaniemi to Luosto is about 115 km (north on road 4, then road 962 from
   ],
   transport: [
     { mode: 'plane', label: 'From Rovaniemi Airport (RVN)', detail: 'Rovaniemi is about 115 km from Luosto and, via Kemijärvi, about 130 km from Pyhä.' },
-    { mode: 'bus', label: 'Bus to Luosto and Pyhä', detail: 'From Rovaniemi airport, railway station and bus station: four departures a day in winter, two in summer.' },
+    { mode: 'bus', label: 'Bus to Luosto and Pyhä', detail: 'From Rovaniemi airport, railway station and bus station, four departures a day in winter, two in summer.' },
     { mode: 'train', label: 'Night train to Kemijärvi', detail: 'From Helsinki. Buses run from Kemijärvi station to Pyhä, about 47 km.' },
     { mode: 'car', label: 'Between the villages', detail: '25 km on road 962, and a bus runs between Pyhä and Luosto.' },
   ],

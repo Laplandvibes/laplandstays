@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Dove soggiornare in Lapponia per vedere l'aurora boreale?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Più si va a nord, più spesso appare l'aurora. A Saariselkä e Inari si manifesta circa 200 notti all'anno, e si vede quando il cielo è sereno. Il buio è più intenso fuori dai paesi, per esempio a Kakslauttanen, Muotka e Star Arctic, vicino a Saariselkä, o a Nellim, sul lago Inari."
+          "text": "Più si va a nord, più spesso appare l'aurora. Alla latitudine di Saariselkä appare all'incirca in una notte serena su due. Il buio è più intenso fuori dai paesi, per esempio a Kakslauttanen, Muotka e Star Arctic, vicino a Saariselkä, o a Nellim, sul lago Inari."
         }
       },
       {

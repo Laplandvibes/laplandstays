@@ -217,7 +217,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Kuvat ja tiedot Lomarenkaan tuotesyötteestä. Hinnan ja vapaat viikot näet Lomarenkaan sivuilla, joilla varaus myös tehdään.',
   distance: 'noin {km} km {from}',
   distanceUnder1: 'alle 1 km {from}',
-  distanceNote: 'Etäisyys mitataan linnuntietä mökin sijainnista (Lomarenkaan mökkisivun mukaan) lähimpään kylään, kaupungin keskustaan tai hiihtokeskukseen ja pyöristetään kokonaisiin kilometreihin. Tietä pitkin matka on pidempi.',
+  distanceNote: 'Etäisyys mitataan linnuntietä. Mökin sijainti on Lomarenkaan mökkisivulta, ja matka lasketaan siitä lähimpään kylään, kaupungin keskustaan tai hiihtokeskukseen ja pyöristetään kokonaisiin kilometreihin. Tietä pitkin matka on pidempi.',
   otherAreasH2: 'Mökit muilla paikkakunnilla',
   destinationLink: 'Alueen hotellit, iglut ja opas',
   breadcrumbHome: 'Etusivu',

@@ -26,7 +26,7 @@ const copy: PageCopy = {
     railBullets: [
       'Cabine privativa a partir de € 59, e o preço vale para a cabine inteira',
       'Transporte de carro disponível, desembarque seu próprio carro em Rovaniemi ou Kolari',
-      'A estação final de Kolari fica a 35 km de Ylläs (melhor acesso aos fjäll do oeste do que Rovaniemi)',
+      'A estação final de Kolari fica a 40 km de Äkäslompolo, mais perto dos fjäll do oeste do que Rovaniemi',
       'Vagão-restaurante serve jantar e café da manhã',
     ],
     railBulletStrong: ['Cabine privativa a partir de € 59', 'Transporte de carro', 'A estação final de Kolari', 'Vagão-restaurante'],
@@ -73,7 +73,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Barcelona e Madri', busPrice: '€ 8 · 15 min', taxiPrice: 'Cerca de € 35–42' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Amsterdã, Frankfurt e Zurique', busPrice: '€ 13 para Levi · € 22–26 para Ylläs', taxiPrice: 'Cerca de € 55–90 para Levi · € 100–120 para Ylläsjärvi · € 140–150 para Äkäslompolo' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Frankfurt, Munique, Viena e Zurique', busPrice: '€ 15 para Saariselkä · € 19 para Kakslauttanen · para Inari, só com traslado reservado antes', taxiPrice: 'Cerca de € 80–90 para Saariselkä · € 130–140 para Inari' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (25 km) · Inari (50 km)', routes: 'Helsinque o ano todo, no inverno também Londres, Paris, Frankfurt, Munique, Viena e Zurique', busPrice: '€ 15 para Saariselkä · € 19 para Kakslauttanen · para Inari, só com traslado reservado antes', taxiPrice: 'Cerca de € 80–90 para Saariselkä · € 130–140 para Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) e os fjäll do extremo noroeste', routes: 'Voos charter no inverno, sem voos regulares', busPrice: 'Apenas transfer reservado com antecedência', taxiPrice: 'Pergunte o preço ao reservar' },
     ],
   },

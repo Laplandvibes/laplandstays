@@ -32,25 +32,25 @@ const en: GlassIgloosCopy = {
   typesEyebrow: 'Know the types first',
   typesH2: 'What counts as a glass igloo',
   typesIntro:
-    'Three different things are sold as an “igloo” in Lapland. Most of the difference in comfort comes from the type and the size of the unit: a small igloo for two or three guests, or a family cabin.',
+    'Three different things are sold as an “igloo” in Lapland. Most of the difference in comfort comes from the type and size of the room. It can be a small igloo for two or three or a family cabin.',
   typeCards: [
     {
       title: 'Free-standing glass igloo',
       tagline: 'A small dome or cabin, roof all glass',
       body: 'A heated unit standing on its own in the snow, with glass over the bed and often down the walls. Kakslauttanen Arctic Resort in Saariselkä and Golden Crown Levin Iglut near Levi are this type. You see the sky without getting up.',
-      forWho: 'Best for: couples on an aurora trip and anyone who wants photos from bed.',
+      forWho: 'Best for couples on an aurora trip and anyone who wants photos from bed.',
     },
     {
       title: 'Glass-roof cabin or room',
       tagline: 'A cabin or hotel room with a glass roof',
       body: 'A standard cabin or hotel room with part of the roof made of glass. Wilderness Hotels call theirs Aurora Cabins and give them a heated glass roof, and Star Arctic Hotel on Kaunispää fell has a three-panel glass roof above the bed. Usually less of the room is glass, which can make warmth, darkness and privacy easier to manage.',
-      forWho: 'Best for: travellers who put comfort first, and longer stays.',
+      forWho: 'Best for travellers who put comfort first, and longer stays.',
     },
     {
       title: 'Snow igloo (snow hotel)',
       tagline: 'A similar name, a different product',
       body: 'A room built of snow and ice, rebuilt every winter, where the temperature stays between 0 and −5 °C. The snow hotel at Arctic SnowHotel & Glass Igloos near Rovaniemi opens on 15 December each year, provides sleeping bags made for extreme cold, and does not recommend an overnight stay for children under 5. A glass igloo is a warm room with a view of the sky; here the cold night is the experience.',
-      forWho: 'Best for: one night of adventure. For most people, one night is enough.',
+      forWho: 'Best for one night of adventure. For most people, one night is enough.',
     },
   ],
   typesNote: [
@@ -61,7 +61,7 @@ const en: GlassIgloosCopy = {
     '.',
   ],
   kidsNote:
-    'With children, the snow hotel is the one to check: Arctic SnowHotel does not recommend a night in its snow rooms for children under 5. Glass igloos are heated rooms, but age rules and whether a child can share a bed differ by resort, so ask when you book.',
+    'With children, check the snow hotel first. Arctic SnowHotel does not recommend a night in its snow rooms for children under 5. Glass igloos are heated rooms, but age rules and whether a child can share a bed differ by resort, so ask when you book.',
 
   seasonEyebrow: 'The season starts with darkness, not snow',
   seasonH2: 'Glass igloo season',
@@ -80,7 +80,7 @@ const en: GlassIgloosCopy = {
       name: 'Kakslauttanen Arctic Resort',
       area: 'Saariselkä, 10 km south of the village',
       airport: 'Ivalo (IVL), 35 km, about 30 min',
-      feature: 'Glass igloos for up to 3 or 5 guests, and kelo-glass igloos: a log chalet joined to a glass igloo',
+      feature: 'Glass igloos for up to 3 or 5 guests, and kelo-glass igloos, where a log chalet is joined to a glass igloo',
     },
     starArctic: {
       name: 'Star Arctic Hotel',
@@ -140,7 +140,7 @@ const en: GlassIgloosCopy = {
       name: 'Northern Lights Ranch',
       area: 'Köngäs, 15 km from Levi',
       airport: 'Kittilä (KTT), 30 km',
-      feature: 'Sky View Cabins: igloo-style cabins with a heated glass roof, in six styles',
+      feature: 'Sky View Cabins, igloo-style cabins with a heated glass roof, in six styles',
     },
   },
   tableNote:
@@ -163,7 +163,7 @@ const en: GlassIgloosCopy = {
         },
         {
           name: 'Santa’s Igloos Arctic Circle',
-          body: 'In Santa Claus Village, 5 km from the airport: 71 glass igloos with a heated glass ceiling.',
+          body: 'In Santa Claus Village, 5 km from the airport. It has 71 glass igloos with a heated glass ceiling.',
         },
       ],
       outro:
@@ -175,7 +175,7 @@ const en: GlassIgloosCopy = {
       eyebrow: 'If dark skies come first',
       title: 'Go north to Saariselkä, Ivalo and Inari',
       intro:
-        'Ivalo airport (IVL) is 28 km from Saariselkä and 11 km from Ivalo centre. Inari is further north: Wilderness Hotels quote about 45 minutes from the airport to their Inari and Nellim hotels. This site’s month-by-month daylight figures are for Rovaniemi (66.5° N), and winter in Saariselkä and Inari is darker still. If the aurora is the main reason for the trip, that is the reason to go north.',
+        'Ivalo airport (IVL) is 25 km from Saariselkä and 11 km from Ivalo centre. Inari is further north: Wilderness Hotels quote about 45 minutes from the airport to their Inari and Nellim hotels. This site’s month-by-month daylight figures are for Rovaniemi (66.5° N), and winter in Saariselkä and Inari is darker still. If the aurora is the main reason for the trip, that is the reason to go north.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -212,7 +212,7 @@ const en: GlassIgloosCopy = {
       properties: [
         {
           name: 'Golden Crown Levin Iglut',
-          body: 'Glass igloos 10 km from Levi village, 340 m above sea level, 15 minutes from Kittilä airport. Three room classes: Superior, Prime Superior and Suite. The 2026–27 igloo season runs from 1 September to 13 April; in September and October the resort is open Tuesday to Saturday only.',
+          body: 'Glass igloos 10 km from Levi village, 340 m above sea level, 15 minutes from Kittilä airport. There are three room classes, Superior, Prime Superior and Suite. The 2026–27 igloo season runs from 1 September to 13 April. In September and October the resort is open Tuesday to Saturday only.',
         },
         {
           name: 'Northern Lights Ranch',
@@ -220,7 +220,7 @@ const en: GlassIgloosCopy = {
         },
       ],
       outro:
-        'An igloo night is a treat more than a base for the week, so it rarely makes sense to spend every night in one. Stay in the village or in a chalet near the slopes, and add one or two igloo nights at the end: skiing by day, the last night under glass.',
+        'An igloo night is a treat more than a base for the week, so it rarely makes sense to spend every night in one. Stay in the village or in a chalet near the slopes, and add one or two igloo nights at the end.',
       ctaLabel: 'Search stays in Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Levi guide' }],
     },
@@ -232,22 +232,22 @@ const en: GlassIgloosCopy = {
   questions: [
     {
       title: 'How many nights do you have?',
-      body: 'With three nights or fewer, start with Rovaniemi: the transfers are the shortest, so less of the trip is spent travelling. With four nights or more, flying to Ivalo and going north to Saariselkä or Inari becomes realistic.',
+      body: 'With three nights or fewer, start with Rovaniemi. The transfers are the shortest, so less of the trip is spent travelling. With four nights or more, flying to Ivalo and going north to Saariselkä or Inari becomes realistic.',
     },
     {
       title: 'Is the trip about the aurora or about skiing?',
-      body: 'If the aurora comes first, go north: winter in Saariselkä and Inari is darker than in Rovaniemi. If skiing comes first, choose Levi. If you want both, combine a ski week in Levi with a night or two at Golden Crown Levin Iglut, or go north in March when the days are longer.',
+      body: 'If the aurora comes first, go north. Winter in Saariselkä and Inari is darker than in Rovaniemi. If skiing comes first, choose Levi. If you want both, combine a ski week in Levi with a night or two at Golden Crown Levin Iglut, or go north in March when the days are longer.',
     },
     {
       title: 'Where should the budget go?',
-      body: 'The same money buys a different trip depending on how you spend it: every night in a cheaper igloo, or ordinary rooms plus one night in a better one. Compare the total including meals and transfers, not the nightly rate. Kakslauttanen, for example, sells a winter rate with breakfast and dinner included, so check what each rate covers.',
+      body: 'The same money buys a different trip depending on how you spend it. You can sleep every night in a cheaper igloo, or take ordinary rooms plus one night in a better one. Compare the total including meals and transfers, not the nightly rate. Kakslauttanen, for example, sells a winter rate with breakfast and dinner included, so check what each rate covers.',
     },
   ],
 
   cabinCombo: {
     eyebrow: 'A simple plan',
     h2: 'One or two igloo nights, and a cabin for the rest of the week',
-    body: 'An igloo night works better as a treat than as a base for a whole week. One way to plan Lapland is one or two nights in an igloo and the rest of the week in a rental cabin in the same area: the whole group fits, and you can have your own sauna and kitchen for the week. This site lists the cabins for each area with the distance to the nearest village.',
+    body: 'An igloo night works better as a treat than as a base for a whole week. You can spend one or two nights in an igloo and the rest of the week in a rental cabin in the same area. The whole group fits, and you can have your own sauna and kitchen for the week. This site lists the cabins for each area with the distance to the nearest village.',
     linkLabel: 'Lapland cabins by area',
   },
 
@@ -258,7 +258,7 @@ const en: GlassIgloosCopy = {
       'The igloo resorts on this page are served by three airports: Rovaniemi (RVN), Kittilä (KTT) for Levi and Ivalo (IVL) for Saariselkä and Inari. Rovaniemi has flights from Helsinki all year. In winter all three airports also get direct flights from several European cities, and the routes change from year to year, so check your own departure airport.',
     ],
     [
-      'Transfer times to each resort are in the area sections above. For reference, RVN is 10 km from Rovaniemi centre, KTT 15 km from Levi and IVL 28 km from Saariselkä.',
+      'Transfer times to each resort are in the area sections above. For reference, RVN is 10 km from Rovaniemi centre, KTT 15 km from Levi and IVL 25 km from Saariselkä.',
     ],
     [
       'Without flying, VR’s night train runs from Helsinki to Rovaniemi and can carry your car. Saariselkä is another three to four hours from Rovaniemi by bus, so for the northern resorts a flight to Ivalo is quicker. Some resorts sell airport transfers, either in a package or as an extra; the other options are in the ',
@@ -270,7 +270,7 @@ const en: GlassIgloosCopy = {
   itinerariesEyebrow: 'Planning',
   itinerariesH2: 'Where to put the igloo nights in your trip',
   itinerariesIntro:
-    'Put the igloo nights in the second half of the trip, for two reasons: on the first evening you are tired from travelling and less likely to stay up for the aurora, and later nights are a back-up if the first ones are cloudy.',
+    'Put the igloo nights in the second half of the trip, for two reasons. On the first evening you are tired from travelling and less likely to stay up for the aurora, and later nights are a back-up if the first ones are cloudy.',
   itineraries: [
     {
       title: '3 nights in Rovaniemi',
@@ -307,12 +307,12 @@ const en: GlassIgloosCopy = {
     },
   ],
   inclusionsNote:
-    'We do not put these three in a fixed table on purpose: they change with each rate plan, and a fixed table would go out of date before the resorts’ own pages do. Always confirm on the resort’s booking page.',
+    'We do not put these three in a fixed table on purpose. They change with each rate plan, and a fixed table would go out of date before the resorts’ own pages do. Always confirm on the resort’s booking page.',
 
   bookingEyebrow: 'Timing',
   bookingH2: 'When to book a glass igloo',
   bookingIntro:
-    'There is no fixed rule for how early you have to book, but the popular weeks go first. Levin Iglut says that many guests book months, sometimes a year, ahead, and that Christmas and New Year are the most popular.',
+    'There is no fixed rule for how early you have to book, but the popular weeks go first. Levin Iglut says that many guests book months, sometimes a year, ahead, and that demand is especially high at Christmas and New Year.',
   bookingRows: [
     { period: 'Christmas week', body: 'One of the two most popular times. Book as early as you can.' },
     { period: 'New Year', body: 'The other most popular time. If your dates can move, compare the weeks before and after.' },
@@ -326,14 +326,14 @@ const en: GlassIgloosCopy = {
     '. If your December dates are already full, look at March. The evenings are still dark, and the days are longer.',
   ],
 
-  cloudyEyebrow: 'Honestly',
+  cloudyEyebrow: 'Three ways to prepare',
   cloudyH2: 'What if it is cloudy?',
   cloudyIntro:
     'You only see the aurora on a clear night, and a glass igloo cannot sell you the weather. No resort includes the aurora in its price. There are three practical things you can do.',
   cloudy: [
     {
       title: 'Book more than one night',
-      body: 'One night is a gamble; two or three improve your odds. Put the igloo nights late in the trip and they give you another chance if the earlier nights were cloudy.',
+      body: 'One night may be cloudy, and two or three give you a better chance. Put the igloo nights late in the trip and they give you another chance if the earlier nights were cloudy.',
     },
     {
       title: 'Use an aurora alert',
@@ -341,7 +341,7 @@ const en: GlassIgloosCopy = {
     },
     {
       title: 'Plan the cloudy evening in advance',
-      body: 'A sauna, dinner at the resort, a walk outside: one plan that works under cloud keeps the night from feeling wasted.',
+      body: 'A sauna, dinner at the resort, a walk outside. One plan that works under cloud keeps the night from feeling wasted.',
     },
   ],
   cloudyOutro: [
@@ -356,7 +356,7 @@ const en: GlassIgloosCopy = {
   ctaPrimary: 'When to go',
   ctaSecondary: 'Accommodation types',
   checkedNote:
-    'Resort details checked on each resort’s own website on 18 October 2026. Seasons, rooms and what a rate includes change: confirm on the resort’s website and booking page.',
+    'Resort details checked on each resort’s own website on 18 October 2026. Seasons, rooms and what a rate includes change. Confirm on the resort’s website and booking page.',
 }
 
 export default en

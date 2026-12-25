@@ -30,7 +30,7 @@ const copy: PageCopy = {
     bulletStrong: ['Tag und Nacht sind fast gleich lang.', 'Der Schnee ist am tiefsten.', 'Am aktivsten sind Polarlichter', 'Die Preise sinken'],
     catch: 'Die Osterwoche ist voll mit finnischen Urlaubern. Sie liegt je nach Jahr im März oder April, prüfen Sie also zuerst den Termin. Finnische Schulen haben in den Kalenderwochen 8–10 Winterferien. Auch diese Wochen sollten Sie meiden, wenn Sie Ruhe suchen.',
     ctaH2: 'Monat wählen, Reisedaten festlegen',
-    ctaLead: 'Bei Levin Iglut buchen viele Gäste Monate, manchmal ein Jahr im Voraus. Am beliebtesten sind Weihnachten und Neujahr. Je früher Sie sich entscheiden, desto größer ist die Auswahl.',
+    ctaLead: 'Bei Levin Iglut buchen viele Gäste Monate, manchmal ein Jahr im Voraus. Besonders gefragt sind Weihnachten und Neujahr. Je früher Sie sich entscheiden, desto größer ist die Auswahl.',
     ctaPrimary: 'Preise in Lappland ansehen',
     ctaSecondary: 'Unterkunftsarten durchsuchen',
     months: [

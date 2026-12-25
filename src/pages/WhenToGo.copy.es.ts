@@ -29,7 +29,7 @@ const copy: PageCopy = {
     bulletStrong: ['El día y la noche duran casi lo mismo.', 'La nieve alcanza su mayor espesor.', 'Las auroras son más activas', 'Los precios bajan'],
     catch: 'La Semana Santa se llena de turistas finlandeses. Cae en marzo o en abril según el año, así que mire antes las fechas. Los colegios finlandeses tienen las vacaciones de invierno en las semanas 8–10 del año. Si quiere tranquilidad, evítelas también.',
     ctaH2: 'Elija el mes, cierre las fechas',
-    ctaLead: 'Muchos huéspedes reservan Levin Iglut con meses de antelación, a veces un año antes. Navidad y Año Nuevo son las fechas más solicitadas. Cuanto antes decida, más tendrá para elegir.',
+    ctaLead: 'Muchos huéspedes reservan Levin Iglut con meses de antelación, a veces un año antes. La demanda es especialmente alta en Navidad y Año Nuevo. Cuanto antes decida, más tendrá para elegir.',
     ctaPrimary: 'Ver precios en Laponia',
     ctaSecondary: 'Ver tipos de alojamiento',
     months: [

@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Qual é o melhor lugar para se hospedar na Lapônia e ver a aurora boreal?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Quanto mais ao norte você for, mais vezes a aurora aparece. Em Saariselkä e Inari ela ocorre em cerca de 200 noites por ano, e você a vê quando o céu está limpo. Os lugares mais escuros ficam fora das vilas, por exemplo o Kakslauttanen, o Muotka e o Star Arctic, perto de Saariselkä, ou o Nellim, às margens do Lago Inari."
+          "text": "Quanto mais ao norte você for, mais vezes a aurora aparece. Na latitude de Saariselkä ela aparece em cerca de uma a cada duas noites de céu limpo. Os lugares mais escuros ficam fora das vilas, por exemplo o Kakslauttanen, o Muotka e o Star Arctic, perto de Saariselkä, ou o Nellim, às margens do Lago Inari."
         }
       },
       {

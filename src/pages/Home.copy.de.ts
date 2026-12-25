@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "Wo übernachtet man in Lappland am besten, um Polarlichter zu sehen?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Je weiter nördlich Sie reisen, desto häufiger zeigen sich Polarlichter. In Saariselkä und Inari treten sie in rund 200 Nächten im Jahr auf, und Sie sehen sie, wenn der Himmel klar ist. Am dunkelsten ist es außerhalb der Dörfer, zum Beispiel bei Kakslauttanen, Muotka und Star Arctic in der Nähe von Saariselkä oder in Nellim am Inarisee."
+          "text": "Je weiter nördlich Sie reisen, desto häufiger zeigen sich Polarlichter. Auf der Höhe von Saariselkä zeigen sie sich etwa in jeder zweiten klaren Nacht. Am dunkelsten ist es außerhalb der Dörfer, zum Beispiel bei Kakslauttanen, Muotka und Star Arctic in der Nähe von Saariselkä oder in Nellim am Inarisee."
         }
       },
       {

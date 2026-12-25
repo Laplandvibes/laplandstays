@@ -56,7 +56,7 @@ const COPY: Record<Lang, Copy> = {
     body: 'Many Lomarengas cabins sit on a fellside or a lakeshore, and the shop, the ski slopes and the restaurant are a drive away. Pick the car up at the airport and return it to the same place.',
     pick: 'Pick up at the airport:',
     airports: ['Kittilä · Levi and Ylläs', 'Rovaniemi · Pyhä and Luosto', 'Ivalo · Saariselkä', 'Kuusamo · Ruka'],
-    note: 'Rental companies compared; you see the final price before you book.',
+    note: 'You compare the rental companies side by side and see the final price before you book.',
   },
   sv: {
     adLabel: 'Annons',

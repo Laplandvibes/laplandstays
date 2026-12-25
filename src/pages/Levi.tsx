@@ -3,10 +3,10 @@ import { HOTEL_SEARCH_FOR, CARS_FOR } from '../lib/affiliate'
 import { isSummerSeason } from '../lib/seasonal'
 
 const en: DestinationBody = {
-  tagline: 'One of the biggest ski resorts in Finland, with restaurants, safaris and aurora cabins a short drive from the lifts.',
-  description: `Levi sits in Kittilä municipality, about 140 km north of the Arctic Circle. It grew from a single lift in the 1960s into one of the largest ski resorts in Finland, with 44 slopes and 28 lifts served by a compact, walkable village centre.
+  tagline: 'One of the biggest ski resorts in Finland. Restaurants and safaris are in the village, and the aurora cabins are a short drive from the slopes.',
+  description: `Levi is in the municipality of Kittilä, about 140 km north of the Arctic Circle. A single lift in the 1960s grew into one of the biggest ski resorts in Finland. There are 44 slopes and 28 lifts, and at the foot of them is a compact village where everything is within walking distance.
 
-It is an easy way into luxury Lapland travel. Kittilä airport is 15 minutes away, the FIS World Cup slalom season opens each November on Levi Black, and premium cabins are scattered through the surrounding fell landscape, close enough to the village for dinner, far enough for silence and dark-sky aurora viewing.`,
+Levi is an easy place to start a Lapland holiday. Kittilä airport is 15 minutes away, the World Cup slalom season starts on Levi Black every November, and there are cabins both at the edge of the village and behind the fell. You can walk to dinner, and a short drive takes you into the dark for the northern lights.`,
   facts: [
     { label: 'North of the Arctic Circle', value: '~140 km' },
     { label: 'Nearest airport', value: 'KTT 15 min' },
@@ -14,12 +14,12 @@ It is an easy way into luxury Lapland travel. Kittilä airport is 15 minutes awa
     { label: 'World Cup slalom', value: 'Every November' },
   ],
   highlights: [
-    { title: 'Ski-in cabins on Levitunturi', body: 'Chalets on the slopes of Levi fell give direct access to the gondola and the long blue and red runs that ring the mountain.' },
+    { title: 'Ski-in cabins on Levitunturi', body: 'You step from the apartment straight to the gondola and the long blue and red slopes that run round the fell.' },
     { title: 'A village where you do not need a car', body: 'Restaurants, cafés and shops are within walking distance of each other in the centre. Levi has more than 60 restaurants.' },
-    { title: 'All kinds of safaris', body: 'Huskies, snowmobiles, reindeer sleds, aurora photography tours and ice-hole swimming all depart from pickup points inside the village.' },
+    { title: 'Safaris leave from the village', body: 'Husky rides, snowmobiles, reindeer, northern lights trips and ice swimming all leave from pickup points inside the village.' },
     { title: 'Dark skies 15 minutes away', body: 'Drive 15 minutes out of the village and the lights stay behind you. Levin Iglut, for example, sits on a fellside about 10 km from the lights of the centre.' },
-    { title: 'Summer fell biking and midnight sun', body: 'From late May to mid-July the sun does not set. The gondola runs, and there are trails for downhill and cross-country mountain biking.' },
-    { title: 'World Cup slalom kickoff', body: 'The slalom season of the FIS Alpine Ski World Cup starts on Levi Black. Rooms are in demand during race week, so book early.' },
+    { title: 'Summer biking in the midnight sun', body: 'From late May to mid-July the sun does not set. The gondola runs, and there are trails for downhill and cross-country mountain biking.' },
+    { title: 'World Cup slalom every November', body: 'The slalom season of the FIS Alpine Ski World Cup starts on Levi Black. Rooms are in demand during race week, so book early.' },
   ],
   whenToGo: `December to March is peak season, with dark nights for the northern lights. Slopes open from October on stored snow, and husky safaris start once there is enough natural snow.
 From late August to October you see the autumn colours and the first northern lights, without the crowds.
@@ -28,28 +28,28 @@ From late May to mid-July the sun does not set, and a cabin holiday feels comple
 Levi village is 15 km from the airport. You get there by bus, taxi or rental car.
 You can also take the night train from Helsinki to Kolari, about an hour from Levi.`,
   stayTypes: [
-    'Aurora glass villas, glass-roofed bedrooms for horizon-to-horizon sky viewing, usually 2–4 guests.',
-    'Ski-in chalets on the fell, 6–10 guests, private sauna, often with outdoor hot tub and gear drying room.',
-    'Lakeside log cabins on Immeljärvi, quieter, forest setting, a few minutes’ drive from the village.',
-    'Designer apartments in the village core, walkable to restaurants, good for first-time Lapland visitors.',
+    'Glass-roofed igloos and villas where you see the northern lights from bed. Usually for 2–4 guests.',
+    'Slope-side apartments on the fell for 6–10 guests. A private sauna, often an outdoor hot tub, and a drying room for your gear.',
+    'Lakeside cabins on Immeljärvi. A quiet forest setting a few minutes by car from the village.',
+    'Apartments in the village centre. You can walk to restaurants, so they suit a first visit well.',
   ],
   siblings: [
     { name: 'Ylläs', href: '/destinations/yllas', blurb: "A quieter neighbour with Finland’s longest ski runs." },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Gateway to the wilds of Urho Kekkonen National Park.' },
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Remote lake, Sámi heritage and deep-north skies.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'On the edge of Urho Kekkonen National Park.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'A big lake, Sámi culture and a dark sky.' },
   ],
   anchorProperties: [
     { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Glass igloos on the fell. For Christmas and New Year many guests book months, sometimes a year, ahead.' },
-    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'On the slope of Levi fell: the gondola stops at the door and skiing starts in the yard.' },
-    { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Rooms and apartments in Levi, every one with its own sauna, about 500 m from the slopes.' },
-    { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Design villas in Taalovaara, Levi, with a 24/7 concierge and a private chef on request.' },
+    { name: 'Hotel Levi Panorama', propertyQuery: 'Hotel Levi Panorama', sid: 'destination_levi_panorama', note: 'On the slope of Levi fell. The gondola stops at the door, and you can start skiing from the yard.' },
+    { name: 'Lapland Hotels Sirkantähti', propertyQuery: 'Lapland Hotels Sirkantähti', sid: 'destination_levi_sirkantahti', note: 'Hotel rooms and apartments of different sizes, each with its own sauna. The slopes are about 500 m away.' },
+    { name: 'Levi Spirit', propertyQuery: 'Levi Spirit', sid: 'destination_levi_levi_spirit', note: 'Design villas in Taalovaara. The concierge is on call round the clock, and you can book a chef for your villa.' },
     { name: 'All Levi accommodation', href: HOTEL_SEARCH_FOR('en').levi, sid: 'destination_levi_all_search', note: 'Compare Levi hotels and chalets on Sembo or Trip.com.' },
   ],
   transport: [
     { mode: 'plane', label: 'From Kittilä Airport (KTT)', detail: 'Flights from Helsinki all year, in winter also direct from London, Paris, Amsterdam, Frankfurt and Zurich. Levi village is 15 km away, about 15 minutes.' },
-    { mode: 'bus', label: 'KTT airport bus', detail: '€13 one way, about 25 minutes. The bus leaves after every arriving scheduled flight.' },
+    { mode: 'bus', label: 'KTT airport bus', detail: '€13 one way, about 25 minutes. The bus runs to match the flights. Between 22:00 and 08:00 it runs only if you have ordered it in advance.' },
     { mode: 'car', label: 'Taxi or pre-booked transfer', detail: 'About €55–90 to the village, depending on the company. Ask your accommodation whether a transfer is included.' },
-    { mode: 'train', label: 'Overnight train to Kolari', detail: 'VR sells whole cabins on the night train, from €59. From Kolari it is about an hour to Levi. A beautiful way to travel in winter.' },
+    { mode: 'train', label: 'Overnight train to Kolari', detail: 'You can book your own cabin on VR\'s night train, from €59. From Kolari it is about an hour to Levi.' },
   ],
   carRental: {
     href: CARS_FOR('en').fromKittila,
@@ -58,10 +58,10 @@ You can also take the night train from Helsinki to Kolari, about an hour from Le
     blurb: '15 min to Levi village · winter tyres included',
   },
   dayPlan: [
-    { day: '01', title: 'Arrive · settle · short ski', body: 'Land at KTT mid-afternoon, transfer to village, pick up rentals at Zero Point. One easy run before sunset to test gear and legs.' },
-    { day: '02', title: 'Full ski day · evening sauna', body: 'The lifts open at 09:30. Lunch at Tuikku on top of Levi, down by 15:00 and the sauna at the cabin. Set a northern lights alert before you go to bed.' },
-    { day: '03', title: 'Husky safari + village dinner', body: 'Start with a husky safari, booked well in advance. Spend the afternoon in the village and have reindeer for dinner at Restaurant Ämmilä. On a clear night, watch for the northern lights from the top of Levi.' },
-    { day: '04', title: 'Aurora cabin night · gentle day', body: 'Drive 15 minutes to Utsuvaara and spend the last night in a glass igloo. Sauna and rest during the day, then an early flight home the next morning.' },
+    { day: '01', title: 'Arrival and a first run', body: 'Your flight lands at Kittilä in the afternoon, and the bus takes you to the village. Rent your gear at Zero Point and ski one easy slope before the evening.' },
+    { day: '02', title: 'A ski day and an evening sauna', body: 'The lifts open at 09:30. Lunch at Tuikku on top of Levi, down by 15:00 and the sauna at the cabin. Set a northern lights alert before you go to bed.' },
+    { day: '03', title: 'Husky safari and dinner in the village', body: 'Start with a husky safari, booked well in advance. Spend the afternoon in the village and have reindeer for dinner at Restaurant Ämmilä. On a clear night, watch for the northern lights from the top of Levi.' },
+    { day: '04', title: 'Last night in a glass igloo', body: 'Drive 15 minutes to Utsuvaara and spend the last night in a glass igloo. Sauna and rest during the day, then an early flight home the next morning.' },
   ],
   heroH1: 'Levi Accommodation',
   seoTitle: 'Levi Accommodation. Hotels, Cabins & Igloos',
@@ -101,8 +101,8 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
   ],
   siblings: [
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Rauhallisempi naapuri, jossa on Suomen pisimmät rinteet.' },
-    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Portti Urho Kekkosen kansallispuiston erämaahan.' },
-    { name: 'Inari', href: '/destinations/inari', blurb: 'Iso järvi, saamelaiskulttuuri ja pohjoisen taivas.' },
+    { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Urho Kekkosen kansallispuiston reunalla.' },
+    { name: 'Inari', href: '/destinations/inari', blurb: 'Iso järvi, saamelaiskulttuuri ja pimeä taivas.' },
   ],
   anchorProperties: [
     { name: 'Levin Iglut', propertyQuery: 'Levin Iglut', sid: 'destination_levi_levin_iglut', note: 'Lasi-iglut tunturilla. Jouluksi ja uudeksivuodeksi moni varaa kuukausia, joskus vuotta etukäteen.' },
@@ -113,9 +113,9 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
   ],
   transport: [
     { mode: 'plane', label: 'Kittilän lentokentältä (KTT)', detail: 'Helsingistä lennetään ympäri vuoden, talvella suoraan myös Lontoosta, Pariisista, Amsterdamista, Frankfurtista ja Zürichistä. Kentältä Levin kylään on 15 km eli noin 15 minuuttia.' },
-    { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € suuntaansa, noin 25 minuuttia. Bussi lähtee jokaisen saapuvan reittilennon jälkeen.' },
+    { mode: 'bus', label: 'Lentokenttäbussi Kittilästä', detail: '13 € suuntaansa, noin 25 minuuttia. Bussi kulkee lentojen mukaan. Kello 22–08 se ajetaan vain, jos olet tilannut sen etukäteen.' },
     { mode: 'car', label: 'Taksi tai esivarattu kuljetus', detail: 'Noin 55–90 € kylälle yhtiöstä riippuen. Kysy majoituksestasi, kuuluuko kuljetus hintaan.' },
-    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR myy yöjunaan kokonaisia hyttejä, hinta alkaen 59 €. Kolarista on noin tunnin matka Leville. Kaunis tapa matkustaa talvella.' },
+    { mode: 'train', label: 'Yöjuna Kolariin', detail: 'VR:n yöjunasta voi varata oman hytin, ja se maksaa alkaen 59 €. Kolarista on noin tunnin matka Leville.' },
   ],
   carRental: {
     href: CARS_FOR('fi').fromKittila,
@@ -179,7 +179,7 @@ Sie können auch den Nachtzug von Helsinki nach Kolari nehmen. Von dort ist es e
   ],
   transport: [
     { mode: 'plane', label: 'Ab Flughafen Kittilä (KTT)', detail: 'Flüge ab Helsinki das ganze Jahr, im Winter auch direkt aus London, Paris, Amsterdam, Frankfurt und Zürich. Bis ins Dorf Levi sind es 15 km, etwa 15 Minuten.' },
-    { mode: 'bus', label: 'KTT-Flughafenbus', detail: '13 € für die einfache Fahrt, etwa 25 Minuten. Der Bus fährt nach jedem ankommenden Linienflug ab.' },
+    { mode: 'bus', label: 'KTT-Flughafenbus', detail: '13 € für die einfache Fahrt, etwa 25 Minuten. Der Bus fährt passend zu den Flügen. Zwischen 22 und 8 Uhr fährt er nur, wenn Sie ihn vorher bestellt haben.' },
     { mode: 'car', label: 'Taxi oder vorgebuchter Transfer', detail: 'Etwa 55–90 € bis ins Dorf, je nach Anbieter. Fragen Sie in Ihrer Unterkunft nach, ob ein Transfer inbegriffen ist.' },
     { mode: 'train', label: 'Nachtzug nach Kolari', detail: 'VR verkauft im Nachtzug ganze Abteile, ab 59 €. Von Kolari ist es etwa eine Stunde bis Levi. Eine schöne Art, im Winter zu reisen.' },
   ],
@@ -245,7 +245,7 @@ const ko: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '키틸래 공항(KTT)에서', detail: '헬싱키 노선은 연중 운항하고, 겨울에는 런던, 파리, 암스테르담, 프랑크푸르트, 취리히에서도 직항편이 있습니다. 레비 마을까지는 15km로 약 15분 걸립니다.' },
-    { mode: 'bus', label: 'KTT 공항버스', detail: '편도 13€, 약 25분 걸립니다. 버스는 정기 항공편이 도착할 때마다 출발합니다.' },
+    { mode: 'bus', label: 'KTT 공항버스', detail: '편도 13€, 약 25분 걸립니다. 버스는 항공편 시간에 맞춰 운행합니다. 밤 10시부터 아침 8시까지는 미리 예약한 경우에만 운행합니다.' },
     { mode: 'car', label: '택시 또는 사전 예약 트랜스퍼', detail: '마을까지 업체에 따라 약 55–90€입니다. 숙소 요금에 트랜스퍼가 포함되는지 문의하세요.' },
     { mode: 'train', label: '콜라리행 야간열차', detail: 'VR은 야간열차 객실을 한 칸 단위로 판매하며, 요금은 59€부터입니다. 콜라리에서 레비까지는 약 1시간 걸립니다. 겨울에 타기 좋은 아름다운 여정입니다.' },
   ],
@@ -311,7 +311,7 @@ Vous pouvez aussi prendre le train de nuit d'Helsinki à Kolari, à environ une 
   ],
   transport: [
     { mode: 'plane', label: "Depuis l'aéroport de Kittilä (KTT)", detail: 'Vols depuis Helsinki toute l\'année et, en hiver, aussi des vols directs depuis Londres, Paris, Amsterdam, Francfort et Zurich. Le village de Levi est à 15 km, soit environ 15 minutes.' },
-    { mode: 'bus', label: 'Bus aéroport KTT', detail: '13 € l\'aller, environ 25 minutes. Le bus part après l\'arrivée de chaque vol régulier.' },
+    { mode: 'bus', label: 'Bus aéroport KTT', detail: '13 € l\'aller, environ 25 minutes. Le bus circule selon l\'horaire des vols. Entre 22 h et 8 h, il ne roule que si vous l\'avez réservé à l\'avance.' },
     { mode: 'car', label: 'Taxi ou transfert pré-réservé', detail: 'Environ 55 à 90 € jusqu\'au village, selon la compagnie. Demandez à votre hébergement si un transfert est compris.' },
     { mode: 'train', label: 'Train de nuit vers Kolari', detail: 'VR vend des cabines entières dans le train de nuit, à partir de 59 €. De Kolari, comptez environ une heure jusqu\'à Levi. Une belle façon de voyager en hiver.' },
   ],
@@ -377,7 +377,7 @@ Da Helsinki si può prendere anche il treno notturno per Kolari, a circa un'ora 
   ],
   transport: [
     { mode: 'plane', label: 'Dall\'aeroporto di Kittilä (KTT)', detail: 'Voli da Helsinki tutto l\'anno, in inverno anche diretti da Londra, Parigi, Amsterdam, Francoforte e Zurigo. Il paese di Levi è a 15 km, circa 15 minuti.' },
-    { mode: 'bus', label: 'Bus aeroporto KTT', detail: '13 € sola andata, circa 25 minuti. Il bus parte dopo l\'arrivo di ogni volo di linea.' },
+    { mode: 'bus', label: 'Bus aeroporto KTT', detail: '13 € sola andata, circa 25 minuti. Il bus segue gli orari dei voli. Tra le 22 e le 8 viaggia solo se lo ha prenotato in anticipo.' },
     { mode: 'car', label: 'Taxi o transfer su prenotazione', detail: 'Circa 55–90 € fino al paese, a seconda della compagnia. Chieda alla struttura se il transfer è incluso.' },
     { mode: 'train', label: 'Treno notturno per Kolari', detail: 'VR vende cabine intere sul treno notturno, a partire da 59 €. Da Kolari a Levi ci vuole circa un\'ora. È un bel modo di viaggiare in inverno.' },
   ],
@@ -443,7 +443,7 @@ U kunt ook de nachttrein van Helsinki naar Kolari nemen, ongeveer een uur van Le
   ],
   transport: [
     { mode: 'plane', label: 'Vanaf luchthaven Kittilä (KTT)', detail: 'Het hele jaar vluchten vanuit Helsinki, in de winter ook rechtstreeks vanuit Londen, Parijs, Amsterdam, Frankfurt en Zürich. Het dorp Levi ligt op 15 km, ongeveer 15 minuten.' },
-    { mode: 'bus', label: 'KTT-luchthavenbus', detail: '€ 13 enkele reis, ongeveer 25 minuten. De bus vertrekt na elke aankomende lijnvlucht.' },
+    { mode: 'bus', label: 'KTT-luchthavenbus', detail: '€ 13 enkele reis, ongeveer 25 minuten. De bus rijdt op de tijden van de vluchten. Tussen 22.00 en 8.00 uur rijdt hij alleen als u hem vooraf hebt besteld.' },
     { mode: 'car', label: 'Taxi of vooraf geboekte transfer', detail: 'Ongeveer € 55–90 naar het dorp, afhankelijk van het bedrijf. Vraag bij uw accommodatie na of een transfer is inbegrepen.' },
     { mode: 'train', label: 'Nachttrein naar Kolari', detail: 'VR verkoopt hele slaapcabines in de nachttrein, vanaf € 59. Vanaf Kolari is het ongeveer een uur naar Levi. Een mooie manier om in de winter te reizen.' },
   ],
@@ -509,7 +509,7 @@ const ja: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: 'キッティラ空港（KTT）から', detail: 'ヘルシンキからは通年、冬はロンドン、パリ、アムステルダム、フランクフルト、チューリッヒからも直行便があります。レヴィ村までは15km、約15分です。' },
-    { mode: 'bus', label: 'KTT空港バス', detail: '片道13ユーロ、約25分。定期便が到着するたびに、バスが出発します。' },
+    { mode: 'bus', label: 'KTT空港バス', detail: '片道13ユーロ、約25分。バスはフライトに合わせて運行します。22時から8時までは、事前に予約した場合だけ運行します。' },
     { mode: 'car', label: 'タクシーまたは事前予約送迎', detail: '村まで約55〜90ユーロ。料金は会社によって異なります。送迎が宿泊料金に含まれるかどうかは、宿に確認してください。' },
     { mode: 'train', label: 'コラリ行き夜行列車', detail: 'フィンランド国鉄（VR）の夜行列車は個室単位の販売で、59ユーロからです。コラリからレヴィまでは約1時間。冬なら、移動そのものが美しい旅になります。' },
   ],
@@ -575,7 +575,7 @@ También puede tomar el tren nocturno de Helsinki a Kolari, a cerca de una hora 
   ],
   transport: [
     { mode: 'plane', label: 'Desde el aeropuerto de Kittilä (KTT)', detail: 'Vuelos desde Helsinki todo el año y, en invierno, también directos desde Londres, París, Ámsterdam, Frankfurt y Zúrich. El pueblo de Levi está a 15 km, unos 15 minutos.' },
-    { mode: 'bus', label: 'Autobús del aeropuerto KTT', detail: '13 € por trayecto, unos 25 minutos. El autobús sale después de la llegada de cada vuelo regular.' },
+    { mode: 'bus', label: 'Autobús del aeropuerto KTT', detail: '13 € por trayecto, unos 25 minutos. El autobús circula según el horario de los vuelos. Entre las 22:00 y las 8:00 solo sale si lo ha reservado antes.' },
     { mode: 'car', label: 'Taxi o traslado reservado', detail: 'Unos 55–90 € hasta el pueblo, según la compañía. Pregunte en su alojamiento si el traslado está incluido.' },
     { mode: 'train', label: 'Tren nocturno a Kolari', detail: 'VR vende cabinas enteras en el tren nocturno, desde 59 €. De Kolari a Levi se tarda cerca de una hora. Es una forma bonita de viajar en invierno.' },
   ],
@@ -641,7 +641,7 @@ Outra opção é o trem noturno de Helsinque até Kolari, a cerca de uma hora de
   ],
   transport: [
     { mode: 'plane', label: 'Do Aeroporto de Kittilä (KTT)', detail: 'Voos de Helsinque o ano todo e, no inverno, também diretos de Londres, Paris, Amsterdã, Frankfurt e Zurique. A vila de Levi fica a 15 km, cerca de 15 minutos.' },
-    { mode: 'bus', label: 'Ônibus do aeroporto KTT', detail: '€ 13 só ida, cerca de 25 minutos. O ônibus parte depois da chegada de cada voo regular.' },
+    { mode: 'bus', label: 'Ônibus do aeroporto KTT', detail: '€ 13 só ida, cerca de 25 minutos. O ônibus circula de acordo com os voos. Entre 22h e 8h, ele só sai se você tiver reservado antes.' },
     { mode: 'car', label: 'Táxi ou traslado pré-agendado', detail: 'Cerca de € 55–90 até a vila, dependendo da empresa. Pergunte à hospedagem se o traslado está incluído.' },
     { mode: 'train', label: 'Trem noturno para Kolari', detail: 'A VR vende cabines inteiras no trem noturno, a partir de € 59. De Kolari a Levi leva cerca de uma hora. Um jeito bonito de viajar no inverno.' },
   ],
@@ -707,7 +707,7 @@ const zhCN: DestinationBody = {
   ],
   transport: [
     { mode: 'plane', label: '從基蒂萊機場(KTT)出發', detail: '全年都有航班從赫爾辛基飛來，冬季還可從倫敦、巴黎、阿姆斯特丹、法蘭克福和蘇黎世直飛。距萊維村15公里，約15分鐘。' },
-    { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元，約25分鐘。每班定期航班抵達後都有巴士發車。' },
+    { mode: 'bus', label: 'KTT機場巴士', detail: '單程13歐元，約25分鐘。巴士配合航班時間行駛。晚上10點到早上8點，只有事先預訂才會發車。' },
     { mode: 'car', label: '計程車或預訂接送', detail: '到村裡約55–90歐元，各家公司價格不同。請向住宿業者確認是否包含接送。' },
     { mode: 'train', label: '至科拉里的夜班列車', detail: '芬蘭國鐵（VR）夜車的臥鋪包廂以整間出售，59歐元起。從科拉里到萊維約1小時。冬季搭火車前往，是很美的旅行方式。' },
   ],
@@ -725,7 +725,7 @@ const zhCN: DestinationBody = {
   ],
   heroH1: '萊維住宿',
   seoTitle: '萊維住宿，飯店、小木屋與極光玻璃屋',
-  seoDescription: '拉普蘭萊維住宿指南。山上的Levin Iglut玻璃屋、村裡的Lapland Hotels與滑入式木屋。距基蒂萊機場15分鐘。',
+  seoDescription: '拉普蘭萊維住宿指南。山上的Levin Iglut玻璃屋、村裡的Lapland Hotels與滑入式木屋。聖誕節和新年特別熱門，請及早預訂。距基蒂萊機場15分鐘。',
 }
 
 const sv: DestinationBody = {
@@ -773,7 +773,7 @@ Du kan också ta nattåget från Helsingfors till Kolari, ungefär en timme frå
   ],
   transport: [
     { mode: 'plane', label: 'Från Kittilä flygplats (KTT)', detail: 'Flyg från Helsingfors året runt, på vintern även direkt från London, Paris, Amsterdam, Frankfurt och Zürich. Till Levi by är det 15 km, ungefär 15 minuter.' },
-    { mode: 'bus', label: 'Flygbussen från KTT', detail: '13 € enkel resa, ungefär 25 minuter. Bussen går efter varje ankommande reguljärflyg.' },
+    { mode: 'bus', label: 'Flygbussen från KTT', detail: '13 € enkel resa, ungefär 25 minuter. Bussen går i anslutning till flygen. Mellan klockan 22 och 8 går den bara om du har beställt den i förväg.' },
     { mode: 'car', label: 'Taxi eller förbokad transfer', detail: 'Cirka 55–90 € till byn, beroende på bolag. Fråga ditt boende om transfer ingår.' },
     { mode: 'train', label: 'Nattåg till Kolari', detail: 'VR säljer hela sovkupéer på nattåget, från 59 €. Från Kolari är det ungefär en timme till Levi. Ett vackert sätt att resa på vintern.' },
   ],

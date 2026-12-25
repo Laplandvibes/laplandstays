@@ -14,8 +14,8 @@ const TEXT: Record<Lang, { compact: string; full: string }> = {
     full: 'Sivulla on kumppanuuslinkkejä. Kun varaat niiden kautta, saamme pienen provision, eikä se maksa sinulle mitään.',
   },
   en: {
-    compact: 'Affiliate links: we earn a small commission at no extra cost when you book.',
-    full: 'This page contains affiliate links. If you book through these links, LaplandStays may receive a commission at no extra cost to you.',
+    compact: 'This page has affiliate links. We earn a small commission when you book, and it costs you nothing.',
+    full: 'This page has affiliate links. If you book through them, LaplandStays earns a small commission, and it costs you nothing.',
   },
   de: {
     compact: 'Partnerlinks: Wir erhalten eine kleine Provision ohne Mehrkosten für Sie, wenn Sie buchen.',

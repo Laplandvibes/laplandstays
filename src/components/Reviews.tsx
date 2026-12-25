@@ -8,22 +8,22 @@ const COPY = {
   en: {
     eyebrow: 'What you come for',
     h2: 'The three things travellers remember',
-    lead: 'Whatever else you plan, huskies, skiing, reindeer, fine dining, these are the things guests write home about first.',
+    lead: 'You may have huskies, skiing and reindeer on the plan, but these are the three things people talk about first when they get home.',
     items: [
       {
         tag: 'The quiet',
         headline: 'No hum. No traffic. No neighbour.',
-        body: 'Step onto the terrace after dark and the world simply stops. Snow creaks underfoot, the sky, far from any street light, is thick with stars, and the silence is so complete your ears ring. The first night it almost startles you. By the third, you won’t want to give it back.',
+        body: 'You step onto the terrace after dark, and the snow creaks under your feet. The sky is full of stars, because the street lights are far away. It is so quiet that your ears ring. The first night it almost startles you. By the third you do not want to give it up.',
       },
       {
         tag: 'The warmth',
         headline: 'A sauna, every single night.',
-        body: 'You come in from the cold and the stove is already glowing. Steam rises, snow glitters past the window, and the day melts off your shoulders. Private saunas are the default here, not a luxury upsell, and by the second evening, it’s the part of the day you plan everything else around.',
+        body: 'You come in from the cold, and the stove is already hot. The chill of the day melts off your shoulders. In cabins a private sauna is normal, so you do not usually pay extra for it. By the second evening you plan the whole day around it.',
       },
       {
         tag: 'The sky',
         headline: 'Aurora alarms and glass ceilings.',
-        body: 'An alert hums in the small hours. You pull the duvet up to your chin and watch green light ripple across the glass above the bed. From September to April the Arctic sky is part of the stay, and the right room means you never have to step into the cold to see it.',
+        body: 'An alert wakes you in the middle of the night. You pull the duvet up to your chin and watch the green light move above the glass roof. You can see the northern lights from late August to early April when the sky is clear. Under a glass roof you can watch them from bed.',
       },
     ],
   },
@@ -35,17 +35,17 @@ const COPY = {
       {
         tag: 'Hiljaisuus',
         headline: 'Ei\u00a0huminaa. Ei\u00a0liikennettä. Ei\u00a0naapuria.',
-        body: 'Astut pimeällä terassille ja maailma pysähtyy. Lumi narskuu askelten alla, kaukana katuvaloista taivas on sakeanaan tähtiä, ja hiljaisuus on niin täydellinen, että korvissa soi. Ensimmäisenä iltana sitä melkein säikähtää. Kolmantena et halua siitä enää luopua.',
+        body: 'Astut pimeällä terassille, ja lumi narskuu askelten alla. Taivas on täynnä tähtiä, koska katuvalot ovat kaukana. On niin hiljaista, että korvissa soi. Ensimmäisenä iltana sitä melkein säikähtää. Kolmantena et halua siitä enää luopua.',
       },
       {
         tag: 'Lämpö',
         headline: 'Sauna joka ikinen ilta.',
-        body: 'Tulet pakkasesta sisään ja kiuas hehkuu jo. Löyly nousee, lumi kimaltaa ikkunan takana ja päivän kylmyys sulaa hartioista. Oma sauna on täällä vakiona, ei ylellisyyttä lisämaksusta, ja toisena iltana huomaat suunnittelevasi koko päivää sen ympärille.',
+        body: 'Tulet pakkasesta sisään, ja kiuas on jo kuuma. Päivän kylmyys sulaa hartioista. Mökeissä oma sauna on tavallinen asia, joten siitä ei yleensä makseta erikseen. Toisena iltana huomaat suunnittelevasi koko päivän sen ympärille.',
       },
       {
         tag: 'Taivas',
         headline: 'Revontulihälytyksiä ja lasikattoja.',
-        body: 'Hälytys herättää keskellä yötä. Vedät peiton leukaan asti ja katsot, kun vihreä valo väreilee lasikaton yli suoraan sängyn yläpuolella. Syyskuusta huhtikuuhun arktinen taivas kuuluu majoitukseen, ja oikeassa huoneessa sitä ei tarvitse lähteä pakkaseen katsomaan.',
+        body: 'Hälytys herättää keskellä yötä. Vedät peiton leukaan asti ja katsot, kun vihreä valo liikkuu lasikaton yllä. Revontulia voi nähdä elokuun lopusta huhtikuun alkuun, kun taivas on selkeä. Lasikaton alla niitä voi katsoa sängystä.',
       },
     ],
   },

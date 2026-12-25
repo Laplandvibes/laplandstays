@@ -173,7 +173,7 @@ const fr: GlassIgloosCopy = {
       eyebrow: 'Si le ciel noir passe avant tout',
       title: 'Cap au nord, vers Saariselkä, Ivalo et Inari',
       intro:
-        'L’aéroport d’Ivalo (IVL) est à 28 km de Saariselkä et à 11 km du centre d’Ivalo. Inari est plus au nord : Wilderness Hotels indique environ 45 minutes entre l’aéroport et ses hôtels d’Inari et de Nellim. Les durées du jour indiquées dans le guide mois par mois de ce site sont celles de Rovaniemi (66,5° N), et l’hiver est encore plus sombre à Saariselkä et à Inari. Si les aurores boréales sont le but principal du voyage, c’est une bonne raison de monter vers le nord.',
+        'L’aéroport d’Ivalo (IVL) est à 25 km de Saariselkä et à 11 km du centre d’Ivalo. Inari est plus au nord : Wilderness Hotels indique environ 45 minutes entre l’aéroport et ses hôtels d’Inari et de Nellim. Les durées du jour indiquées dans le guide mois par mois de ce site sont celles de Rovaniemi (66,5° N), et l’hiver est encore plus sombre à Saariselkä et à Inari. Si les aurores boréales sont le but principal du voyage, c’est une bonne raison de monter vers le nord.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -256,7 +256,7 @@ const fr: GlassIgloosCopy = {
       'Les resorts à igloos présentés sur cette page sont desservis par trois aéroports : Rovaniemi (RVN), Kittilä (KTT) pour Levi et Ivalo (IVL) pour Saariselkä et Inari. Rovaniemi est reliée à Helsinki par avion toute l’année. En hiver, les trois aéroports reçoivent aussi des vols directs depuis plusieurs villes européennes, et les lignes changent d’une année à l’autre : vérifiez les vols depuis votre aéroport de départ.',
     ],
     [
-      'Les temps de transfert vers chaque resort figurent dans les sections par région ci-dessus. À titre de repère, RVN est à 10 km du centre de Rovaniemi, KTT à 15 km de Levi et IVL à 28 km de Saariselkä.',
+      'Les temps de transfert vers chaque resort figurent dans les sections par région ci-dessus. À titre de repère, RVN est à 10 km du centre de Rovaniemi, KTT à 15 km de Levi et IVL à 25 km de Saariselkä.',
     ],
     [
       'Si vous ne voulez pas prendre l’avion, le train de nuit de VR, les chemins de fer finlandais, relie Helsinki à Rovaniemi et peut aussi transporter votre voiture. Saariselkä est encore à trois ou quatre heures de Rovaniemi en bus : pour les resorts du nord, un vol jusqu’à Ivalo est donc plus rapide. Certains resorts vendent des transferts depuis l’aéroport, en forfait ou en option ; les autres solutions sont dans le ',
@@ -310,7 +310,7 @@ const fr: GlassIgloosCopy = {
   bookingEyebrow: 'Semaines les plus demandées',
   bookingH2: 'Quand réserver un igloo de verre',
   bookingIntro:
-    'Il n’y a pas de règle fixe sur le moment où réserver, mais les semaines prisées partent en premier. Levin Iglut indique que beaucoup de clients réservent des mois à l’avance, parfois un an, et que Noël et le Nouvel An sont les plus demandés.',
+    'Il n’y a pas de règle fixe sur le moment où réserver, mais les semaines prisées partent en premier. Levin Iglut indique que beaucoup de clients réservent des mois à l’avance, parfois un an, et que la demande est particulièrement forte à Noël et au Nouvel An.',
   bookingRows: [
     { period: 'Semaine de Noël', body: 'L’une des deux périodes les plus demandées. Réservez le plus tôt possible.' },
     { period: 'Nouvel An', body: 'L’autre grand pic de demande. Si vos dates peuvent bouger, comparez avec les semaines d’avant et d’après.' },
@@ -324,7 +324,7 @@ const fr: GlassIgloosCopy = {
     '. Si vos dates de décembre sont déjà complètes, pensez à mars. Les soirées sont encore sombres et les journées plus longues.',
   ],
 
-  cloudyEyebrow: 'En toute franchise',
+  cloudyEyebrow: 'Trois façons de s’y préparer',
   cloudyH2: 'Et s’il y a des nuages ?',
   cloudyIntro:
     'On ne voit les aurores boréales que par nuit claire, et un igloo de verre ne peut pas vous vendre la météo. Aucun resort n’inclut les aurores dans son prix. Vous pouvez faire trois choses concrètes.',

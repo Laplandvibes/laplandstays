@@ -169,7 +169,7 @@ const de: GlassIgloosCopy = {
       eyebrow: 'Wenn der dunkle Himmel zählt',
       title: 'Saariselkä, Ivalo und Inari im Norden',
       intro:
-        'Der Flughafen Ivalo (IVL) liegt 28 km von Saariselkä und 11 km vom Zentrum Ivalos. Inari liegt weiter nördlich: Wilderness Hotels nennen vom Flughafen zu ihren Hotels in Inari und Nellim etwa 45 Minuten. Die Tageslichtwerte im Monatsüberblick dieser Website gelten für Rovaniemi (66,5° N), und der Winter in Saariselkä und Inari ist noch dunkler. Wenn das Polarlicht der Hauptgrund der Reise ist, ist das der Grund, nach Norden zu fahren.',
+        'Der Flughafen Ivalo (IVL) liegt 25 km von Saariselkä und 11 km vom Zentrum Ivalos. Inari liegt weiter nördlich: Wilderness Hotels nennen vom Flughafen zu ihren Hotels in Inari und Nellim etwa 45 Minuten. Die Tageslichtwerte im Monatsüberblick dieser Website gelten für Rovaniemi (66,5° N), und der Winter in Saariselkä und Inari ist noch dunkler. Wenn das Polarlicht der Hauptgrund der Reise ist, ist das der Grund, nach Norden zu fahren.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -252,7 +252,7 @@ const de: GlassIgloosCopy = {
       'Die Iglu-Resorts auf dieser Seite werden über drei Flughäfen erreicht: Rovaniemi (RVN), Kittilä (KTT) für Levi und Ivalo (IVL) für Saariselkä und Inari. Rovaniemi wird das ganze Jahr von Helsinki aus angeflogen. Im Winter haben alle drei Flughäfen zusätzlich Direktflüge aus mehreren europäischen Städten; die Verbindungen ändern sich von Jahr zu Jahr, prüfen Sie also Ihren eigenen Abflughafen.',
     ],
     [
-      'Die Fahrzeiten zu den einzelnen Resorts stehen in den Abschnitten zu den Regionen oben. Zur Orientierung: RVN liegt 10 km vom Zentrum Rovaniemis, KTT 15 km von Levi und IVL 28 km von Saariselkä.',
+      'Die Fahrzeiten zu den einzelnen Resorts stehen in den Abschnitten zu den Regionen oben. Zur Orientierung: RVN liegt 10 km vom Zentrum Rovaniemis, KTT 15 km von Levi und IVL 25 km von Saariselkä.',
     ],
     [
       'Ohne Flug fährt der Nachtzug der finnischen Bahn VR von Helsinki nach Rovaniemi und kann auch Ihr Auto mitnehmen. Von Rovaniemi nach Saariselkä sind es mit dem Bus noch drei bis vier Stunden, für die Resorts im Norden ist ein Flug nach Ivalo also schneller. Einige Resorts verkaufen Flughafentransfers, im Paket oder als Extra; die übrigen Möglichkeiten finden Sie im ',
@@ -306,7 +306,7 @@ const de: GlassIgloosCopy = {
   bookingEyebrow: 'Zeitpunkt',
   bookingH2: 'Wann Sie ein Glasiglu buchen sollten',
   bookingIntro:
-    'Eine feste Regel, wie früh Sie buchen müssen, gibt es nicht, aber die beliebten Wochen sind zuerst weg. Levin Iglut gibt an, dass viele Gäste Monate, manchmal ein Jahr im Voraus buchen und dass Weihnachten und Neujahr am beliebtesten sind.',
+    'Eine feste Regel, wie früh Sie buchen müssen, gibt es nicht, aber die beliebten Wochen sind zuerst weg. Levin Iglut gibt an, dass viele Gäste Monate, manchmal ein Jahr im Voraus buchen und dass Weihnachten und Neujahr besonders gefragt sind.',
   bookingRows: [
     { period: 'Weihnachtswoche', body: 'Eine der beiden beliebtesten Zeiten. Buchen Sie so früh wie möglich.' },
     { period: 'Neujahr', body: 'Die andere der beiden beliebtesten Zeiten. Wenn Sie zeitlich flexibel sind, vergleichen Sie die Wochen davor und danach.' },
@@ -320,7 +320,7 @@ const de: GlassIgloosCopy = {
     '. Sind Ihre Termine im Dezember schon ausgebucht, sehen Sie sich den März an. Die Abende sind dann noch dunkel, und die Tage sind länger.',
   ],
 
-  cloudyEyebrow: 'Ehrlich gesagt',
+  cloudyEyebrow: 'So bereiten Sie sich vor',
   cloudyH2: 'Und wenn es bewölkt ist?',
   cloudyIntro:
     'Polarlichter sehen Sie nur in klaren Nächten, und ein Glasiglu kann Ihnen das Wetter nicht verkaufen. Das Polarlicht ist bei keinem Resort im Preis inbegriffen. Drei Dinge können Sie konkret tun.',

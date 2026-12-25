@@ -1,7 +1,7 @@
 import type { Copy } from './PropertyTypes.copy.types'
 
 const copy: Copy = {
-    eyebrow: 'Valikoima',
+    eyebrow: 'Majoitustyypit',
     h2: 'Neljä Lapin majoitustyyppiä',
     lead: 'Lasi-iglu, rantamökki, rinneasunto vai puumaja? Valitse, millaisen yön haluat. Hinnat ja vapaat päivät näet varauskumppanimme sivulta.',
     checkAvailability: 'Tarkista saatavuus',
@@ -14,7 +14,7 @@ const copy: Copy = {
       {
         title: 'Rantamökit revontulia varten',
         short: 'Sauna, jäätynyt järvi ja hiljaisuus.',
-        body: 'Perinteinen hirsimökki, jossa on oma sauna ja ranta heti oven edessä. Järven yli näkee pitkälle, joten revontulet erottuvat hyvin.',
+        body: 'Perinteinen hirsimökki, jossa on oma sauna ja ranta heti oven edessä. Järven yli näkee pitkälle, joten taivasta on paljon näkyvissä.',
       },
       {
         title: 'Rinneasunnot ja Lapin hotellit',

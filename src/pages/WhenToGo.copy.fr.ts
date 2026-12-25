@@ -29,7 +29,7 @@ const copy: PageCopy = {
     bulletStrong: ['Le jour et la nuit ont presque la même durée.', 'L\'enneigement est à son maximum.', 'L\'activité des aurores est au plus fort', 'Les prix redescendent'],
     catch: 'La semaine de Pâques se remplit de vacanciers finlandais. Elle tombe en mars ou en avril selon l\'année, alors vérifiez d\'abord les dates. Les écoles finlandaises ont leurs vacances d\'hiver pendant les semaines 8 à 10, évitez-les aussi si vous cherchez le calme.',
     ctaH2: 'Choisissez votre mois, fixez les dates',
-    ctaLead: 'Chez Levin Iglut, beaucoup de clients réservent des mois à l\'avance, parfois un an. Noël et le Nouvel An sont les plus demandés. Plus vous vous décidez tôt, plus vous avez de choix.',
+    ctaLead: 'Chez Levin Iglut, beaucoup de clients réservent des mois à l\'avance, parfois un an. La demande est particulièrement forte à Noël et au Nouvel An. Plus vous vous décidez tôt, plus vous avez de choix.',
     ctaPrimary: 'Voir les prix en Laponie',
     ctaSecondary: 'Voir les types d\'hébergement',
     months: [

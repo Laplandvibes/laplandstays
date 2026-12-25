@@ -26,7 +26,7 @@ const copy: PageCopy = {
     railBullets: [
       'Oma hytti alkaen 59 €, ja hinta koskee koko hyttiä',
       'Auto mukaan junaan ja pois kyydistä Rovaniemellä tai Kolarissa',
-      'Kolarin asema on 35 km Ylläkseltä, joten se sopii Länsi-Lappiin Rovaniemeä paremmin',
+      'Kolarin asemalta on 40 km Äkäslompoloon, joten se on Länsi-Lappiin Rovaniemeä lähempänä',
       'Ravintolavaunu tarjoaa sekä illallisen että aamiaisen',
     ],
     railBulletStrong: ['Oma hytti alkaen 59 €', 'Auto mukaan junaan', 'Kolarin asema', 'Ravintolavaunu'],
@@ -53,7 +53,7 @@ const copy: PageCopy = {
       'Yövyt Levin kylässä, jossa kaikki on kävelymatkan päässä ja safarit hakevat ovelta',
       'Hotelli järjestää kuljetuksen lentokentältä, kysy sitä varatessasi',
       'Teitä on kaksi ja pysytte yhdessä kohteessa, jolloin bussi ja taksi riittävät',
-      'Et ole ajanut talvella, sillä tiet voivat olla jäässä ja pakkasta 30 astetta',
+      'Et ole ajanut talvella. Tiet voivat olla jäässä, ja pakkasta voi olla 30 astetta',
     ],
     studdedTip: 'Nastarenkaita saa käyttää 1.11.–31.3., ja talvirenkaat ovat pakolliset silloin, kun sää tai keli sitä vaatii. Vuokra-autossa on talvella talvirenkaat. Kysy vuokraamosta, ovatko ne nastarenkaat.',
     withinEyebrow: 'Lapin sisällä',
@@ -73,7 +73,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Ympäri vuoden Helsinki, talvella Lontoo, Pariisi, Barcelona ja Madrid', busPrice: '8 € · 15 min', taxiPrice: 'Noin 35–42 €' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Ympäri vuoden Helsinki, talvella Lontoo, Pariisi, Amsterdam, Frankfurt ja Zürich', busPrice: '13 € Leville · 22–26 € Ylläkselle', taxiPrice: 'Noin 55–90 € Leville · 100–120 € Ylläsjärvelle · 140–150 € Äkäslompoloon' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Ympäri vuoden Helsinki, talvella Lontoo, Pariisi, Frankfurt, München, Wien ja Zürich', busPrice: '15 € Saariselälle · 19 € Kakslauttaseen · Inariin vain esivarattu kuljetus', taxiPrice: 'Noin 80–90 € Saariselälle · 130–140 € Inariin' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (25 km) · Inari (50 km)', routes: 'Ympäri vuoden Helsinki, talvella Lontoo, Pariisi, Frankfurt, München, Wien ja Zürich', busPrice: '15 € Saariselälle · 19 € Kakslauttaseen · Inariin vain esivarattu kuljetus', taxiPrice: 'Noin 80–90 € Saariselälle · 130–140 € Inariin' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) ja Käsivarren tunturit', routes: 'Talvella tilauslentoja, ei reittilentoja', busPrice: 'Vain esivarattu kuljetus', taxiPrice: 'Kysy hinta tilatessasi' },
     ],
   },

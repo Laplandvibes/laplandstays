@@ -15,7 +15,7 @@ const copy: PageCopy = {
 
     whyEyebrow: 'Miksi mökki',
     whyH2: 'Mitä mökki antaa, mitä hotelli ei voi',
-    whyLead: 'Neljä syytä, miksi mökki voittaa hotellihuoneen viikon lomalla.',
+    whyLead: 'Neljä syytä valita viikon lomalle mökki hotellihuoneen sijaan.',
     whyCards: [
       {
         title: 'Oma sauna',
@@ -31,7 +31,7 @@ const copy: PageCopy = {
       },
       {
         title: 'Hiljaisuus',
-        body: 'Astu kuistilta ulos ja olet lumessa, tähtien alla, usein revontulten alla. Ei käytäviä, ei aulaa, ei muita vieraita. Se hiljaisuus on koko homman pointti.',
+        body: 'Astut kuistilta suoraan lumeen ja tähtien alle. Selkeänä yönä voit nähdä revontulia. Käytäviä, aulaa tai muita vieraita ei ole.',
       },
     ],
 
@@ -47,7 +47,7 @@ const copy: PageCopy = {
     areas: [
       {
         name: 'Levi',
-        tagline: 'Täyden palvelun keskus',
+        tagline: 'Kaikki palvelut lähellä',
         body: 'Yksi Suomen vilkkaimmista hiihtokeskuksista. Siellä ajetaan maailmancupin pujottelu joka marraskuu, ja kylän ravintolat, välinevuokraamot ja safarien lähtöpaikat ovat kävelymatkan päässä. Mökkejä on tunturin joka puolella, joten voit valita paikan gondolin läheltä, josta pääsee suksilla rinteeseen, tai rauhallisemman mökin muutaman kilometrin päästä.',
         bullets: [
           'Sopii parhaiten ensikertalaisille ja porukoille, jotka haluavat ravintolat ja menoa mökin lähelle',
@@ -59,7 +59,7 @@ const copy: PageCopy = {
       },
       {
         name: 'Ylläs',
-        tagline: 'Hiljainen tunturimaa',
+        tagline: 'Hiljainen tunturi ja kaksi kylää',
         body: 'Suomen pisimmät rinteet, kaksi leppoisaa kylää (Äkäslompolo ja Ylläsjärvi) tunturin juurella ja Pallas-Yllästunturin kansallispuisto heti latujen vieressä. Täällä mökiltä lähdetään ladulle, eikä after skitä juuri ole.',
         bullets: [
           'Sopii parhaiten hiihtäjille, perheille ja kaikille, jotka karttavat ruuhkia',
@@ -76,9 +76,9 @@ const copy: PageCopy = {
         bullets: [
           'Sopii parhaiten alku- ja loppukauden laskijoille, ruskaretkille ja kalastajille',
           'Kuusamon kenttä on noin 30 minuutin päässä rinteistä',
-          'Ympäröivältä Kuusamon maaseudulta löytyy valtava valikoima rantamökkejä',
+          'Ympäröivältä Kuusamon maaseudulta löytyy paljon rantamökkejä',
         ],
-        note: 'Tarkkaan ottaen Ruka on Kuusamossa, hallinnollisen Lapin rajan eteläpuolella. Lumi ei tunnu välittävän, eivätkä mökkivuokraajatkaan.',
+        note: 'Tarkkaan ottaen Ruka on Kuusamossa, hallinnollisen Lapin rajan eteläpuolella. Lunta on silti yhtä lailla.',
         cta: 'Rukan mökit · Lomarengas',
       },
       {
@@ -87,7 +87,7 @@ const copy: PageCopy = {
         body: 'Neljästä pohjoisin, noin 68. leveysasteella. Revontulia näkyy noin joka toisena selkeänä yönä, yhtä usein kuin Levillä ja Ylläksellä ja noin kaksi kertaa niin usein kuin Kuusamossa. Kylä on tiivis, ja Urho Kekkosen kansallispuisto alkaa sen takaa. Itään päin tuntureita riittää kymmeniä kilometrejä ilman yhtään tietä.',
         bullets: [
           'Sopii parhaiten revontulten ja lumikenkäilyn ystäville ja niille, jotka ovat käyneet Lapissa ennenkin',
-          'Ivalon kenttä on noin 25 minuutin päässä',
+          'Ivalon kenttä on 25 kilometrin eli noin 25 minuutin päässä',
           'Kaunispään laki ja Suomen pisin kelkkamäki ovat heti kylän yläpuolella',
         ],
         note: '',
@@ -97,21 +97,21 @@ const copy: PageCopy = {
 
     practicalEyebrow: 'Ennen varausta',
     practicalH2: 'Näin luet mökki-ilmoitusta',
-    practicalLead: 'Suomalaiset mökki-ilmoitukset ovat rehellisiä mutta niukkasanaisia. Nämä kannattaa tarkistaa ennen kuin varaat viikon:',
+    practicalLead: 'Suomalaiset mökki-ilmoitukset ovat usein lyhyitä. Tarkista nämä asiat, ennen kuin varaat viikon.',
     checkTitle: 'Tarkista ilmoituksesta',
     checkList: [
       'Saunan tyyppi. Puukiuas antaa pehmeät löylyt, sähkökiuas on helpompi',
       'Liinavaatteet ja loppusiivous. Ne maksetaan usein erikseen, joten laske ne mukaan, kun vertaat hintoja',
-      'Etäisyys rinteisiin, laduille ja lähikauppaan, kilometreinä eikä adjektiiveina',
+      'Etäisyys rinteisiin, laduille ja lähikauppaan kilometreinä',
       'Takka ja polttopuut. Kuuluvat yleensä hintaan, mutta varmista asia ennen varausta',
       'Talvikunnossapito ja pysäköinti, etenkin kylien ulkopuolisissa mökeissä',
     ],
     knowTitle: 'Hyvä tietää',
     knowList: [
       'Auto kannattaa, jos mökki ei ole kävelymatkan päässä kylästä, lue lisää Saapuminen-sivulta',
-      'Mökkiviikot kulkevat sesongilla yleensä lauantaista lauantaihin',
-      'Joulukuusta maaliskuuhun on huippusesonki. Varaa suositut viikot monta kuukautta etukäteen',
-      'Syyskuun ruska ja kesäkuun yötön yö ovat hiljaisen kauden parhaat ajat',
+      'Mökkiviikot ovat sesongilla yleensä lauantaista lauantaihin',
+      'Joulukuusta maaliskuuhun on vilkkain aika. Varaa suositut viikot monta kuukautta etukäteen',
+      'Syyskuun ruska ja kesäkuun yötön yö ovat hyviä aikoja, jos haluat välttää ruuhkan',
       'Ota tossut mukaan, sillä mökissä ollaan ilman kenkiä',
     ],
 

@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "오로라를 보기 위해 라플란드에서 가장 좋은 숙박지는 어디인가요?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "북쪽으로 갈수록 오로라가 더 자주 나타납니다. 사리셀카와 이나리에서는 1년 중 약 200일 밤에 오로라가 나타나며, 하늘이 맑으면 볼 수 있습니다. 가장 어두운 곳은 마을 바깥입니다. 사리셀카 근처의 Kakslauttanen, Muotka, Star Arctic이나 이나리 호숫가의 Nellim이 그런 곳입니다."
+          "text": "북쪽으로 갈수록 오로라가 더 자주 나타납니다. 사리셀카의 위도에서는 맑은 밤이면 이틀에 한 번꼴로 나타납니다. 가장 어두운 곳은 마을 바깥입니다. 사리셀카 근처의 Kakslauttanen, Muotka, Star Arctic이나 이나리 호숫가의 Nellim이 그런 곳입니다."
         }
       },
       {

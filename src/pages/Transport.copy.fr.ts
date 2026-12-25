@@ -26,7 +26,7 @@ const copy: PageCopy = {
     railBullets: [
       'Votre propre cabine à partir de 59 €, et ce prix couvre la cabine entière',
       'Transport de voiture disponible, vous récupérez votre propre voiture à Rovaniemi ou Kolari',
-      'Le terminus de Kolari est à 35 km d\'Ylläs (meilleure porte d\'entrée pour les fjälls de l\'ouest que Rovaniemi)',
+      'Le terminus de Kolari est à 40 km d\'Äkäslompolo, plus près des fjälls de l\'ouest que Rovaniemi',
       'Wagon-restaurant ouvert pour le dîner comme pour le petit-déjeuner',
     ],
     railBulletStrong: ['Votre propre cabine à partir de 59 €', 'Transport de voiture', 'Le terminus de Kolari', 'Wagon-restaurant'],
@@ -73,7 +73,7 @@ const copy: PageCopy = {
     airports: [
       { code: 'RVN', name: 'Rovaniemi', serves: 'Rovaniemi (10 km)', routes: 'Helsinki toute l\'année, en hiver aussi Londres, Paris, Barcelone et Madrid', busPrice: '8 € · 15 min', taxiPrice: 'Environ 35–42 €' },
       { code: 'KTT', name: 'Kittilä', serves: 'Levi (15 km) · Ylläs (50 km)', routes: 'Helsinki toute l\'année, en hiver aussi Londres, Paris, Amsterdam, Francfort et Zurich', busPrice: '13 € pour Levi · 22–26 € pour Ylläs', taxiPrice: 'Environ 55–90 € pour Levi · 100–120 € pour Ylläsjärvi · 140–150 € pour Äkäslompolo' },
-      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (28 km) · Inari (50 km)', routes: 'Helsinki toute l\'année, en hiver aussi Londres, Paris, Francfort, Munich, Vienne et Zurich', busPrice: '15 € pour Saariselkä · 19 € pour Kakslauttanen · Inari uniquement par transfert réservé à l\'avance', taxiPrice: 'Environ 80–90 € pour Saariselkä · 130–140 € pour Inari' },
+      { code: 'IVL', name: 'Ivalo', serves: 'Saariselkä (25 km) · Inari (50 km)', routes: 'Helsinki toute l\'année, en hiver aussi Londres, Paris, Francfort, Munich, Vienne et Zurich', busPrice: '15 € pour Saariselkä · 19 € pour Kakslauttanen · Inari uniquement par transfert réservé à l\'avance', taxiPrice: 'Environ 80–90 € pour Saariselkä · 130–140 € pour Inari' },
       { code: 'ENF', name: 'Enontekiö', serves: 'Hetta (10 km) et les fjälls de l\'extrême nord-ouest', routes: 'Vols charters en hiver, pas de vols réguliers', busPrice: 'Transfert pré-réservé uniquement', taxiPrice: 'Demandez le prix en réservant' },
     ],
   },

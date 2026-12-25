@@ -175,7 +175,7 @@ const sv: GlassIgloosCopy = {
       eyebrow: 'Om mörk himmel är viktigast',
       title: 'Åk norrut till Saariselkä, Ivalo och Inari',
       intro:
-        'Ivalo flygplats (IVL) ligger 28 km från Saariselkä och 11 km från Ivalo centrum. Inari ligger längre norrut: Wilderness Hotels anger cirka 45 minuter från flygplatsen till sina hotell i Inari och Nellim. Dagsljussiffrorna i vår guide månad för månad gäller Rovaniemi (66,5° N), och vintern i Saariselkä och Inari är ännu mörkare. Är norrskenet huvudskälet till resan är det därför du ska åka norrut.',
+        'Ivalo flygplats (IVL) ligger 25 km från Saariselkä och 11 km från Ivalo centrum. Inari ligger längre norrut: Wilderness Hotels anger cirka 45 minuter från flygplatsen till sina hotell i Inari och Nellim. Dagsljussiffrorna i vår guide månad för månad gäller Rovaniemi (66,5° N), och vintern i Saariselkä och Inari är ännu mörkare. Är norrskenet huvudskälet till resan är det därför du ska åka norrut.',
       properties: [
         {
           name: 'Kakslauttanen Arctic Resort',
@@ -258,7 +258,7 @@ const sv: GlassIgloosCopy = {
       'Iglooanläggningarna på den här sidan nås via tre flygplatser: Rovaniemi (RVN), Kittilä (KTT) för Levi och Ivalo (IVL) för Saariselkä och Inari. Rovaniemi har flyg från Helsingfors året runt. På vintern har alla tre flygplatserna dessutom direktflyg från flera europeiska städer, och linjerna ändras från år till år, så kolla vad som gäller från din egen flygplats.',
     ],
     [
-      'Transfertiderna till varje anläggning finns i områdesavsnitten ovan. Som riktmärke ligger RVN 10 km från Rovaniemi centrum, KTT 15 km från Levi och IVL 28 km från Saariselkä.',
+      'Transfertiderna till varje anläggning finns i områdesavsnitten ovan. Som riktmärke ligger RVN 10 km från Rovaniemi centrum, KTT 15 km från Levi och IVL 25 km från Saariselkä.',
     ],
     [
       'Vill du inte flyga går VR:s nattåg från Helsingfors till Rovaniemi, och du kan ta med bilen. Från Rovaniemi till Saariselkä är det ytterligare tre till fyra timmar med buss, så till anläggningarna i norr går det snabbare att flyga till Ivalo. En del anläggningar säljer flygplatstransfer, antingen i ett paket eller som tillval; övriga alternativ finns i ',
@@ -312,7 +312,7 @@ const sv: GlassIgloosCopy = {
   bookingEyebrow: 'Timing',
   bookingH2: 'När du ska boka en glasigloo',
   bookingIntro:
-    'Det finns ingen fast regel för hur tidigt du måste boka, men de populära veckorna går åt först. Levin Iglut uppger att många gäster bokar flera månader i förväg, ibland ett år, och att jul och nyår är populärast.',
+    'Det finns ingen fast regel för hur tidigt du måste boka, men de populära veckorna går åt först. Levin Iglut uppger att många gäster bokar flera månader i förväg, ibland ett år, och att efterfrågan är särskilt stor kring jul och nyår.',
   bookingRows: [
     { period: 'Julveckan', body: 'En av de två mest populära tiderna. Boka så tidigt du kan.' },
     { period: 'Nyår', body: 'Den andra av de två mest populära tiderna. Kan du flytta på datumen är det värt att jämföra veckorna före och efter.' },
@@ -326,7 +326,7 @@ const sv: GlassIgloosCopy = {
     '. Är det redan fullt på dina datum i december kan du titta på mars. Kvällarna är fortfarande mörka, och dagarna är längre.',
   ],
 
-  cloudyEyebrow: 'Ärligt talat',
+  cloudyEyebrow: 'Tre sätt att förbereda sig',
   cloudyH2: 'Och om det är molnigt?',
   cloudyIntro:
     'Norrsken syns bara en klar natt, och en glasigloo kan inte sälja dig vädret. Ingen anläggning har norrskenet med i priset. Det finns tre praktiska saker du kan göra.',

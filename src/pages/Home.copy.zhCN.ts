@@ -23,7 +23,7 @@ const copy: PageCopy = {
         "name": "在拉普蘭看極光，住哪裡最好？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "越往北走，極光出現得越頻繁。薩利色爾卡和伊納里一年約有200個夜晚出現極光，天空晴朗時就能看到。村莊以外的地方最暗，例如薩利色爾卡附近的Kakslauttanen、Muotka和Star Arctic，或伊納里湖畔的Nellim。"
+          "text": "越往北走，極光出現得越頻繁。在薩利色爾卡的緯度，晴朗的夜晚大約每兩晚就有一晚出現極光。村莊以外的地方最暗，例如薩利色爾卡附近的Kakslauttanen、Muotka和Star Arctic，或伊納里湖畔的Nellim。"
         }
       },
       {

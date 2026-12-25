@@ -38,7 +38,7 @@ const copy: ChromeCopy = {
   reviewedBy: {
     reviewedLabel: 'Tarkistanut',
     policyLabel: 'toimituspolitiikka',
-    resolvedDate: 'huhtikuu 2026',
+    resolvedDate: 'joulukuu 2026',
     ariaLabel: 'Toimituksellinen vastuutieto',
   },
   networkHub: {
@@ -52,14 +52,14 @@ const copy: ChromeCopy = {
   newsletter: {
     eyebrow: 'LaplandStays Insider',
     h2: 'Suunnittele Lapin matkasi kanssamme',
-    lead: 'Postia vain silloin, kun on oikeasti jotain kerrottavaa, kuten miltä kausi näyttää, milloin iglut ja mökit yleensä myydään loppuun ja mitä kannattaa varata ensin. Sä valitset vaan päivät ja pakkaat villasukat.',
+    lead: 'Kirjoitamme vain, kun on kerrottavaa, kuten miltä kausi näyttää, milloin iglut ja mökit yleensä myydään loppuun ja mitä kannattaa varata ensin. Sinä valitset päivät ja pakkaat villasukat.',
     emailPlaceholder: 'sahkopostisi@esimerkki.fi',
     emailLabel: 'Sähköpostiosoite',
     submit: 'Liity listalle',
     submitting: 'Liitytään…',
     success: 'Melkein valmista. Käy vahvistamassa tilaus sähköpostiisi tulleesta viestistä.',
     error: 'Tilauksen lähetys epäonnistui. Yritä uudelleen tai lähetä sähköpostia info@laplandvibes.com.',
-    footnote: 'Postia vain silloin, kun on oikeasti jotain kerrottavaa. Pääset pois listalta yhdellä klikkauksella.',
+    footnote: 'Postia vain silloin, kun on kerrottavaa. Pääset pois listalta yhdellä klikkauksella.',
     privacyLink: 'Tietosuojaseloste',
     benefits: [
       { title: 'Revontulikaudet', body: 'Milloin revontulikausi on parhaimmillaan, miten Kp-ennustetta luetaan ja mitkä kuukaudet ovat pimeimmät lasikaton alla.' },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Kumppanien tarjoukset', body: 'Nostamme kumppaniemme sesonkitarjouksia esiin silloin, kun niitä on.' },
     ],
   },
-  footerEditorialNote: 'Riippumaton opas, ylläpitäjä LaPeso Oy · viimeksi tarkistettu joulukuussa 2026 · saamme provision joistakin varauksista, mutta se ei vaikuta siihen, mitä suosittelemme.',
+  footerEditorialNote: 'Riippumaton opas, jota ylläpitää LaPeso Oy. Tarkistettu viimeksi joulukuussa 2026. Saamme provision joistakin varauksista, mutta se ei vaikuta siihen, mitä suosittelemme.',
   footerExtraLegal: { editorialPolicy: 'Toimituspolitiikka', about: 'Tietoa' },
 }
 
