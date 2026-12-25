@@ -15,7 +15,7 @@ Neither village is a large resort. Pyhä has 15 slopes and Luosto 10, each villa
   facts: [
     { label: 'Between the villages', value: '25 km, road 962' },
     { label: 'Highest fell', value: 'Noitatunturi 540 m' },
-    { label: 'Nearest airport', value: 'RVN, ~110 km' },
+    { label: 'Nearest airport', value: 'RVN ~110 km' },
     { label: 'Slopes', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -92,7 +92,7 @@ Kumpikaan kylä ei ole suuri matkailukeskus. Pyhällä on 15 rinnettä ja Luosto
   facts: [
     { label: 'Kylien välillä', value: '25 km, tie 962' },
     { label: 'Korkein tunturi', value: 'Noitatunturi 540 m' },
-    { label: 'Lähin lentoasema', value: 'RVN, n. 110 km' },
+    { label: 'Lähin lentoasema', value: 'RVN noin 110 km' },
     { label: 'Rinteet', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -169,7 +169,7 @@ Keines der beiden Dörfer ist ein großes Resort. Pyhä hat 15 Pisten und Luosto
   facts: [
     { label: 'Zwischen den Dörfern', value: '25 km, Straße 962' },
     { label: 'Höchstes Fjäll', value: 'Noitatunturi 540 m' },
-    { label: 'Nächster Flughafen', value: 'RVN, ca. 110 km' },
+    { label: 'Nächster Flughafen', value: 'RVN ca. 110 km' },
     { label: 'Pisten', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -323,7 +323,7 @@ Ingen av byarna är någon stor skidort. Pyhä har 15 backar och Luosto 10. I va
   facts: [
     { label: 'Mellan byarna', value: '25 km, väg 962' },
     { label: 'Högsta fjället', value: 'Noitatunturi 540 m' },
-    { label: 'Närmaste flygplats', value: 'RVN, ca 110 km' },
+    { label: 'Närmaste flygplats', value: 'RVN ca 110 km' },
     { label: 'Backar', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -400,7 +400,7 @@ Ninguno de los dos pueblos es una gran estación. Pyhä tiene 15 pistas y Luosto
   facts: [
     { label: 'Entre los pueblos', value: '25 km, carretera 962' },
     { label: 'Fjäll más alto', value: 'Noitatunturi 540 m' },
-    { label: 'Aeropuerto más cercano', value: 'RVN, ~110 km' },
+    { label: 'Aeropuerto más cercano', value: 'RVN ~110 km' },
     { label: 'Pistas', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -477,7 +477,7 @@ Nenhum dos dois é uma grande estação de esqui. Pyhä tem 15 pistas e Luosto, 
   facts: [
     { label: 'Entre os vilarejos', value: '25 km, rodovia 962' },
     { label: 'Fjäll mais alto', value: 'Noitatunturi 540 m' },
-    { label: 'Aeroporto mais próximo', value: 'RVN, ~110 km' },
+    { label: 'Aeroporto mais próximo', value: 'RVN ~110 km' },
     { label: 'Pistas', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -554,7 +554,7 @@ const ko: DestinationBody = {
   facts: [
     { label: '마을 간 거리', value: '25km, 962번 도로' },
     { label: '가장 높은 산', value: 'Noitatunturi 540m' },
-    { label: '가장 가까운 공항', value: 'RVN, 약 110km' },
+    { label: '가장 가까운 공항', value: 'RVN 약 110km' },
     { label: '슬로프', value: '퓌해 15, 루오스토 10' },
   ],
   highlights: [
@@ -708,7 +708,7 @@ Nessuno dei due villaggi è una grande stazione. Pyhä ha 15 piste e Luosto 10, 
   facts: [
     { label: 'Tra i villaggi', value: '25 km, strada 962' },
     { label: 'Fjäll più alto', value: 'Noitatunturi 540 m' },
-    { label: 'Aeroporto più vicino', value: 'RVN, ~110 km' },
+    { label: 'Aeroporto più vicino', value: 'RVN ~110 km' },
     { label: 'Piste', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -785,7 +785,7 @@ Geen van beide dorpen is een groot vakantieoord. Pyhä heeft 15 pistes en Luosto
   facts: [
     { label: 'Tussen de dorpen', value: '25 km, weg 962' },
     { label: 'Hoogste fjäll', value: 'Noitatunturi 540 m' },
-    { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'RVN, ~110 km' },
+    { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'RVN ~110 km' },
     { label: 'Pistes', value: 'Pyhä 15, Luosto 10' },
   ],
   highlights: [
@@ -862,7 +862,7 @@ const zhCN: DestinationBody = {
   facts: [
     { label: '兩村距離', value: '25公里，962號公路' },
     { label: '最高峰', value: 'Noitatunturi，540公尺' },
-    { label: '最近機場', value: 'RVN，約110公里' },
+    { label: '最近機場', value: 'RVN 約110公里' },
     { label: '雪道', value: '皮哈15條，盧奧斯托10條' },
   ],
   highlights: [

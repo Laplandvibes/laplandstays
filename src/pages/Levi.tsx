@@ -75,7 +75,7 @@ const fi: DestinationBody = {
 Levillä on helppo aloittaa Lapin-loma. Kittilän lentokentälle on 15 minuuttia, alppihiihdon maailmancupin pujottelukausi alkaa Levi Blackissa joka marraskuu, ja mökkejä on sekä kylän laidalla että tunturin takana. Illalliselle pääsee kävellen, ja revontulia varten riittää lyhyt ajomatka pimeään.`,
   facts: [
     { label: 'Napa\u00ADpiiriltä', value: '~140 km' },
-    { label: 'Lähin lentokenttä', value: 'KTT 15 min' },
+    { label: 'Lähin lentoasema', value: 'KTT 15 min' },
     { label: 'Rinteitä', value: '44' },
     { label: 'Pujottelun maailmancup', value: 'Joka marraskuu' },
   ],

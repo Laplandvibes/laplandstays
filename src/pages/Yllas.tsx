@@ -75,7 +75,7 @@ Tunturin eteläpuolella on Ylläsjärvi ja pohjoispuolella Äkäslompolo. Yhteis
   facts: [
     { label: 'Pisin rinne', value: '3 km' },
     { label: 'Latuverkko', value: '330 km' },
-    { label: 'Lähin lentokenttä', value: 'KTT 50 min' },
+    { label: 'Lähin lentoasema', value: 'KTT 50 min' },
     { label: 'Korkeusero', value: '464 m' },
   ],
   highlights: [

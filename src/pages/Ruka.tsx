@@ -17,7 +17,7 @@ The resort has 41 slopes and 22 lifts, and this season runs from 2 October 2026 
   facts: [
     { label: 'Slopes and lifts', value: '41 · 22' },
     { label: 'Top of the fell', value: '492 m' },
-    { label: 'Nearest airport', value: 'KAO, 30 min' },
+    { label: 'Nearest airport', value: 'KAO 30 min' },
     { label: 'Ski season 2026–27', value: '2 Oct – 2 May' },
   ],
   highlights: [
@@ -92,7 +92,7 @@ Rinteitä on 41 ja hissejä 22, ja tämän talven kausi kestää 2.10.2026–2.5
   facts: [
     { label: 'Rinteet ja hissit', value: '41 · 22' },
     { label: 'Tunturin laki', value: '492 m' },
-    { label: 'Lähin lentoasema', value: 'KAO, 30 min' },
+    { label: 'Lähin lentoasema', value: 'KAO 30 min' },
     { label: 'Hiihtokausi 2026–27', value: '2.10.–2.5.' },
   ],
   highlights: [
@@ -167,7 +167,7 @@ Das Skigebiet hat 41 Pisten und 22 Lifte, und diese Saison läuft vom 2. Oktober
   facts: [
     { label: 'Pisten und Lifte', value: '41 · 22' },
     { label: 'Gipfelhöhe', value: '492 m' },
-    { label: 'Nächster Flughafen', value: 'KAO, 30 Min.' },
+    { label: 'Nächster Flughafen', value: 'KAO 30 min' },
     { label: 'Skisaison 2026/27', value: '2. Okt. – 2. Mai' },
   ],
   highlights: [
@@ -317,7 +317,7 @@ Skidorten har 41 backar och 22 liftar, och den här säsongen pågår från den 
   facts: [
     { label: 'Backar och liftar', value: '41 · 22' },
     { label: 'Fjälltoppen', value: '492 m' },
-    { label: 'Närmaste flygplats', value: 'KAO, 30 min' },
+    { label: 'Närmaste flygplats', value: 'KAO 30 min' },
     { label: 'Skidsäsong 2026–27', value: '2 okt. – 2 maj' },
   ],
   highlights: [
@@ -392,7 +392,7 @@ La estación tiene 41 pistas y 22 remontes, y esta temporada va del 2 de octubre
   facts: [
     { label: 'Pistas y remontes', value: '41 · 22' },
     { label: 'Cima del fjäll', value: '492 m' },
-    { label: 'Aeropuerto más cercano', value: 'KAO, 30 min' },
+    { label: 'Aeropuerto más cercano', value: 'KAO 30 min' },
     { label: 'Temporada de esquí 2026–27', value: '2 oct. – 2 may.' },
   ],
   highlights: [
@@ -467,7 +467,7 @@ A estação tem 41 pistas e 22 teleféricos, e esta temporada vai de 2 de outubr
   facts: [
     { label: 'Pistas e teleféricos', value: '41 · 22' },
     { label: 'Topo do fjäll', value: '492 m' },
-    { label: 'Aeroporto mais próximo', value: 'KAO, 30 min' },
+    { label: 'Aeroporto mais próximo', value: 'KAO 30 min' },
     { label: 'Temporada de esqui 2026–27', value: '2 out. – 2 mai.' },
   ],
   highlights: [
@@ -542,7 +542,7 @@ const ko: DestinationBody = {
   facts: [
     { label: '슬로프와 리프트', value: '41 · 22' },
     { label: '산 정상', value: '492m' },
-    { label: '가장 가까운 공항', value: 'KAO, 30분' },
+    { label: '가장 가까운 공항', value: 'KAO 30분' },
     { label: '스키 시즌 2026–27', value: '10월 2일–5월 2일' },
   ],
   highlights: [
@@ -692,7 +692,7 @@ Il comprensorio conta 41 piste e 22 impianti di risalita, e questa stagione va d
   facts: [
     { label: 'Piste e impianti', value: '41 · 22' },
     { label: 'Cima del fjäll', value: '492 m' },
-    { label: 'Aeroporto più vicino', value: 'KAO, 30 min' },
+    { label: 'Aeroporto più vicino', value: 'KAO 30 min' },
     { label: 'Stagione sciistica 2026–27', value: '2 ott. – 2 mag.' },
   ],
   highlights: [
@@ -767,7 +767,7 @@ Het skigebied heeft 41 pistes en 22 liften, en dit seizoen loopt van 2 oktober 2
   facts: [
     { label: 'Pistes en liften', value: '41 · 22' },
     { label: 'Top van de fjäll', value: '492 m' },
-    { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'KAO, 30 min' },
+    { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'KAO 30 min' },
     { label: 'Skiseizoen 2026–27', value: '2 okt. – 2 mei' },
   ],
   highlights: [
@@ -842,7 +842,7 @@ const zhCN: DestinationBody = {
   facts: [
     { label: '雪道與纜車', value: '41 · 22' },
     { label: '山頂海拔', value: '492公尺' },
-    { label: '最近機場', value: 'KAO，30分鐘' },
+    { label: '最近機場', value: 'KAO 30分鐘' },
     { label: '2026–27年雪季', value: '10月2日–5月2日' },
   ],
   highlights: [

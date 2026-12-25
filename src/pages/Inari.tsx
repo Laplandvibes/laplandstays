@@ -75,7 +75,7 @@ Mökit ovat oikeasti syrjässä. Kymmenen minuutin ajon päässä kylästä voi 
     { label: 'Järven koko', value: '1 083 km²' },
     { label: 'Saaria Inari\u00ADjärvessä', value: '3 318' },
     { label: 'Saamelais\u00ADmuseo', value: 'Siida' },
-    { label: 'Lähin lentokenttä', value: 'IVL 40 min' },
+    { label: 'Lähin lentoasema', value: 'IVL 40 min' },
   ],
   highlights: [
     { title: 'Oma ranta Inarijärvellä', body: 'Rannan mökit ja hotellit ovat kaukana toisistaan. Talvella pilkitään, kesällä veneretket kulkevat pyhän Ukonkiven ohi. Saarelle ei enää saa nousta maihin.' },

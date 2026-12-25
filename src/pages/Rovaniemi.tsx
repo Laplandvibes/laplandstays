@@ -97,7 +97,7 @@ const fi: DestinationBody = {
 
 Täältä löydät ravintolat, Arktikumin sekä Alvar Aallon suunnitteleman kirjaston ja kaupungintalon. Joulupukin Pajakylä on napapiirillä noin 8 km keskustasta, ja mökkejä on lyhyen ajomatkan päässä. Jos haluat samalle matkalle revontulia, erämaata ja helpot lentoyhteydet, Rovaniemi on hyvä tukikohta.`,
   facts: [
-    { label: 'Lähin lentokenttä', value: 'RVN 10 min' },
+    { label: 'Lähin lentoasema', value: 'RVN 10 min' },
     { label: 'Väkiluku', value: '~66 000' },
     { label: 'Napapiiri', value: '8 km keskustasta' },
     { label: 'Pajakylä', value: 'Auki ympäri vuoden' },

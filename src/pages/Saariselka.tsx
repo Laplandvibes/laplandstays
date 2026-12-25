@@ -76,7 +76,7 @@ Kylä on pieni, ja hotellit, ravintolat ja rinne ovat lähellä toisiaan. Mökke
     { label: 'UKK-puisto', value: '2 550 km²' },
     { label: 'Näköala\u00ADtunturi', value: 'Kaunispää' },
     { label: 'Revontuli\u00ADyöt', value: '~200 vuodessa' },
-    { label: 'Lähin lentokenttä', value: 'IVL 25 min' },
+    { label: 'Lähin lentoasema', value: 'IVL 25 min' },
   ],
   highlights: [
     { title: 'Kansallispuisto alkaa kylästä', body: 'Urho Kekkosen kansallispuisto on Suomen toiseksi suurin. Saariselän ja Kiilopään ympärillä on noin 200 kilometriä merkittyjä reittejä. Kauempana erämaassa reittejä ei ole merkitty, ja siellä tarvitset kartan ja kompassin.' },

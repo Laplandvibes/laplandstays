@@ -25,6 +25,7 @@ export const sidoLuvut = (t: string): string => t
  * Kiinan, japanin ja korean otsikot rivittää shared/cjk fraaseittain, joten niihin ei lisätä sitovaa väliä.
  */
 export const sido = (t: string, raja = 15): string => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? sidoLuvut(t) : sidoLuvut(t)
+  .replace(/(?<![\p{L}-])(\p{L}{2,8})-(?=\p{L}{2,8}(?![\p{L}-]))/gu, '$1-\u2060') // "lasi-iglut", "Pyhä-Luosto": lyhyt sana ei katkea viivasta
   .replace(/(\S+) (\S+)$/, (koko, a: string, b: string) => (a.length + b.length <= raja ? `${a}\u00a0${b}` : koko)));
 
 /** Merkin leveys em-yksiköissä, Schibsted Grotesk 760 (mitattu puhelimen kuvista, ei alle todellisen). */
