@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Cabanas e casas de temporada em Saariselkä. Cabanas de troncos e apartamentos no vilarejo e rumo a Kakslauttanen, com capacidade, quartos e área.',
       },
       h1: 'Cabanas em Saariselkä',
-      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Saariselkä e do Kaunispää, na borda do Parque Nacional Urho Kekkonen. É a mais setentrional das quatro estações de esqui, por isso as noites de inverno aqui são as mais escuras. Cada cabana mostra a capacidade, o número de quartos, a área e a classificação por estrelas. O preço semanal e as semanas livres você confere na Lomarengas.',
+      intro: 'A Lomarengas anuncia {count} cabanas para alugar nos arredores de Saariselkä e do Kaunispää, na borda do Parque Nacional Urho Kekkonen. É a mais setentrional das quatro estações de esqui, por isso as noites de inverno aqui são as mais escuras. Cada ficha mostra a capacidade, o número de quartos, a área e a classificação por estrelas. O preço semanal e as semanas livres você confere na Lomarengas.',
       split: {
         nearH2: 'Em Saariselkä e arredores',
         nearNote: 'Cabanas no vilarejo de Saariselkä e a até 10 km dele.',

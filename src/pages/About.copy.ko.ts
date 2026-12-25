@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "숙소는 실명으로",
-        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka, Arctic TreeHouse Hotel처럼 언제나 숙소의 이름을 그대로 씁니다. 어느 숙소를 말하는지 바로 알 수 있습니다."
+        "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka, Arctic TreeHouse Hotel처럼 언제나 숙소의 실제 이름을 씁니다. 어느 숙소를 말하는지 바로 알 수 있습니다."
       },
       {
         "title": "요금은 예약 서비스에서",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "작지만 중요한 정보",
-        "body": "공항버스 요금은 키틸래에서 레비까지 13유로, 이발로에서 사리셀카까지 15유로, 로바니에미 공항에서 시내까지 8유로입니다. 스키를 신은 채 문 앞까지 갈 수 있는 곳과 가장 먼저 예약이 차는 달도 알려 드립니다."
+        "body": "공항버스 요금은 키틸래에서 레비까지 13유로, 이발로에서 사리셀카까지 15유로, 로바니에미 공항에서 도심까지 8유로입니다. 스키를 신은 채 문 앞까지 갈 수 있는 곳과 가장 먼저 예약이 차는 달도 알려 드립니다."
       }
     ],
     "ctaH2": "준비되시면 언제든",

@@ -168,7 +168,7 @@ const de: DestinationBody = {
   ],
   highlights: [
     { title: 'Die Schlucht Isokuru und ihr Wasserfall', body: 'Isokuru, die größte Schlucht des Parks, ist 220 m tief. Ein 17 Meter hoher Wasserfall stürzt in den klaren, 12 m tiefen Teich Pyhänkasteenlampi; im Teich zu baden und sich dem Wasserfall zu nähern ist verboten.' },
-    { title: 'Amethystmine Lampivaara', body: 'Etwa 5 km von Luosto entfernt liegt eine Amethystmine, die Besuchern offensteht, und jeder gräbt sich dort einen eigenen Amethyst aus. Wintertouren gibt es vom 1. November 2026 bis zum 18. April 2027. Ab dem Parkplatz Ukko-Luosto kostet eine Tour 78 € pro Erwachsenen, und darin ist die Fahrt mit dem Fahrzeug der Mine enthalten, denn Privatautos sind dort nicht erlaubt.' },
+    { title: 'Amethystmine Lampivaara', body: 'Etwa 5 km von Luosto liegt eine der wenigen Edelsteinminen der Welt, die Besucher besichtigen können, und jeder gräbt sich dort einen eigenen Amethyst aus. Wintertouren gibt es vom 1. November 2026 bis zum 18. April 2027. Ab dem Parkplatz Ukko-Luosto kostet eine Tour 78 € pro Erwachsenen. Die Fahrt zur Mine ist inbegriffen, denn Privatautos sind dort nicht erlaubt.' },
     { title: 'Zwei Skigebiete an einer Fjällkette', body: 'Pyhä hat 15 Pisten, 9 Lifte und 280 m Höhenunterschied. Luosto hat 10 Pisten und 4 Lifte. Die Saison beginnt Ende November und dauert in Pyhä bis Anfang Mai, in Luosto bis Anfang April.' },
     { title: 'Polarlicht-Alarm in Luosto', body: 'Luosto hat einen eigenen Polarlichtsensor mit kostenlosem Echtzeit-Alarm, und eine Kamera auf dem Gipfel des Fjälls Luosto überträgt den Himmel rund um die Uhr.' },
     { title: 'Alter Wald am Ukko-Luosto', body: 'An der Südwestseite von Ukko-Luosto und Lampivaara ist der Wald nie abgeholzt worden, und die Bäume sind bis zu 400 Jahre alt.' },
@@ -193,8 +193,8 @@ const de: DestinationBody = {
       items: [
         { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Mitten in Pyhä. Das Hotel hat 46 Doppelzimmer, fünf Superior-Zimmer und ein Panoramazimmer. Frühstück, Sauna und Fitnessraum sind inbegriffen.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Zimmer im Zentrum des Skigebiets mit einer Glasdecke wie in einem Iglu, jedes mit eigenem Eingang von außen.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Einige Hütten haben ein Glasdach direkt über dem Bett. Dazu gibt es Sauna, Hot Tub und Transfers vom Flughafen Rovaniemi.' },
-        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Am Ufer des Sees Pyhäjärvi neben dem Nationalpark. Die Aamu Suites bieten Platz für ein bis vier Personen.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Einige Hütten haben ein Glasdach direkt über dem Bett. Dazu gibt es Sauna, Whirlpool und Transfers vom Flughafen Rovaniemi.' },
+        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Am Ufer des Sees Pyhäjärvi neben dem Nationalpark. In den Aamu Suites schlafen ein bis vier Personen.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 Suiten im Haupthaus am See Pyhäjärvi, beheizt mit Erdwärme aus dem See.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Hotelzimmer und Apartments in sieben Größen, nahe den Pisten und dem Nationalpark.' },
       ],
@@ -310,7 +310,7 @@ const sv: DestinationBody = {
   ],
   highlights: [
     { title: 'Ravinen Isokuru och dess vattenfall', body: 'Isokuru, parkens största ravin, är 220 m djup. Ett 17 meter högt vattenfall faller ner i den klara tjärnen Pyhänkasteenlampi, som är 12 m djup; det är förbjudet att bada i tjärnen och att närma sig fallet.' },
-    { title: 'Ametistgruvan på Lampivaara', body: 'Ungefär 5 km från Luosto finns en ametistgruva som är öppen för besökare, och alla gräver fram en egen ametist. Vinterturerna går från den 1 november 2026 till den 18 april 2027. Från parkeringen vid Ukko-Luosto kostar en tur 78 € per vuxen, och då ingår gruvans egen transport, eftersom privatbilar inte är tillåtna.' },
+    { title: 'Ametistgruvan på Lampivaara', body: 'En av de få ädelstensgruvorna i världen som tar emot besökare, cirka 5 km från Luosto, och varje besökare gräver fram en egen ametist. Vinterturerna går från den 1 november 2026 till den 18 april 2027. Från parkeringen vid Ukko-Luosto kostar en tur 78 € per vuxen, med gruvans egen transport, eftersom privatbilar inte är tillåtna.' },
     { title: 'Två skidområden på samma fjällkedja', body: 'Pyhä har 15 backar, 9 liftar och 280 m fallhöjd. Luosto har 10 backar och 4 liftar. Säsongen börjar i slutet av november och pågår till början av maj i Pyhä och till början av april i Luosto.' },
     { title: 'Norrskenslarm i Luosto', body: 'Luosto har en egen norrskenssensor med ett gratis larm i realtid, och en kamera på toppen av fjället Luosto direktsänder bilder av himlen dygnet runt.' },
     { title: 'Gammelskog på Ukko-Luosto', body: 'På sydvästsidan av Ukko-Luosto och Lampivaara har skogen aldrig avverkats, och träden är upp till 400 år gamla.' },
@@ -333,10 +333,10 @@ const sv: DestinationBody = {
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Mitt i Pyhä. Hotellet har 46 dubbelrum, fem superiorrum och ett panoramarum. Frukost, bastu och gym ingår.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Mitt i Pyhä. Här finns 46 dubbelrum, fem superiorrum och ett panoramarum. Frukost, bastu och gym ingår.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Rum med igloolikt glastak mitt i skidorten, alla med egen ingång utifrån.' },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'En del stugor har glastak rakt ovanför sängen. Det finns också bastu, badtunna och transfer från Rovaniemi flygplats.' },
-        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Vid sjön Pyhäjärvi intill nationalparken. Aamu Suites har plats för en till fyra personer.' },
+        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Vid stranden av sjön Pyhäjärvi intill nationalparken. Aamu Suites har plats för en till fyra personer.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: 'Huvudbyggnaden vid sjön Pyhäjärvi har 17 sviter och värms upp med sjövärme.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Hotellrum och lägenheter i sju storlekar, nära backarna och nationalparken.' },
       ],
@@ -381,7 +381,7 @@ const es: DestinationBody = {
   ],
   highlights: [
     { title: 'El desfiladero de Isokuru y su cascada', body: 'Isokuru, el mayor desfiladero del parque, tiene 220 m de profundidad. Una cascada de 17 metros cae en el estanque de Pyhänkasteenlampi, de aguas claras y 12 m de profundidad; está prohibido bañarse en el estanque y acercarse a la cascada.' },
-    { title: 'Mina de amatistas de Lampivaara', body: 'A unos 5 km de Luosto hay una mina de amatistas abierta a las visitas, y cada persona extrae su propia amatista. Las visitas de invierno van del 1 de noviembre de 2026 al 18 de abril de 2027. Desde el aparcamiento de Ukko-Luosto, la visita cuesta 78 € por adulto, con el transporte de la propia mina incluido, porque no se permiten los coches particulares.' },
+    { title: 'Mina de amatistas de Lampivaara', body: 'Una de las pocas minas de gemas del mundo abiertas al público, a unos 5 km de Luosto, y cada visitante extrae su propia amatista. Las visitas de invierno van del 1 de noviembre de 2026 al 18 de abril de 2027. Desde el aparcamiento de Ukko-Luosto, la visita cuesta 78 € por adulto, con el transporte de la propia mina, porque no se permiten los coches particulares.' },
     { title: 'Dos zonas de esquí en la misma cadena de fjäll', body: 'Pyhä tiene 15 pistas, 9 remontes y 280 m de desnivel. Luosto tiene 10 pistas y 4 remontes. La temporada va de finales de noviembre a principios de mayo en Pyhä y hasta principios de abril en Luosto.' },
     { title: 'Alerta de auroras boreales en Luosto', body: 'Luosto tiene su propio sensor de auroras con una alerta gratuita en tiempo real, y una cámara en la cima del fjäll Luosto retransmite el cielo en directo día y noche.' },
     { title: 'Bosque antiguo en Ukko-Luosto', body: 'En la ladera suroeste de Ukko-Luosto y Lampivaara nunca se ha talado el bosque, y los árboles tienen hasta 400 años.' },
@@ -406,8 +406,8 @@ const es: DestinationBody = {
       items: [
         { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'En el centro de Pyhä. Tiene 46 habitaciones dobles, cinco habitaciones superiores y una habitación panorámica. Desayuno, sauna y gimnasio incluidos.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Habitaciones con techo de cristal en forma de iglú en el centro de la estación de esquí, cada una con entrada propia desde el exterior.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algunas cabañas tienen el techo de cristal justo encima de la cama. También hay sauna, bañera nórdica y traslados desde el aeropuerto de Rovaniemi.' },
-        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'A orillas del lago Pyhäjärvi, junto al parque nacional. Las Aamu Suites tienen capacidad para una a cuatro personas.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algunas cabañas tienen el techo de cristal justo encima de la cama. También hay sauna, jacuzzi y traslados desde el aeropuerto de Rovaniemi.' },
+        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'A orillas del lago Pyhäjärvi, junto al parque nacional. Las Aamu Suites alojan de una a cuatro personas.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suites en el edificio principal, junto al lago Pyhäjärvi, con calefacción geotérmica que se obtiene del propio lago.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Habitaciones de hotel y apartamentos de siete tamaños, cerca de las pistas y del parque nacional.' },
       ],
@@ -475,7 +475,7 @@ const ptBR: DestinationBody = {
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'No centro de Pyhä. Tem 46 quartos duplos, cinco quartos superiores e um quarto panorâmico. Café da manhã, sauna e academia estão incluídos.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'No centro de Pyhä, com 46 quartos duplos, cinco quartos superiores e um quarto panorâmico. Café da manhã, sauna e academia estão incluídos.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Quartos com teto de vidro em forma de iglu no centro da estação de esqui, cada um com entrada própria pelo lado de fora.' },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Algumas cabanas têm teto de vidro logo acima da cama. Também há sauna, banheira externa e traslados do aeroporto de Rovaniemi.' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Às margens do lago Pyhäjärvi, ao lado do parque nacional. As Aamu Suites acomodam de uma a quatro pessoas.' },
@@ -596,7 +596,7 @@ const fr: DestinationBody = {
   ],
   highlights: [
     { title: 'La gorge d’Isokuru et sa cascade', body: 'Isokuru, la plus grande gorge du parc, est profonde de 220 m. Une cascade de 17 mètres tombe dans l’étang limpide de Pyhänkasteenlampi, profond de 12 m ; la baignade dans l’étang et l’approche de la cascade sont interdites.' },
-    { title: 'La mine d’améthyste de Lampivaara', body: 'À environ 5 km de Luosto se trouve une mine d’améthyste ouverte aux visiteurs, et chacun y extrait sa propre améthyste. Les visites d’hiver ont lieu du 1er novembre 2026 au 18 avril 2027. Depuis le parking d’Ukko-Luosto, la visite coûte 78 € par adulte, avec le transport assuré par la mine, car les voitures particulières n’y sont pas autorisées.' },
+    { title: 'La mine d’améthyste de Lampivaara', body: 'L’une des rares mines de pierres précieuses au monde ouvertes aux visiteurs, à environ 5 km de Luosto, où chacun extrait sa propre améthyste. Les visites d’hiver ont lieu du 1er novembre 2026 au 18 avril 2027. Depuis le parking d’Ukko-Luosto, la visite coûte 78 € par adulte, avec le transport assuré par la mine, car les voitures particulières n’y sont pas autorisées.' },
     { title: 'Deux domaines skiables sur une même chaîne de fjälls', body: 'Pyhä compte 15 pistes, 9 remontées et 280 m de dénivelé. Luosto compte 10 pistes et 4 remontées. La saison commence fin novembre et dure jusqu’à début mai à Pyhä, jusqu’à début avril à Luosto.' },
     { title: 'Alerte aurores à Luosto', body: 'Luosto dispose de son propre capteur d’aurores boréales, avec une alerte gratuite en temps réel, et une caméra installée au sommet du fjäll de Luosto filme le ciel en direct, jour et nuit.' },
     { title: 'Forêt ancienne sur l’Ukko-Luosto', body: 'Sur les versants sud-ouest de l’Ukko-Luosto et du Lampivaara, la forêt n’a jamais été coupée, et les arbres ont jusqu’à 400 ans.' },
@@ -619,10 +619,10 @@ const fr: DestinationBody = {
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Au cœur de Pyhä. L’hôtel a 46 chambres doubles, cinq chambres supérieures et une chambre panoramique. Petit-déjeuner, sauna et salle de sport sont compris.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Au centre de Pyhä. L’hôtel a 46 chambres doubles, cinq chambres supérieures et une chambre panoramique. Le petit-déjeuner, le sauna et la salle de sport sont compris.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Chambres au toit vitré en forme d’igloo au centre de la station de ski, chacune avec sa propre entrée depuis l’extérieur.' },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Certains chalets ont un toit de verre juste au-dessus du lit. Il y a aussi un sauna, un bain nordique et des transferts depuis l’aéroport de Rovaniemi.' },
-        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Sur la rive du lac Pyhäjärvi, à côté du parc national. Les Aamu Suites accueillent une à quatre personnes.' },
+        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Sur la rive du lac Pyhäjärvi, à côté du parc national. Les Aamu Suites accueillent d’une à quatre personnes.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suites dans le bâtiment principal, au bord du lac Pyhäjärvi ; le bâtiment est chauffé grâce à l’énergie géothermique du lac.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Chambres d’hôtel et appartements en sept tailles, près des pistes et du parc national.' },
       ],
@@ -667,7 +667,7 @@ const it: DestinationBody = {
   ],
   highlights: [
     { title: 'La gola di Isokuru e la sua cascata', body: 'Isokuru, la gola più grande del parco, è profonda 220 m. Una cascata di 17 metri si getta nel limpido laghetto Pyhänkasteenlampi, profondo 12 m; è vietato fare il bagno nel laghetto e avvicinarsi alla cascata.' },
-    { title: 'Miniera di ametiste di Lampivaara', body: "A circa 5 km da Luosto c'è una miniera di ametiste aperta ai visitatori, e ognuno scava la propria ametista. Le visite invernali si svolgono dal 1° novembre 2026 al 18 aprile 2027. Dal parcheggio di Ukko-Luosto una visita costa 78 € per adulto, compreso il trasporto organizzato dalla miniera, perché le auto private non sono ammesse." },
+    { title: 'Miniera di ametiste di Lampivaara', body: "A circa 5 km da Luosto c'è una delle poche miniere di pietre preziose al mondo aperte ai visitatori, e ognuno scava la propria ametista. Le visite invernali si svolgono dal 1° novembre 2026 al 18 aprile 2027. Dal parcheggio di Ukko-Luosto una visita costa 78 € per adulto, con il trasporto della miniera incluso, perché le auto private non sono ammesse." },
     { title: 'Due aree sciistiche sulla stessa catena di fjäll', body: 'Pyhä ha 15 piste, 9 impianti e un dislivello di 280 m. Luosto ha 10 piste e 4 impianti. La stagione va da fine novembre a inizio maggio a Pyhä e fino a inizio aprile a Luosto.' },
     { title: 'Allerta aurora boreale a Luosto', body: "Luosto ha un proprio sensore per l'aurora con un'allerta gratuita in tempo reale, e una webcam in cima al fjäll Luosto trasmette in diretta le immagini del cielo giorno e notte." },
     { title: "Foresta antica sull'Ukko-Luosto", body: "Sul versante sud-occidentale dell'Ukko-Luosto e del Lampivaara la foresta non è mai stata tagliata, e gli alberi hanno fino a 400 anni." },
@@ -690,7 +690,7 @@ const it: DestinationBody = {
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Nel centro di Pyhä. Ha 46 camere doppie, cinque camere superior e una camera panoramica. Colazione, sauna e palestra sono incluse.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Nel centro di Pyhä, con 46 camere doppie, cinque camere superior e una camera panoramica. Colazione, sauna e palestra sono incluse.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: "Camere con un soffitto di vetro simile a un igloo nel centro della stazione sciistica, ognuna con un proprio ingresso dall'esterno." },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: "Alcuni chalet hanno il tetto di vetro proprio sopra il letto. Ci sono anche sauna, vasca riscaldata e transfer dall'aeroporto di Rovaniemi." },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Sulla riva del lago Pyhäjärvi, accanto al parco nazionale. Le Aamu Suites ospitano da una a quattro persone.' },
@@ -738,7 +738,7 @@ const nl: DestinationBody = {
   ],
   highlights: [
     { title: 'De kloof Isokuru en de waterval', body: 'Isokuru, de grootste kloof van het park, is 220 m diep. Een waterval van 17 meter stort in het heldere meertje Pyhänkasteenlampi, dat 12 m diep is; zwemmen in het meertje en het naderen van de waterval zijn verboden.' },
-    { title: 'Amethistmijn Lampivaara', body: 'Ongeveer 5 km van Luosto ligt een amethistmijn die open is voor bezoekers, en iedereen graaft er zelf een amethist op. De winterrondleidingen lopen van 1 november 2026 tot 18 april 2027. Vanaf de parkeerplaats Ukko-Luosto kost een rondleiding € 78 per volwassene, inclusief de rit met het eigen vervoer van de mijn, want privéauto’s zijn er niet toegestaan.' },
+    { title: 'Amethistmijn Lampivaara', body: 'Deze mijn, ongeveer 5 km van Luosto, is een van de weinige edelsteenmijnen ter wereld die open zijn voor bezoekers. Elke bezoeker graaft er zelf een amethist op. De winterrondleidingen lopen van 1 november 2026 tot 18 april 2027. Vanaf de parkeerplaats Ukko-Luosto kost een rondleiding € 78 per volwassene, inclusief het eigen vervoer van de mijn, want privéauto’s zijn er niet toegestaan.' },
     { title: 'Twee skigebieden op één fjällketen', body: 'Pyhä heeft 15 pistes, 9 liften en 280 m hoogteverschil. Luosto heeft 10 pistes en 4 liften. Het seizoen begint eind november en loopt in Pyhä tot begin mei, in Luosto tot begin april.' },
     { title: 'Noorderlichtalarm in Luosto', body: 'Luosto heeft een eigen noorderlichtsensor met een gratis realtime-alarm, en een camera boven op de fjäll Luosto zendt de hemel de klok rond live uit.' },
     { title: 'Oud bos op Ukko-Luosto', body: 'Op de zuidwestflank van Ukko-Luosto en Lampivaara is het bos nooit gekapt, en de bomen zijn tot 400 jaar oud.' },
@@ -761,10 +761,10 @@ const nl: DestinationBody = {
     {
       title: 'Pyhä',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Midden in Pyhä. Het hotel heeft 46 tweepersoonskamers, vijf superiorkamers en één panoramakamer. Ontbijt, sauna en fitnessruimte zijn inbegrepen.' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: 'Midden in Pyhä. Er zijn 46 tweepersoonskamers, vijf superiorkamers en één panoramakamer. Ontbijt, sauna en fitnessruimte zijn inbegrepen.' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: 'Kamers met een glazen plafond in iglovorm midden in het skigebied, elk met een eigen ingang van buitenaf.' },
-        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Een deel van de huisjes heeft een glazen dak recht boven het bed. Er is ook een sauna, een hottub en een transfer vanaf de luchthaven van Rovaniemi.' },
-        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Aan het meer Pyhäjärvi, naast het nationaal park. De Aamu Suites bieden plaats aan één tot vier personen.' },
+        { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: 'Een deel van de huisjes heeft een glazen dak recht boven het bed. Er zijn ook een sauna, een hottub en transfers vanaf de luchthaven van Rovaniemi.' },
+        { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: 'Aan het meer Pyhäjärvi, naast het nationaal park. In de Aamu Suites slapen één tot vier personen.' },
         { name: 'Kurula’s Resort', propertyQuery: 'Kurula’s Resort', sid: 'destination_pyha_kurulas', note: '17 suites in het hoofdgebouw aan het meer Pyhäjärvi, verwarmd met geothermische energie uit het meer.' },
         { name: 'Ski-Inn Kultakero', propertyQuery: 'Ski-Inn Kultakero', sid: 'destination_pyha_kultakero', note: 'Hotelkamers en appartementen in zeven formaten, dicht bij de pistes en het nationaal park.' },
       ],
@@ -809,7 +809,7 @@ const zhCN: DestinationBody = {
   ],
   highlights: [
     { title: 'Isokuru峽谷與瀑布', body: '公園內最大的峽谷Isokuru深220公尺。一道17公尺高的瀑布落入清澈的Pyhänkasteenlampi池，池深12公尺；禁止在池中游泳，也禁止靠近瀑布。' },
-    { title: 'Lampivaara紫水晶礦', body: '距盧奧斯托約5公里有一座開放參觀的紫水晶礦場，每個人都能親手挖一顆自己的紫水晶。冬季導覽從2026年11月1日到2027年4月18日。從Ukko-Luosto停車場出發的導覽，成人每人78歐元，包含礦場自己的接駁車，因為私人汽車不得進入。' },
+    { title: 'Lampivaara紫水晶礦', body: '世界上少數開放參觀的寶石礦場之一，距盧奧斯托約5公里，每位遊客都能親手挖一顆屬於自己的紫水晶。冬季導覽從2026年11月1日到2027年4月18日。從Ukko-Luosto停車場出發的導覽，成人每人78歐元，已含礦場自己的接駁車，因為私人汽車不得進入。' },
     { title: '同一條山嶺上的兩座滑雪場', body: '皮哈有15條雪道、9座纜車，垂直落差280公尺。盧奧斯托有10條雪道和4座纜車。雪季從11月下旬開始，皮哈持續到5月初，盧奧斯托持續到4月初。' },
     { title: '盧奧斯托的極光警報', body: '盧奧斯托有自己的極光感測器，提供免費的即時警報；盧奧斯托山頂的攝影機也全天候直播天空。' },
     { title: 'Ukko-Luosto的老森林', body: 'Ukko-Luosto和Lampivaara西南坡的森林從未遭到砍伐，樹齡最高可達400年。' },
@@ -832,7 +832,7 @@ const zhCN: DestinationBody = {
     {
       title: '皮哈',
       items: [
-        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: '位於皮哈中心。有46間雙人房、五間高級客房和一間全景客房。含早餐、桑拿與健身房。' },
+        { name: 'Hotel Pyhätunturi', propertyQuery: 'Hotel Pyhätunturi', sid: 'destination_pyha_hotel', note: '位於皮哈中心，有46間雙人房、五間高級客房和一間全景客房。含早餐、桑拿與健身房。' },
         { name: 'Pyhä Igloos', propertyQuery: 'Pyhä Igloos', sid: 'destination_pyha_igloos', note: '位於滑雪場中心，客房有冰屋造型的玻璃天花板，每間都有從戶外進出的獨立入口。' },
         { name: 'Northern Lights Village Pyhä', propertyQuery: 'Northern Lights Village Pyhä', sid: 'destination_pyha_nlv', note: '部分小屋在床的正上方有玻璃屋頂。另有桑拿、熱水浴缸，以及羅瓦涅米機場接送。' },
         { name: 'Sunday Morning Resort', propertyQuery: 'Sunday Morning Resort', sid: 'destination_pyha_sunday_morning', note: '位於國家公園旁的Pyhäjärvi湖畔。Aamu Suites可住一到四人。' },

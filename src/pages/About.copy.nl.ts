@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Accommodaties bij naam",
-        "body": "We noemen een plek altijd bij de eigen naam, zoals Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka of Arctic TreeHouse Hotel. U weet meteen welke plek we bedoelen."
+        "body": "We gebruiken altijd de eigen naam van een plek, bijvoorbeeld Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka of Arctic TreeHouse Hotel. U weet meteen welke plek we bedoelen."
       },
       {
         "title": "De prijs van de boekingsdienst",

@@ -60,7 +60,7 @@ const fr: IceHotelsCopy = {
     facts: [
       'Ouvert du 25 décembre 2026 au 4 avril 2027, tous les jours de 10 h à 22 h.',
       'Entièrement reconstruit chaque année depuis 2001, en neige et en glace naturelle. Le thème de l’hiver 2026–27 est « L’Âge de glace », d’après la série de films.',
-      'On ne peut dormir que dans une seule suite de neige pour deux, vendue en forfait avec une visite guidée, le dîner au restaurant de glace, une kota avec sauna et jacuzzi, et le petit-déjeuner dans un restaurant chauffé. Elle se réserve par e-mail auprès de SnowVillage, et sa page web décrit encore l’hiver 2025–26.',
+      'Pour la nuit, il n’existe qu’une seule suite de neige pour deux, vendue en forfait avec une visite guidée, un dîner au restaurant de glace, une kota avec sauna et bain à remous, et le petit-déjeuner dans un restaurant chauffé. Elle se réserve par e-mail auprès de SnowVillage, et sa page décrit encore l’hiver 2025–26.',
       'Un bus circule tous les jours depuis Levi et Ylläs pendant les heures d’ouverture.',
     ],
   },
@@ -78,7 +78,7 @@ const fr: IceHotelsCopy = {
   nightEyebrow: 'Avant de réserver',
   nightH2: 'À quoi ressemble une nuit dans la neige',
   night: [
-    { title: 'Sous zéro toute la nuit', body: 'À l’Arctic SnowHotel, il fait entre 0 et −5 °C dans la chambre toute la nuit et, à Lucky Ranch, toujours moins de 0 °C. Le froid fait partie de l’expérience. Si vous voulez une chambre chauffée, choisissez un igloo de verre.' },
+    { title: 'Sous zéro toute la nuit', body: 'Chez Arctic SnowHotel, la chambre reste entre 0 et −5 °C toute la nuit et, chez Lucky Ranch, la température est toujours inférieure à 0 °C. Le froid fait partie de la nuit. Si vous voulez une chambre chauffée, choisissez un igloo de verre.' },
     { title: 'Tout repose sur le sac de couchage', body: 'Arctic SnowHotel fournit des sacs de couchage conçus pour le froid extrême, Lucky Ranch des sacs de couchage chauds et des bouillottes. Inutile d’apporter les vôtres.' },
     { title: 'Une pièce chauffée juste à côté', body: 'Arctic SnowHotel dispose du Snowhotel Lounge chauffé et d’un sauna, Lucky Ranch d’un camp de base chauffé à côté des igloos. Si la nuit devient trop froide, vous avez un endroit où vous réchauffer.' },
     { title: 'Avec des enfants', body: 'Arctic SnowHotel déconseille la nuit dans ses chambres de neige aux enfants de moins de 5 ans. Lucky Ranch recommande ses igloos aux adultes et aux enfants en bonne santé. SnowVillage n’indique aucune limite d’âge : renseignez-vous avant de réserver.' },
@@ -94,7 +94,7 @@ const fr: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: 'Rovaniemi, à 26 km du centre',
       season: 'Du 15 décembre au 31 mars, tous les jours de 10 h à 20 h',
-      what: 'Billet à la journée pour voir les œuvres de neige et de glace, la chapelle de glace, le restaurant de glace et le bar de glace. Vous pouvez ajouter une visite guidée de 45 minutes.',
+      what: 'Billet pour la journée donnant accès aux œuvres de neige et de glace, à la chapelle de glace, au restaurant de glace et au bar de glace. Vous pouvez ajouter une visite guidée de 45 minutes.',
     },
     {
       name: 'Lapland Hotels SnowVillage',

@@ -54,7 +54,7 @@ const de: IceHotelsCopy = {
     facts: [
       'Geöffnet vom 25. Dezember 2026 bis zum 4. April 2027, täglich 10:00–22:00 Uhr.',
       'Seit 2001 wird es jedes Jahr von Grund auf aus Schnee und Natureis neu gebaut. Das Thema für den Winter 2026/27 ist Ice Age, nach der gleichnamigen Filmreihe.',
-      'Übernachten können Sie nur in einer einzigen Schneesuite für zwei Personen. Es gibt sie als Paket mit Führung, Abendessen im Eisrestaurant, einer Kota-Hütte mit Sauna und Whirlpool sowie Frühstück in einem warmen Restaurant. Sie buchen sie per E-Mail beim SnowVillage, und die Webseite zur Suite beschreibt noch den Winter 2025/26.',
+      'Übernachten können Sie nur in einer einzigen Schneesuite für zwei Personen. Die Suite gibt es als Paket mit Führung, Abendessen im Eisrestaurant, einer Kota-Hütte mit Sauna und Whirlpool sowie Frühstück in einem warmen Restaurant. Gebucht wird sie per E-Mail beim SnowVillage, und ihre Seite beschreibt noch den Winter 2025/26.',
       'Während der Öffnungszeiten fährt täglich ein Bus ab Levi und Ylläs.',
     ],
   },
@@ -72,7 +72,7 @@ const de: IceHotelsCopy = {
   nightEyebrow: 'Vor der Buchung',
   nightH2: 'Was Sie in einer Nacht im Schnee erwartet',
   night: [
-    { title: 'Es bleibt unter null', body: 'Im Arctic SnowHotel liegt die Temperatur im Zimmer die ganze Nacht zwischen 0 und −5 °C, auf der Lucky Ranch immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, nehmen Sie ein Glasiglu.' },
+    { title: 'Es bleibt unter null', body: 'Im Arctic SnowHotel liegt die Temperatur im Zimmer die ganze Nacht zwischen 0 und −5 °C, auf der Lucky Ranch immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, wählen Sie ein Glasiglu.' },
     { title: 'Der Schlafsack hält warm', body: 'Das Arctic SnowHotel stellt Schlafsäcke für extreme Kälte bereit, die Lucky Ranch warme Schlafsäcke und Wärmflaschen. Einen eigenen Schlafsack müssen Sie nicht mitbringen.' },
     { title: 'Ein warmer Raum gleich nebenan', body: 'Das Arctic SnowHotel hat die warme Snowhotel Lounge und eine Sauna, die Lucky Ranch ein warmes Basecamp neben den Iglus. Wird es Ihnen nachts zu kalt, können Sie dorthin ausweichen.' },
     { title: 'Kinder', body: 'Das Arctic SnowHotel rät von einer Nacht in seinen Schneezimmern mit Kindern unter 5 Jahren ab. Die Lucky Ranch empfiehlt ihre Iglus gesunden Erwachsenen und Kindern. Das SnowVillage nennt keine Altersgrenze, fragen Sie also vor der Buchung nach.' },

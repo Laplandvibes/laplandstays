@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Stugor och semesterbostäder i Saariselkä. Timmerstugor och lägenheter i byn och mot Kakslauttanen med antal personer, sovrum och storlek.',
       },
       h1: 'Stugor i Saariselkä',
-      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så vinternätterna är mörkast här. På varje kort ser du antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns hos Lomarengas.',
+      intro: 'Lomarengas har {count} hyrstugor runt Saariselkä och Kaunispää, i utkanten av Urho Kekkonens nationalpark. Det är den nordligaste av de fyra skidorterna, så vinternätterna är mörkast här. Varje kort visar antal personer, sovrum, storlek och stjärnklassning. Veckopris och lediga veckor finns på Lomarengas.',
       split: {
         nearH2: 'Saariselkä med omnejd',
         nearNote: 'Stugor i byn Saariselkä och upp till 10 km därifrån.',
@@ -217,7 +217,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Bilder och uppgifter ur Lomarengas produktdata. Pris och lediga veckor finns på Lomarengas webbplats, där du också bokar. Lomarengas finns på finska och engelska; länkarna öppnar den engelska versionen.',
   distance: 'cirka {km} km {from}',
   distanceUnder1: 'under 1 km {from}',
-  distanceNote: 'Avstånden är mätta fågelvägen från stugans läge (enligt dess sida hos Lomarengas) till närmaste by, centrum eller skidort och avrundade till närmaste kilometer. Med bil är avståndet längre.',
+  distanceNote: 'Avstånden är mätta fågelvägen från stugans läge (enligt dess sida på Lomarengas) till närmaste by, centrum eller skidort och avrundade till närmaste kilometer. Vägavståndet är längre.',
   otherAreasH2: 'Stugor på andra orter',
   destinationLink: 'Hotell, igloor och guide',
   breadcrumbHome: 'Hem',

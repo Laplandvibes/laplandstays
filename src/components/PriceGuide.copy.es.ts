@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Alojamientos de Laponia por precio',
   heading: 'Del más caro al más asequible',
-  lead: 'Cinco tipos de noche en Laponia, de la más cara a la más barata, con ejemplos de cada una. El precio depende de la temporada y de la semana, así que consúltelo en el servicio de reservas para sus fechas.',
+  lead: 'Cinco tipos de noche en Laponia, de la más cara a la más barata, con ejemplos de cada uno. El precio depende de la temporada y de la semana, así que lo verá en el servicio de reservas para sus propias fechas.',
   scale: { low: 'Más asequible', high: 'Más caro' },
   tiers: [
     {

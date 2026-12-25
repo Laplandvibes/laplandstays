@@ -57,7 +57,7 @@ const sv: IceHotelsCopy = {
     facts: [
       'Öppet från den 25 december 2026 till den 4 april 2027, varje dag kl. 10.00–22.00.',
       'Har byggts upp från grunden av snö och naturis varje år sedan 2001. Temat för vintern 2026–27 är Ice Age, efter filmserien.',
-      'Övernatta kan du bara i en enda snösvit för två, som säljs som ett paket med guidad tur, middag i isrestaurangen, en kåta med bastu och badtunna samt frukost i en varm restaurang. Du bokar den hos SnowVillage via e-post, och sidan om sviten beskriver fortfarande vintern 2025–26.',
+      'Övernattning finns bara i en enda snösvit för två, som säljs som ett paket med guidad tur, middag i isrestaurangen, en kåta med bastu och badtunna samt frukost i en varm restaurang. Sviten bokas hos SnowVillage via e-post, och sidan om den beskriver fortfarande vintern 2025–26.',
       'Under öppettiderna går det buss varje dag från Levi och Ylläs.',
     ],
   },

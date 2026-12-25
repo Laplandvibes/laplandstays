@@ -23,8 +23,8 @@ const copy: ChromeCopy = {
     eyebrow: 'Hospedagem na Lapônia · Finlândia',
     h1: 'Hospedagem na Lapônia',
     lead: 'Um iglu de vidro para ver a aurora boreal do travesseiro, uma cabana de troncos com sauna própria e o lago na porta, ou um bom hotel no vilarejo.',
-    leadSummer: 'Uma cabana à beira do lago com sauna própria e o sol da meia-noite do lado de fora da janela, um lodge à margem de um rio ou um bom hotel no centro do vilarejo.',
-    disclosure: 'Esta página contém links de afiliados. Se você reservar por eles, o LaplandStays recebe uma pequena comissão, e isso não custa nada para você.',
+    leadSummer: 'Uma cabana à beira do lago com sauna própria e o sol da meia-noite na janela, um lodge à margem de um rio ou um bom hotel no vilarejo.',
+    disclosure: 'Esta página contém links de afiliados. Se você reservar por eles, o LaplandStays recebe uma pequena comissão, sem custo para você.',
     alt: "Uma casa de toras com as janelas acesas, auroras boreais verdes no céu estrelado e um pátio nevado à beira de um pinheiral",
     altSummer: 'Uma casinha vermelha numa encosta verde à beira do lago em Inari, numa noite de junho, com o lago calmo e o céu claro à esquerda',
   },
@@ -52,7 +52,7 @@ const copy: ChromeCopy = {
   newsletter: {
     eyebrow: 'LaplandStays Insider',
     h2: 'Planeje sua viagem à Lapônia com a gente',
-    lead: 'Só escrevemos quando há algo para contar. Como está a temporada, quando os iglus e as cabanas costumam esgotar e o que reservar primeiro. Você escolhe os dias e põe as meias de lã na mala.',
+    lead: 'Só escrevemos quando temos algo para contar, por exemplo como está a temporada, quando os iglus e as cabanas costumam esgotar e o que reservar primeiro. Você escolhe os dias e põe as meias de lã na mala.',
     emailPlaceholder: 'seu@email.com',
     emailLabel: 'Endereço de e-mail',
     submit: 'Receber o próximo e-mail',
@@ -64,7 +64,7 @@ const copy: ChromeCopy = {
     benefits: [
       { title: 'Temporada de aurora boreal', body: 'Quando a temporada chega ao auge, como ler a previsão Kp e quais meses são os mais escuros sob um teto de vidro.' },
       { title: 'Quando os iglus abrem para reserva', body: 'Quando Kakslauttanen, Levin Iglut, Star Arctic e Aurora Village costumam abrir a temporada, e quais noites esgotam primeiro.' },
-      { title: 'Ajuda no planejamento', body: 'Quando ir, o que reservar primeiro e o que dá para pular. Contamos como contaríamos a um amigo.' },
+      { title: 'Ajuda no planejamento', body: 'Quando vir, o que reservar primeiro e o que dá para pular. Contamos como contaríamos a um amigo.' },
       { title: 'Dicas de parceiros', body: 'Destacamos as ofertas de temporada dos nossos parceiros quando elas existem.' },
     ],
   },

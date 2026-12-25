@@ -45,7 +45,7 @@ const copy: CabinAreaPageCopy = {
         description: 'Ferienhäuser und Hütten in Saariselkä. Blockhütten und Apartments im Dorf und Richtung Kakslauttanen mit Personenzahl, Schlafzimmern und Größe.',
       },
       h1: 'Saariselkä Ferienhäuser',
-      intro: 'Lomarengas führt {count} Ferienhäuser rund um Saariselkä und den Kaunispää, am Rand des Urho-Kekkonen-Nationalparks. Es ist das nördlichste der vier Skigebiete, deshalb sind die Winternächte hier am dunkelsten. Zu jedem Haus sehen Sie die Personenzahl, die Zahl der Schlafzimmer, die Größe und die Sterne. Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
+      intro: 'Lomarengas führt {count} Ferienhäuser rund um Saariselkä und den Kaunispää, am Rand des Urho-Kekkonen-Nationalparks. Es ist das nördlichste der vier Skigebiete, deshalb sind die Winternächte hier am dunkelsten. Jede Karte zeigt Personenzahl, Schlafzimmer, Größe und Sterne. Wochenpreis und freie Wochen sehen Sie bei Lomarengas.',
       split: {
         nearH2: 'Saariselkä und Umgebung',
         nearNote: 'Ferienhäuser im Ort Saariselkä und bis zu 10 km davon entfernt.',
@@ -217,7 +217,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Fotos und Angaben aus den Produktdaten von Lomarengas. Preis und freie Wochen sehen Sie auf der Lomarengas-Website, wo auch gebucht wird.',
   distance: 'etwa {km} km {from}',
   distanceUnder1: 'unter 1 km {from}',
-  distanceNote: 'Die Entfernung wird als Luftlinie vom Standort des Hauses (laut Angabe auf der Lomarengas-Seite) bis zum nächsten Ort, Stadtzentrum oder Skigebiet gemessen und auf ganze Kilometer gerundet. Auf der Straße ist der Weg länger.',
+  distanceNote: 'Die Entfernung wird als Luftlinie vom Standort des Hauses (laut Angabe auf der Lomarengas-Seite) bis zum nächsten Ort oder Skigebiet gemessen und auf ganze Kilometer gerundet. Auf der Straße ist der Weg länger.',
   otherAreasH2: 'Ferienhäuser an anderen Orten',
   destinationLink: 'Hotels, Iglus und Reiseführer',
   breadcrumbHome: 'Startseite',

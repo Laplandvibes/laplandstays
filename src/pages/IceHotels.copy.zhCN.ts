@@ -56,7 +56,7 @@ const zhCN: IceHotelsCopy = {
     facts: [
       '開放期間為2026年12月25日至2027年4月4日，每天10:00–22:00。',
       '自2001年起，每年都用雪和天然冰從頭打造。2026–27年冬季以電影系列《冰原歷險記》（Ice Age）為主題。',
-      '能過夜的只有一間雙人雪屋套房，以套裝行程販售，內容包括導覽、在冰餐廳享用晚餐、一間附桑拿與熱水浴缸的傳統小屋（kota），以及在溫暖的餐廳吃早餐。請以電子郵件向SnowVillage預訂，套房的網頁上寫的仍是2025–26年冬季的內容。',
+      '能過夜的只有一間雙人雪屋套房，以套裝行程販售，內容包括導覽、在冰餐廳享用晚餐、一間附桑拿與熱水浴缸的拉普蘭傳統小屋（kota），以及在溫暖的餐廳吃早餐。這間套房需以電子郵件向SnowVillage預訂，而且套房頁面上寫的仍是2025–26年冬季的內容。',
       '開放時間內，每天都有巴士從萊維和於拉斯開往這裡。',
     ],
   },
@@ -74,7 +74,7 @@ const zhCN: IceHotelsCopy = {
   nightEyebrow: '訂房之前',
   nightH2: '在雪屋過夜是什麼感覺',
   night: [
-    { title: '整夜都在零度以下', body: 'Arctic SnowHotel的房間整夜在0至−5°C之間，Lucky Ranch則始終低於0°C。寒冷也是體驗的一部分。想要有暖氣的房間，請選玻璃屋。' },
+    { title: '整夜都在零度以下', body: 'Arctic SnowHotel的房間整夜維持在0至−5°C之間，Lucky Ranch的雪屋則始終低於0°C。寒冷也是這一晚的一部分。想要有暖氣的房間，請選玻璃屋。' },
     { title: '保暖靠睡袋', body: 'Arctic SnowHotel提供專為極寒設計的睡袋，Lucky Ranch則提供保暖睡袋和熱水袋。您不必自備。' },
     { title: '溫暖的地方就在隔壁', body: 'Arctic SnowHotel有溫暖的Snowhotel Lounge和桑拿，Lucky Ranch的雪屋旁則有溫暖的休息小屋。夜裡如果太冷，隨時有地方可去。' },
     { title: '兒童', body: 'Arctic SnowHotel不建議未滿5歲的兒童在雪屋客房過夜。Lucky Ranch推薦身體健康的大人和小孩入住雪屋。SnowVillage沒有說明年齡規定，請在訂房前先詢問。' },
@@ -90,7 +90,7 @@ const zhCN: IceHotelsCopy = {
       name: 'Arctic SnowHotel',
       place: '羅瓦涅米，距市中心26公里',
       season: '12月15日–3月31日，每天10:00–20:00',
-      what: '日間門票可參觀冰雪藝術、冰教堂、冰餐廳和冰吧。可以加購45分鐘的導覽。',
+      what: '日間門票可參觀冰雪藝術、冰教堂、冰餐廳和冰吧，也可以加購45分鐘的導覽。',
     },
     {
       name: 'Lapland Hotels SnowVillage',

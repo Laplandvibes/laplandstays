@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "Alojamientos por su nombre",
-        "body": "Siempre usamos el nombre propio de cada lugar, como Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka o Arctic TreeHouse Hotel. Así sabe enseguida a cuál nos referimos."
+        "body": "Usamos siempre el nombre propio del alojamiento, por ejemplo Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Nellim, Apukka o Arctic TreeHouse Hotel. Así sabe enseguida de qué sitio hablamos."
       },
       {
         "title": "El precio del servicio de reservas",

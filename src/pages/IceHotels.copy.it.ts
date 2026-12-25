@@ -55,7 +55,7 @@ const it: IceHotelsCopy = {
     facts: [
       "Aperto dal 25 dicembre 2026 al 4 aprile 2027, tutti i giorni dalle 10:00 alle 22:00.",
       "Dal 2001 viene ricostruito da zero ogni anno con neve e ghiaccio naturale. Il tema dell'inverno 2026–27 è L'era glaciale, ispirato alla serie di film.",
-      "Per dormire c'è una sola suite di neve per due, venduta come pacchetto con visita guidata, cena nel ristorante di ghiaccio, una kota con sauna e vasca idromassaggio, e colazione in un ristorante riscaldato. Si prenota via e-mail presso lo SnowVillage, e la sua pagina web descrive ancora l'inverno 2025–26.",
+      "I pernottamenti si limitano a una sola suite di neve per due persone, venduta in pacchetto con visita guidata, cena nel ristorante di ghiaccio, una capanna kota con sauna e vasca idromassaggio, e colazione in un ristorante riscaldato. Si prenota scrivendo un'e-mail allo SnowVillage, e la sua pagina descrive ancora l'inverno 2025–26.",
       "Durante l'orario di apertura un autobus parte ogni giorno da Levi e da Ylläs.",
     ],
   },
@@ -73,7 +73,7 @@ const it: IceHotelsCopy = {
   nightEyebrow: "Prima di prenotare",
   nightH2: "Com'è una notte nella neve",
   night: [
-    { title: "La camera resta sotto zero", body: "All'Arctic SnowHotel la camera resta tra 0 e −5 °C per tutta la notte, e al Lucky Ranch è sempre sotto 0 °C. Il freddo fa parte dell'esperienza. Se vuole una camera riscaldata, scelga un igloo di vetro." },
+    { title: "La camera resta sotto zero", body: "All'Arctic SnowHotel la camera resta tra 0 e −5 °C per tutta la notte, e al Lucky Ranch è sempre sotto 0 °C. Il freddo fa parte della notte. Se vuole una camera riscaldata, scelga un igloo di vetro." },
     { title: "Il lavoro lo fa il sacco a pelo", body: "L'Arctic SnowHotel fornisce sacchi a pelo pensati per il freddo estremo, il Lucky Ranch sacchi a pelo caldi e borse dell'acqua calda. Non occorre portare il proprio." },
     { title: "Accanto c'è un ambiente caldo", body: "L'Arctic SnowHotel ha la Snowhotel Lounge riscaldata e una sauna, il Lucky Ranch un campo base riscaldato accanto agli igloo. Se la notte si fa troppo fredda, c'è un posto dove rifugiarsi." },
     { title: "Bambini", body: "L'Arctic SnowHotel sconsiglia una notte nelle sue camere di neve ai bambini sotto i 5 anni. Il Lucky Ranch consiglia i suoi igloo ad adulti e bambini in buona salute. Lo SnowVillage non indica limiti di età: chieda prima di prenotare." },
@@ -89,7 +89,7 @@ const it: IceHotelsCopy = {
       name: "Arctic SnowHotel",
       place: "Rovaniemi, a 26 km dal centro",
       season: "15 dicembre – 31 marzo, tutti i giorni 10:00–20:00",
-      what: "Biglietto giornaliero per le opere di neve e ghiaccio, la cappella di ghiaccio, il ristorante di ghiaccio e il bar di ghiaccio. Può aggiungere una visita guidata di 45 minuti.",
+      what: "Biglietto giornaliero per le opere di neve e ghiaccio, la cappella, il ristorante e il bar di ghiaccio. Può aggiungere una visita guidata di 45 minuti.",
     },
     {
       name: "Lapland Hotels SnowVillage",

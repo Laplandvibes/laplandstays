@@ -4,7 +4,7 @@ import type { PriceGuideCopy } from './PriceGuide.copy.en'
 const copy: PriceGuideCopy = {
   eyebrow: 'Boenden i Lappland efter pris',
   heading: 'Från dyrast till billigast',
-  lead: 'Fem sorters Lapplandsnätter från den dyraste till den billigaste, med exempel på varje. Priset beror på säsongen och veckan, så du ser det hos bokningstjänsten för dina egna datum.',
+  lead: 'Fem sorters nätter i Lappland, från den dyraste till den billigaste, med exempel på varje sort. Priset beror på säsongen och veckan, så du ser det i bokningstjänsten för dina egna datum.',
   scale: { low: 'Billigare', high: 'Dyrare' },
   tiers: [
     {

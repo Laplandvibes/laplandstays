@@ -220,7 +220,7 @@ const copy: CabinAreaPageCopy = {
   dataNote: 'Photos et informations issues des données produits de Lomarengas. Le prix et les semaines libres figurent sur le site de Lomarengas, où se fait la réservation. Lomarengas n’est disponible qu’en finnois et en anglais ; les liens ouvrent la version anglaise.',
   distance: 'à environ {km} km {from}',
   distanceUnder1: 'à moins de 1 km {from}',
-  distanceNote: 'Les distances sont mesurées à vol d’oiseau, de l’emplacement du chalet (tel qu’indiqué sur sa page Lomarengas) jusqu’au village, au centre-ville ou à la station les plus proches, puis arrondies au kilomètre. Par la route, le trajet est plus long.',
+  distanceNote: 'Les distances sont mesurées à vol d’oiseau, de l’emplacement du chalet (tel qu’indiqué sur sa page Lomarengas) jusqu’au point de référence le plus proche (village, centre-ville ou station), puis arrondies au kilomètre. Par la route, le trajet est plus long.',
   otherAreasH2: 'Chalets dans d’autres destinations',
   destinationLink: 'Hôtels, igloos et guide',
   breadcrumbHome: 'Accueil',

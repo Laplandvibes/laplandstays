@@ -70,7 +70,7 @@ const copy: PageCopy = {
     "useLabel": "用途",
     "reviewerEyebrow": "このサイトの管理者",
     "reviewerH2": "LaplandStaysを運営する人",
-    "reviewerRole": "編集・発行 · LaPeso Oy",
+    "reviewerRole": "編集者兼運営者（LaPeso Oy）",
     "reviewerBody1": "Vesa PesolaはLaPeso Oyの創業者で、LaplandStaysとLaplandVibesネットワークの各サイトの内容に責任を負っています。ご質問、提携、訂正のご連絡はこちらへ。",
     "reviewerBody2": "通常は当日中にお返事します。",
     "corrEyebrow": "誤りがあった場合",

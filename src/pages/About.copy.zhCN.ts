@@ -44,7 +44,7 @@ const copy: PageCopy = {
     "principles": [
       {
         "title": "以實名介紹住宿",
-        "body": "我們一律使用住宿自己的名稱，例如Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Nellim、Apukka或Arctic TreeHouse Hotel。您馬上就知道我們說的是哪一間。"
+        "body": "我們一律使用住宿的實際名稱，例如Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Nellim、Apukka或Arctic TreeHouse Hotel。您一看就知道我們說的是哪一間。"
       },
       {
         "title": "價格以預訂服務為準",
@@ -56,7 +56,7 @@ const copy: PageCopy = {
       },
       {
         "title": "關鍵的小細節",
-        "body": "機場巴士從基蒂萊到萊維13歐元，從伊瓦洛到薩利色爾卡15歐元，從羅瓦涅米機場到市中心8歐元。我們也會告訴您哪裡可以滑雪直達門口，以及哪些月份最先訂滿。"
+        "body": "機場巴士票價為基蒂萊到萊維13歐元、伊瓦洛到薩利色爾卡15歐元、羅瓦涅米機場到市中心8歐元。我們也會告訴您哪裡可以滑雪直達門口，以及哪些月份最先訂滿。"
       }
     ],
     "ctaH2": "隨時為您準備好",

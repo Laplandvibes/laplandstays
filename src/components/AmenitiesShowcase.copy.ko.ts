@@ -3,17 +3,17 @@ import type { Copy } from './AmenitiesShowcase.copy.types'
 const copy: Copy = {
     eyebrow: '숙소에 포함된 것',
     h2: '여행을 결정짓는 6가지',
-    lead: '이 가운데 무엇이 중요한지 먼저 생각해 보세요. 어떤 숙소에 딸려 있는지, 어디에서 확인해야 하는지 알려 드립니다.',
+    lead: '이 가운데 무엇이 중요한지 먼저 생각해 보세요. 어느 숙소에 포함되어 있고 어디에서 따로 확인해야 하는지 알려 드립니다.',
     lookForLabel: '찾을 수 있는 곳',
     cta: '예약 가능한 숙소 보기',
 
     ctaByDestination: '또는 목적지 선택:',
     items: [
-      { title: '전용 사우나', body: '캐빈과 빌라에는 거의 언제나 전용 사우나가 있습니다. 호숫가에서는 장작으로, 아파트에서는 전기로 데우는 곳이 많습니다. 호숫가 캐빈에서는 사우나에서 바로 얼음 구멍으로 들어갈 수 있는 곳이 많습니다.', lookForIn: '호숫가 캐빈과 슬로프 옆 아파트. 호텔 객실에는 전용 사우나가 드뭅니다.', exampleNames: ['호숫가 캐빈', 'Wilderness Hotel Nellim'] },
+      { title: '전용 사우나', body: '캐빈과 빌라에는 거의 언제나 전용 사우나가 있습니다. 호숫가에서는 장작으로, 아파트에서는 전기로 데우는 곳이 많습니다. 사우나에서 바로 얼음 구멍으로 들어갈 수 있는 호숫가 캐빈도 많습니다.', lookForIn: '호숫가 캐빈과 슬로프 옆 아파트. 호텔 객실에는 전용 사우나가 드문 편입니다.', exampleNames: ['호숫가 캐빈', 'Wilderness Hotel Nellim'] },
       { title: '오로라 알람', body: '객실에 알람이 있는 숙소도 있고, 휴대폰 앱으로 알림을 보내는 숙소도 있습니다. 어떻게 작동하는지 예약할 때 물어보세요.', lookForIn: 'Arctic SnowHotel의 글래스 이글루, Santa’s Igloos Arctic Circle, Aurora Village Ivalo.', exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'] },
-      { title: '장작 벽난로', body: '장작은 벽난로 옆에 준비되어 있습니다. 불만 붙이면 됩니다.', lookForIn: '디자인 캐빈과 호숫가 캐빈. 예약 페이지에서 벽난로라는 말을 찾아보세요. 핀란드어로는 "takka" 또는 "tulisija"입니다.', exampleNames: ['디자이너 로지', 'Wilderness Hotel Muotka'] },
-      { title: '취사 가능한 주방', body: '오븐과 레인지, 냉장고가 있고 식기세척기까지 갖춘 곳이 많습니다. 커피와 기본 식재료는 챙겨 가고 나머지는 마을 가게에서 사세요.', lookForIn: '캐빈과 아파트. 호텔과 글래스 이글루에는 보통 주방이 없지만 조식이 나옵니다.', exampleNames: ['호숫가 캐빈', '슬로프 옆 아파트'] },
-      { title: '실외 핫텁', body: '바깥이 영하 20도여도 물은 약 40°C입니다. 맑은 저녁에는 핫텁에서 오로라를 볼 수도 있습니다. 도착 전에 물을 데워 두는지 예약할 때 물어보세요.', lookForIn: '슬로프 옆 아파트와 호숫가 캐빈에 많고, 대자연 속 일부 호텔에도 있습니다. 핀란드어 예약 페이지에서는 "palju"라는 말을 찾아보세요.', exampleNames: ['레비 슬로프 옆 아파트', 'Apukka Resort'] },
+      { title: '장작 벽난로', body: '장작은 벽난로 옆에 준비되어 있습니다. 불만 붙이면 됩니다.', lookForIn: '디자인 캐빈과 호숫가 캐빈. 예약 페이지에서 벽난로(핀란드어로 takka 또는 tulisija)를 찾아보세요.', exampleNames: ['디자이너 로지', 'Wilderness Hotel Muotka'] },
+      { title: '취사 가능한 주방', body: '오븐과 레인지, 냉장고가 있고 식기세척기까지 갖춘 곳이 많습니다. 커피와 기본 식재료는 챙겨 가고 나머지는 마을 가게에서 사세요.', lookForIn: '캐빈과 아파트. 호텔과 글래스 이글루에는 보통 주방이 없지만 조식을 제공합니다.', exampleNames: ['호숫가 캐빈', '슬로프 옆 아파트'] },
+      { title: '실외 핫텁', body: '바깥이 영하 20도여도 물은 약 40°C입니다. 맑은 날 저녁에는 핫텁에서 오로라가 보이기도 합니다. 도착 전에 핫텁을 미리 데워 두는지 예약할 때 물어보세요.', lookForIn: '슬로프 옆 아파트와 호숫가 캐빈 다수, 외딴 자연 속 호텔 일부. 핀란드 예약 페이지에서는 "palju"라는 말을 찾아보세요.', exampleNames: ['레비 슬로프 옆 아파트', 'Apukka Resort'] },
       { title: '스키 인 / 스키 아웃', body: '숙소 문 앞에서 스키를 신고 리프트까지 타고 내려가세요. 장비를 들고 다닐 필요가 없고, 5일 휴가라면 그 차이가 느껴집니다.', lookForIn: '레비, 윌래스 양쪽, 퓌해. 사리셀카는 무엇보다 크로스컨트리 스키 마을입니다.', exampleNames: ['레비 슬로프 옆 아파트', '윌래스 로지'] },
     ],
   }

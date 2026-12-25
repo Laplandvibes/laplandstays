@@ -3,18 +3,18 @@ import type { Copy } from './PropertyTypes.copy.types'
 const copy: Copy = {
     eyebrow: 'Boendetyper',
     h2: 'Fyra typer av boende i Lappland',
-    lead: 'Glasigloo, stuga vid sjön, lägenhet vid backen eller trädkoja? Välj vilken sorts natt du vill ha. Priser och lediga datum ser du hos vår bokningspartner.',
+    lead: 'En glasigloo, en stuga vid sjön, en lägenhet vid pisten eller en trädkoja? Välj vilken sorts natt du vill ha. Priser och lediga datum ser du på vår bokningspartners webbplats.',
     checkAvailability: 'Se tillgänglighet',
     types: [
       {
         title: 'Glasigloor och norrskensstugor',
         short: 'Somna under norrskenet.',
-        body: 'Rum med glastak där du ser himlen från sängen. De finns på Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village.',
+        body: 'Rum med glastak där du ser himlen från sängen. Du hittar dem på Kakslauttanen, Levin Iglut, Star Arctic och Aurora Village.',
       },
       {
         title: 'Norrskensstugor vid sjön',
         short: 'Bastu, frusen sjö och tystnad.',
-        body: 'En traditionell timmerstuga med egen bastu och strand precis utanför dörren. Du ser långt över sjön och har en stor himmel framför dig.',
+        body: 'En traditionell timmerstuga med egen bastu och stranden precis utanför dörren. Du ser långt ut över sjön, så det finns gott om himmel att titta på.',
       },
       {
         title: 'Ski-in-stugor och Lapplandshotell',
