@@ -1,0 +1,20 @@
+name: React-virheiden tarkistus (ei julkaise)
+on:
+  push:
+    branches: [virhe520-esikatselu]
+concurrency:
+  group: virhe520-esikatselu
+  cancel-in-progress: true
+jobs:
+  ajo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp .github/virhe520-60.mjs ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node virhe520-60.mjs "https://uusi-ilme-20261225.laplandstays.pages.dev"
