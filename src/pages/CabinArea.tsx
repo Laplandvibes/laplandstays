@@ -212,9 +212,10 @@ let freshFailed = false
 const freshInFlight = new Set<string>()
 /** Kortissa näkyvä kuva: päivän osoite, muuten listan oma. Ennen vastausta kuvaa ei ole. */
 const kuvaNyt = (x: { id: string; img: string | null }) => (freshImg.has(x.id) ? freshImg.get(x.id) || x.img : freshFailed ? x.img : null)
-async function loadFreshImages(ids: string[]): Promise<void> {
+/** Palauttaa true, kun uusia kuvia saapui (muuten sivua ei piirretä uudelleen). */
+async function loadFreshImages(ids: string[]): Promise<boolean> {
   const want = ids.filter((id) => !freshImg.has(id) && !freshInFlight.has(id))
-  if (!want.length || freshFailed) return
+  if (!want.length || freshFailed) return false
   want.forEach((id) => freshInFlight.add(id))
   const batches: string[][] = []
   for (let i = 0; i < want.length; i += 24) batches.push(want.slice(i, i + 24))
@@ -231,6 +232,7 @@ async function loadFreshImages(ids: string[]): Promise<void> {
       batch.forEach((id) => freshInFlight.delete(id))
     }
   }))
+  return true
 }
 
 const SITE_URL = 'https://laplandstays.com'
@@ -258,10 +260,9 @@ export default function CabinArea() {
 
   useEffect(() => {
     if (!groups) return
-    let alive = true
     const ids = [...groups.near.slice(0, shown), ...groups.far.slice(0, shownFar)].map((c) => c.id)
-    loadFreshImages(ids).then(() => { if (alive) setFreshTick((t) => t + 1) })
-    return () => { alive = false }
+    // Vain uusista kuvista piirretään uudelleen: järjestys riippuu kuvista, joten muuten tämä kutsuisi itseään.
+    loadFreshImages(ids).then((uusia) => { if (uusia) setFreshTick((t) => t + 1) })
   }, [groups, shown, shownFar])
 
   useEffect(() => {
