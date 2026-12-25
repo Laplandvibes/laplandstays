@@ -195,7 +195,7 @@ export function Vertailu({ otsikot, rivit, palstat }: { /** Ensimmäinen on koht
       {rivit.map((r) => (
         <div key={r.nimi} id={r.id} className="st-vertailu-rivi" role="row">
           <h3 role="rowheader" translate="no">{r.nimi}</h3>
-          {r.solut.map((s, i) => <div key={i} role="cell"><small>{otsikot[i + 1]}</small><span>{s}</span></div>)}
+          {r.solut.map((s, i) => <div key={i} role="cell"><small>{otsikot[i + 1]}</small><span>{typeof s === 'string' ? sidoLuvut(s) : s}</span></div>)}
           {r.linkki && <div role="cell" className="st-vertailu-linkki">{r.linkki}</div>}
         </div>
       ))}

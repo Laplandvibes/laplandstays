@@ -6,7 +6,7 @@ import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import type { PriceGuideCopy } from './PriceGuide.copy.en'
 import enCopy from './PriceGuide.copy.en'
 import { Nuoli, Osio, Pari, Vinkki } from './osat/osat'
-import { luettelo } from './osat/apu'
+import { luettelo, sidoLuvut } from './osat/apu'
 
 // Non-translatable per-tier data. Order matches `tiers` in PriceGuide.copy.*.
 //
@@ -64,7 +64,7 @@ export default function PriceGuide() {
         <div className="st-hintapaneeli">
           <div>
             <h2><Pari aihe={copy.eyebrow} lause={copy.heading} /></h2>
-            <div className="st-teksti mt-4"><p>{copy.lead}</p></div>
+            <div className="st-teksti mt-4"><p>{sidoLuvut(copy.lead)}</p></div>
             <Vinkki otsikko={copy.tip.label}>{copy.tip.pre}<strong>{copy.tip.strong}</strong>{copy.tip.post}</Vinkki>
           </div>
           <div className="st-rivikortti">

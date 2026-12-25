@@ -24,7 +24,7 @@ import enCopy from './PropertyTypesPage.copy.en'
 import { korttikuva, ylakuvaKortissa } from '../data/kuvat'
 import { kuvanPaikka } from '../data/photoCredits'
 import { Nuoli, OsaKuva, Osio, Ylaosa } from '../components/osat/osat'
-import { sido } from '../components/osat/apu'
+import { sido, sidoLuvut } from '../components/osat/apu'
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -274,15 +274,15 @@ export default function PropertyTypesPage() {
                 <OsaKuva kuva={m.kuva} alt={kuvanPaikka(m.kuva.src, lang) ?? cat.title} />
                 <div>
                   <h2>{sido(cat.title)}</h2>
-                  <div className="st-teksti mt-4"><p>{cat.body}</p></div>
+                  <div className="st-teksti mt-4"><p>{sidoLuvut(cat.body)}</p></div>
                   <div className="st-puntit">
                     <div>
                       <h3>{ui.bestForLabel}</h3>
-                      <ul className="st-pallot">{cat.bestFor.map((t) => <li key={t}>{t}</li>)}</ul>
+                      <ul className="st-pallot">{cat.bestFor.map((t) => <li key={t}>{sidoLuvut(t)}</li>)}</ul>
                     </div>
                     <div>
                       <h3>{ui.avoidIfLabel}</h3>
-                      <ul className="st-pallot st-pallot--sini">{cat.avoidIf.map((t) => <li key={t}>{t}</li>)}</ul>
+                      <ul className="st-pallot st-pallot--sini">{cat.avoidIf.map((t) => <li key={t}>{sidoLuvut(t)}</li>)}</ul>
                     </div>
                   </div>
                   <div className="st-kohdat-linkit">

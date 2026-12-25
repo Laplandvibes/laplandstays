@@ -108,7 +108,7 @@ export default function WhenToGo() {
                   <img src={KAUSIKUVAT[i].src} srcSet={KAUSIKUVAT[i].srcSet} sizes="(max-width: 639px) 420px, (max-width: 1023px) 50vw, 360px" alt="" loading="lazy" decoding="async" />
                   <KuvanTekija src={KAUSIKUVAT[i].src} />
                 </div>
-                <div className="ev-kortti-teksti"><h3>{sido(k.title)}</h3><p>{k.body}</p></div>
+                <div className="ev-kortti-teksti"><h3>{sido(k.title)}</h3><p>{sidoLuvut(k.body)}</p></div>
               </article>
             ))}
           </div>
@@ -141,7 +141,7 @@ export default function WhenToGo() {
           <div className="st-paneeli st-kehotus">
             <div>
               <h2>{sido(ui.ctaH2)}</h2>
-              <p>{ui.ctaLead}</p>
+              <p>{sidoLuvut(ui.ctaLead)}</p>
             </div>
             <div className="st-napit">
               <a href={HOTEL_SEARCH_FOR(lang).lapland} target="_blank" rel="sponsored nofollow noopener" onClick={onCta('lapland_search')} className="ev-nappi ev-nappi--teko">{ui.ctaPrimary}<Nuoli suunta="ulos" /></a>

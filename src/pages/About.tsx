@@ -9,7 +9,7 @@ import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
 import type { PageCopy } from './About.copy.types'
 import enCopy from './About.copy.en'
 import { Askeleet, Nuoli, Osio, Paneeli, Ylaosa } from '../components/osat/osat'
-import { sido } from '../components/osat/apu'
+import { sido, sidoLuvut } from '../components/osat/apu'
 import { kentat } from '../lib/kentat'
 
 const aboutPageJsonLd = {
@@ -76,7 +76,7 @@ export default function About() {
         </Ylaosa>
 
         <Paneeli otsikko={ui.missionH2} pikku={ui.missionEyebrow}>
-          <div className="st-teksti st-teksti--palstat"><p>{ui.missionP1}</p><p>{ui.missionP2}</p></div>
+          <div className="st-teksti st-teksti--palstat"><p>{sidoLuvut(ui.missionP1)}</p><p>{sidoLuvut(ui.missionP2)}</p></div>
         </Paneeli>
 
         <Paneeli otsikko={ui.opH2} pikku={ui.opEyebrow}>
@@ -102,7 +102,7 @@ export default function About() {
           <div className="st-paneeli st-kehotus">
             <div>
               <h2>{sido(ui.ctaH2)}</h2>
-              <p>{ui.ctaLead}</p>
+              <p>{sidoLuvut(ui.ctaLead)}</p>
             </div>
             <div className="st-napit">
               <Link to={to('/property-types')} className="ev-nappi ev-nappi--teko">{ui.ctaPrimary}<Nuoli /></Link>

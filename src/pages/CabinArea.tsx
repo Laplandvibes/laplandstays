@@ -14,7 +14,7 @@ import MokkiKortti from '../components/MokkiKortti'
 import { YLAKUVAT, type YlakuvaTunnus } from '../data/kuvat'
 import { kuvanPaikka } from '../data/photoCredits'
 import { Nuoli, Osio, OsionOtsikko, Ylaosa } from '../components/osat/osat'
-import { sido } from '../components/osat/apu'
+import { sido, sidoLuvut } from '../components/osat/apu'
 
 /**
  * /cabins/<area> — one page per resort or municipality listing the real Lomarengas rental cabins.
@@ -392,7 +392,7 @@ export default function CabinArea() {
           )}
 
           <div className="st-lista-loppu">
-            {loput && <p>{loput}</p>}
+            {loput && <p>{sidoLuvut(loput)}</p>}
             <a href={browseHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', `cabinpage_${slug}_all`, browseHref)} className="ev-linkki">{copy.browseAll}<Nuoli suunta="ulos" /></a>
           </div>
           {/* Japanese and Chinese sentences end in 。 and run on without a space. */}

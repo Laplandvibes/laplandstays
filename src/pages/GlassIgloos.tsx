@@ -200,8 +200,8 @@ export default function GlassIgloos() {
                 <div className="ev-kortti-teksti">
                   <h3>{card.title}</h3>
                   <p className="st-kausi">{card.tagline}</p>
-                  <p>{card.body}</p>
-                  <p className="st-kortti-tieto">{card.forWho}</p>
+                  <p>{sidoLuvut(card.body)}</p>
+                  <p className="st-kortti-tieto">{sidoLuvut(card.forWho)}</p>
                 </div>
               </article>
             ))}
@@ -209,14 +209,14 @@ export default function GlassIgloos() {
           <div className="st-paneeli mt-3 sm:mt-5">
             <div className="st-teksti">
               <p><RikasTeksti osat={c.typesNote} to={to} /></p>
-              <p>{c.kidsNote}</p>
+              <p>{sidoLuvut(c.kidsNote)}</p>
               {ICE_LINK[lang] && <p>{ICE_LINK[lang]!.lead}<Link to={to('/ice-hotels')}>{ICE_LINK[lang]!.label}</Link></p>}
             </div>
           </div>
         </Osio>
 
         <Paneeli otsikko={c.seasonEyebrow} pikku={c.seasonH2}>
-          <div className="st-teksti st-teksti--palstat">{c.seasonBody.map((p) => <p key={p}>{p}</p>)}</div>
+          <div className="st-teksti st-teksti--palstat">{c.seasonBody.map((p) => <p key={p}>{sidoLuvut(p)}</p>)}</div>
         </Paneeli>
 
         {(Object.keys(AREA_SEARCH) as (keyof typeof AREA_SEARCH)[]).map((id) => {
@@ -238,8 +238,8 @@ export default function GlassIgloos() {
                     <h2><Pari aihe={area.title} lause={area.eyebrow} /></h2>
                     <p className="st-teksti">{sidoLuvut(area.intro)}</p>
                   </div>
-                  <ul className="st-pallot">{area.properties.map((p) => <li key={p.name}><strong>{p.name}</strong><br />{p.body}</li>)}</ul>
-                  {area.outro && <div className="st-teksti mt-5"><p>{area.outro}</p></div>}
+                  <ul className="st-pallot">{area.properties.map((p) => <li key={p.name}><strong>{p.name}</strong><br />{sidoLuvut(p.body)}</li>)}</ul>
+                  {area.outro && <div className="st-teksti mt-5"><p>{sidoLuvut(area.outro)}</p></div>}
                   <div className="st-kohdat-linkit">
                     <a href={ctaHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', ctaSid, ctaHref)} className="ev-nappi">{area.ctaLabel}<Nuoli suunta="ulos" /></a>
                     {area.guideLinks.map((g) => <Link key={g.to} to={to(g.to)} className="ev-linkki">{g.label}<Nuoli /></Link>)}
@@ -269,7 +269,7 @@ export default function GlassIgloos() {
         </Paneeli>
 
         <Paneeli otsikko={c.inclusionsH2} pikku={c.inclusionsEyebrow}>
-          <div className="st-teksti">{c.inclusionsBody.map((p) => <p key={p}>{p}</p>)}</div>
+          <div className="st-teksti">{c.inclusionsBody.map((p) => <p key={p}>{sidoLuvut(p)}</p>)}</div>
           <Askeleet kohdat={c.inclusions} />
           <div className="st-teksti"><p>{c.inclusionsNote}</p></div>
         </Paneeli>

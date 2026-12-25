@@ -8,7 +8,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 import enCopy from './EditorialPolicy.copy.en'
 import PageBreadcrumb from '../components/PageBreadcrumb'
 import { Askeleet, Nuoli, Osio, Paneeli, Ylaosa } from '../components/osat/osat'
-import { pilkuin, sido } from '../components/osat/apu'
+import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -91,9 +91,9 @@ export default function EditorialPolicy() {
 
         <Paneeli otsikko={ui.corrH2} pikku={ui.corrEyebrow}>
           <div className="st-teksti st-teksti--palstat">
-            <p>{ui.corrP1}</p>
-            <p>{ui.corrP2Pre}<a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a>{ui.corrP2Mid}</p>
-            <p>{ui.corrP3}</p>
+            <p>{sidoLuvut(ui.corrP1)}</p>
+            <p>{sidoLuvut(ui.corrP2Pre)}<a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a>{sidoLuvut(ui.corrP2Mid)}</p>
+            <p>{sidoLuvut(ui.corrP3)}</p>
           </div>
         </Paneeli>
 

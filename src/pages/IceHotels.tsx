@@ -65,8 +65,8 @@ function Paikka({ id, s, children }: { id: string; s: IceStayCopy; children?: Re
   return (
     <article id={id} className="st-paneeli st-osa">
       <h3 className="st-paikan-nimi" translate="no">{s.name}</h3>
-      <p className="st-kausi mb-4">{s.place}</p>
-      <ul className="st-pallot st-palstat">{s.facts.map((f) => <li key={f}>{f}</li>)}</ul>
+      <p className="st-kausi mb-4">{sidoLuvut(s.place)}</p>
+      <ul className="st-pallot st-palstat">{s.facts.map((f) => <li key={f}>{sidoLuvut(f)}</li>)}</ul>
       {children}
     </article>
   )
@@ -152,7 +152,7 @@ export default function IceHotels() {
         </Osio>
 
         <Paneeli otsikko={c.nightH2} pikku={c.nightEyebrow}>
-          <ul className="st-pallot st-pallot--sini st-palstat">{c.night.map((p) => <li key={p.title}><strong>{p.title}</strong><br />{p.body}</li>)}</ul>
+          <ul className="st-pallot st-pallot--sini st-palstat">{c.night.map((p) => <li key={p.title}><strong>{p.title}</strong><br />{sidoLuvut(p.body)}</li>)}</ul>
         </Paneeli>
 
         <Osio otsikko={c.visitsH2} johdanto={c.visitsIntro}>
@@ -164,7 +164,7 @@ export default function IceHotels() {
         </Osio>
 
         <Paneeli otsikko={c.swedenH2} pikku={c.swedenEyebrow}>
-          <div className="st-teksti st-teksti--palstat">{c.swedenBody.map((p) => <p key={p}>{p}</p>)}</div>
+          <div className="st-teksti st-teksti--palstat">{c.swedenBody.map((p) => <p key={p}>{sidoLuvut(p)}</p>)}</div>
         </Paneeli>
 
         <Paneeli otsikko={c.nextH2} pikku={c.nextEyebrow}>

@@ -1,3 +1,4 @@
+import { sidoLuvut } from '../components/osat/apu'
 import { Link } from 'react-router-dom'
 import SEO from '../components/SEO'
 import { localizeArticle } from '../lib/jsonLd'
@@ -266,8 +267,8 @@ export default function Igloos() {
                   <article key={loc.name}>
                     <h3>{loc.name}</h3>
                     <p className="st-kausi">{loc.tagline}</p>
-                    <p>{loc.body}</p>
-                    {loc.extraNote && <p>{loc.extraNote}</p>}
+                    <p>{sidoLuvut(loc.body)}</p>
+                    {loc.extraNote && <p>{sidoLuvut(loc.extraNote)}</p>}
                     {loc.operators.length > 0 && (
                       <div className="st-kortti-linkit">
                         {loc.operators.map((op) => {
@@ -296,7 +297,7 @@ export default function Igloos() {
                 <div className="ev-kortti-teksti">
                   <h3>{card.title}</h3>
                   <p className="st-kausi">{card.tagline}</p>
-                  <p>{card.body}</p>
+                  <p>{sidoLuvut(card.body)}</p>
                   <p className="st-kortti-tieto">{card.forWho}</p>
                 </div>
               </article>

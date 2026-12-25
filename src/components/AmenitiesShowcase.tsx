@@ -14,7 +14,7 @@ import { kuvanPaikka } from '../data/photoCredits'
 import { isSummerSeason } from '../lib/seasonal'
 import { KuvanTekija } from './KuvienTekijat'
 import { Nuoli, Osio, Pari } from './osat/osat'
-import { sido } from './osat/apu'
+import { sido, sidoLuvut } from './osat/apu'
 
 
 // Built per language: the plain HOTEL_SEARCH / PROPERTY_SEARCH exports are the
@@ -102,7 +102,7 @@ export default function AmenitiesShowcase({ placement }: { placement?: FeaturedP
                 </div>
                 <div className="ev-kortti-teksti">
                   <h3>{sido(it.title)}</h3>
-                  <p>{it.body}</p>
+                  <p>{sidoLuvut(it.body)}</p>
                   <p className="st-kortti-tieto"><b>{c.lookForLabel}</b> {it.lookForIn}</p>
                   <div className="st-kortti-linkit">
                     {it.exampleNames.map((nimi, j) => (

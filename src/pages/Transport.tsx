@@ -150,7 +150,7 @@ export default function Transport() {
             <div>
               <h2><Pari aihe={ui.railH2} lause={ui.railEyebrow} /></h2>
               <div className="st-teksti mt-5">
-                <p>{ui.railP1}</p>
+                <p>{sidoLuvut(ui.railP1)}</p>
                 <ul className="st-pallot">
                   {ui.railBullets.map((b, i) => (
                     <li key={b}><strong>{ui.railBulletStrong[i]}</strong>{b.startsWith(ui.railBulletStrong[i]) ? b.slice(ui.railBulletStrong[i].length) : `, ${b}`}</li>
@@ -180,14 +180,14 @@ export default function Transport() {
           <div className="st-kaksi">
             <div className="st-paneeli">
               <h3 className="st-valiotsikko mt-0">{ui.yesTitle}</h3>
-              <ul className="st-pallot">{ui.yesList.map((l) => <li key={l}>{l}</li>)}</ul>
+              <ul className="st-pallot">{ui.yesList.map((l) => <li key={l}>{sidoLuvut(l)}</li>)}</ul>
               <div className="st-kohdat-linkit">
                 <a href={carsFromHelsinki} target="_blank" rel="sponsored nofollow noopener" onClick={onClick('transport_cars_helsinki', carsFromHelsinki)} className="ev-nappi">{ui.compareHelsinki}<Nuoli suunta="ulos" /></a>
               </div>
             </div>
             <div className="st-paneeli">
               <h3 className="st-valiotsikko mt-0">{ui.noTitle}</h3>
-              <ul className="st-pallot st-pallot--sini">{ui.noList.map((l) => <li key={l}>{l}</li>)}</ul>
+              <ul className="st-pallot st-pallot--sini">{ui.noList.map((l) => <li key={l}>{sidoLuvut(l)}</li>)}</ul>
               <Vinkki>{sidoLuvut(ui.studdedTip)}</Vinkki>
             </div>
           </div>
@@ -208,7 +208,7 @@ export default function Transport() {
           <div className="st-paneeli st-kehotus">
             <div>
               <h2>{sido(ui.ctaH2)}</h2>
-              <p>{ui.ctaLead}</p>
+              <p>{sidoLuvut(ui.ctaLead)}</p>
             </div>
             <div className="st-napit">
               <a href={HOTEL_SEARCH_FOR(lang).lapland} target="_blank" rel="sponsored nofollow noopener" onClick={onHotels('transport_cta_lapland', HOTEL_SEARCH_FOR(lang).lapland)} className="ev-nappi ev-nappi--teko">{ui.ctaPrimary}<Nuoli suunta="ulos" /></a>

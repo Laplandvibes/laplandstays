@@ -1,3 +1,4 @@
+import { sidoLuvut } from './osat/apu'
 import { Nuoli } from './osat/osat'
 import type { Partner } from '../shared/PartnerSlot'
 import { normalizeAdLocale } from '../shared/adSlotsCopy'
@@ -34,7 +35,7 @@ export default function FeaturedPartnerCard({ partner, locale, marker }: { partn
         </div>
         <h3>{partner.name}</h3>
         {tagline && <p className="st-kumppani-lause">{tagline}</p>}
-        {description && <p>{description}</p>}
+        {description && <p>{sidoLuvut(description)}</p>}
         <div className="st-napit">
           <a href={href} target="_blank" rel="sponsored nofollow noopener" className="ev-nappi ev-nappi--teko">{cta}<Nuoli suunta="ulos" /></a>
           {/* Editorial link to the partner article: no sponsored attributes, no Worker (Partner.articleUrl). */}

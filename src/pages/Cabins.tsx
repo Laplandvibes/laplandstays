@@ -19,7 +19,7 @@ import AREA_INDEX from '../data/cabins/areas.json'
 import { kohdekuva, type Korttikuva } from '../data/kuvat'
 import { KuvanTekija } from '../components/KuvienTekijat'
 import { Nuoli, Osio, Pari, Ylaosa } from '../components/osat/osat'
-import { pilkuin, sido } from '../components/osat/apu'
+import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -167,7 +167,7 @@ export default function Cabins() {
               <h2>{sido(ui.whyH2)}</h2>
               <p className="st-teksti">{ui.whyLead}</p>
             </div>
-            <ul className="st-pallot st-palstat">{ui.whyCards.map((card) => <li key={card.title}><strong>{card.title}</strong><br />{card.body}</li>)}</ul>
+            <ul className="st-pallot st-palstat">{ui.whyCards.map((card) => <li key={card.title}><strong>{card.title}</strong><br />{sidoLuvut(card.body)}</li>)}</ul>
           </div>
         </Osio>
 
@@ -186,8 +186,8 @@ export default function Cabins() {
                   <div className="ev-kortti-teksti">
                     <h3>{a.name}</h3>
                     <p className="st-kausi">{a.tagline}</p>
-                    <p>{a.body}</p>
-                    <ul className="st-pallot st-pallot--sini">{a.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
+                    <p>{sidoLuvut(a.body)}</p>
+                    <ul className="st-pallot st-pallot--sini">{a.bullets.map((b) => <li key={b}>{sidoLuvut(b)}</li>)}</ul>
                     {a.note && <p className="st-kortti-tieto">{a.note}</p>}
                     <div className="st-kortti-linkit">
                       {areaPageLabel && <Link to={to(`/cabins/${meta.area}`)}>{areaPageLabel}<Nuoli /></Link>}
@@ -206,7 +206,7 @@ export default function Cabins() {
             {[{ nimi: ui.checkTitle, lista: ui.checkList }, { nimi: ui.knowTitle, lista: ui.knowList }].map((k) => (
               <div key={k.nimi} className="st-paneeli">
                 <h3 className="st-valiotsikko mt-0">{k.nimi}</h3>
-                <ul className="st-pallot">{k.lista.map((l) => <li key={l}>{l}</li>)}</ul>
+                <ul className="st-pallot">{k.lista.map((l) => <li key={l}>{sidoLuvut(l)}</li>)}</ul>
               </div>
             ))}
           </div>
@@ -228,7 +228,7 @@ export default function Cabins() {
             <div className="st-mokit-otsake">
               <div>
                 <h2><Pari aihe={ui.partnerH2} lause={ui.partnerEyebrow} /></h2>
-                <p>{ui.partnerBody}</p>
+                <p>{sidoLuvut(ui.partnerBody)}</p>
               </div>
               <img src="/images/partners/lomarengas.png" alt="Lomarengas" width={472} height={150} loading="lazy" decoding="async" />
             </div>
@@ -236,7 +236,7 @@ export default function Cabins() {
             <div className="st-kehotus st-kehotus--paneeli">
               <div>
                 <h3>{ui.ctaH2}</h3>
-                <p>{ui.ctaLead}</p>
+                <p>{sidoLuvut(ui.ctaLead)}</p>
               </div>
               <div className="st-napit">
                 <a href={ctaHref} target="_blank" rel="sponsored nofollow noopener" onClick={onLomarengas('article_cabin_lapland', ctaHref)} className="ev-nappi ev-nappi--teko">{ui.ctaPrimary}<Nuoli suunta="ulos" /></a>

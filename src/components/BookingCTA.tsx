@@ -8,7 +8,7 @@ import type { Copy } from './BookingCTA.copy.types'
 import { korttikuva } from '../data/kuvat'
 import { KuvanTekija } from './KuvienTekijat'
 import { Nuoli, Osio } from './osat/osat'
-import { pilkuin, sido } from './osat/apu'
+import { pilkuin, sido, sidoLuvut } from './osat/apu'
 
 
 const loaders: Record<Lang, () => Promise<{ default: Copy }>> = {
@@ -66,7 +66,7 @@ export default function BookingCTA() {
           </div>
           <div className="ev-jako-teksti ev-jako-teksti--vasen">
             <h2 className="ev-h2">{sido(c.h2)}</h2>
-            <p>{c.lead}</p>
+            <p>{sidoLuvut(c.lead)}</p>
             <div className="st-napit">
               <a href={primaryHref} target="_blank" rel="sponsored nofollow noopener" onClick={onPrimary} className="ev-nappi ev-nappi--teko">{c.primaryCta}<Nuoli suunta="ulos" /></a>
               <a href={secondaryHref} target="_blank" rel="sponsored nofollow noopener" onClick={onSecondary} className="ev-nappi ev-nappi--toinen">{c.secondaryCta}<Nuoli suunta="ulos" /></a>
