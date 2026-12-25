@@ -499,7 +499,7 @@
   .st-etusivu .st-valilehdet--kohteet button { flex: none; padding-inline: 14px; }
   .st-etusivu .st-pallot > li > br { display: none; }
   .st-etusivu .ev-jako-kuva { min-height: 160px; }
-  .st-etusivu .ev-jako-teksti { gap: 14px; padding: 22px 18px 22px; }
+  .st-etusivu .ev-jako-teksti { gap: 16px; padding: 22px 18px 22px; }
   .st-etusivu :is(.st-ankkurit, .st-lupaukset) { display: none; }
   /* Perustelut ja matkamuistot jäävät puhelimella pois, joten niitä seuraavan osion tausta jatkaa edellisen väristä. */
   .st-etusivu .st-vain-iso + .ev-osio { --yla: var(--ev-lumi) !important; }

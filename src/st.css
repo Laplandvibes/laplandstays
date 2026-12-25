@@ -182,7 +182,7 @@ body { background: #F4F8FD; color: #0F172A; }
 @media (min-width: 1024px) { .st-sivu { --ev-vali: 68px; } }
 .st-osa { scroll-margin-top: 78px; }
 .st-paneeli { overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo-iso); padding: 22px 18px 24px; }
-.st-paneeli-otsake { display: grid; gap: 12px; margin-bottom: 18px; }
+.st-paneeli-otsake { display: grid; gap: 16px; margin-bottom: 18px; }
 .st-paneeli h2, .st-ots h2, .st-ots.ev-ots h2 { font-family: var(--font-body); font-weight: 740; font-size: clamp(25px, 20px + 1.1vw, 40px); line-height: 1.12; letter-spacing: -.028em; color: var(--ev-muste); text-wrap: balance; hyphens: manual; }
 .st-paneeli h2::after { content: ""; display: block; width: 48px; height: 4px; margin-top: 12px; border-radius: 4px; background: var(--ev-pinkki); }
 .st-teksti { display: grid; gap: 14px; font-size: 16.5px; line-height: 1.62; }
@@ -333,7 +333,7 @@ body { background: #F4F8FD; color: #0F172A; }
 /* ── Kehotus: teksti ja yksi nappi ── */
 .st-kehotus { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; font-size: 16.5px; line-height: 1.6; }
 .st-kehotus > .ev-nappi { text-wrap: balance; }
-.st-kehotus p { margin-top: 14px; }
+.st-kehotus p { margin-top: 16px; }
 .st-kehotus .ev-nappi { white-space: normal; text-align: center; }
 @media (max-width: 639.98px) { .st-kehotus .ev-nappi { width: 100%; } }
 @media (min-width: 1024px) { .st-kehotus { flex-direction: row; align-items: center; justify-content: space-between; gap: 56px; font-size: 17.5px; } .st-kehotus > div { max-width: 78ch; } .st-kehotus .ev-nappi { flex: none; max-width: 380px; } }
