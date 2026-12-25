@@ -1,0 +1,33 @@
+{
+ "lev": "390,1280,2560",
+ "sivut": [
+  "etusivu=/fi/@390;1280;2560",
+  "levi=/fi/destinations/levi/@390;1280;2560",
+  "ruka=/fi/destinations/ruka/@390;1280;2560",
+  "rovaniemi=/fi/destinations/rovaniemi/@390;1280;2560",
+  "mokit=/fi/cabins/@390;1280;2560",
+  "mokit-levi=/fi/cabins/levi/@390;1280;2560",
+  "iglut=/fi/iglumajoitus/@390;1280;2560",
+  "lasi-iglut=/glass-igloos/@390;1280;2560",
+  "jaahotellit=/fi/ice-hotels/@390;1280;2560",
+  "majoitustyypit=/fi/property-types/@390;1280;2560",
+  "milloin=/fi/when-to-go/@390;1280;2560",
+  "liikenne=/fi/transport/@390;1280;2560",
+  "yllas=/fi/destinations/yllas/@390;1280;2560",
+  "saariselka=/fi/destinations/saariselka/@390;1280;2560",
+  "inari=/fi/destinations/inari/@390;1280;2560",
+  "pyha=/fi/destinations/pyha-luosto/@390;1280;2560",
+  "tietoa=/fi/about/@390;1280;2560",
+  "toimitus=/fi/editorial-policy/@390;1280;2560",
+  "uutiset=/fi/news/@390;1280;2560",
+  "uutinen=/fi/news/hiihtoloma-2027-weeks-lapland-accommodation/@390;1280;2560",
+  "tietosuoja=/fi/privacy/@390;1280;2560",
+  "ehdot=/fi/terms/@390;1280;2560",
+  "evasteet=/fi/cookie-policy/@390;1280;2560",
+  "puuttuu=/fi/tata-sivua-ei-ole/@390;1280;2560",
+  "en=/@390;1280;2560",
+  "de=/de/@390;1280;2560",
+  "ja=/ja/@390;1280;2560"
+ ],
+ "liput": []
+}
