@@ -18,7 +18,7 @@ const copy: Copy = {
     guestSingular: 'ospite',
     guestPlural: 'ospiti',
     destOptions: {
-      all: "Tutta la Lapponia finlandese (Rovaniemi)",
+      all: 'Lapponia finlandese (Rovaniemi)',
     },
     groups: {
       resorts: 'Stazioni sciistiche e villaggi',

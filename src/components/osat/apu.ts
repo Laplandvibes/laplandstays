@@ -13,7 +13,7 @@ export const sidoLuvut = (t: string): string => t
   .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
   .replace(/(\d{3}) (?=\d{4}(?!\d))/g, '$1\u00a0')
   .replace(/(\d\.?)–(?=\d)/g, '$1–\u2060')
-  .replace(/ -(?=\p{L})/gu, ' -\u2060') // "Superior Sauna -huoneissa": rivi ei katkea tavuviivan jälkeen
+  .replace(/ -(?=\p{L})/gu, '\u00a0-\u2060') // "Levi Black -rinteessä": rivi ei katkea ennen tavuviivaa eikä sen jälkeen
   .replace(/ (?=\(\d{1,3}[ \u00a0]km\))/g, '\u00a0')
   .replace(/(\p{L}{2,12})–(\p{L}{2,12})(?!\p{L})/gu, (koko, a: string, b: string) => (a.length + b.length <= 14 ? `${a}–\u2060${b}` : koko))
   .replace(/(\p{L}(?:tie|katu|raitti)) (\d+)(?: ([A-Z])(?!\p{L}))?/gu, (_, tie: string, nro: string, rappu?: string) => `${tie}\u00a0${nro}${rappu ? `\u00a0${rappu}` : ''}`)
@@ -26,6 +26,7 @@ export const sidoLuvut = (t: string): string => t
  */
 export const sido = (t: string, raja = 15): string => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? sidoLuvut(t) : sidoLuvut(t)
   .replace(/(?<![\p{L}-])(\p{L}{2,8})-(?=\p{L}{2,8}(?![\p{L}-]))/gu, '$1-\u2060') // "lasi-iglut", "Pyhä-Luosto": lyhyt sana ei katkea viivasta
+  .replace(/([.!?] \p{Lu}\p{L}{0,4}) (?=\p{L})/gu, '$1\u00a0') // "No hum. No traffic.": virkkeen lyhyt ensimmäinen sana ei jää rivin loppuun
   .replace(/(\S+) (\S+)$/, (koko, a: string, b: string) => (a.length + b.length <= raja ? `${a}\u00a0${b}` : koko)));
 
 /** Merkin leveys em-yksiköissä, Schibsted Grotesk 760 (mitattu puhelimen kuvista, ei alle todellisen). */

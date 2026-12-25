@@ -18,7 +18,7 @@ const copy: Copy = {
     guestSingular: 'gast',
     guestPlural: 'gasten',
     destOptions: {
-      all: 'Heel Fins Lapland (Rovaniemi)',
+      all: 'Fins Lapland (Rovaniemi)',
     },
     groups: {
       resorts: 'Skigebieden en dorpen',

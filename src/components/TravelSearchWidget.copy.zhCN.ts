@@ -18,7 +18,7 @@ const copy: Copy = {
     guestSingular: '位客人',
     guestPlural: '位客人',
     destOptions: {
-      all: '整個芬蘭拉普蘭（羅瓦涅米）',
+      all: '拉普蘭全區（羅瓦涅米）',
     },
     groups: {
       resorts: '滑雪度假村與村莊',

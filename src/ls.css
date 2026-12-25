@@ -558,3 +558,6 @@ html:lang(ja) :is(small, dt, dd, .st-kausi, .st-pieni, .ev-ots-johdanto) { word-
 @media (min-width: 1024px) { .st-hero--iso .st-nappi-reuna { background: rgb(4 20 48 / .58); } .st-hero--iso .st-nappi-reuna:hover { background: rgb(4 20 48 / .78); } }
 /* Kapealla tietokoneella teksti ulottuu kuvan päälle: tummennus jatkuu tekstin reunaan asti (kontrasti vähintään 4,5). */
 @media (min-width: 1024px) and (max-width: 1279.98px) { .st-hero--oikealle .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .8) 0%, rgb(4 20 48 / .77) 54%, rgb(4 20 48 / .68) 64%, rgb(4 20 48 / .3) 76%, transparent 88%); } }
+
+/* Kiina, japani ja korea: lyhyt napin teksti katkeaa vain merkistä, ei sanan keskeltä. */
+.st-ruudut a > span:is(:lang(ja), :lang(ko), :lang(zh)) { word-break: keep-all; }

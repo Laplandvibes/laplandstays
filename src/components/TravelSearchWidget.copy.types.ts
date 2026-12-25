@@ -29,7 +29,7 @@ export const en = {
     guestSingular: 'Guest',
     guestPlural: 'Guests',
     destOptions: {
-      all: 'All of Finnish Lapland (Rovaniemi)',
+      all: 'Finnish Lapland (Rovaniemi)',
     },
     groups: {
       resorts: 'Ski resorts & villages',

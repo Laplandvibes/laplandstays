@@ -18,7 +18,7 @@ const copy: Copy = {
     guestSingular: '명',
     guestPlural: '명',
     destOptions: {
-      all: '핀란드 라플란드 전역 (로바니에미)',
+      all: '라플란드 전역 (로바니에미)',
     },
     groups: {
       resorts: '스키 리조트와 마을',

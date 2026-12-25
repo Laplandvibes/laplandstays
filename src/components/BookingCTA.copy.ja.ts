@@ -17,7 +17,7 @@ const copy: Copy = {
     seasonAnchors: [
       { label: 'ガラスイグルー', value: '早めに予約', sub: 'Kakslauttanen、Levin Iglut' },
       { label: 'オーロラキャビン', value: '4つの目的地', sub: '' },
-      { label: 'ラップランドホテル', value: 'レヴィ · ユッラス · サーリセルカ', sub: '' },
+      { label: 'ホテル', value: 'レヴィ · ユッラス · サーリセルカ', sub: '' },
     ],
   }
 

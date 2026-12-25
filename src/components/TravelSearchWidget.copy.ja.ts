@@ -18,7 +18,7 @@ const copy: Copy = {
     guestSingular: '名',
     guestPlural: '名',
     destOptions: {
-      all: 'フィンランド・ラップランド全域（ロヴァニエミ）',
+      all: 'ラップランド（ロヴァニエミ）',
     },
     groups: {
       resorts: 'スキーリゾートと村',
