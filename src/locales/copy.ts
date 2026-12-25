@@ -63,7 +63,7 @@ export function footerDict(lang: Lang): FooterDict {
       },
       partner: {
         title: 'Partner With Us',
-        body: 'Advertise or collaborate across 27 Lapland sites.',
+        body: 'Advertise or collaborate across more than 25 Lapland sites.',
         cta: 'Get in Touch →',
       },
       press: {
@@ -125,7 +125,7 @@ export function footerDict(lang: Lang): FooterDict {
       },
       partner: {
         title: 'Mit uns kooperieren',
-        body: 'Werbung oder Zusammenarbeit über 27 Lappland-Websites hinweg.',
+        body: 'Werbung oder Zusammenarbeit über mehr als 25 Lappland-Websites hinweg.',
         cta: 'Kontakt aufnehmen →',
       },
       press: {
@@ -187,7 +187,7 @@ export function footerDict(lang: Lang): FooterDict {
       },
       partner: {
         title: 'パートナーシップ',
-        body: '21以上のラップランド関連サイトでの広告や提携。',
+        body: '25以上のラップランド関連サイトでの広告や提携。',
         cta: 'お問い合わせ →',
       },
       press: {
@@ -243,7 +243,7 @@ export function footerDict(lang: Lang): FooterDict {
       },
       partner: {
         title: 'Colabore con nosotros',
-        body: 'Anúnciese o colabore en 27 sitios sobre Laponia.',
+        body: 'Anúnciese o colabore en más de 25 sitios sobre Laponia.',
         cta: 'Contactar →',
       },
       press: {
@@ -299,7 +299,7 @@ export function footerDict(lang: Lang): FooterDict {
       },
       partner: {
         title: 'Faça parceria com a gente',
-        body: 'Anuncie ou colabore em 27 sites da Lapônia.',
+        body: 'Anuncie ou colabore em mais de 25 sites da Lapônia.',
         cta: 'Entre em contato →',
       },
       press: {
@@ -355,7 +355,7 @@ export function footerDict(lang: Lang): FooterDict {
       },
       partner: {
         title: '與我們合作',
-        body: '在21+個拉普蘭相關網站投放廣告或開展合作。',
+        body: '在 25 個以上的拉普蘭相關網站投放廣告或開展合作。',
         cta: '聯絡我們 →',
       },
       press: {
@@ -405,7 +405,7 @@ export function footerDict(lang: Lang): FooterDict {
         badge: '독립적으로 관리됨 · 출처 명시',
       },
       spottedError: { title: '오류를 발견하셨나요?', body: '수정이 필요한 부분이 있으신가요? 알려주세요. 즉시 바로잡겠습니다.', cta: '오류 신고 →' },
-      partner: { title: '파트너십', body: '21개 이상의 라플란드 사이트에서 광고하거나 협업하세요.', cta: '연락하기 →' },
+      partner: { title: '파트너십', body: '25개 이상의 라플란드 사이트에서 광고하거나 협업하세요.', cta: '연락하기 →' },
       press: { title: '언론 및 미디어', body: '편집 파트너십과 보도자료.', cta: '언론 문의 →' },
       affiliate: '이 사이트에는 제휴 링크가 포함되어 있습니다. 이 링크를 통해 예약하시면 귀하에게 추가 비용이 발생하지 않으며, LaplandVibes가 수수료를 받습니다.',
       copyright: '© {{year}} #LaplandVibes. #LaplandVibes 네트워크의 일부',
@@ -449,7 +449,7 @@ export function footerDict(lang: Lang): FooterDict {
         badge: 'Maintenu de façon indépendante · sources citées',
       },
       spottedError: { title: 'Une erreur repérée ?', body: 'Vous voyez quelque chose à corriger ? Dites-nous, nous le corrigerons immédiatement.', cta: 'Signaler une erreur →' },
-      partner: { title: 'Collaborez avec nous', body: 'Annoncez ou collaborez sur 27 sites Laponie.', cta: 'Nous contacter →' },
+      partner: { title: 'Collaborez avec nous', body: 'Annoncez ou collaborez sur plus de 25 sites Laponie.', cta: 'Nous contacter →' },
       press: { title: 'Presse & médias', body: 'Partenariats éditoriaux et kits presse.', cta: 'Contact presse →' },
       affiliate: "Ce site contient des liens d'affiliation. Si vous réservez via ces liens, LaplandVibes peut recevoir une commission sans coût supplémentaire pour vous.",
       copyright: '© {{year}} #LaplandVibes, Membre du réseau #LaplandVibes',
@@ -493,7 +493,7 @@ export function footerDict(lang: Lang): FooterDict {
         badge: 'Gestita in modo indipendente · fonti citate',
       },
       spottedError: { title: 'Notato un errore?', body: 'Vede qualcosa da correggere? Ce lo dica, lo correggeremo immediatamente.', cta: 'Segnala un errore →' },
-      partner: { title: 'Collabori con noi', body: 'Faccia pubblicità o collabori su 27 siti dedicati alla Lapponia.', cta: 'Contatti →' },
+      partner: { title: 'Collabori con noi', body: 'Faccia pubblicità o collabori su oltre 25 siti dedicati alla Lapponia.', cta: 'Contatti →' },
       press: { title: 'Stampa e media', body: 'Partnership editoriali e cartelle stampa.', cta: 'Richieste stampa →' },
       affiliate: 'Questo sito contiene link di affiliazione. Se prenota tramite questi link, LaplandVibes può ricevere una commissione senza costi aggiuntivi per Lei.',
       copyright: '© {{year}} #LaplandVibes, Parte del network #LaplandVibes',
@@ -537,7 +537,7 @@ export function footerDict(lang: Lang): FooterDict {
         badge: 'Onafhankelijk beheerd · bronnen vermeld',
       },
       spottedError: { title: 'Een fout gespot?', body: 'Ziet u iets dat hersteld moet worden? Vertel het ons, we corrigeren het direct.', cta: 'Fout melden →' },
-      partner: { title: 'Werk met ons samen', body: 'Adverteer of werk samen op 27 Lapland-sites.', cta: 'Neem contact op →' },
+      partner: { title: 'Werk met ons samen', body: 'Adverteer of werk samen op meer dan 25 Lapland-sites.', cta: 'Neem contact op →' },
       press: { title: 'Pers & media', body: 'Redactionele partnerschappen en perskits.', cta: 'Persvragen →' },
       affiliate: 'Deze site bevat affiliate links. Als u via deze links boekt, kan LaplandVibes een commissie ontvangen zonder extra kosten voor u.',
       copyright: '© {{year}} #LaplandVibes, Onderdeel van het #LaplandVibes-netwerk',
@@ -587,7 +587,7 @@ export function footerDict(lang: Lang): FooterDict {
       },
       partner: {
         title: 'Samarbeta med oss',
-        body: 'Annonsera eller samarbeta på 27 Lappland-sajter.',
+        body: 'Annonsera eller samarbeta på fler än 25 Lappland-sajter.',
         cta: 'Hör av dig →',
       },
       press: {
@@ -649,7 +649,7 @@ export function footerDict(lang: Lang): FooterDict {
     },
     partner: {
       title: 'Yhteistyö kanssamme',
-      body: 'Mainosta tai tee yhteistyötä yli 21 Lappi-sivustolla.',
+      body: 'Mainosta tai tee yhteistyötä yli 25 Lappi-sivustolla.',
       cta: 'Ota yhteyttä →',
     },
     press: {
