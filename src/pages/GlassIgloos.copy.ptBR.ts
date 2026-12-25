@@ -167,7 +167,7 @@ const ptBR: GlassIgloosCopy = {
       ],
       outro:
         'O único ponto a pesar é a poluição luminosa da cidade. Os hotéis nos arredores de Rovaniemi ficam afastados do centro, mas, se você quer um céu mais escuro, vá mais para o norte.',
-      ctaLabel: 'Buscar hospedagem em Rovaniemi',
+      ctaLabel: 'Hospedagem em Rovaniemi',
       guideLinks: [{ to: '/destinations/rovaniemi', label: 'Guia de Rovaniemi' }],
     },
     north: {
@@ -197,7 +197,7 @@ const ptBR: GlassIgloosCopy = {
           body: 'Os dois ficam às margens do lago Inari, a cerca de 45 minutos do aeroporto de Ivalo. O Wilderness Hotel Inari fica a cinco minutos do vilarejo de Inari; Nellim é um vilarejo à parte. Os dois têm Aurora Cabins com teto de vidro aquecido.',
         },
       ],
-      ctaLabel: 'Buscar hospedagem em Saariselkä',
+      ctaLabel: 'Hospedagem em Saariselkä',
       guideLinks: [
         { to: '/destinations/saariselka', label: 'Guia de Saariselkä' },
         { to: '/destinations/inari', label: 'Guia de Inari' },
@@ -220,7 +220,7 @@ const ptBR: GlassIgloosCopy = {
       ],
       outro:
         'Uma noite no iglu é mais um mimo do que uma base para a semana, então raramente faz sentido passar todas as noites em um. Fique no vilarejo ou num chalé perto das pistas e acrescente uma ou duas noites de iglu no fim: esqui de dia, a última noite sob o vidro.',
-      ctaLabel: 'Buscar hospedagem em Levi',
+      ctaLabel: 'Hospedagem em Levi',
       guideLinks: [{ to: '/destinations/levi', label: 'Guia de Levi' }],
     },
   },

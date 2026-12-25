@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ctaH2: 'Choisissez votre mois, fixez les dates',
     ctaLead: 'Chez Levin Iglut, beaucoup de clients réservent des mois à l\'avance, parfois un an. Noël et le Nouvel An sont les plus demandés. Plus vous vous décidez tôt, plus vous avez de choix.',
     ctaPrimary: 'Voir les prix en Laponie',
-    ctaSecondary: 'Parcourir les types d\'hébergement',
+    ctaSecondary: 'Voir les types d\'hébergement',
     months: [
       { m: 'Septembre', daylight: '13 → 11 h', aurora: 'Premières aurores · visibles par nuit dégagée', snow: 'Couleurs ruska, pas encore de neige', vibe: 'Couleurs d\'automne et premières nuits noires', bookingNote: 'En moyenne, plus d\'une chambre sur deux libre' },
       { m: 'Octobre', daylight: '11 → 8 h', aurora: 'Apparitions fréquentes par nuit dégagée', snow: 'Première neige en fin de mois', vibe: 'Fin de la ruska, début des aurores', bookingNote: 'Mois le plus calme de la saison des aurores' },

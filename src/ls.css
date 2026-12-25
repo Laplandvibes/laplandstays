@@ -566,7 +566,7 @@ html:lang(ja) :is(small, dt, dd, .st-kausi, .st-pieni, .ev-ots-johdanto) { word-
 @media (max-width: 379.98px) {
   main .ev-nappi { gap: 7px; padding-inline: 14px; font-size: 14.5px; letter-spacing: -.01em; }
   .st-kohdekortit .st-napit .ev-nappi { gap: 5px; padding-inline: 10px; font-size: 14px; }
-  main h1.font-heading.font-semibold { font-size: 28px; hyphens: auto; }
+  .st-ehdot h1.font-heading { font-size: 24.5px; hyphens: auto; }
 }
 /* Saksan, hollannin ja ruotsin pitkät yhdyssanat tavutetaan kapeissa taulukoissa, jotta sana ei katkea mielivaltaisesti. */
 @media (max-width: 479.98px) { main :is(dd, dt, td, li > span):is(:lang(de), :lang(nl), :lang(sv)) { hyphens: auto; hyphenate-limit-chars: 10 4 4; } }

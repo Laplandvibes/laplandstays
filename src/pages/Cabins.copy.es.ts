@@ -127,7 +127,7 @@ const copy: PageCopy = {
 
     ctaH2: 'Elija primero su fjäll, luego su cabaña',
     ctaLead: 'Empiece por la región que encaje con su grupo y compare después las cabañas en las páginas de Lomarengas. La reserva se hace en lomarengas.fi.',
-    ctaPrimary: 'Todas las cabañas en Lomarengas',
+    ctaPrimary: 'Ver cabañas en Lomarengas',
     ctaSecondary: 'Cuándo ir',
 
     showcase: {

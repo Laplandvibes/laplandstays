@@ -660,7 +660,7 @@ El alquiler de coche es sencillo; la ciudad es un buen punto de partida para via
         links: [{ label: 'Transporte en Laponia: cómo moverse', href: '/transport' }],
         cta: {
           kind: 'cars',
-          label: 'Comparar coches en el aeropuerto',
+          label: 'Comparar coches de alquiler',
           sid: 'stays_es_rovcab_car',
           destination: 'RVN',
           note: 'Recogida en el aeropuerto de Rovaniemi. Los coches de alquiler en Laponia llevan neumáticos de invierno en temporada.',
