@@ -4,6 +4,7 @@ import { AppPromoNudge } from './components/AppPromo'
 import { useEffect, lazy, Suspense } from 'react'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
+import OsioonVieritys from './shared/OsioonVieritys';
 import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import MobileStickyCta from './components/MobileStickyCta'
@@ -146,6 +147,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <AnalyticsBootstrap />
