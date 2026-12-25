@@ -189,7 +189,7 @@ Mit einem Mietwagen kommen Sie weiter nach Levi, Ylläs, Pyhä und Saariselkä.`
     'Hütten und Hotels auf dem Ounasvaara, fünf Minuten vom Zentrum entfernt. Im Winter gibt es Pisten, im Sommer Wanderwege.',
   ],
   siblings: [
-    { name: 'Levi', href: '/destinations/levi', blurb: 'Einer der größten Skiorte Finnlands, 2 Autostunden nördlich.' },
+    { name: 'Levi', href: '/destinations/levi', blurb: 'Eines der größten Skigebiete Finnlands, 2 Autostunden nördlich.' },
     { name: 'Ylläs', href: '/destinations/yllas', blurb: 'Ein ruhigeres Fjäll-Ziel, 2,5 Autostunden nordwestlich.' },
     { name: 'Saariselkä', href: '/destinations/saariselka', blurb: 'Am Urho-Kekkonen-Nationalpark, drei Stunden mit dem Auto nach Norden.' },
     { name: 'Glasiglus im Vergleich', href: '/glass-igloos', blurb: '11 Glasiglu-Resorts rund um Rovaniemi und weiter im Norden, nach Region und Flughafen.' },

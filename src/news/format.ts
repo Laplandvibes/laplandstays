@@ -1,4 +1,7 @@
-import type { NewsBlock, NewsLang } from './types';
+import type { NewsBlock, NewsLang, PhotoCredit } from './types';
+
+/** Oman kuvan lähteeksi on kirjattu oman sivuston englanninkielinen esittely, joka ei ole lukijalle mikään lähde. Nimi näytetään ilman linkkiä. */
+export const omaKuva = (c: PhotoCredit): boolean => c.sourceUrl.startsWith('https://laplandstays.com/');
 
 /**
  * Päivämäärän esitysmuoto lukijan kielellä. Englanti brittimuodossa ("18 September

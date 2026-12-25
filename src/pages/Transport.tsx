@@ -156,7 +156,7 @@ export default function Transport() {
                 <p>{sidoLuvut(ui.railP1)}</p>
                 <ul className="st-pallot">
                   {ui.railBullets.map((b, i) => (
-                    <li key={b}><strong>{ui.railBulletStrong[i]}</strong>{b.startsWith(ui.railBulletStrong[i]) ? b.slice(ui.railBulletStrong[i].length) : `, ${b}`}</li>
+                    <li key={b}><strong>{ui.railBulletStrong[i]}</strong>{sidoLuvut(b.startsWith(ui.railBulletStrong[i]) ? b.slice(ui.railBulletStrong[i].length) : `, ${b}`)}</li>
                   ))}
                 </ul>
                 <p>

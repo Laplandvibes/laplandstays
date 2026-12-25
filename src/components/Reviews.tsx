@@ -184,7 +184,7 @@ export default function Reviews() {
   const c = pick(lang, COPY.en, COPY.fi, COPY.de, COPY.ja, COPY.es, COPY['pt-BR'], COPY['zh-CN'], COPY.ko, COPY.fr, COPY.it, COPY.nl, COPY.sv)
 
   return (
-    <Osio yla="lumi" ala="jaa" otsikko={c.h2} johdanto={c.lead}>
+    <Osio yla="lumi" ala="jaa" luokka="st-vain-iso" otsikko={c.h2} johdanto={c.lead}>
       <ul className="st-ruudukko st-muistot">
         {c.items.map((v, i) => (
           <li key={v.tag}><article className="ev-kortti">

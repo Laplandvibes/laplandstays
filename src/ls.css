@@ -459,9 +459,14 @@
   .st-hero--pitka .st-levy { max-width: 760px; }
   .st-hero--pitka .st-levy-johdanto { max-width: 62ch; font-size: 18px; }
 }
-/* Sivu ilman uutiskirjettä: viimeinen osio ei osu alaosan aaltoon. */
+/* Vaalea kuva oikealla: pitkä johdanto loppuu ennen kuvan valoisaa osaa. */
+@media (min-width: 1280px) and (max-width: 1679.98px) {
+  .st-hero--pitka.st-hero--oikealle .st-levy-johdanto { max-width: 50ch; }
+}
+/* Sivu ilman uutiskirjettä: viimeinen osio ei osu alaosan aaltoon. Sisältösivulla tyhjä tila on sivun omassa pohjavärissä. */
 .st-main:not(:has(section.lvuk)) { padding-bottom: clamp(44px, 6vw, 92px); }
-.st-main:not(:has(section.lvuk)) .st-sivu > .ev-osio:last-child { --ala: var(--ev-lumi) !important; }
+.st-main:not(:has(section.lvuk)):has(.st-sivu) { padding-bottom: 0; }
+.st-main:not(:has(section.lvuk)) .st-sivu { padding-bottom: clamp(44px, 6vw, 92px); }
 /* Lakisivujen omat tyhjät reunat pois: ylhäällä on jo yläpalkin tila. */
 
 /* Puhelimen napit: pitkä teksti mahtuu useammin yhdelle riville, ja kaksirivisessä nuoli pysyy tekstin vieressä. */
@@ -482,7 +487,7 @@
 @media (max-width: 639.98px) {
   .st-etusivu { --ev-vali: 40px; }
   .st-etusivu :is(.st-otsake .ev-ots-johdanto, .st-vain-iso, .st-hintapaneeli .st-teksti, .st-hintapaneeli .st-vinkki, .st-valintarivi) { display: none; }
-  .st-etusivu :is(.st-hintarivi, .st-ankkurit) small { display: none; }
+  .st-etusivu .st-hintarivi small { display: none; }
   .st-etusivu .st-otsake .ev-ots { margin-bottom: 20px; }
   .st-etusivu .st-mokit-otsake { position: relative; }
   .st-etusivu .st-mokit-otsake .ev-h2 { padding-right: 108px; }
@@ -494,18 +499,12 @@
   .st-etusivu .st-pallot > li > br { display: none; }
   .st-etusivu .ev-jako-kuva { min-height: 160px; }
   .st-etusivu .ev-jako-teksti { gap: 14px; padding: 22px 18px 22px; }
-  .st-etusivu .st-ankkurit > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); align-items: baseline; gap: 12px; padding-block: 10px 11px; }
-  .st-etusivu .st-ankkurit dd { font-size: 16.5px; }
-  .st-etusivu .st-lupaukset { display: none; }
-  /* Perustelupaneeli jää puhelimella pois, joten sitä seuraavan osion tausta jatkaa edellisen väristä. */
+  .st-etusivu :is(.st-ankkurit, .st-lupaukset) { display: none; }
+  /* Perustelut ja matkamuistot jäävät puhelimella pois, joten niitä seuraavan osion tausta jatkaa edellisen väristä. */
   .st-etusivu .st-vain-iso + .ev-osio { --yla: var(--ev-lumi) !important; }
   .st-etusivu .st-automainos-sisus > .st-osakuva { display: none; }
   .st-etusivu .st-lentoasemat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .st-etusivu .st-lentoasemat > * { min-height: 58px; padding-inline: 12px; }
-  .st-etusivu .st-muistot .ev-kortti { display: grid; grid-template-columns: 112px minmax(0, 1fr); border-radius: 18px; }
-  .st-etusivu .st-muistot .ev-kortti-kuva { aspect-ratio: auto; min-height: 98px; }
-  .st-etusivu .st-muistot .ev-kortti-teksti { justify-content: center; gap: 4px; padding: 13px 14px 14px; }
-  .st-etusivu .st-muistot .ev-kortti h3 { font-size: 18px; }
 }
 
 /* ── Sivua ei löydy: kuva ylhäällä ja reitit eteenpäin valkoisessa kortissa ── */

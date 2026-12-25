@@ -29,7 +29,7 @@ const copy: PageCopy = {
       'Kolarin asemalta on 40 km Äkäslompoloon, joten se on Länsi-Lappiin Rovaniemeä lähempänä',
       'Ravintolavaunu tarjoaa sekä illallisen että aamiaisen',
     ],
-    railBulletStrong: ['Oma hytti alkaen 59 €', 'Auto mukaan junaan', 'Kolarin asema', 'Ravintolavaunu'],
+    railBulletStrong: ['Oma hytti alkaen 59 €', 'Auto mukaan junaan', 'Kolarin asemalta', 'Ravintolavaunu'],
     railP2Pre: 'Yöjuna on monen perheen valinta. Varaa se suoraan osoitteessa ',
     railP2Mid: ', huippuviikoille mieluiten 2–3 kuukautta etukäteen. Emme saa VR:ltä provisiota. Jos juna on täynnä tai haluat verrata junia ja busseja samassa paikassa, molemmat löytyvät Trip.comista.',
     compareTrains: 'Vertaa junia Helsinki–Rovaniemi',

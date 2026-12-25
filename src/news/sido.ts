@@ -25,6 +25,7 @@ export function sidoPaiva(s: string): string {
   return s
     .replace(/(?<=\d\.?)–(?=\d)/gu, '–\u2060')
     .replace(/(?<=\d) (?=[£€%])|(?<=[£€]) (?=\d)/gu, '\u00a0')
+    .replace(/(?<=\d) (?=(?:km|m²|m|ha|min|h)(?![\p{L}\d]))/gu, '\u00a0')
     .replace(/(?<=\s)(\p{Lu}) (?=\p{Lu}\p{Ll})/gu, '$1\u00a0')
     .replace(/(?<![\d.])(\d{1,2}\.) (?=\p{L})/gu, '$1\u00a0')
     .replace(/(?<![\d.])(\d{1,2}(?:er|º)?) (?=(?:de )?(?:jan|feb|fév|fev|mar|mär|maa|apr|avr|abr|may|mai|maj|mag|jun|jui|giu|jul|lug|aug|aoû|ago|sep|set|okt|oct|out|ott|nov|dec|déc|dic|dez)\p{L}*)/giu, '$1\u00a0');

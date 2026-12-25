@@ -5,6 +5,7 @@ import { ARTICLES, loadAllTexts, loadUi } from './registry';
 import type { Lang } from '../i18n/useLang';
 import NewsCard from './NewsCard';
 import { NewsChrome, SITE, useNewsHead } from './site';
+import { omaKuva } from './format';
 import { sido } from './sido';
 import { pisinPala } from '../components/osat/apu';
 import type { NewsMeta } from './types';
@@ -101,7 +102,7 @@ export default function NewsIndex() {
             <ul>
               {ARTICLES.map(({ slug, hero: { credit: c } }) => (
                 <li key={slug}>
-                  <a href={c.sourceUrl} target="_blank" rel="noopener">{c.author === c.sourceName ? c.author : `${c.author}, ${c.sourceName}`}</a>{c.license.replace(/^©\s*/, '') !== c.author && <>, <a href={c.licenseUrl} target="_blank" rel="license noopener">{c.license}</a></>}{c.cropped && `, ${ui.ui.cropped}`}
+                  {omaKuva(c) ? `${c.author}, ${c.sourceName.replace(/ \d{4}-\d{2}-\d{2}$/, '')}` : <a href={c.sourceUrl} target="_blank" rel="noopener">{c.author === c.sourceName ? c.author : `${c.author}, ${c.sourceName}`}</a>}{c.license.replace(/^©\s*/, '') !== c.author && <>, <a href={c.licenseUrl} target="_blank" rel="license noopener">{c.license}</a></>}{c.cropped && `, ${ui.ui.cropped}`}
                 </li>
               ))}
             </ul>

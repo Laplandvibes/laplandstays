@@ -18,7 +18,7 @@ const copy: PageCopy = {
     monthLead: 'Dagsljus, norrsken, snö och bokningsläge för varje månad. Dagsljustimmarna gäller Rovaniemi. I Saariselkä och Inari är vintern mörkare och sommaren ljusare.',
     th: { month: 'Månad', daylight: 'Dagsljus', aurora: 'Norrsken', snow: 'Snö', vibe: 'Känsla', booking: 'Bokning', from: 'Från' },
     secretEyebrow: 'Om du får välja en månad',
-    secretH2: 'Mars är hemligheten',
+    secretH2: 'I mars finns ljus, snö och norrsken',
     secretIntro: 'December är Lapplands livligaste månad, men för den som vill se norrsken rekommenderar finska Meteorologiska institutet mars. Här är fyra skäl att välja den.',
     bullets: [
       'Dag och natt är nästan lika långa. På dagen kan du åka skidor utan pannlampa, och kvällen är mörk nog för norrsken.',

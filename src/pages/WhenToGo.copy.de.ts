@@ -19,7 +19,7 @@ const copy: PageCopy = {
     monthLead: 'Tageslicht, Polarlichter, Schnee und Buchungslage für jeden Monat. Die Tageslichtstunden gelten für Rovaniemi. In Saariselkä und Inari ist der Winter dunkler und der Sommer heller.',
     th: { month: 'Monat', daylight: 'Tageslicht', aurora: 'Polarlicht', snow: 'Schnee', vibe: 'Stimmung', booking: 'Buchung', from: 'Ab' },
     secretEyebrow: 'Wenn Sie nur einen Monat wählen können',
-    secretH2: 'Der März ist der Geheimtipp',
+    secretH2: 'Im März gibt es Licht, Schnee und Polarlichter',
     secretIntro: 'Im Dezember ist in Lappland am meisten los, doch zum Beobachten der Polarlichter empfiehlt das Finnische Meteorologische Institut den März. Vier Gründe sprechen für ihn.',
     bullets: [
       'Tag und Nacht sind fast gleich lang. Tagsüber können Sie ohne Stirnlampe Ski laufen, und der Abend ist dunkel genug für Polarlichter.',

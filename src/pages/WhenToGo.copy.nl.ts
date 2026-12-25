@@ -18,7 +18,7 @@ const copy: PageCopy = {
     monthLead: 'Daglicht, noorderlicht, sneeuw en boekingen per maand. De daglichturen gelden voor Rovaniemi. In Saariselkä en Inari is de winter donkerder en de zomer lichter.',
     th: { month: 'Maand', daylight: 'Daglicht', aurora: 'Noorderlicht', snow: 'Sneeuw', vibe: 'Sfeer', booking: 'Boeking', from: 'Vanaf' },
     secretEyebrow: 'Als u één maand mocht kiezen',
-    secretH2: 'Maart is de geheimtip',
+    secretH2: 'Maart heeft licht, sneeuw en noorderlicht',
     secretIntro: 'December is de drukste maand in Lapland, maar om het noorderlicht te zien raadt het Fins Meteorologisch Instituut maart aan. Dit zijn vier redenen om voor maart te kiezen.',
     bullets: [
       'Dag en nacht zijn bijna even lang. Overdag skiet u zonder hoofdlamp en \'s avonds is het donker genoeg voor het noorderlicht.',

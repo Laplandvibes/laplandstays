@@ -18,7 +18,7 @@ const copy: PageCopy = {
     monthLead: 'Luce, aurora, neve e prenotazioni per ogni mese. Le ore di luce sono riferite a Rovaniemi. A Saariselkä e a Inari l\'inverno è più buio e l\'estate più luminosa.',
     th: { month: 'Mese', daylight: 'Luce', aurora: 'Aurore', snow: 'Neve', vibe: 'Atmosfera', booking: 'Prenotazione', from: 'Da' },
     secretEyebrow: 'Se può scegliere un solo mese',
-    secretH2: 'Marzo è il segreto',
+    secretH2: 'A marzo ci sono luce, neve e aurora boreale',
     secretIntro: 'Dicembre è il mese più affollato in Lapponia, ma per vedere l\'aurora l\'Istituto meteorologico finlandese consiglia marzo. Ecco quattro motivi per sceglierlo.',
     bullets: [
       'Il giorno e la notte durano quasi lo stesso. Di giorno si scia senza lampada frontale, e la sera è abbastanza buia per l\'aurora.',

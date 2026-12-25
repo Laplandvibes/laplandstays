@@ -13,7 +13,9 @@ export const sidoLuvut = (t: string): string => t
   .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
   .replace(/(\d{3}) (?=\d{4}(?!\d))/g, '$1\u00a0')
   .replace(/(\d\.?)–(?=\d)/g, '$1–\u2060')
+  .replace(/(\d)([~〜～])(?=\d)/g, '$1\u2060$2\u2060') // japanin lukuväli "6〜10名"
   .replace(/ -(?=\p{L})/gu, '\u00a0-\u2060') // "Levi Black -rinteessä": rivi ei katkea ennen tavuviivaa eikä sen jälkeen
+  .replace(/(?<=(?:^|[\s(])(?:klo|kello|kl\.)) (?=\d)/giu, '\u00a0') // "kello 10–20": kellonaika samalla rivillä
   .replace(/ (?=\(\d{1,3}[ \u00a0]km\))/g, '\u00a0')
   .replace(/(\p{L}{2,12})–(\p{L}{2,12})(?!\p{L})/gu, (koko, a: string, b: string) => (a.length + b.length <= 14 ? `${a}–\u2060${b}` : koko))
   .replace(/(\p{L}(?:tie|katu|raitti)) (\d+)(?: ([A-Z])(?!\p{L}))?/gu, (_, tie: string, nro: string, rappu?: string) => `${tie}\u00a0${nro}${rappu ? `\u00a0${rappu}` : ''}`)

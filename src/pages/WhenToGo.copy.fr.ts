@@ -18,7 +18,7 @@ const copy: PageCopy = {
     monthLead: 'La lumière du jour, les aurores, la neige et les réservations pour chaque mois. Les heures de jour sont celles de Rovaniemi. À Saariselkä et à Inari, l\'hiver est plus sombre et l\'été plus lumineux.',
     th: { month: 'Mois', daylight: 'Jour', aurora: 'Aurores', snow: 'Neige', vibe: 'Ambiance', booking: 'Réservation', from: 'À partir de' },
     secretEyebrow: 'Si vous deviez n\'en choisir qu\'un',
-    secretH2: 'Mars, c\'est le secret',
+    secretH2: 'En mars, de la lumière, de la neige et des aurores',
     secretIntro: 'Décembre est le mois le plus fréquenté en Laponie, mais pour observer les aurores, l\'Institut météorologique finlandais recommande mars. Voici quatre raisons de le choisir.',
     bullets: [
       'Le jour et la nuit ont presque la même durée. De jour, vous skiez sans lampe frontale et, le soir, il fait assez sombre pour les aurores.',

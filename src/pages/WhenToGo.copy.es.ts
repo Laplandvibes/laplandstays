@@ -18,7 +18,7 @@ const copy: PageCopy = {
     monthLead: 'Luz, auroras, nieve y reservas de cada mes. Las horas de luz son de Rovaniemi. En Saariselkä e Inari el invierno es más oscuro y el verano, más claro.',
     th: { month: 'Mes', daylight: 'Luz diurna', aurora: 'Aurora', snow: 'Nieve', vibe: 'Ambiente', booking: 'Reserva', from: 'Desde' },
     secretEyebrow: 'Si puede elegir un solo mes',
-    secretH2: 'Marzo es el secreto',
+    secretH2: 'Marzo tiene luz, nieve y auroras',
     secretIntro: 'Diciembre es el mes más concurrido de Laponia, pero para ver auroras el Instituto Meteorológico de Finlandia recomienda marzo. Estas son cuatro razones para elegirlo.',
     bullets: [
       'El día y la noche duran casi lo mismo. De día se esquía sin linterna frontal, y la noche es lo bastante oscura para las auroras.',

@@ -319,6 +319,13 @@ export function stripBrandTail(title, siteName) {
 }
 
 /**
+ * Sister sites serve every locale under the same prefix, so the raw links go to the reader's own
+ * language, exactly like the rendered footer (Footer.tsx localeHref). Before 25.12.2026 all 27
+ * pointed at the English home on 11 of 12 locales.
+ */
+const LOCALE_PREFIX = { fi: '/fi', de: '/de', ja: '/ja', es: '/es', 'pt-BR': '/br', 'zh-CN': '/cn', ko: '/kr', fr: '/fr', it: '/it', nl: '/nl', sv: '/sv' };
+
+/**
  * Build the injectable block, or null if `network` is falsy.
  * `siteOrigin` is compared EXACTLY — a startsWith test would wrongly drop a
  * domain that happens to be a prefix of this site's own.
@@ -334,7 +341,7 @@ export function buildCrawlableBody(
     .filter((l) => l.url !== origin)
     .map((l) => {
       const text = dict[l.key] || l.url.replace(/^https:\/\//, '');
-      return `<li><a href="${l.url}/">${esc(text)}</a></li>`;
+      return `<li><a href="${l.url}${LOCALE_PREFIX[lang] || ''}/">${esc(text)}</a></li>`;
     })
     .join('');
   if (!items) return null;

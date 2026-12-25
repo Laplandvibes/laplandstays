@@ -9,6 +9,7 @@
 import { use, type ReactNode } from 'react';
 import { useLang } from '../i18n/useLang';
 import { loadUi } from './registry';
+import { omaKuva } from './format';
 import { sido } from './sido';
 import type { NewsBlock, NewsHero, NewsMeta, NewsUi, PhotoCredit } from './types';
 
@@ -17,7 +18,7 @@ const KOOT = '(min-width: 1400px) 780px, (min-width: 1024px) 60vw, calc(100vw - 
 /** Kuvaajan nimi ja lisenssi. Omasta kuvasta vain nimi: "Kuva LaplandVibes", ei "LaplandVibes, © LaplandVibes". */
 export function KuvanTekija({ credit, ui }: { credit: PhotoCredit; ui: NewsUi }) {
   // `own` (laplandflights) = omalla kuvalla ei ole lähdesivua, joten nimi ilman linkkiä.
-  const ilmanLinkkia = (credit as { own?: boolean }).own === true;
+  const ilmanLinkkia = (credit as { own?: boolean }).own === true || omaKuva(credit);
   const oma = ilmanLinkkia || credit.license.replace(/^©\s*/, '') === credit.author;
   return (
     <span className="nwa-kuva-tekija">

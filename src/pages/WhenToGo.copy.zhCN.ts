@@ -18,7 +18,7 @@ const copy: PageCopy = {
     monthLead: '每個月的日照、極光、雪況與預訂狀況。日照時數以羅瓦涅米為準。薩利色爾卡與伊納里冬季更暗、夏季更亮。',
     th: { month: '月份', daylight: '日照', aurora: '極光', snow: '雪情', vibe: '氛圍', booking: '預訂', from: '起價' },
     secretEyebrow: '若只能挑一個月',
-    secretH2: '三月是內行人的首選',
+    secretH2: '三月有陽光、積雪和極光',
     secretIntro: '12月是拉普蘭最熱鬧的月份，但若想看極光，芬蘭氣象研究所推薦3月。選擇3月有四個理由。',
     bullets: [
       '白天和黑夜幾乎一樣長。白天滑雪不需要頭燈，晚上也夠暗，看得到極光。',

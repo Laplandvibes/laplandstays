@@ -16,7 +16,7 @@ const copy = {
     monthLead: 'Daylight, northern lights, snow and bookings for each month. The daylight hours are for Rovaniemi. In Saariselkä and Inari the winter is darker and the summer lighter.',
     th: { month: 'Month', daylight: 'Daylight', aurora: 'Aurora', snow: 'Snow', vibe: 'Mood', booking: 'Booking', from: 'From' },
     secretEyebrow: 'If you can pick one month',
-    secretH2: 'March is the secret',
+    secretH2: 'March has daylight, snow and northern lights',
     secretIntro: "December is Lapland’s busiest month, but for watching the northern lights the Finnish Meteorological Institute recommends March. Here are four reasons to choose it.",
     bullets: [
       'Day and night are almost equally long. You can ski by day without a headtorch, and the evening is dark enough for the northern lights.',
