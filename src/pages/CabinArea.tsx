@@ -1,4 +1,4 @@
-import { eriKuvatEnsin } from '../lib/eriKuvat'
+import { eriKuvatEnsin, eriKuvia } from '../lib/eriKuvat'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import SEO from '../components/SEO'
@@ -210,6 +210,8 @@ function loadLivePrices(): Promise<Map<string, number>> {
 const freshImg = new Map<string, string | null>()
 let freshFailed = false
 const freshInFlight = new Set<string>()
+/** Kortissa näkyvä kuva: päivän osoite, muuten listan oma. Ennen vastausta kuvaa ei ole. */
+const kuvaNyt = (x: { id: string; img: string | null }) => (freshImg.has(x.id) ? freshImg.get(x.id) || x.img : freshFailed ? x.img : null)
 async function loadFreshImages(ids: string[]): Promise<void> {
   const want = ids.filter((id) => !freshImg.has(id) && !freshInFlight.has(id))
   if (!want.length || freshFailed) return
@@ -244,14 +246,15 @@ export default function CabinArea() {
   const [live, setLive] = useState<Map<string, number> | null>(liveCache)
   const [shown, setShown] = useState(alkuun)
   const [shownFar, setShownFar] = useState(alkuun)
-  const [, setFreshTick] = useState(0)
+  const [tuoreita, setFreshTick] = useState(0)
 
   // A split area (Ruka) shows two lists, each with its own "show more".
   const groups = useMemo(() => {
     if (!data) return null
-    if (!data.split) return { near: eriKuvatEnsin(data.cabins), far: [] as Cabin[] }
-    return { near: eriKuvatEnsin(data.cabins.filter((x) => x.section !== 'far')), far: eriKuvatEnsin(data.cabins.filter((x) => x.section === 'far')) }
-  }, [data])
+    if (!data.split) return { near: eriKuvatEnsin(data.cabins, kuvaNyt), far: [] as Cabin[] }
+    return { near: eriKuvatEnsin(data.cabins.filter((x) => x.section !== 'far'), kuvaNyt), far: eriKuvatEnsin(data.cabins.filter((x) => x.section === 'far'), kuvaNyt) }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- kuvat ovat moduulin välimuistissa, tuoreita kertoo niiden saapuneen
+  }, [data, tuoreita])
 
   useEffect(() => {
     if (!groups) return
@@ -297,7 +300,7 @@ export default function CabinArea() {
   const card = (cabin: Cabin) => {
     const from = refPhrase(cabin.ref, lang)
     // Until the index answers, no <img>: the stored URL is likely dead and would flash the empty card first.
-    const img = freshImg.has(cabin.id) ? (freshImg.get(cabin.id) || cabin.img) : (freshFailed ? cabin.img : null)
+    const img = kuvaNyt(cabin)
     return (
       <MokkiKortti
         key={cabin.id}
@@ -314,7 +317,10 @@ export default function CabinArea() {
     )
   }
 
-  const grid = (list: Cabin[], n: number, more: () => void) => (
+  const grid = (list: Cabin[], pyydetty: number, more: () => void) => {
+    // Aluksi vain mökit, joilla on oma kuva: saman pihapiirin samakuvaiset tulevat näkyviin Näytä lisää -napista.
+    const n = pyydetty === alkuun() ? Math.max(6, Math.min(pyydetty, eriKuvia(list, kuvaNyt))) : pyydetty
+    return (
     <>
       <div className="st-mokit st-mokit--lista">{list.slice(0, n).map(card)}</div>
       {n < list.length && (
@@ -323,7 +329,8 @@ export default function CabinArea() {
         </button>
       )}
     </>
-  )
+    )
+  }
 
   const crumbs = [
     { '@type': 'ListItem', position: 1, name: copy.breadcrumbHome, item: `${SITE_URL}${to('/')}`.replace(/\/?$/, '/') },

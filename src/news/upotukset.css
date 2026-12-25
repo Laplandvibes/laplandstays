@@ -35,3 +35,9 @@
 }
 /* Tietolaatikon pitkä sana tavutetaan puhelimella (kunnan-hallituksessa), ei katkaista keskeltä. */
 @media (max-width: 479.98px) { .nw .nwa .nw-facts:not(.nw-facts-bars) .nw-fact dd { hyphens: auto; } }
+/* Leveällä näytöllä uutiset alkavat samasta linjasta kuin yläpalkki ja muut sivut (1472 px). Jutun teksti pysyy luettavan levyisenä. */
+@media (min-width: 1280px) {
+  .nwa.nwa > .nwa-sailio { box-sizing: border-box; width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; }
+  .nwa.nwa .nwa-palstat { grid-template-columns: minmax(0, 880px) minmax(280px, 1fr); }
+}
+@media (min-width: 1600px) { .nwa.nwl .nw-grid.nw-grid-2 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

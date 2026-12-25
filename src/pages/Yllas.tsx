@@ -15,7 +15,7 @@ Ylläsjärvi is on the south side of the fell and Äkäslompolo on the north. Th
   highlights: [
     { title: "Finland's longest downhill runs", body: 'The 3 km run drops from the treeless top through the forest to the valley. Levi’s longest slope is 2.5 km and Ruka’s 1.3 km.' },
     { title: '330 km of cross-country tracks', body: 'Groomed classic and skating tracks thread the national park and connect Ylläsjärvi, Äkäslompolo and Pallas.' },
-    { title: 'Pallas-Yllästunturi National Park', body: "Finland’s third-largest national park. Fells, old forest and some of the cleanest air in the world." },
+    { title: 'Pallas-Yllästunturi National Park', body: "Finland’s third-largest national park, with bare fells and old forest." },
     { title: 'Silent forest cabins', body: 'Cabins here are spread out in the forest. The distance to the neighbours varies, so check it on the cabin’s map.' },
     { title: 'Äkäslompolo aurora shore', body: 'The lake opens to the north and the village lights stay behind you, so the northern lights show well from the ice.' },
     { title: 'Summer fell hiking', body: 'The hiking trail between Ylläs and Pallas is about 70 km long. It climbs three fells and crosses wide forests in between. In July it is light all night, and in September you see the autumn colours and the northern lights.' },
@@ -81,7 +81,7 @@ Tunturin eteläpuolella on Ylläsjärvi ja pohjoispuolella Äkäslompolo. Yhteis
   highlights: [
     { title: 'Suomen pisimmät rinteet', body: 'Kolmen kilometrin rinne laskee avoimelta huipulta metsän läpi laaksoon. Levin pisin rinne on 2,5 km ja Rukan 1,3 km.' },
     { title: '330 km latuja', body: 'Perinteisen ja vapaan ladut kulkevat kansallispuiston läpi ja yhdistävät Ylläsjärven, Äkäslompolon ja Pallaksen.' },
-    { title: 'Pallas-Yllästunturin kansallispuisto', body: 'Suomen kolmanneksi suurin kansallispuisto. Tuntureita, vanhaa metsää ja maailman puhtaimpiin kuuluvaa ilmaa.' },
+    { title: 'Pallas-Yllästunturin kansallispuisto', body: 'Suomen kolmanneksi suurin kansallispuisto. Avotuntureita ja vanhaa metsää.' },
     { title: 'Mökkejä hiljaisessa metsässä', body: 'Mökit on rakennettu väljästi. Etäisyys naapuriin vaihtelee, joten katso se mökin kartalta.' },
     { title: 'Revontulet Äkäslompolojärven jäältä', body: 'Järvi avautuu pohjoiseen, ja kylän valot jäävät selän taakse, joten jäältä näkee revontulet hyvin.' },
     { title: 'Kesällä tunturipolut', body: 'Ylläksen ja Pallaksen välinen vaellusreitti on noin 70 km. Se nousee kolmen tunturin laelle ja kulkee välillä laajojen metsien halki. Heinäkuussa on valoisaa koko yön, syyskuussa näet ruskan ja revontulet.' },
@@ -147,7 +147,7 @@ Ylläsjärvi liegt auf der Südseite des Fjälls, Äkäslompolo auf der Nordseit
   highlights: [
     { title: 'Finnlands längste Abfahrten', body: 'Die 3 km lange Abfahrt führt vom baumlosen Gipfel durch den Wald bis ins Tal. In Levi ist die längste Piste 2,5 km lang, in Ruka 1,3 km.' },
     { title: '330 km Langlaufloipen', body: 'Gespurte klassische und Skating-Loipen ziehen durch den Nationalpark und verbinden Ylläsjärvi, Äkäslompolo und Pallas.' },
-    { title: 'Pallas-Yllästunturi-Nationalpark', body: 'Der drittgrößte Nationalpark Finnlands. Fjälls, alter Wald und eine Luft, die zur saubersten der Welt gehört.' },
+    { title: 'Pallas-Yllästunturi-Nationalpark', body: 'Der drittgrößte Nationalpark Finnlands, mit kahlen Fjälls und altem Wald.' },
     { title: 'Stille Waldhütten', body: 'Die Hütten liegen hier weit verteilt im Wald. Wie nah die Nachbarn sind, ist unterschiedlich. Sehen Sie deshalb auf der Karte der jeweiligen Hütte nach.' },
     { title: 'Polarlicht-Ufer Äkäslompolo', body: 'Der See öffnet sich nach Norden, und die Lichter des Dorfes liegen hinter Ihnen. Vom Eis aus sind Polarlichter deshalb gut zu sehen.' },
     { title: 'Fjällwandern im Sommer', body: 'Der Wanderweg zwischen Ylläs und Pallas ist rund 70 km lang. Er führt auf drei Fjälls hinauf und dazwischen durch weite Wälder. Im Juli ist es die ganze Nacht hell, im September sehen Sie Herbstfarben und Polarlichter.' },
@@ -213,7 +213,7 @@ const ko: DestinationBody = {
   highlights: [
     { title: '핀란드에서 가장 긴 다운힐 코스', body: '3km 길이의 슬로프가 나무 없는 정상에서 숲을 지나 계곡까지 내려갑니다. 레비에서 가장 긴 슬로프는 2.5km, 루카에서 가장 긴 슬로프는 1.3km입니다.' },
     { title: '330km 크로스컨트리 트랙', body: '클래식과 스케이팅 트랙이 국립공원을 가로지르며 윌래스야르비, 애캐슬롬폴로, 그리고 팔라스를 잇습니다.' },
-    { title: '팔라스-윌래스툰투리 국립공원', body: '핀란드에서 세 번째로 큰 국립공원입니다. 산과 오래된 숲이 있고, 공기는 세계에서 손꼽히게 깨끗합니다.' },
+    { title: '팔라스-윌래스툰투리 국립공원', body: '핀란드에서 세 번째로 큰 국립공원입니다. 나무 없는 산과 오래된 숲이 이어집니다.' },
     { title: '고요한 숲속 캐빈', body: '이곳의 캐빈은 숲속에 띄엄띄엄 흩어져 있습니다. 이웃과의 거리는 저마다 다르니 캐빈 지도에서 확인하세요.' },
     { title: '애캐슬롬폴로의 오로라 호반', body: '호수가 북쪽으로 트여 있고 마을 불빛은 등 뒤에 있어, 얼음 위에서 오로라가 잘 보입니다.' },
     { title: '여름의 봉우리 트레킹', body: '윌래스와 팔라스를 잇는 하이킹 코스는 길이가 약 70km입니다. 산 세 곳을 오르고 그 사이의 넓은 숲을 가로지릅니다. 7월에는 밤새 환하고, 9월에는 단풍과 오로라를 볼 수 있습니다.' },
@@ -279,7 +279,7 @@ Ylläsjärvi se trouve au sud du fjäll et Äkäslompolo au nord. Il n'y a pas d
   highlights: [
     { title: 'Les pistes les plus longues de Finlande', body: 'La piste de 3 km part du sommet nu, traverse la forêt et descend jusqu\'à la vallée. La plus longue de Levi mesure 2,5 km et celle de Ruka 1,3 km.' },
     { title: '330 km de pistes de ski de fond', body: 'Des pistes classiques et skating damées traversent le parc national et relient Ylläsjärvi, Äkäslompolo et Pallas.' },
-    { title: 'Parc national Pallas-Yllästunturi', body: 'Le troisième plus grand parc national de Finlande. Des fjälls, de vieilles forêts et un air parmi les plus purs du monde.' },
+    { title: 'Parc national Pallas-Yllästunturi', body: 'Le troisième plus grand parc national de Finlande, avec des fjälls dénudés et de vieilles forêts.' },
     { title: 'Chalets de forêt silencieux', body: 'Ici, les chalets sont dispersés dans la forêt. La distance jusqu\'aux voisins varie, alors vérifiez-la sur la carte du chalet.' },
     { title: 'Aurores au bord du lac Äkäslompolo', body: 'Le lac s\'ouvre vers le nord et les lumières du village restent derrière vous. Depuis la glace, on voit donc bien les aurores.' },
     { title: 'Randonnée d\'été sur les fjälls', body: 'Le sentier de randonnée entre Ylläs et Pallas fait environ 70 km. Il gravit trois fjälls et, entre les sommets, traverse de vastes forêts. En juillet, il fait clair toute la nuit et, en septembre, vous voyez les couleurs d\'automne et les aurores.' },
@@ -345,7 +345,7 @@ Ylläsjärvi si trova a sud del fjäll e Äkäslompolo a nord. Non c'è un centr
   highlights: [
     { title: 'Le piste da discesa più lunghe della Finlandia', body: 'La pista di 3 km scende dalla cima senza alberi attraverso il bosco, fino a valle. La più lunga di Levi misura 2,5 km, quella di Ruka 1,3 km.' },
     { title: '330 km di tracciati di sci di fondo', body: 'Piste classiche e di skating battute attraversano il parco nazionale e collegano Ylläsjärvi, Äkäslompolo e Pallas.' },
-    { title: 'Parco nazionale Pallas-Yllästunturi', body: 'Il terzo parco nazionale della Finlandia per estensione. Fjäll, foreste antiche e un\'aria tra le più pulite al mondo.' },
+    { title: 'Parco nazionale Pallas-Yllästunturi', body: 'Il terzo parco nazionale della Finlandia per estensione, con fjäll spogli e foreste antiche.' },
     { title: 'Chalet silenziosi nel bosco', body: 'Qui gli chalet sono sparsi nel bosco. La distanza dai vicini varia, meglio controllarla sulla mappa dello chalet.' },
     { title: 'Aurora sul lago Äkäslompolo', body: 'Il lago si apre verso nord e le luci del paese restano alle spalle, così dal ghiaccio l\'aurora si vede bene.' },
     { title: 'Trekking estivo sui fjäll', body: 'Il sentiero tra Ylläs e Pallas è lungo circa 70 km. Sale su tre fjäll e tra l\'uno e l\'altro attraversa vaste foreste. A luglio c\'è luce tutta la notte, a settembre si vedono i colori dell\'autunno e l\'aurora.' },
@@ -411,7 +411,7 @@ Ylläsjärvi ligt aan de zuidkant van de fjäll en Äkäslompolo aan de noordkan
   highlights: [
     { title: "De langste afdalingen van Finland", body: 'De piste van 3 km daalt van de kale top door het bos naar het dal. De langste piste van Levi is 2,5 km, die van Ruka 1,3 km.' },
     { title: '330 km langlaufloipes', body: 'Geprepareerde klassieke en skatingsporen lopen door het nationaal park en verbinden Ylläsjärvi, Äkäslompolo en Pallas.' },
-    { title: 'Nationaal park Pallas-Yllästunturi', body: 'Het op twee na grootste nationale park van Finland. Fjälls, oud bos en lucht die tot de schoonste ter wereld behoort.' },
+    { title: 'Nationaal park Pallas-Yllästunturi', body: 'Het op twee na grootste nationale park van Finland, met kale fjälls en oude bossen.' },
     { title: 'Stille huisjes in het bos', body: 'De huisjes liggen hier verspreid in het bos. De afstand tot de buren verschilt, dus bekijk die op de kaart van het huisje.' },
     { title: 'Noorderlichtoever van Äkäslompolo', body: 'Het meer opent zich naar het noorden en de lichten van het dorp blijven achter u. Vanaf het ijs is het noorderlicht daarom goed te zien.' },
     { title: 'Zomerwandelingen op de fjäll', body: 'De wandelroute tussen Ylläs en Pallas is ongeveer 70 km lang. Die gaat over drie fjälls en daartussen door uitgestrekte bossen. In juli is het de hele nacht licht, in september ziet u de herfstkleuren en het noorderlicht.' },
@@ -477,7 +477,7 @@ const ja: DestinationBody = {
   highlights: [
     { title: 'フィンランド最長のダウンヒルコース', body: '全長3kmのコースは、木のない山頂から森を抜けて谷まで下ります。レヴィの最長コースは2.5km、ルカは1.3kmです。' },
     { title: '330kmのクロスカントリーコース', body: '整備されたクラシックとスケーティングのコースが国立公園を縫い、ユッラスヤルヴィ、アカスロンポロ、パッラスを結びます。' },
-    { title: 'パッラス・ユッラストゥントゥリ国立公園', body: 'フィンランドで3番目に大きな国立公園です。フェルと古い森が広がり、空気のきれいさは世界でも有数です。' },
+    { title: 'パッラス・ユッラストゥントゥリ国立公園', body: 'フィンランドで3番目に大きな国立公園です。木のないフェルと古い森が広がっています。' },
     { title: '静寂の森のキャビン', body: 'ここではキャビンが森の中に点在しています。隣との距離は物件ごとに違うので、それぞれの地図で確かめてください。' },
     { title: 'アカスロンポロのオーロラ湖岸', body: '湖は北に向かって開け、村の明かりは背後になります。そのため、氷の上からオーロラがよく見えます。' },
     { title: '夏の山岳ハイキング', body: 'ユッラスとパッラスを結ぶハイキングルートは、全長約70kmです。三つのフェルの頂に登り、その間は広い森を抜けていきます。7月は夜通し明るく、9月にはルスカの紅葉とオーロラが見られます。' },
@@ -543,7 +543,7 @@ Ylläsjärvi está al sur del fjäll y Äkäslompolo, al norte. No hay un centro
   highlights: [
     { title: 'Las pistas de descenso más largas de Finlandia', body: 'La pista de 3 km baja desde la cima sin árboles, a través del bosque, hasta el valle. La más larga de Levi mide 2,5 km y la de Ruka, 1,3 km.' },
     { title: '330 km de circuitos de esquí de fondo', body: 'Pistas clásicas y de skating preparadas atraviesan el parque nacional y conectan Ylläsjärvi, Äkäslompolo y Pallas.' },
-    { title: 'Parque Nacional Pallas-Yllästunturi', body: 'El tercer parque nacional más grande de Finlandia. Fjäll, bosque antiguo y un aire de los más limpios del mundo.' },
+    { title: 'Parque Nacional Pallas-Yllästunturi', body: 'El tercer parque nacional más grande de Finlandia, con fjäll desnudos y bosque antiguo.' },
     { title: 'Cabañas en bosque silencioso', body: 'Aquí las cabañas están repartidas por el bosque. La distancia a los vecinos varía, así que compruébela en el mapa de la cabaña.' },
     { title: 'La orilla de Äkäslompolo para ver auroras', body: 'El lago se abre al norte y las luces del pueblo quedan a la espalda, así que desde el hielo las auroras se ven bien.' },
     { title: 'Senderismo de verano en los fjäll', body: 'El sendero entre Ylläs y Pallas mide unos 70 km. Sube a tres fjäll y, entre uno y otro, atraviesa grandes bosques. En julio hay luz toda la noche, y en septiembre se ven los colores del otoño y las auroras.' },
@@ -609,7 +609,7 @@ Ylläsjärvi fica ao sul do fjäll e Äkäslompolo, ao norte. Não há um centro
   highlights: [
     { title: 'As pistas de descida mais longas da Finlândia', body: 'A pista de 3 km desce do topo sem árvores, atravessa a floresta e chega ao vale. A mais longa de Levi tem 2,5 km, e a de Ruka, 1,3 km.' },
     { title: '330 km de pistas de esqui cross-country', body: 'Trilhas clássicas e de skating preparadas atravessam o parque nacional e ligam Ylläsjärvi, Äkäslompolo e Pallas.' },
-    { title: 'Parque Nacional Pallas-Yllästunturi', body: 'O terceiro maior parque nacional da Finlândia. Fjäll, floresta antiga e um dos ares mais limpos do mundo.' },
+    { title: 'Parque Nacional Pallas-Yllästunturi', body: 'O terceiro maior parque nacional da Finlândia, com fjäll sem árvores e floresta antiga.' },
     { title: 'Cabanas em floresta silenciosa', body: 'Aqui as cabanas ficam espalhadas pela floresta. A distância até os vizinhos varia, então confira no mapa de cada cabana.' },
     { title: 'A margem de Äkäslompolo para ver a aurora', body: 'O lago se abre para o norte e as luzes da vila ficam às suas costas, por isso a vista da aurora é boa de cima do gelo.' },
     { title: 'Caminhadas de verão nos fjäll', body: 'A trilha entre Ylläs e Pallas tem cerca de 70 km. Ela sobe três fjäll e, entre eles, atravessa florestas extensas. Em julho há luz a noite toda, e em setembro você vê as cores do outono e a aurora.' },
@@ -675,7 +675,7 @@ const zhCN: DestinationBody = {
   highlights: [
     { title: '芬蘭最長的下山雪道', body: '這條3公里長的雪道從沒有樹木的山頂穿過森林，一路滑到山谷。萊維最長的雪道是2.5公里，魯卡是1.3公里。' },
     { title: '330公里越野滑雪道', body: '修整過的傳統式和滑步式雪道穿過國家公園，連接於拉斯耶爾維、阿卡斯隆波洛和帕拉斯。' },
-    { title: '帕拉斯-於拉斯通圖里國家公園', body: '芬蘭第三大國家公園。這裡有群山和古老的森林，空氣潔淨程度在世界上名列前茅。' },
+    { title: '帕拉斯-於拉斯通圖里國家公園', body: '芬蘭第三大國家公園，有光禿的山峰和古老的森林。' },
     { title: '靜寂的森林小屋', body: '這裡的小屋散佈在森林中。與鄰居的距離各有不同，請在小屋的地圖上確認。' },
     { title: '阿卡斯隆波洛的極光湖岸', body: '湖面朝北敞開，村莊燈光落在身後，在冰面上就能清楚看到極光。' },
     { title: '夏季山嶽健行', body: '於拉斯與帕拉斯之間的健行步道長約70公里，途中登上三座山頂，山與山之間則穿過廣闊的森林。7月整夜天色明亮，9月可以看到秋色和極光。' },
@@ -741,7 +741,7 @@ På fjällets södra sida ligger Ylläsjärvi och på den norra Äkäslompolo. N
   highlights: [
     { title: 'Finlands längsta nedfarter', body: 'Den 3 km långa nedfarten går från den trädlösa toppen genom skogen ner till dalen. Levis längsta backe är 2,5 km och Rukas 1,3 km.' },
     { title: '330 km längdspår', body: 'Pistade spår för klassisk stil och skating löper genom nationalparken och binder samman Ylläsjärvi, Äkäslompolo och Pallas.' },
-    { title: 'Pallas-Yllästunturi nationalpark', body: 'Finlands tredje största nationalpark. Fjäll, gammal skog och luft som hör till den renaste i världen.' },
+    { title: 'Pallas-Yllästunturi nationalpark', body: 'Finlands tredje största nationalpark, med kala fjäll och gammal skog.' },
     { title: 'Tysta skogsstugor', body: 'Stugorna ligger utspridda i skogen. Hur långt det är till grannarna varierar, så kolla det på stugans karta.' },
     { title: 'Norrskensstranden i Äkäslompolo', body: 'Sjön öppnar sig mot norr, och byns ljus har du bakom dig, så norrskenet syns bra från isen.' },
     { title: 'Fjällvandring på sommaren', body: 'Vandringsleden mellan Ylläs och Pallas är omkring 70 km lång. Den går upp på tre fjäll och genom vidsträckta skogar däremellan. I juli är det ljust hela natten, och i september ser du höstfärger och norrsken.' },

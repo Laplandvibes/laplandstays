@@ -68,7 +68,7 @@ export const KORTTIKUVAT = {
   'mukavuus-keittio': { src: '/images/uusi/mukavuus-keittio.webp', srcSet: '/images/uusi/mukavuus-keittio-400.webp 400w, /images/uusi/mukavuus-keittio-800.webp 800w, /images/uusi/mukavuus-keittio.webp 1200w' },
   'mukavuus-palju': { src: '/images/uusi/tyyppi-rinne.webp', srcSet: '/images/uusi/tyyppi-rinne-400.webp 400w, /images/uusi/tyyppi-rinne-800.webp 800w, /images/uusi/tyyppi-rinne.webp 1200w' },
   'kohde-levi': { src: '/images/uusi/kohde-levi.webp', srcSet: '/images/uusi/kohde-levi-400.webp 400w, /images/uusi/kohde-levi-800.webp 800w, /images/uusi/kohde-levi.webp 1200w' },
-  'kohde-levi-talvi': { src: '/images/uusi/kohde-levi-talvi.webp', srcSet: '/images/uusi/kohde-levi-talvi-400.webp 400w, /images/uusi/kohde-levi-talvi-800.webp 800w, /images/uusi/kohde-levi-talvi.webp 1200w', kapea: '10% 50%' },
+  'kohde-levi-talvi': { src: '/images/uusi/kohde-levi-talvi.webp', srcSet: '/images/uusi/kohde-levi-talvi-400.webp 400w, /images/uusi/kohde-levi-talvi-800.webp 800w, /images/uusi/kohde-levi-talvi.webp 1200w', kapea: '93% 50%' },
   'kohde-yllas': { src: '/images/uusi/kohde-yllas-talvi.webp', srcSet: '/images/uusi/kohde-yllas-talvi-400.webp 400w, /images/uusi/kohde-yllas-talvi-800.webp 800w, /images/uusi/kohde-yllas-talvi.webp 1200w' },
   'kohde-yllas-talvi': { src: '/images/uusi/kohde-yllas-talvi.webp', srcSet: '/images/uusi/kohde-yllas-talvi-400.webp 400w, /images/uusi/kohde-yllas-talvi-800.webp 800w, /images/uusi/kohde-yllas-talvi.webp 1200w', kapea: '16% 50%' },
   'kohde-ruka': { src: '/images/uusi/kohde-ruka.webp', srcSet: '/images/uusi/kohde-ruka-400.webp 400w, /images/uusi/kohde-ruka-800.webp 800w, /images/uusi/kohde-ruka.webp 1200w' },

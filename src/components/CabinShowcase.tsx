@@ -66,7 +66,7 @@ const talo = (nimi: string) => nimi.replace(/(\s+(?:[a-zåäö]{1,2}\s?\d*|\d+[a
 const eriTalot = (mokit: Mokki[], n: number) => {
   const nahty = new Set<string>()
   const eri = mokit.filter((m) => { const t = talo(m.name); if (nahty.has(t)) return false; nahty.add(t); return true })
-  return eriKuvatEnsin([...eri, ...mokit.filter((m) => !eri.includes(m))]).slice(0, n)
+  return eriKuvatEnsin([...eri, ...mokit.filter((m) => !eri.includes(m))], (m) => m.img).slice(0, n)
 }
 
 const TABS: ApiKey[] = ['levi', 'yllas', 'ruka', 'saariselka']
