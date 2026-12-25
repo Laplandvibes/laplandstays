@@ -674,7 +674,7 @@ Con un coche de alquiler puede seguir hacia Levi, Ylläs, Pyhä y Saariselkä.`,
         ],
       },
       {
-        h3: 'Orientación al norte: cuándo una cabaña sirve para ver auroras',
+        h3: 'Cuándo una cabaña orientada al norte sirve para ver auroras boreales',
         paras: [
           'Para auroras, lo primero no es la orientación sino la oscuridad. Una cabaña junto al río con cielo abierto gana a cualquier ventanal dentro del resplandor urbano. Lo segundo sí es hacia dónde mira la cabaña. Las auroras aparecen sobre el horizonte norte, así que ventanas o terraza hacia el norte permiten vigilar el cielo desde dentro, con la calefacción puesta.',
           'Y un detalle práctico. La orientación exacta y la vista libre de una cabaña concreta solo las conoce el propietario. Los buscadores no las filtran y las fotos engañan. Si es su prioridad, pregúntelo directamente antes de reservar.',

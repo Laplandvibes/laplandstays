@@ -401,6 +401,11 @@
 @media(min-width:1024px){.nwa-kuva img{aspect-ratio:2/1}}
 .nwa-kuva figcaption{display:flex;flex-direction:column;gap:1px;padding:12px 15px 14px;color:#475569;font-size:15px;line-height:1.5;text-align:left}
 .nwa-kuva-aihe{color:#0F172A;font-size:16px;font-weight:600;line-height:1.45;text-wrap:pretty}
+.nwa-kuva figcaption > *{min-width:0}
+.nwa-kuva-tekija{min-width:0;overflow-wrap:anywhere}
+.nwa-kuva-tekija a{overflow-wrap:anywhere}
+.nwl-tekijat li{min-width:0;overflow-wrap:anywhere}
+.nwl-tekijat a{overflow-wrap:anywhere}
 .nwa-kuva a{color:inherit;text-decoration:underline;text-decoration-color:#9DB4D2;text-underline-offset:3px}
 .nwa-kuva a:hover{color:#0F172A;text-decoration-color:currentColor}
 .nwa-lisenssi{white-space:nowrap}

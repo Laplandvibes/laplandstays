@@ -33,7 +33,7 @@ const es: RovaniemiHotelsCopy = {
       title: 'Pueblo de Papá Noel y Círculo Polar Ártico',
       items: [
         { key: 'santaClausHolidayVillage', note: 'Sobre el Círculo Polar Ártico, en el Pueblo de Papá Noel. Cabañas, suites y cabañas iglú de cristal, todas con sauna privada.' },
-        { key: 'santasIgloosArcticCircle', note: 'Iglús de cristal orientados al norte en el Pueblo de Papá Noel, cada uno con alarma de auroras boreales, a 5 km del aeropuerto.' },
+        { key: 'santasIgloosArcticCircle', note: 'Iglús de cristal orientados al norte en el Pueblo de Papá Noel, cada uno con alarma de auroras boreales; a 5 km del aeropuerto.' },
         { key: 'arcticTreeHouse', note: 'Suites con una pared entera de cristal en una ladera boscosa, a 100 m de SantaPark y a 2,2 km del Pueblo de Papá Noel.' },
         { key: 'novaSkyland', note: 'Todas las habitaciones y cabañas tienen sauna privada. El Pueblo de Papá Noel está a unos 300 m y el aeropuerto a 5 minutos en coche.' },
         { key: 'glassResort', note: 'Apartamentos de cristal con sauna privada y jacuzzi exterior, en un bosque dentro del Pueblo de Papá Noel.' },
