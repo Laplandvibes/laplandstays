@@ -27,7 +27,7 @@ import enCopy from './DestinationPage.copy.en'
 import type { Copy } from './DestinationPage.copy.types'
 import SemboUkCodeStrip from './SemboUkCodeStrip'
 import { KuvaLinkki, Nuoli, OsaKuva, Osio, Pari, Ylaosa } from './osat/osat'
-import { luettelo, pilkuin, rivit, sido } from './osat/apu'
+import { sidoLuvut, luettelo, pilkuin, rivit, sido } from './osat/apu'
 
 export interface DestinationAnchor {
   name: string
@@ -205,7 +205,7 @@ const ecoPrefix: Record<Lang, string> = {
  */
 const NB_GROUP = /(\d)[ \u202F](?=\d{3}(?!\d))/g
 const NB_UNIT = /(\d) (?=(?:km²|km|m²|m|cm|min|h|kg|°C|°|%|€)(?![A-Za-zÀ-ÿ]))/g
-const nb = (t: string) => t.replace(NB_GROUP, '$1\u00A0').replace(NB_UNIT, '$1\u00A0').replace(/ -(?=\p{L})/gu, ' -\u2060')
+const nb = (t: string) => sidoLuvut(t.replace(NB_GROUP, '$1\u00A0').replace(NB_UNIT, '$1\u00A0'))
 
 /** Kohteen oma korttikuva: johdannon vieressä ja muiden sivujen "Muut kohteet" -korteissa. */
 const KORTTIKUVA: Record<string, Korttikuva> = {

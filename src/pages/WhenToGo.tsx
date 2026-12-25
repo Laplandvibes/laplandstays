@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import SEO from '../components/SEO'
 import { localizeArticle } from '../lib/jsonLd'
@@ -103,8 +104,8 @@ export default function WhenToGo() {
           <div className="ev-ruudukko ev-rivit st-kortit st-kortit--isot st-rivit">
             {ui.seasonCards.map((k, i) => (
               <article key={k.title} className="ev-kortti">
-                <div className="ev-kortti-kuva">
-                  <img src={KAUSIKUVAT[i].src} srcSet={KAUSIKUVAT[i].srcSet} sizes="(max-width: 639px) 120px, (max-width: 1023px) 50vw, 360px" alt="" loading="lazy" decoding="async" />
+                <div className="ev-kortti-kuva" style={{ '--kapea': KAUSIKUVAT[i].kapea } as CSSProperties}>
+                  <img src={KAUSIKUVAT[i].src} srcSet={KAUSIKUVAT[i].srcSet} sizes="(max-width: 639px) 420px, (max-width: 1023px) 50vw, 360px" alt="" loading="lazy" decoding="async" />
                   <KuvanTekija src={KAUSIKUVAT[i].src} />
                 </div>
                 <div className="ev-kortti-teksti"><h3>{sido(k.title)}</h3><p>{k.body}</p></div>
