@@ -1,0 +1,39 @@
+{
+ "sivusto": {
+  "taglineKesa": "Lapland accommodation",
+  "taglineTalvi": "Lapland accommodation",
+  "taglineKesaFi": "Lapin majoitus / Kohteina Levi, Ylläs, Saariselkä ja Inari",
+  "taglineTalviFi": "Lapin majoitus / Kohteina Levi, Ylläs, Saariselkä ja Inari",
+  "og": {
+   "kuvaus": {
+    "kesa": "A red cottage on a green lakeside slope in Inari on a June night, with a calm lake and a pale sky on the left. #LAPLANDSTAYS",
+    "talvi": "A log house with lit windows, green northern lights across a starry sky and a snowy yard at the edge of a pine forest. #LAPLANDSTAYS"
+   },
+   "korttikuva": {
+    "kesa": {
+     "polku": "/images/uusi/etusivu-kesa.webp",
+     "alt": "A red cottage on a green lakeside slope in Inari on a June night, with a calm lake and a pale sky on the left"
+    },
+    "talvi": {
+     "polku": "/images/hero-2560.webp",
+     "alt": "A log house with lit windows, green northern lights across a starry sky and a snowy yard at the edge of a pine forest"
+    },
+    "syy": "Uusi ilme 25.12.2026: kortissa on sama kuva kuin etusivun yläosassa. Talvi: SergK1, Pexels 6386260. Kesä: kuitti src/data/photoCredits.uudet.ts. Kumpikaan ei ole BY-SA eikä tekoälykuva."
+   }
+  }
+ },
+ "etusivut": {
+  "molemmat": {
+   "sv": "Boende i finska Lappland / I Levi, Ylläs, Saariselkä och Inari",
+   "de": "Unterkünfte in Lappland / In Levi, Ylläs, Saariselkä und Inari",
+   "es": "Alojamiento en Laponia / En Levi, Ylläs, Saariselkä e Inari",
+   "fr": "Logements en Laponie",
+   "it": "Dove alloggiare in Lapponia / A Levi, Ylläs, Saariselkä e Inari",
+   "nl": "Overnachten in Lapland / Accommodatie in Levi, Ylläs en Inari",
+   "pt-BR": "Hospedagem na Lapônia / Iglus de vidro, cabanas e hotéis",
+   "ja": "ラップランドの / 宿泊とガラスイグルー",
+   "ko": "라플란드 숙소 / 로바니에미·레비·사리셀카·이나리",
+   "zh-CN": "拉普蘭與羅瓦涅米住宿 / 芬蘭玻璃屋、小木屋與飯店"
+  }
+ }
+}

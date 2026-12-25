@@ -1,0 +1,18 @@
+{
+ "laplandstays-new": {
+  "summer": {
+   "season": "summer",
+   "kind": "korttikuva",
+   "url": "https://laplandstays.com/images/uusi/etusivu-kesa.webp",
+   "alt": "A red cottage on a green lakeside slope in Inari on a June night, with a calm lake and a pale sky on the left",
+   "file": "laplandstays-new-summer.webp"
+  },
+  "winter": {
+   "season": "winter",
+   "kind": "korttikuva",
+   "url": "https://laplandstays.com/images/hero-2560.webp",
+   "alt": "A log house with lit windows, green northern lights across a starry sky and a snowy yard at the edge of a pine forest",
+   "file": "laplandstays-new-winter.webp"
+  }
+ }
+}
