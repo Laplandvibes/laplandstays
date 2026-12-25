@@ -429,7 +429,7 @@ Hier vindt u restaurants, het wetenschapscentrum en museum Arktikum, en een bibl
   facts: [
     { label: 'Dichtst\u00ADbij\u00ADzijnde luchthaven', value: 'RVN 10 min' },
     { label: 'Inwoners', value: '~66.000' },
-    { label: 'Poolcirkel', value: '8 km van het centrum' },
+    { label: 'poolcirkel', value: '8 km van het centrum' },
     { label: 'Kerstman\u00ADdorp', value: 'Heel jaar open' },
   ],
   highlights: [

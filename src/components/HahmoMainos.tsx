@@ -56,8 +56,8 @@ const OTSO_COPY: Record<Lang, HahmoCopy> = {
   'pt-BR': {
     label: "Anúncio da Lomarengas",
     headline: "Otso passa o inverno dormindo na toca. Para você, há uma cama quentinha.",
-    body: "A Lomarengas tem chalés por toda a Lapônia.",
-    cta: "Ver chalés da Lomarengas",
+    body: "A Lomarengas tem cabanas por toda a Lapônia.",
+    cta: "Ver cabanas da Lomarengas",
     disclaimer: "Otso é um personagem de IA do LaplandVibes. Recebemos uma comissão se você reservar pelo link.",
   },
   'zh-CN': {
@@ -65,7 +65,7 @@ const OTSO_COPY: Record<Lang, HahmoCopy> = {
     headline: "Otso 冬天在熊洞裡睡覺。您可以睡在溫暖的床上。",
     body: "Lomarengas 的度假屋遍佈拉普蘭各地。",
     cta: "查看 Lomarengas 度假屋",
-    disclaimer: "Otso 是 LaplandVibes 的 AI 角色。通過此連結預訂，我們會獲得佣金。",
+    disclaimer: "Otso 是 LaplandVibes 的 AI 角色。透過此連結預訂，我們會獲得佣金。",
   },
   'ko': {
     label: "Lomarengas 광고",
@@ -77,15 +77,15 @@ const OTSO_COPY: Record<Lang, HahmoCopy> = {
   'fr': {
     label: "Publicité pour Lomarengas",
     headline: "Otso hiberne dans sa tanière. Pour vous, il y a un lit bien chaud.",
-    body: "Lomarengas propose des cottages dans toute la Laponie.",
-    cta: "Voir les cottages Lomarengas",
+    body: "Lomarengas propose des chalets dans toute la Laponie.",
+    cta: "Voir les chalets Lomarengas",
     disclaimer: "Otso est un personnage IA de LaplandVibes. Nous recevons une commission si vous réservez via le lien.",
   },
   'it': {
     label: "Pubblicità di Lomarengas",
     headline: "Otso dorme tutto l’inverno nella tana. Per Lei c’è un letto caldo.",
-    body: "Lomarengas ha cottage in tutta la Lapponia.",
-    cta: "Scopra i cottage Lomarengas",
+    body: "Lomarengas ha chalet in tutta la Lapponia.",
+    cta: "Scopra gli chalet Lomarengas",
     disclaimer: "Otso è un personaggio IA di LaplandVibes. Riceviamo una commissione se prenota tramite il link.",
   },
   'nl': {
