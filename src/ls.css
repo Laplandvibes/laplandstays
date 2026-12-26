@@ -477,13 +477,20 @@
   .st-kumppani .st-napit > .ev-nappi { flex: 1 1 auto; }
 }
 
+/* Häivytys kertoo, että rivi jatkuu, ja katoaa rivin lopussa, jotta viimeinen kortti näkyy reunaan asti.
+   Selain, joka ei tunne scroll()-aikajanaa, näyttää 30 px:n häivytyksen koko ajan. */
+@property --rivin-haive { syntax: '<length>'; inherits: false; initial-value: 30px; }
+@keyframes rivin-loppu { from { --rivin-haive: 30px } to { --rivin-haive: 0px } }
 /* ── Vaakarivi puhelimella: seuraava kortti kurkistaa oikeasta reunasta ── */
 @media (max-width: 639.98px) {
   .st-rulla { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82%; gap: var(--ev-rako); margin-inline: calc(-1 * var(--ev-reuna)); padding: 0 var(--ev-reuna) 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--ev-reuna); scrollbar-width: none; }
   .st-rulla::-webkit-scrollbar { display: none; }
   .st-rulla > * { scroll-snap-align: start; }
   /* Seuraava kortti häipyy reunaan eikä katkea kesken sanan (sama 30 px kuin hubin aiherivissä). */
-  :is(.st-rulla, .st-mokit--rivi, .st-etusivu .st-valilehdet--kohteet) { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); }
+  :is(.st-rulla, .st-mokit--rivi, .st-etusivu .st-valilehdet--kohteet) { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - var(--rivin-haive, 30px)), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - var(--rivin-haive, 30px)), transparent); }
+  @supports (animation-timeline: scroll()) {
+    :is(.st-rulla, .st-mokit--rivi, .st-etusivu .st-valilehdet--kohteet) { animation: rivin-loppu linear both; animation-timeline: scroll(self inline); animation-range: calc(100% - 40px) 100%; }
+  }
 }
 
 /* ── Etusivu puhelimella: noin 15 ruutua (SAANNOT 53). Tekstit pysyvät sivulla, pitkät johdannot näkyvät tabletista ylöspäin. ── */
