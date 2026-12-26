@@ -1,0 +1,99 @@
+{
+  "slug": "rovaniemi-snow-hotel-painting-theme-rooms",
+  "date": "2026-12-26",
+  "hero": {
+    "src": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+    "srcSmall": "/images/news/rovaniemi-young-pines-winter-800.webp",
+    "srcLarge": "/images/news/rovaniemi-young-pines-winter-2400.webp",
+    "avif": {
+      "small": "/images/news/rovaniemi-young-pines-winter-800.avif",
+      "src": "/images/news/rovaniemi-young-pines-winter-1600.avif",
+      "large": "/images/news/rovaniemi-young-pines-winter-2400.avif"
+    },
+    "width": 1600,
+    "height": 1200,
+    "position": "50% 50%",
+    "credit": {
+      "author": "Ocean Star",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Litte_x-mas_trees_in_finland_-_panoramio.jpg",
+      "sourceName": "Wikimedia Commons",
+      "assetId": "Litte x-mas trees in finland - panoramio.jpg",
+      "taken": "2008-01-22",
+      "retrieved": "2026-12-26"
+    }
+  },
+  "sources": [
+    {
+      "publisher": "travelnews.ch",
+      "title": "Das Arctic Snow Hotel in Lappland ist bereit",
+      "lang": "de",
+      "url": "https://www.travelnews.ch/here-and-there/33577-das-arctic-snow-hotel-in-lappland-ist-bereit.html",
+      "date": "2026-12-24"
+    },
+    {
+      "publisher": "Arctic SnowHotel & Glass Igloos",
+      "title": "Arctic SnowHotel & Glass Igloos | Rovaniemi, Lappi",
+      "lang": "fi",
+      "url": "https://arcticsnowhotel.fi/",
+      "read": "2026-12-26"
+    },
+    {
+      "publisher": "Arctic SnowHotel & Glass Igloos",
+      "title": "Teema 2026–2027",
+      "lang": "fi",
+      "url": "https://arcticsnowhotel.fi/teema-2026-2027/",
+      "read": "2026-12-26"
+    },
+    {
+      "publisher": "Arctic SnowHotel & Glass Igloos",
+      "title": "Aukioloajat ja sesongit",
+      "lang": "fi",
+      "url": "https://arcticsnowhotel.fi/vieraile/aukioloajat-ja-sesongit/",
+      "read": "2026-12-26"
+    },
+    {
+      "publisher": "Arctic SnowHotel & Glass Igloos",
+      "title": "Lumihotelli | Jäähotelli | Rovaniemi | Lappi | Suomi",
+      "lang": "fi",
+      "url": "https://arcticsnowhotel.fi/majoitu/lumihotelli/",
+      "read": "2026-12-26"
+    },
+    {
+      "publisher": "Arctic SnowHotel & Glass Igloos",
+      "title": "Jääravintola | Rovaniemi | Jälkiruoka jäälautaselta",
+      "lang": "fi",
+      "url": "https://arcticsnowhotel.fi/syo-ja-juo/jaaravintola/",
+      "read": "2026-12-26"
+    },
+    {
+      "publisher": "Arctic SnowHotel & Glass Igloos",
+      "title": "Lumisaunaelämys ja ulkoporeallas | Rovaniemi | Lappi",
+      "lang": "fi",
+      "url": "https://arcticsnowhotel.fi/vieraile/vierailupaketit/talvi/lumisaunaelamys/",
+      "read": "2026-12-26"
+    },
+    {
+      "publisher": "Arctic SnowHotel & Glass Igloos",
+      "title": "Saapuminen | Vieraile | Arctic Snowhotel & Glass Igloos",
+      "lang": "fi",
+      "url": "https://arcticsnowhotel.fi/syo-ja-juo/saapuminen/",
+      "read": "2026-12-26"
+    }
+  ],
+  "ogCard": {
+    "line": "Rovaniemi snow rooms from paintings",
+    "focus": "50% 50%"
+  },
+  "embeds": {
+    "facts-snowhotel": {
+      "kind": "facts"
+    },
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_arctic_snowhotel_stay&ss=Rovaniemi"
+    }
+  }
+}

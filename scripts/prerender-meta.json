@@ -855,6 +855,756 @@
       "description": "Lasi-iglu, lumi-iglu vai igluhotelli? Erot, kohteet Levillä, Saariselällä, Rovaniemellä ja Kilpisjärvellä sekä milloin iglu-yö kannattaa varata."
     }
   },
+  "/news": {
+    "en": {
+      "title": "Lapland accommodation news, with sources",
+      "description": "News that changes how you choose a place to stay in Finnish Lapland. Every story is written from the original source, which is named and linked."
+    },
+    "fi": {
+      "title": "Lapin majoitusuutiset lähteineen",
+      "description": "Uutiset, jotka vaikuttavat majoituksen valintaan Suomen Lapissa. Jokainen juttu on kirjoitettu alkuperäisestä lähteestä, joka on nimetty ja linkitetty."
+    },
+    "de": {
+      "title": "Lappland. Unterkunfts-News mit Quellen",
+      "description": "Nachrichten, die Ihre Wahl der Unterkunft in Finnisch-Lappland verändern. Jeder Beitrag stammt aus der Originalquelle, die genannt und verlinkt wird."
+    },
+    "ja": {
+      "title": "ラップランドの宿泊ニュース（出典つき）",
+      "description": "フィンランド・ラップランドで宿を選ぶときの判断が変わるニュースをまとめています。どの記事も一次情報をもとに書き、出典を明記してリンクし、確認した日付も示します。"
+    },
+    "es": {
+      "title": "Laponia. Noticias de alojamiento con fuentes",
+      "description": "Noticias que cambian la forma de elegir alojamiento en la Laponia finlandesa. Cada artículo se escribe a partir de la fuente original, citada y enlazada."
+    },
+    "pt-BR": {
+      "title": "Lapônia. Notícias de hospedagem com fontes",
+      "description": "Notícias que mudam a forma de escolher hospedagem na Lapônia finlandesa. Cada texto é escrito a partir da fonte original, citada e com link."
+    },
+    "zh-CN": {
+      "title": "拉普蘭住宿新聞（附出處）",
+      "description": "這裡整理的是會改變你在芬蘭拉普蘭挑選住宿方式的新聞。每一篇報導都依據原始出處寫成，並且清楚標明出處、附上可以點開的連結，也會寫出我們實際查證的日期。"
+    },
+    "ko": {
+      "title": "라플란드 숙소 뉴스, 출처와 함께",
+      "description": "핀란드 라플란드에서 숙소를 고르는 방식을 바꾸는 소식을 모았습니다. 모든 기사는 원래 출처를 열어 보고 쓰며, 출처를 밝히고 링크합니다."
+    },
+    "fr": {
+      "title": "Laponie. Actus hébergement et sources",
+      "description": "Les nouvelles qui changent la façon de choisir un hébergement en Laponie finlandaise. Chaque article est écrit d'après la source d'origine, nommée et liée."
+    },
+    "it": {
+      "title": "Lapponia. Notizie sugli alloggi con fonti",
+      "description": "Le notizie che cambiano il modo di scegliere un alloggio nella Lapponia finlandese. Ogni articolo nasce dalla fonte originale, citata e collegata."
+    },
+    "nl": {
+      "title": "Lapland. Accommodatienieuws met bronnen",
+      "description": "Nieuws dat verandert hoe u een accommodatie in Fins Lapland kiest. Elk artikel is geschreven uit de originele bron, die wordt genoemd en gelinkt."
+    },
+    "sv": {
+      "title": "Boendenyheter från Lappland, med källor",
+      "description": "Nyheter som påverkar hur du väljer boende i finska Lappland. Varje artikel är skriven ur originalkällan, som namnges och länkas."
+    }
+  },
+  "/news/aurora-alert-cameras-lapland-hotels": {
+    "en": {
+      "title": "Northern lights alert. The cameras Lapland hotels buy",
+      "description": "Dozens of Lapland hotels now run cameras that recognise the aurora and push an alert with a photo to guests. What that means when you book a room."
+    },
+    "fi": {
+      "title": "Revontulikamera hälyttää. Mitä hotellilta kannattaa kysyä",
+      "description": "Kymmenet Lapin hotellit käyttävät kameraa, joka tunnistaa revontulet ja hälyttää niistä vieraan puhelimeen. Mitä se tarkoittaa majoitusta varatessa."
+    },
+    "de": {
+      "title": "Nordlicht-Alarm. Die Kameras in Lapplands Hotels",
+      "description": "Dutzende Hotels in Lappland nutzen Kameras, die das Nordlicht erkennen und Gästen einen Alarm mit Foto aufs Handy schicken. Was das bei der Buchung bedeutet."
+    },
+    "ja": {
+      "title": "オーロラアラート、ホテルのカメラが知らせる",
+      "description": "ラップランドの多くのホテルが、オーロラを自動で認識して写真つきの通知を宿泊客のスマートフォンに送るカメラを導入しています。宿を選ぶときに何を意味するのか。"
+    },
+    "es": {
+      "title": "Alerta de auroras. Las cámaras de los hoteles de Laponia",
+      "description": "Decenas de hoteles de Laponia usan cámaras que reconocen la aurora y envían un aviso con foto al móvil del huésped. Qué significa eso al reservar alojamiento."
+    },
+    "pt-BR": {
+      "title": "Alerta de aurora. As câmeras dos hotéis da Lapônia",
+      "description": "Dezenas de hotéis da Lapônia usam câmeras que reconhecem a aurora e enviam um alerta com foto ao celular do hóspede. O que isso muda na hora de reservar."
+    },
+    "zh-CN": {
+      "title": "極光通知，飯店攝影機自動辨識",
+      "description": "芬蘭拉普蘭已經有數十家飯店使用能自動辨識極光的攝影機，並把附上照片的通知推播到住客的手機上。訂房之前，這代表什麼、又該先向住宿問清楚哪些事情。"
+    },
+    "ko": {
+      "title": "오로라 알림, 호텔 카메라가 대신 본다",
+      "description": "라플란드의 수십 개 호텔이 오로라를 스스로 인식해 사진과 함께 알림을 투숙객 휴대폰으로 보내는 카메라를 씁니다. 숙소를 고를 때 이것이 왜 중요한지 정리했습니다."
+    },
+    "fr": {
+      "title": "Alerte aurores boréales. Les caméras des hôtels de Laponie",
+      "description": "Des dizaines d'hôtels de Laponie utilisent des caméras qui reconnaissent l'aurore et envoient une alerte photo au client. Ce que cela change à la réservation."
+    },
+    "it": {
+      "title": "Allerta aurora boreale. Telecamere negli hotel in Lapponia",
+      "description": "Decine di hotel della Lapponia usano telecamere che riconoscono l'aurora e inviano un avviso con foto al telefono dell'ospite. Cosa cambia quando si prenota."
+    },
+    "nl": {
+      "title": "Noorderlicht-alarm. De camera's van hotels in Lapland",
+      "description": "Tientallen hotels in Lapland gebruiken camera's die het noorderlicht herkennen en de gast een melding met foto sturen. Wat dat betekent als u een kamer boekt."
+    },
+    "sv": {
+      "title": "Norrskensvarning. Kamerorna på Lapplands hotell",
+      "description": "Dussintals hotell i Lappland använder kameror som känner igen norrsken och skickar en varning med bild till gästens telefon. Vad det betyder när du bokar rum."
+    }
+  },
+  "/news/hiihtoloma-2027-weeks-lapland-accommodation": {
+    "en": {
+      "title": "Finland ski holiday weeks. School winter break dates",
+      "description": "Finland ski holiday weeks. Helsinki and Turku are off 22–26 February, Tampere 1–5 March, Oulu and Rovaniemi 8–12 March. What that means for Lapland stays."
+    },
+    "fi": {
+      "title": "Hiihtolomaviikot 8, 9 ja 10. Näin ne näkyvät majoituksessa",
+      "description": "Hiihtoloma. Helsinki ja Turku lomailevat 22.–26.2., Tampere 1.–5.3. sekä Oulu ja Rovaniemi 8.–12.3. Näin viikot näkyvät Lapin majoituksessa."
+    },
+    "de": {
+      "title": "Schulferien in Finnland. Winterferien und Lappland",
+      "description": "Winterferien Finnland. Helsinki und Turku 22.–26. Februar, Tampere 1.–5. März, Oulu und Rovaniemi 8.–12. März. Was das für Lappland bedeutet."
+    },
+    "ja": {
+      "title": "フィンランド2月・3月の学校休みとラップランド",
+      "description": "フィンランドの冬休みは2月22日〜26日、3月1日〜5日、3月8日〜12日の三つの週に分かれます。ラップランドの宿泊への影響をまとめました。"
+    },
+    "es": {
+      "title": "Vacaciones escolares en Finlandia. Laponia en febrero",
+      "description": "Vacaciones escolares Finlandia. Helsinki y Turku del 22 al 26 de febrero, Tampere del 1 al 5 de marzo, Oulu y Rovaniemi del 8 al 12. Efecto en Laponia."
+    },
+    "pt-BR": {
+      "title": "Férias escolares na Finlândia. Lapônia em fevereiro",
+      "description": "Férias escolares Finlândia. Helsinque e Turku de 22 a 26 de fevereiro, Tampere de 1 a 5 de março, Oulu e Rovaniemi de 8 a 12. O que muda para a Lapônia."
+    },
+    "zh-CN": {
+      "title": "芬蘭2月、3月學校假期與拉普蘭住宿",
+      "description": "芬蘭學校的冬季假期分三段，2月22日至26日、3月1日至5日、3月8日至12日。預訂拉普蘭住宿之前，請先了解這些週次對當地住宿預訂意味著什麼。"
+    },
+    "ko": {
+      "title": "핀란드 2월·3월 겨울방학과 라플란드 숙소",
+      "description": "핀란드 겨울방학은 2월 22일~26일, 3월 1일~5일, 3월 8일~12일의 세 번입니다. 라플란드 숙소 예약 전 확인할 점입니다."
+    },
+    "fr": {
+      "title": "Vacances scolaires en Finlande. Dates et Laponie",
+      "description": "Vacances scolaires Finlande. Helsinki et Turku du 22 au 26 février, Tampere du 1 au 5 mars, Oulu et Rovaniemi du 8 au 12. Ce qui change en Laponie."
+    },
+    "it": {
+      "title": "Vacanze scolastiche in Finlandia. Lapponia a febbraio",
+      "description": "Vacanze scolastiche Finlandia. Helsinki e Turku dal 22 al 26 febbraio, Tampere dall'1 al 5 marzo, Oulu e Rovaniemi dall'8 al 12. Cosa cambia in Lapponia."
+    },
+    "nl": {
+      "title": "Schoolvakantie in Finland. Lapland in februari",
+      "description": "Schoolvakantie Finland. Helsinki en Turku 22–26 februari, Tampere 1–5 maart, Oulu en Rovaniemi 8–12 maart. Wat dat voor Lapland betekent."
+    },
+    "sv": {
+      "title": "Finska sportlovet. Veckorna och boende i Lappland",
+      "description": "Finska sportlovet. Helsingfors och Åbo 22–26 februari, Tammerfors 1–5 mars, Uleåborg och Rovaniemi 8–12 mars. Vad det betyder för boende i Lappland."
+    }
+  },
+  "/news/inari-limits-new-igloo-construction": {
+    "en": {
+      "title": "Inari curbs new aurora cabin building",
+      "description": "Inari has tightened permits for aurora cabins and glass igloos. A 60-cabin resort west of Ivalo was rejected, and new capacity now waits for zoning."
+    },
+    "fi": {
+      "title": "Inari jarruttaa revontulikotien rakentamista",
+      "description": "Inari on tiukentanut revontulikotien lupia. Ivalon länsipuolelle suunniteltu 60 mökin hanke hylättiin, ja uusi kapasiteetti odottaa kaavoitusta."
+    },
+    "de": {
+      "title": "Inari bremst den Bau von Polarlicht-Hütten",
+      "description": "Inari hat die Genehmigungen für Polarlicht-Hütten verschärft. Ein Projekt mit 60 Hütten westlich von Ivalo wurde abgelehnt, neue Kapazität wartet auf Pläne."
+    },
+    "ja": {
+      "title": "イナリ、新たなオーロラ・キャビンの建設を抑制",
+      "description": "イナリはオーロラ・キャビンとガラスイグルーの許可を厳しくしました。イヴァロ西側の60棟のリゾート計画は否決され、新しい客室は都市計画を待っています。"
+    },
+    "es": {
+      "title": "Inari frena las cabañas de auroras",
+      "description": "Inari ha endurecido los permisos de cabañas de auroras. Se rechazó un proyecto de 60 cabañas al oeste de Ivalo y la nueva capacidad espera al planeamiento."
+    },
+    "pt-BR": {
+      "title": "Inari freia novas cabanas de aurora",
+      "description": "Inari endureceu as licenças de cabanas de aurora e iglus de vidro. Um projeto de 60 cabanas a oeste de Ivalo foi rejeitado e novos quartos dependem do plano."
+    },
+    "zh-CN": {
+      "title": "伊納里收緊新建極光小屋",
+      "description": "伊納里已經收緊了新建極光小屋和玻璃屋的建設許可。伊瓦洛以西一處60棟小屋的度假村計劃已經被否決，新增的住宿容量如今都要等待城市規劃程式給出答案。"
+    },
+    "ko": {
+      "title": "이나리, 신규 오로라 캐빈 건설 제동",
+      "description": "이나리가 오로라 캐빈과 글래스 이글루 허가를 조였습니다. 이발로 서쪽의 60채 리조트 계획은 부결됐고, 새 객실은 도시계획을 기다립니다."
+    },
+    "fr": {
+      "title": "Inari freine les chalets aux aurores",
+      "description": "Inari a durci les permis pour les chalets aux aurores. Un projet de 60 chalets à l’ouest d’Ivalo a été rejeté et les capacités nouvelles attendent l’urbanisme."
+    },
+    "it": {
+      "title": "Inari frena i nuovi chalet aurora",
+      "description": "Inari ha stretto i permessi per chalet aurora e igloo di vetro. Un progetto da 60 chalet a ovest di Ivalo è stato respinto e la nuova capacità attende i piani."
+    },
+    "nl": {
+      "title": "Inari remt bouw van noorderlichthutten af",
+      "description": "Inari heeft de vergunningen voor noorderlichthutten verscherpt. Een plan voor 60 hutten bij Ivalo is afgewezen en nieuwe capaciteit wacht op planvorming."
+    },
+    "sv": {
+      "title": "Inari bromsar nya norrskensstugor",
+      "description": "Inari har skärpt loven för norrskensstugor och glasigloor. Ett projekt med 60 stugor väster om Ivalo avslogs, och ny kapacitet väntar på planläggning."
+    }
+  },
+  "/news/lapland-accommodation-building-record-2026": {
+    "en": {
+      "title": "Record building of new accommodation in Lapland",
+      "description": "Kittilä has granted 233 building permits this year, more than half for tourist accommodation. What is being built, and the new places to stay this winter."
+    },
+    "fi": {
+      "title": "Lapissa rakennetaan majoitusta ennätystahtia",
+      "description": "Kittilässä on tänä vuonna myönnetty 233 rakennuslupaa, ja yli puolet koskee matkailumajoitusta. Mitä rakennetaan ja mitkä uudet majoitukset avautuvat talveksi."
+    },
+    "de": {
+      "title": "Rekordtempo beim Bau neuer Unterkünfte in Lappland",
+      "description": "Kittilä hat dieses Jahr 233 Baugenehmigungen erteilt, mehr als die Hälfte für touristische Unterkünfte. Was entsteht und was diesen Winter neu öffnet."
+    },
+    "ja": {
+      "title": "ラップランドで宿泊施設の建設が過去最多ペースに",
+      "description": "キッティラでは今年233件の建築許可が出され、半数以上が観光客向けの宿泊施設です。何が建てられているのか、この冬に開業する新しい宿もまとめました。"
+    },
+    "es": {
+      "title": "Récord de construcción de alojamiento en Laponia",
+      "description": "Kittilä ha concedido este año 233 licencias de obra, más de la mitad para alojamiento turístico. Qué se construye y qué alojamientos abren este invierno."
+    },
+    "pt-BR": {
+      "title": "Lapônia. Construção recorde de novas hospedagens",
+      "description": "Kittilä concedeu 233 alvarás de obra neste ano, mais da metade para hospedagem turística. O que está sendo construído e as novas hospedagens deste inverno."
+    },
+    "zh-CN": {
+      "title": "拉普蘭新住宿興建量創新高",
+      "description": "芬蘭拉普蘭的基蒂萊市今年已核發233件建築執照，其中超過半數用於服務觀光客的住宿設施。究竟哪些住宿正在興建？今年冬天又有哪些新飯店與玻璃屋即將開幕？"
+    },
+    "ko": {
+      "title": "라플란드 신규 숙박 시설 건설, 기록적 속도",
+      "description": "키틸래에서는 올해 건축 허가 233건이 나왔고, 그 절반 이상이 관광객용 숙박 시설입니다. 무엇이 지어지는지와 이번 겨울 문을 여는 새 숙소를 정리했습니다."
+    },
+    "fr": {
+      "title": "Construction record de nouveaux hébergements en Laponie",
+      "description": "Kittilä a délivré 233 permis de construire cette année, plus de la moitié pour l’hébergement touristique. Ce qui se construit et les nouveautés de cet hiver."
+    },
+    "it": {
+      "title": "Costruzione record di nuovi alloggi in Lapponia",
+      "description": "Kittilä ha rilasciato 233 permessi di costruire quest’anno, oltre la metà per alloggi turistici. Che cosa si costruisce e le nuove strutture di quest’inverno."
+    },
+    "nl": {
+      "title": "Lapland bouwt nieuwe accommodatie in recordtempo",
+      "description": "Kittilä verleende dit jaar 233 bouwvergunningen, meer dan de helft voor toeristische accommodatie. Wat er gebouwd wordt en wat er deze winter nieuw opengaat."
+    },
+    "sv": {
+      "title": "Rekordbygge av nya boenden i Lappland",
+      "description": "Kittilä har beviljat 233 bygglov i år, och mer än hälften gäller turistboende. Vad som byggs och vilka nya ställen du kan bo på i vinter."
+    }
+  },
+  "/news/lapland-hotels-whatsapp-scam-messages-warning": {
+    "en": {
+      "title": "Lapland Hotels WhatsApp scam messages. What to do",
+      "description": "Lapland Hotels says WhatsApp messages about bookings sent in its name are not from the chain. Bookings stay valid, and the links should not be opened."
+    },
+    "fi": {
+      "title": "Lapland Hotels. WhatsApp-huijausviestit ja ohjeet",
+      "description": "Lapland Hotels kertoo, etteivät sen nimissä lähetetyt WhatsApp-viestit ole ketjun lähettämiä. Varaukset ovat voimassa, eikä viestien linkkejä pidä avata."
+    },
+    "de": {
+      "title": "Lapland Hotels. WhatsApp-Betrugsnachrichten im Umlauf",
+      "description": "Lapland Hotels erklärt. WhatsApp-Nachrichten zu Buchungen im Namen der Kette stammen nicht von ihr. Die Buchungen bleiben gültig, Links nicht öffnen."
+    },
+    "ja": {
+      "title": "Lapland HotelsのWhatsApp詐欺メッセージ",
+      "description": "Lapland Hotelsは、同社の名で届く予約のWhatsAppメッセージを送っていないとしています。予約は有効で、リンクは開かないよう求めています。"
+    },
+    "es": {
+      "title": "Lapland Hotels. Mensajes fraudulentos de WhatsApp",
+      "description": "Lapland Hotels afirma que los mensajes de WhatsApp sobre reservas enviados en su nombre no son de la cadena. Las reservas siguen vigentes. No abra los enlaces."
+    },
+    "pt-BR": {
+      "title": "Lapland Hotels. Mensagens falsas no WhatsApp",
+      "description": "A Lapland Hotels afirma que as mensagens de WhatsApp sobre reservas enviadas em seu nome não são da rede. As reservas continuam válidas. Não abra os links."
+    },
+    "zh-CN": {
+      "title": "Lapland Hotels的WhatsApp詐騙訊息",
+      "description": "Lapland Hotels表示，以其名義傳送的預訂WhatsApp訊息並非連鎖自己發出。飯店預訂照常有效，訊息中的連結不要開啟，也不要提供支付或登入資訊。"
+    },
+    "ko": {
+      "title": "Lapland Hotels WhatsApp 사기 메시지",
+      "description": "Lapland Hotels는 자사 이름을 쓴 예약 WhatsApp 메시지를 보내지 않았다고 밝혔습니다. 예약은 유효하며 링크는 열지 마십시오."
+    },
+    "fr": {
+      "title": "Lapland Hotels. Messages WhatsApp frauduleux",
+      "description": "Lapland Hotels indique que les messages WhatsApp envoyés en son nom au sujet des réservations ne viennent pas d'elle. Les réservations restent valables."
+    },
+    "it": {
+      "title": "Lapland Hotels. Messaggi truffa su WhatsApp",
+      "description": "Lapland Hotels dichiara che i messaggi WhatsApp sulle prenotazioni inviati a suo nome non provengono dalla catena. Le prenotazioni restano valide."
+    },
+    "nl": {
+      "title": "Lapland Hotels. Valse WhatsApp-berichten",
+      "description": "Lapland Hotels laat weten dat WhatsApp-berichten over boekingen uit zijn naam niet van de keten komen. De boekingen blijven geldig. Open de links niet."
+    },
+    "sv": {
+      "title": "Lapland Hotels. Bluffmeddelanden på WhatsApp",
+      "description": "Lapland Hotels uppger att WhatsApp-meddelanden om bokningar i kedjans namn inte kommer från kedjan. Bokningarna gäller, och länkarna ska inte öppnas."
+    }
+  },
+  "/news/levi-zoning-plans-hotel-resorts-2026": {
+    "en": {
+      "title": "New hotel and resorts planned in Levi, Lapland",
+      "description": "Comments on the plan for a hotel by Lake Immeljärvi in Levi could be submitted until 29 October. Resorts are planned on Seidantie and in Raattama."
+    },
+    "fi": {
+      "title": "Levin uusi hotelli ja resortit. Vireillä olevat kaavat",
+      "description": "Immeljärven rantaan suunnitellun hotellin kaavaehdotukseen sai jättää muistutuksen 29. lokakuuta asti. Resortteja suunnitellaan Seidantielle ja Raattamaan."
+    },
+    "de": {
+      "title": "Levi in Lappland. Neues Hotel und Resorts geplant",
+      "description": "Zum Plan für ein Hotel am See Immeljärvi in Levi waren Stellungnahmen bis 29. Oktober möglich. Resorts sind an der Seidantie und in Raattama geplant."
+    },
+    "ja": {
+      "title": "レヴィ（ラップランド）に新ホテルとリゾートの計画",
+      "description": "レヴィのインメル湖畔に建つ予定のホテルについて、計画案への意見書を10月29日まで提出できました。セイダンティエ通りとラーッタマにはリゾートが計画されています。"
+    },
+    "es": {
+      "title": "Levi, Laponia. Planean un nuevo hotel y resorts",
+      "description": "Hasta el 29 de octubre se podían presentar alegaciones al plan de un hotel junto al lago Immeljärvi, en Levi. Hay resorts previstos en Seidantie y en Raattama."
+    },
+    "pt-BR": {
+      "title": "Levi, na Lapônia. Novo hotel e resorts planejados",
+      "description": "O plano de um hotel à beira do lago Immeljärvi, em Levi, recebeu manifestações até 29 de outubro. Há resorts previstos na rua Seidantie e em Raattama."
+    },
+    "zh-CN": {
+      "title": "萊維擬建新飯店與度假村（芬蘭拉普蘭）",
+      "description": "基蒂萊市目前有多項與旅遊相關的規劃正在進行中。萊維伊梅爾湖畔擬建一座飯店，其規劃方案曾在10月29日前接受民眾提交書面意見。塞丹路和拉塔馬則另有度假村規劃。"
+    },
+    "ko": {
+      "title": "레비에 새 호텔과 리조트 계획, 핀란드 라플란드",
+      "description": "레비 임멜야르비 호숫가에 계획된 호텔의 계획안에는 10월 29일까지 의견서를 낼 수 있었습니다. 세이단티에 도로와 라타마에는 리조트가 계획되어 있습니다."
+    },
+    "fr": {
+      "title": "Levi, en Laponie. Nouvel hôtel et resorts en projet",
+      "description": "Le plan d’un hôtel au bord du lac Immeljärvi, à Levi, était ouvert aux observations jusqu’au 29 octobre. Des resorts sont prévus sur Seidantie et à Raattama."
+    },
+    "it": {
+      "title": "Levi, in Lapponia. Previsti un nuovo hotel e resort",
+      "description": "Sul piano per un hotel sul lago Immeljärvi, a Levi, si potevano presentare osservazioni fino al 29 ottobre. Sono previsti resort su Seidantie e a Raattama."
+    },
+    "nl": {
+      "title": "Levi, Lapland. Nieuw hotel en resorts gepland",
+      "description": "Op het plan voor een hotel aan het meer Immeljärvi in Levi kon tot 29 oktober worden gereageerd. Aan de Seidantie en in Raattama zijn resorts gepland."
+    },
+    "sv": {
+      "title": "Levi. Nytt hotell och resorter planeras i Lappland",
+      "description": "Anmärkningar mot planen för ett hotell vid sjön Immeljärvi i Levi kunde lämnas till den 29 oktober. Resorter planeras vid Seidantie och i Raattama."
+    }
+  },
+  "/news/new-glass-igloos-hotels-lapland-winter-2026-27": {
+    "en": {
+      "title": "New glass igloos and hotels in Lapland. Open this winter",
+      "description": "Two new glass igloo resorts are already taking guests in Rovaniemi. More places to stay open this winter in Muonio, Kittilä, Pello and central Rovaniemi."
+    },
+    "fi": {
+      "title": "Uudet lasi-iglut ja hotellit Lapissa. Tänä talvena avoinna",
+      "description": "Rovaniemellä kaksi uutta lasi-iglukohdetta ottaa jo vieraita. Muonioon, Kittilään, Pelloon ja Rovaniemen keskustaan avautuu uutta majoitusta talven aikana."
+    },
+    "de": {
+      "title": "Neue Glasiglus und Hotels in Lappland. Diesen Winter offen",
+      "description": "Zwei neue Glasiglu-Resorts nehmen in Rovaniemi schon Gäste auf. Weitere Häuser öffnen diesen Winter in Muonio, Kittilä, Pello und im Zentrum von Rovaniemi."
+    },
+    "ja": {
+      "title": "ラップランドの新しいガラスイグルーとホテル、この冬の開業",
+      "description": "ロヴァニエミでは二つの新しいガラスイグルーリゾートがすでに宿泊客を迎えています。この冬は、ムオニオ、キッティラ、ペッロ、ロヴァニエミ中心部にも新しい宿が開きます。"
+    },
+    "es": {
+      "title": "Nuevos iglús de cristal y hoteles en Laponia, este invierno",
+      "description": "Dos resorts de iglús de cristal ya reciben huéspedes en Rovaniemi. Este invierno abren más alojamientos en Muonio, Kittilä, Pello y el centro de Rovaniemi."
+    },
+    "pt-BR": {
+      "title": "Novos iglus de vidro e hotéis na Lapônia, neste inverno",
+      "description": "Dois resorts de iglus de vidro já recebem hóspedes em Rovaniemi. Outras hospedagens abrem neste inverno em Muonio, Kittilä, Pello e no centro de Rovaniemi."
+    },
+    "zh-CN": {
+      "title": "拉普蘭新玻璃屋與新飯店，今冬開放",
+      "description": "芬蘭拉普蘭的羅瓦涅米已有兩處新的玻璃屋度假村開始接待旅客。這個冬天，穆奧尼奧、基蒂萊、佩洛和羅瓦涅米市中心也有新住宿陸續開幕，以下是各處的開幕日期一覽。"
+    },
+    "ko": {
+      "title": "라플란드 새 유리 이글루와 호텔, 이번 겨울 개관",
+      "description": "로바니에미에서는 새 유리 이글루 리조트 두 곳이 이미 손님을 받고 있습니다. 이번 겨울에는 무오니오, 키틸래, 펠로, 로바니에미 시내에도 새 숙소가 문을 엽니다."
+    },
+    "fr": {
+      "title": "Nouveaux igloos de verre et hôtels en Laponie, cet hiver",
+      "description": "Deux resorts d’igloos de verre ont déjà ouvert à Rovaniemi. D’autres hébergements ouvrent cet hiver à Muonio, Kittilä, Pello et au centre de Rovaniemi."
+    },
+    "it": {
+      "title": "Nuovi igloo di vetro e hotel in Lapponia, questo inverno",
+      "description": "Due resort di igloo di vetro accolgono già gli ospiti a Rovaniemi. Altre strutture aprono quest’inverno a Muonio, Kittilä, Pello e nel centro di Rovaniemi."
+    },
+    "nl": {
+      "title": "Nieuwe glazen iglo’s en hotels in Lapland, deze winter",
+      "description": "Twee nieuwe resorts met glazen iglo’s zijn in Rovaniemi al open. Deze winter openen meer verblijven in Muonio, Kittilä, Pello en het centrum van Rovaniemi."
+    },
+    "sv": {
+      "title": "Nya glasigloor och hotell i Lappland. Öppna i vinter",
+      "description": "Två nya glasigloo-resorter tar redan emot gäster i Rovaniemi. Fler nya boenden öppnar i vinter i Muonio, Kittilä, Pello och centrala Rovaniemi."
+    }
+  },
+  "/news/revontuli-rovaniemi-rooftop-hotel-plan": {
+    "en": {
+      "title": "Rovaniemi. Hotel planned on top of Revontuli shopping centre",
+      "description": "Rovaniemi’s city board decided on 28 September to put the plan on display. The new section would rise to 9 floors on the Koskikatu side and house a hotel."
+    },
+    "fi": {
+      "title": "Rovaniemen Revontulen päälle suunnitellaan hotellia",
+      "description": "Kaupunginhallitus päätti 28. syyskuuta asettaa kaavan nähtäville. Uusi osa nousisi Koskikadun puolella yhdeksään kerrokseen, ja siihen tulisi hotelli."
+    },
+    "de": {
+      "title": "Rovaniemi. Hotel auf dem Einkaufszentrum Revontuli geplant",
+      "description": "Rovaniemis Stadtvorstand beschloss am 28. September, den Plan öffentlich auszulegen. Der neue Teil mit 9 Geschossen an der Koskikatu würde ein Hotel aufnehmen."
+    },
+    "ja": {
+      "title": "ロヴァニエミ、ショッピングセンター「Revontuli」の上にホテル計画",
+      "description": "ロヴァニエミ市の執行委員会は9月28日、ショッピングセンター「Revontuli」の計画案を縦覧に付すと決めました。新しい部分はKoskikatu通り側で9階建てとなり、ホテルが入る予定です。"
+    },
+    "es": {
+      "title": "Rovaniemi. Planean hotel sobre el centro comercial Revontuli",
+      "description": "El gobierno municipal de Rovaniemi acordó el 28 de septiembre exponer el plan al público. La nueva parte, con 9 pisos hacia Koskikatu, albergaría un hotel."
+    },
+    "pt-BR": {
+      "title": "Rovaniemi. Hotel planejado no topo do shopping Revontuli",
+      "description": "A prefeitura de Rovaniemi decidiu em 28 de setembro pôr o plano em consulta pública. A nova parte teria 9 andares do lado da Koskikatu e abrigaria um hotel."
+    },
+    "zh-CN": {
+      "title": "羅瓦涅米，Revontuli購物中心上方擬建飯店",
+      "description": "羅瓦涅米市政府於9月28日決定，將Revontuli購物中心的新詳細規劃公開展覽。根據規劃，購物中心上方的新建部分在Koskikatu街一側將達9層，並將作為飯店使用。"
+    },
+    "ko": {
+      "title": "로바니에미, Revontuli 쇼핑센터 위 호텔 계획",
+      "description": "로바니에미시 집행위원회는 9월 28일 Revontuli 쇼핑센터 계획안을 공람에 부치기로 했습니다. 새로 지을 부분은 Koskikatu 거리 쪽이 9층이며 호텔이 들어설 예정입니다."
+    },
+    "fr": {
+      "title": "Rovaniemi. Hôtel prévu sur le centre commercial Revontuli",
+      "description": "Le 28 septembre, l’exécutif de Rovaniemi a décidé de mettre le plan en consultation. La nouvelle partie, de 9 niveaux côté Koskikatu, accueillerait un hôtel."
+    },
+    "it": {
+      "title": "Rovaniemi. Hotel previsto sul centro commerciale Revontuli",
+      "description": "Il 28 settembre la giunta comunale di Rovaniemi ha deciso di esporre il piano al pubblico. La nuova parte, alta 9 piani verso Koskikatu, ospiterebbe un hotel."
+    },
+    "nl": {
+      "title": "Rovaniemi. Hotel gepland bovenop winkelcentrum Revontuli",
+      "description": "Rovaniemi's stadsbestuur besloot op 28 september het plan ter inzage te leggen. In het nieuwe deel, aan de Koskikatu 9 bouwlagen hoog, zou een hotel komen."
+    },
+    "sv": {
+      "title": "Rovaniemi. Hotell planeras ovanpå köpcentret Revontuli",
+      "description": "Stadsstyrelsen i Rovaniemi beslöt den 28 september att ställa ut planen. Den nya delen skulle få 9 våningar mot Koskikatu och rymma ett hotell."
+    }
+  },
+  "/news/rovaniemi-arctic-garden-hotel-plan": {
+    "en": {
+      "title": "Rovaniemi riverside block becomes a hotel",
+      "description": "Rovaniemi's protected Lääninhallitus block is being turned into a hotel of about 100 rooms. What is planned and how far along it is, according to Lapin Kansa."
+    },
+    "fi": {
+      "title": "Rovaniemen arvokortteli muuttuu hotelliksi",
+      "description": "Rovaniemen suojeltu lääninhallituksen kortteli muuttuu noin 100 huoneen hotelliksi. Mitä Lapin Kansan mukaan rakennetaan ja missä vaiheessa hanke on."
+    },
+    "de": {
+      "title": "Rovaniemi. Viertel am Fluss wird Hotel",
+      "description": "Der denkmalgeschützte Lääninhallitus-Block in Rovaniemi wird ein Hotel mit rund 100 Zimmern. Was laut Lapin Kansa geplant ist und wie weit das Projekt ist."
+    },
+    "ja": {
+      "title": "ロヴァニエミ、川沿いの保護街区がホテルに",
+      "description": "ロヴァニエミの保護建築Lääninhallitus街区が約100室のホテルになります。Lapin Kansa紙が伝える計画の内容と進み具合をまとめました。"
+    },
+    "es": {
+      "title": "Rovaniemi. La manzana junto al río será un hotel",
+      "description": "La manzana protegida de Lääninhallitus en Rovaniemi será un hotel de unas 100 habitaciones. Qué se planea y en qué fase está, según Lapin Kansa."
+    },
+    "pt-BR": {
+      "title": "Rovaniemi. Quadra à beira do rio vira hotel",
+      "description": "O quarteirão tombado Lääninhallitus, em Rovaniemi, vira hotel de cerca de 100 quartos. O que está previsto e em que fase está, segundo o Lapin Kansa."
+    },
+    "zh-CN": {
+      "title": "羅瓦涅米河畔街區將變成飯店",
+      "description": "羅瓦涅米受保護的Lääninhallitus街區將改建為約100間客房的飯店。依據Lapin Kansa的報導，整理了規劃的內容與目前的進度。"
+    },
+    "ko": {
+      "title": "로바니에미 강변 보호 블록이 호텔로",
+      "description": "로바니에미의 보호 건축물 Lääninhallitus 구역이 약 100실 규모의 호텔로 바뀝니다. Lapin Kansa가 전한 계획과 진행 상황을 정리했습니다."
+    },
+    "fr": {
+      "title": "Rovaniemi. Un îlot au bord du fleuve en hôtel",
+      "description": "L’îlot protégé Lääninhallitus de Rovaniemi devient un hôtel d’environ 100 chambres. Ce qui est prévu et où en est le projet, selon Lapin Kansa."
+    },
+    "it": {
+      "title": "Rovaniemi. L'isolato sul fiume diventa hotel",
+      "description": "L’isolato protetto Lääninhallitus di Rovaniemi diventa un hotel di circa 100 camere. Cosa è previsto e a che punto è il progetto, secondo Lapin Kansa."
+    },
+    "nl": {
+      "title": "Rovaniemi. Blok aan de rivier wordt hotel",
+      "description": "Het beschermde Lääninhallitus-blok in Rovaniemi wordt een hotel met zo’n 100 kamers. Wat er komt en hoe ver het project is, volgens Lapin Kansa."
+    },
+    "sv": {
+      "title": "Rovaniemis kvarter vid älven blir hotell",
+      "description": "Det skyddade Lääninhallitus-kvarteret i Rovaniemi blir hotell med cirka 100 rum. Vad som planeras och hur långt projektet har kommit, enligt Lapin Kansa."
+    }
+  },
+  "/news/rovaniemi-skyview-rooftop-spa-restaurant-open": {
+    "en": {
+      "title": "SkyView Rovaniemi. Rooftop spa and restaurant open",
+      "description": "The rooftop spa at SkyView Igloo Resort in Olleronvaara and Restaurant Aura, created with chef Tomi Björck, also serve guests who stay elsewhere."
+    },
+    "fi": {
+      "title": "SkyView Rovaniemi. Kattokylpylä ja ravintola auki",
+      "description": "Olleronvaaran SkyView Igloo Resortin kattokylpylä ja Tomi Björckin kanssa luotu ravintola Aura palvelevat myös muita kuin yöpyviä. Hinnat ja ajat."
+    },
+    "de": {
+      "title": "SkyView Rovaniemi. Dachspa und Restaurant geöffnet",
+      "description": "Der Dachspa des SkyView Igloo Resort in Olleronvaara und das mit dem Koch Tomi Björck entwickelte Restaurant Aura stehen auch auswärtigen Gästen offen."
+    },
+    "ja": {
+      "title": "SkyView ロヴァニエミ、屋上スパとレストラン開業",
+      "description": "ロヴァニエミのSkyView Igloo Resortの屋上スパと、シェフTomi Björckと手がけたレストランAuraは、宿泊しない人も利用できます。"
+    },
+    "es": {
+      "title": "SkyView Rovaniemi. Spa de azotea y restaurante abiertos",
+      "description": "El spa de azotea del SkyView Igloo Resort de Olleronvaara y el restaurante Aura, creado con el chef Tomi Björck, también atienden a quienes no se alojan allí."
+    },
+    "pt-BR": {
+      "title": "SkyView Rovaniemi. Spa na cobertura e restaurante abertos",
+      "description": "O spa na cobertura do SkyView Igloo Resort de Olleronvaara e o restaurante Aura, criado com o chef Tomi Björck, também atendem quem se hospeda em outro lugar."
+    },
+    "zh-CN": {
+      "title": "SkyView 羅瓦涅米，屋頂水療與餐廳開放",
+      "description": "羅瓦涅米Olleronvaara的SkyView Igloo Resort屋頂水療，以及與主廚Tomi Björck打造的餐廳Aura，也對不住宿的客人開放。"
+    },
+    "ko": {
+      "title": "SkyView 로바니에미, 루프톱 스파와 레스토랑 개방",
+      "description": "로바니에미 SkyView Igloo Resort의 루프톱 스파와 레스토랑 Aura는 리조트에 숙박하지 않는 손님도 이용할 수 있습니다."
+    },
+    "fr": {
+      "title": "SkyView Rovaniemi. Spa de toit et restaurant ouverts",
+      "description": "Le spa de toit du SkyView Igloo Resort d’Olleronvaara et le restaurant Aura, créé avec le chef Tomi Björck, accueillent aussi les clients d’autres hôtels."
+    },
+    "it": {
+      "title": "SkyView Rovaniemi. Spa sul tetto e ristorante aperti",
+      "description": "La spa sul tetto dello SkyView Igloo Resort di Olleronvaara e il ristorante Aura, creato con lo chef Tomi Björck, accolgono anche chi non alloggia lì."
+    },
+    "nl": {
+      "title": "SkyView Rovaniemi. Dakspa en restaurant open",
+      "description": "De dakspa van SkyView Igloo Resort in Olleronvaara en restaurant Aura, gemaakt met chef-kok Tomi Björck, zijn ook open voor gasten die elders slapen."
+    },
+    "sv": {
+      "title": "SkyView Rovaniemi. Takspa och restaurang öppna",
+      "description": "Takspat på SkyView Igloo Resort i Olleronvaara och restaurang Aura, skapad med kocken Tomi Björck, tar även emot gäster som bor någon annanstans."
+    }
+  },
+  "/news/rovaniemi-snow-hotel-painting-theme-rooms": {
+    "en": {
+      "title": "Rovaniemi snow hotel turns paintings into snow rooms",
+      "description": "Arctic SnowHotel in Sinettä is open until 31 March. Each of the 20 snow rooms this winter starts from a famous painting, and a day ticket costs 35 euros."
+    },
+    "fi": {
+      "title": "Rovaniemen lumihotellin huoneet on veistetty maalauksista",
+      "description": "Arctic SnowHotel Sinetässä on auki 31. maaliskuuta asti. Tämän talven 20 lumihuonetta on veistetty maalausten pohjalta, päiväkäynti maksaa 35 euroa."
+    },
+    "de": {
+      "title": "Schneehotel Rovaniemi. Zimmer nach Gemälden",
+      "description": "Das Arctic SnowHotel in Sinettä ist bis zum 31. März geöffnet. Jedes der 20 Schneezimmer geht auf ein bekanntes Gemälde zurück, die Tageskarte kostet 35 Euro."
+    },
+    "ja": {
+      "title": "ロヴァニエミの雪のホテル、名画の客室",
+      "description": "ロヴァニエミ近郊のArctic SnowHotelは3月31日まで営業しています。今季は20室の雪の客室が名画をもとにつくられ、入場券は35ユーロです。"
+    },
+    "es": {
+      "title": "Hotel de nieve de Rovaniemi. Cuadros hechos habitaciones",
+      "description": "El Arctic SnowHotel de Sinettä está abierto hasta el 31 de marzo. Cada una de las 20 habitaciones de nieve parte de un cuadro famoso y entrar cuesta 35 euros."
+    },
+    "pt-BR": {
+      "title": "Hotel de neve em Rovaniemi. Quadros viram quartos",
+      "description": "O Arctic SnowHotel, em Sinettä, fica aberto até 31 de março. Cada um dos 20 quartos de neve deste inverno parte de um quadro famoso e a entrada custa 35 euros."
+    },
+    "zh-CN": {
+      "title": "羅瓦涅米冰雪飯店，名畫變成雪屋",
+      "description": "羅瓦涅米近郊Sinettä的Arctic SnowHotel開放到3月31日。本季的20間雪屋各自以一幅名畫為起點，當天入場的門票每人35歐元。"
+    },
+    "ko": {
+      "title": "로바니에미 스노호텔, 명화가 된 눈 객실",
+      "description": "Sinettä의 Arctic SnowHotel은 3월 31일까지 운영합니다. 눈 객실 20개는 명화에서 출발했고, 입장권은 35유로입니다."
+    },
+    "fr": {
+      "title": "Hôtel de neige de Rovaniemi. Des tableaux devenus chambres",
+      "description": "L’Arctic SnowHotel, à Sinettä, est ouvert jusqu’au 31 mars. Chacune des 20 chambres de neige part cet hiver d’un tableau célèbre et la visite coûte 35 euros."
+    },
+    "it": {
+      "title": "Hotel di neve a Rovaniemi. Camere ispirate a quadri famosi",
+      "description": "L’Arctic SnowHotel di Sinettä è aperto fino al 31 marzo. Ognuna delle 20 camere di neve parte quest’inverno da un quadro famoso e il biglietto costa 35 euro."
+    },
+    "nl": {
+      "title": "Sneeuwhotel Rovaniemi. Kamers naar schilderijen",
+      "description": "Arctic SnowHotel in Sinettä is open tot en met 31 maart. Elk van de 20 sneeuwkamers komt voort uit een bekend schilderij en een dagkaart kost 35 euro."
+    },
+    "sv": {
+      "title": "Rovaniemis snöhotell gör målningar till snörum",
+      "description": "Arctic SnowHotel i Sinettä är öppet till den 31 mars. Vinterns 20 snörum utgår alla från en känd målning, och en dagsbiljett kostar 35 euro."
+    }
+  },
+  "/news/ruka-break-sokos-hotel-topping-out": {
+    "en": {
+      "title": "Break Sokos Hotel Ruka. Being built, not open this winter",
+      "description": "The frame of the 217-room hotel in Ruka village is finished. Rooms go on sale at sokoshotels.fi in March, and the first guests arrive the following November."
+    },
+    "fi": {
+      "title": "Break Sokos Hotel Ruka. Rakenteilla, ei auki tänä talvena",
+      "description": "Rukan keskustaan nousevan hotellin runko on valmis. Huoneiden myynti alkaa maaliskuussa, ja ensimmäiset vieraat tulevat vasta saman vuoden marraskuussa."
+    },
+    "de": {
+      "title": "Break Sokos Hotel Ruka. Im Bau, diesen Winter nicht geöffnet",
+      "description": "Der Rohbau des Hotels mit 217 Zimmern in Ruka steht. Zimmer sind ab März auf sokoshotels.fi buchbar, die ersten Gäste kommen erst im darauffolgenden November."
+    },
+    "ja": {
+      "title": "ルカのBreak Sokos Hotel、建設中でこの冬は未開業",
+      "description": "ルカ中心部に建つ217室のホテルの躯体が完成しました。客室の販売は3月に始まり、最初の宿泊客を迎えるのはその後の11月です。この冬に泊まるなら、いま営業中の宿をご覧ください。"
+    },
+    "es": {
+      "title": "Break Sokos Hotel Ruka. En obras, no abre este invierno",
+      "description": "La estructura del hotel de 217 habitaciones en Ruka está lista. Se podrá reservar desde marzo y los primeros huéspedes llegarán en noviembre del mismo año."
+    },
+    "pt-BR": {
+      "title": "Break Sokos Hotel Ruka. Em obras, não abre nesta temporada",
+      "description": "A estrutura do hotel de 217 quartos em Ruka está pronta. As reservas abrem em março e os primeiros hóspedes chegam só em novembro do mesmo ano."
+    },
+    "zh-CN": {
+      "title": "魯卡的Break Sokos Hotel仍在興建，今冬尚未開業",
+      "description": "魯卡村中心217間客房飯店的主體結構已完工。客房於3月開始銷售，首批客人要到之後的11月才能入住。今年冬天想住在魯卡，請比較現在已經營業的飯店、公寓和木屋。"
+    },
+    "ko": {
+      "title": "Break Sokos Hotel Ruka, 공사 중이며 올겨울은 미개관",
+      "description": "루카 중심부에 짓는 객실 217개 호텔의 골조가 완성됐습니다. 객실 판매는 3월에 시작되고 첫 손님은 같은 해 11월에 맞이합니다."
+    },
+    "fr": {
+      "title": "Break Sokos Hotel Ruka en construction, pas ouvert cet hiver",
+      "description": "Le gros œuvre de l’hôtel de 217 chambres à Ruka est achevé. Réservations dès mars, premiers clients seulement en novembre de la même année."
+    },
+    "it": {
+      "title": "Break Sokos Hotel Ruka. In cantiere, non apre quest’inverno",
+      "description": "La struttura dell’hotel da 217 camere a Ruka è finita. Si prenota da marzo su sokoshotels.fi e i primi ospiti arriveranno solo nel novembre successivo."
+    },
+    "nl": {
+      "title": "Break Sokos Hotel Ruka. In aanbouw, deze winter niet open",
+      "description": "De ruwbouw van het hotel met 217 kamers in Ruka is klaar. Boeken kan vanaf maart op sokoshotels.fi en de eerste gasten komen pas in november van dat jaar."
+    },
+    "sv": {
+      "title": "Break Sokos Hotel Ruka. Byggs nu, inte öppet i vinter",
+      "description": "Stommen till hotellet med 217 rum i Ruka by är klar. Rummen börjar säljas på sokoshotels.fi i mars och de första gästerna kommer först i november samma år."
+    }
+  },
+  "/news/saarua-ruka-hotel-restaurant-plan": {
+    "en": {
+      "title": "Saarua, Ruka. New hotel and restaurant planned",
+      "description": "A small hotel and a restaurant are planned next to the RukaValley hotel in Saarua. The couple behind the project own restaurants in Helsinki and Savonlinna."
+    },
+    "fi": {
+      "title": "Saarua, Ruka. Uusi hotelli ja ravintola suunnitteilla",
+      "description": "RukaValley-hotellin viereen Saaruaan suunnitellaan pientä hotellia ja ravintolaa. Takana on pariskunta, jolla on ravintolat Helsingissä ja Savonlinnassa."
+    },
+    "de": {
+      "title": "Saarua, Ruka. Neues Hotel und Restaurant geplant",
+      "description": "Neben dem Hotel RukaValley in Saarua sind ein kleines Hotel und ein Restaurant geplant. Das Paar dahinter besitzt Restaurants in Helsinki und Savonlinna."
+    },
+    "ja": {
+      "title": "サールア（ルカ）に新ホテルとレストランの計画",
+      "description": "ルカのサールアで、RukaValleyホテルの隣に小さなホテルとレストランが計画されています。計画を進めているのは、ヘルシンキとサヴォンリンナにレストランを持つ夫妻です。"
+    },
+    "es": {
+      "title": "Saarua, Ruka. Planean un nuevo hotel y restaurante",
+      "description": "Junto al hotel RukaValley, en Saarua, se proyectan un pequeño hotel y un restaurante. La pareja detrás del proyecto tiene restaurantes en Helsinki y Savonlinna."
+    },
+    "pt-BR": {
+      "title": "Saarua, Ruka. Novo hotel e restaurante planejados",
+      "description": "Um pequeno hotel e um restaurante estão previstos junto ao hotel RukaValley, em Saarua. O casal por trás do projeto tem restaurantes em Helsinque e Savonlinna."
+    },
+    "zh-CN": {
+      "title": "薩魯阿（魯卡）擬建新飯店與餐廳",
+      "description": "在庫薩莫魯卡山東側的薩魯阿，RukaValley飯店旁擬建一座小型飯店和一家餐廳。推動項目的是一對在赫爾辛基和薩翁林納擁有餐廳的夫婦，項目目前仍處於規劃階段。"
+    },
+    "ko": {
+      "title": "사루아(루카)에 새 호텔과 레스토랑 계획",
+      "description": "루카 사루아의 RukaValley 호텔 옆에 작은 호텔과 레스토랑이 계획되고 있습니다. 사업을 추진하는 부부는 헬싱키와 사본린나에 레스토랑을 소유하고 있습니다."
+    },
+    "fr": {
+      "title": "Saarua, Ruka. Nouvel hôtel et restaurant en projet",
+      "description": "Un petit hôtel et un restaurant sont prévus à côté de l’hôtel RukaValley, à Saarua. Le couple derrière le projet a des restaurants à Helsinki et à Savonlinna."
+    },
+    "it": {
+      "title": "Saarua, Ruka. In progetto nuovo hotel e ristorante",
+      "description": "Accanto all’hotel RukaValley, a Saarua, sono in progetto un piccolo hotel e un ristorante. La coppia dietro il progetto ha ristoranti a Helsinki e a Savonlinna."
+    },
+    "nl": {
+      "title": "Saarua, Ruka. Nieuw hotel en restaurant gepland",
+      "description": "Naast het hotel RukaValley in Saarua zijn een klein hotel en een restaurant gepland. Het stel achter het project heeft restaurants in Helsinki en Savonlinna."
+    },
+    "sv": {
+      "title": "Saarua, Ruka. Nytt hotell och restaurang planeras",
+      "description": "Ett litet hotell och en restaurang planeras intill hotellet RukaValley i Saarua. Paret bakom projektet äger restauranger i Helsingfors och Nyslott."
+    }
+  },
+  "/news/tornio-mustaparta-hotel-rooms-christmas-town-hall": {
+    "en": {
+      "title": "Tornio gets new hotel rooms and a Christmas Town Hall",
+      "description": "Mustaparta Hotels now has 59 rooms in Tornio instead of 36, and the Christmas Town Hall opened in the old town hall next door in December."
+    },
+    "fi": {
+      "title": "Tornioon uusia hotellihuoneita ja Christmas Town Hall",
+      "description": "Mustaparta Hotelsilla on Torniossa nyt 59 huonetta entisen 36:n sijaan, ja viereiseen vanhaan raatihuoneeseen avautui joulukuussa Christmas Town Hall."
+    },
+    "de": {
+      "title": "Tornio bekommt neue Hotelzimmer und die Christmas Town Hall",
+      "description": "Mustaparta Hotels hat in Tornio jetzt 59 Zimmer statt 36, und im alten Rathaus nebenan hat im Dezember die Christmas Town Hall eröffnet."
+    },
+    "ja": {
+      "title": "トルニオに新しい客室とChristmas Town Hall",
+      "description": "トルニオのMustaparta Hotelsは客室が36室から59室に増え、隣の旧市庁舎には12月にChristmas Town Hallが開業しました。"
+    },
+    "es": {
+      "title": "Tornio suma nuevas habitaciones y el Christmas Town Hall",
+      "description": "Mustaparta Hotels tiene ahora 59 habitaciones en Tornio en lugar de 36, y en diciembre abrió el Christmas Town Hall en el antiguo ayuntamiento de al lado."
+    },
+    "pt-BR": {
+      "title": "Tornio ganha novos quartos de hotel e o Christmas Town Hall",
+      "description": "A Mustaparta Hotels tem agora 59 quartos em Tornio, em vez de 36, e em dezembro abriu o Christmas Town Hall na antiga prefeitura ao lado."
+    },
+    "zh-CN": {
+      "title": "托爾尼奧新增客房與Christmas Town Hall",
+      "description": "Mustaparta Hotels在托爾尼奧的客房從36間增加到59間，Christmas Town Hall則於12月在隔壁的舊市政廳開業。"
+    },
+    "ko": {
+      "title": "토르니오 새 객실과 Christmas Town Hall",
+      "description": "토르니오 Mustaparta Hotels 객실이 36실에서 59실로 늘고 옛 시청사에는 12월 Christmas Town Hall이 열렸습니다."
+    },
+    "fr": {
+      "title": "Tornio, de nouvelles chambres et le Christmas Town Hall",
+      "description": "Mustaparta Hotels compte désormais 59 chambres à Tornio au lieu de 36, et le Christmas Town Hall a ouvert en décembre dans l’ancien hôtel de ville voisin."
+    },
+    "it": {
+      "title": "Tornio, nuove camere d’hotel e il Christmas Town Hall",
+      "description": "Mustaparta Hotels ha ora 59 camere a Tornio invece di 36, e a dicembre nel vecchio municipio accanto ha aperto il Christmas Town Hall."
+    },
+    "nl": {
+      "title": "Tornio krijgt nieuwe hotelkamers en een Christmas Town Hall",
+      "description": "Mustaparta Hotels heeft in Tornio nu 59 kamers in plaats van 36, en in het oude stadhuis ernaast opende in december de Christmas Town Hall."
+    },
+    "sv": {
+      "title": "Torneå får nya hotellrum och Christmas Town Hall",
+      "description": "Mustaparta Hotels har nu 59 rum i Torneå i stället för 36, och i det gamla rådhuset intill öppnade Christmas Town Hall i december."
+    }
+  },
   "/privacy": {
     "en": {
       "title": "Privacy Policy",

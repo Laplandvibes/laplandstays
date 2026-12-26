@@ -30892,5 +30892,636 @@
         "errors": []
       }
     }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-fi": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Lumihotellin huoneet veistettiin maalauksista",
+    "kieli": "fi",
+    "kaudet": {
+      "summer": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 189732,
+        "sha256": "5f0bc9e9fed2d1ffaf2623311926048617555937d9fe68f93d75350f4e3e3dac",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 26537,
+        "inkBox": [
+          325,
+          21,
+          875,
+          176
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.67,
+        "whiteMed": 11.79,
+        "mean": 169.8,
+        "centerSq": 165,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 551,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      },
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 189732,
+        "sha256": "5f0bc9e9fed2d1ffaf2623311926048617555937d9fe68f93d75350f4e3e3dac",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 26537,
+        "inkBox": [
+          325,
+          21,
+          875,
+          176
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.67,
+        "whiteMed": 11.79,
+        "mean": 169.8,
+        "centerSq": 165,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 551,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": [],
+        "samaKuinKesa": true
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Rovaniemi snow hotel carves rooms from paintings",
+    "kaudet": {
+      "summer": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 196316,
+        "sha256": "63031ae2a6f5f12c1c4bf3f43c44bcb54674abf1af3ab461c5d0e1f3fd1b7532",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 24128,
+        "inkBox": [
+          306,
+          26,
+          894,
+          180
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.79,
+        "mean": 170.4,
+        "centerSq": 166.1,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 44,
+          "tagW": 590,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      },
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 196316,
+        "sha256": "63031ae2a6f5f12c1c4bf3f43c44bcb54674abf1af3ab461c5d0e1f3fd1b7532",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 24128,
+        "inkBox": [
+          306,
+          26,
+          894,
+          180
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.79,
+        "mean": 170.4,
+        "centerSq": 166.1,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 44,
+          "tagW": 590,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": [],
+        "samaKuinKesa": true
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-sv": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Snöhotellets rum är huggna ur kända målningar",
+    "kieli": "sv",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 196364,
+        "sha256": "5cfcf4875d9ee89bf821706a140510f3977811c55adf8911b4b0e6e3c77f2b25",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 25476,
+        "inkBox": [
+          308,
+          24,
+          894,
+          183
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.67,
+        "whiteMed": 11.79,
+        "mean": 170.1,
+        "centerSq": 165.5,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 46,
+          "tagW": 589,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-de": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Zimmer des Schneehotels folgen Gemälden",
+    "kieli": "de",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 195099,
+        "sha256": "cc08d838aecdd594dce75a17ea82ded981668f293e9e8a0f21cf6d121fd0b94e",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 25245,
+        "inkBox": [
+          307,
+          22,
+          893,
+          185
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 170.1,
+        "centerSq": 165.6,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 48,
+          "tagW": 587,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-fr": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Des tableaux célèbres devenus chambres de neige",
+    "kieli": "fr",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 197709,
+        "sha256": "6771b774580aa2d5a0132f3b4c298e510451858f8b17aa33610dca672b43ce84",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 25319,
+        "inkBox": [
+          307,
+          25,
+          893,
+          181
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.79,
+        "mean": 170.2,
+        "centerSq": 165.6,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 45,
+          "tagW": 588,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-it": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Camere di neve ricavate da quadri famosi",
+    "kieli": "it",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 186917,
+        "sha256": "adf18f8fa8e496ae22628191162d769fcbb3e50ad6033818d48c9d44fc8f1792",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 24046,
+        "inkBox": [
+          324,
+          21,
+          876,
+          185
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 170.4,
+        "centerSq": 166.1,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 554,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-nl": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Kamers van het sneeuwhotel komen uit schilderijen",
+    "kieli": "nl",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 196400,
+        "sha256": "d386037b90a0f816b1c59569e915095873ea89d521bc3eff32f542f64c9e8903",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 23780,
+        "inkBox": [
+          309,
+          27,
+          893,
+          178
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 170.5,
+        "centerSq": 166.3,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 43,
+          "tagW": 587,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-es": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Habitaciones de nieve inspiradas en cuadros famosos",
+    "kieli": "es",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 193570,
+        "sha256": "ba27da6c89dd51b6705acb3b3aabb261b6e6f128d3956dd36b92dc935ba96962",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 22309,
+        "inkBox": [
+          309,
+          30,
+          891,
+          176
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.79,
+        "mean": 170.9,
+        "centerSq": 167.1,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 40,
+          "tagW": 584,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-pt-br": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "Quartos de neve feitos a partir de quadros famosos",
+    "kieli": "pt-BR",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 199099,
+        "sha256": "31169a27b8ef5d527239d8fa225698776eb6df230ec3b25cefffb729680f745e",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 27044,
+        "inkBox": [
+          305,
+          22,
+          897,
+          184
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.67,
+        "whiteMed": 11.79,
+        "mean": 169.7,
+        "centerSq": 164.8,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 48,
+          "tagW": 596,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-ja": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "ロヴァニエミの雪のホテル、客室は名画から",
+    "kieli": "ja",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 187763,
+        "sha256": "5c6301f0198548ef8e2fe892825a15009aa631af4a569bbad23863bf25da08d8",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 18450,
+        "inkBox": [
+          323,
+          21,
+          855,
+          178
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 171.8,
+        "centerSq": 168.7,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 44,
+          "tagW": 571,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-ko": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "로바니에미 스노호텔, 명화에서 나온 눈 객실",
+    "kieli": "ko",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 188655,
+        "sha256": "a7b9d177f9669e3914456328bfa12d7aad5fbcd49a7cb0bd3c0c98b4db23548e",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 20486,
+        "inkBox": [
+          393,
+          21,
+          807,
+          179
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 171.3,
+        "centerSq": 167.7,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 44,
+          "tagW": 424,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "news-rovaniemi-snow-hotel-painting-theme-rooms-zh-cn": {
+    "route": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "line": "羅瓦涅米冰雪飯店，雪屋取材自名畫",
+    "kieli": "zh-CN",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+        "bytes": 189098,
+        "sha256": "c0789f4c4f42c5a4f032b28af74b4694102a2cffa080d45d2c55690855afcaac",
+        "heroSha": "15b96e70113f7f4c",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 19639,
+        "inkBox": [
+          404,
+          21,
+          778,
+          177
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 171.6,
+        "centerSq": 168.4,
+        "photoRegion": 134.2,
+        "photoRegionRef": 134.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 44,
+          "tagW": 396,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
   }
 }
