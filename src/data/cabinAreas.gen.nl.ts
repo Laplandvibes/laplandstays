@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Vakantiehuisjes in Ylläs",
-    "intro": "Vakantiehuisjes in Ylläs: 231 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Ylläs: 228 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), ongeveer 2 km van Äkäslompolo: 8 personen, 2 slaapkamers, 127 m², 5 sterren.",
       "Vanamoinen, Ylläsjärvi (Kolari), ongeveer 3 km van Ylläsjärvi: 6 personen, 3 slaapkamers, 120 m², 5 sterren.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 8 personen, 2 slaapkamers, 84 m², 4 sterren.",
       "Aihki A, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
-      "Hako B, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Taimi A, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 1 slaapkamer, 34 m², 4 sterren.",
       "Lomakoti Oiva, Rovaniemi, ongeveer 4 km van het centrum van Rovaniemi: 9 personen, 4 slaapkamers, 180 m², 3 sterren.",
       "Rovahonka 13, Rovaniemi, minder dan 1 km van het centrum van Rovaniemi: 6 personen, 2 slaapkamers, 65 m², 3 sterren.",
       "Villa Metso, Rovaniemi, ongeveer 2 km van het centrum van Rovaniemi: 6 personen, 2 slaapkamers, 68 m², 3 sterren.",
       "Renkitupa, Rovaniemi, ongeveer 3 km van het centrum van Rovaniemi: 4 personen, 32 m², 3 sterren.",
+      "Villa Seven, Rovaniemi, ongeveer 2 km van het centrum van Rovaniemi: 4 personen, 1 slaapkamer, 65 m², 3 sterren.",
       "Aihki B, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Hako A, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
-      "Villa Seven, Rovaniemi, ongeveer 2 km van het centrum van Rovaniemi: 4 personen, 1 slaapkamer, 65 m², 3 sterren.",
+      "Hako B, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Honka A, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Honka B, Rovaniemi, ongeveer 7 km van het centrum van Rovaniemi: 4 personen, 56 m², 4 sterren.",
       "Norvajärven Sointula, Rovaniemi, ongeveer 15 km van het centrum van Rovaniemi: 5 personen, 1 slaapkamer, 170 m², 4 sterren.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Vakantiehuisjes in Posio",
-    "intro": "Vakantiehuisjes in Posio: 26 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
+    "intro": "Vakantiehuisjes in Posio: 27 huurhuisjes in het aanbod van Lomarengas. Per huisje de afstand tot het dichtstbijzijnde dorp of skigebied, het aantal personen en slaapkamers, de oppervlakte en de sterrenclassificatie; weekprijzen en vrije weken op Lomarengas.",
     "lines": [
       "Posion Marski, Posio, ongeveer 6 km van het dorp Posio: 8 personen, 2 slaapkamers, 102 m², 4 sterren.",
+      "Tykky Willa, Posio, ongeveer 5 km van het dorp Posio: 4 personen, 2 slaapkamers, 74 m², 4 sterren.",
       "Tykkytie Cottage, Posio, ongeveer 5 km van het dorp Posio: 4 personen, 1 slaapkamer, 46 m², 4 sterren.",
       "Kuukkelin Kehto, Posio, ongeveer 6 km van het dorp Posio: 6 personen, 2 slaapkamers, 74 m², 3 sterren.",
       "Yläkiri, Posio, ongeveer 6 km van het dorp Posio: 4 personen, 2 slaapkamers, 64 m², 3 sterren.",

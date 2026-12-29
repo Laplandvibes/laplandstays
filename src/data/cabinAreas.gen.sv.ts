@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Stugor i Ylläs",
-    "intro": "Stugor i Ylläs: 231 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Ylläs: 228 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), cirka 2 km från Äkäslompolo: plats för 8 personer, 2 sovrum, 127 m², 5 stjärnor.",
       "Vanamoinen, Ylläsjärvi (Kolari), cirka 3 km från Ylläsjärvi: plats för 6 personer, 3 sovrum, 120 m², 5 stjärnor.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 8 personer, 2 sovrum, 84 m², 4 stjärnor.",
       "Aihki A, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
-      "Hako B, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Taimi A, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 1 sovrum, 34 m², 4 stjärnor.",
       "Lomakoti Oiva, Rovaniemi, cirka 4 km från Rovaniemi centrum: plats för 9 personer, 4 sovrum, 180 m², 3 stjärnor.",
       "Rovahonka 13, Rovaniemi, under 1 km från Rovaniemi centrum: plats för 6 personer, 2 sovrum, 65 m², 3 stjärnor.",
       "Villa Metso, Rovaniemi, cirka 2 km från Rovaniemi centrum: plats för 6 personer, 2 sovrum, 68 m², 3 stjärnor.",
       "Renkitupa, Rovaniemi, cirka 3 km från Rovaniemi centrum: plats för 4 personer, 32 m², 3 stjärnor.",
+      "Villa Seven, Rovaniemi, cirka 2 km från Rovaniemi centrum: plats för 4 personer, 1 sovrum, 65 m², 3 stjärnor.",
       "Aihki B, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Hako A, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
-      "Villa Seven, Rovaniemi, cirka 2 km från Rovaniemi centrum: plats för 4 personer, 1 sovrum, 65 m², 3 stjärnor.",
+      "Hako B, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Honka A, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Honka B, Rovaniemi, cirka 7 km från Rovaniemi centrum: plats för 4 personer, 56 m², 4 stjärnor.",
       "Norvajärven Sointula, Rovaniemi, cirka 15 km från Rovaniemi centrum: plats för 5 personer, 1 sovrum, 170 m², 4 stjärnor.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Stugor i Posio",
-    "intro": "Stugor i Posio: 26 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
+    "intro": "Stugor i Posio: 27 hyrstugor i Lomarengas utbud. Avstånd till närmaste by eller skidort, antal personer, sovrum, storlek och stjärnklassning för varje stuga; veckopriser och lediga veckor på Lomarengas.",
     "lines": [
       "Posion Marski, Posio, cirka 6 km från Posio centrum: plats för 8 personer, 2 sovrum, 102 m², 4 stjärnor.",
+      "Tykky Willa, Posio, cirka 5 km från Posio centrum: plats för 4 personer, 2 sovrum, 74 m², 4 stjärnor.",
       "Tykkytie Cottage, Posio, cirka 5 km från Posio centrum: plats för 4 personer, 1 sovrum, 46 m², 4 stjärnor.",
       "Kuukkelin Kehto, Posio, cirka 6 km från Posio centrum: plats för 6 personer, 2 sovrum, 74 m², 3 stjärnor.",
       "Yläkiri, Posio, cirka 6 km från Posio centrum: plats för 4 personer, 2 sovrum, 64 m², 3 stjärnor.",

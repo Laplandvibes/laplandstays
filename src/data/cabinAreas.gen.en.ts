@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Cabins in Ylläs",
-    "intro": "Cabins in Ylläs: 231 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Ylläs: 228 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), about 2 km from Äkäslompolo: sleeps 8, 2 bedrooms, 127 m², 5 stars.",
       "Vanamoinen, Ylläsjärvi (Kolari), about 3 km from Ylläsjärvi: sleeps 6, 3 bedrooms, 120 m², 5 stars.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 8, 2 bedrooms, 84 m², 4 stars.",
       "Aihki A, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
-      "Hako B, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
       "Taimi A, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 1 bedroom, 34 m², 4 stars.",
       "Lomakoti Oiva, Rovaniemi, about 4 km from Rovaniemi centre: sleeps 9, 4 bedrooms, 180 m², 3 stars.",
       "Rovahonka 13, Rovaniemi, under 1 km from Rovaniemi centre: sleeps 6, 2 bedrooms, 65 m², 3 stars.",
       "Villa Metso, Rovaniemi, about 2 km from Rovaniemi centre: sleeps 6, 2 bedrooms, 68 m², 3 stars.",
       "Renkitupa, Rovaniemi, about 3 km from Rovaniemi centre: sleeps 4, 32 m², 3 stars.",
+      "Villa Seven, Rovaniemi, about 2 km from Rovaniemi centre: sleeps 4, 1 bedroom, 65 m², 3 stars.",
       "Aihki B, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
       "Hako A, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
-      "Villa Seven, Rovaniemi, about 2 km from Rovaniemi centre: sleeps 4, 1 bedroom, 65 m², 3 stars.",
+      "Hako B, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
       "Honka A, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
       "Honka B, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
       "Norvajärven Sointula, Rovaniemi, about 15 km from Rovaniemi centre: sleeps 5, 1 bedroom, 170 m², 4 stars.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Cabins in Posio",
-    "intro": "Cabins in Posio: 26 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Posio: 27 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
     "lines": [
       "Posion Marski, Posio, about 6 km from Posio village: sleeps 8, 2 bedrooms, 102 m², 4 stars.",
+      "Tykky Willa, Posio, about 5 km from Posio village: sleeps 4, 2 bedrooms, 74 m², 4 stars.",
       "Tykkytie Cottage, Posio, about 5 km from Posio village: sleeps 4, 1 bedroom, 46 m², 4 stars.",
       "Kuukkelin Kehto, Posio, about 6 km from Posio village: sleeps 6, 2 bedrooms, 74 m², 3 stars.",
       "Yläkiri, Posio, about 6 km from Posio village: sleeps 4, 2 bedrooms, 64 m², 3 stars.",

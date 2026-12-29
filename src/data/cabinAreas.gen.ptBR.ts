@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Cabanas em Ylläs",
-    "intro": "Cabanas em Ylläs: 231 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Ylläs: 228 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), a cerca de 2 km de Äkäslompolo: para 8 pessoas, 2 quartos, 127 m², 5 estrelas.",
       "Vanamoinen, Ylläsjärvi (Kolari), a cerca de 3 km de Ylläsjärvi: para 6 pessoas, 3 quartos, 120 m², 5 estrelas.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 8 pessoas, 2 quartos, 84 m², 4 estrelas.",
       "Aihki A, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 56 m², 4 estrelas.",
-      "Hako B, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 56 m², 4 estrelas.",
       "Taimi A, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 1 quarto, 34 m², 4 estrelas.",
       "Lomakoti Oiva, Rovaniemi, a cerca de 4 km do centro de Rovaniemi: para 9 pessoas, 4 quartos, 180 m², 3 estrelas.",
       "Rovahonka 13, Rovaniemi, a menos de 1 km do centro de Rovaniemi: para 6 pessoas, 2 quartos, 65 m², 3 estrelas.",
       "Villa Metso, Rovaniemi, a cerca de 2 km do centro de Rovaniemi: para 6 pessoas, 2 quartos, 68 m², 3 estrelas.",
       "Renkitupa, Rovaniemi, a cerca de 3 km do centro de Rovaniemi: para 4 pessoas, 32 m², 3 estrelas.",
+      "Villa Seven, Rovaniemi, a cerca de 2 km do centro de Rovaniemi: para 4 pessoas, 1 quarto, 65 m², 3 estrelas.",
       "Aihki B, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 56 m², 4 estrelas.",
       "Hako A, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 56 m², 4 estrelas.",
-      "Villa Seven, Rovaniemi, a cerca de 2 km do centro de Rovaniemi: para 4 pessoas, 1 quarto, 65 m², 3 estrelas.",
+      "Hako B, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 56 m², 4 estrelas.",
       "Honka A, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 56 m², 4 estrelas.",
       "Honka B, Rovaniemi, a cerca de 7 km do centro de Rovaniemi: para 4 pessoas, 56 m², 4 estrelas.",
       "Norvajärven Sointula, Rovaniemi, a cerca de 15 km do centro de Rovaniemi: para 5 pessoas, 1 quarto, 170 m², 4 estrelas.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Cabanas em Posio",
-    "intro": "Cabanas em Posio: 26 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
+    "intro": "Cabanas em Posio: 27 cabanas para alugar nos anúncios da Lomarengas. Para cada cabana, a distância até o vilarejo ou a estação de esqui mais próxima, a capacidade, os quartos, a área e a classificação por estrelas; preços semanais e semanas livres na Lomarengas.",
     "lines": [
       "Posion Marski, Posio, a cerca de 6 km do vilarejo de Posio: para 8 pessoas, 2 quartos, 102 m², 4 estrelas.",
+      "Tykky Willa, Posio, a cerca de 5 km do vilarejo de Posio: para 4 pessoas, 2 quartos, 74 m², 4 estrelas.",
       "Tykkytie Cottage, Posio, a cerca de 5 km do vilarejo de Posio: para 4 pessoas, 1 quarto, 46 m², 4 estrelas.",
       "Kuukkelin Kehto, Posio, a cerca de 6 km do vilarejo de Posio: para 6 pessoas, 2 quartos, 74 m², 3 estrelas.",
       "Yläkiri, Posio, a cerca de 6 km do vilarejo de Posio: para 4 pessoas, 2 quartos, 64 m², 3 estrelas.",

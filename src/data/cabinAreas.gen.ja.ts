@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "ユッラスのコテージ",
-    "intro": "ユッラスのコテージ：Lomarengasに掲載されている貸コテージ231軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "ユッラスのコテージ：Lomarengasに掲載されている貸コテージ228軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
       "Tuppuvaara、Äkäslompolo（Kolari）、アカスロンポロから約2 km：定員8名、寝室2室、127 m²、5つ星。",
       "Vanamoinen、Ylläsjärvi（Kolari）、ユッラスヤルヴィから約3 km：定員6名、寝室3室、120 m²、5つ星。",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A、Rovaniemi、ロヴァニエミ中心部から約7 km：定員8名、寝室2室、84 m²、4つ星。",
       "Aihki A、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
-      "Hako B、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Taimi A、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、寝室1室、34 m²、4つ星。",
       "Lomakoti Oiva、Rovaniemi、ロヴァニエミ中心部から約4 km：定員9名、寝室4室、180 m²、3つ星。",
       "Rovahonka 13、Rovaniemi、ロヴァニエミ中心部から1 km未満：定員6名、寝室2室、65 m²、3つ星。",
       "Villa Metso、Rovaniemi、ロヴァニエミ中心部から約2 km：定員6名、寝室2室、68 m²、3つ星。",
       "Renkitupa、Rovaniemi、ロヴァニエミ中心部から約3 km：定員4名、32 m²、3つ星。",
+      "Villa Seven、Rovaniemi、ロヴァニエミ中心部から約2 km：定員4名、寝室1室、65 m²、3つ星。",
       "Aihki B、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Hako A、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
-      "Villa Seven、Rovaniemi、ロヴァニエミ中心部から約2 km：定員4名、寝室1室、65 m²、3つ星。",
+      "Hako B、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Honka A、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Honka B、Rovaniemi、ロヴァニエミ中心部から約7 km：定員4名、56 m²、4つ星。",
       "Norvajärven Sointula、Rovaniemi、ロヴァニエミ中心部から約15 km：定員5名、寝室1室、170 m²、4つ星。",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "ポシオのコテージ",
-    "intro": "ポシオのコテージ：Lomarengasに掲載されている貸コテージ26軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
+    "intro": "ポシオのコテージ：Lomarengasに掲載されている貸コテージ27軒。各コテージについて、最寄りの村またはリゾートまでの距離、定員、寝室数、広さ、星評価を記載しています。週ごとの料金と空いている週はLomarengasでご確認ください。",
     "lines": [
       "Posion Marski、Posio、ポシオ村から約6 km：定員8名、寝室2室、102 m²、4つ星。",
+      "Tykky Willa、Posio、ポシオ村から約5 km：定員4名、寝室2室、74 m²、4つ星。",
       "Tykkytie Cottage、Posio、ポシオ村から約5 km：定員4名、寝室1室、46 m²、4つ星。",
       "Kuukkelin Kehto、Posio、ポシオ村から約6 km：定員6名、寝室2室、74 m²、3つ星。",
       "Yläkiri、Posio、ポシオ村から約6 km：定員4名、寝室2室、64 m²、3つ星。",

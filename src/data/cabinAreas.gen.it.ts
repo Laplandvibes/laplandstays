@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Chalet a Ylläs",
-    "intro": "Chalet a Ylläs: 231 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Ylläs: 228 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), a circa 2 km da Äkäslompolo: per 8 persone, 2 camere da letto, 127 m², 5 stelle.",
       "Vanamoinen, Ylläsjärvi (Kolari), a circa 3 km da Ylläsjärvi: per 6 persone, 3 camere da letto, 120 m², 5 stelle.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 8 persone, 2 camere da letto, 84 m², 4 stelle.",
       "Aihki A, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 56 m², 4 stelle.",
-      "Hako B, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 56 m², 4 stelle.",
       "Taimi A, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 1 camera da letto, 34 m², 4 stelle.",
       "Lomakoti Oiva, Rovaniemi, a circa 4 km dal centro di Rovaniemi: per 9 persone, 4 camere da letto, 180 m², 3 stelle.",
       "Rovahonka 13, Rovaniemi, a meno di 1 km dal centro di Rovaniemi: per 6 persone, 2 camere da letto, 65 m², 3 stelle.",
       "Villa Metso, Rovaniemi, a circa 2 km dal centro di Rovaniemi: per 6 persone, 2 camere da letto, 68 m², 3 stelle.",
       "Renkitupa, Rovaniemi, a circa 3 km dal centro di Rovaniemi: per 4 persone, 32 m², 3 stelle.",
+      "Villa Seven, Rovaniemi, a circa 2 km dal centro di Rovaniemi: per 4 persone, 1 camera da letto, 65 m², 3 stelle.",
       "Aihki B, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 56 m², 4 stelle.",
       "Hako A, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 56 m², 4 stelle.",
-      "Villa Seven, Rovaniemi, a circa 2 km dal centro di Rovaniemi: per 4 persone, 1 camera da letto, 65 m², 3 stelle.",
+      "Hako B, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 56 m², 4 stelle.",
       "Honka A, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 56 m², 4 stelle.",
       "Honka B, Rovaniemi, a circa 7 km dal centro di Rovaniemi: per 4 persone, 56 m², 4 stelle.",
       "Norvajärven Sointula, Rovaniemi, a circa 15 km dal centro di Rovaniemi: per 5 persone, 1 camera da letto, 170 m², 4 stelle.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Chalet a Posio",
-    "intro": "Chalet a Posio: 26 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
+    "intro": "Chalet a Posio: 27 chalet in affitto nell'offerta di Lomarengas. Per ogni chalet la distanza dal paese o dalla stazione sciistica più vicina, il numero di persone, le camere da letto, la superficie e le stelle; prezzi settimanali e settimane libere su Lomarengas.",
     "lines": [
       "Posion Marski, Posio, a circa 6 km dal paese di Posio: per 8 persone, 2 camere da letto, 102 m², 4 stelle.",
+      "Tykky Willa, Posio, a circa 5 km dal paese di Posio: per 4 persone, 2 camere da letto, 74 m², 4 stelle.",
       "Tykkytie Cottage, Posio, a circa 5 km dal paese di Posio: per 4 persone, 1 camera da letto, 46 m², 4 stelle.",
       "Kuukkelin Kehto, Posio, a circa 6 km dal paese di Posio: per 6 persone, 2 camere da letto, 74 m², 3 stelle.",
       "Yläkiri, Posio, a circa 6 km dal paese di Posio: per 4 persone, 2 camere da letto, 64 m², 3 stelle.",

@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "윌래스 코티지",
-    "intro": "윌래스 코티지: Lomarengas에 등록된 임대 코티지 231곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "윌래스 코티지: Lomarengas에 등록된 임대 코티지 228곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), 애캐슬롬폴로에서 약 2km: 최대 8명, 침실 2개, 127 m², 별 5개.",
       "Vanamoinen, Ylläsjärvi (Kolari), 윌래스야르비에서 약 3km: 최대 6명, 침실 3개, 120 m², 별 5개.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 8명, 침실 2개, 84 m², 별 4개.",
       "Aihki A, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
-      "Hako B, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Taimi A, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 침실 1개, 34 m², 별 4개.",
       "Lomakoti Oiva, Rovaniemi, 로바니에미 시내에서 약 4km: 최대 9명, 침실 4개, 180 m², 별 3개.",
       "Rovahonka 13, Rovaniemi, 로바니에미 시내에서 1km 이내: 최대 6명, 침실 2개, 65 m², 별 3개.",
       "Villa Metso, Rovaniemi, 로바니에미 시내에서 약 2km: 최대 6명, 침실 2개, 68 m², 별 3개.",
       "Renkitupa, Rovaniemi, 로바니에미 시내에서 약 3km: 최대 4명, 32 m², 별 3개.",
+      "Villa Seven, Rovaniemi, 로바니에미 시내에서 약 2km: 최대 4명, 침실 1개, 65 m², 별 3개.",
       "Aihki B, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Hako A, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
-      "Villa Seven, Rovaniemi, 로바니에미 시내에서 약 2km: 최대 4명, 침실 1개, 65 m², 별 3개.",
+      "Hako B, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Honka A, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Honka B, Rovaniemi, 로바니에미 시내에서 약 7km: 최대 4명, 56 m², 별 4개.",
       "Norvajärven Sointula, Rovaniemi, 로바니에미 시내에서 약 15km: 최대 5명, 침실 1개, 170 m², 별 4개.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "포시오 코티지",
-    "intro": "포시오 코티지: Lomarengas에 등록된 임대 코티지 26곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
+    "intro": "포시오 코티지: Lomarengas에 등록된 임대 코티지 27곳입니다. 코티지마다 가장 가까운 마을이나 리조트까지의 거리, 인원, 침실 수, 면적, 별 등급을 표시하며, 주당 요금과 예약 가능한 주는 Lomarengas에서 확인할 수 있습니다.",
     "lines": [
       "Posion Marski, Posio, 포시오 마을에서 약 6km: 최대 8명, 침실 2개, 102 m², 별 4개.",
+      "Tykky Willa, Posio, 포시오 마을에서 약 5km: 최대 4명, 침실 2개, 74 m², 별 4개.",
       "Tykkytie Cottage, Posio, 포시오 마을에서 약 5km: 최대 4명, 침실 1개, 46 m², 별 4개.",
       "Kuukkelin Kehto, Posio, 포시오 마을에서 약 6km: 최대 6명, 침실 2개, 74 m², 별 3개.",
       "Yläkiri, Posio, 포시오 마을에서 약 6km: 최대 4명, 침실 2개, 64 m², 별 3개.",

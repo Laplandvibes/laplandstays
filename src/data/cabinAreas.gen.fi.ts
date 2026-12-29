@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Ylläksen mökit",
-    "intro": "Ylläksen mökit: 231 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Ylläksen mökit: 228 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), noin 2 km Äkäslompolosta: 8 vierasta, 2 makuuhuonetta, 127 m², 5 tähteä.",
       "Vanamoinen, Ylläsjärvi (Kolari), noin 3 km Ylläsjärveltä: 6 vierasta, 3 makuuhuonetta, 120 m², 5 tähteä.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, noin 7 km Rovaniemen keskustasta: 8 vierasta, 2 makuuhuonetta, 84 m², 4 tähteä.",
       "Aihki A, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
-      "Hako B, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Taimi A, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 1 makuuhuone, 34 m², 4 tähteä.",
       "Lomakoti Oiva, Rovaniemi, noin 4 km Rovaniemen keskustasta: 9 vierasta, 4 makuuhuonetta, 180 m², 3 tähteä.",
       "Rovahonka 13, Rovaniemi, alle 1 km Rovaniemen keskustasta: 6 vierasta, 2 makuuhuonetta, 65 m², 3 tähteä.",
       "Villa Metso, Rovaniemi, noin 2 km Rovaniemen keskustasta: 6 vierasta, 2 makuuhuonetta, 68 m², 3 tähteä.",
       "Renkitupa, Rovaniemi, noin 3 km Rovaniemen keskustasta: 4 vierasta, 32 m², 3 tähteä.",
+      "Villa Seven, Rovaniemi, noin 2 km Rovaniemen keskustasta: 4 vierasta, 1 makuuhuone, 65 m², 3 tähteä.",
       "Aihki B, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Hako A, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
-      "Villa Seven, Rovaniemi, noin 2 km Rovaniemen keskustasta: 4 vierasta, 1 makuuhuone, 65 m², 3 tähteä.",
+      "Hako B, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Honka A, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Honka B, Rovaniemi, noin 7 km Rovaniemen keskustasta: 4 vierasta, 56 m², 4 tähteä.",
       "Norvajärven Sointula, Rovaniemi, noin 15 km Rovaniemen keskustasta: 5 vierasta, 1 makuuhuone, 170 m², 4 tähteä.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Posion mökit",
-    "intro": "Posion mökit: 26 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
+    "intro": "Posion mökit: 27 vuokramökkiä Lomarenkaan valikoimassa. Jokaisesta mökistä etäisyys lähimpään kylään tai keskukseen, henkilömäärä, makuuhuoneet, koko ja tähtiluokitus. Viikkohinnat ja vapaat viikot Lomarenkaalla.",
     "lines": [
       "Posion Marski, Posio, noin 6 km Posion keskustasta: 8 vierasta, 2 makuuhuonetta, 102 m², 4 tähteä.",
+      "Tykky Willa, Posio, noin 5 km Posion keskustasta: 4 vierasta, 2 makuuhuonetta, 74 m², 4 tähteä.",
       "Tykkytie Cottage, Posio, noin 5 km Posion keskustasta: 4 vierasta, 1 makuuhuone, 46 m², 4 tähteä.",
       "Kuukkelin Kehto, Posio, noin 6 km Posion keskustasta: 6 vierasta, 2 makuuhuonetta, 74 m², 3 tähteä.",
       "Yläkiri, Posio, noin 6 km Posion keskustasta: 4 vierasta, 2 makuuhuonetta, 64 m², 3 tähteä.",

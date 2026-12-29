@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "於拉斯木屋",
-    "intro": "於拉斯木屋：Lomarengas收錄231棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "於拉斯木屋：Lomarengas收錄228棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Tuppuvaara，Äkäslompolo（Kolari），距阿卡斯隆波洛約2公里：可住8人，2間臥室，127 m²，5星。",
       "Vanamoinen，Ylläsjärvi（Kolari），距於拉斯耶爾維約3公里：可住6人，3間臥室，120 m²，5星。",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A，Rovaniemi，距羅瓦涅米市中心約7公里：可住8人，2間臥室，84 m²，4星。",
       "Aihki A，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
-      "Hako B，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Taimi A，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，1間臥室，34 m²，4星。",
       "Lomakoti Oiva，Rovaniemi，距羅瓦涅米市中心約4公里：可住9人，4間臥室，180 m²，3星。",
       "Rovahonka 13，Rovaniemi，距羅瓦涅米市中心不到1公里：可住6人，2間臥室，65 m²，3星。",
       "Villa Metso，Rovaniemi，距羅瓦涅米市中心約2公里：可住6人，2間臥室，68 m²，3星。",
       "Renkitupa，Rovaniemi，距羅瓦涅米市中心約3公里：可住4人，32 m²，3星。",
+      "Villa Seven，Rovaniemi，距羅瓦涅米市中心約2公里：可住4人，1間臥室，65 m²，3星。",
       "Aihki B，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Hako A，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
-      "Villa Seven，Rovaniemi，距羅瓦涅米市中心約2公里：可住4人，1間臥室，65 m²，3星。",
+      "Hako B，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Honka A，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Honka B，Rovaniemi，距羅瓦涅米市中心約7公里：可住4人，56 m²，4星。",
       "Norvajärven Sointula，Rovaniemi，距羅瓦涅米市中心約15公里：可住5人，1間臥室，170 m²，4星。",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "波西奧木屋",
-    "intro": "波西奧木屋：Lomarengas收錄26棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
+    "intro": "波西奧木屋：Lomarengas收錄27棟出租木屋。每棟木屋都列出到最近村莊或度假區的距離、入住人數、臥室數、面積與星級；每週價格與可訂週次請見Lomarengas。",
     "lines": [
       "Posion Marski，Posio，距波西奧村約6公里：可住8人，2間臥室，102 m²，4星。",
+      "Tykky Willa，Posio，距波西奧村約5公里：可住4人，2間臥室，74 m²，4星。",
       "Tykkytie Cottage，Posio，距波西奧村約5公里：可住4人，1間臥室，46 m²，4星。",
       "Kuukkelin Kehto，Posio，距波西奧村約6公里：可住6人，2間臥室，74 m²，3星。",
       "Yläkiri，Posio，距波西奧村約6公里：可住4人，2間臥室，64 m²，3星。",

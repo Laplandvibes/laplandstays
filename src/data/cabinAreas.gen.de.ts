@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Ferienhäuser in Ylläs",
-    "intro": "Ferienhäuser in Ylläs: 231 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
+    "intro": "Ferienhäuser in Ylläs: 228 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), etwa 2 km von Äkäslompolo: 8 Personen, 2 Schlafzimmer, 127 m², 5 Sterne.",
       "Vanamoinen, Ylläsjärvi (Kolari), etwa 3 km von Ylläsjärvi: 6 Personen, 3 Schlafzimmer, 120 m², 5 Sterne.",
@@ -339,15 +339,15 @@ export const cabinAreas = {
     "lines": [
       "Petäjä A, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 8 Personen, 2 Schlafzimmer, 84 m², 4 Sterne.",
       "Aihki A, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 56 m², 4 Sterne.",
-      "Hako B, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 56 m², 4 Sterne.",
       "Taimi A, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 1 Schlafzimmer, 34 m², 4 Sterne.",
       "Lomakoti Oiva, Rovaniemi, etwa 4 km vom Zentrum Rovaniemis: 9 Personen, 4 Schlafzimmer, 180 m², 3 Sterne.",
       "Rovahonka 13, Rovaniemi, unter 1 km vom Zentrum Rovaniemis: 6 Personen, 2 Schlafzimmer, 65 m², 3 Sterne.",
       "Villa Metso, Rovaniemi, etwa 2 km vom Zentrum Rovaniemis: 6 Personen, 2 Schlafzimmer, 68 m², 3 Sterne.",
       "Renkitupa, Rovaniemi, etwa 3 km vom Zentrum Rovaniemis: 4 Personen, 32 m², 3 Sterne.",
+      "Villa Seven, Rovaniemi, etwa 2 km vom Zentrum Rovaniemis: 4 Personen, 1 Schlafzimmer, 65 m², 3 Sterne.",
       "Aihki B, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 56 m², 4 Sterne.",
       "Hako A, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 56 m², 4 Sterne.",
-      "Villa Seven, Rovaniemi, etwa 2 km vom Zentrum Rovaniemis: 4 Personen, 1 Schlafzimmer, 65 m², 3 Sterne.",
+      "Hako B, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 56 m², 4 Sterne.",
       "Honka A, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 56 m², 4 Sterne.",
       "Honka B, Rovaniemi, etwa 7 km vom Zentrum Rovaniemis: 4 Personen, 56 m², 4 Sterne.",
       "Norvajärven Sointula, Rovaniemi, etwa 15 km vom Zentrum Rovaniemis: 5 Personen, 1 Schlafzimmer, 170 m², 4 Sterne.",
@@ -644,9 +644,10 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Ferienhäuser in Posio",
-    "intro": "Ferienhäuser in Posio: 26 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
+    "intro": "Ferienhäuser in Posio: 27 Ferienhäuser im Lomarengas-Angebot. Entfernung zum nächsten Ort oder Skigebiet, Personenzahl, Schlafzimmer, Größe und Sterne für jedes Ferienhaus; Wochenpreise und freie Wochen bei Lomarengas.",
     "lines": [
       "Posion Marski, Posio, etwa 6 km vom Ort Posio: 8 Personen, 2 Schlafzimmer, 102 m², 4 Sterne.",
+      "Tykky Willa, Posio, etwa 5 km vom Ort Posio: 4 Personen, 2 Schlafzimmer, 74 m², 4 Sterne.",
       "Tykkytie Cottage, Posio, etwa 5 km vom Ort Posio: 4 Personen, 1 Schlafzimmer, 46 m², 4 Sterne.",
       "Kuukkelin Kehto, Posio, etwa 6 km vom Ort Posio: 6 Personen, 2 Schlafzimmer, 74 m², 3 Sterne.",
       "Yläkiri, Posio, etwa 6 km vom Ort Posio: 4 Personen, 2 Schlafzimmer, 64 m², 3 Sterne.",
