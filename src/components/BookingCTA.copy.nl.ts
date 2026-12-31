@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: 'De prijs voor uw data', body: 'U ziet altijd de prijs van de boekingsdienst voor de data die u kiest. We zetten hier geen prijzen neer die verouderen.' },
       { title: 'Voorwaarden vooraf', body: 'Veel accommodaties kunt u tot een bepaalde datum gratis annuleren. De boekingsdienst toont de voorwaarden voordat u betaalt.' },
       { title: 'Directe bevestiging', body: 'U boekt rechtstreeks bij onze partner Trip.com en krijgt de bevestiging zodra de betaling is verwerkt.' },
-      { title: 'Vraag het voor u boekt', body: 'Twijfelt u welke accommodatie bij u past? Mail naar info@laplandvibes.com. We antwoorden meestal dezelfde dag.' },
+      { title: 'Vraag het voor u boekt', body: 'Twijfelt u welke accommodatie bij u past? Mail naar info@laplandvibes.com. We antwoorden per e-mail.' },
     ],
     seasonAnchors: [
       { label: 'Glazen iglo\'s', value: 'Boek op tijd', sub: 'Kakslauttanen, Levin Iglut' },

@@ -26,7 +26,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Virheet korjataan",
-        "body": "Kun jokin on väärin, korjaamme sen ja päivitämme sivun alalaitaan kuukauden, jolloin tiedot on tarkistettu. Jos huomaat virheen, kirjoita osoitteeseen info@laplandvibes.com. Vastaamme yleensä samana päivänä."
+        "body": "Kun jokin on väärin, korjaamme sen ja päivitämme sivun alalaitaan kuukauden, jolloin tiedot on tarkistettu. Jos huomaat virheen, kirjoita osoitteeseen info@laplandvibes.com. Vastaamme sähköpostilla."
       }
     ],
     "sourcesEyebrow": "Mistä tiedot tulevat",
@@ -72,12 +72,12 @@ const copy: PageCopy = {
     "reviewerH2": "LaplandStaysin takana",
     "reviewerRole": "Toimittaja ja ylläpitäjä · LaPeso Oy",
     "reviewerBody1": "Vesa Pesola on LaPeso Oy:n perustaja ja vastaa LaplandStaysin ja muiden LaplandVibes-verkoston sivustojen sisällöstä. Kysymykset, kumppanuudet ja korjaukset voi lähettää osoitteeseen",
-    "reviewerBody2": "vastaamme yleensä samana päivänä.",
+    "reviewerBody2": "vastaamme sähköpostilla.",
     "corrEyebrow": "Jos jokin on väärin",
     "corrH2": "Näin korjaamme virheet",
     "corrP1": "Matkailutieto muuttuu. Hinnat nousevat ja laskevat, paikkoja suljetaan ja lentoreittejä lopetetaan. Kun jokin tieto ei enää pidä paikkaansa, haluamme kuulla siitä, ennen kuin se pilaa kenenkään matkan.",
     "corrP2Pre": "Lähetä sivun osoite ja virheellinen kohta sähköpostilla osoitteeseen ",
-    "corrP2Mid": ". Korjaamme väärän hinnan samana päivänä ja muut virheet 1–3 päivässä.",
+    "corrP2Mid": ". Korjaamme virheet, kun huomaamme ne tai saamme niistä tiedon.",
     "corrP3": "Jokaisen sivun alalaidassa lukee kuukausi, jolloin tiedot on viimeksi tarkistettu.",
     "readOnH2": "Lue lisää",
     "readOnLead": "Muut sivut, joilla kerrotaan, miten toimimme.",

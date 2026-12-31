@@ -24,7 +24,7 @@ const copy: PageCopy = {
       {
         "title": "聯絡我們",
         "bodyPre": "更正、合作與媒體詢問請寄至",
-        "emailNote": "我們通常當天回覆。"
+        "emailNote": "我們會以電子郵件回覆。"
       },
       {
         "title": "我們的做法",

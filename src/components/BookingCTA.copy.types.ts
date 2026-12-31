@@ -23,7 +23,7 @@ export const en = {
       { title: 'The price for your dates', body: 'You always see the price from the booking service for the dates you pick. We do not print rates here that go out of date.' },
       { title: 'Cancellation terms up front', body: 'Many places let you cancel for free until a set date. The booking service shows the terms before you pay.' },
       { title: 'Instant confirmation', body: 'You book directly with our partner Sembo or Trip.com and get your confirmation as soon as the payment goes through.' },
-      { title: 'Ask before you book', body: 'Not sure which place suits you? Write to info@laplandvibes.com. We usually reply the same day.' },
+      { title: 'Ask before you book', body: 'Not sure which place suits you? Write to info@laplandvibes.com. We reply by email.' },
     ],
     seasonAnchors: [
       { label: 'Glass igloos', value: 'Book early', sub: 'Kakslauttanen, Levin Iglut' },

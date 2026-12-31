@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: 'Le prix pour vos dates', body: "Vous voyez toujours le prix du service de réservation pour les dates choisies. Nous n'affichons pas ici de tarifs vite périmés." },
       { title: "Conditions d'annulation visibles", body: "Dans beaucoup d'établissements, l'annulation est gratuite jusqu'à une date limite. Le service de réservation affiche les conditions avant le paiement." },
       { title: 'Confirmation immédiate', body: 'Vous réservez directement chez notre partenaire Trip.com et recevez la confirmation dès que le paiement est validé.' },
-      { title: 'Posez vos questions avant', body: 'Vous hésitez entre plusieurs hébergements ? Écrivez à info@laplandvibes.com. Nous répondons généralement le jour même.' },
+      { title: 'Posez vos questions avant', body: 'Vous hésitez entre plusieurs hébergements ? Écrivez à info@laplandvibes.com. Nous répondons par e-mail.' },
     ],
     seasonAnchors: [
       { label: 'Igloos de verre', value: 'Réservez tôt', sub: 'Kakslauttanen, Levin Iglut' },

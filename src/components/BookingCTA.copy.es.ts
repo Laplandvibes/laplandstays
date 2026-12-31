@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: 'El precio para sus fechas', body: 'Siempre ve el precio del servicio de reservas para las fechas que elige. Aquí no publicamos precios que se quedan anticuados.' },
       { title: 'Condiciones de cancelación claras', body: 'En muchos alojamientos puede cancelar gratis hasta una fecha límite. El servicio de reservas muestra las condiciones antes del pago.' },
       { title: 'Confirmación instantánea', body: 'Reserva directamente con nuestro socio Trip.com y recibe la confirmación en cuanto se procesa el pago.' },
-      { title: 'Pregunte antes de reservar', body: '¿No sabe qué alojamiento le conviene? Escriba a info@laplandvibes.com. Solemos responder el mismo día.' },
+      { title: 'Pregunte antes de reservar', body: '¿No sabe qué alojamiento le conviene? Escriba a info@laplandvibes.com. Respondemos por correo electrónico.' },
     ],
     seasonAnchors: [
       { label: 'Iglús de cristal', value: 'Reserve pronto', sub: 'Kakslauttanen, Levin Iglut' },

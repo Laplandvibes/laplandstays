@@ -26,7 +26,7 @@ const copy: PageCopy = {
       },
       {
         "title": "誤りは訂正します",
-        "body": "誤りがあれば訂正し、ページ下部の最終確認月を更新します。お気づきの点はinfo@laplandvibes.comまでお知らせください。通常は当日中にお返事します。"
+        "body": "誤りがあれば訂正し、ページ下部の最終確認月を更新します。お気づきの点はinfo@laplandvibes.comまでお知らせください。メールでお返事します。"
       }
     ],
     "sourcesEyebrow": "情報の出どころ",
@@ -72,12 +72,12 @@ const copy: PageCopy = {
     "reviewerH2": "LaplandStaysを運営する人",
     "reviewerRole": "編集者兼運営者（LaPeso Oy）",
     "reviewerBody1": "Vesa PesolaはLaPeso Oyの創業者で、LaplandStaysとLaplandVibesネットワークの各サイトの内容に責任を負っています。ご質問、提携、訂正のご連絡はこちらへ。",
-    "reviewerBody2": "通常は当日中にお返事します。",
+    "reviewerBody2": "メールでお返事します。",
     "corrEyebrow": "誤りがあった場合",
     "corrH2": "訂正のプロセス",
     "corrP1": "旅行の情報は変わります。料金は動き、宿は閉業し、航空路線もなくなります。内容が事実と違ってきたときは、どなたかの旅に影響が出る前に教えていただけると助かります。",
     "corrP2Pre": "ページのアドレスと誤っている箇所を、メールでお送りください。宛先は",
-    "corrP2Mid": "です。料金の誤りは当日中に、その他の誤りは1〜3日以内に訂正します。",
+    "corrP2Mid": "です。誤りに気づいたとき、またはお知らせをいただいたときに訂正します。",
     "corrP3": "各ページの下部に、最後に確認した月を記載しています。",
     "readOnH2": "あわせて読む",
     "readOnLead": "運営方針に関するほかのページです。",

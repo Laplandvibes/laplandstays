@@ -24,7 +24,7 @@ const copy: PageCopy = {
       {
         "title": "Come contattarci",
         "bodyPre": "Invii correzioni, proposte di collaborazione e richieste della stampa a",
-        "emailNote": "di norma rispondiamo in giornata."
+        "emailNote": "rispondiamo via e-mail."
       },
       {
         "title": "Come lavoriamo",

@@ -26,7 +26,7 @@ const copy: PageCopy = {
       },
       {
         "title": "오류는 바로잡습니다",
-        "body": "잘못된 내용이 있으면 고치고, 페이지 하단의 최종 확인 월을 갱신합니다. 오류를 발견하시면 info@laplandvibes.com으로 알려 주세요. 보통 당일에 답변드립니다."
+        "body": "잘못된 내용이 있으면 고치고, 페이지 하단의 최종 확인 월을 갱신합니다. 오류를 발견하시면 info@laplandvibes.com으로 알려 주세요. 이메일로 답변드립니다."
       }
     ],
     "sourcesEyebrow": "정보의 출처",
@@ -72,12 +72,12 @@ const copy: PageCopy = {
     "reviewerH2": "LaplandStays를 만드는 사람",
     "reviewerRole": "편집자 겸 발행인, LaPeso Oy",
     "reviewerBody1": "Vesa Pesola는 LaPeso Oy의 창업자로, LaplandStays와 LaplandVibes 네트워크 사이트의 내용을 책임지고 있습니다. 질문, 제휴, 정정 요청은 이메일로 보내 주세요.",
-    "reviewerBody2": "보통 당일에 답변드립니다.",
+    "reviewerBody2": "이메일로 답변드립니다.",
     "corrEyebrow": "잘못된 부분이 있을 때",
     "corrH2": "정정 절차",
     "corrP1": "여행 정보는 바뀝니다. 요금이 달라지고, 숙소가 문을 닫고, 항공 노선이 없어집니다. 내용이 더 이상 맞지 않을 때, 누군가의 여행을 망치기 전에 알려 주시면 고맙겠습니다.",
     "corrP2Pre": "페이지 주소와 잘못된 부분을 이메일로 보내 주세요. 주소는 ",
-    "corrP2Mid": "입니다. 잘못된 요금은 당일에, 다른 오류는 1–3일 안에 고칩니다.",
+    "corrP2Mid": "입니다. 오류를 발견하거나 제보를 받으면 고칩니다.",
     "corrP3": "각 페이지 하단에 마지막으로 확인한 달이 표시됩니다.",
     "readOnH2": "더 읽어보기",
     "readOnLead": "운영 방식을 설명하는 다른 페이지입니다.",

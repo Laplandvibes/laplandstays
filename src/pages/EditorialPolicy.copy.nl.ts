@@ -26,7 +26,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Fouten worden hersteld",
-        "body": "Als er iets niet klopt, passen we het aan en werken we onder aan de pagina de maand van de laatste controle bij. Ziet u een fout, schrijf dan naar info@laplandvibes.com. We antwoorden meestal dezelfde dag."
+        "body": "Als er iets niet klopt, passen we het aan en werken we onder aan de pagina de maand van de laatste controle bij. Ziet u een fout, schrijf dan naar info@laplandvibes.com. We antwoorden per e-mail."
       }
     ],
     "sourcesEyebrow": "Waar de informatie vandaan komt",
@@ -72,12 +72,12 @@ const copy: PageCopy = {
     "reviewerH2": "Achter LaplandStays",
     "reviewerRole": "Redacteur en uitgever, LaPeso Oy",
     "reviewerBody1": "Vesa Pesola is oprichter van LaPeso Oy en verantwoordelijk voor de inhoud van LaplandStays en de andere sites van het LaplandVibes-netwerk. Stuur vragen, samenwerkingsvoorstellen en correcties naar",
-    "reviewerBody2": "we antwoorden meestal dezelfde dag.",
+    "reviewerBody2": "we antwoorden per e-mail.",
     "corrEyebrow": "Als iets niet klopt",
     "corrH2": "Correctieproces",
     "corrP1": "Reisinformatie verandert. Prijzen stijgen en dalen, plekken sluiten en vliegroutes stoppen. Als iets hier niet meer klopt, horen we het graag voordat het iemands reis bederft.",
     "corrP2Pre": "Mail het adres van de pagina en de regel die niet klopt naar ",
-    "corrP2Mid": ". Een verkeerde prijs passen we dezelfde dag aan, andere fouten binnen 1–3 dagen.",
+    "corrP2Mid": ". We verbeteren fouten als we ze opmerken of erover horen.",
     "corrP3": "Onder aan elke pagina staat de maand van de laatste controle.",
     "readOnH2": "Verder lezen",
     "readOnLead": "Andere pagina's over hoe we werken.",

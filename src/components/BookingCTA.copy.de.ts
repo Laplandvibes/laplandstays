@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: 'Der Preis für Ihre Daten', body: 'Sie sehen immer den Preis des Buchungsdienstes für Ihre gewählten Daten. Wir nennen hier keine Preise, die schnell veralten.' },
       { title: 'Stornobedingungen vorab', body: 'Viele Häuser lassen sich bis zu einem Stichtag kostenlos stornieren. Der Buchungsdienst zeigt die Bedingungen vor der Zahlung.' },
       { title: 'Sofortige Bestätigung', body: 'Sie buchen direkt bei unserem Partner Sembo und erhalten die Bestätigung, sobald die Zahlung durch ist.' },
-      { title: 'Fragen Sie vor der Buchung', body: 'Nicht sicher, welche Unterkunft zu Ihnen passt? Schreiben Sie an info@laplandvibes.com. Wir antworten meist am selben Tag.' },
+      { title: 'Fragen Sie vor der Buchung', body: 'Nicht sicher, welche Unterkunft zu Ihnen passt? Schreiben Sie an info@laplandvibes.com. Wir antworten per E-Mail.' },
     ],
     seasonAnchors: [
       { label: 'Glasiglus', value: 'Früh buchen', sub: 'Kakslauttanen, Levin Iglut' },

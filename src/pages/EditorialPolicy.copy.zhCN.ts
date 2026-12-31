@@ -26,7 +26,7 @@ const copy: PageCopy = {
       },
       {
         "title": "有錯就更正",
-        "body": "內容有誤時，我們會更正，並更新頁面底部的最近查核月份。若您發現錯誤，請來信info@laplandvibes.com，我們通常當天回覆。"
+        "body": "內容有誤時，我們會更正，並更新頁面底部的最近查核月份。若您發現錯誤，請來信info@laplandvibes.com，我們會以電子郵件回覆。"
       }
     ],
     "sourcesEyebrow": "資料來源",
@@ -72,12 +72,12 @@ const copy: PageCopy = {
     "reviewerH2": "LaplandStays背後",
     "reviewerRole": "編輯兼發行人，LaPeso Oy",
     "reviewerBody1": "Vesa Pesola是LaPeso Oy的創辦人，負責LaplandStays與LaplandVibes網路其他網站的內容。提問、合作與更正請寄至",
-    "reviewerBody2": "我們通常當天回覆。",
+    "reviewerBody2": "我們會以電子郵件回覆。",
     "corrEyebrow": "若發現錯誤",
     "corrH2": "更正流程",
     "corrP1": "旅遊資訊會變動。價格起伏、住宿歇業、航線停飛都可能發生。當內容不再正確時，我們希望在它影響任何人的旅程之前就得知。",
     "corrP2Pre": "請將頁面網址與有誤的內容寄至",
-    "corrP2Mid": "。價格錯誤當天更正，其他錯誤在1–3天內更正。",
+    "corrP2Mid": "。我們發現錯誤或收到通知時，就會更正。",
     "corrP3": "每個頁面底部都標示最近一次查核的月份。",
     "readOnH2": "繼續閱讀",
     "readOnLead": "其他說明我們做法的頁面。",

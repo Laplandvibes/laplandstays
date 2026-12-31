@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: 'Priset för dina datum', body: 'Du ser alltid bokningstjänstens pris för de datum du väljer. Vi skriver inga priser här som blir gamla.' },
       { title: 'Avbokningsvillkor i förväg', body: 'Många boenden kan avbokas gratis fram till ett visst datum. Bokningstjänsten visar villkoren innan du betalar.' },
       { title: 'Omedelbar bekräftelse', body: 'Du bokar direkt hos vår partner Sembo och får bekräftelsen så snart betalningen har gått igenom.' },
-      { title: 'Fråga innan du bokar', body: 'Osäker på vilket boende som passar dig? Mejla info@laplandvibes.com. Vi svarar oftast samma dag.' },
+      { title: 'Fråga innan du bokar', body: 'Osäker på vilket boende som passar dig? Mejla info@laplandvibes.com. Vi svarar via mejl.' },
     ],
     seasonAnchors: [
       { label: 'Glasigloor', value: 'Boka tidigt', sub: 'Kakslauttanen, Levin Iglut' },

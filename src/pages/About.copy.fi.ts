@@ -24,7 +24,7 @@ const copy: PageCopy = {
       {
         "title": "Näin tavoitat meidät",
         "bodyPre": "Korjaukset, kumppanuudet ja median kysymykset voi lähettää osoitteeseen",
-        "emailNote": "ja vastaamme yleensä samana päivänä."
+        "emailNote": "ja vastaamme sähköpostilla."
       },
       {
         "title": "Näin toimimme",

@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: 'Hinta omille päivillesi', body: 'Näet hinnan aina varauspalvelusta valitsemillesi päiville. Emme kirjoita tänne hintoja, jotka vanhenevat.' },
       { title: 'Peruutusehdot näkyvissä', body: 'Monessa kohteessa voi peruuttaa maksutta määräpäivään asti. Ehdot näkyvät varauspalvelussa ennen maksua.' },
       { title: 'Välitön vahvistus', body: 'Varaat suoraan kumppanimme Sembon kautta ja saat vahvistuksen heti, kun maksu on mennyt läpi.' },
-      { title: 'Kysy ennen varausta', body: 'Etkö ole varma, mikä paikka sopii sinulle? Kirjoita osoitteeseen info@laplandvibes.com. Vastaamme yleensä samana päivänä.' },
+      { title: 'Kysy ennen varausta', body: 'Etkö ole varma, mikä paikka sopii sinulle? Kirjoita osoitteeseen info@laplandvibes.com. Vastaamme sähköpostilla.' },
     ],
     seasonAnchors: [
       { label: 'Lasi-iglut', value: 'Varaa ajoissa', sub: 'Kakslauttanen, Levin Iglut' },

@@ -24,7 +24,7 @@ const copy: PageCopy = {
       {
         "title": "연락 방법",
         "bodyPre": "정정 요청, 제휴 문의, 취재 문의는 이메일로 보내 주세요.",
-        "emailNote": "보통 당일에 답변드립니다."
+        "emailNote": "이메일로 답변드립니다."
       },
       {
         "title": "운영 원칙",

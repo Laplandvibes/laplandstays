@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: '선택한 날짜의 요금', body: '요금은 언제나 예약 서비스에서 선택한 날짜 기준으로 확인할 수 있습니다. 금세 바뀌는 요금은 여기에 싣지 않습니다.' },
       { title: '취소 조건을 미리 확인', body: '정해진 날짜까지 무료로 취소할 수 있는 숙소가 많습니다. 조건은 결제 전에 예약 서비스에 표시됩니다.' },
       { title: '즉시 확정', body: '제휴사 Trip.com에서 직접 예약하고, 결제가 끝나면 바로 확인서를 받습니다.' },
-      { title: '예약 전에 물어보세요', body: '어떤 숙소가 맞을지 고민되시면 info@laplandvibes.com으로 메일을 보내 주세요. 보통 당일에 답변드립니다.' },
+      { title: '예약 전에 물어보세요', body: '어떤 숙소가 맞을지 고민되시면 info@laplandvibes.com으로 메일을 보내 주세요. 이메일로 답변드립니다.' },
     ],
     seasonAnchors: [
       { label: '글래스 이글루', value: '일찍 예약', sub: 'Kakslauttanen, Levin Iglut' },

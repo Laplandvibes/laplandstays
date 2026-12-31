@@ -24,7 +24,7 @@ const copy: PageCopy = {
       {
         "title": "Så når du oss",
         "bodyPre": "Skicka rättelser, partnerfrågor och pressfrågor till",
-        "emailNote": "och vi svarar oftast samma dag."
+        "emailNote": "och vi svarar via mejl."
       },
       {
         "title": "Så arbetar vi",

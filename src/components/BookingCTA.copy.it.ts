@@ -12,7 +12,7 @@ const copy: Copy = {
       { title: 'Il prezzo per le sue date', body: 'Vede sempre il prezzo del servizio di prenotazione per le date scelte. Qui non pubblichiamo tariffe che invecchiano.' },
       { title: 'Condizioni di cancellazione chiare', body: 'In molte strutture può cancellare gratis fino a una data limite. Il servizio di prenotazione mostra le condizioni prima del pagamento.' },
       { title: 'Conferma immediata', body: 'Prenota direttamente dal nostro partner Trip.com e riceve la conferma appena il pagamento va a buon fine.' },
-      { title: 'Chieda prima di prenotare', body: 'Non sa quale alloggio fa per lei? Scriva a info@laplandvibes.com. Di norma rispondiamo in giornata.' },
+      { title: 'Chieda prima di prenotare', body: 'Non sa quale alloggio fa per lei? Scriva a info@laplandvibes.com. Rispondiamo via e-mail.' },
     ],
     seasonAnchors: [
       { label: 'Igloo di vetro', value: 'Prenoti presto', sub: 'Kakslauttanen, Levin Iglut' },

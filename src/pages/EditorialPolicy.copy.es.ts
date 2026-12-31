@@ -26,7 +26,7 @@ const copy: PageCopy = {
       },
       {
         "title": "Los errores se corrigen",
-        "body": "Cuando algo está mal, lo corregimos y actualizamos el mes de la última revisión al pie de la página. Si ve un error, escriba a info@laplandvibes.com. Solemos responder el mismo día."
+        "body": "Cuando algo está mal, lo corregimos y actualizamos el mes de la última revisión al pie de la página. Si ve un error, escriba a info@laplandvibes.com. Respondemos por correo electrónico."
       }
     ],
     "sourcesEyebrow": "De dónde salen los datos",
@@ -72,12 +72,12 @@ const copy: PageCopy = {
     "reviewerH2": "Detrás de LaplandStays",
     "reviewerRole": "Redactor y editor, LaPeso Oy",
     "reviewerBody1": "Vesa Pesola es fundador de LaPeso Oy y responsable del contenido de LaplandStays y de los demás sitios de la red LaplandVibes. Envíe preguntas, propuestas de colaboración y correcciones a",
-    "reviewerBody2": "solemos responder el mismo día.",
+    "reviewerBody2": "respondemos por correo electrónico.",
     "corrEyebrow": "Si algo está mal",
     "corrH2": "Proceso de corrección",
     "corrP1": "La información de viaje cambia. Los precios suben y bajan, hay sitios que cierran y rutas aéreas que desaparecen. Cuando algo deja de ser cierto, queremos saberlo antes de que le estropee el viaje a alguien.",
     "corrP2Pre": "Envíe la dirección de la página y la línea equivocada a ",
-    "corrP2Mid": ". Un precio erróneo lo corregimos el mismo día y los demás errores en 1–3 días.",
+    "corrP2Mid": ". Corregimos los errores cuando los detectamos o nos avisan.",
     "corrP3": "Al pie de cada página figura el mes de la última revisión.",
     "readOnH2": "Siga leyendo",
     "readOnLead": "Otras páginas sobre cómo trabajamos.",

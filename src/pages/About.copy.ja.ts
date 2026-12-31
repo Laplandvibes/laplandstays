@@ -24,7 +24,7 @@ const copy: PageCopy = {
       {
         "title": "お問い合わせ",
         "bodyPre": "訂正、提携、取材のご連絡はこちらへ。",
-        "emailNote": "通常は当日中にお返事します。"
+        "emailNote": "メールでお返事します。"
       },
       {
         "title": "運営の考え方",
