@@ -31,7 +31,7 @@ const copy: ChromeCopy = {
   editorial: {
     pickLabel: 'Escolha da redação',
     pickReason: 'A melhor avaliação do Google desta página',
-    ratingLine: 'Google {r} · {n} avaliações',
+    ratingCount: '{n} avaliações no Google',
     ratingAria: 'Abrir as avaliações do Google em uma nova aba',
     verifiedOn: 'Verificado em {d}',
   },

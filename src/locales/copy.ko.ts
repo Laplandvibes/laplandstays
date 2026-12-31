@@ -31,7 +31,7 @@ const copy: ChromeCopy = {
   editorial: {
     pickLabel: '편집부 선정',
     pickReason: '이 페이지에서 가장 높은 Google 평점',
-    ratingLine: 'Google {r} · 리뷰 {n}개',
+    ratingCount: 'Google 리뷰 {n}개',
     ratingAria: '새 탭에서 Google 리뷰 열기',
     verifiedOn: '{d} 기준',
   },

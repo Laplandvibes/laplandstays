@@ -31,7 +31,7 @@ const copy: ChromeCopy = {
   editorial: {
     pickLabel: 'Redaktionens val',
     pickReason: 'Sidans högsta Google-betyg',
-    ratingLine: 'Google {r} · {n} omdömen',
+    ratingCount: '{n} Google-omdömen',
     ratingAria: 'Öppna Google-omdömena i en ny flik',
     verifiedOn: 'Kontrollerat {d}',
   },

@@ -51,7 +51,7 @@ export type ChromeCopy = {
    * reader can check against the cards next to it.
    *
    * HONESTY CONTRACT for the strings below. The rating is GOOGLE'S verdict,
-   * not ours: `ratingLine` must name Google and must not be reworded into a
+   * not ours: `ratingCount` must name Google and must not be reworded into a
    * first-person recommendation ("our score", "we rate"). The data is a gitted
    * snapshot from `scripts/sync-stays.mjs`, not a live feed, so `verifiedOn`
    * must never be reworded into anything implying real time ("live", "updated
@@ -72,7 +72,7 @@ export type ChromeCopy = {
      * pre-formatted for the locale by `Intl` (fi/sv "4,6" and "2 543"; en
      * "4.6", "2,543"). Must attribute the number to Google.
      */
-    ratingLine: string
+    ratingCount: string
     /** Accessible name for the rating link (it opens Google's review list). */
     ratingAria: string
     /** Snapshot date marker. `{d}` = locale-formatted date. Never "live". */

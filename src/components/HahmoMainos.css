@@ -116,6 +116,9 @@
     aspect-ratio: auto;
     background: #9CC5DB;
   }
+  /* Teksti on kuvan päällä: pienet tekstit tummempina, kontrasti vähintään 7:1. */
+  .hahmo-ad-teksti { color: #0F172A; }
+  .hahmo-ad-huom { color: #0F172A; }
   .hahmo-ad-kuva { position: absolute; inset: 0; z-index: 0; }
   .hahmo-ad-kuva img { width: 100%; height: 100%; object-fit: cover; object-position: right center; }
   .hahmo-ad-sisus {

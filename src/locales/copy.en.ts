@@ -31,7 +31,7 @@ const copy: ChromeCopy = {
   editorial: {
     pickLabel: 'Editor\'s pick',
     pickReason: 'Highest Google rating on this page',
-    ratingLine: 'Google {r} · {n} reviews',
+    ratingCount: '{n} reviews on Google',
     ratingAria: 'Open the Google reviews in a new tab',
     verifiedOn: 'Checked {d}',
   },

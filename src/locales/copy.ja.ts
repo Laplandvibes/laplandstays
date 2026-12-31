@@ -31,7 +31,7 @@ const copy: ChromeCopy = {
   editorial: {
     pickLabel: '編集部のおすすめ',
     pickReason: 'このページで最も高いGoogle評価',
-    ratingLine: 'Google {r}・口コミ{n}件',
+    ratingCount: 'Googleの口コミ{n}件',
     ratingAria: 'Googleの口コミを新しいタブで開く',
     verifiedOn: '{d}時点',
   },

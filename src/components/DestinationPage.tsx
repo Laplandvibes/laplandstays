@@ -473,17 +473,21 @@ export default function DestinationPage(p: DestinationPageProps) {
     // and for names that do not identify a single business — those simply show no rating.
     const prop = propertyForQuery(a.propertyQuery ?? a.name)
     const isPick = editorsPick !== null && prop === editorsPick
-    // The rating is its own link to Google's review list, so it sits beside the booking link (an <a> cannot nest). It renders on EVERY
+    // The rating is its own link to Google's review list, so it sits beside the booking link (an <a> cannot nest), right under the name. The booking link covers the whole row. It renders on EVERY
     // rated row, not only the winner: "highest rated on this page" is checkable only if the reader sees the numbers it beat.
     return (
       <li key={a.name} className={a.href ? 'st-hotelli st-hotelli--kaikki' : 'st-hotelli'}>
         <a href={finalHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', a.sid, finalHref)}>
-          {isPick && <EditorsPickChip label={chrome.editorial.pickLabel} reason={chrome.editorial.pickReason} note={pickNote && pilkuin(pickNote, lang)} />}
           <b>{a.name}</b>
-          {a.note && <span>{nb(a.note)}</span>}
           <Nuoli suunta="ulos" />
         </a>
         <GoogleRatingRow property={prop} />
+        {(isPick || a.note) && (
+          <div className="st-hotelli-lisa">
+            {isPick && <EditorsPickChip label={chrome.editorial.pickLabel} reason={chrome.editorial.pickReason} note={pickNote && pilkuin(pickNote, lang)} />}
+            {a.note && <p>{nb(a.note)}</p>}
+          </div>
+        )}
       </li>
     )
   }

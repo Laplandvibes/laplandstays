@@ -34,7 +34,7 @@ import {
 } from '../data/properties'
 import { useCopy } from '../locales/copy'
 import { useLang } from '../i18n/useLang'
-import { erotinOsat } from '../shared/Erotin'
+import Arvosana from './Arvosana'
 import { pilkuin } from './osat/apu'
 
 export default function GoogleRatingRow({
@@ -54,26 +54,18 @@ export default function GoogleRatingRow({
   const e = copy.editorial
   const ratingText = formatRating(rating, lang)
   const countText = formatReviewCount(reviewCount, lang)
-  const line = e.ratingLine.replace('{r}', ratingText).replace('{n}', countText)
+  const maara = e.ratingCount.replace('{n}', countText)
   const verified = lastVerified
     ? verifiedText(e.verifiedOn, lastVerified, lang)
     : null
 
-  // "Google 4,6 (1 234 arvostelua)": suluissa, koska pilkku sekoittuisi desimaalipilkkuun.
-  const [arvosana, maara] = erotinOsat(line)
-  const rivi = !maara ? arvosana : lang === 'ja' || lang === 'zh-CN' ? `${arvosana}（${maara}）` : `${arvosana} (${maara})`
-
   return (
-    <a
+    <Arvosana
+      arvo={ratingText}
+      maara={maara}
       href={googleReviewsUrl(googlePlaceId)}
-      target="_blank"
-      rel="nofollow noopener"
-      title={verified ? pilkuin(`${rivi} · ${verified}`, lang) : rivi}
-      data-google-rating={ratingText}
-      className="st-arvio"
-    >
-      {rivi}
-      <span className="sr-only">{` (${e.ratingAria}${verified ? `, ${verified}` : ''})`}</span>
-    </a>
+      title={verified ? pilkuin(`${ratingText} · ${maara} · ${verified}`, lang) : `${ratingText}, ${maara}`}
+      lisa={<span className="sr-only">{` (${e.ratingAria}${verified ? `, ${verified}` : ''})`}</span>}
+    />
   )
 }

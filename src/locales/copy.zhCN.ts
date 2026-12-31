@@ -31,7 +31,7 @@ const copy: ChromeCopy = {
   editorial: {
     pickLabel: '編輯推薦',
     pickReason: '本頁最高的 Google 評分',
-    ratingLine: 'Google {r} · {n} 則評價',
+    ratingCount: '{n} 則 Google 評價',
     ratingAria: '在新分頁中開啟 Google 評價',
     verifiedOn: '{d} 確認',
   },

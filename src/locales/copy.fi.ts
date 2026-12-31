@@ -31,7 +31,7 @@ const copy: ChromeCopy = {
   editorial: {
     pickLabel: 'Toimituksen valinta',
     pickReason: 'Sivun paras Google-arvio',
-    ratingLine: 'Google {r} · {n} arvostelua',
+    ratingCount: '{n} arvostelua Googlessa',
     ratingAria: 'Avaa Google-arvostelut uudessa välilehdessä',
     verifiedOn: 'Tarkistettu {d}',
   },
