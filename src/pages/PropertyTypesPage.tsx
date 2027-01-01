@@ -10,6 +10,7 @@ import ReviewedBy from '../components/ReviewedBy'
 import { REVIEWED_DATE } from '../lib/reviewDates'
 import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
 import GoogleRatingRow from '../components/GoogleRatingRow'
+import { useArviot } from '../data/arviot'
 import { propertyForQuery } from '../data/properties'
 import { bookingForQuery } from '../data/propertyBooking'
 import { HOTEL_SEARCH_FOR, buildAffiliateUrl, propertyLodgingLink, type StayDates } from '../lib/affiliate'
@@ -78,7 +79,7 @@ function AnchorRow({ name, propertyQuery, sid, dates }: Anchor & { dates: StayDa
   const href = booking
     ? propertyLodgingLink(booking, sid, lang, dates)
     : buildAffiliateUrl({ partner: 'hotels', sid, destination: propertyQuery, lang, query: { checkin: dates.checkin, checkout: dates.checkout, adults: dates.adults } })
-  const prop = propertyForQuery(propertyQuery)
+  const prop = propertyForQuery(propertyQuery, useArviot())
   return (
     <li className="st-hotelli">
       <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', sid, href)}><b>{name}</b><Nuoli suunta="ulos" /></a>

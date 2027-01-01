@@ -11,7 +11,8 @@ import EditorsPickChip from './EditorsPickChip'
 import GoogleRatingRow from './GoogleRatingRow'
 import { KuvanTekija } from './KuvienTekijat'
 import { DESTINATION_PLACEMENT, FEATURED_PARTNERS } from '../data/adSlots'
-import { propertyForQuery, bestGoogleRated, editorialPickNote } from '../data/properties'
+import { useArviot } from '../data/arviot'
+import { PROPERTIES, propertyForQuery, bestGoogleRated, editorialPickNote } from '../data/properties'
 import { bookingForQuery } from '../data/propertyBooking'
 import { kohdekuva, YLAKUVAT, ylakuvaKortissa, type Korttikuva, type YlakuvaTunnus } from '../data/kuvat'
 import { useCopy as useChrome } from '../locales/copy'
@@ -302,6 +303,7 @@ const luvunMuoto = (arvo: string, lang: Lang) => {
 
 export default function DestinationPage(p: DestinationPageProps) {
   const lang = useLang()
+  const tuoreet = useArviot()
   const to = useLocalePath()
   // /cabins/<area> inventory pages: every site language since 19.10.2026 (fi/en/de 16.9.2026, Inari 17.10.).
   const cabinPageHref = CABIN_PAGE_LABEL[lang] && CABIN_PAGE_AREA[p.slug] ? to(`/cabins/${CABIN_PAGE_AREA[p.slug]}`) : null
@@ -385,10 +387,14 @@ export default function DestinationPage(p: DestinationPageProps) {
    * accommodation"); `propertyForQuery` returns null for those, and
    * `bestGoogleRated` drops them.
    */
-  const editorsPick = bestGoogleRated(
+  const paras = (registry: typeof PROPERTIES) => bestGoogleRated(
     [...(b.anchorGroups ?? []).flatMap((g) => g.items), ...(b.anchorProperties ?? [])]
-      .map((a) => propertyForQuery(a.propertyQuery ?? a.name)),
+      .map((a) => propertyForQuery(a.propertyQuery ?? a.name, registry)),
   )
+  // Jos viikkotieto vaihtaisi sivun parhaan, merkki siirtyisi kortista toiseen kesken latauksen. Silloin sivu pitää tiedoston luvut, ja
+  // seuraava rakennus tuo uudet luvut ja uuden parhaan yhtä aikaa.
+  const arviot = paras(tuoreet)?.name === paras(PROPERTIES)?.name ? tuoreet : PROPERTIES
+  const editorsPick = paras(arviot)
   const pickNote = editorialPickNote(chrome.editorial, editorsPick, lang)
 
   const breadcrumbJsonLd = {
@@ -471,7 +477,7 @@ export default function DestinationPage(p: DestinationPageProps) {
       }))
     // Registry lookup by the affiliate search string the card already carries. `null` for city-search rows ("All Levi accommodation")
     // and for names that do not identify a single business — those simply show no rating.
-    const prop = propertyForQuery(a.propertyQuery ?? a.name)
+    const prop = propertyForQuery(a.propertyQuery ?? a.name, arviot)
     const isPick = editorsPick !== null && prop === editorsPick
     // The rating is its own link to Google's review list, so it sits beside the booking link (an <a> cannot nest), right under the name. The booking link covers the whole row. It renders on EVERY
     // rated row, not only the winner: "highest rated on this page" is checkable only if the reader sees the numbers it beat.
@@ -495,7 +501,7 @@ export default function DestinationPage(p: DestinationPageProps) {
   const anchors = (() => {
     const list = b.anchorProperties ?? []
     if (!editorsPick) return list
-    const i = list.findIndex((x) => propertyForQuery(x.propertyQuery ?? x.name) === editorsPick)
+    const i = list.findIndex((x) => propertyForQuery(x.propertyQuery ?? x.name, arviot) === editorsPick)
     return i > 0 ? [list[i], ...list.slice(0, i), ...list.slice(i + 1)] : list
   })()
   const hasAnchors = (b.anchorGroups?.length ?? 0) > 0 || anchors.length > 0

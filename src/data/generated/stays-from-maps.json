@@ -41,14 +41,14 @@
     "auroraVillage": {
       "matchedName": "Aurora Village Oy",
       "rating": 4.7,
-      "reviewCount": 618,
+      "reviewCount": 641,
       "googlePlaceId": "ChIJsbpp5uwVzUUR1pY9vNLR6hg",
       "address": "Aurorakuja 38, 99800 Inari",
       "location": {
         "latitude": 68.6502455,
         "longitude": 27.5088315
       },
-      "lastVerified": "2026-10-06"
+      "lastVerified": "2026-12-28"
     },
     "novaSkyland": {
       "matchedName": "Nova Skyland Hotel",
@@ -149,14 +149,14 @@
     "apukka": {
       "matchedName": "Apukka Resort - Glass Igloos Hotel - Husky & Reindeer Farm and Tours",
       "rating": 4.5,
-      "reviewCount": 998,
+      "reviewCount": 1079,
       "googlePlaceId": "ChIJ-Ws49TJQK0QRW8j3RfJI-O0",
       "address": "Tutkijantie 28, 96900 Rovaniemi",
       "location": {
         "latitude": 66.5783616,
         "longitude": 26.015399499999997
       },
-      "lastVerified": "2026-10-06"
+      "lastVerified": "2026-12-28"
     },
     "laplandHotelsOunasvaara": {
       "matchedName": "Lapland Hotels Ounasvaara Chalets",

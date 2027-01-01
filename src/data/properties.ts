@@ -256,11 +256,11 @@ const KEY_BY_QUERY: Map<string, PropertyKey> = (() => {
  * affiliate search string it already carries. Returns `null` for anything not
  * in the registry — a city search ("All Levi accommodation"), a category, or a
  * property whose query was edited — and every caller must then render no
- * rating at all.
+ * rating at all. `registry` comes from `useArviot()` (data/arviot.ts): the weekly Google numbers.
  */
-export function propertyForQuery(query: string | undefined | null): (Property & GoogleReview) | null {
+export function propertyForQuery(query: string | undefined | null, registry: typeof PROPERTIES): (Property & GoogleReview) | null {
   const key = keyForQuery(query);
-  return key ? PROPERTIES[key] : null;
+  return key ? registry[key] : null;
 }
 
 /**
