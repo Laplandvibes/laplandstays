@@ -53,7 +53,7 @@ You can also take the night train from Helsinki to Kolari, about an hour from Le
     href: CARS_FOR('en').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Pickup at Kittilä Airport (KTT)',
-    blurb: '15 min to Levi village · winter tyres included',
+    blurb: '15 min to Levi village',
   },
   dayPlan: [
     { day: '01', title: 'Arrival and a first run', body: 'Your flight lands at Kittilä in the afternoon, and the bus takes you to the village. Rent your gear at Zero Point and ski one easy slope before the evening.' },
@@ -117,7 +117,7 @@ Helsingistä voi tulla myös yöjunalla Kolariin, josta on tunnin matka Leville.
     href: CARS_FOR('fi').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Nouto Kittilän lentokentältä (KTT)',
-    blurb: '15 min Levin kylään · talvirenkaat valmiina',
+    blurb: '15 min Levin kylään',
   },
   dayPlan: [
     { day: '01', title: 'Saapuminen ja ensimmäinen lasku', body: 'Lento laskeutuu Kittilään iltapäivällä, ja kylään pääsee bussilla. Vuokraa varusteet Zero Pointista ja laske yksi helppo rinne ennen iltaa.' },
@@ -183,7 +183,7 @@ Sie können auch den Nachtzug von Helsinki nach Kolari nehmen. Von dort ist es e
     href: CARS_FOR('de').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Abholung am Flughafen Kittilä (KTT)',
-    blurb: '15 min bis ins Dorf Levi · Winterreifen inklusive',
+    blurb: '15 min bis ins Dorf Levi',
   },
   dayPlan: [
     { day: '01', title: 'Ankunft und erste Abfahrt', body: 'Ihr Flug landet am Nachmittag in Kittilä, und der Bus bringt Sie ins Dorf. Leihen Sie sich bei Zero Point Ausrüstung und fahren Sie vor dem Abend noch eine leichte Piste.' },
@@ -249,7 +249,7 @@ const ko: DestinationBody = {
     href: CARS_FOR('ko').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: '키틸래 공항(KTT)에서 차량 수령',
-    blurb: '레비 마을까지 15분 · 겨울용 타이어 포함',
+    blurb: '레비 마을까지 15분',
   },
   dayPlan: [
     { day: '01', title: '도착과 첫 활강', body: '항공편은 오후에 키틸래에 도착하고, 마을까지는 버스로 갑니다. Zero Point에서 장비를 빌려 저녁이 되기 전에 쉬운 슬로프를 한 번 타 보세요.' },
@@ -315,7 +315,7 @@ Vous pouvez aussi prendre le train de nuit d'Helsinki à Kolari, à environ une 
     href: CARS_FOR('fr').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Prise en charge à l\'aéroport de Kittilä (KTT)',
-    blurb: '15 min jusqu\'au village de Levi · pneus hiver compris',
+    blurb: '15 min jusqu\'au village de Levi',
   },
   dayPlan: [
     { day: '01', title: 'Arrivée et première descente', body: "Votre avion atterrit à Kittilä l'après-midi et le bus vous emmène au village. Louez votre matériel chez Zero Point et descendez une piste facile avant le soir." },
@@ -381,7 +381,7 @@ Da Helsinki si può prendere anche il treno notturno per Kolari, a circa un'ora 
     href: CARS_FOR('it').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Ritiro all\'aeroporto di Kittilä (KTT)',
-    blurb: '15 min fino al paese di Levi · pneumatici invernali inclusi',
+    blurb: '15 min fino al paese di Levi',
   },
   dayPlan: [
     { day: '01', title: 'Arrivo e prima discesa', body: "Il volo atterra a Kittilä nel pomeriggio, e in paese si arriva con il bus. Noleggi l'attrezzatura allo Zero Point e faccia una pista facile prima di sera." },
@@ -447,7 +447,7 @@ U kunt ook de nachttrein van Helsinki naar Kolari nemen, ongeveer een uur van Le
     href: CARS_FOR('nl').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Ophalen op luchthaven Kittilä (KTT)',
-    blurb: '15 min naar het dorp Levi · winterbanden inbegrepen',
+    blurb: '15 min naar het dorp Levi',
   },
   dayPlan: [
     { day: '01', title: 'Aankomst en een eerste afdaling', body: "Uw vlucht landt 's middags in Kittilä, en de bus brengt u naar het dorp. Huur uw materiaal bij Zero Point en ski voor de avond nog één makkelijke piste." },
@@ -513,7 +513,7 @@ const ja: DestinationBody = {
     href: CARS_FOR('ja').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'キッティラ空港（KTT）で受け取り',
-    blurb: 'レヴィ村まで15分 · 冬タイヤ付き',
+    blurb: 'レヴィ村まで15分',
   },
   dayPlan: [
     { day: '01', title: '到着と最初の一本', body: '午後の便でキッティラに着き、バスで村へ向かいます。Zero Pointで用具を借り、夕方までにやさしいコースを一本滑りましょう。' },
@@ -579,7 +579,7 @@ También puede tomar el tren nocturno de Helsinki a Kolari, a cerca de una hora 
     href: CARS_FOR('es').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Recogida en el aeropuerto de Kittilä (KTT)',
-    blurb: '15 min al pueblo de Levi · neumáticos de invierno incluidos',
+    blurb: '15 min al pueblo de Levi',
   },
   dayPlan: [
     { day: '01', title: 'Llegada y primera bajada', body: 'Su vuelo aterriza en Kittilä por la tarde y el autobús le lleva al pueblo. Alquile el material en Zero Point y baje una pista fácil antes de la noche.' },
@@ -645,7 +645,7 @@ Outra opção é o trem noturno de Helsinque até Kolari, a cerca de uma hora de
     href: CARS_FOR('pt-BR').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Retirada no Aeroporto de Kittilä (KTT)',
-    blurb: '15 min até a vila de Levi · pneus de inverno incluídos',
+    blurb: '15 min até a vila de Levi',
   },
   dayPlan: [
     { day: '01', title: 'Chegada e primeira descida', body: 'Seu voo pousa em Kittilä à tarde, e o ônibus leva você até a vila. Alugue o equipamento na Zero Point e desça uma pista fácil antes da noite.' },
@@ -711,7 +711,7 @@ const zhCN: DestinationBody = {
     href: CARS_FOR('zh-CN').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: '基蒂萊機場(KTT)取車',
-    blurb: '距萊維村15分鐘 · 含冬季輪胎',
+    blurb: '距萊維村15分鐘',
   },
   dayPlan: [
     { day: '01', title: '抵達與第一趟滑雪', body: '飛機下午降落在基蒂萊，再搭巴士到村裡。在Zero Point租好裝備，傍晚前先滑一條簡單的雪道。' },
@@ -777,7 +777,7 @@ Du kan också ta nattåget från Helsingfors till Kolari, ungefär en timme frå
     href: CARS_FOR('sv').fromKittila,
     sid: 'destination_levi_cars_ktt',
     airport: 'Upphämtning på Kittilä flygplats (KTT)',
-    blurb: '15 min till Levi by · vinterdäck ingår',
+    blurb: '15 min till Levi by',
   },
   dayPlan: [
     { day: '01', title: 'Ankomst och första åket', body: 'Flyget landar i Kittilä på eftermiddagen, och bussen tar dig till byn. Hyr utrustning på Zero Point och åk en lätt backe före kvällen.' },
