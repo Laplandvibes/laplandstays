@@ -16,7 +16,7 @@ const nl: IceHotelsCopy = {
   seo: {
     title: 'IJshotels in Fins Lapland. Overnachten in de sneeuw',
     description:
-      'IJshotels en sneeuwhotels in Fins Lapland. SnowVillage bij Ylläs en sneeuwiglo’s bij Pyhä, wat er bij de nacht hoort en wat u overdag kunt bezoeken.',
+      'IJshotels en sneeuwhotels in Fins Lapland, zoals SnowVillage bij Ylläs en sneeuwiglo’s bij Pyhä. Wat er bij de nacht hoort en wat u overdag kunt bezoeken.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'IJshotels in Fins Lapland',
@@ -24,13 +24,13 @@ const nl: IceHotelsCopy = {
   adBadge: 'Bevat advertentielinks',
   h1: 'IJshotels in Fins Lapland',
   lead:
-    'In de winter van 2026–27 zijn er in Fins Lapland twee plekken waar u in een kamer van sneeuw kunt slapen. Dat zijn SnowVillage bij Ylläs en de sneeuwiglo’s van Lucky Ranch bij Pyhä. Het bekendste ijshotel, het ICEHOTEL, staat in Zweden. Op deze pagina leest u wat er bij elke overnachting hoort en welke plekken u kunt bezoeken zonder er te slapen.',
+    'In de winter van 2026–27 kunt u in Fins Lapland in een kamer van sneeuw slapen, bijvoorbeeld in SnowVillage bij Ylläs en in de sneeuwiglo’s van Lucky Ranch bij Pyhä. Het bekendste ijshotel, het ICEHOTEL, staat in Zweden. Op deze pagina leest u wat er bij elke overnachting hoort en welke plekken u kunt bezoeken zonder er te slapen.',
   heroAlt: "Een gebouw van sneeuw met een boogvormige ingang in SnowVillage in Lainio, bij Ylläs, onder een blauwe lucht",
 
   staysEyebrow: 'Sneeuwhotels in Lapland',
   staysH2: 'Waar u in de sneeuw kunt slapen',
   staysIntro:
-    'Beide worden elke winter opnieuw gebouwd, dus de kamers, de thema’s en de openingsdata verschillen van jaar tot jaar. Hieronder leest u wat elke plek op de eigen website over het komende seizoen vermeldt.',
+    'Hier zijn twee plekken in Fins Lapland. Beide worden elke winter opnieuw gebouwd, dus de kamers, de thema’s en de openingsdata verschillen van jaar tot jaar. Hieronder leest u wat elke plek op de eigen website over het komende seizoen vermeldt.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, bij Ylläs',

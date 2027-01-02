@@ -15,7 +15,7 @@ const en: IceHotelsCopy = {
   seo: {
     title: 'Ice Hotels in Finnish Lapland. Where to Sleep in the Snow',
     description:
-      'Where to sleep in the snow in Finnish Lapland. SnowVillage near Ylläs and snow igloos near Pyhä, what a night includes, and snow and ice you can visit by day.',
+      'Places to sleep in the snow in Finnish Lapland, such as SnowVillage near Ylläs and snow igloos near Pyhä. What a night includes and what you can visit by day.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'Ice hotels in Finnish Lapland',
@@ -23,13 +23,13 @@ const en: IceHotelsCopy = {
   adBadge: 'Contains affiliate links',
   h1: 'Ice Hotels in Finnish Lapland',
   lead:
-    'In winter 2026–27 there are two places in Finnish Lapland where you can sleep in a room built of snow. They are SnowVillage near Ylläs and the snow igloos of Lucky Ranch near Pyhä. The best-known ice hotel, ICEHOTEL, is in Sweden. This page explains what each night includes and which places you can visit without staying the night.',
+    'In winter 2026–27 you can sleep in a room built of snow at places such as SnowVillage near Ylläs and the snow igloos of Lucky Ranch near Pyhä. The best-known ice hotel, ICEHOTEL, is in Sweden. This page explains what each night includes and which places you can visit without staying the night.',
   heroAlt: "A snow building with an arched doorway at SnowVillage in Lainio, near Ylläs, under a blue sky",
 
   staysEyebrow: 'Snow hotels in Lapland',
   staysH2: 'Where you can sleep in the snow',
   staysIntro:
-    'Both are rebuilt every winter, so the rooms, themes and dates change from year to year. Below is what each place says on its own website about the coming season.',
+    'Here are two places in Finnish Lapland. Both are rebuilt every winter, so the rooms, themes and dates change from year to year. Below is what each place says on its own website about the coming season.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, near Ylläs',

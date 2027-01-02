@@ -17,7 +17,7 @@ const zhCN: IceHotelsCopy = {
   seo: {
     title: '芬蘭冰旅館，拉普蘭哪裡能在雪屋過夜',
     description:
-      '芬蘭拉普蘭的冰雪飯店，包括於拉斯附近的SnowVillage和皮哈附近的雪屋，說明一晚包含哪些內容，另附白天就能參觀的地方。',
+      '芬蘭拉普蘭的冰雪飯店，例如於拉斯附近的SnowVillage和皮哈附近的雪屋，說明一晚包含哪些內容，另附白天就能參觀的地方。',
   },
   breadcrumbHome: '首頁',
   breadcrumbPage: '芬蘭拉普蘭冰雪飯店',
@@ -25,13 +25,13 @@ const zhCN: IceHotelsCopy = {
   adBadge: '包含聯盟連結',
   h1: '芬蘭冰旅館',
   lead:
-    '2026–27年冬季，芬蘭拉普蘭有兩個地方能讓您睡在用雪砌成的房間裡。分別是於拉斯附近的SnowVillage，以及皮哈附近Lucky Ranch的雪屋。名氣最大的冰旅館ICEHOTEL在瑞典。本頁說明每個地方的住宿包含哪些內容，以及不過夜也能參觀的地點。',
+    '2026–27年冬季，您可以在芬蘭拉普蘭睡在用雪砌成的房間裡，例如於拉斯附近的SnowVillage，以及皮哈附近Lucky Ranch的雪屋。名氣最大的冰旅館ICEHOTEL在瑞典。本頁說明每個地方的住宿包含哪些內容，以及不過夜也能參觀的地點。',
   heroAlt: "於拉斯附近Lainio的SnowVillage，有拱形入口的雪造建築與藍天",
 
   staysEyebrow: '拉普蘭雪飯店',
   staysH2: '可以在雪屋過夜的地方',
   staysIntro:
-    '這兩處每年冬天都會重建，所以房間、主題和日期年年不同。以下是各家官網針對即將到來的這一季所做的說明。',
+    '以下介紹芬蘭拉普蘭的兩個地方。這兩處每年冬天都會重建，所以房間、主題和日期年年不同。以下是各家官網針對即將到來的這一季所做的說明。',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: '基蒂萊的Lainio，於拉斯附近',

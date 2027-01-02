@@ -21,7 +21,7 @@ const fr: IceHotelsCopy = {
   seo: {
     title: 'Hôtel de glace en Laponie finlandaise. Dormir dans la neige',
     description:
-      'Hôtels de glace en Laponie finlandaise. SnowVillage près d’Ylläs, igloos de neige près de Pyhä, ce que comprend la nuit et visites à la journée.',
+      'Hôtels de glace en Laponie finlandaise, par exemple SnowVillage près d’Ylläs et des igloos de neige près de Pyhä. Ce que comprend la nuit, visites de jour.',
   },
   breadcrumbHome: 'Accueil',
   breadcrumbPage: 'Hôtels de glace en Laponie finlandaise',
@@ -29,13 +29,13 @@ const fr: IceHotelsCopy = {
   adBadge: 'Contient des liens d’affiliation',
   h1: 'Hôtel de glace en Laponie finlandaise',
   lead:
-    'Pendant l’hiver 2026–27, deux lieux de Laponie finlandaise vous permettent de dormir dans une chambre construite en neige. Ce sont SnowVillage près d’Ylläs et les igloos de neige de Lucky Ranch près de Pyhä. L’hôtel de glace le plus connu, ICEHOTEL, se trouve en Suède. Cette page explique ce que comprend chaque nuit et quels lieux se visitent sans y dormir.',
+    'Pendant l’hiver 2026–27, vous pouvez dormir dans une chambre construite en neige en Laponie finlandaise, par exemple à SnowVillage près d’Ylläs et dans les igloos de neige de Lucky Ranch près de Pyhä. L’hôtel de glace le plus connu, ICEHOTEL, se trouve en Suède. Cette page explique ce que comprend chaque nuit et quels lieux se visitent sans y dormir.',
   heroAlt: "Un bâtiment de neige à l’entrée voûtée au SnowVillage de Lainio, près d’Ylläs, sous un ciel bleu",
 
   staysEyebrow: 'Hôtels de neige en Laponie',
   staysH2: 'Où dormir dans la neige',
   staysIntro:
-    'Tous deux sont reconstruits chaque hiver, si bien que les chambres, les thèmes et les dates changent d’une année à l’autre. Ce qui suit reprend ce que chaque lieu annonce sur son propre site pour la saison à venir.',
+    'Voici deux lieux de Laponie finlandaise. Tous deux sont reconstruits chaque hiver, si bien que les chambres, les thèmes et les dates changent d’une année à l’autre. Ce qui suit reprend ce que chaque lieu annonce sur son propre site pour la saison à venir.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, près d’Ylläs',

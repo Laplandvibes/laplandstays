@@ -16,7 +16,7 @@ const ptBR: IceHotelsCopy = {
   seo: {
     title: 'Hotel de gelo na Finlândia. Onde dormir na neve da Lapônia',
     description:
-      'Hotéis de gelo na Lapônia finlandesa. SnowVillage perto de Ylläs, iglus de neve perto de Pyhä, o que a noite inclui e visitas de um dia.',
+      'Hotéis de gelo na Lapônia finlandesa, como o SnowVillage perto de Ylläs e iglus de neve perto de Pyhä. O que a noite inclui e visitas de um dia.',
   },
   breadcrumbHome: 'Início',
   breadcrumbPage: 'Hotéis de gelo na Lapônia finlandesa',
@@ -24,13 +24,13 @@ const ptBR: IceHotelsCopy = {
   adBadge: 'Contém links de afiliados',
   h1: 'Hotel de gelo na Finlândia',
   lead:
-    'No inverno de 2026–27, há dois lugares na Lapônia finlandesa onde você pode dormir num quarto feito de neve. São o SnowVillage, perto de Ylläs, e os iglus de neve do Lucky Ranch, perto de Pyhä. O hotel de gelo mais conhecido, o ICEHOTEL, fica na Suécia. Esta página explica o que cada noite inclui e quais lugares você pode visitar sem dormir lá.',
+    'No inverno de 2026–27, você pode dormir num quarto feito de neve na Lapônia finlandesa, por exemplo no SnowVillage, perto de Ylläs, e nos iglus de neve do Lucky Ranch, perto de Pyhä. O hotel de gelo mais conhecido, o ICEHOTEL, fica na Suécia. Esta página explica o que cada noite inclui e quais lugares você pode visitar sem dormir lá.',
   heroAlt: "Uma construção de neve com entrada em arco no SnowVillage, em Lainio, perto de Ylläs, sob um céu azul",
 
   staysEyebrow: 'Hotéis de neve na Lapônia',
   staysH2: 'Onde dá para dormir na neve',
   staysIntro:
-    'Os dois são reconstruídos todo inverno, então os quartos, os temas e as datas mudam de um ano para outro. Abaixo está o que cada lugar informa no próprio site sobre a próxima temporada.',
+    'Aqui estão dois lugares na Lapônia finlandesa. Os dois são reconstruídos todo inverno, então os quartos, os temas e as datas mudam de um ano para outro. Abaixo está o que cada lugar informa no próprio site sobre a próxima temporada.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, perto de Ylläs',

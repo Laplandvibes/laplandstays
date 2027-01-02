@@ -18,7 +18,7 @@ const sv: IceHotelsCopy = {
   seo: {
     title: 'Ishotell i Finland. Här kan du sova i snö i Lappland',
     description:
-      'Här sover du i snö i finska Lappland. SnowVillage nära Ylläs och snöigloor vid Pyhä, vad som ingår i natten och vad du kan besöka på dagen.',
+      'Sov i snö i finska Lappland, till exempel på SnowVillage nära Ylläs och i snöigloor vid Pyhä. Vad som ingår i natten och vad du kan besöka på dagen.',
   },
   breadcrumbHome: 'Hem',
   breadcrumbPage: 'Ishotell i finska Lappland',
@@ -26,13 +26,13 @@ const sv: IceHotelsCopy = {
   adBadge: 'Innehåller reklamlänkar',
   h1: 'Ishotell i Finland',
   lead:
-    'Vintern 2026–27 finns det två ställen i finska Lappland där du kan sova i ett rum byggt av snö. Det är SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL, ligger i Sverige. Här ser du vad som ingår i en natt på varje ställe och vilka du kan besöka utan att övernatta.',
+    'Vintern 2026–27 kan du sova i ett rum byggt av snö i finska Lappland, till exempel på SnowVillage nära Ylläs och i Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL, ligger i Sverige. Här ser du vad som ingår i en natt på varje ställe och vilka du kan besöka utan att övernatta.',
   heroAlt: "En byggnad av snö med välvd dörröppning i SnowVillage i Lainio nära Ylläs, under en blå himmel",
 
   staysEyebrow: 'Snöhotell i Lappland',
   staysH2: 'Här kan du sova i snö',
   staysIntro:
-    'Båda byggs upp på nytt varje vinter, så rum, teman och datum ändras från år till år. Här nedan följer vad varje ställe skriver på sin egen webbplats om den kommande säsongen.',
+    'Här är två ställen i finska Lappland. Båda byggs upp på nytt varje vinter, så rum, teman och datum ändras från år till år. Här nedan följer vad varje ställe skriver på sin egen webbplats om den kommande säsongen.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, nära Ylläs',

@@ -12,7 +12,7 @@ const fi: IceHotelsCopy = {
   seo: {
     title: 'Jäähotellit Lapissa. Missä voi nukkua lumessa',
     description:
-      'Missä Lapissa voi nukkua lumessa? Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähellä. Kemin Lumilinnassa lumihotellia ei ole.',
+      'Missä Lapissa voi nukkua lumessa? Esimerkiksi Lainion SnowVillagessa ja Lucky Ranchin lumi-igluissa Pyhän lähellä. Kemin Lumilinnassa lumihotellia ei ole.',
   },
   breadcrumbHome: 'Etusivu',
   breadcrumbPage: 'Jää- ja lumihotellit Lapissa',
@@ -20,13 +20,13 @@ const fi: IceHotelsCopy = {
   adBadge: 'Sisältää kumppanilinkkejä',
   h1: 'Jäähotellit Lapissa',
   lead:
-    'Talvella 2026–27 Suomen Lapissa voi nukkua lumesta rakennetussa huoneessa kahdessa paikassa, Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
+    'Talvella 2026–27 lumesta rakennetussa huoneessa voi nukkua esimerkiksi Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
   heroAlt: "Lumesta tehty rakennus ja kaareva oviaukko Lainion SnowVillagessa Ylläksen lähellä, yllä sininen taivas",
 
   staysEyebrow: 'Lumihotellit Lapissa',
   staysH2: 'Voiko lumessa nukkua?',
   staysIntro:
-    'Voi, talvella 2026–27 kahdessa paikassa Suomen Lapissa. Molemmat rakennetaan joka talvi uudelleen, joten huoneet, teemat ja päivät vaihtuvat vuosittain. Kokosimme alle, mitä kohteet kertovat tulevasta kaudesta omilla sivuillaan.',
+    'Voi. Tässä on kaksi paikkaa Suomen Lapissa. Molemmat rakennetaan joka talvi uudelleen, joten huoneet, teemat ja päivät vaihtuvat vuosittain. Kokosimme alle, mitä kohteet kertovat tulevasta kaudesta omilla sivuillaan.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, Ylläksen lähellä',

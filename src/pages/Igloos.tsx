@@ -302,7 +302,7 @@ export default function Igloos() {
           </div>
           {/* Lumihotelleille oma sivu 22.10.2026 (tehtävä C): missä voi nukkua lumessa tänä talvena. */}
           <p className="st-tarina mt-5">
-            Haluatko nukkua lumessa? Tämän talven paikat löydät sivulta{' '}
+            Haluatko nukkua lumessa? Paikkoja löydät sivulta{' '}
             <Link to="/fi/ice-hotels" className="st-linkki">jää- ja lumihotellit Lapissa</Link>.
           </p>
         </Osio>
