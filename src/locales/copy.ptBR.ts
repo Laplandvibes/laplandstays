@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Hospedagem na Lapônia · Finlândia',
     h1: 'Hospedagem na Lapônia',
-    lead: 'Um iglu de vidro para ver a aurora boreal do travesseiro, uma cabana de troncos com sauna própria e o lago na porta, ou um bom hotel no vilarejo.',
-    leadSummer: 'Uma cabana à beira do lago com sauna própria e o sol da meia-noite na janela, um lodge à margem de um rio ou um bom hotel no vilarejo.',
+    lead: 'Hotéis, iglus de vidro e cabanas em uma só busca. Veja preços e quartos livres para as suas datas.',
     disclosure: 'Esta página contém links publicitários.',
     alt: "Iglus com teto de vidro na neve profunda entre pinheiros, Wilderness Hotel Muotka, perto de Saariselkä",
     altSummer: 'Uma casinha vermelha numa encosta verde à beira do lago em Inari, numa noite de junho, com o lago calmo e o céu claro à esquerda',

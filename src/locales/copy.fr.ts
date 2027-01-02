@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Hébergement en Laponie · Finlande',
     h1: 'Logements en Laponie',
-    lead: "Igloo de verre avec vue sur l'aurore depuis l'oreiller, chalet en rondins avec sauna privé au bord du lac, ou véritable hôtel au village.",
-    leadSummer: "Un chalet au bord du lac avec son propre sauna et le soleil de minuit à la fenêtre, un lodge au bord d'une rivière ou un véritable hôtel au village.",
+    lead: 'Hôtels, igloos de verre et chalets en une seule recherche. Vous voyez les prix et les chambres libres à vos dates.',
     disclosure: "Cette page contient des liens publicitaires.",
     alt: "Igloos à toit de verre dans la neige profonde parmi les pins, Wilderness Hotel Muotka, près de Saariselkä",
     altSummer: 'Une maisonnette rouge sur une rive verte à Inari, par une nuit de juin, avec le lac calme et un ciel clair à gauche',

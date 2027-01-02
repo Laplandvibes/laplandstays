@@ -76,6 +76,15 @@
 @media (min-width: 640px) { .st-mokit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { .st-mokit { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 1440px) { .st-mokit--lista { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* ── Etusivun hotellit ja iglut: hinnan napit aina kortin alareunassa, kaksi palvelua vierekkäin ── */
+.st-hotelliruutu .ev-kortti-teksti { gap: 5px; }
+.st-hotelliruutu h3 { font-size: 20px; line-height: 1.2; letter-spacing: -.016em; color: #002F6C; overflow-wrap: anywhere; }
+.st-hotelliruutu .st-hotelliruutu-paikka { font-size: 14.5px; font-weight: 700; line-height: 1.3; color: #BE185D; }
+.st-hinnat { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 7px 10px; width: 100%; margin-top: auto; padding-top: 12px; }
+.st-hinnat > span { grid-column: 1 / -1; font-size: 14.5px; font-weight: 600; line-height: 1.35; color: #334155; }
+.st-hinnat > span ~ .ev-nappi { grid-row: 2; }
+.st-hinnat .ev-nappi { min-height: 48px; padding: 10px 14px; white-space: normal; text-align: center; text-wrap: balance; }
+@media (min-width: 1024px) { .st-hotelliruutu h3 { font-size: 22px; } }
 .st-mokki .ev-kortti-kuva { aspect-ratio: 4 / 3; }
 .st-mokki .ev-kortti-teksti { gap: 4px; }
 .st-mokki h3 { font-size: 18px; overflow-wrap: anywhere; }

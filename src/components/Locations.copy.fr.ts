@@ -5,7 +5,7 @@ const copy: Copy = {
     h2: 'Quatre destinations, quatre voyages différents',
     lead: "Levi est l'endroit le plus simple pour commencer, car tout s'y fait à pied. Ylläs est plus calme. À Saariselkä, vous pouvez dormir sous un toit de verre, et Inari est loin de tout.",
     checkAvailability: 'Disponibilités',
-    guideTo: (name: string) => `Guide de ${name}`,
+    guideTo: (name: string) => (/^[IY]/.test(name) ? `Guide d’${name}` : `Guide de ${name}`),
     locations: [
       { name: 'Levi', tagline: 'Tout se fait à pied', description: "L'une des plus grandes stations de ski de Finlande, avec un village au pied des pistes. Vous avez le choix entre un hôtel ou un appartement au centre, un logement à côté de la piste et un igloo de verre chez Levin Iglut, sur le fjäll. Vous allez au restaurant à pied, et un court trajet en voiture suffit pour être dans le noir et guetter les aurores.", highlights: ['Logements près des pistes', 'Restaurants et vie nocturne', 'Safaris depuis le village'] },
       { name: 'Ylläs', tagline: 'Du calme et de longues pistes', description: 'Deux petits villages, les plus longues pistes de Finlande et pas de centre commun. Les chalets sont dans la forêt, en lisière du parc national Pallas-Yllästunturi. Ylläs vous convient si les pistes de fond et le calme comptent plus pour vous que la vie nocturne.', highlights: ['330 km de pistes de fond', 'Chalets avec vue sur le fjäll', 'Sans foule'] },

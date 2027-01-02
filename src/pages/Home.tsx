@@ -13,6 +13,7 @@ import ActivitiesCrossSell from '../components/ActivitiesCrossSell'
 import FAQSection, { type FAQItem } from '../components/FAQSection'
 import CabinCarAd from '../components/CabinCarAd'
 import HomeCabinShowcase from '../components/HomeCabinShowcase'
+import HotelShowcase from '../components/HotelShowcase'
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots'
 import FeaturedPartnerCard from '../components/FeaturedPartnerCard'
 import { adSlotsCopy } from '../shared/adSlotsCopy'
@@ -106,13 +107,13 @@ export default function Home() {
         ]}
         jsonLd={jsonLd}
       />
-      {/* Isolla näytöllä yläosan kuva jatkuu tämän kääreen sisällä hakukortin ja ensimmäisen otsikon taakse ja loppuu ennen
-          mökkikortteja (st.css, .st-kaari--haku). Real, bookable cabins with live weekly prices come FIRST, straight under the
-          search (Vesa 17.9.2026, audit item 3). The same band runs on /cabins. */}
+      {/* Hotellit ja iglut paikkakunnittain heti haun alla, mökit vasta niiden jälkeen (Vesa 2.1.2027, malli 7). Isolla näytöllä yläosan
+          kuva loppuu hakukortin kohdalle, ja hotellit alkavat puhtaalta pohjalta (st.css, .st-kaari--haku). */}
       <div className="st-kaari st-kaari--haku">
         <Hero />
-        <HomeCabinShowcase />
+        <HotelShowcase />
       </div>
+      <HomeCabinShowcase />
       <PropertyTypes />
       {/* PÄÄKUMPPANI-banneri (LV Media; tyhjä → verkoston oma mainos) vasta ensimmäisen majoitussisällön jälkeen, ei heron alla
           (Vesa 17.9.2026). */}

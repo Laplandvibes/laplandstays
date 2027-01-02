@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Boende i Lappland · Finland',
     h1: 'Boende i finska Lappland',
-    lead: 'En glasigloo där du ser norrskenet från kudden, en timmerstuga med egen bastu och sjön precis utanför, eller ett riktigt hotell i byn.',
-    leadSummer: 'En sjöstuga med egen bastu och midnattssolen utanför fönstret, en lodge vid en älv eller ett riktigt hotell i byn.',
+    lead: 'Hotell, glasigloor och stugor i en och samma sökning. Du ser priser och lediga rum för dina datum.',
     disclosure: 'Sidan innehåller annonslänkar.',
     alt: "Igloor med glastak i djup snö bland tallar, Wilderness Hotel Muotka nära Saariselkä",
     altSummer: 'En röd stuga på en grön strandslänt i Inari en juninatt, till vänster en stilla sjö och en ljus himmel',

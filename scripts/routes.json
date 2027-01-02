@@ -181,7 +181,7 @@
       "hero": "/images/uusi/kohde-ruka-talvi.webp",
       "focus": "50% 40%",
       "line": "Ruka cabins / Holiday homes around Rukatunturi",
-      "lineFi": "Rukan mökit ja Kuusamon järviseudun vuokramökit",
+      "lineFi": "Rukan mökit / Vuokramökit Kuusamon järviseudulla",
       "lines": {
         "sv": "Stugor i Ruka / Boende vid Rukatunturi",
         "de": "Ruka Ferienhäuser / Hütten rund um den Rukatunturi",
@@ -242,7 +242,7 @@
         "it": "Chalet a Pyhä e Luosto / Case vacanza in affitto",
         "nl": "Vakantiehuisjes huren in Pyhä en Luosto",
         "pt-BR": "Cabanas em Pyhä e Luosto / Casas de temporada para alugar",
-        "ja": "ピュハとルオストの / コテージ・貸別荘",
+        "ja": "ピュハとルオストのコテージ / 貸別荘",
         "ko": "퓌해·루오스토 숙소 / 휴가용 코티지 임대",
         "zh-CN": "皮哈與盧奧斯托木屋住宿 / 度假屋出租"
       }
@@ -542,8 +542,8 @@
     "copyFile": "src/pages/WhenToGo.copy.{lang}.ts",
     "ogImage": "/og/when-to-go.jpg",
     "ogCard": {
-      "hero": "/images/uusi/yla-milloin.webp",
-      "focus": "50% 60%",
+      "hero": "/images/uusi/hotelli-muotka.webp",
+      "focus": "50% 58%",
       "line": "When to Visit Lapland / Month by Month",
       "lineFi": "Milloin Lappiin / Kuukausi kuukaudelta",
       "lines": {
@@ -700,18 +700,18 @@
     "ogCard": {
       "hero": "/images/uusi/yla-saariselka.webp",
       "focus": "50% 50%",
-      "line": "Saariselkä Glass Igloos & Accommodation",
-      "lineFi": "Saariselän lasi-iglut / ja majoitus",
+      "line": "Saariselkä Accommodation / Glass Igloos and Hotels",
+      "lineFi": "Saariselän majoitus / Lasi-iglut ja hotellit",
       "lines": {
-        "sv": "Glasigloor och boende i Saariselkä",
-        "de": "Saariselkä-Glasiglus & Unterkünfte",
-        "es": "Iglús de cristal y alojamiento en Saariselkä",
-        "fr": "Igloos de verre et hébergements à Saariselkä",
-        "it": "Igloo di vetro e alloggi a Saariselkä",
-        "nl": "Glasiglo's en accommodaties in Saariselkä",
-        "pt-BR": "Iglus de vidro e hospedagem em Saariselkä",
-        "ja": "サーリセルカの / ガラスイグルー&宿泊",
-        "ko": "사리셀카 글래스 이글루와 숙박",
+        "sv": "Boende i Saariselkä / Glasigloor och hotell",
+        "de": "Unterkünfte in Saariselkä / Glasiglus und Hotels",
+        "es": "Alojamiento en Saariselkä / Iglús de cristal y hoteles",
+        "fr": "Hébergements à Saariselkä / Igloos de verre et hôtels",
+        "it": "Alloggi a Saariselkä / Igloo di vetro e hotel",
+        "nl": "Accommodatie in Saariselkä / Glazen iglo's en hotels",
+        "pt-BR": "Hospedagem em Saariselkä / Iglus de vidro e hotéis",
+        "ja": "サーリセルカの宿泊 / ガラスイグルーとホテル",
+        "ko": "사리셀카 숙박 / 글래스 이글루와 호텔",
         "zh-CN": "薩利色爾卡住宿 / 極光玻璃屋與荒野飯店"
       }
     }
@@ -752,7 +752,7 @@
     "ogCard": {
       "hero": "/images/uusi/yla-ruka.webp",
       "focus": "50% 66%",
-      "line": "Where to Stay in Ruka / Finland. Hotels, Apartments, Cabins",
+      "line": "Ruka Accommodation / Hotels, Apartments and Cabins",
       "lineFi": "Rukan majoitus / Hotellit, huoneistot ja mökit",
       "lines": {
         "sv": "Boende i Ruka",
@@ -807,10 +807,10 @@
       "hero": "/images/uusi/yla-rovaniemi.webp",
       "focus": "50% 45%",
       "line": "Rovaniemi Accommodation / Hotels and Cabins, Area by Area",
-      "lineFi": "Rovaniemen hotellit ja majoitus alueittain",
+      "lineFi": "Rovaniemen majoitus / Hotellit ja mökit alueittain",
       "lines": {
         "sv": "Hotell och boende i Rovaniemi / Område för område",
-        "de": "Hotels und Unterkünfte in Rovaniemi nach Lage",
+        "de": "Unterkünfte in Rovaniemi / Hotels und Hütten nach Lage",
         "es": "Alojamiento en Rovaniemi / Hoteles y cabañas por zona",
         "fr": "Hôtels à Rovaniemi / Hébergements, secteur par secteur",
         "it": "Hotel a Rovaniemi / Dove dormire, zona per zona",

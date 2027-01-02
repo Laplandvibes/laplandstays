@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Alojamiento en Laponia · Finlandia',
     h1: 'Alojamiento en Laponia',
-    lead: 'Un iglú de cristal para ver la aurora boreal desde la almohada, una cabaña de troncos con sauna propia y el lago a la puerta, o un buen hotel en el pueblo.',
-    leadSummer: 'Una cabaña junto al lago con sauna propia y el sol de medianoche tras la ventana, un lodge a orillas de un río o un buen hotel en el pueblo.',
+    lead: 'Hoteles, iglús de cristal y cabañas en una sola búsqueda. Vea precios y habitaciones libres para sus fechas.',
     disclosure: 'Esta página contiene enlaces publicitarios.',
     alt: "Iglús con techo de cristal en la nieve profunda entre pinos, Wilderness Hotel Muotka, cerca de Saariselkä",
     altSummer: 'Una casita roja en una ladera verde junto al lago en Inari, en una noche de junio, con el lago en calma y un cielo claro a la izquierda',

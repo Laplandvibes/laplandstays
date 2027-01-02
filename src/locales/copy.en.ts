@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Lapland Accommodation · Finland',
     h1: 'Lapland accommodation',
-    lead: 'A glass igloo where you watch the aurora from your pillow, a log cabin with your own sauna and the lake right outside, or a proper hotel in the village.',
-    leadSummer: 'A lakeside cabin with its own sauna and the midnight sun outside the window, a lodge by a river, or a proper hotel in the village.',
+    lead: 'Hotels, glass igloos and cabins in one search. See prices and free rooms for your own dates.',
     disclosure: 'This page contains advertising links.',
     alt: "Glass-roofed igloos in deep snow among pine trees at Wilderness Hotel Muotka near Saariselkä",
     altSummer: 'A red cottage on a green lakeside slope in Inari on a June night, with a calm lake and a pale sky on the left',

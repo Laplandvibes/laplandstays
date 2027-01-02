@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Alloggi in Lapponia · Finlandia',
     h1: 'Dove alloggiare in Lapponia',
-    lead: "Igloo di vetro con l'aurora boreale vista dal cuscino, chalet in tronchi con sauna privata in riva al lago o un vero hotel in paese.",
-    leadSummer: "Uno chalet in riva al lago con sauna privata e il sole di mezzanotte fuori dalla finestra, un lodge lungo un fiume o un vero hotel in paese.",
+    lead: 'Hotel, igloo di vetro e chalet in un’unica ricerca. Vede prezzi e camere libere per le Sue date.',
     disclosure: 'Questa pagina contiene link pubblicitari.',
     alt: "Igloo con tetto di vetro nella neve alta tra i pini, Wilderness Hotel Muotka, vicino a Saariselkä",
     altSummer: 'Una casetta rossa su una riva verde a Inari in una notte di giugno, con il lago calmo e un cielo chiaro a sinistra',

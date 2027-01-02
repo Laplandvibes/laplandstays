@@ -13,6 +13,7 @@
  *    (scripts/generate-og.mjs) ja sivustokortti (og-summer/-winter.jpg) EIVÄT saa käyttää näitä tiedostoja.
  */
 import { UUDET_KUVAT } from './photoCredits.uudet'
+import { HOTELLIKUVAT } from './photoCredits.hotellit'
 
 export type PhotoCreditData = { author: string; license: string; licenseUrl: string; sourceUrl: string; /** CC BY -kuvaa on rajattu: lisenssi vaatii, että muutos mainitaan. */ cropped?: true }
 export type PlaceNames = { latin: string } & Partial<Record<'ja' | 'ko' | 'zh-CN', string>>
@@ -50,6 +51,7 @@ const BY2 = { license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/lic
 
 export const PHOTO_CREDITS: Record<string, PhotoEntry> = {
   ...UUDET_KUVAT,
+  ...HOTELLIKUVAT,
   // ---------------------------------------------------------------- HEROT
   // 24.10.2026 (Vesa: "aivan hirveä tämä hero kuva"): hämärä Käsivarren autiotupa vaihtui majoitukseen revontulten alla.
   // Commonsin ehdokkaat hylätty: Kilpisjärven mökki (Brotto) on jo hubin majoitussivulla ja dealsilla, Lapland View
@@ -306,7 +308,7 @@ export const PHOTO_CREDITS: Record<string, PhotoEntry> = {
 
 export const photoIdFromSrc = (src: string): string => {
   const f = src.split('?')[0].split('/').pop() ?? ''
-  return f.replace(/\.(avif|webp|jpe?g|png)$/i, '').replace(/-(400|768|800|1200|1920|2560|puhelin)$/, '')
+  return f.replace(/\.(avif|webp|jpe?g|png)$/i, '').replace(/-(400|640|768|800|1200|1920|2560|puhelin)$/, '')
 }
 
 /** Kuvan paikka lukijan kielellä (kuvan vaihtoteksti ja tekijäluettelo). Tyhjä, kun paikkaa ei ole varmistettu. */

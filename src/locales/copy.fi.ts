@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Lapin majoitus · Suomi',
     h1: 'Lapin majoitus',
-    lead: 'Lasi-iglu, jossa katsot revontulia suoraan tyynyltä, hirsimökki, jossa on oma sauna ja järvi heti pihalla, tai kunnon hotelli kylän keskellä.',
-    leadSummer: 'Rantamökki, jossa on oma sauna ja yötön yö ikkunan takana, maja joen varrella tai kunnon hotelli kylän keskellä.',
+    lead: 'Hotellit, lasi-iglut ja mökit yhdellä haulla. Näet hinnat ja vapaat huoneet omille päivillesi.',
     disclosure: 'Sivulla on mainoslinkkejä.',
     alt: "Lasikattoisia igluja syvässä lumessa mäntyjen keskellä, Wilderness Hotel Muotka Saariselän lähellä",
     altSummer: 'Punainen mökki vihreällä rantarinteellä Inarissa kesäkuisena yönä, vasemmalla tyyni järvi ja vaalea taivas',

@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Accommodatie in Lapland · Finland',
     h1: 'Overnachten in Lapland',
-    lead: 'Een glazen iglo waar u vanuit bed het noorderlicht ziet, een blokhut met eigen sauna en het meer voor de deur, of een goed hotel in het dorp.',
-    leadSummer: 'Een huisje aan het meer met eigen sauna en de middernachtzon voor het raam, een lodge aan een rivier of een goed hotel in het dorp.',
+    lead: 'Hotels, glazen iglo\'s en huisjes in één zoekopdracht. U ziet prijzen en vrije kamers voor uw data.',
     disclosure: 'Deze pagina bevat advertentielinks.',
     alt: "Iglo's met glazen dak in diepe sneeuw tussen de dennen, Wilderness Hotel Muotka bij Saariselkä",
     altSummer: 'Een rood huisje op een groene oever in Inari op een juninacht, met links het kalme meer en een lichte hemel',

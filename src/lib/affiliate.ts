@@ -203,6 +203,29 @@ export function propertyLodgingLink(
   return `${REDIRECT_BASE}/go/hotels?${params.toString()}`
 }
 
+/** Kielet, joilla hotellin linkki avautuu Semboon (Workerin SEMBO_MARKETS). Englanniksi palvelu riippuu kävijän maasta, muut kielet vievät Trip.comiin. */
+const SEMBO_KIELET: readonly Lang[] = ['fi', 'sv', 'de']
+
+/**
+ * Saman hotellin hinta molemmissa palveluissa, kun lukijan kielellä on Sembo ja hotelli on myös Trip.comissa. Trip.comin linkistä
+ * jätetään Sembon tunnukset pois, jolloin Worker ohjaa sen Trip.comiin (tripOnlyProperty). Muilla kielillä linkkejä on yksi, koska
+ * toinen nappi veisi samaan palveluun. `palvelu` puuttuu, kun nappi ei voi luvata palvelun nimeä.
+ */
+export function hotellinHinnat(b: Parameters<typeof propertyLodgingLink>[0], sid: string, lang: Lang, dates?: StayDates): { palvelu?: 'Sembo' | 'Trip.com'; href: string; sid: string }[] {
+  const ensin = propertyLodgingLink(b, sid, lang, dates)
+  if (!SEMBO_KIELET.includes(lang) || !b.semboHotel || !b.semboPoly || !b.tripHotel) return [{ href: ensin, sid }]
+  const { semboHotel: _hotelli, semboPoly: _alue, ...trip } = b
+  return [{ palvelu: 'Sembo', href: ensin, sid }, { palvelu: 'Trip.com', href: propertyLodgingLink(trip, `${sid}_tc`, lang, dates), sid: `${sid}_tc` }]
+}
+
+/** Valmiiseen hotellihakuun valitut päivät ja vieraat. Muut linkit palautuvat ennallaan. */
+export function hakuPaivilla(href: string, d: StayDates): string {
+  const u = new URL(href)
+  if (!u.pathname.endsWith('/go/hotels')) return href
+  for (const avain of ['checkin', 'checkout', 'adults'] as const) if (d[avain]) u.searchParams.set(avain, String(d[avain]))
+  return u.toString()
+}
+
 export function buildHotelSearchWithDates(
   destination: string,
   sid: string,

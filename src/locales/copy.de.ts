@@ -22,8 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Lappland-Unterkünfte · Finnland',
     h1: 'Unterkünfte in Lappland',
-    lead: 'Ein Glasiglu, in dem Sie das Polarlicht vom Kissen aus sehen, eine Blockhütte mit eigener Sauna direkt am See oder ein richtiges Hotel mitten im Dorf.',
-    leadSummer: 'Eine Seehütte mit eigener Sauna und der Mitternachtssonne vor dem Fenster, eine Lodge am Fluss oder ein richtiges Hotel mitten im Dorf.',
+    lead: 'Hotels, Glasiglus und Hütten in einer Suche. Sie sehen Preise und freie Zimmer für Ihre Reisedaten.',
     disclosure: 'Diese Seite enthält Werbelinks.',
     alt: "Iglus mit Glasdach im tiefen Schnee zwischen Kiefern, Wilderness Hotel Muotka bei Saariselkä",
     altSummer: 'Ein rotes Häuschen am grünen Seeufer in Inari in einer Juninacht, links der stille See und ein heller Himmel',
