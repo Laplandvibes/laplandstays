@@ -14,7 +14,7 @@ type Widen<T> = T extends string ? string
 export const en = {
     eyebrow: 'Types of stay',
     h2: 'Four types of Lapland accommodation',
-    lead: 'A glass igloo, a lakeside cabin, a slope-side apartment or a treehouse? Choose the kind of night you want. You see prices and free dates on our booking partner\'s site.',
+    lead: 'A glass igloo, a lakeside cabin, a slope-side apartment or a treehouse? Choose the kind of night you want. You see prices and available dates on our booking partner\'s site.',
     checkAvailability: 'Check availability',
     types: [
       {

@@ -14,7 +14,7 @@ type Widen<T> = T extends string ? string
 export const en = {
     eyebrow: 'Ready when you are',
     h2: 'The aurora does not wait',
-    lead: 'There is a limited number of glass igloos and northern lights cabins, and the weeks around Christmas, New Year and the winter school holidays fill up first. Check the free dates now.',
+    lead: 'There is a limited number of glass igloos and northern lights cabins, and the weeks around Christmas, New Year and the winter school holidays fill up first. Check the available dates now.',
     primaryCta: 'See prices & availability',
     secondaryCta: 'Start with Levi',
     bestTimeLabel: 'Cabins for the winter school holidays are booked four months ahead on average.',

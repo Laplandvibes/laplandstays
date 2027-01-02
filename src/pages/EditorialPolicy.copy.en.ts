@@ -39,7 +39,7 @@ const copy: PageCopy = {
       },
       {
         "label": "Lomarengas",
-        "use": "Rental cabin details, photos and free weeks"
+        "use": "Rental cabin details, photos and available weeks"
       },
       {
         "label": "The properties' own websites",

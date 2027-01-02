@@ -22,7 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: 'Lapland Accommodation · Finland',
     h1: 'Lapland accommodation',
-    lead: 'Hotels, glass igloos and cabins in one search. See prices and free rooms for your own dates.',
+    lead: 'Hotels, glass igloos and cabins in one search. See prices and availability for your own dates.',
     disclosure: 'This page contains advertising links.',
     alt: "Glass-roofed igloos in deep snow among pine trees at Wilderness Hotel Muotka near Saariselkä",
     altSummer: 'A red cottage on a green lakeside slope in Inari on a June night, with a calm lake and a pale sky on the left',

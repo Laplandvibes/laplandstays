@@ -36,7 +36,7 @@ import { sido, sidoLuvut } from '../components/osat/apu'
  *
  * 🔴 No stored prices. The dump's weekly prices go stale (Vesa removed "from" prices from
  * this site 22.8.2026). The daily Worker feed (/_cabins) is overlaid at runtime for the
- * cabins it covers; every other card says "price and free weeks on Lomarengas".
+ * cabins it covers; every other card says "price and available weeks on Lomarengas".
  */
 
 const AREAS: CabinAreaSlug[] = [

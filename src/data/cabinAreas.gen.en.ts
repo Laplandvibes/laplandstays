@@ -5,7 +5,7 @@
 export const cabinAreas = {
   "levi": {
     "title": "Cabins in Levi",
-    "intro": "Cabins in Levi: 228 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Levi: 228 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Levi Star West A, Levi (Kittilä), about 3 km from Levi: sleeps 12, 5 bedrooms, 120 m², 5 stars.",
       "Levi Secret Chalet, Levi (Kittilä), about 4 km from Levi: sleeps 10, 5 bedrooms, 150 m², 5 stars.",
@@ -71,7 +71,7 @@ export const cabinAreas = {
   },
   "yllas": {
     "title": "Cabins in Ylläs",
-    "intro": "Cabins in Ylläs: 228 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Ylläs: 228 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Tuppuvaara, Äkäslompolo (Kolari), about 2 km from Äkäslompolo: sleeps 8, 2 bedrooms, 127 m², 5 stars.",
       "Vanamoinen, Ylläsjärvi (Kolari), about 3 km from Ylläsjärvi: sleeps 6, 3 bedrooms, 120 m², 5 stars.",
@@ -137,7 +137,7 @@ export const cabinAreas = {
   },
   "ruka": {
     "title": "Cabins in Ruka",
-    "intro": "Cabins in Ruka: 252 Lomarengas rental cabins in Ruka and up to 10 km from Ruka village, and 64 more further out in the Kuusamo lake country. Distance to Ruka, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Ruka: 252 Lomarengas rental cabins in Ruka and up to 10 km from Ruka village, and 64 more further out in the Kuusamo lake country. Distance to Ruka, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Ruka Panorama, Ruka (Kuusamo), about 2 km from Ruka: sleeps 14, 4 bedrooms, 300 m², 5 stars.",
       "Holy Lake Chalet B, Kuusamo, about 5 km from Ruka: sleeps 10, 4 bedrooms, 320 m², 5 stars.",
@@ -203,7 +203,7 @@ export const cabinAreas = {
   },
   "saariselka": {
     "title": "Cabins in Saariselkä",
-    "intro": "Cabins in Saariselkä: 293 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Saariselkä: 293 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Saajomaja, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 12, 6 bedrooms, 254 m², 5 stars.",
       "Kairapolanne B, Saariselkä (Inari), under 1 km from Saariselkä: sleeps 10, 5 bedrooms, 205 m², 5 stars.",
@@ -269,7 +269,7 @@ export const cabinAreas = {
   },
   "pyha-luosto": {
     "title": "Cabins in Pyhä and Luosto",
-    "intro": "Cabins in Pyhä and Luosto: 99 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Pyhä and Luosto: 99 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Pyhän Kivi, Pyhä (Pelkosenniemi), about 2 km from Pyhä: sleeps 14, 6 bedrooms, 300 m², 5 stars.",
       "Satukero, Pyhä (Pelkosenniemi), about 2 km from Pyhä: sleeps 14, 5 bedrooms, 190 m², 5 stars.",
@@ -335,7 +335,7 @@ export const cabinAreas = {
   },
   "rovaniemi": {
     "title": "Cabins in Rovaniemi",
-    "intro": "Cabins in Rovaniemi: 45 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Rovaniemi: 45 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Petäjä A, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 8, 2 bedrooms, 84 m², 4 stars.",
       "Aihki A, Rovaniemi, about 7 km from Rovaniemi centre: sleeps 4, 56 m², 4 stars.",
@@ -386,7 +386,7 @@ export const cabinAreas = {
   },
   "enontekio": {
     "title": "Cabins in Enontekiö",
-    "intro": "Cabins in Enontekiö: 57 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Enontekiö: 57 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Villa Northern Lights, Raattama (Enontekiö), about 5 km from Raattama: sleeps 10, 3 bedrooms, 200 m², 4 stars.",
       "Haltinmalla, Kilpisjärvi (Enontekiö), about 5 km from Kilpisjärvi: sleeps 6, 2 bedrooms, 101 m², 4 stars.",
@@ -449,7 +449,7 @@ export const cabinAreas = {
   },
   "inari": {
     "title": "Cabins in Inari",
-    "intro": "Cabins in Inari: 55 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Inari: 55 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Autumn Leaf Ivalo, Inari, about 8 km from Ivalo: sleeps 10, 3 bedrooms, 130 m², 4 stars.",
       "Inarinlahti, Inari, about 7 km from Inari village: sleeps 6, 2 bedrooms, 80 m², 4 stars.",
@@ -510,7 +510,7 @@ export const cabinAreas = {
   },
   "utsjoki": {
     "title": "Cabins in Utsjoki",
-    "intro": "Cabins in Utsjoki: 22 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Utsjoki: 22 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Mökki Tenolla, Utsjoki, about 5 km from Utsjoki village: sleeps 7, 2 bedrooms, 110 m², 4 stars.",
       "Torvokoski, Karigasniemi (Utsjoki), under 1 km from Karigasniemi: sleeps 6, 3 bedrooms, 150 m², 4 stars.",
@@ -538,7 +538,7 @@ export const cabinAreas = {
   },
   "salla": {
     "title": "Cabins in Salla",
-    "intro": "Cabins in Salla: 56 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Salla: 56 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Lux III, Sallatunturi (Salla), about 2 km from Sallatunturi: sleeps 10, 3 bedrooms, 164 m², 4 stars.",
       "Rantahovi, Sallatunturi (Salla), about 1 km from Sallatunturi: sleeps 10, 3 bedrooms, 150 m², 4 stars.",
@@ -600,7 +600,7 @@ export const cabinAreas = {
   },
   "kemijarvi": {
     "title": "Cabins in Kemijärvi",
-    "intro": "Cabins in Kemijärvi: 38 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Kemijärvi: 38 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Majatalo Villa, Suomu (Kemijärvi), about 1 km from Suomu: sleeps 10, 5 bedrooms, 124 m², 4 stars.",
       "Tieva, Suomu (Kemijärvi), about 1 km from Suomu: sleeps 8, 3 bedrooms, 99 m², 4 stars.",
@@ -644,7 +644,7 @@ export const cabinAreas = {
   },
   "posio": {
     "title": "Cabins in Posio",
-    "intro": "Cabins in Posio: 27 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Posio: 27 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Posion Marski, Posio, about 6 km from Posio village: sleeps 8, 2 bedrooms, 102 m², 4 stars.",
       "Tykky Willa, Posio, about 5 km from Posio village: sleeps 4, 2 bedrooms, 74 m², 4 stars.",
@@ -677,7 +677,7 @@ export const cabinAreas = {
   },
   "kittila": {
     "title": "Cabins in Kittilä",
-    "intro": "Cabins in Kittilä: 22 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Kittilä: 22 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Huvila Vielmansavu, Levi (Kittilä), about 2 km from Levi: sleeps 11, 3 bedrooms, 128 m², 4 stars.",
       "Tunturi Velho, Kittilä, about 5 km from Levi: sleeps 6, 2 bedrooms, 86 m², 4 stars.",
@@ -705,7 +705,7 @@ export const cabinAreas = {
   },
   "pello": {
     "title": "Cabins in Pello",
-    "intro": "Cabins in Pello: 13 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Pello: 13 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Huvila Tornionjoen rannalla, Pello, about 9 km from Pello village: sleeps 6, 2 bedrooms, 100 m², 4 stars.",
       "Savutaival, Pello, about 14 km from Pello village: sleeps 5, 91 m², 3 stars.",
@@ -724,7 +724,7 @@ export const cabinAreas = {
   },
   "sodankyla": {
     "title": "Cabins in Sodankylä",
-    "intro": "Cabins in Sodankylä: 14 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Sodankylä: 14 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Puljunharju, Sodankylä, about 11 km from Sodankylä village: sleeps 5, 2 bedrooms, 80 m², 3 stars.",
       "Luonnonrauha A, Sodankylä, about 33 km from Sodankylä village: sleeps 6, 1 bedroom, 80 m², 3 stars.",
@@ -744,7 +744,7 @@ export const cabinAreas = {
   },
   "muonio": {
     "title": "Cabins in Muonio",
-    "intro": "Cabins in Muonio: 9 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and free weeks on Lomarengas.",
+    "intro": "Cabins in Muonio: 9 rental cabins in the Lomarengas listings. Distance to the nearest village or resort, guests, bedrooms, size and star rating for every cabin; weekly prices and available weeks on Lomarengas.",
     "lines": [
       "Pirrakoija, Muonio, about 5 km from Olos: sleeps 8, 2 bedrooms, 125 m², 4 stars.",
       "Siikaranta, Muonio, about 5 km from Olos: sleeps 8, 2 bedrooms, 95 m², 4 stars.",

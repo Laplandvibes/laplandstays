@@ -5,7 +5,7 @@ const copy: HotelShowcaseCopy = {
   h2: "Hotels and igloos",
   lead: "Pick a place and check the price for your own dates.",
   picks: "Our picks",
-  cta: "See price and free dates",
+  cta: "Check price and availability",
   notes: {
     arcticTreeHouse: "Suites with a full glass wall on a forest slope, 100 m from SantaPark and 2.2 km from Santa Claus Village.",
     laplandHotelsSaaga: "A spa hotel in Ylläsjärvi, on the side of the southern slopes. The gondola is 300 m away.",

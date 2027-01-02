@@ -131,7 +131,7 @@ const copy = {
     showcase: {
       eyebrow: 'Cabins available now',
       h2: 'Your own cabin, your own sauna, the whole week',
-      lead: 'Log cabins and slope-side apartments with room for the whole group. The picks refresh daily from the Lomarengas listings. Open a cabin to see its free weeks and the price for your week.',
+      lead: 'Log cabins and slope-side apartments with room for the whole group. The picks refresh daily from the Lomarengas listings. Open a cabin to see its available weeks and the price for your week.',
       weekFrom: 'week from {price} €',
       guestsLabel: 'guests',
       bedroomsLabel: 'bedrooms',

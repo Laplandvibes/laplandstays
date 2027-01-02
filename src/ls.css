@@ -83,6 +83,15 @@
 .st-hotellihinta { display: flex; flex-wrap: wrap; gap: 7px 10px; width: 100%; margin-top: auto; padding-top: 12px; }
 .st-hotellihinta > span { flex: 1 0 100%; font-size: 14.5px; font-weight: 600; line-height: 1.35; color: #334155; }
 .st-hotellihinta .ev-nappi { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 10px 14px; white-space: normal; text-align: center; text-wrap: balance; }
+/* Kumppanin virallinen logo vaalealla napilla, selvä reuna (Hero 2.1.2027, sääntö 150). Yhden napin korteissa logo on kuvan kulmassa. */
+.st-hotellihinta .st-logonappi { gap: 9px; border: 1.5px solid #002F6C; background: #fff; color: #002F6C; box-shadow: 0 8px 18px -14px rgb(0 47 108 / .7); }
+.st-hotellihinta .st-logonappi:hover { background: #EAF2FB; }
+.st-hotelliruutu .st-logo { position: static; flex: none; width: auto; height: 21px; object-fit: contain; transform: none; }
+.st-hotelliruutu .st-logo--sembo { height: 25px; }
+.st-palvelut { position: absolute; top: 12px; right: 12px; z-index: 1; display: inline-flex; align-items: center; gap: 12px; min-height: 38px; padding: 6px 12px; border: 1px solid #9DB4D2; border-radius: 12px; background: #fff; }
+.st-palvelut .st-logo { height: 18px; }
+.st-palvelut .st-logo--sembo { height: 22px; }
+.st-palvelut .st-logo + .st-logo { box-sizing: content-box; padding-left: 12px; border-left: 1px solid #C9D8E8; }
 @media (min-width: 1024px) { .st-hotelliruutu h3 { font-size: 22px; } }
 .st-mokki .ev-kortti-kuva { aspect-ratio: 4 / 3; }
 .st-mokki .ev-kortti-teksti { gap: 4px; }

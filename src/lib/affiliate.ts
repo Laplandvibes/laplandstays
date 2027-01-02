@@ -218,6 +218,9 @@ export function hotellinHinnat(b: Parameters<typeof propertyLodgingLink>[0], sid
   return [{ palvelu: 'Sembo', href: ensin, sid }, { palvelu: 'Trip.com', href: propertyLodgingLink(trip, `${sid}_tc`, lang, dates), sid: `${sid}_tc` }]
 }
 
+/** Palvelu, johon hotellilinkki vie lukijan kielellä. Englanniksi se riippuu kävijän maasta (Britannia ja Irlanti Semboon, muut Trip.comiin), joten molemmat kerrotaan. */
+export const hotellipalvelut = (lang: Lang): readonly ('Sembo' | 'Trip.com')[] => (SEMBO_KIELET.includes(lang) ? ['Sembo'] : lang === 'en' ? ['Sembo', 'Trip.com'] : ['Trip.com'])
+
 /** Valmiiseen hotellihakuun valitut päivät ja vieraat. Muut linkit palautuvat ennallaan. */
 export function hakuPaivilla(href: string, d: StayDates): string {
   const u = new URL(href)
