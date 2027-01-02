@@ -29,7 +29,7 @@ const copy: HotelShowcaseCopy = {
     kuusamonTropiikki: "Near Kuusamo town, with a water park and spa, 22 km from the slopes and 6.5 km from the airport.",
     nellim: "On the quiet eastern shore of Lake Inari, far from village lights. Fishing, saunas and aurora trips out on the lake ice.",
     auroraVillage: "15 minutes from Ivalo airport. Glass-roofed cabins, with northern lights alerts through an app.",
-    wildernessInari: "Lake Inari, 5 min from Inari village. Aurora Cabins of 29 m² for up to 4, with a heated glass roof.",
+    wildernessInari: "On Lake Inari, 5 min from Inari village. Aurora Cabins of 29 m² for up to 4, with a heated glass roof.",
     pyhaIgloos: "Rooms with an igloo-like glass ceiling in the centre of the ski resort, each with its own outside entrance.",
     northernLightsVillagePyha: "Some cabins have a glass roof right above the bed. There is also a sauna, a hot tub and transfers from Rovaniemi Airport.",
     santasHotelAurora: "Every hotel room has a private sauna, and each of the ten glass igloos connected to the hotel has an aurora alert.",

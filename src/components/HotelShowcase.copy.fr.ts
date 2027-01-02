@@ -3,7 +3,7 @@ import type { HotelShowcaseCopy } from './HotelShowcase.copy.types'
 /** Hotellien kuvaukset ovat samat kuin kohdesivuilla (pages/Levi.tsx ja muut, Rovaniemi.hotels.*, GlassIgloos.copy.*), 2.1.2027. */
 const copy: HotelShowcaseCopy = {
   h2: "Hôtels et igloos",
-  lead: "Choisissez un lieu et voyez le prix à vos dates.",
+  lead: "Choisissez un lieu et voyez le prix pour vos dates.",
   picks: "Sélection",
   cta: "Voir prix et disponibilités",
   notes: {
@@ -29,7 +29,7 @@ const copy: HotelShowcaseCopy = {
     kuusamonTropiikki: "Près de la ville de Kuusamo, avec parc aquatique et spa, à 22 km des pistes et à 6,5 km de l’aéroport.",
     nellim: "Sur la rive est du lac Inari, loin des lumières des villages. Pêche, saunas et sorties aurores sur le lac gelé.",
     auroraVillage: "À 15 minutes de l'aéroport d'Ivalo. Des chalets à toit vitré, avec des alertes aurores via une application.",
-    wildernessInari: "Lac Inari, à 5 min du village d’Inari. Aurora Cabins de 29 m² pour 4 personnes au maximum, toit vitré chauffé.",
+    wildernessInari: "Au bord du lac Inari, à 5 min du village d’Inari. Aurora Cabins de 29 m² pour 4 personnes au maximum, toit vitré chauffé.",
     pyhaIgloos: "Chambres au toit vitré en forme d’igloo au centre de la station de ski, chacune avec sa propre entrée depuis l’extérieur.",
     northernLightsVillagePyha: "Certains chalets ont un toit de verre juste au-dessus du lit. Il y a aussi un sauna, un bain nordique et des transferts depuis l’aéroport de Rovaniemi.",
     santasHotelAurora: "Chaque chambre d’hôtel a son sauna privatif, et dix igloos de verre reliés à l’hôtel ont chacun une alerte aurores.",

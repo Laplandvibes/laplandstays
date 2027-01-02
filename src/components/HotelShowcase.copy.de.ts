@@ -29,7 +29,7 @@ const copy: HotelShowcaseCopy = {
     kuusamonTropiikki: "Nahe der Stadt Kuusamo, mit Wasserpark und Spa, 22 km von den Pisten und 6,5 km vom Flughafen.",
     nellim: "Am stillen Ostufer des Inarisees, fern der Dorflichter. Angeln, Saunen und Polarlicht-Touren auf dem Seeeis.",
     auroraVillage: "15 Minuten vom Flughafen Ivalo. Hütten mit Glasdach und Polarlicht-Alarm per App.",
-    wildernessInari: "Inarisee, 5 Min. vom Ort Inari. Aurora Cabins mit 29 m² für bis zu 4 Personen, beheiztes Glasdach.",
+    wildernessInari: "Am Inarisee, 5 Min. vom Ort Inari. Aurora Cabins mit 29 m² für bis zu 4 Personen, beheiztes Glasdach.",
     pyhaIgloos: "Zimmer im Zentrum des Skigebiets mit einer Glasdecke wie in einem Iglu, jedes mit eigenem Eingang von außen.",
     northernLightsVillagePyha: "Einige Hütten haben ein Glasdach direkt über dem Bett. Dazu gibt es Sauna, Whirlpool und Transfers vom Flughafen Rovaniemi.",
     santasHotelAurora: "Jedes Hotelzimmer hat eine eigene Sauna, und die zehn mit dem Hotel verbundenen Glasiglus haben jeweils einen Polarlicht-Alarm.",

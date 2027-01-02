@@ -22,7 +22,7 @@ const copy: ChromeCopy = {
   hero: {
     eyebrow: '拉普蘭住宿 · 芬蘭',
     h1: '拉普蘭與羅瓦涅米住宿',
-    lead: '飯店、玻璃屋與小屋一次搜尋，查看您所選日期的價格與空房。',
+    lead: '飯店、玻璃屋與木屋一次搜尋，查看您所選日期的價格與空房。',
     disclosure: '本頁面包含廣告連結。',
     alt: "薩利色爾卡附近的Wilderness Hotel Muotka，松林深雪中的玻璃屋頂冰屋",
     altSummer: '六月夜晚，伊納里綠意湖岸上的紅色小屋，左側是平靜的湖面與明亮的天空',

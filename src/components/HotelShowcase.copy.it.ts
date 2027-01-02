@@ -29,7 +29,7 @@ const copy: HotelShowcaseCopy = {
     kuusamonTropiikki: "Poco fuori dal centro di Kuusamo, con parco acquatico e spa, a 22 km dalle piste e a 6,5 km dall'aeroporto.",
     nellim: "Sulla riva orientale del lago Inari, lontano dalle luci dei paesi. Pesca, saune e uscite per l'aurora sul lago ghiacciato.",
     auroraVillage: "A 15 minuti dall'aeroporto di Ivalo. Chalet con tetto di vetro e avvisi per l'aurora boreale tramite app.",
-    wildernessInari: "Lago Inari, a 5 min dal paese di Inari. Aurora Cabins da 29 m² fino a 4 persone, con tetto di vetro riscaldato.",
+    wildernessInari: "Sul lago Inari, a 5 min dal paese di Inari. Aurora Cabins da 29 m² fino a 4 persone, con tetto di vetro riscaldato.",
     pyhaIgloos: "Camere con un soffitto di vetro simile a un igloo nel centro della stazione sciistica, ognuna con un proprio ingresso dall'esterno.",
     northernLightsVillagePyha: "Alcuni chalet hanno il tetto di vetro proprio sopra il letto. Ci sono anche sauna, vasca riscaldata e transfer dall'aeroporto di Rovaniemi.",
     santasHotelAurora: "Ogni camera d'hotel ha una sauna privata, e i dieci igloo di vetro collegati all'hotel hanno ciascuno un'allerta aurora boreale.",

@@ -29,7 +29,7 @@ const copy: HotelShowcaseCopy = {
     kuusamonTropiikki: "Kuusamon keskustan lähellä, vesipuisto ja kylpylä. Rinteille 22 km ja lentoasemalle 6,5 km.",
     nellim: "Inarijärven itärannalla, kaukana kylien valoista. Kalastusta, sauna ja revontuliretkiä järven jäälle.",
     auroraVillage: "15 minuutin päässä Ivalon lentokentältä. Lasikattoisia mökkejä, ja tieto revontulista tulee sovellukseen.",
-    wildernessInari: "Inarijärven rannalla, 5 minuuttia Inarin kylästä. Lasikattoisia 29 m²:n Aurora Cabineja, joihin mahtuu neljä.",
+    wildernessInari: "Inarijärven rannalla, 5 minuuttia Inarin kylästä. 29 m²:n Aurora Cabineissa on lämmitetty lasikatto ja tilaa neljälle.",
     pyhaIgloos: "Huoneita, joissa on iglumainen lasikatto, keskellä hiihtokeskusta. Jokaiseen on oma sisäänkäynti ulkoa.",
     northernLightsVillagePyha: "Osassa mökeistä on lasikatto suoraan sängyn yläpuolella. Lisäksi sauna, palju ja kuljetukset Rovaniemen lentoasemalta.",
     santasHotelAurora: "Jokaisessa hotellihuoneessa on oma sauna. Hotellin yhteydessä on kymmenen lasi-iglua, ja jokaisessa on revontulihälytin.",

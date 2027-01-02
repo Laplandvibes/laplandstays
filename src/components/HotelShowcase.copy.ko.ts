@@ -29,7 +29,7 @@ const copy: HotelShowcaseCopy = {
     kuusamonTropiikki: "쿠사모 시내 근처에 있으며 워터파크와 스파가 있습니다. 슬로프까지 22km, 공항까지 6.5km입니다.",
     nellim: "이나리 호수 동쪽 기슭, 마을 불빛에서 멀리. 낚시, 사우나, 호수 얼음 위 오로라 투어.",
     auroraVillage: "이발로 공항에서 15분 거리입니다. 유리 지붕 캐빈이 있고, 오로라 알림은 앱으로 받습니다.",
-    wildernessInari: "이나리 호수, 이나리 마을에서 5분. 최대 4인, 29m² 크기의 Aurora Cabins, 난방 유리 지붕.",
+    wildernessInari: "이나리 호숫가, 이나리 마을에서 5분. 최대 4인, 29m² 크기의 Aurora Cabins, 난방 유리 지붕.",
     pyhaIgloos: "스키 리조트 중심에 있는 이글루 모양 유리 천장 객실로, 객실마다 바깥에서 바로 들어가는 전용 출입구가 있습니다.",
     northernLightsVillagePyha: "일부 캐빈은 침대 바로 위가 유리 지붕입니다. 사우나와 핫텁이 있고, 로바니에미 공항에서 오는 트랜스퍼도 있습니다.",
     santasHotelAurora: "모든 호텔 객실에 전용 사우나가 있고, 호텔과 연결된 글래스 이글루 열 채에는 저마다 오로라 알림이 있습니다.",

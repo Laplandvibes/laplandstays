@@ -29,7 +29,7 @@ const copy: HotelShowcaseCopy = {
     kuusamonTropiikki: "Net buiten het centrum van Kuusamo, met waterpark en spa, 22 km van de pistes en 6,5 km van de luchthaven.",
     nellim: "Aan de stille oostoever van het Inarimeer, ver van dorpslichten. Vissen, sauna's en noorderlichttochten op het ijs van het meer.",
     auroraVillage: "15 minuten van de luchthaven van Ivalo. Huisjes met glazen dak en noorderlichtmeldingen via een app.",
-    wildernessInari: "Inarimeer, 5 min van het dorp Inari. Aurora Cabins van 29 m² voor maximaal 4 personen, met verwarmd glazen dak.",
+    wildernessInari: "Aan het Inarimeer, 5 min van het dorp Inari. Aurora Cabins van 29 m² voor maximaal 4 personen, met verwarmd glazen dak.",
     pyhaIgloos: "Kamers met een glazen plafond in iglovorm midden in het skigebied, elk met een eigen ingang van buitenaf.",
     northernLightsVillagePyha: "Een deel van de huisjes heeft een glazen dak recht boven het bed. Er zijn ook een sauna, een hottub en transfers vanaf de luchthaven van Rovaniemi.",
     santasHotelAurora: "Elke hotelkamer heeft een eigen sauna, en de tien glazen iglo’s die met het hotel verbonden zijn, hebben elk een noorderlichtalarm.",
