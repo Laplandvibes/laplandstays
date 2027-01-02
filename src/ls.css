@@ -88,6 +88,7 @@
 .st-hotellihinta .st-logonappi:hover { background: #EAF2FB; }
 .st-hotelliruutu .st-logo { position: static; flex: none; width: auto; height: 21px; object-fit: contain; transform: none; }
 .st-hotelliruutu .st-logo--sembo { height: 25px; }
+@media (max-width: 419.98px) { .st-hotellihinta .st-logonappi { gap: 6px; padding-inline: 8px; } .st-hotellihinta .st-logonappi .st-logo { height: 17.5px; } .st-hotellihinta .st-logonappi .st-logo--sembo { height: 21px; } .st-logonappi .ev-nuoli { width: 15px; height: 15px; } }
 .st-palvelut { position: absolute; top: 12px; right: 12px; z-index: 1; display: inline-flex; align-items: center; gap: 12px; min-height: 38px; padding: 6px 12px; border: 1px solid #9DB4D2; border-radius: 12px; background: #fff; }
 .st-palvelut .st-logo { height: 18px; }
 .st-palvelut .st-logo--sembo { height: 22px; }
