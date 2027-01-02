@@ -31,7 +31,7 @@ const zhCN: IceHotelsCopy = {
   staysEyebrow: '拉普蘭雪飯店',
   staysH2: '可以在雪屋過夜的地方',
   staysIntro:
-    '以下介紹芬蘭拉普蘭的兩個地方。這兩處每年冬天都會重建，所以房間、主題和日期年年不同。以下是各家官網針對即將到來的這一季所做的說明。',
+    '這裡介紹芬蘭拉普蘭的兩個地方。這兩處每年冬天都會重建，所以房間、主題和日期年年不同。以下是各家官網針對即將到來的這一季所做的說明。',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: '基蒂萊的Lainio，於拉斯附近',
