@@ -15,7 +15,7 @@ const de: IceHotelsCopy = {
   seo: {
     title: 'Eishotels in Finnland. Übernachten im Schnee in Lappland',
     description:
-      'Eis- und Schneehotels in Finnisch-Lappland, zum Beispiel SnowVillage bei Ylläs und Schneeiglus bei Pyhä. Was die Nacht umfasst und was Sie am Tag besuchen können.',
+      'Eis- und Schneehotels in Finnisch-Lappland, etwa SnowVillage bei Ylläs und Schneeiglus bei Pyhä. Was zur Nacht gehört und was Sie am Tag besuchen können.',
   },
   breadcrumbHome: 'Startseite',
   breadcrumbPage: 'Eishotels in Finnisch-Lappland',
