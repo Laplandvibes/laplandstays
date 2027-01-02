@@ -18,7 +18,7 @@ const en: GlassIgloosCopy = {
   seo: {
     title: 'Glass Igloos in Finland. Lapland Igloo Hotels Compared',
     description:
-      'Glass igloos in Finnish Lapland compared. 11 resorts in Rovaniemi, Saariselkä, Inari and Levi, with the nearest airport, room type and when to book.',
+      'Glass igloos in Finnish Lapland compared. 10 resorts in Rovaniemi, Saariselkä, Inari and Levi, with the nearest airport, room type and when to book.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'Glass igloos in Finland',
@@ -26,7 +26,7 @@ const en: GlassIgloosCopy = {
   adBadge: 'Contains affiliate links',
   h1: 'Glass Igloos in Finland',
   lead:
-    'A glass igloo in Finnish Lapland can be a small unit for two or three guests or a log chalet joined to a glass igloo. The name is the same, but the building, the size of the sky above the bed and what the rate includes are not. This page lists 11 resorts by area, nearest airport and room type, and helps you choose an area to suit your trip.',
+    'A glass igloo in Finnish Lapland can be a small unit for two or three guests or a log chalet joined to a glass igloo. The name is the same, but the building, the size of the sky above the bed and what the rate includes are not. This page lists 10 resorts by area, nearest airport and room type, and helps you choose an area to suit your trip.',
   heroAlt: 'Glass igloos in snow-covered forest at Kakslauttanen Arctic Resort, Saariselkä, with two people walking on the path',
 
   typesEyebrow: 'Know the types first',
@@ -49,30 +49,30 @@ const en: GlassIgloosCopy = {
     {
       title: 'Snow igloo (snow hotel)',
       tagline: 'A similar name, a different product',
-      body: 'A room built of snow and ice, rebuilt every winter, where the temperature stays between 0 and −5 °C. The snow hotel at Arctic SnowHotel & Glass Igloos near Rovaniemi opens on 15 December each year, provides sleeping bags made for extreme cold, and does not recommend an overnight stay for children under 5. A glass igloo is a warm room with a view of the sky; here the cold night is the experience.',
+      body: 'A room built of snow and ice, rebuilt every winter, where the temperature stays below 0 °C. A glass igloo is a warm room with a view of the sky; here the cold night is the experience.',
       forWho: 'Best for one night of adventure. For most people, one night is enough.',
     },
   ],
   typesNote: [
-    'Arctic SnowHotel has glass igloos and the snow hotel at the same resort, so you can try both. For all accommodation types in Lapland, see the ',
+    'For all accommodation types in Lapland, see the ',
     { to: '/property-types', label: 'guide to accommodation types' },
     ' on this site and the LaplandVibes ',
     { href: 'https://laplandvibes.com/blog/lapland-glass-cabin-categories/', label: 'article on glass cabin categories' },
     '.',
   ],
   kidsNote:
-    'With children, check the snow hotel first. Arctic SnowHotel does not recommend a night in its snow rooms for children under 5. Glass igloos are heated rooms, but age rules and whether a child can share a bed differ by resort, so ask when you book.',
+    'Glass igloos are heated rooms, but age rules and whether a child can share a bed differ by resort, so ask when you book.',
 
   seasonEyebrow: 'The season starts with darkness, not snow',
   seasonH2: 'Glass igloo season',
   seasonBody: [
-    'The glass igloo season follows dark nights, not snow. In this site’s month-by-month guide, the aurora season runs from September to April, and some resorts open to match: Levin Iglut and Arctic SnowHotel’s glass igloos both open on 1 September. Only the snow hotel waits for 15 December.',
+    'The glass igloo season follows dark nights, not snow. In this site’s month-by-month guide, the aurora season runs from September to April, and some resorts open to match. Levin Iglut opens on 1 September.',
     'You do not have to wait for snow. In September and October, autumn colours and the first aurora nights come together, and there is still availability. From June to mid-July the sun does not set and the aurora cannot be seen at all. Under a summer glass roof you watch the midnight sun instead, which is an experience of its own, but probably not the one you came for.',
   ],
 
   tableH2: 'The resorts by area, airport and room type',
   tableIntro:
-    'The table covers the 11 resorts this site links to through its booking partner, grouped by area in the sections below.',
+    'The table covers the 10 resorts this site links to through its booking partner, grouped by area in the sections below.',
   tableHeaders: { name: 'Resort', area: 'Area', airport: 'Nearest airport', feature: 'Rooms', book: 'Book' },
   bookLabel: 'Check dates',
   rows: {
@@ -112,12 +112,6 @@ const en: GlassIgloosCopy = {
       airport: 'Ivalo (IVL), about 45 min',
       feature: 'Aurora Cabins of 29 m² for up to 4, with a heated glass roof',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'Lehtojärvi, 30 min from Rovaniemi centre',
-      airport: 'Rovaniemi (RVN), 40 min',
-      feature: 'Heated glass igloos from 1 September, and a snow hotel rebuilt every winter (from 15 December, 0 to −5 °C)',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'Rovaniemi, 18 km (15 min) from the centre',
@@ -153,10 +147,6 @@ const en: GlassIgloosCopy = {
       intro:
         'Rovaniemi airport (RVN) is 10 km from the city centre. An igloo around Rovaniemi is the sensible choice if your trip is short, if you also want to see Santa Claus Village, or if you want as little transfer time as possible.',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos (Lehtojärvi)',
-          body: 'Glass igloos from 1 September and a snow hotel from 15 December, 30 minutes from the city centre and 40 from the airport. The resort lists an aurora alarm among the amenities of its glass igloos.',
-        },
         {
           name: 'Apukka Resort',
           body: 'The resort is 18 km (15 minutes) from the centre and 10 km from the airport. The Aurora Cabins have a heated panoramic glass roof; the Kammi and Komsio glass igloo suites have a 360° view.',
@@ -289,7 +279,7 @@ const en: GlassIgloosCopy = {
   inclusionsEyebrow: 'Same night, different rate',
   inclusionsH2: 'Are dinner, transfers and sauna included?',
   inclusionsBody: [
-    'Examples we could confirm on the resorts’ own websites: Kakslauttanen sells a winter rate with breakfast and dinner included. At Kakslauttanen, private airport transfers are included only in the Luxury Kelo-Glass Igloo price, and Wilderness Hotel Muotka’s three-night Aurora Adventure Break includes transfers from Ivalo airport. In Arctic SnowHotel’s snow rooms, sleeping bags made for extreme cold come with the room.',
+    'Examples we could confirm on the resorts’ own websites: Kakslauttanen sells a winter rate with breakfast and dinner included. At Kakslauttanen, private airport transfers are included only in the Luxury Kelo-Glass Igloo price, and Wilderness Hotel Muotka’s three-night Aurora Adventure Break includes transfers from Ivalo airport.',
     'What a rate includes depends on the rate plan, not only on the resort. Three things are worth checking before you book:',
   ],
   inclusions: [
@@ -337,7 +327,7 @@ const en: GlassIgloosCopy = {
     },
     {
       title: 'Use an aurora alert',
-      body: 'Some resorts send an alert when the aurora appears: Aurora Village Ivalo through an app, and Arctic SnowHotel lists an aurora alarm in its glass igloos. Check before you book whether your resort has one. If your dates are flexible, the aurora tends to be more active around the equinoxes, so March is a good month.',
+      body: 'Some resorts send an alert when the aurora appears: Aurora Village Ivalo does it through an app. Check before you book whether your resort has one. If your dates are flexible, the aurora tends to be more active around the equinoxes, so March is a good month.',
     },
     {
       title: 'Plan the cloudy evening in advance',

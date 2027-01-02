@@ -131,7 +131,6 @@ export const PROPERTIES = withGoogleReviews({
   auroraVillage: { name: "Aurora Village Ivalo", destination: "Aurora Village Ivalo" },
   novaSkyland: { name: "Nova Skyland", destination: "Nova Skyland" },
   northernLightsRanch: { name: "Northern Lights Ranch", destination: "Northern Lights Ranch Köngäs" },
-  arcticSnowHotel: { name: "Arctic SnowHotel", destination: "Arctic Snow Hotel" },
   santasIgloosArcticCircle: { name: "Santa's Igloos Arctic Circle", destination: "Santa's Igloos Arctic Circle" },
   silverBirch: { name: "Silver Birch Resort", destination: "Silver Birch Resort" },
 

@@ -17,7 +17,7 @@ const es: GlassIgloosCopy = {
   seo: {
     title: 'Hoteles iglú en Finlandia. Iglús de cristal en Laponia',
     description:
-      'Iglús de cristal en la Laponia finlandesa, comparados. 11 complejos en Rovaniemi, Saariselkä, Inari y Levi, con aeropuerto, habitaciones y cuándo reservar.',
+      'Iglús de cristal en la Laponia finlandesa, comparados. 10 complejos en Rovaniemi, Saariselkä, Inari y Levi, con aeropuerto, habitaciones y cuándo reservar.',
   },
   breadcrumbHome: 'Inicio',
   breadcrumbPage: 'Hoteles iglú en Finlandia',
@@ -25,7 +25,7 @@ const es: GlassIgloosCopy = {
   adBadge: 'Contiene enlaces de afiliación',
   h1: 'Hoteles iglú en Finlandia',
   lead:
-    'Un iglú de cristal en la Laponia finlandesa puede ser un alojamiento pequeño para dos o tres huéspedes o un chalet de troncos unido a un iglú de cristal. Se llaman igual, pero el edificio, el trozo de cielo que se ve desde la cama y lo que incluye la tarifa cambian de uno a otro. Esta página reúne 11 complejos ordenados por zona, con el aeropuerto más cercano y el tipo de habitación, y le ayuda a elegir la zona que mejor encaje con su viaje.',
+    'Un iglú de cristal en la Laponia finlandesa puede ser un alojamiento pequeño para dos o tres huéspedes o un chalet de troncos unido a un iglú de cristal. Se llaman igual, pero el edificio, el trozo de cielo que se ve desde la cama y lo que incluye la tarifa cambian de uno a otro. Esta página reúne 10 complejos ordenados por zona, con el aeropuerto más cercano y el tipo de habitación, y le ayuda a elegir la zona que mejor encaje con su viaje.',
   heroAlt: 'Iglús de cristal en un bosque nevado del Kakslauttanen Arctic Resort, en Saariselkä, con dos personas caminando por el sendero',
 
   typesEyebrow: 'Primero, los tipos',
@@ -48,30 +48,30 @@ const es: GlassIgloosCopy = {
     {
       title: 'Iglú de nieve (hotel de nieve)',
       tagline: 'Nombre parecido, producto distinto',
-      body: 'Una habitación de nieve y hielo que se reconstruye cada invierno y en la que la temperatura se mantiene entre 0 y −5 °C. El hotel de nieve del Arctic SnowHotel & Glass Igloos, cerca de Rovaniemi, abre cada año el 15 de diciembre, proporciona sacos de dormir para frío extremo y no recomienda que los niños menores de 5 años pasen allí la noche. Un iglú de cristal es una habitación caldeada con vistas al cielo; aquí, la experiencia es la propia noche fría.',
+      body: 'Una habitación de nieve y hielo que se reconstruye cada invierno y en la que la temperatura se mantiene por debajo de 0 °C. Un iglú de cristal es una habitación caldeada con vistas al cielo; aquí, la experiencia es la propia noche fría.',
       forWho: 'Ideal para una noche de aventura. A la mayoría le basta con una.',
     },
   ],
   typesNote: [
-    'El Arctic SnowHotel tiene iglús de cristal y hotel de nieve en el mismo complejo, así que es posible probar ambos. Para ver todos los tipos de alojamiento de Laponia, consulte la ',
+    'Para ver todos los tipos de alojamiento de Laponia, consulte la ',
     { to: '/property-types', label: 'guía de tipos de alojamiento' },
     ' de este sitio y el artículo de LaplandVibes «',
     { href: 'https://laplandvibes.com/es/blog/lapland-glass-cabin-categories/', label: 'Las cabañas de cristal de Laponia, aclaradas' },
     '».',
   ],
   kidsNote:
-    'Si viaja con niños, infórmese primero sobre el hotel de nieve. El Arctic SnowHotel no recomienda que los menores de 5 años pasen la noche en sus habitaciones de nieve. Los iglús de cristal son habitaciones con calefacción, pero las normas de edad y la posibilidad de que un niño comparta cama cambian según el complejo, así que pregunte al reservar.',
+    'Los iglús de cristal son habitaciones con calefacción, pero las normas de edad y la posibilidad de que un niño comparta cama cambian según el complejo, así que pregunte al reservar.',
 
   seasonEyebrow: 'La temporada empieza con la oscuridad',
   seasonH2: 'Temporada de iglús de cristal',
   seasonBody: [
-    'La temporada de los iglús de cristal la marcan las noches oscuras, no la nieve. En la guía mes a mes de este sitio, la temporada de auroras va de septiembre a abril, y algunos complejos abren para coincidir con ella: Levin Iglut y los iglús de cristal del Arctic SnowHotel, el 1 de septiembre. Solo el hotel de nieve espera hasta el 15 de diciembre.',
+    'La temporada de los iglús de cristal la marcan las noches oscuras, no la nieve. En la guía mes a mes de este sitio, la temporada de auroras va de septiembre a abril, y algunos complejos abren para coincidir con ella. Levin Iglut abre el 1 de septiembre.',
     'No hace falta esperar a la nieve. En septiembre y octubre coinciden los colores del otoño y las primeras noches de auroras, y todavía hay disponibilidad. De junio a mediados de julio el sol no se pone y la aurora no se ve en absoluto. Bajo un techo de cristal en verano se contempla el sol de medianoche, que es una experiencia en sí misma, aunque probablemente no sea la que usted venía buscando.',
   ],
 
   tableH2: 'Los complejos por zona y tipo de habitación',
   tableIntro:
-    'La tabla recoge los 11 complejos que este sitio enlaza a través de su socio de reservas, agrupados por zona en las secciones de abajo.',
+    'La tabla recoge los 10 complejos que este sitio enlaza a través de su socio de reservas, agrupados por zona en las secciones de abajo.',
   tableHeaders: { name: 'Complejo', area: 'Zona', airport: 'Aeropuerto más cercano', feature: 'Habitaciones', book: 'Reservar' },
   bookLabel: 'Ver disponibilidad',
   rows: {
@@ -111,12 +111,6 @@ const es: GlassIgloosCopy = {
       airport: 'Ivalo (IVL), unos 45 min',
       feature: 'Aurora Cabins de 29 m² para hasta 4 personas, con techo de cristal calefactado',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'Lehtojärvi, a 30 min del centro de Rovaniemi',
-      airport: 'Rovaniemi (RVN), 40 min',
-      feature: 'Iglús de cristal con calefacción desde el 1 de septiembre y un hotel de nieve que se reconstruye cada invierno (desde el 15 de diciembre, de 0 a −5 °C)',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'Rovaniemi, a 18 km (15 min) del centro',
@@ -152,10 +146,6 @@ const es: GlassIgloosCopy = {
       intro:
         'El aeropuerto de Rovaniemi (RVN) está a 10 km del centro de la ciudad. Un iglú en los alrededores de Rovaniemi es la opción sensata si su viaje es corto, si también quiere visitar el Pueblo de Papá Noel o si prefiere pasar el menor tiempo posible en traslados.',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos (Lehtojärvi)',
-          body: 'Iglús de cristal desde el 1 de septiembre y hotel de nieve desde el 15 de diciembre, a 30 minutos del centro de la ciudad y a 40 del aeropuerto. El complejo menciona una alarma de auroras entre los servicios de sus iglús de cristal.',
-        },
         {
           name: 'Apukka Resort',
           body: 'El complejo está a 18 km (15 minutos) del centro y a 10 km del aeropuerto. Las Aurora Cabins tienen un techo panorámico de cristal calefactado; las suites iglú de cristal Kammi y Komsio ofrecen vistas de 360°.',
@@ -288,7 +278,7 @@ const es: GlassIgloosCopy = {
   inclusionsEyebrow: 'Misma noche, distinta tarifa',
   inclusionsH2: '¿La tarifa incluye cena, traslados y sauna?',
   inclusionsBody: [
-    'Ejemplos que hemos podido confirmar en las webs de los propios complejos: Kakslauttanen vende una tarifa de invierno con desayuno y cena incluidos. En Kakslauttanen, los traslados privados desde el aeropuerto solo están incluidos en el precio del Luxury Kelo-Glass Igloo, y el Aurora Adventure Break de tres noches del Wilderness Hotel Muotka incluye los traslados desde el aeropuerto de Ivalo. En las habitaciones de nieve del Arctic SnowHotel, los sacos de dormir para frío extremo van incluidos.',
+    'Ejemplos que hemos podido confirmar en las webs de los propios complejos: Kakslauttanen vende una tarifa de invierno con desayuno y cena incluidos. En Kakslauttanen, los traslados privados desde el aeropuerto solo están incluidos en el precio del Luxury Kelo-Glass Igloo, y el Aurora Adventure Break de tres noches del Wilderness Hotel Muotka incluye los traslados desde el aeropuerto de Ivalo.',
     'Lo que incluye una tarifa depende del plan tarifario, no solo del complejo. Antes de reservar, conviene comprobar tres cosas:',
   ],
   inclusions: [
@@ -336,7 +326,7 @@ const es: GlassIgloosCopy = {
     },
     {
       title: 'Use un aviso de auroras boreales',
-      body: 'Algunos complejos avisan cuando aparece la aurora: Aurora Village Ivalo lo hace a través de una app, y el Arctic SnowHotel incluye una alarma de auroras en sus iglús de cristal. Antes de reservar, compruebe si su complejo tiene una. Si sus fechas son flexibles, la aurora suele estar más activa en torno a los equinoccios, así que marzo es un buen mes.',
+      body: 'Algunos complejos avisan cuando aparece la aurora: Aurora Village Ivalo lo hace a través de una app. Antes de reservar, compruebe si su complejo tiene una. Si sus fechas son flexibles, la aurora suele estar más activa en torno a los equinoccios, así que marzo es un buen mes.',
     },
     {
       title: 'Planifique de antemano la noche nublada',

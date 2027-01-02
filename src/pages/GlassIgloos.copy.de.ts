@@ -12,7 +12,7 @@ const de: GlassIgloosCopy = {
   seo: {
     title: 'Glasiglu in Finnland. Iglu-Hotels in Lappland im Vergleich',
     description:
-      'Glasiglus in Finnisch-Lappland im Vergleich. 11 Resorts in Rovaniemi, Saariselkä, Inari und Levi, mit nächstem Flughafen, Zimmertyp und Buchungszeitpunkt.',
+      'Glasiglus in Finnisch-Lappland im Vergleich. 10 Resorts in Rovaniemi, Saariselkä, Inari und Levi, mit nächstem Flughafen, Zimmertyp und Buchungszeitpunkt.',
   },
   breadcrumbHome: 'Startseite',
   breadcrumbPage: 'Glasiglus in Finnland',
@@ -20,7 +20,7 @@ const de: GlassIgloosCopy = {
   adBadge: 'Enthält Werbelinks',
   h1: 'Glasiglu in Finnland',
   lead:
-    'Ein Glasiglu in Finnisch-Lappland kann eine kleine Einheit für zwei oder drei Gäste sein oder ein Blockhaus, an das ein Glasiglu angebaut ist. Der Name ist derselbe, aber das Gebäude, die Größe des Himmelsausschnitts über dem Bett und das, was im Preis enthalten ist, sind es nicht. Diese Seite stellt 11 Resorts nach Region, nächstem Flughafen und Zimmertyp nebeneinander und hilft Ihnen, eine Region zu wählen, die zu Ihrer Reise passt.',
+    'Ein Glasiglu in Finnisch-Lappland kann eine kleine Einheit für zwei oder drei Gäste sein oder ein Blockhaus, an das ein Glasiglu angebaut ist. Der Name ist derselbe, aber das Gebäude, die Größe des Himmelsausschnitts über dem Bett und das, was im Preis enthalten ist, sind es nicht. Diese Seite stellt 10 Resorts nach Region, nächstem Flughafen und Zimmertyp nebeneinander und hilft Ihnen, eine Region zu wählen, die zu Ihrer Reise passt.',
   heroAlt: 'Glasiglus im verschneiten Wald des Kakslauttanen Arctic Resort in Saariselkä, zwei Menschen gehen auf dem Weg',
 
   typesEyebrow: 'Erst die Typen kennen',
@@ -43,30 +43,30 @@ const de: GlassIgloosCopy = {
     {
       title: 'Schneeiglu (Schneehotel)',
       tagline: 'Ähnlicher Name, anderes Produkt',
-      body: 'Ein Zimmer aus Schnee und Eis, das jeden Winter neu gebaut wird und in dem die Temperatur zwischen 0 und −5 °C bleibt. Das Schneehotel des Arctic SnowHotel & Glass Igloos bei Rovaniemi öffnet jedes Jahr am 15. Dezember, stellt Schlafsäcke für extreme Kälte bereit und rät von einer Übernachtung mit Kindern unter 5 Jahren ab. Ein Glasiglu ist ein warmes Zimmer mit Blick in den Himmel; hier ist die kalte Nacht selbst das Erlebnis.',
+      body: 'Ein Zimmer aus Schnee und Eis, das jeden Winter neu gebaut wird und in dem die Temperatur unter 0 °C bleibt. Dezember, stellt Schlafsäcke für extreme Kälte bereit und rät von einer Übernachtung mit Kindern unter 5 Jahren ab. Ein Glasiglu ist ein warmes Zimmer mit Blick in den Himmel; hier ist die kalte Nacht selbst das Erlebnis.',
       forWho: 'Ideal für eine Nacht Abenteuer. Den meisten reicht eine Nacht.',
     },
   ],
   typesNote: [
-    'Das Arctic SnowHotel hat Glasiglus und das Schneehotel im selben Resort, Sie können also beides ausprobieren. Alle Unterkunftsarten in Lappland finden Sie im ',
+    'Alle Unterkunftsarten in Lappland finden Sie im ',
     { to: '/property-types', label: 'Überblick über die Unterkunftsarten' },
     ' auf dieser Website und im ',
     { href: 'https://laplandvibes.com/de/blog/lapland-glass-cabin-categories/', label: 'Artikel über die Kategorien von Glasiglus' },
     ' von LaplandVibes.',
   ],
   kidsNote:
-    'Mit Kindern sollten Sie sich zuerst über das Schneehotel informieren. Das Arctic SnowHotel rät von einer Nacht in den Schneezimmern mit Kindern unter 5 Jahren ab. Glasiglus sind beheizte Zimmer, aber Altersregeln und die Frage, ob ein Kind im Bett der Eltern schlafen darf, sind je nach Resort verschieden. Fragen Sie bei der Buchung nach.',
+    'Glasiglus sind beheizte Zimmer, aber Altersregeln und die Frage, ob ein Kind im Bett der Eltern schlafen darf, sind je nach Resort verschieden. Fragen Sie bei der Buchung nach.',
 
   seasonEyebrow: 'Die Saison beginnt mit der Dunkelheit',
   seasonH2: 'Glasiglu-Saison',
   seasonBody: [
-    'Die Glasiglu-Saison richtet sich nach den dunklen Nächten, nicht nach dem Schnee. Im Monatsüberblick dieser Website reicht die Polarlichtsaison von September bis April, und einige Resorts öffnen passend dazu: Levin Iglut und die Glasiglus des Arctic SnowHotel öffnen beide am 1. September. Nur das Schneehotel wartet bis zum 15. Dezember.',
+    'Die Glasiglu-Saison richtet sich nach den dunklen Nächten, nicht nach dem Schnee. Im Monatsüberblick dieser Website reicht die Polarlichtsaison von September bis April, und einige Resorts öffnen passend dazu. Levin Iglut öffnet am 1. September.',
     'Sie müssen nicht auf Schnee warten. Im September und Oktober treffen Herbstfarben und die ersten Polarlichtnächte zusammen, und es ist noch etwas frei. Von Juni bis Mitte Juli geht die Sonne nicht unter, und Polarlichter sind überhaupt nicht zu sehen. Unter einem Glasdach im Sommer sehen Sie stattdessen die Mitternachtssonne. Auch das ist ein Erlebnis, aber vermutlich nicht das, weswegen Sie kommen.',
   ],
 
   tableH2: 'Die Resorts nach Region und Zimmertyp',
   tableIntro:
-    'Die Tabelle zeigt die 11 Resorts, auf die diese Website über ihren Buchungspartner verlinkt, in den Abschnitten unten nach Region geordnet.',
+    'Die Tabelle zeigt die 10 Resorts, auf die diese Website über ihren Buchungspartner verlinkt, in den Abschnitten unten nach Region geordnet.',
   tableHeaders: { name: 'Resort', area: 'Region', airport: 'Nächster Flughafen', feature: 'Zimmer', book: 'Buchen' },
   bookLabel: 'Verfügbarkeit prüfen',
   rows: {
@@ -106,12 +106,6 @@ const de: GlassIgloosCopy = {
       airport: 'Ivalo (IVL), etwa 45 Min.',
       feature: 'Aurora Cabins mit 29 m² für bis zu 4 Personen, beheiztes Glasdach',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'Lehtojärvi, 30 Min. vom Zentrum Rovaniemis',
-      airport: 'Rovaniemi (RVN), 40 Min.',
-      feature: 'Beheizte Glasiglus ab dem 1. September und ein Schneehotel, das jeden Winter neu gebaut wird (ab dem 15. Dezember, 0 bis −5 °C)',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'Rovaniemi, 18 km (15 Min.) vom Zentrum',
@@ -147,10 +141,6 @@ const de: GlassIgloosCopy = {
       intro:
         'Der Flughafen Rovaniemi (RVN) liegt 10 km vom Stadtzentrum. Ein Iglu rund um Rovaniemi ist die vernünftige Wahl, wenn Ihre Reise kurz ist, wenn Sie auch das Weihnachtsmanndorf sehen möchten oder wenn Sie möglichst wenig Zeit mit Transfers verbringen wollen.',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos (Lehtojärvi)',
-          body: 'Glasiglus ab dem 1. September und ein Schneehotel ab dem 15. Dezember, 30 Minuten vom Stadtzentrum und 40 vom Flughafen. Das Resort führt einen Polarlicht-Alarm in der Ausstattung seiner Glasiglus auf.',
-        },
         {
           name: 'Apukka Resort',
           body: 'Das Resort liegt 18 km (15 Minuten) vom Zentrum und 10 km vom Flughafen. Die Aurora Cabins haben ein beheiztes Panorama-Glasdach, die Glasiglu-Suiten Kammi und Komsio einen 360°-Blick.',
@@ -283,7 +273,7 @@ const de: GlassIgloosCopy = {
   inclusionsEyebrow: 'Gleiche Nacht, anderer Tarif',
   inclusionsH2: 'Abendessen, Transfer und Sauna inklusive?',
   inclusionsBody: [
-    'Beispiele, die wir auf den eigenen Websites der Resorts bestätigen konnten: Kakslauttanen bietet eine Winterrate mit Frühstück und Abendessen an. Bei Kakslauttanen sind private Flughafentransfers nur im Preis des Luxury Kelo-Glass Igloo enthalten, und das Aurora Adventure Break des Wilderness Hotel Muotka mit drei Nächten schließt Transfers vom Flughafen Ivalo ein. In den Schneezimmern des Arctic SnowHotel gehören Schlafsäcke für extreme Kälte zum Zimmer.',
+    'Beispiele, die wir auf den eigenen Websites der Resorts bestätigen konnten: Kakslauttanen bietet eine Winterrate mit Frühstück und Abendessen an. Bei Kakslauttanen sind private Flughafentransfers nur im Preis des Luxury Kelo-Glass Igloo enthalten, und das Aurora Adventure Break des Wilderness Hotel Muotka mit drei Nächten schließt Transfers vom Flughafen Ivalo ein.',
     'Was im Preis enthalten ist, hängt vom gebuchten Tarif ab, nicht nur vom Resort. Drei Dinge sollten Sie vor der Buchung prüfen:',
   ],
   inclusions: [
@@ -331,7 +321,7 @@ const de: GlassIgloosCopy = {
     },
     {
       title: 'Einen Polarlicht-Alarm nutzen',
-      body: 'Manche Resorts melden sich, wenn das Polarlicht erscheint: Aurora Village Ivalo per App, und das Arctic SnowHotel führt in seinen Glasiglus einen Polarlicht-Alarm auf. Prüfen Sie vor der Buchung, ob Ihr Resort so etwas hat. Wenn Ihre Reisedaten flexibel sind: Rund um die Tagundnachtgleichen ist das Polarlicht meist aktiver, der März ist deshalb ein guter Monat.',
+      body: 'Manche Resorts melden sich, wenn das Polarlicht erscheint: Aurora Village Ivalo zum Beispiel per App. Prüfen Sie vor der Buchung, ob Ihr Resort so etwas hat. Wenn Ihre Reisedaten flexibel sind: Rund um die Tagundnachtgleichen ist das Polarlicht meist aktiver, der März ist deshalb ein guter Monat.',
     },
     {
       title: 'Den bewölkten Abend vorher planen',

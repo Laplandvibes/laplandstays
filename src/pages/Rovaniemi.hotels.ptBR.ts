@@ -7,7 +7,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * Círculo Polar Ártico, moto de neve, parceiro de reservas.
  */
 const ptBR: RovaniemiHotelsCopy = {
-  intro: '20 hotéis em quatro regiões. Cada nome abre a página do próprio hotel no nosso parceiro de reservas, com preços para as suas datas de viagem.',
+  intro: '19 hotéis em quatro regiões. Cada nome abre a página do próprio hotel no nosso parceiro de reservas, com preços para as suas datas de viagem.',
   groups: [
     {
       title: 'Centro da cidade',
@@ -44,7 +44,6 @@ const ptBR: RovaniemiHotelsCopy = {
       title: 'Fora da cidade',
       items: [
         { key: 'apukka', note: 'Iglus de vidro entre dois lagos em plena natureza, a 18 km da cidade; o resort tem ônibus próprio até o centro.' },
-        { key: 'arcticSnowHotel', note: 'Hotel de neve e gelo a partir de 15 de dezembro e iglus de vidro aquecidos com teto de vidro de 360°, a 26 km do centro.' },
         { key: 'invisibleForest', note: 'Suítes de vidro espelhado com sauna privativa, banheira externa e cozinha, à beira do rio Ounasjoki, a menos de 10 minutos de carro do centro.' },
         { key: 'silverBirch', note: 'Apenas cinco cabanas de vidro, a três metros do chão, à beira de um lago perto de Oikarainen, vendidas para estadias de várias noites.' },
       ],

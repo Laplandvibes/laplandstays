@@ -6,7 +6,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * (numeroportti). Aanspreekvorm u (netwerkstandaard); de knoppen openen voor nl Trip.com, de intro noemt geen naam.
  */
 const nl: RovaniemiHotelsCopy = {
-  intro: '20 hotels in vier gebieden. Elke naam opent de eigen pagina van dat hotel bij onze boekingspartner, met prijzen voor uw reisdata.',
+  intro: '19 hotels in vier gebieden. Elke naam opent de eigen pagina van dat hotel bij onze boekingspartner, met prijzen voor uw reisdata.',
   groups: [
     {
       title: 'Stadscentrum',
@@ -43,7 +43,6 @@ const nl: RovaniemiHotelsCopy = {
       title: 'Buiten de stad',
       items: [
         { key: 'apukka', note: 'Glazen iglo’s tussen twee meren in de wildernis, 18 km van de stad; het resort heeft een eigen pendelbus naar het centrum.' },
-        { key: 'arcticSnowHotel', note: 'Een sneeuw- en ijshotel vanaf 15 december en verwarmde glazen iglo’s met een 360°-glasdak, 26 km van het centrum.' },
         { key: 'invisibleForest', note: 'Suites van verspiegeld glas met een eigen sauna, een hottub buiten en een keuken, aan de Ounasjoki op minder dan 10 minuten rijden van het centrum.' },
         { key: 'silverBirch', note: 'Slechts vijf glazen huisjes, drie meter boven de grond aan de oever van een meer bij Oikarainen, te boeken voor een verblijf van meerdere nachten.' },
       ],

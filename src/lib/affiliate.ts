@@ -310,7 +310,7 @@ function buildPropertySearchLang(lang: Lang = "en") {
   arcticTreeHouse: link('arcticTreeHouse'),
   starArctic: link('starArctic'),
   auroraVillage: link('auroraVillage'),
-  arcticSnowHotel: link('arcticSnowHotel'),
+  santasIgloosArcticCircle: link('santasIgloosArcticCircle'),
   nellim: link('nellim'),
   muotka: link('muotka'),
   novaSkyland: link('novaSkyland'),

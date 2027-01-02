@@ -17,7 +17,7 @@ export type Rich = RichPart[]
 /** Rows of the property table, in display order (GlassIgloos.tsx ROWS). */
 export type IglooRowKey =
   | 'kakslauttanen' | 'starArctic' | 'muotka' | 'auroraVillage' | 'nellim' | 'wildernessInari'
-  | 'arcticSnowHotel' | 'apukka' | 'novaSkyland' | 'santasIgloosArcticCircle' | 'levinIglut' | 'northernLightsRanch'
+  | 'apukka' | 'novaSkyland' | 'santasIgloosArcticCircle' | 'levinIglut' | 'northernLightsRanch'
 
 export interface IglooRowCopy {
   name: string

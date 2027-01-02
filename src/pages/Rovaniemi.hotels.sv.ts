@@ -7,7 +7,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * Ounasjoki, fjället Ounasvaara (som i sajtens sv-text), bastu/bastur, badtunna. Tilltal: du.
  */
 const sv: RovaniemiHotelsCopy = {
-  intro: '20 hotell i fyra områden. Varje namn öppnar hotellets egen sida hos vår bokningspartner, med priser för dina resdatum.',
+  intro: '19 hotell i fyra områden. Varje namn öppnar hotellets egen sida hos vår bokningspartner, med priser för dina resdatum.',
   groups: [
     {
       title: 'Centrum',
@@ -44,7 +44,6 @@ const sv: RovaniemiHotelsCopy = {
       title: 'Utanför staden',
       items: [
         { key: 'apukka', note: 'Glasigloor mellan två vildmarkssjöar, 18 km från staden, med anläggningens egen skyttelbuss till centrum.' },
-        { key: 'arcticSnowHotel', note: 'Snö- och ishotell från den 15 december och uppvärmda glasigloor med 360°-glastak, 26 km från centrum.' },
         { key: 'invisibleForest', note: 'Sviter i speglande glas med egen bastu, badtunna utomhus och kök, vid älven Ounasjoki, mindre än 10 minuters bilväg från centrum.' },
         { key: 'silverBirch', note: 'Bara fem glasstugor, tre meter över marken vid en sjö nära Oikarainen; de säljs för vistelser på flera nätter.' },
       ],

@@ -3,7 +3,7 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
 /**
  * Svensk is- och snöhotellsida, /sv/ice-hotels. Översatt från IceHotels.copy.en.ts 22.10.2026.
  * Efterfrågan mätt med OpenSEO, marknad Sverige (22.10.2026): icehotel 9 900/månad, ishotellet 8 100,
- * ishotellet jukkasjärvi 5 400 (alla tre = ICEHOTEL i Jukkasjärvi), arctic snowhotel 90, snowcastle kemi 90,
+ * ishotellet jukkasjärvi 5 400 (alla tre = ICEHOTEL i Jukkasjärvi), snowcastle kemi 90,
  * ishotell finland 10. En svensk som söker "ishotell" menar Jukkasjärvi, så titeln leder med "Ishotell i
  * Finland", beskrivning, h1 och ingress säger "finska Lappland", och ingressen nämner ICEHOTEL i Jukkasjärvi
  * redan i andra meningen (uppgiften står i den engelska textens Sverige-avsnitt). Tilltal: du
@@ -18,39 +18,21 @@ const sv: IceHotelsCopy = {
   seo: {
     title: 'Ishotell i Finland. Här kan du sova i snö i Lappland',
     description:
-      'Här sover du i snö i finska Lappland. Arctic SnowHotel i Rovaniemi, SnowVillage nära Ylläs och snöigloor vid Pyhä, samt dagsbesök.',
+      'Här sover du i snö i finska Lappland. SnowVillage nära Ylläs och snöigloor vid Pyhä, vad som ingår i natten och vad du kan besöka på dagen.',
   },
   breadcrumbHome: 'Hem',
   breadcrumbPage: 'Ishotell i finska Lappland',
-  keywords: ['ishotell finland', 'snöhotell finland', 'arctic snowhotel', 'snowvillage lappland', 'snöhotell finska lappland', 'ishotell rovaniemi', 'snowcastle kemi'],
+  keywords: ['ishotell finland', 'snöhotell finland', 'snowvillage lappland', 'snöhotell finska lappland', 'ishotell rovaniemi', 'snowcastle kemi'],
   adBadge: 'Innehåller reklamlänkar',
   h1: 'Ishotell i Finland',
   lead:
-    'Vintern 2026–27 finns det tre ställen i finska Lappland där du kan sova i ett rum byggt av snö. Det är Arctic SnowHotel nära Rovaniemi, SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL, ligger i Sverige. Här ser du vad som ingår i en natt på varje ställe och vilka du kan besöka utan att övernatta.',
-  heroAlt: 'En snösvit på Arctic SnowHotel nära Rovaniemi, med klara ispelare under snövalv, en säng med pälsfällar bakom dem och en renfäll i förgrunden',
+    'Vintern 2026–27 finns det två ställen i finska Lappland där du kan sova i ett rum byggt av snö. Det är SnowVillage nära Ylläs och Lucky Ranchs snöigloor nära Pyhä. Det mest kända ishotellet, ICEHOTEL, ligger i Sverige. Här ser du vad som ingår i en natt på varje ställe och vilka du kan besöka utan att övernatta.',
+  heroAlt: "En byggnad av snö med välvd dörröppning i SnowVillage i Lainio nära Ylläs, under en blå himmel",
 
   staysEyebrow: 'Snöhotell i Lappland',
   staysH2: 'Här kan du sova i snö',
   staysIntro:
-    'Alla tre byggs upp på nytt varje vinter, så rum, teman och datum ändras från år till år. Här nedan följer vad varje ställe skriver på sin egen webbplats om den kommande säsongen.',
-  arctic: {
-    name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi. Cirka 26 km (30 min) från centrum och Jultomtens by och 40 min från flygplatsen',
-    facts: [
-      'Snöhotellet är öppet från den 15 december till den 31 mars.',
-      'Inne i snö- och ishotellet ligger temperaturen mellan 0 och −5 °C.',
-      'I övernattningen ingår sovsäckar gjorda för extrem kyla, tillgång till den varma Snowhotel Lounge, en gemensam finsk bastu och frukostbuffé.',
-      'Snörummet är ditt från kl. 21. Middag och transfer från Rovaniemi ingår inte i rumspriset. De ingår i anläggningens paket.',
-      'Övernattning rekommenderas inte för barn under 5 år.',
-    ],
-    glassNote: [
-      'Samma anläggning har också uppvärmda glasigloor, som är öppna från den 1 september. De jämförs med tio andra anläggningar på vår ',
-      { to: '/glass-igloos', label: 'sida om glasigloor' },
-      '.',
-    ],
-    ctaLabel: 'Se priser och lediga rum',
-    ctaNote: 'Öppnar anläggningens egen sida hos vår bokningspartner Sembo, med priser för dina resdatum.',
-  },
+    'Båda byggs upp på nytt varje vinter, så rum, teman och datum ändras från år till år. Här nedan följer vad varje ställe skriver på sin egen webbplats om den kommande säsongen.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, nära Ylläs',
@@ -72,27 +54,23 @@ const sv: IceHotelsCopy = {
     ],
   },
 
+  nearby: { title: "Ett varmt rum i närheten", yllas: "Alla boenden i Ylläs", pyha: "Alla boenden i Pyhä", yllasGuide: "Guide till Ylläs", pyhaGuide: "Guide till Pyhä och Luosto" },
+
   nightEyebrow: 'Innan du bokar',
   nightH2: 'Så är det att sova i snö',
   night: [
-    { title: 'Under noll hela natten', body: 'På Arctic SnowHotel är det mellan 0 och −5 °C i rummet hela natten, och på Lucky Ranch är det alltid under 0 °C. Kylan hör till. Vill du ha ett uppvärmt rum väljer du en glasigloo.' },
-    { title: 'Sovsäcken håller dig varm', body: 'Arctic SnowHotel ger dig sovsäckar gjorda för extrem kyla, och Lucky Ranch varma sovsäckar och värmeflaskor. Du behöver inte ta med någon egen.' },
-    { title: 'Ett varmt rum alldeles intill', body: 'Arctic SnowHotel har den varma Snowhotel Lounge och en bastu, Lucky Ranch ett varmt basläger bredvid igloorna. Blir natten för kall har du någonstans att ta vägen.' },
-    { title: 'Barn', body: 'Arctic SnowHotel avråder från en natt i snörummen för barn under 5 år. Lucky Ranch rekommenderar sina igloor för friska vuxna och barn. SnowVillage anger ingen åldersgräns, så fråga innan du bokar.' },
+    { title: 'Under noll hela natten', body: "I snöigloorna på Lucky Ranch är det alltid under 0 °C. Kylan hör till. Vill du ha ett uppvärmt rum väljer du en glasigloo." },
+    { title: 'Sovsäcken håller dig varm', body: "Lucky Ranch ger dig en varm sovsäck och en värmeflaska. Du behöver inte ta med någon egen." },
+    { title: 'Ett varmt rum alldeles intill', body: "Lucky Ranch har ett varmt basläger bredvid igloorna. Blir natten för kall har du någonstans att ta vägen." },
+    { title: 'Barn', body: "Lucky Ranch rekommenderar sina igloor för friska vuxna och barn. SnowVillage anger ingen åldersgräns, så fråga innan du bokar." },
   ],
 
   visitsEyebrow: 'Utan övernattning',
   visitsH2: 'Snö och is att besöka på dagen',
   visitsIntro:
-    'Du kan också gå genom rum av snö och is utan att sova där. Arctic SnowHotel och SnowVillage säljer dagsbiljetter. Snowman World och snöslottet i Kemi tar bara emot dagsbesökare.',
+    'Du kan också gå genom rum av snö och is utan att sova där. SnowVillage säljer dagsbiljetter. Snowman World och snöslottet i Kemi tar bara emot dagsbesökare.',
   visitHeaders: { name: 'Anläggning', place: 'Var', season: 'Säsong', what: 'Vad du ser' },
   visits: [
-    {
-      name: 'Arctic SnowHotel',
-      place: 'Rovaniemi, 26 km från centrum',
-      season: '15 december – 31 mars, varje dag kl. 10.00–20.00',
-      what: 'Dagsbiljett till snö- och iskonsten, iskapellet, isrestaurangen och isbaren. Du kan lägga till en guidad tur på 45 minuter.',
-    },
     {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',
@@ -124,7 +102,7 @@ const sv: IceHotelsCopy = {
   nextH2: 'Om en kall natt räcker',
   next: [
     [
-      'En glasigloo är ett uppvärmt rum med himlen ovanför sängen. Vi jämför 11 anläggningar med glasigloor på vår ',
+      'En glasigloo är ett uppvärmt rum med himlen ovanför sängen. Vi jämför 10 anläggningar med glasigloor på vår ',
       { to: '/glass-igloos', label: 'sida om glasigloor' },
       '.',
     ],

@@ -96,7 +96,6 @@ const TARGETS = {
   auroraVillage:            { queryCity: 'Ivalo, Lapland, Finland',             locality: ['ivalo', 'inari'] },
   novaSkyland:              { queryCity: 'Rovaniemi, Lapland, Finland',         locality: ['rovaniemi', 'ounasvaara'] },
   northernLightsRanch:      { queryCity: 'Köngäs, Kittilä, Lapland, Finland',   locality: ['kongas', 'kittila', 'levi'] },
-  arcticSnowHotel:          { queryCity: 'Rovaniemi, Lapland, Finland',         locality: ['rovaniemi', 'lehtojarvi', 'sinetta'] },
   santasIgloosArcticCircle: { queryCity: 'Santa Claus Village, Rovaniemi, Lapland, Finland', locality: ['rovaniemi', 'napapiiri'] },
   silverBirch:              { queryCity: 'Rovaniemi, Lapland, Finland',         locality: ['rovaniemi'] },
 
@@ -265,8 +264,8 @@ function nameGate(expected, candidate) {
     return { ok: true, score: 1, how: 'containment' };
   }
 
-  // 2. Containment that only works once spacing is ignored ("Arctic SnowHotel"
-  //    vs "Arctic Snow Hotel"). Tolerated, but the chain guard applies: without
+  // 2. Containment that only works once spacing is ignored ("Star Arctic"
+  //    vs "StarArctic"). Tolerated, but the chain guard applies: without
   //    word boundaries this path cannot tell a prefix sibling from a spelling
   //    variant on its own.
   if (b.includes(a) || a.includes(b)) {
@@ -389,6 +388,8 @@ async function main() {
 
     for (const p of places) {
       const candName = p.displayName?.text || '';
+      // Sääntö 151 (Vesa 2.1.2027): tätä hotellia ei haeta eikä hyväksytä minkään kohteen osumaksi.
+      if (/arctic\s*snow\s*hotel/i.test(candName)) continue;
       const n = nameGate(prop.name, candName);
       if (!n.ok) {
         rejected.push(`"${candName}" name mismatch (${n.how})`);

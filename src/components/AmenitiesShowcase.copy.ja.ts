@@ -17,8 +17,8 @@ const copy: Copy = {
       {
         title: 'オーロラ通知',
         body: '客室にアラームがある宿もあれば、スマートフォンのアプリで知らせる宿もあります。どのように知らせてもらえるかは、予約時に確認してください。',
-        lookForIn: 'Arctic SnowHotelのガラスイグルー、Santa’s Igloos Arctic Circle、Aurora Village Ivalo。',
-        exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'],
+        lookForIn: 'Santa’s Igloos Arctic Circle、Aurora Village Ivalo。',
+        exampleNames: ['Santa’s Igloos Arctic Circle', 'Aurora Village Ivalo'],
       },
       {
         title: '薪式の暖炉',

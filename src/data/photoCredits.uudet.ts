@@ -7,6 +7,21 @@ import type { PhotoEntry } from './photoCredits'
  */
 export const UUDET_KUVAT: Record<string, PhotoEntry> = {
   // Yläkuvat 2.1.2027 (Vesa: yläkuva näyttää majoituksen, ei revontulta). Kohteiden omat kuvat Sembon hotellisivulta, ei rajausta tiedostossa.
+  'yla-jaahotellit': {
+    place: { latin: 'SnowVillage, Lainio, Kittilä', ja: 'SnowVillage、ライニオ、キッティラ', ko: 'SnowVillage, 라이니오, 키틸래', 'zh-CN': 'SnowVillage、Lainio、基蒂萊' },
+    receipt: {
+      source: 'Wikimedia Commons', id: 'Lainio Snow Village Kittilä 20190417 02.jpg', url: 'https://commons.wikimedia.org/wiki/File:Lainio_Snow_Village_Kittil%C3%A4_20190417_02.jpg',
+      license: 'CC0 1.0', author: 'Estormiz', date: '2019-04-17', retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'mukavuus-palju': {
+    partnerCredit: 'Sembo',
+    place: { latin: 'Pyhä Igloos, Pyhätunturi', ja: 'Pyhä Igloos、ピュハトゥントゥリ' },
+    receipt: {
+      source: 'Sembo', id: 'i.travelapi.com/lodging/29000000/28930000/28927700/28927628/9bdf30e3.jpg', url: 'https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/901011', license: 'Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois', author: 'Pyhä Igloos / Sembo', date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
   'yla-inari': {
     partnerCredit: 'Sembo',
     place: { latin: "Wilderness Hotel Nellim & Igloos, Inari", ja: "Wilderness Hotel Nellim & Igloos、イナリ", ko: "Wilderness Hotel Nellim & Igloos, 이나리", 'zh-CN': "Wilderness Hotel Nellim & Igloos、伊納里" },

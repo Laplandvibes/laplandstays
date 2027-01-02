@@ -7,7 +7,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * Polarlicht-Alarm, Reisedaten. Anrede: Sie. Straßennamen „an der Koskikatu“ wie in den deutschen Nachrichten.
  */
 const de: RovaniemiHotelsCopy = {
-  intro: '20 Hotels in vier Gegenden. Jeder Name öffnet die Seite dieses Hotels bei unserem Buchungspartner, mit Preisen für Ihre Reisedaten.',
+  intro: '19 Hotels in vier Gegenden. Jeder Name öffnet die Seite dieses Hotels bei unserem Buchungspartner, mit Preisen für Ihre Reisedaten.',
   groups: [
     {
       title: 'Stadtzentrum',
@@ -44,7 +44,6 @@ const de: RovaniemiHotelsCopy = {
       title: 'Außerhalb der Stadt',
       items: [
         { key: 'apukka', note: 'Glasiglus zwischen zwei Seen in der Wildnis, 18 km von der Stadt, mit resorteigenem Shuttlebus ins Zentrum.' },
-        { key: 'arcticSnowHotel', note: 'Ein Schnee- und Eishotel ab dem 15. Dezember und beheizte Glasiglus mit 360°-Glasdach, 26 km vom Zentrum.' },
         { key: 'invisibleForest', note: 'Suiten aus verspiegeltem Glas mit eigener Sauna, Außenwhirlpool und Küche, am Ounasjoki, unter 10 Autominuten vom Zentrum.' },
         { key: 'silverBirch', note: 'Nur fünf Glashütten, drei Meter über dem Boden an einem Seeufer bei Oikarainen; angeboten werden Aufenthalte über mehrere Nächte.' },
       ],

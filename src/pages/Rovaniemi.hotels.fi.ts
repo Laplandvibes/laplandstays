@@ -6,7 +6,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * Natiivilukija 23.10.2026: kieli luettu ja korjattu (loki natiivi-fi-CDE-20261023.md).
  */
 const fi: RovaniemiHotelsCopy = {
-  intro: 'Listalla on 20 hotellia neljällä alueella. Hotellin nimestä aukeaa sen sivu varauskumppanimme palvelussa, jossa näet hinnat valitsemillesi päiville.',
+  intro: 'Listalla on 19 hotellia neljällä alueella. Hotellin nimestä aukeaa sen sivu varauskumppanimme palvelussa, jossa näet hinnat valitsemillesi päiville.',
   groups: [
     {
       title: 'Keskusta',
@@ -43,7 +43,6 @@ const fi: RovaniemiHotelsCopy = {
       title: 'Kaupungin ulkopuolella',
       items: [
         { key: 'apukka', note: 'Lasi-igluja kahden erämaajärven välissä, 18 km kaupungista. Lomakeskuksen oma bussi kulkee keskustaan.' },
-        { key: 'arcticSnowHotel', note: 'Lumi- ja jäähotelli 15.12. alkaen sekä lämmitettyjä lasi-igluja, joissa on 360° lasikatto. Keskustaan 26 km.' },
         { key: 'invisibleForest', note: 'Peililasisviittejä Ounasjoen varressa alle 10 minuutin ajomatkan päässä keskustasta. Jokaisessa oma sauna, ulkoporeallas ja keittiö.' },
         { key: 'silverBirch', note: 'Vain viisi lasimökkiä kolmen metrin korkeudella maasta järven rannalla Oikaraisen lähellä. Mökit myydään usean yön lomina.' },
       ],

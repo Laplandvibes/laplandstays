@@ -6,7 +6,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * vocabulario del sitio (Pueblo de Papá Noel, Círculo Polar Ártico, fjäll, socio de reservas).
  */
 const es: RovaniemiHotelsCopy = {
-  intro: '20 hoteles en cuatro zonas. Cada nombre abre la página de ese hotel en nuestro socio de reservas, con precios para sus fechas de viaje.',
+  intro: '19 hoteles en cuatro zonas. Cada nombre abre la página de ese hotel en nuestro socio de reservas, con precios para sus fechas de viaje.',
   groups: [
     {
       title: 'Centro de la ciudad',
@@ -43,7 +43,6 @@ const es: RovaniemiHotelsCopy = {
       title: 'Fuera de la ciudad',
       items: [
         { key: 'apukka', note: 'Iglús de cristal entre dos lagos en plena naturaleza, a 18 km de la ciudad, con autobús lanzadera propio hasta el centro.' },
-        { key: 'arcticSnowHotel', note: 'Un hotel de nieve y hielo desde el 15 de diciembre e iglús de cristal con calefacción y techo de cristal de 360°, a 26 km del centro.' },
         { key: 'invisibleForest', note: 'Suites de cristal espejado con sauna privada, jacuzzi exterior y cocina, junto al río Ounasjoki, a menos de 10 minutos en coche del centro.' },
         { key: 'silverBirch', note: 'Solo cinco cabañas de cristal, elevadas tres metros sobre el suelo a orillas de un lago cerca de Oikarainen; se venden como estancias de varias noches.' },
       ],

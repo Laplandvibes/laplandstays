@@ -5,7 +5,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * Rovaniemi.hotels.en.ts : mêmes faits, mêmes nombres, aucun ajout. Noms d’hôtels dans rovaniemiHotels.ts.
  */
 const fr: RovaniemiHotelsCopy = {
-  intro: '20 hôtels répartis en quatre secteurs. Chaque nom ouvre la page de l’hôtel chez notre partenaire de réservation, avec les prix pour vos dates de séjour.',
+  intro: '19 hôtels répartis en quatre secteurs. Chaque nom ouvre la page de l’hôtel chez notre partenaire de réservation, avec les prix pour vos dates de séjour.',
   groups: [
     {
       title: 'Centre-ville',
@@ -42,7 +42,6 @@ const fr: RovaniemiHotelsCopy = {
       title: 'Hors de la ville',
       items: [
         { key: 'apukka', note: 'Igloos de verre entre deux lacs sauvages, à 18 km de la ville, avec une navette du resort jusqu’au centre.' },
-        { key: 'arcticSnowHotel', note: 'Un hôtel de neige et de glace dès le 15 décembre, et des igloos de verre chauffés au toit vitré à 360°, à 26 km du centre.' },
         { key: 'invisibleForest', note: 'Suites en verre miroir avec sauna privatif, bain à remous extérieur et cuisine, au bord de l’Ounasjoki, à moins de 10 minutes du centre en voiture.' },
         { key: 'silverBirch', note: 'Seulement cinq cabanes de verre, à trois mètres du sol au bord d’un lac près d’Oikarainen, vendues en séjours de plusieurs nuits.' },
       ],

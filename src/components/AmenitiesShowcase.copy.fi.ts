@@ -17,8 +17,8 @@ const copy: Copy = {
       {
         title: 'Revontulihälytys',
         body: 'Osassa kohteista huoneessa on hälytin, osassa tieto tulee puhelimen sovellukseen. Kysy varatessasi, miten hälytys toimii.',
-        lookForIn: 'Arctic SnowHotelin lasi-iglut, Santa’s Igloos Arctic Circle ja Aurora Village Ivalo.',
-        exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'],
+        lookForIn: 'Santa’s Igloos Arctic Circle ja Aurora Village Ivalo.',
+        exampleNames: ['Santa’s Igloos Arctic Circle', 'Aurora Village Ivalo'],
       },
       {
         title: 'Oikea takka',
@@ -35,7 +35,7 @@ const copy: Copy = {
       {
         title: 'Ulkopalju',
         body: 'Vesi on noin 40-asteista, vaikka ulkona olisi parikymmentä astetta pakkasta. Selkeänä iltana paljusta voi nähdä revontulia. Kysy varatessasi, lämmitetäänkö palju valmiiksi ennen saapumista.',
-        lookForIn: 'Monet rinneasunnot ja rantamökit sekä osa erämaahotelleista. Etsi varaussivulta sanaa palju. Kuva on Arctic SnowHotelista.',
+        lookForIn: 'Monet rinneasunnot ja rantamökit sekä osa erämaahotelleista. Etsi varaussivulta sanaa palju. Kuva on Pyhä Igloosista.',
         exampleNames: ['Levin rinneasunnot', 'Apukka Resort'],
       },
       {

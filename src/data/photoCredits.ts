@@ -26,7 +26,7 @@ export type PhotoEntry = {
   partnerCredit?: string
   place?: PlaceNames
   receipt: {
-    source: 'Wikimedia Commons' | 'Pexels' | 'Pixabay' | 'Flickr' | 'Unsplash' | 'Sembo' | 'Snowhotel Family -mediapankki' | 'LaplandVibes (oma kuva)'
+    source: 'Wikimedia Commons' | 'Pexels' | 'Pixabay' | 'Flickr' | 'Unsplash' | 'Sembo' | 'LaplandVibes (oma kuva)'
     id: string
     url: string
     license: string
@@ -247,12 +247,6 @@ export const PHOTO_CREDITS: Record<string, PhotoEntry> = {
       checks: 'katsottu täysikokoisena: aito valokuva kohteesta, kaksi ihmistä kaukana hupuissa (ei kuvan pääaihe), ei logoja; claim.mjs check (varauskirja, 29 repon nimihaku, 64x36-pikselivertailu) VAPAA 18.10.2026; sha256 0bc5916e',
     },
   },
-  // Jää- ja lumihotellisivu (/ice-hotels, 12 kieltä), 22.10.2026. Kohteen oma kuva Snowhotel Familyn
-  // mediapankista; ehdot (snowhotel.fi/media-ja-yhteistyot, luettu 22.10.2026): "Kaikkia Snowhotel Familyn
-  // kuvia ja videoita saa käyttää Snowhotel Familyyn ja sen brändeihin (Arctic SnowHotel & Glass Igloos, …)
-  // liittyvään viestintään, uutisointiin ja markkinointiin. Kuvien … käyttö brändeistä irrallaan on kiellettyä."
-  // Sivu kertoo juuri tästä kohteesta, joten käyttö on ehtojen mukaista. claim.mjs take 22.10. VAPAA → VARATTU.
-  // Ruka ja Pyhä–Luosto (tehtävä E, 22.10.2026). Ruka: oma kuva 10.10.2026 (sama kuva jo staysin Saarua-uutisessa, sama sivusto).
   'ruka-hero': {
     partnerCredit: 'LaplandVibes',
     place: { latin: 'Ruka, Kuusamo', ja: 'ルカ、クーサモ', ko: '루카, 쿠사모', 'zh-CN': '魯卡，庫薩莫' },
@@ -269,31 +263,6 @@ export const PHOTO_CREDITS: Record<string, PhotoEntry> = {
       source: 'Wikimedia Commons', id: 'Pyhätunturi and string bog at Kuoksuoja, Kemijärvi, Lapland, Finland, 2021 September.jpg', url: cm('Pyhätunturi and string bog at Kuoksuoja, Kemijärvi, Lapland, Finland, 2021 September.jpg'),
       license: 'CC BY-SA 4.0', author: 'Ximonic (Simo Räsänen)', date: '2021-09-17', retrieved: '2026-10-22', priceEur: 0,
       changes: 'rajaus 3600x2025 (yläreunasta 60 px alas), pienennys 2560/1920/1200/800 px WebP', checks: 'katsottu täysikokoisena: Pyhätunturin tunturijono ja rinteet Kuoksuon suolta, ruska, ei ihmisiä; claim.mjs 22.10.: VAPAA (ei muualla verkostossa); talvikuvaa ei löytynyt Commonsista eikä omista (Luosto 0, Pyhä sisarkuvia)',
-    },
-  },
-  // 25.12.2026: kuva vaihdettu, koska edellisen tyynyissä luki kohteen nimi (sääntö 138).
-  'hero-ice-hotels': {
-    partnerCredit: 'Arctic SnowHotel & Glass Igloos',
-    place: { latin: 'Arctic SnowHotel, Rovaniemi', ja: 'アークティックスノーホテル、ロヴァニエミ', ko: '아크틱 스노호텔, 로바니에미', 'zh-CN': 'Arctic SnowHotel，羅瓦涅米' },
-    receipt: {
-      source: 'Snowhotel Family -mediapankki', id: '109 - Keep on moving - Pysy liikkeessä - Family suite 2024 - Arctic SnowHotel & Glass Igloos-2.jpg',
-      url: 'https://snowhotel.kuvat.fi/kuvat/Mediabank/Arctic%20SnowHotel%20%26%20Glass%20Igloos/SnowHotel/SnowHotel%20Rooms/',
-      license: 'Kohteen oma mediapankki: käyttö Snowhotel Familyn brändeihin liittyvään viestintään ja markkinointiin sallittu, irrallaan kielletty (snowhotel.fi/media-ja-yhteistyot)',
-      author: 'Arctic SnowHotel & Glass Igloos (Snowhotel Family)', date: '2024', retrieved: '2026-12-25', priceEur: 0,
-      changes: 'pienennys 6000x4000 -> 2560/1920/1200/800 px, AVIF + WebP, puhelimelle rajaus kaariin ja jääpilareihin (960x837)',
-      checks: 'katsottu täysikokoisena: aito valokuva lumisviitistä, ei ihmisiä, nimeä ei voi lukea; claim.mjs take 25.12.2026 VAPAA',
-    },
-  },
-  // Ulkopalju-kortti: Arctic SnowHotelin ulkoporeallas talvella. Kortin teksti kertoo, mistä kuva on (mediapankin ehto).
-  'mukavuus-palju': {
-    partnerCredit: 'Arctic SnowHotel & Glass Igloos',
-    place: { latin: 'Arctic SnowHotel, Rovaniemi', ja: 'アークティックスノーホテル、ロヴァニエミ', ko: '아크틱 스노호텔, 로바니에미', 'zh-CN': 'Arctic SnowHotel，羅瓦涅米' },
-    receipt: {
-      source: 'Snowhotel Family -mediapankki', id: 'Outdoor jacuzzi - Winter - Arctic SnowHotel & Glass Igloos.jpg',
-      url: 'https://snowhotel.kuvat.fi/kuvat/Mediabank/Arctic%20SnowHotel%20%26%20Glass%20Igloos/Saunas%20%26%20Jacuzzis/Jacuzzis/',
-      license: 'Kohteen oma mediapankki: käyttö Snowhotel Familyn brändeihin liittyvään viestintään ja markkinointiin sallittu, irrallaan kielletty (snowhotel.fi/media-ja-yhteistyot)',
-      author: 'Arctic SnowHotel & Glass Igloos (Snowhotel Family)', date: 'ei tiedossa', retrieved: '2026-12-25', priceEur: 0,
-      changes: 'vain pienennys 4009x2673 -> 1200/800/400 px WebP', checks: 'katsottu: ulkoporeallas lumisen järven rannalla, yksi ihminen, ei nimiä eikä logoja; claim.mjs take 25.12.2026 VAPAA',
     },
   },
   // ---------------------------------------------------------------- JAKOKORTTI (ei näy sivulla)

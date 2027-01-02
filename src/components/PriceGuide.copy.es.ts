@@ -14,12 +14,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Cabañas para auroras boreales',
-      examples: ['Apukka Resort', 'Arctic TreeHouse Hotel', 'Arctic SnowHotel & Glass Igloos'],
+      examples: ['Apukka Resort', 'Arctic TreeHouse Hotel', 'Northern Lights Ranch'],
       ctaLabel: 'Buscar cabañas para auroras',
     },
     {
       name: 'Hoteles de nieve y hielo',
-      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
+      examples: ['Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Buscar hoteles de nieve',
     },
     {

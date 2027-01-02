@@ -5,7 +5,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * 22.10.2026; where the site does not state a number (rooms, airport distance) the note has none.
  */
 const en: RovaniemiHotelsCopy = {
-  intro: '20 hotels in four areas. Each name takes you to the hotel’s own page at our booking partner, with prices for your dates.',
+  intro: '19 hotels in four areas. Each name takes you to the hotel’s own page at our booking partner, with prices for your dates.',
   groups: [
     {
       title: 'City centre',
@@ -42,7 +42,6 @@ const en: RovaniemiHotelsCopy = {
       title: 'Outside the city',
       items: [
         { key: 'apukka', note: 'Glass igloos between two wilderness lakes, 18 km from the city, with the resort’s own shuttle bus to the centre.' },
-        { key: 'arcticSnowHotel', note: 'A snow and ice hotel open from 15 December, plus heated glass igloos with a 360° glass roof, 26 km from the centre.' },
         { key: 'invisibleForest', note: 'Mirrored glass suites with a private sauna, outdoor hot tub and kitchen, by the Ounasjoki River, less than 10 minutes’ drive from the centre.' },
         { key: 'silverBirch', note: 'Only five glass cabins, raised three metres off the ground on a lakeshore near Oikarainen, sold for stays of several nights.' },
       ],

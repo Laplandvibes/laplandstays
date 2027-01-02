@@ -4,8 +4,8 @@
  * 🔴 Every fact is from the property's own website, read 22.10.2026 (report in the shared session notes,
  * jaahotellit-faktat-20261022.md). A language may leave a fact out but never add one the English source
  * does not have (numeroportti). No prices. The famous ICEHOTEL is in Sweden: the page says so plainly.
- * Only Arctic SnowHotel is bookable through the site's partner; SnowVillage and Lucky Ranch sell their
- * snow nights themselves, so they are named without a link.
+ * SnowVillage and Lucky Ranch sell their snow nights themselves, so they are named without a link. Under each
+ * one the page links to warm rooms in the same area.
  */
 import type { Rich } from './GlassIgloos.copy.types'
 
@@ -40,15 +40,11 @@ export interface IceHotelsCopy {
   staysEyebrow: string
   staysH2: string
   staysIntro: string
-  arctic: IceStayCopy & {
-    /** Link to the glass-igloo page (same resort has glass igloos). */
-    glassNote: Rich
-    ctaLabel: string
-    /** Names the partner the button reaches (Sembo for en/fi/de/sv, Trip.com for the rest). */
-    ctaNote: string
-  }
   snowVillage: IceStayCopy
   luckyRanch: IceStayCopy
+
+  /** Lähialueen lämpimät majoitukset: hakulinkin ja oppaan nimi. Samat nimet kuin etusivulla (HotelShowcase.copy.*). */
+  nearby: { title: string; yllas: string; pyha: string; yllasGuide: string; pyhaGuide: string }
 
   nightEyebrow: string
   nightH2: string

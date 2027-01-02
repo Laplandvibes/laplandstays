@@ -2,8 +2,8 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
 
 /**
  * Suomenkielinen jää- ja lumihotellisivu, /fi/ice-hotels (22.10.2026). Kirjoitettu suomeksi, ei käännetty.
- * Kysyntä OpenSEO 22.10.2026 (Suomi): kemin lumilinna 2 900/kk, arctic snow hotel 2 400, lumilinna kemi 880,
- * lainio snow village 480, snowhotel rovaniemi 390, jäähotelli 210, lainion lumikylä 170. Kemin Lumilinnaa
+ * Kysyntä OpenSEO 22.10.2026 (Suomi): kemin lumilinna 2 900/kk, lumilinna kemi 880,
+ * lainio snow village 480, jäähotelli 210, lainion lumikylä 170. Kemin Lumilinnaa
  * haetaan paljon, mutta siellä ei ole lumihotellia: sivu sanoo sen suoraan.
  * Faktat kohteiden omilta sivuilta 22.10.2026, samat kuin englanninkielisessä lähteessä.
  * Natiivilukija 23.10.2026: kieli luettu ja korjattu (loki natiivi-fi-CDE-20261023.md).
@@ -12,39 +12,21 @@ const fi: IceHotelsCopy = {
   seo: {
     title: 'Jäähotellit Lapissa. Missä voi nukkua lumessa',
     description:
-      'Missä Lapissa voi nukkua lumessa? Arctic SnowHotelissa, Lainion SnowVillagessa ja Pyhän lumi-igluissa. Kemin Lumilinnassa lumihotellia ei ole.',
+      'Missä Lapissa voi nukkua lumessa? Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähellä. Kemin Lumilinnassa lumihotellia ei ole.',
   },
   breadcrumbHome: 'Etusivu',
   breadcrumbPage: 'Jää- ja lumihotellit Lapissa',
-  keywords: ['jäähotelli', 'lumihotelli', 'arctic snowhotel', 'lainio snow village', 'lainion lumikylä', 'snowhotel rovaniemi', 'kemin lumilinna'],
+  keywords: ['jäähotelli', 'lumihotelli', 'lainio snow village', 'lainion lumikylä', 'kemin lumilinna'],
   adBadge: 'Sisältää kumppanilinkkejä',
   h1: 'Jäähotellit Lapissa',
   lead:
-    'Talvella 2026–27 Suomen Lapissa voi nukkua lumesta rakennetussa huoneessa kolmessa paikassa, Arctic SnowHotelissa Rovaniemellä, Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
-  heroAlt: 'Arctic SnowHotelin lumisviitti Rovaniemen lähellä, kirkkaat jääpilarit lumikaarien alla, niiden takana turkispeitteinen sänky ja edessä porontalja',
+    'Talvella 2026–27 Suomen Lapissa voi nukkua lumesta rakennetussa huoneessa kahdessa paikassa, Lainion SnowVillagessa Ylläksen lähellä ja Lucky Ranchin lumi-igluissa Pyhän lähistöllä. Tältä sivulta näet, mitä yöhön kuuluu ja missä lumi- ja jäätaidetta voi käydä katsomassa yöpymättä.',
+  heroAlt: "Lumesta tehty rakennus ja kaareva oviaukko Lainion SnowVillagessa Ylläksen lähellä, yllä sininen taivas",
 
   staysEyebrow: 'Lumihotellit Lapissa',
   staysH2: 'Voiko lumessa nukkua?',
   staysIntro:
-    'Voi, talvella 2026–27 kolmessa paikassa Suomen Lapissa. Kaikki kolme rakennetaan joka talvi uudelleen, joten huoneet, teemat ja päivät vaihtuvat vuosittain. Kokosimme alle, mitä kohteet kertovat tulevasta kaudesta omilla sivuillaan.',
-  arctic: {
-    name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi. Noin 26 km (30 min) keskustasta ja Joulupukin Pajakylästä, lentoasemalta 40 min',
-    facts: [
-      'Lumihotelli on auki 15.12.–31.3.',
-      'Lumi- ja jäähotellin sisälämpötila pysyy 0 ja −5 asteen välillä.',
-      'Yöhön kuuluvat kovaan pakkaseen tarkoitetut makuupussit, pääsy lämpimään Snowhotel Loungeen, yhteissauna ja buffetaamiainen.',
-      'Saat lumihuoneen omaan käyttöösi kello 21 alkaen. Illallinen ja kuljetukset Rovaniemeltä sisältyvät kohteen paketteihin, eivät huoneen hintaan.',
-      'Yöpymistä ei suositella alle 5-vuotiaille.',
-    ],
-    glassNote: [
-      'Samassa paikassa on myös lämmitettyjä lasi-igluja, jotka ovat auki jo 1.9. alkaen. Lasi-igluja vertaillaan ',
-      { to: '/iglumajoitus', label: 'iglumajoitussivulla' },
-      '.',
-    ],
-    ctaLabel: 'Katso hinnat ja vapaat huoneet',
-    ctaNote: 'Arctic SnowHotelin sivu aukeaa kumppanimme Sembon palvelussa, jossa näet hinnat ja vapaat huoneet valitsemillesi päiville.',
-  },
+    'Voi, talvella 2026–27 kahdessa paikassa Suomen Lapissa. Molemmat rakennetaan joka talvi uudelleen, joten huoneet, teemat ja päivät vaihtuvat vuosittain. Kokosimme alle, mitä kohteet kertovat tulevasta kaudesta omilla sivuillaan.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, Ylläksen lähellä',
@@ -66,27 +48,23 @@ const fi: IceHotelsCopy = {
     ],
   },
 
+  nearby: { title: "Lämmin huone läheltä", yllas: "Kaikki Ylläksen majoitukset", pyha: "Kaikki Pyhän majoitukset", yllasGuide: "Opas Ylläkselle", pyhaGuide: "Opas Pyhälle ja Luostolle" },
+
   nightEyebrow: 'Ennen varausta',
   nightH2: 'Millainen on yö lumessa?',
   night: [
-    { title: 'Pakkasta koko yön', body: 'Arctic SnowHotelin huoneessa lämpötila pysyy koko yön 0 ja −5 asteen välillä, ja Lucky Ranchin igluissa on aina pakkasta. Kylmä kuuluu asiaan. Jos haluat lämmitetyn huoneen, valitse lasi-iglu.' },
-    { title: 'Makuupussi lämmittää', body: 'Arctic SnowHotelilta saat kovaan pakkaseen tarkoitetun makuupussin ja Lucky Ranchilta lämpimän makuupussin ja kuumavesipullon. Omaa makuupussia ei tarvitse tuoda.' },
-    { title: 'Lämmin tila on vieressä', body: 'Arctic SnowHotelissa on lämmin Snowhotel Lounge ja sauna, Lucky Ranchilla lämmin tila iglujen vieressä. Jos yö käy liian kylmäksi, pääset lämpimään.' },
-    { title: 'Lapset', body: 'Arctic SnowHotel ei suosittele yötä lumihuoneessa alle 5-vuotiaille. Lucky Ranch suosittelee igluja terveille aikuisille ja lapsille. SnowVillage ei kerro ikärajaa, joten kysy ennen varausta.' },
+    { title: 'Pakkasta koko yön', body: "Lucky Ranchin lumi-igluissa on aina pakkasta. Kylmä kuuluu asiaan. Jos haluat lämmitetyn huoneen, valitse lasi-iglu." },
+    { title: 'Makuupussi lämmittää', body: "Lucky Ranchilta saat lämpimän makuupussin ja kuumavesipullon. Omaa makuupussia ei tarvitse tuoda." },
+    { title: 'Lämmin tila on vieressä', body: "Lucky Ranchilla on lämmin tila iglujen vieressä. Jos yö käy liian kylmäksi, pääset lämpimään." },
+    { title: 'Lapset', body: "Lucky Ranch suosittelee igluja terveille aikuisille ja lapsille. SnowVillage ei kerro ikärajaa, joten kysy ennen varausta." },
   ],
 
   visitsEyebrow: 'Ilman yöpymistä',
   visitsH2: 'Lumi- ja jäätaidetta päiväkäynnillä',
   visitsIntro:
-    'Lumesta ja jäästä rakennettuihin tiloihin voi tutustua myös yöpymättä. Arctic SnowHotel ja SnowVillage myyvät päivälippuja. Snowman Worldissa ja Kemin Lumilinnassa ei voi yöpyä lainkaan.',
+    'Lumesta ja jäästä rakennettuihin tiloihin voi tutustua myös yöpymättä. SnowVillage myy päivälippuja. Snowman Worldissa ja Kemin Lumilinnassa ei voi yöpyä lainkaan.',
   visitHeaders: { name: 'Kohde', place: 'Sijainti', season: 'Kausi', what: 'Mitä näet' },
   visits: [
-    {
-      name: 'Arctic SnowHotel',
-      place: 'Rovaniemi, 26 km keskustasta',
-      season: '15.12.–31.3., joka päivä kello 10–20',
-      what: 'Päivälipulla näet lumi- ja jäätaiteen, jääkappelin, Jääravintolan ja Jääbaarin. Lisäksi voit ottaa 45 minuutin opastetun kierroksen.',
-    },
     {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',

@@ -125,7 +125,6 @@ const categoryMetaFor = (lang: Lang) => [
       { name: 'Aurora Village Ivalo', propertyQuery: 'Aurora Village Ivalo', sid: 'property_aurora_village' },
       { name: 'Santa’s Igloos Arctic Circle', propertyQuery: "Santa's Igloos Arctic Circle", sid: 'property_aurora_santas_igloos' },
       { name: 'Northern Lights Ranch', propertyQuery: 'Northern Lights Ranch Köngäs', sid: 'property_aurora_nlr' },
-      { name: 'Arctic SnowHotel & Glass Igloos', propertyQuery: 'Arctic Snow Hotel', sid: 'property_aurora_arctic_snow' },
     ],
     concentratedSlugs: ['saariselka', 'levi', 'inari', 'rovaniemi'],
     ctaHref: HOTEL_SEARCH_FOR(lang).auroraGlass,

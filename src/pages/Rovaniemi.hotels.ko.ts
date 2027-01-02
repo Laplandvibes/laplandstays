@@ -8,7 +8,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * decimal point (2.2km), as in GlassIgloos.copy.ko.ts; 12월 15일 for 15 December, 3m for "three metres".
  */
 const ko: RovaniemiHotelsCopy = {
-  intro: '네 지역의 호텔 20곳입니다. 호텔 이름을 누르면 저희 예약 파트너 사이트에서 해당 호텔 페이지가 열리고, 여행 날짜의 요금을 확인할 수 있습니다.',
+  intro: '네 지역의 호텔 19곳입니다. 호텔 이름을 누르면 저희 예약 파트너 사이트에서 해당 호텔 페이지가 열리고, 여행 날짜의 요금을 확인할 수 있습니다.',
   groups: [
     {
       title: '도심',
@@ -45,7 +45,6 @@ const ko: RovaniemiHotelsCopy = {
       title: '시외',
       items: [
         { key: 'apukka', note: '외딴 두 호수 사이에 자리한 글래스 이글루로, 시내에서 18km 떨어져 있습니다. 리조트 자체 셔틀버스가 도심까지 운행합니다.' },
-        { key: 'arcticSnowHotel', note: '눈과 얼음으로 지은 스노호텔(12월 15일부터)과 360° 유리 지붕을 갖춘 난방 글래스 이글루가 있습니다. 도심에서 26km 거리입니다.' },
         { key: 'invisibleForest', note: '거울 유리로 된 스위트로, 전용 사우나, 야외 핫텁, 주방을 갖췄습니다. Ounasjoki 강변에 있으며 도심에서 차로 10분이 채 걸리지 않습니다.' },
         { key: 'silverBirch', note: 'Oikarainen 근처 호숫가에 지상 3m 높이로 지은 글래스 캐빈은 다섯 채뿐입니다. 연박 상품으로 판매합니다.' },
       ],

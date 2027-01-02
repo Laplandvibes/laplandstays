@@ -17,7 +17,7 @@ const ptBR: GlassIgloosCopy = {
   seo: {
     title: 'Iglu de vidro na Finlândia. Hotéis da Lapônia comparados',
     description:
-      'Iglus de vidro sob a aurora boreal na Lapônia finlandesa. 11 hotéis em Rovaniemi, Saariselkä, Inari e Levi, com aeroporto, tipo de quarto e quando reservar.',
+      'Iglus de vidro sob a aurora boreal na Lapônia finlandesa. 10 hotéis em Rovaniemi, Saariselkä, Inari e Levi, com aeroporto, tipo de quarto e quando reservar.',
   },
   breadcrumbHome: 'Início',
   breadcrumbPage: 'Iglus de vidro na Finlândia',
@@ -25,7 +25,7 @@ const ptBR: GlassIgloosCopy = {
   adBadge: 'Contém links de afiliados',
   h1: 'Iglu de vidro na Finlândia',
   lead:
-    'Na Lapônia finlandesa, um iglu de vidro pode ser uma unidade pequena para duas ou três pessoas ou um chalé de troncos ligado a um iglu de vidro. O nome é o mesmo, mas a construção, o tamanho do pedaço de céu sobre a cama e o que a diária inclui variam muito. Esta página reúne 11 hotéis por região, aeroporto mais próximo e tipo de quarto, e ajuda você a escolher a região que combina com a sua viagem.',
+    'Na Lapônia finlandesa, um iglu de vidro pode ser uma unidade pequena para duas ou três pessoas ou um chalé de troncos ligado a um iglu de vidro. O nome é o mesmo, mas a construção, o tamanho do pedaço de céu sobre a cama e o que a diária inclui variam muito. Esta página reúne 10 hotéis por região, aeroporto mais próximo e tipo de quarto, e ajuda você a escolher a região que combina com a sua viagem.',
   heroAlt: 'Iglus de vidro na floresta coberta de neve do Kakslauttanen Arctic Resort, em Saariselkä, com duas pessoas caminhando pela trilha',
 
   typesEyebrow: 'Primeiro, os tipos',
@@ -48,30 +48,30 @@ const ptBR: GlassIgloosCopy = {
     {
       title: 'Iglu de neve (hotel de neve)',
       tagline: 'Nome parecido, outro produto',
-      body: 'Um quarto feito de neve e gelo, reconstruído todo inverno, onde a temperatura fica entre 0 e −5 °C. O hotel de neve do Arctic SnowHotel & Glass Igloos, perto de Rovaniemi, abre em 15 de dezembro de cada ano, fornece sacos de dormir feitos para frio extremo e não recomenda o pernoite para crianças menores de 5 anos. Um iglu de vidro é um quarto quente com vista para o céu; aqui, a experiência é a própria noite fria.',
+      body: 'Um quarto feito de neve e gelo, reconstruído todo inverno, onde a temperatura fica abaixo de 0 °C. Um iglu de vidro é um quarto quente com vista para o céu; aqui, a experiência é a própria noite fria.',
       forWho: 'Ideal para uma noite de aventura. Para a maioria das pessoas, uma noite basta.',
     },
   ],
   typesNote: [
-    'O Arctic SnowHotel tem iglus de vidro e o hotel de neve no mesmo lugar, então dá para experimentar os dois. Para ver todas as formas de se hospedar na Lapônia, consulte o ',
+    'Para ver todas as formas de se hospedar na Lapônia, consulte o ',
     { to: '/property-types', label: 'guia de tipos de hospedagem' },
     ' deste site e o ',
     { href: 'https://laplandvibes.com/br/blog/lapland-glass-cabin-categories/', label: 'artigo da LaplandVibes sobre as categorias de cabanas de vidro' },
     '.',
   ],
   kidsNote:
-    'Com crianças, informe-se primeiro sobre o hotel de neve. O Arctic SnowHotel não recomenda uma noite nos quartos de neve para crianças menores de 5 anos. Os iglus de vidro são quartos aquecidos, mas as regras de idade e a possibilidade de a criança dormir na mesma cama variam de hotel para hotel, então pergunte na hora de reservar.',
+    'Os iglus de vidro são quartos aquecidos, mas as regras de idade e a possibilidade de a criança dormir na mesma cama variam de hotel para hotel, então pergunte na hora de reservar.',
 
   seasonEyebrow: 'A temporada começa com a escuridão',
   seasonH2: 'Temporada dos iglus de vidro',
   seasonBody: [
-    'A temporada dos iglus de vidro acompanha as noites escuras, não a neve. No guia mês a mês deste site, a temporada de auroras vai de setembro a abril, e alguns hotéis seguem o mesmo calendário: o Levin Iglut e os iglus de vidro do Arctic SnowHotel abrem em 1º de setembro. Só o hotel de neve espera até 15 de dezembro.',
+    'A temporada dos iglus de vidro acompanha as noites escuras, não a neve. No guia mês a mês deste site, a temporada de auroras vai de setembro a abril, e alguns hotéis seguem o mesmo calendário. O Levin Iglut abre em 1º de setembro.',
     'Não é preciso esperar pela neve. Em setembro e outubro, as cores do outono e as primeiras noites de aurora chegam juntas, e ainda há disponibilidade. De junho a meados de julho, o sol não se põe e não dá para ver a aurora de jeito nenhum. Sob um teto de vidro no verão, você vê o sol da meia-noite, uma experiência à parte, mas provavelmente não a que você veio buscar.',
   ],
 
   tableH2: 'Os hotéis por região e tipo de quarto',
   tableIntro:
-    'A tabela traz os 11 hotéis com link para o parceiro de reservas deste site, agrupados por região nas seções abaixo.',
+    'A tabela traz os 10 hotéis com link para o parceiro de reservas deste site, agrupados por região nas seções abaixo.',
   tableHeaders: { name: 'Hotel', area: 'Região', airport: 'Aeroporto mais próximo', feature: 'Quartos', book: 'Reservar' },
   bookLabel: 'Ver disponibilidade',
   rows: {
@@ -111,12 +111,6 @@ const ptBR: GlassIgloosCopy = {
       airport: 'Ivalo (IVL), cerca de 45 min',
       feature: 'Aurora Cabins de 29 m² para até 4 pessoas, com teto de vidro aquecido',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'Lehtojärvi, a 30 min do centro de Rovaniemi',
-      airport: 'Rovaniemi (RVN), 40 min',
-      feature: 'Iglus de vidro aquecidos a partir de 1º de setembro e um hotel de neve reconstruído todo inverno (a partir de 15 de dezembro, de 0 a −5 °C)',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'Rovaniemi, a 18 km (15 min) do centro',
@@ -152,10 +146,6 @@ const ptBR: GlassIgloosCopy = {
       intro:
         'O aeroporto de Rovaniemi (RVN) fica a 10 km do centro da cidade. Um iglu nos arredores de Rovaniemi é a escolha sensata se a sua viagem for curta, se você também quiser conhecer a Vila do Papai Noel ou se quiser passar o mínimo de tempo possível em traslados.',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos (Lehtojärvi)',
-          body: 'Iglus de vidro a partir de 1º de setembro e um hotel de neve a partir de 15 de dezembro, a 30 minutos do centro da cidade e a 40 do aeroporto. O hotel lista um alarme de aurora entre as comodidades dos seus iglus de vidro.',
-        },
         {
           name: 'Apukka Resort',
           body: 'O resort fica a 18 km (15 minutos) do centro e a 10 km do aeroporto. As Aurora Cabins têm teto panorâmico de vidro aquecido; as suítes em iglu de vidro Kammi e Komsio têm vista de 360°.',
@@ -288,7 +278,7 @@ const ptBR: GlassIgloosCopy = {
   inclusionsEyebrow: 'Mesma noite, tarifa diferente',
   inclusionsH2: 'A diária inclui jantar, traslados e sauna?',
   inclusionsBody: [
-    'Exemplos que conseguimos confirmar nos sites dos próprios hotéis: o Kakslauttanen vende uma tarifa de inverno com café da manhã e jantar incluídos. No Kakslauttanen, os traslados privativos do aeroporto estão incluídos apenas no preço do Luxury Kelo-Glass Igloo, e o Aurora Adventure Break do Wilderness Hotel Muotka, um pacote de três noites, inclui traslados do aeroporto de Ivalo. Nos quartos de neve do Arctic SnowHotel, os sacos de dormir para frio extremo vêm com o quarto.',
+    'Exemplos que conseguimos confirmar nos sites dos próprios hotéis: o Kakslauttanen vende uma tarifa de inverno com café da manhã e jantar incluídos. No Kakslauttanen, os traslados privativos do aeroporto estão incluídos apenas no preço do Luxury Kelo-Glass Igloo, e o Aurora Adventure Break do Wilderness Hotel Muotka, um pacote de três noites, inclui traslados do aeroporto de Ivalo.',
     'O que a diária inclui depende da tarifa escolhida, não só do hotel. Vale conferir três coisas antes de reservar:',
   ],
   inclusions: [
@@ -336,7 +326,7 @@ const ptBR: GlassIgloosCopy = {
     },
     {
       title: 'Use um alerta de aurora boreal',
-      body: 'Alguns hotéis avisam quando a aurora aparece: o Aurora Village Ivalo, por aplicativo, e o Arctic SnowHotel lista um alarme de aurora nos seus iglus de vidro. Antes de reservar, veja se o seu hotel tem esse recurso. Se as suas datas forem flexíveis, a aurora costuma ser mais ativa perto dos equinócios, por isso março é um bom mês.',
+      body: 'Alguns hotéis avisam quando a aurora aparece: o Aurora Village Ivalo faz isso por aplicativo. Antes de reservar, veja se o seu hotel tem esse recurso. Se as suas datas forem flexíveis, a aurora costuma ser mais ativa perto dos equinócios, por isso março é um bom mês.',
     },
     {
       title: 'Planeje a noite nublada com antecedência',

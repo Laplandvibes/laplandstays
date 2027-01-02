@@ -620,7 +620,7 @@
     "copyFile": "src/pages/IceHotels.copy.{lang}.ts",
     "ogImage": "/og/ice-hotels.jpg",
     "ogCard": {
-      "hero": "/images/hero-ice-hotels-1920.webp",
+      "hero": "/images/uusi/yla-jaahotellit.webp",
       "line": "Ice Hotels in Finnish Lapland / Where to Sleep in the Snow",
       "lineFi": "Jäähotellit Lapissa / Missä voi nukkua lumessa",
       "lines": {
@@ -857,21 +857,6 @@
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/_index/{lang}.json",
       "key": "news",
-      "mode": "jsonFile"
-    }
-  },
-  {
-    "path": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
-    "fallbackTitle": "Rovaniemi snow hotel turns paintings into snow rooms",
-    "fallbackDescription": "Arctic SnowHotel in Sinettä is open until 31 March. Each of the 20 snow rooms this winter starts from a famous painting, and a day ticket costs 35 euros.",
-    "ogImage": "/og/news-rovaniemi-snow-hotel-painting-theme-rooms.jpg",
-    "ogCard": {
-      "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
-      "line": "Rovaniemi snow rooms from paintings"
-    },
-    "harvestRecord": {
-      "file": "node_modules/.cache/lv-news/rovaniemi-snow-hotel-painting-theme-rooms/{lang}.json",
-      "key": "rovaniemi-snow-hotel-painting-theme-rooms",
       "mode": "jsonFile"
     }
   },

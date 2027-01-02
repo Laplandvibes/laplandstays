@@ -8,7 +8,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * as in GlassIgloos.copy.ja.ts.
  */
 const ja: RovaniemiHotelsCopy = {
-  intro: '四つのエリアに分けて、20軒のホテルを紹介します。ホテル名を選ぶと、当サイトの予約パートナーにあるそのホテルのページが開き、ご希望の日程の料金を確認できます。',
+  intro: '四つのエリアに分けて、19軒のホテルを紹介します。ホテル名を選ぶと、当サイトの予約パートナーにあるそのホテルのページが開き、ご希望の日程の料金を確認できます。',
   groups: [
     {
       title: '市中心部',
@@ -45,7 +45,6 @@ const ja: RovaniemiHotelsCopy = {
       title: '郊外',
       items: [
         { key: 'apukka', note: '二つの湖に挟まれた原野に建つガラスイグルー。市街から18 kmで、リゾートが運行するシャトルバスで中心部と結ばれています。' },
-        { key: 'arcticSnowHotel', note: '12月15日から営業する雪と氷のホテルと、360度のガラス屋根を備えた暖房付きガラスイグルー。中心部から26 km。' },
         { key: 'invisibleForest', note: 'オウナス川沿いに建つ、専用サウナ、屋外ホットタブ、キッチン付きのミラーガラス張りのスイート。中心部から車で10分足らず。' },
         { key: 'silverBirch', note: 'Oikarainen近くの湖畔に、地上3 mの高さのガラスキャビンがわずか5棟。宿泊は連泊プランで販売されています。' },
       ],

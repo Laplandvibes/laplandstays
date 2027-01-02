@@ -18,7 +18,7 @@ const sv: GlassIgloosCopy = {
   seo: {
     title: 'Glasigloo i Finland. Igloohotell i Lappland jämförda',
     description:
-      'Glasigloor i finska Lappland jämförda. 11 anläggningar i Rovaniemi, Saariselkä, Inari och Levi, med närmaste flygplats, rumstyp och när du ska boka.',
+      'Glasigloor i finska Lappland jämförda. 10 anläggningar i Rovaniemi, Saariselkä, Inari och Levi, med närmaste flygplats, rumstyp och när du ska boka.',
   },
   breadcrumbHome: 'Hem',
   breadcrumbPage: 'Glasigloor i Finland',
@@ -26,7 +26,7 @@ const sv: GlassIgloosCopy = {
   adBadge: 'Innehåller reklamlänkar',
   h1: 'Glasigloo i Finland',
   lead:
-    'En glasigloo i finska Lappland kan vara en liten byggnad för två eller tre gäster eller en timmerstuga som är ihopbyggd med en glasigloo. Namnet är detsamma, men byggnaden, hur mycket himmel du ser från sängen och vad som ingår i priset skiljer sig åt. Den här sidan listar 11 anläggningar efter område, närmaste flygplats och rumstyp, och hjälper dig att välja ett område som passar din resa.',
+    'En glasigloo i finska Lappland kan vara en liten byggnad för två eller tre gäster eller en timmerstuga som är ihopbyggd med en glasigloo. Namnet är detsamma, men byggnaden, hur mycket himmel du ser från sängen och vad som ingår i priset skiljer sig åt. Den här sidan listar 10 anläggningar efter område, närmaste flygplats och rumstyp, och hjälper dig att välja ett område som passar din resa.',
   heroAlt: 'Glasigloor i snötäckt skog på Kakslauttanen Arctic Resort i Saariselkä, två personer går på stigen',
 
   typesEyebrow: 'Börja med typerna',
@@ -49,30 +49,30 @@ const sv: GlassIgloosCopy = {
     {
       title: 'Snöigloo (snöhotell)',
       tagline: 'Liknande namn, en annan produkt',
-      body: 'Ett rum av snö och is som byggs upp på nytt varje vinter och där temperaturen ligger mellan 0 och −5 °C. Snöhotellet på Arctic SnowHotel & Glass Igloos nära Rovaniemi öppnar den 15 december varje år, och gästerna får sovsäckar gjorda för extrem kyla. Anläggningen avråder från att låta barn under 5 år övernatta där. En glasigloo är ett varmt rum med utsikt mot himlen; här är den kalla natten själva upplevelsen.',
+      body: 'Ett rum av snö och is som byggs upp på nytt varje vinter och där temperaturen ligger under 0 °C. En glasigloo är ett varmt rum med utsikt mot himlen; här är den kalla natten själva upplevelsen.',
       forWho: 'Passar bäst för en natts äventyr. För de flesta räcker en natt.',
     },
   ],
   typesNote: [
-    'Arctic SnowHotel har glasigloor och snöhotellet på samma anläggning, så du kan prova båda. Alla boendetyper i Lappland hittar du i ',
+    'Alla boendetyper i Lappland hittar du i ',
     { to: '/property-types', label: 'guiden till boendetyper' },
     ' här på sajten och i artikeln ',
     { href: 'https://laplandvibes.com/sv/blog/lapland-glass-cabin-categories/', label: 'Lapplands glasstugor: vad är vad' },
     ' på LaplandVibes.',
   ],
   kidsNote:
-    'Reser du med barn ska du kolla snöhotellet först. Arctic SnowHotel avråder från en natt i snörummen för barn under 5 år. Glasigloor är uppvärmda rum, men åldersgränserna och om ett barn får dela säng skiljer sig mellan anläggningarna, så fråga när du bokar.',
+    'Glasigloor är uppvärmda rum, men åldersgränserna och om ett barn får dela säng skiljer sig mellan anläggningarna, så fråga när du bokar.',
 
   seasonEyebrow: 'Säsongen börjar med mörkret, inte med snön',
   seasonH2: 'Glasigloosäsongen',
   seasonBody: [
-    'Glasigloosäsongen följer de mörka nätterna, inte snön. I vår guide månad för månad pågår norrskenssäsongen från september till april, och en del anläggningar öppnar i takt med den: Levin Iglut och glasigloorna på Arctic SnowHotel öppnar båda den 1 september. Bara snöhotellet väntar till den 15 december.',
+    'Glasigloosäsongen följer de mörka nätterna, inte snön. I vår guide månad för månad pågår norrskenssäsongen från september till april, och en del anläggningar öppnar i takt med den. Levin Iglut öppnar den 1 september.',
     'Du behöver inte vänta på snön. I september och oktober sammanfaller höstfärgerna med de första norrskensnätterna, och det finns fortfarande lediga rum. Från juni till mitten av juli går solen inte ner, och norrsken syns inte alls. Under ett glastak på sommaren ser du midnattssolen i stället. Det är en upplevelse i sig, men förmodligen inte den du kom för.',
   ],
 
   tableH2: 'Anläggningarna efter område och rumstyp',
   tableIntro:
-    'Tabellen visar de 11 anläggningar som sajten länkar till via sin bokningspartner. Avsnitten nedan går igenom dem område för område.',
+    'Tabellen visar de 10 anläggningar som sajten länkar till via sin bokningspartner. Avsnitten nedan går igenom dem område för område.',
   tableHeaders: { name: 'Anläggning', area: 'Område', airport: 'Närmaste flygplats', feature: 'Rum', book: 'Boka' },
   bookLabel: 'Se tillgänglighet',
   rows: {
@@ -112,12 +112,6 @@ const sv: GlassIgloosCopy = {
       airport: 'Ivalo (IVL), ca 45 min',
       feature: 'Aurora Cabins på 29 m² för upp till 4 personer, med uppvärmt glastak',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'Lehtojärvi, 30 min från Rovaniemi centrum',
-      airport: 'Rovaniemi (RVN), 40 min',
-      feature: 'Uppvärmda glasigloor från den 1 september och ett snöhotell som byggs upp på nytt varje vinter (från den 15 december, 0 till −5 °C)',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'Rovaniemi, 18 km (15 min) från centrum',
@@ -153,10 +147,6 @@ const sv: GlassIgloosCopy = {
       intro:
         'Rovaniemi flygplats (RVN) ligger 10 km från stadens centrum. En igloo runt Rovaniemi är det rimliga valet om resan är kort, om du också vill se Jultomtens by eller om du vill lägga så lite tid som möjligt på transfer.',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos (Lehtojärvi)',
-          body: 'Glasigloor från den 1 september och snöhotell från den 15 december, 30 minuter från centrum och 40 från flygplatsen. Anläggningen listar ett norrskenslarm bland bekvämligheterna i sina glasigloor.',
-        },
         {
           name: 'Apukka Resort',
           body: 'Anläggningen ligger 18 km (15 minuter) från centrum och 10 km från flygplatsen. Aurora Cabins har uppvärmt panoramaglastak, och glasigloosviterna Kammi och Komsio har 360°-utsikt.',
@@ -289,7 +279,7 @@ const sv: GlassIgloosCopy = {
   inclusionsEyebrow: 'Samma natt, olika pris',
   inclusionsH2: 'Ingår middag, transfer och bastu i priset?',
   inclusionsBody: [
-    'Exempel som vi kunde bekräfta på anläggningarnas egna webbplatser: Kakslauttanen säljer ett vinterpris med frukost och middag. På Kakslauttanen ingår privat flygplatstransfer bara i priset för Luxury Kelo-Glass Igloo, och i Wilderness Hotel Muotkas paket Aurora Adventure Break på tre nätter ingår transfer från Ivalo flygplats. I snörummen på Arctic SnowHotel ingår sovsäckar gjorda för extrem kyla.',
+    'Exempel som vi kunde bekräfta på anläggningarnas egna webbplatser: Kakslauttanen säljer ett vinterpris med frukost och middag. På Kakslauttanen ingår privat flygplatstransfer bara i priset för Luxury Kelo-Glass Igloo, och i Wilderness Hotel Muotkas paket Aurora Adventure Break på tre nätter ingår transfer från Ivalo flygplats.',
     'Vad som ingår beror på prisalternativet, inte bara på anläggningen. Tre saker är värda att kolla innan du bokar:',
   ],
   inclusions: [
@@ -337,7 +327,7 @@ const sv: GlassIgloosCopy = {
     },
     {
       title: 'Ta hjälp av norrskenslarm',
-      body: 'En del anläggningar meddelar när norrskenet syns: Aurora Village Ivalo via en app, och Arctic SnowHotel listar ett norrskenslarm i sina glasigloor. Kolla före bokningen om din anläggning har något sådant. Är dina resdatum flexibla är det bra att veta att norrskenet brukar vara mer aktivt kring dagjämningarna, så mars är en bra månad.',
+      body: 'En del anläggningar meddelar när norrskenet syns: Aurora Village Ivalo gör det via en app. Kolla före bokningen om din anläggning har något sådant. Är dina resdatum flexibla är det bra att veta att norrskenet brukar vara mer aktivt kring dagjämningarna, så mars är en bra månad.',
     },
     {
       title: 'Planera den molniga kvällen i förväg',

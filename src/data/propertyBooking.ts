@@ -82,8 +82,6 @@ export const PROPERTY_BOOKING: Partial<Record<PropertyKey, PropertyBooking>> = {
   novaSkyland: { town: "Rovaniemi", slug: "nova_skyland", semboHotel: "905083", semboPoly: "360049", tripHotel: "11619373", tripCity: "1794" },
   // Sembo + Trip: "Northern Lights Ranch" (Köngäs, Kittilä — sold as Levi)
   northernLightsRanch: { town: "Levi", slug: "nl_ranch", semboHotel: "1014610", semboPoly: "360115", tripHotel: "10090817", tripCity: "38182" },
-  // Sembo + Trip: "Arctic SnowHotel & Glass Igloos"
-  arcticSnowHotel: { town: "Rovaniemi", slug: "arctic_snowhotel", semboHotel: "FI-1040", semboPoly: "360732", tripHotel: "8197351", tripCity: "1794" },
   // Sembo + Trip: "Wilderness Hotel Nellim & Igloos". Also recorded as "not
   // bookable" on 2026-08-01; Sembo lists it as 754136 and the page renders it.
   nellim: { town: "Inari", slug: "nellim", semboHotel: "754136", semboPoly: "360410", tripHotel: "9211135", tripCity: "38225" },

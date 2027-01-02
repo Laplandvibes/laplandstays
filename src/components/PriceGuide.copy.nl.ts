@@ -14,12 +14,12 @@ const copy: PriceGuideCopy = {
     },
     {
       name: 'Noorderlichthuisjes',
-      examples: ['Apukka Resort', 'Arctic TreeHouse Hotel', 'Arctic SnowHotel & Glass Igloos'],
+      examples: ['Apukka Resort', 'Arctic TreeHouse Hotel', 'Northern Lights Ranch'],
       ctaLabel: 'Vind noorderlichthuisjes',
     },
     {
       name: 'Sneeuw- en ijshotels',
-      examples: ['Arctic SnowHotel (Rovaniemi)', 'Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
+      examples: ['Lapland Hotels SnowVillage (Kittilä)', 'Lucky Ranch (Pyhä)'],
       ctaLabel: 'Vind sneeuwhotels',
     },
     {

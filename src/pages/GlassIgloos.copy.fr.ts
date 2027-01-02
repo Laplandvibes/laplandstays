@@ -16,7 +16,7 @@ const fr: GlassIgloosCopy = {
   seo: {
     title: 'Igloos de verre en Laponie. Hôtels igloo comparés',
     description:
-      'Igloos de verre en Laponie finlandaise. 11 hôtels à Rovaniemi, Saariselkä, Inari et Levi, avec l’aéroport le plus proche, les chambres et quand réserver.',
+      'Igloos de verre en Laponie finlandaise. 10 hôtels à Rovaniemi, Saariselkä, Inari et Levi, avec l’aéroport le plus proche, les chambres et quand réserver.',
   },
   breadcrumbHome: 'Accueil',
   breadcrumbPage: 'Igloos de verre en Laponie',
@@ -47,24 +47,24 @@ const fr: GlassIgloosCopy = {
     {
       title: 'Igloo de neige (hôtel de neige)',
       tagline: 'Un nom proche, un tout autre produit',
-      body: 'Une chambre de neige et de glace, reconstruite chaque hiver, où la température reste entre 0 et −5 °C. L’hôtel de neige d’Arctic SnowHotel & Glass Igloos, près de Rovaniemi, ouvre chaque année le 15 décembre, fournit des sacs de couchage conçus pour le froid extrême et déconseille la nuit sur place aux enfants de moins de 5 ans. Un igloo de verre est une chambre chaude avec vue sur le ciel ; ici, l’expérience, c’est justement la nuit dans le froid.',
+      body: 'Une chambre de neige et de glace, reconstruite chaque hiver, où la température reste inférieure à 0 °C. Un igloo de verre est une chambre chaude avec vue sur le ciel ; ici, l’expérience, c’est justement la nuit dans le froid.',
       forWho: 'Idéal pour une nuit d’aventure. Pour la plupart des gens, une nuit suffit.',
     },
   ],
   typesNote: [
-    'Arctic SnowHotel réunit des igloos de verre et l’hôtel de neige dans le même resort : vous pouvez donc essayer les deux. Pour tous les types d’hébergement en Laponie, consultez le ',
+    'Pour tous les types d’hébergement en Laponie, consultez le ',
     { to: '/property-types', label: 'guide des types d’hébergement' },
     ' de ce site, ainsi que l’article de LaplandVibes « ',
     { href: 'https://laplandvibes.com/fr/blog/lapland-glass-cabin-categories/', label: 'Les cabanes de verre en Laponie : qui est qui' },
     ' ».',
   ],
   kidsNote:
-    'Avec des enfants, renseignez-vous d’abord sur l’hôtel de neige. Arctic SnowHotel déconseille la nuit dans ses chambres de neige aux enfants de moins de 5 ans. Les igloos de verre sont des chambres chauffées, mais les règles d’âge et la possibilité pour un enfant de partager le lit varient d’un resort à l’autre, posez donc la question en réservant.',
+    'Les igloos de verre sont des chambres chauffées, mais les règles d’âge et la possibilité pour un enfant de partager le lit varient d’un resort à l’autre, posez donc la question en réservant.',
 
   seasonEyebrow: 'La saison commence avec l’obscurité',
   seasonH2: 'Saison des igloos de verre',
   seasonBody: [
-    'La saison des igloos de verre suit les nuits noires, pas la neige. Dans le guide mois par mois de ce site, la saison des aurores boréales va de septembre à avril, et certains resorts ouvrent en conséquence : Levin Iglut et les igloos de verre d’Arctic SnowHotel ouvrent tous deux le 1er septembre. Seul l’hôtel de neige attend le 15 décembre.',
+    'La saison des igloos de verre suit les nuits noires, pas la neige. Dans le guide mois par mois de ce site, la saison des aurores boréales va de septembre à avril, et certains resorts ouvrent en conséquence. Levin Iglut ouvre le 1er septembre.',
     'Inutile d’attendre la neige. En septembre et en octobre, les couleurs d’automne et les premières nuits d’aurores arrivent ensemble, et il reste des disponibilités. De juin à la mi-juillet, le soleil ne se couche pas et les aurores sont totalement invisibles. Sous un toit de verre en été, c’est le soleil de minuit que vous regardez : une expérience en soi, mais sans doute pas celle qui vous amène ici.',
   ],
 
@@ -110,12 +110,6 @@ const fr: GlassIgloosCopy = {
       airport: 'Ivalo (IVL), environ 45 min',
       feature: 'Aurora Cabins de 29 m² pour 4 personnes au maximum, toit vitré chauffé',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'Lehtojärvi, à 30 min du centre de Rovaniemi',
-      airport: 'Rovaniemi (RVN), 40 min',
-      feature: 'Igloos de verre chauffés dès le 1er septembre, et hôtel de neige reconstruit chaque hiver (dès le 15 décembre, de 0 à −5 °C)',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'Rovaniemi, à 18 km (15 min) du centre',
@@ -151,10 +145,6 @@ const fr: GlassIgloosCopy = {
       intro:
         'L’aéroport de Rovaniemi (RVN) est à 10 km du centre-ville. Un igloo à Rovaniemi ou dans ses environs est le choix logique si votre séjour est court, si vous voulez aussi voir le Village du Père Noël, ou si vous voulez réduire au maximum le temps de transfert.',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos (Lehtojärvi)',
-          body: 'Igloos de verre dès le 1er septembre et hôtel de neige dès le 15 décembre, à 30 minutes du centre-ville et à 40 de l’aéroport. Le resort cite une alarme aurores boréales parmi les équipements de ses igloos de verre.',
-        },
         {
           name: 'Apukka Resort',
           body: 'Le resort se trouve à 18 km (15 minutes) du centre et à 10 km de l’aéroport. Les Aurora Cabins ont un toit vitré panoramique chauffé ; les suites en igloo de verre Kammi et Komsio offrent une vue à 360°.',
@@ -287,7 +277,7 @@ const fr: GlassIgloosCopy = {
   inclusionsEyebrow: 'Même nuit, autre tarif',
   inclusionsH2: 'Dîner, transferts et sauna inclus ?',
   inclusionsBody: [
-    'Exemples que nous avons pu vérifier sur les sites des resorts : Kakslauttanen propose un tarif d’hiver avec petit-déjeuner et dîner inclus. À Kakslauttanen, les transferts privés depuis l’aéroport ne sont inclus que dans le prix du Luxury Kelo-Glass Igloo, et le séjour Aurora Adventure Break de trois nuits du Wilderness Hotel Muotka comprend les transferts depuis l’aéroport d’Ivalo. Dans les chambres de neige d’Arctic SnowHotel, les sacs de couchage conçus pour le froid extrême sont fournis avec la chambre.',
+    'Exemples que nous avons pu vérifier sur les sites des resorts : Kakslauttanen propose un tarif d’hiver avec petit-déjeuner et dîner inclus. À Kakslauttanen, les transferts privés depuis l’aéroport ne sont inclus que dans le prix du Luxury Kelo-Glass Igloo, et le séjour Aurora Adventure Break de trois nuits du Wilderness Hotel Muotka comprend les transferts depuis l’aéroport d’Ivalo.',
     'Ce que comprend un tarif dépend de la formule réservée, pas seulement du resort. Trois points méritent d’être vérifiés avant de réserver :',
   ],
   inclusions: [
@@ -335,7 +325,7 @@ const fr: GlassIgloosCopy = {
     },
     {
       title: 'Utiliser une alerte aurores',
-      body: 'Certains resorts envoient une alerte quand les aurores apparaissent : Aurora Village Ivalo via une application, et Arctic SnowHotel cite une alarme aurores boréales dans ses igloos de verre. Vérifiez avant de réserver si votre resort en propose une. Si vos dates de voyage sont flexibles, les aurores sont généralement plus actives autour des équinoxes : mars est donc un bon mois.',
+      body: 'Certains resorts envoient une alerte quand les aurores apparaissent : Aurora Village Ivalo le fait via une application. Vérifiez avant de réserver si votre resort en propose une. Si vos dates de voyage sont flexibles, les aurores sont généralement plus actives autour des équinoxes : mars est donc un bon mois.',
     },
     {
       title: 'Prévoir la soirée nuageuse à l’avance',

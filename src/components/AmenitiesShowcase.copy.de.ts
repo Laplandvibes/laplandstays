@@ -17,8 +17,8 @@ const copy: Copy = {
       {
         title: 'Polarlicht-Weckdienst',
         body: 'In manchen Unterkünften gibt es einen Alarm im Zimmer, andere melden sich über eine App auf dem Handy. Fragen Sie bei der Buchung, wie es funktioniert.',
-        lookForIn: 'Glasiglus des Arctic SnowHotel, Santa’s Igloos Arctic Circle und Aurora Village Ivalo.',
-        exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'],
+        lookForIn: 'Santa’s Igloos Arctic Circle und Aurora Village Ivalo.',
+        exampleNames: ['Santa’s Igloos Arctic Circle', 'Aurora Village Ivalo'],
       },
       {
         title: 'Holzbeheizter Kamin',

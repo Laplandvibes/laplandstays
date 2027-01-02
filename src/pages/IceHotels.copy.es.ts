@@ -5,7 +5,7 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
  * 22.10.2026; same facts, no number the English source does not have (numeroportti).
  *
  * Title follows the demand measured with OpenSEO, market Spain (22.10.2026): hotel de hielo 590/month,
- * hotel de hielo laponia 260 (SERP Finnish), hotel de hielo finlandia 210, arctic snowhotel 320,
+ * hotel de hielo laponia 260 (SERP Finnish), hotel de hielo finlandia 210,
  * hotel de hielo rovaniemi 50, snowcastle kemi 50. "icehotel" (720) and "hotel de hielo suecia" (210)
  * are the ICEHOTEL in Sweden, so the title carries both Laponia and Finlandia ("Inari, Finlandia"
  * pattern from the hub). "Hotel de hielo" is how people search; "hotel de nieve" is the product and the
@@ -21,39 +21,21 @@ const es: IceHotelsCopy = {
   seo: {
     title: 'Hoteles de hielo en Laponia, Finlandia. Dormir en la nieve',
     description:
-      'Hoteles de hielo de la Laponia finlandesa. El Arctic SnowHotel de Rovaniemi, SnowVillage cerca de Ylläs, iglús de nieve en Pyhä y visitas de día.',
+      'Hoteles de hielo de la Laponia finlandesa. SnowVillage cerca de Ylläs, iglús de nieve cerca de Pyhä, qué incluye la noche y visitas de día.',
   },
   breadcrumbHome: 'Inicio',
   breadcrumbPage: 'Hoteles de hielo en la Laponia finlandesa',
-  keywords: ['hotel de hielo laponia', 'hotel de hielo finlandia', 'arctic snowhotel', 'hotel de hielo', 'hotel de hielo rovaniemi', 'hotel de nieve laponia', 'snowcastle kemi'],
+  keywords: ['hotel de hielo laponia', 'hotel de hielo finlandia', 'hotel de hielo', 'hotel de hielo rovaniemi', 'hotel de nieve laponia', 'snowcastle kemi'],
   adBadge: 'Contiene enlaces de afiliación',
   h1: 'Hoteles de hielo en Laponia',
   lead:
-    'En el invierno 2026–27 hay tres lugares de la Laponia finlandesa donde se puede dormir en una habitación construida con nieve. Son el Arctic SnowHotel, cerca de Rovaniemi, SnowVillage, cerca de Ylläs, y los iglús de nieve de Lucky Ranch, cerca de Pyhä. El hotel de hielo más conocido, el ICEHOTEL, está en Suecia. Esta página explica qué incluye cada noche y qué lugares puede visitar sin quedarse a dormir.',
-  heroAlt: 'Una suite de nieve del Arctic SnowHotel, cerca de Rovaniemi, con pilares de hielo transparente bajo arcos de nieve, una cama con mantas de piel detrás y una piel de reno delante',
+    'En el invierno 2026–27 hay dos lugares de la Laponia finlandesa donde se puede dormir en una habitación construida con nieve. Son SnowVillage, cerca de Ylläs, y los iglús de nieve de Lucky Ranch, cerca de Pyhä. El hotel de hielo más conocido, el ICEHOTEL, está en Suecia. Esta página explica qué incluye cada noche y qué lugares puede visitar sin quedarse a dormir.',
+  heroAlt: "Un edificio de nieve con entrada en arco en SnowVillage, en Lainio, cerca de Ylläs, bajo un cielo azul",
 
   staysEyebrow: 'Hoteles de nieve en Laponia',
   staysH2: 'Dónde dormir en la nieve',
   staysIntro:
-    'Los tres se reconstruyen cada invierno, así que las habitaciones, las temáticas y las fechas cambian de un año a otro. Lo que sigue es lo que cada lugar anuncia en su propia web para la próxima temporada.',
-  arctic: {
-    name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi. A unos 26 km (30 min) del centro y del Pueblo de Papá Noel, y a 40 min del aeropuerto',
-    facts: [
-      'El hotel de nieve está abierto del 15 de diciembre al 31 de marzo.',
-      'Dentro del hotel de nieve y hielo, la temperatura se mantiene entre 0 y −5 °C.',
-      'La noche incluye sacos de dormir para frío extremo, acceso a la sala caldeada Snowhotel Lounge, sauna finlandesa compartida y desayuno bufé.',
-      'La habitación de nieve es suya a partir de las 21 h. La cena y los traslados desde Rovaniemi no entran en el precio de la habitación. Forman parte de los paquetes del complejo.',
-      'No se recomienda que los niños menores de 5 años pasen allí la noche.',
-    ],
-    glassNote: [
-      'El mismo complejo tiene también iglús de cristal con calefacción, abiertos desde el 1 de septiembre. Los comparamos con otros diez complejos en nuestra ',
-      { to: '/glass-igloos', label: 'página de iglús de cristal' },
-      '.',
-    ],
-    ctaLabel: 'Ver precios y disponibilidad',
-    ctaNote: 'Abre la página del complejo en nuestro socio de reservas Trip.com, con precios para sus fechas de viaje.',
-  },
+    'Los dos se reconstruyen cada invierno, así que las habitaciones, las temáticas y las fechas cambian de un año a otro. Lo que sigue es lo que cada lugar anuncia en su propia web para la próxima temporada.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, cerca de Ylläs',
@@ -75,27 +57,23 @@ const es: IceHotelsCopy = {
     ],
   },
 
+  nearby: { title: "Una habitación con calefacción cerca", yllas: "Todos los alojamientos de Ylläs", pyha: "Todos los alojamientos de Pyhä", yllasGuide: "Guía de Ylläs", pyhaGuide: "Guía de Pyhä y Luosto" },
+
   nightEyebrow: 'Antes de reservar',
   nightH2: 'Cómo es una noche en la nieve',
   night: [
-    { title: 'Toda la noche bajo cero', body: 'En el Arctic SnowHotel la habitación está entre 0 y −5 °C toda la noche, y en Lucky Ranch, siempre por debajo de 0 °C. El frío forma parte de la noche. Si quiere una habitación con calefacción, elija un iglú de cristal.' },
-    { title: 'El saco de dormir es la clave', body: 'El Arctic SnowHotel proporciona sacos de dormir para frío extremo, y Lucky Ranch, sacos de abrigo y bolsas de agua caliente. No hace falta que lleve el suyo.' },
-    { title: 'Hay un espacio caldeado al lado', body: 'El Arctic SnowHotel tiene la sala caldeada Snowhotel Lounge y una sauna; Lucky Ranch, un campamento base caldeado junto a los iglús. Si siente demasiado frío por la noche, tiene adónde ir.' },
-    { title: 'Niños', body: 'El Arctic SnowHotel no recomienda que los niños menores de 5 años pasen la noche en sus habitaciones de nieve. Lucky Ranch recomienda sus iglús para adultos y niños con buena salud. SnowVillage no indica ninguna restricción de edad, así que pregunte antes de reservar.' },
+    { title: 'Toda la noche bajo cero', body: "En los iglús de nieve de Lucky Ranch la temperatura está siempre por debajo de 0 °C. El frío forma parte de la noche. Si quiere una habitación con calefacción, elija un iglú de cristal." },
+    { title: 'El saco de dormir es la clave', body: "Lucky Ranch proporciona sacos de dormir de abrigo y bolsas de agua caliente. No hace falta que lleve el suyo." },
+    { title: 'Hay un espacio caldeado al lado', body: "Lucky Ranch tiene un campamento base caldeado junto a los iglús. Si siente demasiado frío por la noche, tiene adónde ir." },
+    { title: 'Niños', body: "Lucky Ranch recomienda sus iglús para adultos y niños con buena salud. SnowVillage no indica ninguna restricción de edad, así que pregunte antes de reservar." },
   ],
 
   visitsEyebrow: 'Sin pasar la noche',
   visitsH2: 'Nieve y hielo para visitar de día',
   visitsIntro:
-    'También puede recorrer salas de nieve y hielo sin dormir allí. El Arctic SnowHotel y SnowVillage venden entradas de día. Snowman World y el castillo de nieve de Kemi solo se visitan, no se puede dormir allí.',
+    'También puede recorrer salas de nieve y hielo sin dormir allí. SnowVillage vende entradas de día. Snowman World y el castillo de nieve de Kemi solo se visitan, no se puede dormir allí.',
   visitHeaders: { name: 'Lugar', place: 'Dónde', season: 'Temporada', what: 'Qué se ve' },
   visits: [
-    {
-      name: 'Arctic SnowHotel',
-      place: 'Rovaniemi, a 26 km del centro',
-      season: 'Del 15 de diciembre al 31 de marzo, todos los días de 10:00 a 20:00',
-      what: 'Entrada de día al arte en nieve y hielo, a la capilla de hielo, al restaurante de hielo y al bar de hielo. Puede añadir una visita guiada de 45 minutos.',
-    },
     {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',
@@ -129,7 +107,7 @@ const es: IceHotelsCopy = {
     [
       'Un iglú de cristal es una habitación con calefacción y el cielo sobre la cama. En la ',
       { to: '/glass-igloos', label: 'página de iglús de cristal' },
-      ' comparamos 11 complejos con iglús de cristal.',
+      ' comparamos 10 complejos con iglús de cristal.',
     ],
     [
       'Para el resto de la semana, las ',

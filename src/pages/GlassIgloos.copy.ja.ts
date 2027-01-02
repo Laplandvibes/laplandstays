@@ -8,8 +8,8 @@ import type { GlassIgloosCopy } from './GlassIgloos.copy.types'
  * Faktat: kohteiden omat sivut 15.8.2026, ja 18.10.2026 uudelleen (iglu-faktat-20261018.md).
  * 18.10. korjattu se mikä kohteen oma sivu sanoo toisin: Nova Skyland (ei lasikattoa, ei
  * Ounasvaarassa) ⇒ tilalle Santa's Igloos Arctic Circle, Aurora Village 15 min + sovellusilmoitus
- * (ei herätyspalvelua), Muotka ei ole all-suite, Wilderness Inari 45 min, Arctic SnowHotel
- * Lehtojärvellä, Ivalon kenttä–Saariselkä 25 km (Finavia). Em-viivat japanin omiksi välimerkeiksi.
+ * (ei herätyspalvelua), Muotka ei ole all-suite, Wilderness Inari 45 min,
+ * Ivalon kenttä–Saariselkä 25 km (Finavia). Em-viivat japanin omiksi välimerkeiksi.
  *
  * 🔴 ÄLÄ lisää kohdekohtaisia hintoja joita kohteen oma sivu ei ilmoita:
  * "要確認"-solu on tarkoituksella tyhjä lupaus, ei laiskuutta. Elokuun päivätyt hinnat ovat Vesan
@@ -19,7 +19,7 @@ const ja: GlassIgloosCopy = {
   seo: {
     title: 'ガラスイグルー比較｜料金・場所・予約時期でわかる選び方',
     description:
-      'ラップランドのガラスイグルーを比較。ロヴァニエミ、サーリセルカ、イヴァロ・イナリ、レヴィの11施設の場所・最寄空港・1泊の目安を一覧にし、料金に含まれるもの、予約時期、曇った夜の過ごし方まで解説します。',
+      'ラップランドのガラスイグルーを比較。ロヴァニエミ、サーリセルカ、イヴァロ・イナリ、レヴィの10施設の場所・最寄空港・1泊の目安を一覧にし、料金に含まれるもの、予約時期、曇った夜の過ごし方まで解説します。',
   },
   breadcrumbHome: 'ホーム',
   breadcrumbPage: 'ガラスイグルー比較',
@@ -50,24 +50,24 @@ const ja: GlassIgloosCopy = {
     {
       title: '雪のイグルー（スノーホテル）',
       tagline: '名前は似ていても、別の商品',
-      body: '雪と氷で毎冬造り直される客室で、室温は0〜−5 °C。ロヴァニエミ近郊のArctic SnowHotelの雪のホテルは毎年12月15日に開き、極寒対応の寝袋が用意され、5歳未満の宿泊は推奨されていません。ガラスイグルーが「暖かい部屋から空を見る」体験なのに対し、こちらは「寒さの中で眠る」体験そのものが商品です。',
+      body: '雪と氷で毎冬造り直される客室で、室温は常に0 °C未満。ガラスイグルーが「暖かい部屋から空を見る」体験なのに対し、こちらは「寒さの中で眠る」体験そのものが商品です。',
       forWho: '一晩の冒険に向いています。多くの人は1泊で十分です。',
     },
   ],
   typesNote: [
-    'Arctic SnowHotelは同じ敷地にガラスイグルーと雪のホテルの両方を持つので、二つの違いを一度に確かめられます。分類の全体像は当サイトの',
+    '分類の全体像は当サイトの',
     { to: '/property-types', label: '宿泊タイプ別ガイド' },
     'と、ネットワークの',
     { href: 'https://laplandvibes.com/ja/blog/lapland-glass-cabin-categories/', label: 'ガラスキャビン分類の記事' },
     'にまとまっています。',
   ],
   kidsNote:
-    '子ども連れなら、まず雪のホテルについて確認してください。Arctic SnowHotelは、5歳未満の子どもが雪の客室に泊まることをすすめていません。ガラスイグルーは暖房のある部屋ですが、年齢の決まりや添い寝ができるかどうかは施設ごとに違うので、予約時に聞いてください。',
+    'ガラスイグルーは暖房のある部屋ですが、年齢の決まりや添い寝ができるかどうかは施設ごとに違うので、予約時に聞いてください。',
 
   seasonEyebrow: '季節は雪ではなく暗さで始まる',
   seasonH2: 'ガラスイグルーの季節',
   seasonBody: [
-    'ガラスイグルーの季節は積雪ではなく、夜の暗さで始まります。オーロラの観測ウィンドウは9月に開いて4月まで続きます。これが当サイトの月別ガイドの区分です。施設側の営業もそれに合わせてあり、Levin Iglutは9月1日に開き、Arctic SnowHotelのガラスイグルーも9月1日から営業します（同じ敷地の雪のホテルだけは12月15日開始）。',
+    'ガラスイグルーの季節は積雪ではなく、夜の暗さで始まります。オーロラの観測ウィンドウは9月に開いて4月まで続きます。これが当サイトの月別ガイドの区分です。施設側の営業もそれに合わせてあり、Levin Iglutは9月1日に開きます。',
     'つまり「雪のラップランド」を待つ必要はありません。9〜10月はルスカ（紅葉）とオーロラの最初の窓が重なり、空室もまだ残っている時期です。逆に6〜7月の白夜には太陽が沈まないため、オーロラは物理的に見えません。8月末に最初の観測ウィンドウが戻ります。夏のガラス天井は「沈まない太陽を見る部屋」になります。それはそれで体験ですが、この記事の読者が探しているものとは別でしょう。',
   ],
 
@@ -120,13 +120,6 @@ const ja: GlassIgloosCopy = {
       feature: '加温ガラス屋根のオーロラキャビン（29 m²・最大4名）',
       price: '要確認',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'レヒトヤルヴィ（ロヴァニエミ市中心部から30分）',
-      airport: 'ロヴァニエミ（RVN）約40分',
-      feature: 'ガラスイグルー＋毎冬造り直す雪のホテル（12/15開始・室温0〜−5 °C）',
-      price: '要確認',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'ロヴァニエミ中心部から15分',
@@ -166,10 +159,6 @@ const ja: GlassIgloosCopy = {
       intro:
         'ロヴァニエミ空港（RVN）から市中心部までは10 km・15分、空港バスは片道8ユーロです。日程が短い、サンタクロース村もまわりたい、移動を最小にしたい。この条件ならロヴァニエミ周辺で決めるのが合理的です。',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos（レヒトヤルヴィ）',
-          body: 'ガラスイグルーは9月1日から、雪のホテルは12月15日から。市中心部から30分、空港から40分です。泊まらずに見たい場合は日中見学もあります（大人35ユーロ・2〜12歳17ユーロ、2026年8月確認）。',
-        },
         {
           name: 'Apukka Resort',
           body: 'ロヴァニエミ中心部から15分（18 km）、空港から10 km。オーロラキャビンの屋根は加温式のパノラマガラスで、KammiとKomsioのスイートからは360度の空が見えます。',
@@ -296,7 +285,7 @@ const ja: GlassIgloosCopy = {
   inclusionsEyebrow: '同じ「1泊」でも中身が違う',
   inclusionsH2: '夕食、送迎、サウナは料金に含まれるか',
   inclusionsBody: [
-    '確認できた実例を挙げると：カクスラウッタネンには朝食と夕食を含むハーフボードの冬料金があります。空港送迎は、カクスラウッタネンではLuxury Kelo-Glass Iglooの料金に専用送迎として含まれ、ムオトカの3泊パッケージ（Aurora Adventure Break）にはイヴァロ空港との往復送迎が含まれます。Arctic SnowHotelの雪のホテルでは、極寒対応の寝袋が室料に含まれています。',
+    '確認できた実例を挙げると：カクスラウッタネンには朝食と夕食を含むハーフボードの冬料金があります。空港送迎は、カクスラウッタネンではLuxury Kelo-Glass Iglooの料金に専用送迎として含まれ、ムオトカの3泊パッケージ（Aurora Adventure Break）にはイヴァロ空港との往復送迎が含まれます。',
     'ここから一般則として言えるのは、「含まれる範囲は施設だけでなく、同じ施設の料金プランによっても変わる」ということです。予約前に確認する価値があるのは次の三点です。',
   ],
   inclusions: [
@@ -344,7 +333,7 @@ const ja: GlassIgloosCopy = {
     },
     {
       title: '知らせてもらう仕組みを使う',
-      body: 'Aurora Village Ivaloのアプリ通知や、Arctic SnowHotelのガラスイグルーのオーロラアラームのように、オーロラが出たら知らせる仕組みを持つ施設があります。就寝後も知らせてもらえるかは仕組みによって違うため、予約前に確認する価値があります。日程を選べるなら、オーロラ・オーバルが春分の頃に最も活発になることを利用する手もあります。3月は統計上、出現率の高い月のひとつです。',
+      body: 'Aurora Village Ivaloのアプリ通知のように、オーロラが出たら知らせる仕組みを持つ施設があります。就寝後も知らせてもらえるかは仕組みによって違うため、予約前に確認する価値があります。日程を選べるなら、オーロラ・オーバルが春分の頃に最も活発になることを利用する手もあります。3月は統計上、出現率の高い月のひとつです。',
     },
     {
       title: '曇った夜の予定を先に決めておく',
@@ -363,7 +352,7 @@ const ja: GlassIgloosCopy = {
   ctaPrimary: 'ベストシーズンを見る',
   ctaSecondary: '宿泊タイプ別ガイド',
   checkedNote:
-    '施設の情報は、2026年10月18日に各施設の公式サイトで確認しました。Kakslauttanenの料金は2026年12月25日、Arctic SnowHotelの日中見学料金は2026年8月の確認です。営業期間、客室、料金に含まれる内容は変わります。施設の公式サイトと予約ページで確認してください。',
+    '施設の情報は、2026年10月18日に各施設の公式サイトで確認しました。営業期間、客室、料金に含まれる内容は変わります。施設の公式サイトと予約ページで確認してください。',
 }
 
 export default ja

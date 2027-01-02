@@ -30,9 +30,6 @@ import { Jaksot, Nuoli, OsaKuva, Osio, Paneeli, Vertailu, Ylaosa } from '../comp
  *    from €501/night", "Flexible Autumn Rate from €278/night"
  *  - leviniglut.fi: 10 km Levin kylästä, 340 m korkeudessa, huoneluokat
  *    Superior / Prime Superior / Suite; "opens again on 1st of September 2026"
- *  - arcticsnowhotel.fi(/lumihotelli): lasi-iglut syyskuusta; lumihotelli
- *    15.12.–31.3., sisälämpötila 0…-5 °C, makuupussit talossa, ei suositella
- *    alle 5-v; päiväkäynti 35 €/aikuinen, 17 €/lapsi (2–12 v)
  *  - stararctichotel.com: 15 Aurora Glass Cabin -huonetta, 20 m², lämmitetty
  *    pohjoiseen suunnattu lasikatto
  *  - arcticlandadventure.com: 4 lasi-iglua + 6 hirsimökkiä Saanan juurella
@@ -96,14 +93,14 @@ const TYPE_CARDS = [
     title: 'Lumi-iglu ja lumihotelli',
     tagline: 'Yö lumen sisällä',
     body:
-      'Huone on veistetty lumesta ja jäästä, ja se rakennetaan joka talvi uudelleen. Esimerkiksi Rovaniemen Arctic SnowHotelissa sisälämpötila pysyy 0 ja -5 asteen välissä ja saat kovaan pakkaseen tarkoitetun makuupussin. Useimmille yksi yö riittää. Yöpymistä ei suositella alle 5-vuotiaille.',
+      'Huone on veistetty lumesta ja jäästä, ja se rakennetaan joka talvi uudelleen. Sisällä on aina pakkasta, joten nukut lämpimässä makuupussissa. Useimmille yksi yö riittää. Esimerkiksi Lucky Ranchin lumi-iglut ovat Pyhän lähellä.',
     forWho: 'Sopii, jos haluat kokeilla yhden yön lumen sisällä.',
   },
   {
     title: 'Igluhotelli eli iglukylä',
     tagline: 'Iglut ja palvelut samassa paikassa',
     body:
-      'Kokonainen lomakylä iglujen ympärillä. Vastaanotto, ravintola ja sauna ovat samassa pihassa, ja safarit lähtevät siitä. Kakslauttanen ja Levin Iglut ovat tällaisia. Arctic SnowHotelissa on samassa paikassa sekä lasi-igluja että lumihuoneita.',
+      'Kokonainen lomakylä iglujen ympärillä. Vastaanotto, ravintola ja sauna ovat samassa pihassa, ja safarit lähtevät siitä. Kakslauttanen ja Levin Iglut ovat tällaisia.',
     forWho: 'Sopii ensikertalaisille ja perheille, jotka haluavat valmista ohjelmaa.',
   },
 ]
@@ -114,7 +111,7 @@ const TABLE_ROWS: { label: string; glass: string; snow: string; village: string 
   {
     label: 'Lämpötila sisällä',
     glass: 'Normaali huonelämpö',
-    snow: '0 ja −5 asteen välillä (Arctic SnowHotel)',
+    snow: 'aina pakkasta (Lucky Ranch)',
     village: 'Iglutyypin mukaan',
   },
   {
@@ -132,7 +129,7 @@ const TABLE_ROWS: { label: string; glass: string; snow: string; village: string 
   {
     label: 'Kausi',
     glass: 'Tyypillisesti syyskuusta kevääseen',
-    snow: 'Arctic SnowHotel 15.12.–31.3.',
+    snow: 'SnowVillage 25.12.–4.4.',
     village: 'Kohteen mukaan',
   },
   {
@@ -145,7 +142,7 @@ const TABLE_ROWS: { label: string; glass: string; snow: string; village: string 
 
 // ---------- sijainnit ----------
 
-type OperatorLink = { name: string; note: string; sid: string; bookingKey?: 'kakslauttanen' | 'levinIglut' | 'starArctic' | 'arcticSnowHotel' }
+type OperatorLink = { name: string; note: string; sid: string; bookingKey?: 'kakslauttanen' | 'levinIglut' | 'starArctic' | 'santasIgloosArcticCircle' | 'apukka' }
 
 const LOCATIONS: {
   name: string
@@ -167,7 +164,7 @@ const LOCATIONS: {
     name: 'Saariselkä',
     tagline: 'Kaksi iglupaikkaa tunturissa',
     body:
-      'Vertailumme 11 lasi-iglukohteesta kuusi on Saariselän, Ivalon ja Inarin alueella. Kakslauttanen Arctic Resort on iso lomakylä, jossa on lasi-igluja ja keloiglumökkejä. Sen omalla hintasivulla talvimajoitus aamiaisella ja illallisella alkaa 501 eurosta per yö. Syksyn joustohinta alkaa 283 eurosta (tarkistettu 25.12.2026). Kaunispään tunturin laella Star Arctic Hotelilla on 15 Aurora Glass Cabin -huonetta, joissa on 20 neliötä ja pohjoiseen suunnattu lämmitetty lasikatto.',
+      'Vertailumme 10 lasi-iglukohteesta kuusi on Saariselän, Ivalon ja Inarin alueella. Kakslauttanen Arctic Resort on iso lomakylä, jossa on lasi-igluja ja keloiglumökkejä. Sen omalla hintasivulla talvimajoitus aamiaisella ja illallisella alkaa 501 eurosta per yö. Syksyn joustohinta alkaa 283 eurosta (tarkistettu 25.12.2026). Kaunispään tunturin laella Star Arctic Hotelilla on 15 Aurora Glass Cabin -huonetta, joissa on 20 neliötä ja pohjoiseen suunnattu lämmitetty lasikatto.',
     operators: [
       { name: 'Kakslauttanen Arctic Resort', note: 'iglukylä, hintaesimerkit yllä', sid: 'iglu_kakslauttanen', bookingKey: 'kakslauttanen' },
       { name: 'Star Arctic Hotel', note: '15 lasikattoista Aurora Glass Cabinia', sid: 'iglu_star_arctic', bookingKey: 'starArctic' },
@@ -175,11 +172,12 @@ const LOCATIONS: {
   },
   {
     name: 'Rovaniemi',
-    tagline: 'Lasi-iglu ja lumihotelli samasta pihasta',
+    tagline: 'Lasi-iglut lentoaseman lähellä',
     body:
-      'Rovaniemen Lehtojärvellä Arctic SnowHotel & Glass Igloosissa on sekä lasi-igluja että lumihotelli. Lämmitetyt lasi-iglut ovat auki syyskuusta alkaen, ja joka talvi uudelleen rakennettava lumihotelli 15.12.–31.3. Jos et halua yöpyä lumessa, lumihotelliin pääsee myös päiväkäynnille (35 € aikuiset, 17 € lapset 2–12 v).',
+      'Santa’s Igloos Arctic Circle on Joulupukin Pajakylässä, 5 km lentoasemalta. Siellä on 71 lasi-iglua, joissa on lämmitetty lasikatto. Apukka Resort on 18 km keskustasta ja 10 km lentoasemalta, ja sen Aurora Cabineissa on lämmitetty panoraamalasikatto.',
     operators: [
-      { name: 'Arctic SnowHotel & Glass Igloos', note: 'lasi-iglut ja lumihotelli', sid: 'iglu_snowhotel', bookingKey: 'arcticSnowHotel' },
+      { name: 'Santa’s Igloos Arctic Circle', note: '71 lasi-iglua Pajakylässä', sid: 'iglu_santas_igloos', bookingKey: 'santasIgloosArcticCircle' },
+      { name: 'Apukka Resort', note: 'lasikattoisia majoja järven rannalla', sid: 'iglu_apukka', bookingKey: 'apukka' },
     ],
   },
   {
@@ -198,7 +196,7 @@ const LOCATIONS: {
 const BOOKING_ROWS = [
   {
     period: 'Syys–marraskuu',
-    body: 'Revontulikausi alkaa jo syyskuussa, kun iglujen kaudet aukeavat (Levin Iglut ja Arctic SnowHotelin lasi-iglut syyskuun alusta). Kakslauttasessa yö maksaa syksyllä alkaen 283 € ja talvella puolihoidolla alkaen 501 €.',
+    body: 'Revontulikausi alkaa jo syyskuussa, kun iglujen kaudet aukeavat (Levin Iglut syyskuun alusta). Kakslauttasessa yö maksaa syksyllä alkaen 283 € ja talvella puolihoidolla alkaen 501 €.',
   },
   {
     period: 'Joulu ja uusivuosi',
@@ -206,7 +204,7 @@ const BOOKING_ROWS = [
   },
   {
     period: 'Tammi–maaliskuu',
-    body: 'Lunta on varmimmin, ja lumihotellit ovat auki (Arctic SnowHotel 15.12.–31.3.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
+    body: 'Lunta on varmimmin, ja lumihotellit ovat auki (SnowVillage 25.12.–4.4.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
   },
   {
     period: 'Huhtikuusta eteenpäin',

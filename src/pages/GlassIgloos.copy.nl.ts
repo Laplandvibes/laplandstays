@@ -14,7 +14,7 @@ const nl: GlassIgloosCopy = {
   seo: {
     title: 'Glazen iglo’s in Lapland. Iglohotels in Finland vergeleken',
     description:
-      'Glazen iglo’s en iglohotels in Fins Lapland vergeleken. 11 resorts in Rovaniemi, Saariselkä, Inari en Levi, met luchthaven, kamertype en wanneer u moet boeken.',
+      'Glazen iglo’s en iglohotels in Fins Lapland vergeleken. 10 resorts in Rovaniemi, Saariselkä, Inari en Levi, met luchthaven, kamertype en wanneer u moet boeken.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'Glazen iglo’s in Lapland',
@@ -22,7 +22,7 @@ const nl: GlassIgloosCopy = {
   adBadge: 'Bevat advertentielinks',
   h1: 'Glazen iglo’s in Lapland',
   lead:
-    'Een glazen iglo in Fins Lapland kan een kleine accommodatie voor twee of drie gasten zijn, of een blokhut die met een glazen iglo verbonden is. De naam is dezelfde, maar het gebouw, hoe groot het stuk hemel boven het bed is en wat er in de prijs zit, verschillen. Deze pagina zet 11 resorts op een rij naar gebied, dichtstbijzijnde luchthaven en kamertype, en helpt u een gebied te kiezen dat bij uw reis past.',
+    'Een glazen iglo in Fins Lapland kan een kleine accommodatie voor twee of drie gasten zijn, of een blokhut die met een glazen iglo verbonden is. De naam is dezelfde, maar het gebouw, hoe groot het stuk hemel boven het bed is en wat er in de prijs zit, verschillen. Deze pagina zet 10 resorts op een rij naar gebied, dichtstbijzijnde luchthaven en kamertype, en helpt u een gebied te kiezen dat bij uw reis past.',
   heroAlt: 'Glazen iglo’s in een besneeuwd bos bij Kakslauttanen Arctic Resort in Saariselkä, met twee mensen die over het pad lopen',
 
   typesEyebrow: 'Eerst de soorten',
@@ -45,30 +45,30 @@ const nl: GlassIgloosCopy = {
     {
       title: 'Sneeuwiglo (sneeuwhotel)',
       tagline: 'Een soortgelijke naam, een ander product',
-      body: 'Een kamer van sneeuw en ijs die elke winter opnieuw wordt gebouwd en waar de temperatuur tussen 0 en −5 °C blijft. Het sneeuwhotel van Arctic SnowHotel & Glass Igloos bij Rovaniemi gaat elk jaar op 15 december open, stelt slaapzakken voor extreme kou ter beschikking en raadt een overnachting af voor kinderen onder de 5 jaar. Een glazen iglo is een warme kamer met uitzicht op de hemel; hier is de koude nacht zelf de belevenis.',
+      body: 'Een kamer van sneeuw en ijs die elke winter opnieuw wordt gebouwd en waar de temperatuur onder 0 °C blijft. Een glazen iglo is een warme kamer met uitzicht op de hemel; hier is de koude nacht zelf de belevenis.',
       forWho: 'Ideaal voor één nacht avontuur. Voor de meeste mensen is één nacht genoeg.',
     },
   ],
   typesNote: [
-    'Arctic SnowHotel heeft glazen iglo’s en het sneeuwhotel op hetzelfde terrein, zodat u beide kunt proberen. Alle soorten accommodatie in Lapland vindt u in de ',
+    'Alle soorten accommodatie in Lapland vindt u in de ',
     { to: '/property-types', label: 'gids over accommodatietypes' },
     ' op deze site en in het LaplandVibes-artikel ',
     { href: 'https://laplandvibes.com/nl/blog/lapland-glass-cabin-categories/', label: 'Glazen hutten in Lapland: wat is wat' },
     '.',
   ],
   kidsNote:
-    'Reist u met kinderen, kijk dan eerst naar het sneeuwhotel. Arctic SnowHotel raadt een nacht in de sneeuwkamers af voor kinderen onder de 5 jaar. Glazen iglo’s zijn verwarmde kamers, maar de leeftijdsregels en of een kind een bed mag delen verschillen per resort, dus vraag ernaar bij het boeken.',
+    'Glazen iglo’s zijn verwarmde kamers, maar de leeftijdsregels en of een kind een bed mag delen verschillen per resort, dus vraag ernaar bij het boeken.',
 
   seasonEyebrow: 'Het seizoen begint met het donker',
   seasonH2: 'Seizoen van de glazen iglo’s',
   seasonBody: [
-    'Het seizoen van de glazen iglo’s volgt de donkere nachten, niet de sneeuw. In de maandgids van deze site loopt het noorderlichtseizoen van september tot april, en sommige resorts stemmen hun opening daarop af: Levin Iglut en de glazen iglo’s van Arctic SnowHotel gaan allebei op 1 september open. Alleen het sneeuwhotel wacht tot 15 december.',
+    'Het seizoen van de glazen iglo’s volgt de donkere nachten, niet de sneeuw. In de maandgids van deze site loopt het noorderlichtseizoen van september tot april, en sommige resorts stemmen hun opening daarop af. Levin Iglut gaat op 1 september open.',
     'Op sneeuw hoeft u niet te wachten. In september en oktober vallen de herfstkleuren en de eerste noorderlichtnachten samen, en er is dan nog plaats. Van juni tot half juli gaat de zon niet onder en is het noorderlicht helemaal niet te zien. Onder een glazen dak ziet u ’s zomers in plaats daarvan de middernachtzon. Dat is een belevenis op zich, maar waarschijnlijk niet waarvoor u gekomen bent.',
   ],
 
   tableH2: 'De resorts per gebied en kamertype',
   tableIntro:
-    'De tabel bevat de 11 resorts waarnaar we via onze boekingspartner verwijzen; in de secties hieronder staan ze per gebied.',
+    'De tabel bevat de 10 resorts waarnaar we via onze boekingspartner verwijzen; in de secties hieronder staan ze per gebied.',
   tableHeaders: { name: 'Resort', area: 'Gebied', airport: 'Dichtstbijzijnde luchthaven', feature: 'Kamers', book: 'Boeken' },
   bookLabel: 'Beschikbaarheid bekijken',
   rows: {
@@ -108,12 +108,6 @@ const nl: GlassIgloosCopy = {
       airport: 'Ivalo (IVL), ongeveer 45 min',
       feature: 'Aurora Cabins van 29 m² voor maximaal 4 personen, met verwarmd glazen dak',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: 'Lehtojärvi, 30 min van het centrum van Rovaniemi',
-      airport: 'Rovaniemi (RVN), 40 min',
-      feature: 'Verwarmde glazen iglo’s vanaf 1 september, en een sneeuwhotel dat elke winter opnieuw wordt gebouwd (vanaf 15 december, 0 tot −5 °C)',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: 'Rovaniemi, 18 km (15 min) van het centrum',
@@ -149,10 +143,6 @@ const nl: GlassIgloosCopy = {
       intro:
         'De luchthaven van Rovaniemi (RVN) ligt 10 km van het stadscentrum. Een iglo rond Rovaniemi is de verstandige keuze als uw reis kort is, als u ook het Kerstmandorp wilt zien, of als u zo min mogelijk tijd aan transfers kwijt wilt zijn.',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos (Lehtojärvi)',
-          body: 'Glazen iglo’s vanaf 1 september en een sneeuwhotel vanaf 15 december, op 30 minuten van het stadscentrum en 40 van de luchthaven. Het resort noemt een noorderlichtalarm bij de voorzieningen van zijn glazen iglo’s.',
-        },
         {
           name: 'Apukka Resort',
           body: 'Het resort ligt 18 km (15 minuten) van het centrum en 10 km van de luchthaven. De Aurora Cabins hebben een verwarmd panoramadak van glas; de glazen iglosuites Kammi en Komsio bieden een uitzicht van 360°.',
@@ -285,7 +275,7 @@ const nl: GlassIgloosCopy = {
   inclusionsEyebrow: 'Zelfde nacht, ander tarief',
   inclusionsH2: 'Zijn diner, transfer en sauna inbegrepen?',
   inclusionsBody: [
-    'Voorbeelden die we op de eigen websites van de resorts konden bevestigen: Kakslauttanen verkoopt een wintertarief met ontbijt en diner inbegrepen. Bij Kakslauttanen zitten privé-luchthaventransfers alleen in de prijs van de Luxury Kelo-Glass Igloo, en de Aurora Adventure Break van drie nachten bij Wilderness Hotel Muotka is inclusief transfers vanaf de luchthaven van Ivalo. In de sneeuwkamers van Arctic SnowHotel horen slaapzakken voor extreme kou bij de kamer.',
+    'Voorbeelden die we op de eigen websites van de resorts konden bevestigen: Kakslauttanen verkoopt een wintertarief met ontbijt en diner inbegrepen. Bij Kakslauttanen zitten privé-luchthaventransfers alleen in de prijs van de Luxury Kelo-Glass Igloo, en de Aurora Adventure Break van drie nachten bij Wilderness Hotel Muotka is inclusief transfers vanaf de luchthaven van Ivalo.',
     'Wat er in de prijs zit, hangt af van het gekozen tarief, niet alleen van het resort. Drie dingen kunt u het best nagaan voordat u boekt:',
   ],
   inclusions: [
@@ -333,7 +323,7 @@ const nl: GlassIgloosCopy = {
     },
     {
       title: 'Gebruik een noorderlichtalarm',
-      body: 'Sommige resorts sturen een melding als het noorderlicht verschijnt: Aurora Village Ivalo via een app, en Arctic SnowHotel noemt een noorderlichtalarm in zijn glazen iglo’s. Controleer voor het boeken of uw resort er een heeft. Is uw reisperiode flexibel, dan helpt het dat het noorderlicht rond de equinoxen doorgaans actiever is; maart is dus een goede maand.',
+      body: 'Sommige resorts sturen een melding als het noorderlicht verschijnt: Aurora Village Ivalo doet dat via een app. Controleer voor het boeken of uw resort er een heeft. Is uw reisperiode flexibel, dan helpt het dat het noorderlicht rond de equinoxen doorgaans actiever is; maart is dus een goede maand.',
     },
     {
       title: 'Plan de bewolkte avond vooraf',

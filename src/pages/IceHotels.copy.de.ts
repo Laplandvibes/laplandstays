@@ -3,7 +3,7 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
 /**
  * Deutsche Eis- und Schneehotel-Seite, /de/ice-hotels. Am 22.10.2026 aus IceHotels.copy.en.ts übersetzt.
  * Nachfrage gemessen mit OpenSEO, Markt Deutschland, 22.10.2026: eishotel finnland 590/Monat (SERP: Arctic
- * SnowHotel, also Finnland), arctic snowhotel 1 000, eishotel lappland 260, snowcastle kemi 170, snow village
+ * ein Hotel in Finnland), eishotel lappland 260, snowcastle kemi 170, snow village
  * lappland 140, schneehotel 140, eishotel rovaniemi 110, übernachten im eishotel 90. „eishotel“ allein (2 400)
  * und „eishotel schweden“ (1 600) meinen das ICEHOTEL in Schweden: Titel und Text sagen deshalb Finnland.
  * Begriffe wie auf der geprüften deutschen Glasiglu-Seite: Glasiglu, Schneehotel, Weihnachtsmanndorf,
@@ -15,39 +15,21 @@ const de: IceHotelsCopy = {
   seo: {
     title: 'Eishotels in Finnland. Übernachten im Schnee in Lappland',
     description:
-      'Eis- und Schneehotels in Finnisch-Lappland. Arctic SnowHotel in Rovaniemi, SnowVillage bei Ylläs, Schneeiglus bei Pyhä, dazu Tagesbesuche.',
+      'Eis- und Schneehotels in Finnisch-Lappland. SnowVillage bei Ylläs und Schneeiglus bei Pyhä, was zur Nacht gehört und was Sie am Tag besuchen können.',
   },
   breadcrumbHome: 'Startseite',
   breadcrumbPage: 'Eishotels in Finnisch-Lappland',
-  keywords: ['eishotel finnland', 'eishotel lappland', 'arctic snowhotel', 'eishotel rovaniemi', 'schneehotel', 'snow village lappland', 'übernachten im eishotel', 'snowcastle kemi'],
+  keywords: ['eishotel finnland', 'eishotel lappland', 'eishotel rovaniemi', 'schneehotel', 'snow village lappland', 'übernachten im eishotel', 'snowcastle kemi'],
   adBadge: 'Enthält Werbelinks',
   h1: 'Eishotels in Finnland',
   lead:
-    'Im Winter 2026/27 können Sie in Finnisch-Lappland an drei Orten in einem Zimmer aus Schnee übernachten. Das sind das Arctic SnowHotel bei Rovaniemi, das SnowVillage bei Ylläs und die Schneeiglus der Lucky Ranch bei Pyhä. Das bekannteste Eishotel, das ICEHOTEL, liegt in Schweden. Hier lesen Sie, was zu jeder Übernachtung gehört und welche Orte Sie auch ohne Übernachtung besuchen können.',
-  heroAlt: 'Eine Schneesuite im Arctic SnowHotel bei Rovaniemi, mit klaren Eissäulen unter Schneebögen, einem Bett mit Felldecken dahinter und einem Rentierfell davor',
+    'Im Winter 2026/27 können Sie in Finnisch-Lappland an zwei Orten in einem Zimmer aus Schnee übernachten. Das sind das SnowVillage bei Ylläs und die Schneeiglus der Lucky Ranch bei Pyhä. Das bekannteste Eishotel, das ICEHOTEL, liegt in Schweden. Hier lesen Sie, was zu jeder Übernachtung gehört und welche Orte Sie auch ohne Übernachtung besuchen können.',
+  heroAlt: "Ein Gebäude aus Schnee mit bogenförmigem Eingang im SnowVillage in Lainio bei Ylläs, darüber blauer Himmel",
 
   staysEyebrow: 'Schneehotels in Lappland',
   staysH2: 'Wo Sie im Schnee übernachten können',
   staysIntro:
-    'Alle drei werden jeden Winter neu gebaut, deshalb ändern sich Zimmer, Themen und Termine von Jahr zu Jahr. Die Angaben unten stammen jeweils von der eigenen Website des Ortes und beziehen sich auf die kommende Saison.',
-  arctic: {
-    name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi. Etwa 26 km (30 Min.) vom Stadtzentrum und vom Weihnachtsmanndorf, 40 Min. vom Flughafen',
-    facts: [
-      'Das Schneehotel ist vom 15. Dezember bis zum 31. März geöffnet.',
-      'Im Schnee- und Eishotel bleibt die Temperatur zwischen 0 und −5 °C.',
-      'Zu einer Übernachtung gehören Schlafsäcke für extreme Kälte, Zugang zur warmen Snowhotel Lounge, eine gemeinsame finnische Sauna und ein Frühstücksbuffet.',
-      'Das Schneezimmer gehört Ihnen ab 21 Uhr. Abendessen und Transfers ab Rovaniemi sind nicht im Zimmerpreis enthalten. Sie gehören zu den Paketen des Resorts.',
-      'Für Kinder unter 5 Jahren wird eine Übernachtung nicht empfohlen.',
-    ],
-    glassNote: [
-      'Im selben Resort gibt es auch beheizte Glasiglus, die ab dem 1. September geöffnet sind. Auf unserer ',
-      { to: '/glass-igloos', label: 'Glasiglu-Seite' },
-      ' vergleichen wir sie mit zehn anderen Resorts.',
-    ],
-    ctaLabel: 'Preise und Verfügbarkeit',
-    ctaNote: 'Öffnet die Seite des Resorts bei unserem Buchungspartner Sembo, mit Preisen für Ihre Reisedaten.',
-  },
+    'Beide werden jeden Winter neu gebaut, deshalb ändern sich Zimmer, Themen und Termine von Jahr zu Jahr. Die Angaben unten stammen jeweils von der eigenen Website des Ortes und beziehen sich auf die kommende Saison.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, bei Ylläs',
@@ -69,27 +51,23 @@ const de: IceHotelsCopy = {
     ],
   },
 
+  nearby: { title: "Ein warmes Zimmer in der Nähe", yllas: "Alle Ylläs-Unterkünfte", pyha: "Alle Unterkünfte in Pyhä", yllasGuide: "Reiseführer Ylläs", pyhaGuide: "Reiseführer Pyhä und Luosto" },
+
   nightEyebrow: 'Vor der Buchung',
   nightH2: 'Was Sie in einer Nacht im Schnee erwartet',
   night: [
-    { title: 'Es bleibt unter null', body: 'Im Arctic SnowHotel liegt die Temperatur im Zimmer die ganze Nacht zwischen 0 und −5 °C, auf der Lucky Ranch immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, wählen Sie ein Glasiglu.' },
-    { title: 'Der Schlafsack hält warm', body: 'Das Arctic SnowHotel stellt Schlafsäcke für extreme Kälte bereit, die Lucky Ranch warme Schlafsäcke und Wärmflaschen. Einen eigenen Schlafsack müssen Sie nicht mitbringen.' },
-    { title: 'Ein warmer Raum gleich nebenan', body: 'Das Arctic SnowHotel hat die warme Snowhotel Lounge und eine Sauna, die Lucky Ranch ein warmes Basecamp neben den Iglus. Wird es Ihnen nachts zu kalt, können Sie dorthin ausweichen.' },
-    { title: 'Kinder', body: 'Das Arctic SnowHotel rät von einer Nacht in seinen Schneezimmern mit Kindern unter 5 Jahren ab. Die Lucky Ranch empfiehlt ihre Iglus gesunden Erwachsenen und Kindern. Das SnowVillage nennt keine Altersgrenze, fragen Sie also vor der Buchung nach.' },
+    { title: 'Es bleibt unter null', body: "In den Schneeiglus der Lucky Ranch liegt die Temperatur immer unter 0 °C. Die Kälte gehört dazu. Wenn Sie ein beheiztes Zimmer möchten, wählen Sie ein Glasiglu." },
+    { title: 'Der Schlafsack hält warm', body: "Die Lucky Ranch stellt warme Schlafsäcke und Wärmflaschen bereit. Einen eigenen Schlafsack müssen Sie nicht mitbringen." },
+    { title: 'Ein warmer Raum gleich nebenan', body: "Die Lucky Ranch hat ein warmes Basecamp neben den Iglus. Wird es Ihnen nachts zu kalt, können Sie dorthin ausweichen." },
+    { title: 'Kinder', body: "Die Lucky Ranch empfiehlt ihre Iglus gesunden Erwachsenen und Kindern. Das SnowVillage nennt keine Altersgrenze, fragen Sie also vor der Buchung nach." },
   ],
 
   visitsEyebrow: 'Ohne Übernachtung',
   visitsH2: 'Schnee und Eis für einen Tagesbesuch',
   visitsIntro:
-    'Räume aus Schnee und Eis können Sie auch besichtigen, ohne dort zu übernachten. Das Arctic SnowHotel und das SnowVillage verkaufen Tagestickets. Snowman World und die Schneeburg von Kemi können Sie nur besichtigen, übernachten können Sie dort nicht.',
+    'Räume aus Schnee und Eis können Sie auch besichtigen, ohne dort zu übernachten. Das SnowVillage verkauft Tagestickets. Snowman World und die Schneeburg von Kemi können Sie nur besichtigen, übernachten können Sie dort nicht.',
   visitHeaders: { name: 'Ort', place: 'Lage', season: 'Saison', what: 'Was Sie sehen' },
   visits: [
-    {
-      name: 'Arctic SnowHotel',
-      place: 'Rovaniemi, 26 km vom Zentrum',
-      season: '15. Dezember – 31. März, täglich 10:00–20:00 Uhr',
-      what: 'Tagesticket für die Schnee- und Eiskunst, die Eiskapelle, das Eisrestaurant und die Eisbar. Eine 45-minütige Führung können Sie dazubuchen.',
-    },
     {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',
@@ -123,7 +101,7 @@ const de: IceHotelsCopy = {
     [
       'Ein Glasiglu ist ein beheiztes Zimmer mit dem Himmel über dem Bett. Auf der ',
       { to: '/glass-igloos', label: 'Glasiglu-Seite' },
-      ' vergleichen wir 11 Glasiglu-Resorts.',
+      ' vergleichen wir 10 Glasiglu-Resorts.',
     ],
     [
       'Für den Rest der Woche finden Sie auf den ',

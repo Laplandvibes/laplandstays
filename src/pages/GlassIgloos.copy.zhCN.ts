@@ -17,7 +17,7 @@ const zhCN: GlassIgloosCopy = {
   seo: {
     title: '芬蘭玻璃屋，拉普蘭極光屋與度假村比較',
     description:
-      '比較芬蘭拉普蘭的極光玻璃屋。羅瓦涅米、薩利色爾卡、伊納里與萊維共11間度假村，一次看懂各家最近的機場、房型，以及該在什麼時候預訂。',
+      '比較芬蘭拉普蘭的極光玻璃屋。羅瓦涅米、薩利色爾卡、伊納里與萊維共10間度假村，一次看懂各家最近的機場、房型，以及該在什麼時候預訂。',
   },
   breadcrumbHome: '首頁',
   breadcrumbPage: '芬蘭玻璃屋',
@@ -25,7 +25,7 @@ const zhCN: GlassIgloosCopy = {
   adBadge: '包含聯盟連結',
   h1: '芬蘭玻璃屋',
   lead:
-    '在芬蘭拉普蘭，「玻璃屋」可能是一間只住得下兩三人的小屋，也可能是一棟與玻璃屋相連的原木小屋。名字一樣，建築本身、床上方那片天空的大小，以及房價包含的內容卻各不相同。本頁依地區、最近機場與房型列出11間度假村，幫您挑出最適合這趟旅程的地區。',
+    '在芬蘭拉普蘭，「玻璃屋」可能是一間只住得下兩三人的小屋，也可能是一棟與玻璃屋相連的原木小屋。名字一樣，建築本身、床上方那片天空的大小，以及房價包含的內容卻各不相同。本頁依地區、最近機場與房型列出10間度假村，幫您挑出最適合這趟旅程的地區。',
   heroAlt: '薩利色爾卡Kakslauttanen Arctic Resort的玻璃屋，位在積雪的森林中，兩個人走在小徑上',
 
   typesEyebrow: '先認識類型',
@@ -48,29 +48,29 @@ const zhCN: GlassIgloosCopy = {
     {
       title: '雪屋（冰雪飯店）',
       tagline: '名稱相近，卻是另一種產品',
-      body: '用冰雪砌成、每年冬天重建的房間，室溫維持在0至−5°C之間。羅瓦涅米附近Arctic SnowHotel & Glass Igloos的冰雪飯店每年12月15日開放，提供專為極寒設計的睡袋，並不建議未滿5歲的兒童過夜。玻璃屋是能看見天空的溫暖房間；在這裡，寒冷的夜晚本身就是體驗。',
+      body: '用冰雪砌成、每年冬天重建的房間，室溫維持在0°C以下。玻璃屋是能看見天空的溫暖房間；在這裡，寒冷的夜晚本身就是體驗。',
       forWho: '最適合想體驗一晚冒險的人。對多數人來說，住一晚就夠了。',
     },
   ],
   typesNote: [
-    'Arctic SnowHotel在同一個度假村裡同時有玻璃屋和冰雪飯店，兩種都能體驗。想瞭解拉普蘭所有的住宿類型，請參考本站的',
+    '想瞭解拉普蘭所有的住宿類型，請參考本站的',
     { to: '/property-types', label: '住宿類型指南' },
     '，以及LaplandVibes上',
     { href: 'https://laplandvibes.com/cn/blog/lapland-glass-cabin-categories/', label: '拉普蘭玻璃屋分類' },
     '這篇文章。',
   ],
   kidsNote:
-    '帶孩子出遊時，請先了解冰雪飯店的規定。Arctic SnowHotel不建議未滿5歲的兒童在雪屋客房過夜。玻璃屋是有暖氣的房間，但年齡規定以及孩子能否與大人同床，各度假村不同，訂房時請先詢問。',
+    '玻璃屋是有暖氣的房間，但年齡規定以及孩子能否與大人同床，各度假村不同，訂房時請先詢問。',
 
   seasonEyebrow: '玻璃屋季節始於黑夜，而非白雪',
   seasonH2: '季節',
   seasonBody: [
-    '玻璃屋的季節跟著漆黑的夜晚走，而不是跟著雪。依本站的逐月指南，極光季從9月延續到4月，部分度假村也配合這段期間開放：Levin Iglut和Arctic SnowHotel的玻璃屋都從9月1日開始營業。只有冰雪飯店要等到12月15日。',
+    '玻璃屋的季節跟著漆黑的夜晚走，而不是跟著雪。依本站的逐月指南，極光季從9月延續到4月，部分度假村也配合這段期間開放。Levin Iglut從9月1日開始營業。',
     '所以不必等到下雪。9月和10月，秋色與當季最早的極光之夜同時登場，而且還訂得到房。6月到7月中旬太陽不會落下，完全看不到極光。夏天躺在玻璃屋頂下，看到的是午夜陽光，那是另一種體驗，但多半不是您此行想要的。',
   ],
 
   tableH2: '依地區、機場與房型比較度假村',
-  tableIntro: '下表列出本站透過訂房合作夥伴連結的11間度假村，下方各段再依地區分別介紹。',
+  tableIntro: '下表列出本站透過訂房合作夥伴連結的10間度假村，下方各段再依地區分別介紹。',
   tableHeaders: { name: '度假村', area: '地區', airport: '最近機場', feature: '房型', book: '預訂' },
   bookLabel: '檢視空房',
   rows: {
@@ -110,12 +110,6 @@ const zhCN: GlassIgloosCopy = {
       airport: '伊瓦洛（IVL），約45分鐘',
       feature: '29 m²的Aurora Cabin，最多可住4人，玻璃屋頂可加熱',
     },
-    arcticSnowHotel: {
-      name: 'Arctic SnowHotel & Glass Igloos',
-      area: '萊赫托耶爾維（Lehtojärvi），距羅瓦涅米市中心30分鐘',
-      airport: '羅瓦涅米（RVN），40分鐘',
-      feature: '有暖氣的玻璃屋，9月1日起開放；以及每年冬天重建的冰雪飯店（12月15日起，0至−5°C）',
-    },
     apukka: {
       name: 'Apukka Resort',
       area: '羅瓦涅米，距市中心18公里（15分鐘）',
@@ -151,10 +145,6 @@ const zhCN: GlassIgloosCopy = {
       intro:
         '羅瓦涅米機場（RVN）距市中心10公里。如果您的行程較短、還想順道去聖誕老人村，或希望盡量少花時間在交通接駁上，選羅瓦涅米周邊的玻璃屋最實際。',
       properties: [
-        {
-          name: 'Arctic SnowHotel & Glass Igloos（萊赫托耶爾維）',
-          body: '玻璃屋9月1日起開放，冰雪飯店12月15日起開放；距市中心30分鐘，距機場40分鐘。度假村將極光警報列為玻璃屋的設施之一。',
-        },
         {
           name: 'Apukka Resort',
           body: '度假村距市中心18公里（15分鐘），距機場10公里。Aurora Cabin配有可加熱的全景玻璃屋頂；Kammi和Komsio玻璃屋套房則擁有360°視野。',
@@ -286,7 +276,7 @@ const zhCN: GlassIgloosCopy = {
   inclusionsEyebrow: '同樣一晚，房價不同',
   inclusionsH2: '房價包含晚餐、接駁與桑拿嗎？',
   inclusionsBody: [
-    '以下是我們能在各度假村官網確認的例子：Kakslauttanen有含早餐和晚餐的冬季房價。在Kakslauttanen，只有Luxury Kelo-Glass Igloo的房價包含私人機場接送；Wilderness Hotel Muotka為期三晚的Aurora Adventure Break則包含伊瓦洛機場的接送。Arctic SnowHotel的雪屋客房附有專為極寒設計的睡袋。',
+    '以下是我們能在各度假村官網確認的例子：Kakslauttanen有含早餐和晚餐的冬季房價。在Kakslauttanen，只有Luxury Kelo-Glass Igloo的房價包含私人機場接送；Wilderness Hotel Muotka為期三晚的Aurora Adventure Break則包含伊瓦洛機場的接送。',
     '房價包含哪些內容，取決於您選的房價方案，而不只是度假村本身。訂房前值得確認三件事：',
   ],
   inclusions: [
@@ -334,7 +324,7 @@ const zhCN: GlassIgloosCopy = {
     },
     {
       title: '善用極光通知',
-      body: '有些度假村會在極光出現時發出通知：Aurora Village Ivalo透過App通知，Arctic SnowHotel則在玻璃屋的設施中列出極光警報。訂房前請先確認您選的度假村有沒有這項服務。如果您的旅行日期有彈性，春分和秋分前後的極光往往較活躍，所以3月是不錯的月份。',
+      body: '有些度假村會在極光出現時發出通知：例如Aurora Village Ivalo透過App通知。訂房前請先確認您選的度假村有沒有這項服務。如果您的旅行日期有彈性，春分和秋分前後的極光往往較活躍，所以3月是不錯的月份。',
     },
     {
       title: '事先規劃陰天的夜晚',

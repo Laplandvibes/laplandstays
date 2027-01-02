@@ -16,39 +16,21 @@ const it: IceHotelsCopy = {
   seo: {
     title: "Hotel di ghiaccio nella Lapponia finlandese. Notti nella neve",
     description:
-      "Hotel di ghiaccio nella Lapponia finlandese. Arctic SnowHotel a Rovaniemi, SnowVillage vicino a Ylläs, igloo di neve a Pyhä e visite di giorno.",
+      "Hotel di ghiaccio nella Lapponia finlandese. SnowVillage vicino a Ylläs, igloo di neve vicino a Pyhä, cosa comprende la notte e visite di giorno.",
   },
   breadcrumbHome: "Home",
   breadcrumbPage: "Hotel di ghiaccio in Lapponia finlandese",
-  keywords: ["hotel di ghiaccio", "hotel di ghiaccio lapponia", "hotel di ghiaccio rovaniemi", "hotel di ghiaccio finlandia", "arctic snowhotel", "hotel di neve", "snowcastle kemi"],
+  keywords: ["hotel di ghiaccio", "hotel di ghiaccio lapponia", "hotel di ghiaccio rovaniemi", "hotel di ghiaccio finlandia", "hotel di neve", "snowcastle kemi"],
   adBadge: "Contiene link pubblicitari",
   h1: "Hotel di ghiaccio nella Lapponia finlandese",
   lead:
-    "Nell'inverno 2026–27 ci sono tre posti nella Lapponia finlandese dove si può dormire in una camera costruita con la neve. Sono l'Arctic SnowHotel vicino a Rovaniemi, lo SnowVillage nei pressi di Ylläs e gli igloo di neve del Lucky Ranch vicino a Pyhä. L'hotel di ghiaccio più conosciuto, l'ICEHOTEL, si trova in Svezia. Questa pagina spiega cosa comprende ogni notte e quali posti si possono visitare senza dormirci.",
-  heroAlt: "Una suite di neve all'Arctic SnowHotel, vicino a Rovaniemi, con pilastri di ghiaccio trasparente sotto archi di neve, dietro un letto con coperte di pelliccia e davanti una pelle di renna",
+    "Nell'inverno 2026–27 ci sono due posti nella Lapponia finlandese dove si può dormire in una camera costruita con la neve. Sono lo SnowVillage nei pressi di Ylläs e gli igloo di neve del Lucky Ranch vicino a Pyhä. L'hotel di ghiaccio più conosciuto, l'ICEHOTEL, si trova in Svezia. Questa pagina spiega cosa comprende ogni notte e quali posti si possono visitare senza dormirci.",
+  heroAlt: "Un edificio di neve con l'ingresso ad arco allo SnowVillage di Lainio, vicino a Ylläs, sotto un cielo azzurro",
 
   staysEyebrow: "Hotel di neve in Lapponia",
   staysH2: "Dove si può dormire nella neve",
   staysIntro:
-    "Tutti e tre vengono ricostruiti ogni inverno, quindi camere, temi e date cambiano di anno in anno. Qui sotto riportiamo ciò che ciascuna struttura indica sul proprio sito per la prossima stagione.",
-  arctic: {
-    name: "Arctic SnowHotel & Glass Igloos",
-    place: "Lehtoahontie 27, Rovaniemi. A circa 26 km (30 min) dal centro e dal Villaggio di Babbo Natale, e a 40 min dall'aeroporto",
-    facts: [
-      "L'hotel di neve è aperto dal 15 dicembre al 31 marzo.",
-      "All'interno dell'hotel di neve e ghiaccio la temperatura resta tra 0 e −5 °C.",
-      "La notte comprende sacchi a pelo pensati per il freddo estremo, l'accesso alla Snowhotel Lounge riscaldata, una sauna finlandese in comune e la colazione a buffet.",
-      "La camera di neve è Sua dalle 21. La cena e i transfer da Rovaniemi non sono compresi nel prezzo della camera. Fanno parte dei pacchetti della struttura.",
-      "Il pernottamento è sconsigliato ai bambini sotto i 5 anni.",
-    ],
-    glassNote: [
-      "Lo stesso resort ha anche igloo di vetro riscaldati, aperti dal 1° settembre. Li mettiamo a confronto con quelli di altri dieci resort nella nostra ",
-      { to: '/glass-igloos', label: "pagina sugli igloo di vetro" },
-      ".",
-    ],
-    ctaLabel: "Vedi prezzi e disponibilità",
-    ctaNote: "Apre la pagina del resort presso il nostro partner di prenotazione Trip.com, con i prezzi per le Sue date di viaggio.",
-  },
+    "Entrambi vengono ricostruiti ogni inverno, quindi camere, temi e date cambiano di anno in anno. Qui sotto riportiamo ciò che ciascuna struttura indica sul proprio sito per la prossima stagione.",
   snowVillage: {
     name: "Lapland Hotels SnowVillage",
     place: "Lainio, Kittilä, vicino a Ylläs",
@@ -70,27 +52,23 @@ const it: IceHotelsCopy = {
     ],
   },
 
+  nearby: { title: "Una camera calda nelle vicinanze", yllas: "Tutti gli alloggi di Ylläs", pyha: "Tutti gli alloggi di Pyhä", yllasGuide: "Guida a Ylläs", pyhaGuide: "Guida a Pyhä e Luosto" },
+
   nightEyebrow: "Prima di prenotare",
   nightH2: "Com'è una notte nella neve",
   night: [
-    { title: "La camera resta sotto zero", body: "All'Arctic SnowHotel la camera resta tra 0 e −5 °C per tutta la notte, e al Lucky Ranch è sempre sotto 0 °C. Il freddo fa parte della notte. Se vuole una camera riscaldata, scelga un igloo di vetro." },
-    { title: "Il lavoro lo fa il sacco a pelo", body: "L'Arctic SnowHotel fornisce sacchi a pelo pensati per il freddo estremo, il Lucky Ranch sacchi a pelo caldi e borse dell'acqua calda. Non occorre portare il proprio." },
-    { title: "Accanto c'è un ambiente caldo", body: "L'Arctic SnowHotel ha la Snowhotel Lounge riscaldata e una sauna, il Lucky Ranch un campo base riscaldato accanto agli igloo. Se la notte si fa troppo fredda, c'è un posto dove rifugiarsi." },
-    { title: "Bambini", body: "L'Arctic SnowHotel sconsiglia una notte nelle sue camere di neve ai bambini sotto i 5 anni. Il Lucky Ranch consiglia i suoi igloo ad adulti e bambini in buona salute. Lo SnowVillage non indica limiti di età: chieda prima di prenotare." },
+    { title: "La camera resta sotto zero", body: "Negli igloo di neve del Lucky Ranch la temperatura è sempre sotto 0 °C. Il freddo fa parte della notte. Se vuole una camera riscaldata, scelga un igloo di vetro." },
+    { title: "Il lavoro lo fa il sacco a pelo", body: "Il Lucky Ranch fornisce sacchi a pelo caldi e borse dell'acqua calda. Non occorre portare il proprio." },
+    { title: "Accanto c'è un ambiente caldo", body: "Il Lucky Ranch ha un campo base riscaldato accanto agli igloo. Se la notte si fa troppo fredda, c'è un posto dove rifugiarsi." },
+    { title: "Bambini", body: "Il Lucky Ranch consiglia i suoi igloo ad adulti e bambini in buona salute. Lo SnowVillage non indica limiti di età: chieda prima di prenotare." },
   ],
 
   visitsEyebrow: "Senza pernottare",
   visitsH2: "Neve e ghiaccio da visitare di giorno",
   visitsIntro:
-    "Può anche attraversare sale di neve e ghiaccio senza dormirci. L'Arctic SnowHotel e lo SnowVillage vendono biglietti giornalieri. Snowman World e il castello di neve di Kemi si possono solo visitare, senza pernottamento.",
+    "Può anche attraversare sale di neve e ghiaccio senza dormirci. Lo SnowVillage vende biglietti giornalieri. Snowman World e il castello di neve di Kemi si possono solo visitare, senza pernottamento.",
   visitHeaders: { name: "Nome", place: "Dove", season: "Stagione", what: "Che cosa si vede" },
   visits: [
-    {
-      name: "Arctic SnowHotel",
-      place: "Rovaniemi, a 26 km dal centro",
-      season: "15 dicembre – 31 marzo, tutti i giorni 10:00–20:00",
-      what: "Biglietto giornaliero per le opere di neve e ghiaccio, la cappella, il ristorante e il bar di ghiaccio. Può aggiungere una visita guidata di 45 minuti.",
-    },
     {
       name: "Lapland Hotels SnowVillage",
       place: "Lainio, Kittilä",
@@ -122,7 +100,7 @@ const it: IceHotelsCopy = {
   nextH2: "Se basta una notte al freddo",
   next: [
     [
-      "Un igloo di vetro è una camera riscaldata con il cielo sopra il letto. Mettiamo a confronto 11 resort nella ",
+      "Un igloo di vetro è una camera riscaldata con il cielo sopra il letto. Mettiamo a confronto 10 resort nella ",
       { to: '/glass-igloos', label: "pagina sugli igloo di vetro" },
       ".",
     ],

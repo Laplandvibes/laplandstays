@@ -1,11 +1,11 @@
 import type { ReactNode } from 'react'
 import SEO from '../components/SEO'
 import { localizeArticle } from '../lib/jsonLd'
-import AffiliateDisclosure from '../components/AffiliateDisclosure'
+import { Link } from 'react-router-dom'
 import Newsletter from '../components/Newsletter'
 import PageBreadcrumb from '../components/PageBreadcrumb'
-import { propertyLodgingLink } from '../lib/affiliate'
-import { PROPERTY_BOOKING } from '../data/propertyBooking'
+import { HOTEL_SEARCH_FOR, hakuPaivilla } from '../lib/affiliate'
+import { useMatkapaivat } from '../lib/matkapaivat'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { preloadLazyCopy, useLazyCopy } from '../i18n/lazyCopy'
@@ -21,11 +21,10 @@ import { pilkuin, sido, sidoLuvut } from '../components/osat/apu'
  * 22.10.2026, LAPLANDSTAYS-AUDIT §10). Part of that demand is the ICEHOTEL in Sweden, so the page says
  * where that is instead of pretending it is here. Facts from each property's own website (22.10.2026).
  *
- * Only Arctic SnowHotel is bookable through the Worker (Sembo fi/sv/de/en, Trip.com elsewhere); its copy
- * names that partner (`arctic.ctaNote`). SnowVillage's single snow suite and Lucky Ranch's igloos are
- * sold by the properties themselves and get no link (no unpaid referrals, Vesa 11.9.2026).
- * The places are text sections, not cards: only Arctic SnowHotel has an image we may use (its own
- * media bank, the hero), and a card without an image is not publishable (Vesa 20.10.2026).
+ * SnowVillage's single snow suite and Lucky Ranch's igloos are sold by the properties themselves and get no link
+ * (no unpaid referrals, Vesa 11.9.2026). Under each one the page links to warm rooms in the same area, with the
+ * reader's dates, and to the area guide. The places are text sections, not cards: a card without an image of
+ * the place is not publishable (Vesa 20.10.2026). The hero is SnowVillage itself (CC0, data/photoCredits.ts).
  */
 
 const cache: Partial<Record<Lang, IceHotelsCopy>> = { en: enCopy }
@@ -47,20 +46,7 @@ preloadLazyCopy(cache, loaders)
 
 const PAGE_PATH = '/ice-hotels'
 const SITE = 'https://laplandstays.com'
-/** ≤ 33 chars with the booking slug (scripts/check-sids.mjs). */
-const SID_PREFIX: Record<Lang, string> = {
-  en: 'ice_en', fi: 'ice_fi', de: 'ice_de', ja: 'ice_ja', sv: 'ice_sv', es: 'ice_es', 'pt-BR': 'ice_pt',
-  ko: 'ice_ko', fr: 'ice_fr', it: 'ice_it', nl: 'ice_nl', 'zh-CN': 'ice_zh',
-}
-const NBSP = String.fromCharCode(160)
-/** "Check dates: <name>" for screen readers, with the reader's own colon (natiivikaannos rule 19). */
-function bookAria(lang: Lang, label: string, name: string): string {
-  if (lang === 'ja' || lang === 'zh-CN') return `${label}：${name}`
-  if (lang === 'fr') return `${label}${NBSP}: ${name}`
-  return `${label}: ${name}`
-}
-
-/** Yksi paikka, jossa voi nukkua lumessa. Vain Arctic SnowHotelista on kuva, jota saamme käyttää, joten paikat ovat tekstinä. */
+/** Yksi paikka, jossa voi nukkua lumessa. Alla on linkit lähialueen lämpimiin majoituksiin. */
 function Paikka({ id, s, children }: { id: string; s: IceStayCopy; children?: ReactNode }) {
   return (
     <article id={id} className="st-paneeli st-osa">
@@ -90,9 +76,9 @@ export default function IceHotels() {
     },
     publisher: { '@type': 'Organization', name: 'LaplandStays' },
     datePublished: '2026-10-22',
-    dateModified: '2026-10-22',
+    dateModified: '2027-01-02',
     mainEntityOfPage: pageUrl,
-    image: `${SITE}/images/hero-ice-hotels-1920.webp`,
+    image: `${SITE}/images/uusi/yla-jaahotellit.webp`,
   }
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -103,9 +89,21 @@ export default function IceHotels() {
     ],
   }
 
-  const booking = PROPERTY_BOOKING.arcticSnowHotel!
-  const sid = `${SID_PREFIX[lang]}_${booking.slug}`
-  const href = propertyLodgingLink(booking, sid, lang)
+  const [, , paivat] = useMatkapaivat()
+  const haut = HOTEL_SEARCH_FOR(lang)
+  const lahella = (alue: 'yllas' | 'pyha', opas: string) => {
+    const sid = `ice_${alue}_all`
+    const href = hakuPaivilla(haut[alue], paivat)
+    return (
+      <>
+        <p className="st-kausi mt-5">{c.nearby.title}</p>
+        <div className="st-kohdat-linkit">
+          <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', sid, href)} className="ev-nappi ev-nappi--teko">{c.nearby[alue]}<Nuoli suunta="ulos" /></a>
+          <Link to={to(opas)} className="ev-linkki"><span>{alue === 'yllas' ? c.nearby.yllasGuide : c.nearby.pyhaGuide}</span><Nuoli /></Link>
+        </div>
+      </>
+    )
+  }
 
   return (
     <>
@@ -118,9 +116,8 @@ export default function IceHotels() {
       />
 
       <div className="st-sivu">
-        {/* Arctic SnowHotel's own photograph from its media bank (receipt in data/photoCredits.ts). */}
-        <Ylaosa kuva="jaahotellit" alt={c.heroAlt} sijainti="50% 55%" murut={<PageBreadcrumb nimi={c.breadcrumbPage} />} ylarivi={pilkuin(c.adBadge, lang)} otsikko={sido(c.h1)} johdanto={c.lead}>
-          <a href="#arctic-snowhotel" className="ev-nappi ev-nappi--teko">{c.staysH2}<Nuoli suunta="alas" /></a>
+        <Ylaosa kuva="jaahotellit" alt={c.heroAlt} murut={<PageBreadcrumb nimi={c.breadcrumbPage} />} ylarivi={pilkuin(c.adBadge, lang)} otsikko={sido(c.h1)} johdanto={c.lead}>
+          <a href="#snowvillage" className="ev-nappi ev-nappi--teko">{c.staysH2}<Nuoli suunta="alas" /></a>
         </Ylaosa>
 
         <section className="ev-osio st-etu">
@@ -128,7 +125,7 @@ export default function IceHotels() {
             <div className="st-etukortti">
               <h2 className="st-etukortti-otsake">{c.staysEyebrow}</h2>
               <nav className="st-valinnat st-valinnat--pitka st-valinnat--rivi" aria-label={c.staysEyebrow}>
-                {[{ id: 'arctic-snowhotel', s: c.arctic }, { id: 'snowvillage', s: c.snowVillage }, { id: 'lucky-ranch', s: c.luckyRanch }].map((p) => <a key={p.id} href={`#${p.id}`}>{p.s.name}<Nuoli suunta="alas" /></a>)}
+                {[{ id: 'snowvillage', s: c.snowVillage }, { id: 'lucky-ranch', s: c.luckyRanch }].map((p) => <a key={p.id} href={`#${p.id}`}>{p.s.name}<Nuoli suunta="alas" /></a>)}
               </nav>
             </div>
           </div>
@@ -137,16 +134,8 @@ export default function IceHotels() {
         <Osio>
           <div className="st-otsake"><OsionOtsikko otsikko={c.staysH2} johdanto={c.staysIntro} /></div>
           <div className="st-opas">
-            <Paikka id="arctic-snowhotel" s={c.arctic}>
-              <div className="st-teksti mt-5"><p><RikasTeksti osat={c.arctic.glassNote} to={to} /></p></div>
-              <div className="st-kohdat-linkit">
-                <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', sid, href)} aria-label={bookAria(lang, c.arctic.ctaLabel, c.arctic.name)} className="ev-nappi ev-nappi--teko">{c.arctic.ctaLabel}<Nuoli suunta="ulos" /></a>
-              </div>
-              <p className="st-pieni mt-3">{c.arctic.ctaNote}</p>
-              <AffiliateDisclosure variant="compact" className="mt-1" />
-            </Paikka>
-            <Paikka id="snowvillage" s={c.snowVillage} />
-            <Paikka id="lucky-ranch" s={c.luckyRanch} />
+            <Paikka id="snowvillage" s={c.snowVillage}>{lahella('yllas', '/destinations/yllas')}</Paikka>
+            <Paikka id="lucky-ranch" s={c.luckyRanch}>{lahella('pyha', '/destinations/pyha-luosto')}</Paikka>
           </div>
         </Osio>
 

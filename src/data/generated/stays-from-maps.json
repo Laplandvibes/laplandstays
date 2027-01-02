@@ -74,18 +74,6 @@
       },
       "lastVerified": "2026-10-06"
     },
-    "arcticSnowHotel": {
-      "matchedName": "Arctic SnowHotel & Glass Igloos",
-      "rating": 4.5,
-      "reviewCount": 1829,
-      "googlePlaceId": "ChIJJZTa61Cw1EURd0tb2RkxrzA",
-      "address": "Lehtoahontie 27, 97220 Sinettä",
-      "location": {
-        "latitude": 66.6373212,
-        "longitude": 25.343906399999998
-      },
-      "lastVerified": "2026-10-06"
-    },
     "santasIgloosArcticCircle": {
       "matchedName": "Santa's Igloos Arctic Circle",
       "rating": 4.4,

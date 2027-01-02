@@ -8,7 +8,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * (Kemijoki = 克米河, Ounasjoki = 奧納斯河); Ounasvaara山, streets and Oikarainen stay Latin.
  */
 const zhCN: RovaniemiHotelsCopy = {
-  intro: '四個地區共20間飯店。點選飯店名稱，即可開啟該飯店在我們訂房合作夥伴網站上的專屬頁面，顯示您旅行日期的房價。',
+  intro: '四個地區共19間飯店。點選飯店名稱，即可開啟該飯店在我們訂房合作夥伴網站上的專屬頁面，顯示您旅行日期的房價。',
   groups: [
     {
       title: '市中心',
@@ -45,7 +45,6 @@ const zhCN: RovaniemiHotelsCopy = {
       title: '市區以外',
       items: [
         { key: 'apukka', note: '位於兩座荒野湖泊之間的玻璃屋，距市區18公里，度假村有自己的接駁巴士開往市中心。' },
-        { key: 'arcticSnowHotel', note: '12月15日起開放的冰雪飯店，以及設有360°玻璃屋頂、有暖氣的玻璃屋；距市中心26公里。' },
         { key: 'invisibleForest', note: '鏡面玻璃套房，附私人桑拿、戶外熱水浴缸與廚房；位於奧納斯河畔，距市中心車程不到10分鐘。' },
         { key: 'silverBirch', note: '只有五間玻璃小屋，離地三公尺，位於Oikarainen附近的湖畔；以多晚住宿方案販售。' },
       ],

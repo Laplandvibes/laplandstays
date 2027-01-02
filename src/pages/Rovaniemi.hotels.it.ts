@@ -7,7 +7,7 @@ import type { RovaniemiHotelsCopy } from './Rovaniemi.hotels.types'
  * aurora, chalet, le Sue date di viaggio. Forma di cortesia: Lei. Vie come «in Koskikatu».
  */
 const it: RovaniemiHotelsCopy = {
-  intro: "20 hotel in quattro zone. Ogni nome apre la pagina di quell'hotel presso il nostro partner di prenotazione, con i prezzi per le Sue date di viaggio.",
+  intro: "19 hotel in quattro zone. Ogni nome apre la pagina di quell'hotel presso il nostro partner di prenotazione, con i prezzi per le Sue date di viaggio.",
   groups: [
     {
       title: "Centro città",
@@ -44,7 +44,6 @@ const it: RovaniemiHotelsCopy = {
       title: "Fuori città",
       items: [
         { key: 'apukka', note: "Igloo di vetro tra due laghi nella natura selvaggia, a 18 km dalla città; il resort ha una sua navetta per il centro." },
-        { key: 'arcticSnowHotel', note: "Un hotel di neve e ghiaccio dal 15 dicembre e igloo di vetro riscaldati con tetto di vetro a 360°, a 26 km dal centro." },
         { key: 'invisibleForest', note: "Suite in vetro a specchio con sauna privata, vasca idromassaggio all'aperto e cucina, lungo il fiume Ounasjoki, a meno di 10 minuti dal centro in auto." },
         { key: 'silverBirch', note: "Solo cinque cabine di vetro a tre metri da terra, sulla riva di un lago vicino a Oikarainen, prenotabili per soggiorni di più notti." },
       ],

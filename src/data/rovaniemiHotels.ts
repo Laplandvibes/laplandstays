@@ -28,7 +28,6 @@ export const ROVANIEMI_HOTELS = {
   novaSkyland: { name: 'Nova Skyland Hotel', query: 'Nova Skyland', sid: 'destination_rovaniemi_nova_skyland' },
   glassResort: { name: 'Glass Resort', query: 'Glass Resort Rovaniemi', sid: 'destination_rovaniemi_glass_resort' },
   apukka: { name: 'Apukka Resort', query: 'Apukka Resort Rovaniemi', sid: 'destination_rovaniemi_apukka' },
-  arcticSnowHotel: { name: 'Arctic SnowHotel & Glass Igloos', query: 'Arctic Snow Hotel', sid: 'destination_rovaniemi_snowhotel' },
   invisibleForest: { name: 'Invisible Forest Lodge', query: 'Invisible Forest Lodge', sid: 'destination_rovaniemi_invisible_forest' },
   silverBirch: { name: 'Silver Birch Resort', query: 'Silver Birch Resort', sid: 'destination_rovaniemi_silver_birch' },
 } satisfies Partial<Record<PropertyKey, { name: string; query: string; sid: string }>>

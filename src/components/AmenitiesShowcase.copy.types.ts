@@ -29,8 +29,8 @@ export const en = {
       {
         title: 'Aurora alarm',
         body: 'Some places have an alarm in the room, others send alerts through a phone app. Ask how it works when you book.',
-        lookForIn: 'The glass igloos of Arctic SnowHotel, Santa’s Igloos Arctic Circle and Aurora Village Ivalo.',
-        exampleNames: ['Arctic SnowHotel & Glass Igloos', 'Aurora Village Ivalo'],
+        lookForIn: 'Santa’s Igloos Arctic Circle and Aurora Village Ivalo.',
+        exampleNames: ['Santa’s Igloos Arctic Circle', 'Aurora Village Ivalo'],
       },
       {
         title: 'Wood-burning fireplace',

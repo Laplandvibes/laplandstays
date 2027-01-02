@@ -3,7 +3,7 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
 /**
  * アイスホテル・雪のホテル /ja/ice-hotels: translated from the English source on 22.10.2026, です・ます.
  * Measured terms (OpenSEO 22.10.2026, Japan): 氷のホテル 1 000/month, アイスホテル 1 000 (SERP: the Swedish
- * ICEHOTEL and Hokkaido), アークティックスノーホテル 210, スノービレッジ 210, スノーホテル 50. The title (28 chars:
+ * ICEHOTEL and Hokkaido), スノービレッジ 210, スノーホテル 50. The title (28 chars:
  * Japanese titles are cut at about 30) leads with アイスホテル・氷のホテル and names フィンランド, because アイスホテル
  * alone means Sweden; フィンランド・ラップランド is in the h1, the description and the breadcrumb.
  * Prose uses the glass-igloo page's words: 雪のホテル, ガラスイグルー, 送迎, サンタクロース村. Property and brand
@@ -15,39 +15,21 @@ const ja: IceHotelsCopy = {
   seo: {
     title: 'アイスホテル・氷のホテル｜フィンランドで雪の部屋に泊まる',
     description:
-      'フィンランド・ラップランドで泊まれるアイスホテルと雪のホテル。ロヴァニエミのArctic SnowHotel、ユッラス近くのSnowVillage、ピュハ近くの雪のイグルーと、日中の見学先を紹介します。',
+      'フィンランド・ラップランドで泊まれるアイスホテルと雪のホテル。ユッラス近くのSnowVillageとピュハ近くの雪のイグルー、宿泊に含まれる内容、日中の見学先を紹介します。',
   },
   breadcrumbHome: 'ホーム',
   breadcrumbPage: 'フィンランド・ラップランドのアイスホテル',
-  keywords: ['アイスホテル フィンランド', 'アイスホテル ラップランド', '氷のホテル', 'アークティックスノーホテル', 'スノービレッジ', 'アイスホテル ロヴァニエミ', 'スノーホテル'],
+  keywords: ['アイスホテル フィンランド', 'アイスホテル ラップランド', '氷のホテル', 'スノービレッジ', 'アイスホテル ロヴァニエミ', 'スノーホテル'],
   adBadge: '広告リンクを含みます',
   h1: 'アイスホテル・氷のホテル',
   lead:
-    '2026〜27年の冬、雪で造られた部屋に泊まれる場所は、フィンランド・ラップランドに三か所あります。ロヴァニエミ近郊のArctic SnowHotel、ユッラス近くのSnowVillage、そしてピュハ近くにあるLucky Ranchの雪のイグルーです。最もよく知られたアイスホテルのICEHOTELは、スウェーデンにあります。このページでは、それぞれの宿泊に何が含まれるかと、泊まらずに見学できる場所を紹介します。',
-  heroAlt: 'ロヴァニエミ近郊、Arctic SnowHotelのスノースイート。雪のアーチの下に透き通った氷の柱が並び、奥に毛皮を掛けたベッド、手前にトナカイの毛皮',
+    '2026〜27年の冬、雪で造られた部屋に泊まれる場所は、フィンランド・ラップランドに二か所あります。ユッラス近くのSnowVillageと、ピュハ近くにあるLucky Ranchの雪のイグルーです。最もよく知られたアイスホテルのICEHOTELは、スウェーデンにあります。このページでは、それぞれの宿泊に何が含まれるかと、泊まらずに見学できる場所を紹介します。',
+  heroAlt: "ユッラス近く、ライニオのSnowVillage。アーチ形の入り口がある雪の建物と青空",
 
   staysEyebrow: 'ラップランドのスノーホテル',
   staysH2: '雪の中で眠れる場所',
   staysIntro:
-    '三か所とも毎冬造り直されるため、客室もテーマも営業期間も年ごとに変わります。以下は、この冬のシーズンについて各施設が公式サイトで案内している内容です。',
-  arctic: {
-    name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'ロヴァニエミ、Lehtoahontie 27。市中心部とサンタクロース村から約26 km（30分）、空港から40分',
-    facts: [
-      '雪のホテルの営業期間は、12月15日から3月31日までです。',
-      '雪と氷のホテルの館内温度は、0〜−5 °Cのあいだに保たれます。',
-      '宿泊には、極寒対応の寝袋、暖かいSnowhotel Loungeの利用、共用のフィンランド式サウナ、ビュッフェ式の朝食が含まれます。',
-      '雪の客室は21時から使えます。夕食とロヴァニエミからの送迎は室料に含まれません。施設のパッケージプランに含まれます。',
-      '5歳未満の子どもの宿泊は推奨されていません。',
-    ],
-    glassNote: [
-      '同じ施設には暖房付きのガラスイグルーもあり、こちらは9月1日から営業しています。当サイトの',
-      { to: '/glass-igloos', label: 'ガラスイグルー比較ページ' },
-      'で、ほかの10施設と比較しています。',
-    ],
-    ctaLabel: '料金と空室を見る',
-    ctaNote: '予約パートナーのTrip.comで、この施設のページが開きます。旅行の日程に合わせた料金を確認できます。',
-  },
+    'どちらも毎冬造り直されるため、客室もテーマも営業期間も年ごとに変わります。以下は、この冬のシーズンについて各施設が公式サイトで案内している内容です。',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'キッティラのライニオ（ユッラス近く）',
@@ -69,27 +51,23 @@ const ja: IceHotelsCopy = {
     ],
   },
 
+  nearby: { title: "近くの暖かい宿", yllas: "ユッラスのすべての宿泊施設", pyha: "ピュハのすべての宿泊施設", yllasGuide: "ユッラスのガイド", pyhaGuide: "ピュハ・ルオストのガイド" },
+
   nightEyebrow: '予約の前に',
   nightH2: '雪の中で過ごす一夜とは',
   night: [
-    { title: '室温は氷点下のまま', body: 'Arctic SnowHotelの客室は一晩中0〜−5 °C、Lucky Ranchでは常に0 °Cを下回ります。寒さも、雪の中で過ごす夜の一部です。暖房のある部屋がよければ、ガラスイグルーを選んでください。' },
-    { title: '暖かさは寝袋が頼り', body: 'Arctic SnowHotelでは極寒対応の寝袋が、Lucky Ranchでは暖かい寝袋と湯たんぽが用意されています。自分で持っていく必要はありません。' },
-    { title: 'すぐ隣に暖かい部屋がある', body: 'Arctic SnowHotelには暖かいSnowhotel Loungeとサウナが、Lucky Ranchにはイグルーの隣に暖かいベースキャンプがあります。夜中に寒さがつらくなっても、移れる場所があります。' },
-    { title: '子ども連れの場合', body: 'Arctic SnowHotelは、5歳未満の子どもが雪の客室に泊まることを推奨していません。Lucky Ranchは、健康な大人と子どもにイグルーを勧めています。SnowVillageは年齢に関する規定を案内していないので、予約の前に問い合わせてください。' },
+    { title: '室温は氷点下のまま', body: "Lucky Ranchの雪のイグルーは、室内が常に0 °Cを下回ります。寒さも、雪の中で過ごす夜の一部です。暖房のある部屋がよければ、ガラスイグルーを選んでください。" },
+    { title: '暖かさは寝袋が頼り', body: "Lucky Ranchでは暖かい寝袋と湯たんぽが用意されています。自分で持っていく必要はありません。" },
+    { title: 'すぐ隣に暖かい部屋がある', body: "Lucky Ranchにはイグルーの隣に暖かいベースキャンプがあります。夜中に寒さがつらくなっても、移れる場所があります。" },
+    { title: '子ども連れの場合', body: "Lucky Ranchは、健康な大人と子どもにイグルーを勧めています。SnowVillageは年齢に関する規定を案内していないので、予約の前に問い合わせてください。" },
   ],
 
   visitsEyebrow: '宿泊しなくても',
   visitsH2: '日中に見学できる雪と氷の施設',
   visitsIntro:
-    '泊まらなくても、雪と氷でできた部屋を歩いて見て回れます。Arctic SnowHotelとSnowVillageは日中の入場券を販売しています。Snowman Worldとケミの雪の城は見学のみで、宿泊はできません。',
+    '泊まらなくても、雪と氷でできた部屋を歩いて見て回れます。SnowVillageは日中の入場券を販売しています。Snowman Worldとケミの雪の城は見学のみで、宿泊はできません。',
   visitHeaders: { name: '施設', place: '場所', season: '営業期間', what: '見られるもの' },
   visits: [
-    {
-      name: 'Arctic SnowHotel',
-      place: 'ロヴァニエミ（中心部から26 km）',
-      season: '12月15日〜3月31日、毎日10:00〜20:00',
-      what: '日中の入場券で、雪と氷のアート、氷のチャペル、アイスレストラン、アイスバーを見学できます。45分のガイドツアーを追加できます。',
-    },
     {
       name: 'Lapland Hotels SnowVillage',
       place: 'キッティラのライニオ',
@@ -123,7 +101,7 @@ const ja: IceHotelsCopy = {
     [
       'ガラスイグルーは、ベッドの上に空が広がる暖房付きの客室です。当サイトの',
       { to: '/glass-igloos', label: 'ガラスイグルー比較ページ' },
-      'では、ガラスイグルーの11施設を比べています。',
+      'では、ガラスイグルーの10施設を比べています。',
     ],
     [
       '残りの日程の宿は、',

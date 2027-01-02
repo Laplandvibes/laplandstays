@@ -14,7 +14,7 @@ const it: GlassIgloosCopy = {
   seo: {
     title: "Igloo di vetro in Lapponia. Hotel igloo a confronto",
     description:
-      "Igloo di vetro nella Lapponia finlandese. 11 resort a Rovaniemi, Saariselkä, Inari e Levi, con aeroporto più vicino, tipo di camera e quando prenotare.",
+      "Igloo di vetro nella Lapponia finlandese. 10 resort a Rovaniemi, Saariselkä, Inari e Levi, con aeroporto più vicino, tipo di camera e quando prenotare.",
   },
   breadcrumbHome: "Home",
   breadcrumbPage: "Igloo di vetro in Lapponia",
@@ -22,7 +22,7 @@ const it: GlassIgloosCopy = {
   adBadge: "Contiene link pubblicitari",
   h1: "Igloo di vetro in Lapponia",
   lead:
-    "Nella Lapponia finlandese un igloo di vetro può essere un piccolo alloggio per due o tre ospiti oppure uno chalet in tronchi unito a un igloo di vetro. Il nome è lo stesso; cambiano però l'edificio, quanto cielo si vede dal letto e che cosa comprende la tariffa. Questa pagina mette a confronto 11 resort per zona, aeroporto più vicino e tipo di camera, e Le permette di scegliere la zona più adatta al Suo viaggio.",
+    "Nella Lapponia finlandese un igloo di vetro può essere un piccolo alloggio per due o tre ospiti oppure uno chalet in tronchi unito a un igloo di vetro. Il nome è lo stesso; cambiano però l'edificio, quanto cielo si vede dal letto e che cosa comprende la tariffa. Questa pagina mette a confronto 10 resort per zona, aeroporto più vicino e tipo di camera, e Le permette di scegliere la zona più adatta al Suo viaggio.",
   heroAlt: "Igloo di vetro in un bosco innevato al Kakslauttanen Arctic Resort, a Saariselkä, con due persone che camminano sul sentiero",
 
   typesEyebrow: "Per cominciare, i tipi",
@@ -45,30 +45,30 @@ const it: GlassIgloosCopy = {
     {
       title: "Igloo di neve (hotel di neve)",
       tagline: "Nome simile, prodotto diverso",
-      body: "Una camera costruita con neve e ghiaccio, rifatta ogni inverno, in cui la temperatura resta tra 0 e −5 °C. L'hotel di neve dell'Arctic SnowHotel & Glass Igloos, vicino a Rovaniemi, apre ogni anno il 15 dicembre, fornisce sacchi a pelo pensati per il freddo estremo e sconsiglia il pernottamento ai bambini sotto i 5 anni. Un igloo di vetro è una camera calda con vista sul cielo; qui l'esperienza è proprio la notte al freddo.",
+      body: "Una camera costruita con neve e ghiaccio, rifatta ogni inverno, in cui la temperatura resta sotto 0 °C. Un igloo di vetro è una camera calda con vista sul cielo; qui l'esperienza è proprio la notte al freddo.",
       forWho: "Ideale per una notte d'avventura. Per la maggior parte delle persone, una notte basta.",
     },
   ],
   typesNote: [
-    "L'Arctic SnowHotel ha igloo di vetro e hotel di neve nello stesso resort, così si possono provare tutti e due. Per tutti i tipi di alloggio in Lapponia, veda la ",
+    "Per tutti i tipi di alloggio in Lapponia, veda la ",
     { to: '/property-types', label: "guida ai tipi di alloggio" },
     " di questo sito e, su LaplandVibes, l'articolo ",
     { href: 'https://laplandvibes.com/it/blog/lapland-glass-cabin-categories/', label: "Le cabine di vetro in Lapponia: chi è chi" },
     ".",
   ],
   kidsNote:
-    "Con i bambini, si informi prima sull'hotel di neve. L'Arctic SnowHotel sconsiglia una notte nelle sue camere di neve ai bambini sotto i 5 anni. Gli igloo di vetro sono camere riscaldate, ma i limiti di età e la possibilità che un bambino condivida il letto cambiano da un resort all'altro, quindi chieda quando prenota.",
+    "Gli igloo di vetro sono camere riscaldate, ma i limiti di età e la possibilità che un bambino condivida il letto cambiano da un resort all'altro, quindi chieda quando prenota.",
 
   seasonEyebrow: "La stagione inizia con il buio",
   seasonH2: "Stagione degli igloo di vetro",
   seasonBody: [
-    "La stagione degli igloo di vetro segue le notti buie, non la neve. Nella guida mese per mese di questo sito, la stagione dell'aurora boreale va da settembre ad aprile, e alcuni resort aprono di conseguenza: Levin Iglut e gli igloo di vetro dell'Arctic SnowHotel aprono entrambi il 1° settembre. Solo l'hotel di neve aspetta il 15 dicembre.",
+    "La stagione degli igloo di vetro segue le notti buie, non la neve. Nella guida mese per mese di questo sito, la stagione dell'aurora boreale va da settembre ad aprile, e alcuni resort aprono di conseguenza. Levin Iglut apre il 1° settembre.",
     "Non serve aspettare la neve. A settembre e ottobre i colori dell'autunno e le prime notti di aurora arrivano insieme, e c'è ancora disponibilità. Da giugno a metà luglio il sole non tramonta e l'aurora non si vede affatto. D'estate, sotto un tetto di vetro, si guarda invece il sole di mezzanotte: un'esperienza a sé, ma probabilmente non quella per cui ha fatto il viaggio.",
   ],
 
   tableH2: "I resort per zona e tipo di camera",
   tableIntro:
-    "La tabella riporta gli 11 resort a cui questo sito rimanda tramite il suo partner di prenotazione, raggruppati per zona nelle sezioni qui sotto.",
+    "La tabella riporta i 10 resort a cui questo sito rimanda tramite il suo partner di prenotazione, raggruppati per zona nelle sezioni qui sotto.",
   tableHeaders: { name: "Resort", area: "Zona", airport: "Aeroporto più vicino", feature: "Camere", book: "Prenotazione" },
   bookLabel: "Verifica disponibilità",
   rows: {
@@ -108,12 +108,6 @@ const it: GlassIgloosCopy = {
       airport: "Ivalo (IVL), circa 45 min",
       feature: "Aurora Cabins da 29 m² fino a 4 persone, con tetto di vetro riscaldato",
     },
-    arcticSnowHotel: {
-      name: "Arctic SnowHotel & Glass Igloos",
-      area: "Lehtojärvi, a 30 min dal centro di Rovaniemi",
-      airport: "Rovaniemi (RVN), 40 min",
-      feature: "Igloo di vetro riscaldati dal 1° settembre e un hotel di neve ricostruito ogni inverno (dal 15 dicembre, da 0 a −5 °C)",
-    },
     apukka: {
       name: "Apukka Resort",
       area: "Rovaniemi, a 18 km (15 min) dal centro",
@@ -149,10 +143,6 @@ const it: GlassIgloosCopy = {
       intro:
         "L'aeroporto di Rovaniemi (RVN) è a 10 km dal centro città. Un igloo nei dintorni di Rovaniemi è la scelta sensata se il viaggio è breve, se in programma c'è anche il Villaggio di Babbo Natale o se si vogliono ridurre al minimo i tempi di trasferimento.",
       properties: [
-        {
-          name: "Arctic SnowHotel & Glass Igloos (Lehtojärvi)",
-          body: "Igloo di vetro dal 1° settembre e hotel di neve dal 15 dicembre, a 30 minuti dal centro città e a 40 dall'aeroporto. Tra i servizi dei suoi igloo di vetro, il resort indica un allarme aurora.",
-        },
         {
           name: "Apukka Resort",
           body: "Il resort è a 18 km (15 minuti) dal centro e a 10 km dall'aeroporto. Le Aurora Cabins hanno un tetto di vetro panoramico riscaldato; le suite in igloo di vetro Kammi e Komsio offrono una vista a 360°.",
@@ -285,7 +275,7 @@ const it: GlassIgloosCopy = {
   inclusionsEyebrow: "Stessa notte, tariffa diversa",
   inclusionsH2: "Cena, trasferimenti e sauna inclusi?",
   inclusionsBody: [
-    "Esempi che abbiamo potuto verificare sui siti dei resort: Kakslauttanen vende una tariffa invernale con colazione e cena incluse. A Kakslauttanen i trasferimenti privati dall'aeroporto sono compresi solo nel prezzo del Luxury Kelo-Glass Igloo, mentre l'Aurora Adventure Break di tre notti del Wilderness Hotel Muotka include i trasferimenti dall'aeroporto di Ivalo. Nelle camere di neve dell'Arctic SnowHotel i sacchi a pelo pensati per il freddo estremo sono compresi nella camera.",
+    "Esempi che abbiamo potuto verificare sui siti dei resort: Kakslauttanen vende una tariffa invernale con colazione e cena incluse. A Kakslauttanen i trasferimenti privati dall'aeroporto sono compresi solo nel prezzo del Luxury Kelo-Glass Igloo, mentre l'Aurora Adventure Break di tre notti del Wilderness Hotel Muotka include i trasferimenti dall'aeroporto di Ivalo.",
     "Che cosa comprende una tariffa dipende dal piano tariffario, non solo dal resort. Prima di prenotare conviene controllare tre cose:",
   ],
   inclusions: [
@@ -333,7 +323,7 @@ const it: GlassIgloosCopy = {
     },
     {
       title: "Sfrutti un avviso per l'aurora boreale",
-      body: "Alcuni resort avvisano quando compare l'aurora: Aurora Village Ivalo tramite app, e l'Arctic SnowHotel indica un allarme aurora nei suoi igloo di vetro. Prima di prenotare, verifichi se il Suo resort ne ha uno. Se le Sue date sono flessibili, l'aurora tende a essere più attiva intorno agli equinozi, quindi marzo è un buon mese.",
+      body: "Alcuni resort avvisano quando compare l'aurora: Aurora Village Ivalo lo fa tramite app. Prima di prenotare, verifichi se il Suo resort ne ha uno. Se le Sue date sono flessibili, l'aurora tende a essere più attiva intorno agli equinozi, quindi marzo è un buon mese.",
     },
     {
       title: "Pianifichi in anticipo la serata nuvolosa",

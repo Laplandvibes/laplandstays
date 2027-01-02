@@ -69,7 +69,7 @@ const SITE = 'https://laplandstays.com'
 /** Table order. A language lists the rows it has copy for. */
 const ROWS: IglooRowKey[] = [
   'kakslauttanen', 'starArctic', 'muotka', 'auroraVillage', 'nellim', 'wildernessInari',
-  'arcticSnowHotel', 'apukka', 'santasIgloosArcticCircle', 'levinIglut', 'northernLightsRanch',
+  'apukka', 'santasIgloosArcticCircle', 'levinIglut', 'northernLightsRanch',
 ]
 
 const AREA_SEARCH = {

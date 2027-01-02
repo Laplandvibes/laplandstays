@@ -3,7 +3,7 @@ import type { IceHotelsCopy } from './IceHotels.copy.types'
 /**
  * Nederlandse pagina over ijs- en sneeuwhotels, /nl/ice-hotels. Vertaald uit IceHotels.copy.en.ts op 22.10.2026.
  * Gemeten vraag (OpenSEO, Nederland, 22.10.2026): ijshotel lapland 590/maand (SERP gemengd: SnowVillage en
- * Jukkasjärvi), icehotel 590, ijshotel 390, ijshotel zweden 260, arctic snowhotel 210, snow village lapland 170,
+ * Jukkasjärvi), icehotel 590, ijshotel 390, ijshotel zweden 260, snow village lapland 170,
  * ijshotel finland 90, ijshotel rovaniemi 50. Titel en breadcrumb openen met "IJshotels" + "Fins Lapland", omdat
  * "ijshotel lapland" alleen ook Zweden betekent; de description noemt "ijshotels en sneeuwhotels".
  *
@@ -16,39 +16,21 @@ const nl: IceHotelsCopy = {
   seo: {
     title: 'IJshotels in Fins Lapland. Overnachten in de sneeuw',
     description:
-      'IJshotels en sneeuwhotels in Fins Lapland. Arctic SnowHotel bij Rovaniemi, SnowVillage bij Ylläs en sneeuwiglo’s bij Pyhä, plus dagbezoeken.',
+      'IJshotels en sneeuwhotels in Fins Lapland. SnowVillage bij Ylläs en sneeuwiglo’s bij Pyhä, wat er bij de nacht hoort en wat u overdag kunt bezoeken.',
   },
   breadcrumbHome: 'Home',
   breadcrumbPage: 'IJshotels in Fins Lapland',
-  keywords: ['ijshotel lapland', 'ijshotel', 'ijshotel finland', 'arctic snowhotel', 'snow village lapland', 'ijshotel rovaniemi', 'sneeuwhotel lapland'],
+  keywords: ['ijshotel lapland', 'ijshotel', 'ijshotel finland', 'snow village lapland', 'ijshotel rovaniemi', 'sneeuwhotel lapland'],
   adBadge: 'Bevat advertentielinks',
   h1: 'IJshotels in Fins Lapland',
   lead:
-    'In de winter van 2026–27 zijn er in Fins Lapland drie plekken waar u in een kamer van sneeuw kunt slapen. Dat zijn Arctic SnowHotel bij Rovaniemi, SnowVillage bij Ylläs en de sneeuwiglo’s van Lucky Ranch bij Pyhä. Het bekendste ijshotel, het ICEHOTEL, staat in Zweden. Op deze pagina leest u wat er bij elke overnachting hoort en welke plekken u kunt bezoeken zonder er te slapen.',
-  heroAlt: 'Een sneeuwsuite in Arctic SnowHotel bij Rovaniemi, met heldere ijspilaren onder sneeuwbogen, daarachter een bed met vachten en ervoor een rendiervel',
+    'In de winter van 2026–27 zijn er in Fins Lapland twee plekken waar u in een kamer van sneeuw kunt slapen. Dat zijn SnowVillage bij Ylläs en de sneeuwiglo’s van Lucky Ranch bij Pyhä. Het bekendste ijshotel, het ICEHOTEL, staat in Zweden. Op deze pagina leest u wat er bij elke overnachting hoort en welke plekken u kunt bezoeken zonder er te slapen.',
+  heroAlt: "Een gebouw van sneeuw met een boogvormige ingang in SnowVillage in Lainio, bij Ylläs, onder een blauwe lucht",
 
   staysEyebrow: 'Sneeuwhotels in Lapland',
   staysH2: 'Waar u in de sneeuw kunt slapen',
   staysIntro:
-    'Alle drie worden elke winter opnieuw gebouwd, dus de kamers, de thema’s en de openingsdata verschillen van jaar tot jaar. Hieronder leest u wat elke plek op de eigen website over het komende seizoen vermeldt.',
-  arctic: {
-    name: 'Arctic SnowHotel & Glass Igloos',
-    place: 'Lehtoahontie 27, Rovaniemi. Ongeveer 26 km (30 min) van het centrum en het Kerstmandorp, en 40 min van de luchthaven',
-    facts: [
-      'Het sneeuwhotel is open van 15 december tot en met 31 maart.',
-      'Binnen in het sneeuw- en ijshotel blijft de temperatuur tussen 0 en −5 °C.',
-      'Bij de overnachting horen slaapzakken voor extreme kou, toegang tot de warme Snowhotel Lounge, een gedeelde Finse sauna en een ontbijtbuffet.',
-      'De sneeuwkamer is vanaf 21 uur van u. Het diner en de transfers vanuit Rovaniemi zitten niet in de kamerprijs. Die horen bij de pakketten van het resort.',
-      'Voor kinderen onder de 5 jaar wordt een overnachting afgeraden.',
-    ],
-    glassNote: [
-      'Hetzelfde resort heeft ook verwarmde glazen iglo’s, die vanaf 1 september open zijn. Op onze ',
-      { to: '/glass-igloos', label: 'pagina over glazen iglo’s' },
-      ' worden ze vergeleken met tien andere resorts.',
-    ],
-    ctaLabel: 'Prijzen en beschikbaarheid',
-    ctaNote: 'Opent de eigen pagina van het resort bij onze boekingspartner Trip.com, met prijzen voor uw reisperiode.',
-  },
+    'Beide worden elke winter opnieuw gebouwd, dus de kamers, de thema’s en de openingsdata verschillen van jaar tot jaar. Hieronder leest u wat elke plek op de eigen website over het komende seizoen vermeldt.',
   snowVillage: {
     name: 'Lapland Hotels SnowVillage',
     place: 'Lainio, Kittilä, bij Ylläs',
@@ -70,27 +52,23 @@ const nl: IceHotelsCopy = {
     ],
   },
 
+  nearby: { title: "Een warme kamer in de buurt", yllas: "Alle Ylläs-accommodaties", pyha: "Alle accommodaties in Pyhä", yllasGuide: "Gids voor Ylläs", pyhaGuide: "Gids voor Pyhä en Luosto" },
+
   nightEyebrow: 'Voordat u boekt',
   nightH2: 'Zo is een nacht in de sneeuw',
   night: [
-    { title: 'Het blijft onder nul', body: 'Bij Arctic SnowHotel is het in de kamer de hele nacht tussen 0 en −5 °C, en bij Lucky Ranch is het altijd onder 0 °C. De kou hoort erbij. Wilt u een verwarmde kamer, kies dan een glazen iglo.' },
-    { title: 'De slaapzak doet het werk', body: 'Arctic SnowHotel stelt slaapzakken voor extreme kou ter beschikking, Lucky Ranch warme slaapzakken en warmwaterkruiken. U hoeft er zelf geen mee te nemen.' },
-    { title: 'Een warme ruimte vlakbij', body: 'Arctic SnowHotel heeft de warme Snowhotel Lounge en een sauna, Lucky Ranch een warm basiskamp naast de iglo’s. Wordt het ’s nachts te koud, dan kunt u ergens terecht.' },
-    { title: 'Kinderen', body: 'Arctic SnowHotel raadt een nacht in de sneeuwkamers af voor kinderen onder de 5 jaar. Lucky Ranch raadt zijn iglo’s aan voor gezonde volwassenen en kinderen. SnowVillage noemt geen leeftijdsgrens, dus vraag ernaar voordat u boekt.' },
+    { title: 'Het blijft onder nul', body: "In de sneeuwiglo’s van Lucky Ranch is het altijd onder 0 °C. De kou hoort erbij. Wilt u een verwarmde kamer, kies dan een glazen iglo." },
+    { title: 'De slaapzak doet het werk', body: "Lucky Ranch stelt warme slaapzakken en warmwaterkruiken ter beschikking. U hoeft er zelf geen mee te nemen." },
+    { title: 'Een warme ruimte vlakbij', body: "Lucky Ranch heeft een warm basiskamp naast de iglo’s. Wordt het ’s nachts te koud, dan kunt u ergens terecht." },
+    { title: 'Kinderen', body: "Lucky Ranch raadt zijn iglo’s aan voor gezonde volwassenen en kinderen. SnowVillage noemt geen leeftijdsgrens, dus vraag ernaar voordat u boekt." },
   ],
 
   visitsEyebrow: 'Zonder te overnachten',
   visitsH2: 'Sneeuw en ijs die u overdag kunt bezoeken',
   visitsIntro:
-    'U kunt ook door ruimtes van sneeuw en ijs lopen zonder er te slapen. Arctic SnowHotel en SnowVillage verkopen dagkaarten. Snowman World en het sneeuwkasteel van Kemi zijn alleen te bezoeken, overnachten kan er niet.',
+    'U kunt ook door ruimtes van sneeuw en ijs lopen zonder er te slapen. SnowVillage verkoopt dagkaarten. Snowman World en het sneeuwkasteel van Kemi zijn alleen te bezoeken, overnachten kan er niet.',
   visitHeaders: { name: 'Plek', place: 'Waar', season: 'Seizoen', what: 'Wat u ziet' },
   visits: [
-    {
-      name: 'Arctic SnowHotel',
-      place: 'Rovaniemi, 26 km van het centrum',
-      season: '15 december – 31 maart, dagelijks 10.00–20.00 uur',
-      what: 'Dagticket voor de sneeuw- en ijskunst, de ijskapel, het ijsrestaurant en de ijsbar. Een rondleiding van 45 minuten kunt u erbij boeken.',
-    },
     {
       name: 'Lapland Hotels SnowVillage',
       place: 'Lainio, Kittilä',
@@ -124,7 +102,7 @@ const nl: IceHotelsCopy = {
     [
       'Een glazen iglo is een verwarmde kamer met de hemel boven het bed. Op de ',
       { to: '/glass-igloos', label: 'pagina over glazen iglo’s' },
-      ' vergelijken we 11 resorts met glazen iglo’s.',
+      ' vergelijken we 10 resorts met glazen iglo’s.',
     ],
     [
       'Voor de rest van de week vindt u op de ',
