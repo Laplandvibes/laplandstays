@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Dove alloggiare in Lapponia',
     lead: "Igloo di vetro con l'aurora boreale vista dal cuscino, chalet in tronchi con sauna privata in riva al lago o un vero hotel in paese.",
     leadSummer: "Uno chalet in riva al lago con sauna privata e il sole di mezzanotte fuori dalla finestra, un lodge lungo un fiume o un vero hotel in paese.",
-    disclosure: 'Questa pagina contiene link di affiliazione. Se prenota tramite questi link, LaplandStays riceve una piccola commissione. Non Le costa nulla.',
+    disclosure: 'Questa pagina contiene link pubblicitari.',
     alt: "Una casa di tronchi con le finestre illuminate, aurore boreali verdi nel cielo stellato e un cortile innevato ai margini di una pineta",
     altSummer: 'Una casetta rossa su una riva verde a Inari in una notte di giugno, con il lago calmo e un cielo chiaro a sinistra',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Scelte dei partner', body: 'Mettiamo in evidenza le offerte stagionali dei nostri partner quando ci sono.' },
     ],
   },
-  footerEditorialNote: "Una guida indipendente gestita dall'azienda finlandese LaPeso Oy. Ultimo controllo a dicembre 2026. Su alcune prenotazioni riceviamo una commissione, ma questo non influisce su ciò che consigliamo.",
+  footerEditorialNote: "Una guida indipendente gestita dall'azienda finlandese LaPeso Oy. Ultimo controllo a dicembre 2026.",
   footerExtraLegal: { editorialPolicy: 'Politica editoriale', about: 'Chi siamo' },
 }
 

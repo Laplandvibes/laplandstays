@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Editorial Policy. Where Prices and Facts Come From",
-    "description": "Prices come from the booking services and the properties, never from us. See our sources, how we earn a commission and how we correct mistakes."
+    "description": "Prices come from the booking services and the properties, never from us. See where our information comes from and how we correct mistakes."
   },
   "ui": {
     "eyebrow": "Editorial",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim and Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels and Harriniva. We always say which place we mean and never just write \"a luxury cabin\"."
       },
       {
-        "title": "Commission does not decide",
-        "body": "We earn a commission on bookings made through our partner links. The partners are Sembo and Trip.com for hotels, Lomarengas for cabins, DiscoverCars for rental cars and GetYourGuide for tours. We also recommend companies that pay us nothing. The VR night train, for example, is on our transport page because it suits many families."
+        "title": "We also include companies outside our partners",
+        "body": "The partners are Sembo and Trip.com for hotels, Lomarengas for cabins, DiscoverCars for rental cars and GetYourGuide for tours. We also recommend companies that are not our partners. The VR night train, for example, is on our transport page because it suits many families."
       },
       {
         "title": "Mistakes get corrected",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "Where the information comes from",
     "sourcesH2": "Sources cited",
-    "sourcesLead": "We earn a commission from Sembo, Trip.com, Lomarengas, DiscoverCars and GetYourGuide. The other sources on the list pay us nothing.",
+    "sourcesLead": "Our information comes from these services and sites.",
     "sources": [
       {
         "label": "Sembo and Trip.com",

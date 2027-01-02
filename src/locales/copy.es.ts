@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Alojamiento en Laponia',
     lead: 'Un iglú de cristal para ver la aurora boreal desde la almohada, una cabaña de troncos con sauna propia y el lago a la puerta, o un buen hotel en el pueblo.',
     leadSummer: 'Una cabaña junto al lago con sauna propia y el sol de medianoche tras la ventana, un lodge a orillas de un río o un buen hotel en el pueblo.',
-    disclosure: 'Esta página contiene enlaces de afiliación. Si reserva a través de ellos, LaplandStays recibe una pequeña comisión y a usted no le cuesta nada.',
+    disclosure: 'Esta página contiene enlaces publicitarios.',
     alt: "Una casa de troncos con las ventanas iluminadas, auroras boreales verdes en un cielo estrellado y un patio nevado junto a un pinar",
     altSummer: 'Una casita roja en una ladera verde junto al lago en Inari, en una noche de junio, con el lago en calma y un cielo claro a la izquierda',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Propuestas de nuestros socios', body: 'Destacamos las ofertas de temporada de nuestros socios cuando las hay.' },
     ],
   },
-  footerEditorialNote: 'Una guía independiente de la empresa finlandesa LaPeso Oy. Última revisión en diciembre de 2026. Recibimos una comisión por algunas reservas, pero eso no influye en lo que recomendamos.',
+  footerEditorialNote: 'Una guía independiente de la empresa finlandesa LaPeso Oy. Última revisión en diciembre de 2026.',
   footerExtraLegal: { editorialPolicy: 'Política editorial', about: 'Acerca de' },
 }
 

@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Cabina privata da 59 €', "L'auto viaggia in treno", 'Il capolinea di Kolari', 'La carrozza ristorante'],
     railP2Pre: 'Molte famiglie scelgono il treno notturno. Lo prenoti direttamente su ',
-    railP2Mid: ', di norma con 2–3 mesi di anticipo per le settimane di punta. Da VR non riceviamo commissioni. Se il treno è pieno o preferisce confrontare treni e autobus in un unico posto, trova entrambi su Trip.com.',
+    railP2Mid: ', di norma con 2–3 mesi di anticipo per le settimane di punta. Se il treno è pieno o preferisce confrontare treni e autobus in un unico posto, trova entrambi su Trip.com.',
     compareTrains: 'Confronta i treni Helsinki–Rovaniemi su Trip.com',
     orCoach: 'Oppure autobus Helsinki–Rovaniemi',
     comboKicker: 'Combinazione treno + noleggio',

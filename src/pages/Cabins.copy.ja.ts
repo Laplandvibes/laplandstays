@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: '私たちが最初に探す場所',
     partnerH2: 'Lomarengasでコテージを検索',
     partnerBody: 'Lomarengasはフィンランドのコテージ仲介会社で、レヴィのゲレンデ脇のスキーコテージから最北の湖畔のコテージまで、国内各地の物件を扱っています。掲載ページには写真、正確な所在地、週ごとの料金があり、どのコテージにも料金に含まれるものが書かれています。',
-    partnerNote: '以下のリンクはlomarengas.fiへ移動します。検索、料金、予約はLomarengasのサイトで扱われます。リンク経由でご予約いただくと、LaplandStaysが手数料を受け取りますが、お客様に追加費用はかかりません。',
+    partnerNote: '以下のリンクはlomarengas.fiへ移動します。検索、料金、予約はLomarengasのサイトで扱われます。',
     partnerCta: 'コテージを見る',
 
     areasEyebrow: '定番の4エリア',

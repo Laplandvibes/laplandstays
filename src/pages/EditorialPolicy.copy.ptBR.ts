@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Política editorial. De onde vêm preços e informações",
-    "description": "Os preços vêm dos serviços de reserva e das hospedagens, nunca de nós. Veja nossas fontes, como ganhamos comissão e como corrigimos erros."
+    "description": "Os preços vêm dos serviços de reserva e das hospedagens, nunca de nós. Veja nossas fontes e como corrigimos erros."
   },
   "ui": {
     "eyebrow": "Editorial",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": 'Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim e Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels e Harriniva. Sempre dizemos de qual lugar estamos falando e nunca escrevemos apenas "uma cabana de luxo".'
       },
       {
-        "title": "Não é a comissão que decide",
-        "body": "Recebemos comissão pelas reservas feitas a partir dos nossos links de parceiros. Os parceiros são Sembo e Trip.com para hotéis, Lomarengas para cabanas, DiscoverCars para carros de aluguel e GetYourGuide para passeios. Também recomendamos empresas que não nos pagam nada. O trem noturno da VR, por exemplo, está na nossa página de transporte porque serve bem a muitas famílias."
+        "title": "Não só os nossos parceiros",
+        "body": "Os parceiros são Sembo e Trip.com para hotéis, Lomarengas para cabanas, DiscoverCars para carros de aluguel e GetYourGuide para passeios. Também recomendamos empresas que não são nossas parceiras. O trem noturno da VR, por exemplo, está na nossa página de transporte porque serve bem a muitas famílias."
       },
       {
         "title": "Erros são corrigidos",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "De onde vêm as informações",
     "sourcesH2": "Fontes citadas",
-    "sourcesLead": "Recebemos comissão da Sembo, Trip.com, Lomarengas, DiscoverCars e GetYourGuide. As outras fontes da lista não nos pagam nada.",
+    "sourcesLead": "Nossas informações vêm destes serviços e sites.",
     "sources": [
       {
         "label": "Sembo e Trip.com",

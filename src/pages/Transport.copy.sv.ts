@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Egen sovkupé från 59 €', 'Ta med bilen på tåget', 'Ändstationen Kolari', 'Restaurangvagnen'],
     railP2Pre: 'Många familjer väljer nattåget. Boka det direkt på ',
-    railP2Mid: ', oftast 2–3 månader i förväg för toppveckorna. Vi får ingen provision från VR. Är tåget fullt, eller vill du jämföra tåg och bussar på ett ställe, hittar du båda på Trip.com.',
+    railP2Mid: ', oftast 2–3 månader i förväg för toppveckorna. Är tåget fullt, eller vill du jämföra tåg och bussar på ett ställe, hittar du båda på Trip.com.',
     compareTrains: 'Jämför tåg Helsingfors–Rovaniemi på Trip.com',
     orCoach: 'Eller buss Helsingfors–Rovaniemi',
     comboKicker: 'Tåg + hyrbil i kombination',

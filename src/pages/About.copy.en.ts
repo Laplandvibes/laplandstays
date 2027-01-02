@@ -13,7 +13,7 @@ const copy: PageCopy = {
     "missionEyebrow": "Why this exists",
     "missionH2": "A guide to where to sleep in Lapland",
     "missionP1": "LaplandStays is a small guide that names the places it writes about. We print no nightly rates, because a rate typed into a page is out of date a week later. What we do tell you is which places fill up months ahead.",
-    "missionP2": "We are a guide, not a booking service. When you move on to a booking partner, your contract is with them, and they handle the reservation and the payment. We earn a commission on bookings made through our links. It does not raise your price, and it does not decide what we recommend.",
+    "missionP2": "We are a guide, not a booking service. When you move on to a booking partner, your contract is with them, and they handle the reservation and the payment.",
     "opEyebrow": "Operator",
     "opH2": "LaPeso Oy",
     "opCards": [

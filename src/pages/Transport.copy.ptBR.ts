@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Cabine privativa a partir de € 59', 'Leve seu carro no trem', 'A estação final de Kolari', 'O vagão-restaurante'],
     railP2Pre: 'Muitas famílias escolhem o trem noturno. Reserve direto em ',
-    railP2Mid: ', normalmente 2–3 meses antes nas semanas de pico. Não ganhamos comissão da VR. Se o trem estiver lotado ou se você quiser comparar trens e ônibus em um só lugar, os dois estão no Trip.com.',
+    railP2Mid: ', normalmente 2–3 meses antes nas semanas de pico. Se o trem estiver lotado ou se você quiser comparar trens e ônibus em um só lugar, os dois estão no Trip.com.',
     compareTrains: 'Comparar trens Helsinque–Rovaniemi no Trip.com',
     orCoach: 'Ou ônibus Helsinque–Rovaniemi',
     comboKicker: 'Trem + carro alugado',

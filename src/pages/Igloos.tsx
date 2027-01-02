@@ -333,7 +333,7 @@ export default function Igloos() {
                 </p>
               </div>
               <p className="st-pieni mt-4">
-                Linkki vie lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Jos varaat linkin kautta, LaplandStays saa provision, eikä se maksa sinulle mitään.
+                Linkki vie lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta.
               </p>
               <div className="st-kohdat-linkit">
                 <a href={mokkiHref} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lomarengas', 'iglu_mokki_lappi', mokkiHref)} className="ev-nappi">Selaa Lapin mökkejä<Nuoli suunta="ulos" /></a>

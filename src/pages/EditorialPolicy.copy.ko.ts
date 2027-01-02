@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "편집 방침, 요금과 정보의 출처",
-    "description": "요금은 예약 서비스와 숙소에서 가져오며 자체 1박 요금은 싣지 않습니다. 정보 출처, 제휴 수수료 방식, 오류를 바로잡는 방법을 알려 드립니다."
+    "description": "요금은 예약 서비스와 숙소에서 가져오며 자체 1박 요금은 싣지 않습니다. 정보 출처와 오류를 바로잡는 방법을 알려 드립니다."
   },
   "ui": {
     "eyebrow": "편집",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim과 Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels, Harriniva. 어느 숙소인지 항상 밝히고, 그냥 ‘럭셔리 캐빈’이라고만 쓰지 않습니다."
       },
       {
-        "title": "수수료가 추천을 정하지 않습니다",
-        "body": "제휴 링크로 이루어진 예약에서 수수료를 받습니다. 제휴사는 호텔은 Sembo와 Trip.com, 코티지는 Lomarengas, 렌터카는 DiscoverCars, 투어는 GetYourGuide입니다. 저희에게 아무것도 지급하지 않는 회사도 추천합니다. 예를 들어 VR 야간열차는 많은 가족에게 잘 맞기 때문에 교통 페이지에 소개합니다."
+        "title": "제휴사가 아닌 회사도 소개합니다",
+        "body": "제휴사는 호텔은 Sembo와 Trip.com, 코티지는 Lomarengas, 렌터카는 DiscoverCars, 투어는 GetYourGuide입니다. 제휴사가 아닌 회사도 추천합니다. 예를 들어 VR 야간열차는 많은 가족에게 잘 맞기 때문에 교통 페이지에 소개합니다."
       },
       {
         "title": "오류는 바로잡습니다",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "정보의 출처",
     "sourcesH2": "인용 출처",
-    "sourcesLead": "수수료는 Sembo, Trip.com, Lomarengas, DiscoverCars, GetYourGuide에서 받습니다. 목록의 다른 출처에서는 아무것도 받지 않습니다.",
+    "sourcesLead": "정보는 다음 서비스와 사이트에서 가져옵니다.",
     "sources": [
       {
         "label": "Sembo와 Trip.com",

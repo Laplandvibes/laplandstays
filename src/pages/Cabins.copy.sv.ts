@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: 'Där vi letar först',
     partnerH2: 'Sök stuga hos Lomarengas',
     partnerBody: 'Lomarengas är en finsk stugförmedling med stugor i hela landet, från skidstugor vid Levis backar till stugor vid sjöarna längst i norr. Annonserna visar foton, exakt läge och pris vecka för vecka, och för varje stuga står det vad som ingår.',
-    partnerNote: 'Länkarna nedan tar dig till lomarengas.fi, där sökningen, priserna och bokningen sköts av Lomarengas. Om du bokar via länkarna får LaplandStays en provision, utan extra kostnad för dig.',
+    partnerNote: 'Länkarna nedan tar dig till lomarengas.fi, där sökningen, priserna och bokningen sköts av Lomarengas.',
     partnerCta: 'Bläddra bland stugorna',
 
     areasEyebrow: 'De fyra klassikerna',

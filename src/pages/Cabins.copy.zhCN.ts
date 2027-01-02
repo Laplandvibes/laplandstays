@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: '我們首選的搜尋平臺',
     partnerH2: '在 Lomarengas 搜尋木屋',
     partnerBody: 'Lomarengas是芬蘭的木屋租賃仲介，木屋遍布全國，從萊維雪道旁的滑雪木屋到極北的湖畔木屋。每間都附有照片、確切位置和每週價格，並註明包含哪些項目。',
-    partnerNote: '以下連結將帶您前往lomarengas.fi，搜尋、價格和預訂均由Lomarengas處理。若您透過這些連結預訂，LaplandStays會獲得佣金，您無需支付任何額外費用。',
+    partnerNote: '以下連結將帶您前往lomarengas.fi，搜尋、價格和預訂均由Lomarengas處理。',
     partnerCta: '瀏覽木屋',
 
     areasEyebrow: '四大經典',

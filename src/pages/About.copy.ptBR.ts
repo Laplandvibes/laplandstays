@@ -13,7 +13,7 @@ const copy: PageCopy = {
     "missionEyebrow": "Por que isso existe",
     "missionH2": "Um guia de onde dormir na Lapônia",
     "missionP1": "O LaplandStays é um guia pequeno que chama cada hospedagem pelo nome. Não publicamos preços por noite, porque um preço escrito numa página envelhece em uma semana. O que contamos é quais lugares lotam com meses de antecedência.",
-    "missionP2": "Somos um guia, não um serviço de reservas. Quando você segue para um parceiro de reservas, o contrato é com ele, e é ele quem cuida da reserva e do pagamento. Recebemos comissão pelas reservas feitas a partir dos nossos links. Ela não aumenta o seu preço nem decide o que recomendamos.",
+    "missionP2": "Somos um guia, não um serviço de reservas. Quando você segue para um parceiro de reservas, o contrato é com ele, e é ele quem cuida da reserva e do pagamento.",
     "opEyebrow": "Operador",
     "opH2": "LaPeso Oy",
     "opCards": [

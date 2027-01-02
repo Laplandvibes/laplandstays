@@ -13,7 +13,7 @@ const copy: PageCopy = {
     "missionEyebrow": "Perché esiste",
     "missionH2": "Una guida per scegliere dove dormire in Lapponia",
     "missionP1": "LaplandStays è una piccola guida che chiama per nome i posti di cui parla. Non pubblichiamo prezzi a notte, perché un prezzo scritto su una pagina è vecchio dopo una settimana. Le diciamo invece quali strutture si riempiono con mesi di anticipo.",
-    "missionP2": "Siamo una guida, non un servizio di prenotazione. Quando passa a un partner di prenotazione, il contratto è con lui, ed è lui a gestire prenotazione e pagamento. Riceviamo una commissione sulle prenotazioni fatte dai nostri link. Non aumenta il suo prezzo e non decide che cosa consigliamo.",
+    "missionP2": "Siamo una guida, non un servizio di prenotazione. Quando passa a un partner di prenotazione, il contratto è con lui, ed è lui a gestire prenotazione e pagamento.",
     "opEyebrow": "Gestore",
     "opH2": "LaPeso Oy",
     "opCards": [

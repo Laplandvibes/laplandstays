@@ -17,11 +17,14 @@
 
 /* ── Majoitushaku etusivun yläosan alla ── */
 .st-haku { scroll-margin-top: 92px; font-family: var(--font-body); }
-.st-haku-valilehdet { display: grid; grid-template-columns: repeat(3, auto); }
-.st-haku-valilehdet button { min-height: 56px; padding: 9px 10px; border-bottom: 1px solid #DBE6F2; background: #E9F1FB; font: 700 15px/1.2 var(--font-body); color: #002F6C; cursor: pointer; transition: background-color .15s ease; }
-.st-haku-valilehdet button + button { border-left: 1px solid #DBE6F2; }
-.st-haku-valilehdet button:hover { background: #DCE9F7; }
-.st-haku-valilehdet button[aria-selected="true"] { border-bottom-color: transparent; background: #fff; box-shadow: inset 0 4px 0 #DB2777; color: #0F172A; }
+/* Valittu välilehti on tummansininen, muut valkoisia nappeja (Vesa 2.1.2027, malli mallit-20270102/7-majoitus-etusivu.png).
+   Puhelimella kuvake on sanan yllä, jotta hollannin "Autoverhuur" ja espanjan "Alquiler de coches" mahtuvat kokonaisina. */
+.st-haku-valilehdet { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin: 10px 10px 0; padding: 5px; border-radius: 16px; background: #D5E4F5; }
+.st-haku-valilehdet button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 0; min-height: 62px; padding: 7px 4px; border-radius: 12px; background: #fff; font: 700 14.5px/1.2 var(--font-body); color: #002F6C; text-align: center; text-wrap: balance; cursor: pointer; transition: background-color .15s ease; }
+.st-haku-valilehdet button > svg { flex: none; width: 20px; height: 20px; }
+.st-haku-valilehdet button:hover { background: #EFF5FC; }
+.st-haku-valilehdet button[aria-selected="true"] { background: #002F6C; color: #fff; }
+.st-haku-valilehdet button:focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
 .st-haku-sisus { display: grid; gap: 18px; padding: 18px 16px 20px; }
 .st-haku-nappi { width: 100%; min-height: 54px; white-space: normal; text-align: center; font-size: 17px; }
 .st-haku-huom { font-size: 15px; line-height: 1.5; color: #334155; }
@@ -33,9 +36,8 @@
 }
 .st-haku .st-kentta select { padding-right: 50px; font-size: 16.5px; }
 .st-haku .st-valitsin::after { right: 21px; }
-@media (min-width: 640px) { .st-haku-valilehdet { grid-template-columns: repeat(3, minmax(0, 1fr)); } .st-haku-valilehdet button { font-size: 17px; } .st-haku-sisus { padding: 24px 28px 26px; } .st-haku-ala { padding-inline: 28px; } }
+@media (min-width: 640px) { .st-haku-valilehdet { gap: 8px; margin: 14px 14px 0; padding: 7px; } .st-haku-valilehdet button { flex-direction: row; gap: 10px; min-height: 56px; font-size: 17px; } .st-haku-sisus { padding: 24px 28px 26px; } .st-haku-ala { padding-inline: 28px; } }
 @media (min-width: 1024px) {
-  .st-haku-valilehdet button { min-height: 60px; }
   .st-haku-sisus { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 20px; }
   .st-haku-sisus > :not(.st-kentat, .st-haku-nappi) { grid-column: 1 / -1; }
   .st-haku-nappi { width: auto; min-width: 250px; }

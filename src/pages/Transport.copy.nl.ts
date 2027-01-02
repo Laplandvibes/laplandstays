@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Een eigen slaapcabine vanaf € 59', 'Uw auto gaat mee op de trein', 'Het eindpunt Kolari', 'In de restauratiewagen'],
     railP2Pre: 'Veel gezinnen kiezen voor de nachttrein. Boek die rechtstreeks op ',
-    railP2Mid: ', meestal 2 à 3 maanden van tevoren voor piekweken. We krijgen geen commissie van VR. Is de trein vol, of wilt u treinen en bussen op één plek vergelijken, dan vindt u beide op Trip.com.',
+    railP2Mid: ', meestal 2 à 3 maanden van tevoren voor piekweken. Is de trein vol, of wilt u treinen en bussen op één plek vergelijken, dan vindt u beide op Trip.com.',
     compareTrains: 'Vergelijk treinen Helsinki–Rovaniemi op Trip.com',
     orCoach: 'Of de bus Helsinki–Rovaniemi',
     comboKicker: 'Combinatie trein + huurauto',

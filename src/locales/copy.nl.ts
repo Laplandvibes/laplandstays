@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Overnachten in Lapland',
     lead: 'Een glazen iglo waar u vanuit bed het noorderlicht ziet, een blokhut met eigen sauna en het meer voor de deur, of een goed hotel in het dorp.',
     leadSummer: 'Een huisje aan het meer met eigen sauna en de middernachtzon voor het raam, een lodge aan een rivier of een goed hotel in het dorp.',
-    disclosure: 'Deze pagina bevat affiliatelinks. Als u via deze links boekt, krijgt LaplandStays een kleine commissie. Dat kost u niets.',
+    disclosure: 'Deze pagina bevat advertentielinks.',
     alt: "Een blokhut met verlichte ramen, groen noorderlicht aan een sterrenhemel en een besneeuwd erf aan de rand van een dennenbos",
     altSummer: 'Een rood huisje op een groene oever in Inari op een juninacht, met links het kalme meer en een lichte hemel',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Partnertips', body: 'We lichten de seizoensaanbiedingen van onze partners uit wanneer ze er zijn.' },
     ],
   },
-  footerEditorialNote: 'Een onafhankelijke gids van het Finse bedrijf LaPeso Oy. Laatst gecontroleerd in december 2026. We krijgen commissie op sommige boekingen, maar dat beïnvloedt niet wat we aanbevelen.',
+  footerEditorialNote: 'Een onafhankelijke gids van het Finse bedrijf LaPeso Oy. Laatst gecontroleerd in december 2026.',
   footerExtraLegal: { editorialPolicy: 'Redactioneel beleid', about: 'Over ons' },
 }
 

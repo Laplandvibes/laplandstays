@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: 'Wo wir zuerst suchen',
     partnerH2: 'Hüttensuche bei Lomarengas',
     partnerBody: 'Lomarengas ist eine finnische Ferienhaus-Agentur mit über 4.400 Ferienunterkünften im ganzen Land, von Hütten an den Pisten von Levi bis zu Seehütten im hohen Norden. Die Inserate zeigen Fotos, die genaue Lage und die Preise Woche für Woche, und bei jeder Hütte steht, was im Preis enthalten ist.',
-    partnerNote: 'Die Links unten führen zu lomarengas.fi, wo Suche, Preise und Buchung über Lomarengas laufen. Wenn Sie über diese Links buchen, erhält LaplandStays eine Provision. Das kostet Sie nichts.',
+    partnerNote: 'Die Links unten führen zu lomarengas.fi, wo Suche, Preise und Buchung über Lomarengas laufen.',
     partnerCta: 'Lappland-Hütten ansehen',
 
     areasEyebrow: 'Die vier Klassiker',

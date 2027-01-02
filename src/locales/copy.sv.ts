@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Boende i finska Lappland',
     lead: 'En glasigloo där du ser norrskenet från kudden, en timmerstuga med egen bastu och sjön precis utanför, eller ett riktigt hotell i byn.',
     leadSummer: 'En sjöstuga med egen bastu och midnattssolen utanför fönstret, en lodge vid en älv eller ett riktigt hotell i byn.',
-    disclosure: 'Den här sidan innehåller affiliatelänkar. Om du bokar via dem får LaplandStays en liten provision, utan extra kostnad för dig.',
+    disclosure: 'Sidan innehåller annonslänkar.',
     alt: "Ett timmerhus med tända fönster, grönt norrsken på en stjärnklar himmel och en snöig gård i kanten av en tallskog",
     altSummer: 'En röd stuga på en grön strandslänt i Inari en juninatt, till vänster en stilla sjö och en ljus himmel',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Tips från våra partner', body: 'Vi lyfter fram våra partners säsongserbjudanden när de finns.' },
     ],
   },
-  footerEditorialNote: 'En oberoende guide som drivs av det finländska företaget LaPeso Oy. Senast granskad i december 2026. Vi får provision på vissa bokningar, men det påverkar inte vad vi rekommenderar.',
+  footerEditorialNote: 'En oberoende guide som drivs av det finländska företaget LaPeso Oy. Senast granskad i december 2026.',
   footerExtraLegal: { editorialPolicy: 'Redaktionell policy', about: 'Om oss' },
 }
 

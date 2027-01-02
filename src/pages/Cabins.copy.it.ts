@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: 'Dove cerchiamo per prima cosa',
     partnerH2: 'Ricerca di chalet su Lomarengas',
     partnerBody: "Lomarengas è un'agenzia finlandese di affitto di chalet con alloggi in tutto il Paese, dagli chalet da sci accanto alle piste di Levi a quelli in riva al lago nell'estremo nord. Gli annunci mostrano foto, posizione esatta e prezzi settimana per settimana, e per ogni chalet è indicato cosa è incluso.",
-    partnerNote: 'I link qui sotto portano a lomarengas.fi, dove ricerca, prezzi e prenotazione sono gestiti da Lomarengas. Se prenota tramite questi link, LaplandStays riceve una commissione. Non Le costa nulla.',
+    partnerNote: 'I link qui sotto portano a lomarengas.fi, dove ricerca, prezzi e prenotazione sono gestiti da Lomarengas.',
     partnerCta: 'Sfoglia gli chalet',
 
     areasEyebrow: 'I quattro classici',

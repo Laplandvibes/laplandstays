@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Hospedagem na Lapônia',
     lead: 'Um iglu de vidro para ver a aurora boreal do travesseiro, uma cabana de troncos com sauna própria e o lago na porta, ou um bom hotel no vilarejo.',
     leadSummer: 'Uma cabana à beira do lago com sauna própria e o sol da meia-noite na janela, um lodge à margem de um rio ou um bom hotel no vilarejo.',
-    disclosure: 'Esta página contém links de afiliados. Se você reservar por eles, o LaplandStays recebe uma pequena comissão, sem custo para você.',
+    disclosure: 'Esta página contém links publicitários.',
     alt: "Uma casa de toras com as janelas acesas, auroras boreais verdes no céu estrelado e um pátio nevado à beira de um pinheiral",
     altSummer: 'Uma casinha vermelha numa encosta verde à beira do lago em Inari, numa noite de junho, com o lago calmo e o céu claro à esquerda',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Dicas de parceiros', body: 'Destacamos as ofertas de temporada dos nossos parceiros quando elas existem.' },
     ],
   },
-  footerEditorialNote: 'Um guia independente, mantido pela empresa finlandesa LaPeso Oy. Última verificação em dezembro de 2026. Recebemos comissão em algumas reservas, mas isso não influencia o que recomendamos.',
+  footerEditorialNote: 'Um guia independente, mantido pela empresa finlandesa LaPeso Oy. Última verificação em dezembro de 2026.',
   footerExtraLegal: { editorialPolicy: 'Política editorial', about: 'Sobre' },
 }
 

@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Redactioneel beleid. Waar prijzen en gegevens vandaan komen",
-    "description": "Prijzen komen van de boekingsdiensten en de accommodaties, nooit van ons. Lees hoe wij commissie verdienen en hoe wij fouten herstellen."
+    "description": "Prijzen komen van de boekingsdiensten en de accommodaties, nooit van ons. Lees waar onze informatie vandaan komt en hoe wij fouten herstellen."
   },
   "ui": {
     "eyebrow": "Redactie",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": 'Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim en Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels en Harriniva. We zeggen altijd welke plek we bedoelen en schrijven nooit alleen "een luxe huisje".'
       },
       {
-        "title": "De commissie beslist niet",
-        "body": "We krijgen commissie over boekingen via onze partnerlinks. De partners zijn Sembo en Trip.com voor hotels, Lomarengas voor huisjes, DiscoverCars voor huurauto's en GetYourGuide voor excursies. We bevelen ook bedrijven aan die ons niets betalen. De nachttrein van VR staat bijvoorbeeld op onze vervoerspagina omdat hij voor veel gezinnen goed past."
+        "title": "Niet alleen onze partners",
+        "body": "De partners zijn Sembo en Trip.com voor hotels, Lomarengas voor huisjes, DiscoverCars voor huurauto's en GetYourGuide voor excursies. We bevelen ook bedrijven aan die geen partner van ons zijn. De nachttrein van VR staat bijvoorbeeld op onze vervoerspagina omdat hij voor veel gezinnen goed past."
       },
       {
         "title": "Fouten worden hersteld",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "Waar de informatie vandaan komt",
     "sourcesH2": "Geciteerde bronnen",
-    "sourcesLead": "We krijgen commissie van Sembo, Trip.com, Lomarengas, DiscoverCars en GetYourGuide. De andere bronnen in de lijst betalen ons niets.",
+    "sourcesLead": "Onze informatie komt van deze diensten en websites.",
     "sources": [
       {
         "label": "Sembo en Trip.com",

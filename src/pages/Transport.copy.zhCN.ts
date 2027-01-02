@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['獨立臥鋪包廂59歐元起', '把車帶上火車', '科拉里終點站', '餐車'],
     railP2Pre: '許多家庭都選擇夜車。請直接在 ',
-    railP2Mid: '預訂。旺季通常需要提前2–3個月。我們不從VR收取佣金。如果火車票已售完，或您想在同一個地方比較火車和巴士，Trip.com兩者都有。',
+    railP2Mid: '預訂。旺季通常需要提前2–3個月。如果火車票已售完，或您想在同一個地方比較火車和巴士，Trip.com兩者都有。',
     compareTrains: '在Trip.com上比較赫爾辛基–羅瓦涅米的火車',
     orCoach: '或赫爾辛基–羅瓦涅米長途巴士',
     comboKicker: '火車+租車組合',

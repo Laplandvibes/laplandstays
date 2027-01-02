@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Logements en Laponie',
     lead: "Igloo de verre avec vue sur l'aurore depuis l'oreiller, chalet en rondins avec sauna privé au bord du lac, ou véritable hôtel au village.",
     leadSummer: "Un chalet au bord du lac avec son propre sauna et le soleil de minuit à la fenêtre, un lodge au bord d'une rivière ou un véritable hôtel au village.",
-    disclosure: "Cette page contient des liens d'affiliation. Si vous réservez via ces liens, LaplandStays touche une petite commission et cela ne vous coûte rien.",
+    disclosure: "Cette page contient des liens publicitaires.",
     alt: "Une maison en rondins aux fenêtres éclairées, des aurores boréales vertes dans un ciel étoilé et une cour enneigée en lisière d’une pinède",
     altSummer: 'Une maisonnette rouge sur une rive verte à Inari, par une nuit de juin, avec le lac calme et un ciel clair à gauche',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Sélection partenaires', body: 'Nous mettons en avant les offres de saison de nos partenaires quand il y en a.' },
     ],
   },
-  footerEditorialNote: "Un guide indépendant géré par l'entreprise finlandaise LaPeso Oy. Dernière vérification en décembre 2026. Nous touchons une commission sur certaines réservations, mais cela n'influence pas nos recommandations.",
+  footerEditorialNote: "Un guide indépendant géré par l'entreprise finlandaise LaPeso Oy. Dernière vérification en décembre 2026.",
   footerExtraLegal: { editorialPolicy: 'Politique éditoriale', about: 'À propos' },
 }
 

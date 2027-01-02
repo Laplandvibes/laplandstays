@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Unterkünfte in Lappland',
     lead: 'Ein Glasiglu, in dem Sie das Polarlicht vom Kissen aus sehen, eine Blockhütte mit eigener Sauna direkt am See oder ein richtiges Hotel mitten im Dorf.',
     leadSummer: 'Eine Seehütte mit eigener Sauna und der Mitternachtssonne vor dem Fenster, eine Lodge am Fluss oder ein richtiges Hotel mitten im Dorf.',
-    disclosure: 'Diese Seite enthält Partnerlinks. Wenn Sie darüber buchen, erhält LaplandStays eine kleine Provision. Das kostet Sie nichts.',
+    disclosure: 'Diese Seite enthält Werbelinks.',
     alt: "Ein Blockhaus mit erleuchteten Fenstern, grünes Polarlicht am Sternenhimmel und ein verschneiter Hof am Rand eines Kiefernwalds",
     altSummer: 'Ein rotes Häuschen am grünen Seeufer in Inari in einer Juninacht, links der stille See und ein heller Himmel',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Partner-Empfehlungen', body: 'Wir heben die Saisonangebote unserer Partner hervor, wenn es sie gibt.' },
     ],
   },
-  footerEditorialNote: 'Ein unabhängiger Reiseführer des finnischen Unternehmens LaPeso Oy. Zuletzt geprüft im Dezember 2026. Für manche Buchungen erhalten wir eine Provision, sie beeinflusst aber nicht, was wir empfehlen.',
+  footerEditorialNote: 'Ein unabhängiger Reiseführer des finnischen Unternehmens LaPeso Oy. Zuletzt geprüft im Dezember 2026.',
   footerExtraLegal: { editorialPolicy: 'Redaktionsrichtlinien', about: 'Über uns' },
 }
 

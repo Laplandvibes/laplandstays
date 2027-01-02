@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: 'Dónde buscamos primero',
     partnerH2: 'Búsqueda de cabañas en Lomarengas',
     partnerBody: 'Lomarengas es una agencia finlandesa de alquiler de cabañas en todo el país, desde cabañas de esquí junto a las pistas de Levi hasta cabañas a orillas de un lago en el extremo norte. Los anuncios muestran fotos, ubicación exacta y precios semana a semana, y cada ficha detalla qué está incluido.',
-    partnerNote: 'Los enlaces de abajo llevan a lomarengas.fi, donde la búsqueda, los precios y la reserva corren a cargo de Lomarengas. Si reserva a través de estos enlaces, LaplandStays recibe una comisión y a usted no le cuesta nada.',
+    partnerNote: 'Los enlaces de abajo llevan a lomarengas.fi, donde la búsqueda, los precios y la reserva corren a cargo de Lomarengas.',
     partnerCta: 'Ver cabañas de Laponia',
 
     areasEyebrow: 'Los cuatro clásicos',

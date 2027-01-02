@@ -32,7 +32,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Eigenes Abteil ab 59 €', 'Auto im Zug mitnehmen', 'Der Endbahnhof Kolari', 'Im Speisewagen'],
     railP2Pre: 'Viele Familien entscheiden sich für den Nachtzug. Buchen Sie ihn direkt auf ',
-    railP2Mid: ', für gefragte Wochen meist 2–3 Monate im Voraus. Von VR erhalten wir keine Provision. Wenn der Zug voll ist oder Sie Züge und Busse an einem Ort vergleichen möchten, finden Sie beides auf Trip.com.',
+    railP2Mid: ', für gefragte Wochen meist 2–3 Monate im Voraus. Wenn der Zug voll ist oder Sie Züge und Busse an einem Ort vergleichen möchten, finden Sie beides auf Trip.com.',
     compareTrains: 'Züge Helsinki–Rovaniemi auf Trip.com vergleichen',
     orCoach: 'Oder Fernbus Helsinki–Rovaniemi',
     comboKicker: 'Zug + Mietwagen-Kombination',

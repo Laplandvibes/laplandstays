@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Redaktionsrichtlinien. Woher Preise und Angaben stammen",
-    "description": "Preise stammen von den Buchungsdiensten und Unterkünften, eigene nennen wir nicht. Lesen Sie, wie die Provision funktioniert und wie wir Fehler korrigieren."
+    "description": "Preise stammen von den Buchungsdiensten und Unterkünften, eigene nennen wir nicht. Lesen Sie, woher unsere Angaben kommen und wie wir Fehler korrigieren."
   },
   "ui": {
     "eyebrow": "Redaktion",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim und Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels und Harriniva. Wir sagen immer, welche Unterkunft wir meinen, und schreiben nie nur „eine Luxushütte“."
       },
       {
-        "title": "Die Provision entscheidet nicht",
-        "body": "Für Buchungen über unsere Partnerlinks erhalten wir eine Provision. Partner sind Sembo und Trip.com bei Hotels, Lomarengas bei Ferienhäusern, DiscoverCars bei Mietwagen und GetYourGuide bei Ausflügen. Wir empfehlen auch Unternehmen, die uns nichts zahlen. Der Nachtzug der VR steht zum Beispiel auf unserer Anreiseseite, weil er für viele Familien passt."
+        "title": "Nicht nur unsere Partner",
+        "body": "Partner sind Sembo und Trip.com bei Hotels, Lomarengas bei Ferienhäusern, DiscoverCars bei Mietwagen und GetYourGuide bei Ausflügen. Wir empfehlen auch Unternehmen, die nicht zu unseren Partnern gehören. Der Nachtzug der VR steht zum Beispiel auf unserer Anreiseseite, weil er für viele Familien passt."
       },
       {
         "title": "Fehler werden korrigiert",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "Woher die Angaben stammen",
     "sourcesH2": "Quellen",
-    "sourcesLead": "Eine Provision erhalten wir von Sembo, Trip.com, Lomarengas, DiscoverCars und GetYourGuide. Die übrigen Quellen der Liste zahlen uns nichts.",
+    "sourcesLead": "Unsere Angaben stammen von diesen Diensten und Websites.",
     "sources": [
       {
         "label": "Sembo und Trip.com",

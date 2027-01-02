@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Votre propre cabine à partir de 59 €', 'Votre voiture dans le train', 'Le terminus de Kolari', 'Le wagon-restaurant'],
     railP2Pre: 'Beaucoup de familles choisissent le train de nuit. Réservez-le directement sur ',
-    railP2Mid: ", généralement 2 à 3 mois à l'avance pour les semaines de pointe. VR ne nous verse pas de commission. Si le train est complet ou si vous voulez comparer trains et bus au même endroit, vous trouverez les deux sur Trip.com.",
+    railP2Mid: ", généralement 2 à 3 mois à l'avance pour les semaines de pointe. Si le train est complet ou si vous voulez comparer trains et bus au même endroit, vous trouverez les deux sur Trip.com.",
     compareTrains: 'Comparer les trains Helsinki–Rovaniemi sur Trip.com',
     orCoach: 'Ou autocar Helsinki–Rovaniemi',
     comboKicker: 'Train + voiture de location',

@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "編集方針｜料金と情報の出どころ",
-    "description": "料金は予約サービスと宿泊施設のもので、当サイト独自の1泊料金は載せていません。情報源、紹介手数料の仕組み、誤りの訂正方法をまとめています。"
+    "description": "料金は予約サービスと宿泊施設のもので、当サイト独自の1泊料金は載せていません。情報源と、誤りの訂正方法をまとめています。"
   },
   "ui": {
     "eyebrow": "編集方針",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Aurora Village Ivalo、Wilderness Hotel Nellim、Wilderness Hotel Muotka、Apukka Resort、Arctic TreeHouse Hotel、Nova Skyland、Lapland Hotels、Harriniva。どの宿のことかを必ず書き、「高級コテージ」とだけ書くことはありません。"
       },
       {
-        "title": "手数料でおすすめは変わりません",
-        "body": "提携リンク経由の予約からは手数料を受け取ります。提携先は、ホテルがSemboとTrip.com、コテージがLomarengas、レンタカーがDiscoverCars、ツアーがGetYourGuideです。手数料のない会社もおすすめしています。たとえばVRの夜行列車は、多くの家族連れに合うため交通のページで紹介しています。"
+        "title": "提携先以外の会社も紹介しています",
+        "body": "提携先は、ホテルがSemboとTrip.com、コテージがLomarengas、レンタカーがDiscoverCars、ツアーがGetYourGuideです。提携先ではない会社もおすすめしています。たとえばVRの夜行列車は、多くの家族連れに合うため交通のページで紹介しています。"
       },
       {
         "title": "誤りは訂正します",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "情報の出どころ",
     "sourcesH2": "引用元",
-    "sourcesLead": "手数料を受け取っているのは、Sembo、Trip.com、Lomarengas、DiscoverCars、GetYourGuideです。一覧のほかの情報源からは受け取っていません。",
+    "sourcesLead": "情報は次のサービスとサイトによるものです。",
     "sources": [
       {
         "label": "SemboとTrip.com",

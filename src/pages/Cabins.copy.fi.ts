@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: 'Mistä me aloitamme haun',
     partnerH2: 'Mökkihaku Lomarenkaalla',
     partnerBody: 'Lomarengas on suomalainen mökkivälittäjä, jolla on kohteita ympäri maan, Levin rinteiden hiihtomökeistä pohjoisen järvenrantamökkeihin. Kohteista näet kuvat, tarkan sijainnin ja viikkohinnat, ja jokaisen mökin tiedoissa lukee, mitä hintaan kuuluu.',
-    partnerNote: 'Linkit vievät lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta. Kun varaat niiden kautta, LaplandStays saa provision, eikä se maksa sinulle mitään.',
+    partnerNote: 'Linkit vievät lomarengas.fi-sivustolle, jossa haku, hinnat ja varaus hoituvat Lomarenkaan kautta.',
     partnerCta: 'Selaa Lapin mökkejä',
 
     areasEyebrow: 'Neljä klassikkoa',

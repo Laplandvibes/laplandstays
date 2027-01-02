@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     railBulletStrong: ['Oma hytti alkaen 59 €', 'Auto mukaan junaan', 'Kolarin asemalta', 'Ravintolavaunu'],
     railP2Pre: 'Yöjuna on monen perheen valinta. Varaa se suoraan osoitteessa ',
-    railP2Mid: ', huippuviikoille mieluiten 2–3 kuukautta etukäteen. Emme saa VR:ltä provisiota. Jos juna on täynnä tai haluat verrata junia ja busseja samassa paikassa, molemmat löytyvät Trip.comista.',
+    railP2Mid: ', huippuviikoille mieluiten 2–3 kuukautta etukäteen. Jos juna on täynnä tai haluat verrata junia ja busseja samassa paikassa, molemmat löytyvät Trip.comista.',
     compareTrains: 'Vertaa junia Helsinki–Rovaniemi',
     orCoach: 'Vertaa busseja Helsinki–Rovaniemi',
     comboKicker: 'Juna ja vuokra-auto',

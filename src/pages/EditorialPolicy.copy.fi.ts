@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Toimituspolitiikka. Mistä hinnat ja tiedot tulevat",
-    "description": "Hinnat tulevat varauspalveluista ja majoituspaikoilta, emmekä kirjoita omia yöhintoja. Lue, miten saamme provision ja miten korjaamme virheet."
+    "description": "Hinnat tulevat varauspalveluista ja majoituspaikoilta, emmekä kirjoita omia yöhintoja. Lue, mistä tiedot tulevat ja miten korjaamme virheet."
   },
   "ui": {
     "eyebrow": "Toimitus",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim ja Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels ja Harriniva. Kerromme aina, mitä paikkaa tarkoitamme, emmekä puhu vain luksusmökistä."
       },
       {
-        "title": "Provisio ei ratkaise suositusta",
-        "body": "Saamme provision varauksista, jotka tehdään kumppanilinkkiemme kautta. Hotelleissa kumppanit ovat Sembo ja Trip.com, mökeissä Lomarengas, vuokra-autoissa DiscoverCars ja retkissä GetYourGuide. Suosittelemme myös yrityksiä, jotka eivät maksa meille mitään. Esimerkiksi VR:n yöjuna on liikennesivullamme, koska se sopii monelle perheelle."
+        "title": "Mukana on muitakin kuin kumppaneita",
+        "body": "Hotelleissa kumppanit ovat Sembo ja Trip.com, mökeissä Lomarengas, vuokra-autoissa DiscoverCars ja retkissä GetYourGuide. Suosittelemme myös yrityksiä, jotka eivät ole kumppaneitamme. Esimerkiksi VR:n yöjuna on liikennesivullamme, koska se sopii monelle perheelle."
       },
       {
         "title": "Virheet korjataan",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "Mistä tiedot tulevat",
     "sourcesH2": "Lähteet",
-    "sourcesLead": "Saamme provision Sembosta, Trip.comista, Lomarenkaalta, DiscoverCarsista ja GetYourGuidesta. Muut luettelon lähteet eivät maksa meille mitään.",
+    "sourcesLead": "Tiedot tulevat näistä palveluista ja sivustoista.",
     "sources": [
       {
         "label": "Sembo ja Trip.com",

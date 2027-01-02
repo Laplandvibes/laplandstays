@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Charte éditoriale. D’où viennent prix et informations",
-    "description": "Les prix viennent des services de réservation et des hébergements, jamais de nous. Découvrez nos sources, notre commission et la correction des erreurs."
+    "description": "Les prix viennent des services de réservation et des hébergements, jamais de nous. Découvrez nos sources et la correction des erreurs."
   },
   "ui": {
     "eyebrow": "Rédaction",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim et Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels et Harriniva. Nous disons toujours de quel lieu il s'agit et n'écrivons jamais simplement « un chalet de luxe »."
       },
       {
-        "title": "La commission ne décide pas",
-        "body": "Nous touchons une commission sur les réservations faites via nos liens partenaires. Les partenaires sont Sembo et Trip.com pour les hôtels, Lomarengas pour les chalets, DiscoverCars pour les voitures de location et GetYourGuide pour les excursions. Nous recommandons aussi des entreprises qui ne nous versent rien. Le train de nuit de VR, par exemple, figure sur notre page transport parce qu'il convient à beaucoup de familles."
+        "title": "Pas seulement nos partenaires",
+        "body": "Les partenaires sont Sembo et Trip.com pour les hôtels, Lomarengas pour les chalets, DiscoverCars pour les voitures de location et GetYourGuide pour les excursions. Nous recommandons aussi des entreprises qui ne sont pas nos partenaires. Le train de nuit de VR, par exemple, figure sur notre page transport parce qu'il convient à beaucoup de familles."
       },
       {
         "title": "Les erreurs sont corrigées",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "D'où viennent les informations",
     "sourcesH2": "Sources citées",
-    "sourcesLead": "Nous touchons une commission de Sembo, Trip.com, Lomarengas, DiscoverCars et GetYourGuide. Les autres sources de la liste ne nous versent rien.",
+    "sourcesLead": "Nos informations viennent de ces services et de ces sites.",
     "sources": [
       {
         "label": "Sembo et Trip.com",

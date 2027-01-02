@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Lapin majoitus',
     lead: 'Lasi-iglu, jossa katsot revontulia suoraan tyynyltä, hirsimökki, jossa on oma sauna ja järvi heti pihalla, tai kunnon hotelli kylän keskellä.',
     leadSummer: 'Rantamökki, jossa on oma sauna ja yötön yö ikkunan takana, maja joen varrella tai kunnon hotelli kylän keskellä.',
-    disclosure: 'Sivulla on kumppanuuslinkkejä. Kun varaat niiden kautta, LaplandStays saa pienen provision, eikä se maksa sinulle mitään.',
+    disclosure: 'Sivulla on mainoslinkkejä.',
     alt: "Hirsitalo, jonka ikkunoissa palaa valo, vihreät revontulet tähtitaivaalla ja luminen piha mäntymetsän laidassa",
     altSummer: 'Punainen mökki vihreällä rantarinteellä Inarissa kesäkuisena yönä, vasemmalla tyyni järvi ja vaalea taivas',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Kumppanien tarjoukset', body: 'Nostamme kumppaniemme sesonkitarjouksia esiin silloin, kun niitä on.' },
     ],
   },
-  footerEditorialNote: 'Riippumaton opas, jota ylläpitää LaPeso Oy. Tarkistettu viimeksi joulukuussa 2026. Saamme provision joistakin varauksista, mutta se ei vaikuta siihen, mitä suosittelemme.',
+  footerEditorialNote: 'Riippumaton opas, jota ylläpitää LaPeso Oy. Tarkistettu viimeksi joulukuussa 2026.',
   footerExtraLegal: { editorialPolicy: 'Toimituspolitiikka', about: 'Tietoa' },
 }
 

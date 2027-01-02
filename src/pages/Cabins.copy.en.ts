@@ -36,7 +36,7 @@ const copy = {
     partnerEyebrow: 'Where we look first',
     partnerH2: 'Cabin search with Lomarengas',
     partnerBody: 'Lomarengas is a Finnish cabin rental agency with places all over the country, from ski cabins by the Levi slopes to lakeside cabins in the far north. Listings show photos, exact locations and week-by-week pricing, and every cabin lists what is included.',
-    partnerNote: 'The links below take you to lomarengas.fi, where the search, prices and booking are handled by Lomarengas. If you book through these links, LaplandStays earns a commission, and it costs you nothing.',
+    partnerNote: 'The links below take you to lomarengas.fi, where the search, prices and booking are handled by Lomarengas.',
     partnerCta: 'Browse Lapland cabins',
 
     areasEyebrow: 'The four classics',

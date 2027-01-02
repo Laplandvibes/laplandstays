@@ -29,7 +29,7 @@ const copy = {
     ],
     railBulletStrong: ['Your own cabin from €59', 'Take your car on the train', 'Kolari station', 'The restaurant car'],
     railP2Pre: 'Many families choose the night train. Book it directly on ',
-    railP2Mid: ', usually 2–3 months ahead for peak weeks. We do not earn a commission from VR. If the train is full or you want to compare trains and buses in one place, you find both on Trip.com.',
+    railP2Mid: ', usually 2–3 months ahead for peak weeks. If the train is full or you want to compare trains and buses in one place, you find both on Trip.com.',
     compareTrains: 'Compare Helsinki–Rovaniemi trains on Trip.com',
     orCoach: 'Or a coach from Helsinki to Rovaniemi',
     comboKicker: 'Train and rental car',

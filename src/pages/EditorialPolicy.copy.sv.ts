@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "Redaktionell policy. Var priser och uppgifter kommer ifrån",
-    "description": "Priserna kommer från bokningstjänsterna och boendena, och vi skriver inga egna nattpriser. Läs om våra källor, provisionen och hur vi rättar fel."
+    "description": "Priserna kommer från bokningstjänsterna och boendena, och vi skriver inga egna nattpriser. Läs om våra källor och hur vi rättar fel."
   },
   "ui": {
     "eyebrow": "Redaktion",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort, Levin Iglut, Star Arctic, Aurora Village Ivalo, Wilderness Hotel Nellim och Muotka, Apukka Resort, Arctic TreeHouse Hotel, Nova Skyland, Lapland Hotels och Harriniva. Vi säger alltid vilket ställe vi menar och skriver aldrig bara ”en lyxstuga”."
       },
       {
-        "title": "Provisionen avgör inte",
-        "body": "Vi får provision på bokningar via våra partnerlänkar. Partnerna är Sembo och Trip.com för hotell, Lomarengas för stugor, DiscoverCars för hyrbilar och GetYourGuide för utflykter. Vi rekommenderar också företag som inte betalar oss något. VR:s nattåg finns till exempel på vår transportsida, eftersom det passar många familjer."
+        "title": "Inte bara våra partner",
+        "body": "Partnerna är Sembo och Trip.com för hotell, Lomarengas för stugor, DiscoverCars för hyrbilar och GetYourGuide för utflykter. Vi rekommenderar också företag som inte är våra partner. VR:s nattåg finns till exempel på vår transportsida, eftersom det passar många familjer."
       },
       {
         "title": "Fel rättas",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "Var uppgifterna kommer ifrån",
     "sourcesH2": "Angivna källor",
-    "sourcesLead": "Vi får provision från Sembo, Trip.com, Lomarengas, DiscoverCars och GetYourGuide. De andra källorna i listan betalar oss ingenting.",
+    "sourcesLead": "Uppgifterna kommer från de här tjänsterna och webbplatserna.",
     "sources": [
       {
         "label": "Sembo och Trip.com",

@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: '拉普蘭與羅瓦涅米住宿',
     lead: '躺在枕頭上就能看極光的玻璃屋、附私人桑拿且湖水就在門外的原木小屋，或是村裡舒適的飯店。',
     leadSummer: '窗外就是午夜陽光、附私人桑拿的湖畔小屋，河畔的木屋，或是村裡舒適的飯店。',
-    disclosure: '本頁面包含聯盟行銷連結。如果您透過這些連結預訂，LaplandStays會獲得少量佣金，您不必多付任何費用。',
+    disclosure: '本頁面包含廣告連結。',
     alt: "窗內亮著燈的原木屋，星空中的綠色極光，以及松林邊白雪覆蓋的庭院",
     altSummer: '六月夜晚，伊納里綠意湖岸上的紅色小屋，左側是平靜的湖面與明亮的天空',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: '夥伴精選', body: '當合作夥伴有季節優惠時，我們會為您精選呈現。' },
     ],
   },
-  footerEditorialNote: '由芬蘭公司LaPeso Oy經營的獨立指南。最近一次查核是2026年12月。我們從部分預訂中獲得佣金，但這不影響我們推薦哪些住宿。',
+  footerEditorialNote: '由芬蘭公司LaPeso Oy經營的獨立指南。最近一次查核是2026年12月。',
   footerExtraLegal: { editorialPolicy: '編輯方針', about: '關於' },
 }
 

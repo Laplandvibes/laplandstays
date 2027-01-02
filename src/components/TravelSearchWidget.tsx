@@ -1,4 +1,5 @@
 import { useMemo } from 'react'
+import { BedDouble, Car, Plane } from 'lucide-react'
 import { trackAffiliateClick } from '../lib/analytics'
 import { buildAffiliateUrl } from '../lib/affiliate'
 import { buildTripFlightUrl } from '../lib/tripcom'
@@ -139,6 +140,8 @@ const loaders: Record<Lang, () => Promise<{ default: Copy }>> = {
 const cache: Partial<Record<Lang, Copy>> = {}
 preloadLazyCopy(cache, loaders)
 
+const KUVAKE: Record<Tab, typeof Car> = { hotels: BedDouble, flights: Plane, cars: Car }
+
 export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }: Props) {
   // Valinnat säilyvät, kun kävijä käy kohdesivulla ja palaa. Päivät ovat samat hotelleille, lennoille ja kohdesivujen hotellilistoille.
   const [activeTab, setActiveTab] = useValinta<Tab>('haku-valilehti', () => defaultTab)
@@ -206,9 +209,12 @@ export default function TravelSearchWidget({ defaultTab = 'hotels', huomautus }:
   return (
     <div id="search" className="st-rivikortti st-haku">
       <div className="st-haku-valilehdet" role="tablist">
-        {tabs.map(({ key, label }) => (
-          <button key={key} type="button" role="tab" aria-selected={activeTab === key} onClick={() => setActiveTab(key)}>{label}</button>
-        ))}
+        {tabs.map(({ key, label }) => {
+          const Kuvake = KUVAKE[key]
+          return (
+            <button key={key} type="button" role="tab" aria-selected={activeTab === key} onClick={() => setActiveTab(key)}><Kuvake aria-hidden="true" /><span>{label}</span></button>
+          )
+        })}
       </div>
 
       <div className="st-haku-sisus">

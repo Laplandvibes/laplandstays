@@ -24,7 +24,7 @@ const copy: ChromeCopy = {
     h1: 'Lapland accommodation',
     lead: 'A glass igloo where you watch the aurora from your pillow, a log cabin with your own sauna and the lake right outside, or a proper hotel in the village.',
     leadSummer: 'A lakeside cabin with its own sauna and the midnight sun outside the window, a lodge by a river, or a proper hotel in the village.',
-    disclosure: 'This page has affiliate links. If you book through them, LaplandStays earns a small commission, and it costs you nothing.',
+    disclosure: 'This page contains advertising links.',
     alt: "A log house with lit windows, green northern lights across a starry sky and a snowy yard at the edge of a pine forest",
     altSummer: 'A red cottage on a green lakeside slope in Inari on a June night, with a calm lake and a pale sky on the left',
   },
@@ -68,7 +68,7 @@ const copy: ChromeCopy = {
       { title: 'Partner picks', body: "We highlight our partners' seasonal offers when they are around." },
     ],
   },
-  footerEditorialNote: 'An independent guide run by the Finnish company LaPeso Oy. Last checked in December 2026. We earn a commission on some bookings, but it does not affect what we recommend.',
+  footerEditorialNote: 'An independent guide run by the Finnish company LaPeso Oy. Last checked in December 2026.',
   footerExtraLegal: { editorialPolicy: 'Editorial Policy', about: 'About' },
 }
 

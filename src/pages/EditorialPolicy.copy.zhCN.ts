@@ -3,7 +3,7 @@ import type { PageCopy } from './EditorialPolicy.copy.types'
 const copy: PageCopy = {
   "seo": {
     "title": "編輯政策，價格與資訊來源",
-    "description": "價格來自預訂服務與住宿業者，我們不刊登自己的每晚房價。這裡說明資訊來源、佣金如何運作，以及發現錯誤時我們如何更正。"
+    "description": "價格來自預訂服務與住宿業者，我們不刊登自己的每晚房價。這裡說明資訊來源，以及發現錯誤時我們如何更正。"
   },
   "ui": {
     "eyebrow": "編輯",
@@ -21,8 +21,8 @@ const copy: PageCopy = {
         "body": "Kakslauttanen Arctic Resort、Levin Iglut、Star Arctic、Aurora Village Ivalo、Wilderness Hotel Nellim與Muotka、Apukka Resort、Arctic TreeHouse Hotel、Nova Skyland、Lapland Hotels和Harriniva。我們一定說明是哪一間，絕不只寫「豪華小屋」。"
       },
       {
-        "title": "佣金不左右推薦",
-        "body": "透過合作連結完成的預訂會為我們帶來佣金。合作夥伴包括飯店的Sembo與Trip.com、木屋的Lomarengas、租車的DiscoverCars，以及行程的GetYourGuide。我們也會推薦不付費給我們的公司。例如VR的夜間列車出現在我們的交通頁面，是因為它適合許多家庭。"
+        "title": "不只介紹合作夥伴",
+        "body": "合作夥伴包括飯店的Sembo與Trip.com、木屋的Lomarengas、租車的DiscoverCars，以及行程的GetYourGuide。我們也會推薦非合作夥伴的公司。例如VR的夜間列車出現在我們的交通頁面，是因為它適合許多家庭。"
       },
       {
         "title": "有錯就更正",
@@ -31,7 +31,7 @@ const copy: PageCopy = {
     ],
     "sourcesEyebrow": "資料來源",
     "sourcesH2": "引用來源",
-    "sourcesLead": "我們從Sembo、Trip.com、Lomarengas、DiscoverCars和GetYourGuide獲得佣金。清單上的其他來源不付費給我們。",
+    "sourcesLead": "我們的資訊來自以下服務與網站。",
     "sources": [
       {
         "label": "Sembo與Trip.com",

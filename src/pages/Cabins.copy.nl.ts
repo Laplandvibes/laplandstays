@@ -38,7 +38,7 @@ const copy: PageCopy = {
     partnerEyebrow: 'Waar wij eerst zoeken',
     partnerH2: 'Huisjes zoeken bij Lomarengas',
     partnerBody: 'Lomarengas is een Finse verhuurorganisatie met huisjes in het hele land, van skihuisjes bij de pistes van Levi tot huisjes aan een meer in het hoge noorden. De advertenties tonen foto’s, exacte locaties en prijzen per week, en bij elk huisje staat wat is inbegrepen.',
-    partnerNote: 'De links hieronder leiden naar lomarengas.fi, waar het zoeken, de prijzen en de boeking via Lomarengas lopen. Boekt u via deze links, dan krijgt LaplandStays een commissie. Dat kost u niets.',
+    partnerNote: 'De links hieronder leiden naar lomarengas.fi, waar het zoeken, de prijzen en de boeking via Lomarengas lopen.',
     partnerCta: 'Bekijk Lapland-huisjes',
 
     areasEyebrow: 'De vier klassiekers',
