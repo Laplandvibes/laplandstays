@@ -13,9 +13,11 @@ const metaModules = import.meta.glob<NewsMeta>('./articles/*/meta.json', { eager
 const textLoaders = import.meta.glob<NewsText>(['./articles/*/*.json', '!./articles/*/meta.json'], { import: 'default' });
 const uiLoaders = import.meta.glob<NewsUi>('./i18n/*.json', { import: 'default' });
 
-/** Uusin ensin (aikaan sidottu lista: tuleva/uusin ylimmäksi). */
+/** Uusin ensin (aikaan sidottu lista: tuleva/uusin ylimmäksi). Juttu, jota ei enää nosteta (`eiNostoja`),
+ *  on listan viimeisenä: se löytyy osion etusivulta, mutta ei nouse etusivulle eikä muiden juttujen alle. */
 export const ARTICLES: NewsMeta[] = Object.values(metaModules).sort(
-  (a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug),
+  (a, b) => Number(a.eiNostoja ?? false) - Number(b.eiNostoja ?? false)
+    || b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug),
 );
 
 export const ARTICLE_BY_SLUG: Record<string, NewsMeta> = Object.fromEntries(ARTICLES.map((a) => [a.slug, a]));

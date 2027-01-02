@@ -861,6 +861,21 @@
     }
   },
   {
+    "path": "/news/rovaniemi-snow-hotel-painting-theme-rooms",
+    "fallbackTitle": "Rovaniemi snow hotel turns paintings into snow rooms",
+    "fallbackDescription": "Arctic SnowHotel in Sinettä is open until 31 March. Each of the 20 snow rooms this winter starts from a famous painting, and a day ticket costs 35 euros.",
+    "ogImage": "/og/news-rovaniemi-snow-hotel-painting-theme-rooms.jpg",
+    "ogCard": {
+      "hero": "/images/news/rovaniemi-young-pines-winter-1600.webp",
+      "line": "Rovaniemi snow rooms from paintings"
+    },
+    "harvestRecord": {
+      "file": "node_modules/.cache/lv-news/rovaniemi-snow-hotel-painting-theme-rooms/{lang}.json",
+      "key": "rovaniemi-snow-hotel-painting-theme-rooms",
+      "mode": "jsonFile"
+    }
+  },
+  {
     "path": "/news/tornio-mustaparta-hotel-rooms-christmas-town-hall",
     "fallbackTitle": "Tornio gets new hotel rooms and a Christmas Town Hall",
     "fallbackDescription": "Mustaparta Hotels now has 59 rooms in Tornio instead of 36, and the Christmas Town Hall opened in the old town hall next door in December.",

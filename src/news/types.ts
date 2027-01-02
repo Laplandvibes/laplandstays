@@ -103,6 +103,8 @@ export interface NewsMeta {
   slug: string;
   /** Julkaisupäivä ISO. */
   date: string;
+  /** true = juttu jää osoitteeseensa ja osion listaan, mutta sitä ei nosteta muualle (Vesa 2.1.2027). */
+  eiNostoja?: boolean;
   updated?: string;
   hero: NewsHero;
   sources: NewsSource[];
