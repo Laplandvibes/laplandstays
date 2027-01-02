@@ -25,7 +25,7 @@ const copy: ChromeCopy = {
     lead: 'Un iglú de cristal para ver la aurora boreal desde la almohada, una cabaña de troncos con sauna propia y el lago a la puerta, o un buen hotel en el pueblo.',
     leadSummer: 'Una cabaña junto al lago con sauna propia y el sol de medianoche tras la ventana, un lodge a orillas de un río o un buen hotel en el pueblo.',
     disclosure: 'Esta página contiene enlaces publicitarios.',
-    alt: "Una casa de troncos con las ventanas iluminadas, auroras boreales verdes en un cielo estrellado y un patio nevado junto a un pinar",
+    alt: "Iglús con techo de cristal en la nieve profunda entre pinos, Wilderness Hotel Muotka, cerca de Saariselkä",
     altSummer: 'Una casita roja en una ladera verde junto al lago en Inari, en una noche de junio, con el lago en calma y un cielo claro a la izquierda',
   },
   editorial: {

@@ -10,7 +10,7 @@ const copy: PageCopy = {
     eyebrow: 'Planung',
     h1: 'Wann nach Lappland',
 
-    heroAlt: "Herbstliche Ruska-Farben auf den Fjälls rund um den Kilpisjärvi, eine rote Hütte am Ufer",
+    heroAlt: "Zwei Rentiere im verschneiten Wald vor dem Nova Skyland Hotel in Rovaniemi",
     lead: 'Hier sehen Sie Monat für Monat, wann es Polarlichter gibt, wann Schnee liegt und wann die Unterkünfte schon ausgebucht sind.',
     seasonsEyebrow: 'Vier sich überlappende Saisons',
     seasonsH2: 'Wählen Sie die Reise, für die Sie kommen',

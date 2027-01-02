@@ -7,7 +7,7 @@ const copy = {
   ui: {
     eyebrow: 'Planning',
     h1: 'When to Visit Lapland',
-    heroAlt: "Autumn ruska colours on the fells around Lake Kilpisjärvi, a red cabin on the shore",
+    heroAlt: "Two reindeer in the snowy forest in front of Nova Skyland Hotel in Rovaniemi",
     lead: 'Month by month, when you can see the northern lights, when there is snow and when the places to stay are already full.',
     seasonsEyebrow: 'Four overlapping seasons',
     seasonsH2: 'Pick the trip you came for',

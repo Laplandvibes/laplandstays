@@ -9,7 +9,7 @@ import FeaturedPartnerSlot from './FeaturedPartnerSlot'
 import type { FeaturedPlacement } from '../data/adSlots'
 import enCopy from './AmenitiesShowcase.copy.en'
 import type { Copy } from './AmenitiesShowcase.copy.types'
-import { korttikuva, ylakuvaKortissa } from '../data/kuvat'
+import { korttikuva } from '../data/kuvat'
 import { kuvanPaikka } from '../data/photoCredits'
 import { isSummerSeason } from '../lib/seasonal'
 import { KuvanTekija } from './KuvienTekijat'
@@ -29,7 +29,7 @@ function buildMeta(lang: Lang) {
     { kuva: korttikuva('mukavuus-takka'), hrefs: [{ href: H.designerLodge, sid: 'amenity_fireplace_designer' }, { href: P.muotka, sid: 'amenity_fireplace_muotka' }] },
     { kuva: korttikuva('mukavuus-keittio'), hrefs: [{ href: H.lakesideCabin, sid: 'amenity_kitchen_lakeside' }, { href: H.mountainChalet, sid: 'amenity_kitchen_chalet' }] },
     { kuva: korttikuva('mukavuus-palju'), hrefs: [{ href: H.levi, sid: 'amenity_hottub_levi' }, { href: P.apukka, sid: 'amenity_hottub_apukka' }] },
-    { kuva: isSummerSeason() ? korttikuva('mukavuus-rinne') : ylakuvaKortissa('ruka'), hrefs: [{ href: H.levi, sid: 'amenity_ski_levi' }, { href: H.yllas, sid: 'amenity_ski_yllas' }] },
+    { kuva: isSummerSeason() ? korttikuva('mukavuus-rinne') : korttikuva('mukavuus-rinne-talvi'), hrefs: [{ href: H.levi, sid: 'amenity_ski_levi' }, { href: H.yllas, sid: 'amenity_ski_yllas' }] },
   ]
 }
 

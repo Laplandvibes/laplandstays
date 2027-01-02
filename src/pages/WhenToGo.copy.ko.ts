@@ -9,7 +9,7 @@ const copy: PageCopy = {
   ui: {
     eyebrow: '계획',
     h1: '언제 라플란드에 갈까',
-    heroAlt: "킬피스야르비 호수를 둘러싼 산을 물들인 루스카(단풍)와 호숫가의 붉은 오두막",
+    heroAlt: "로바니에미 Nova Skyland Hotel 앞 눈 덮인 숲속의 순록 두 마리",
     lead: '오로라가 보이는 때, 눈이 있는 때, 숙소가 이미 다 차는 때를 월별로 정리했습니다.',
     seasonsEyebrow: '겹쳐 있는 네 시즌',
     seasonsH2: '오신 목적에 맞는 여행을 고르세요',

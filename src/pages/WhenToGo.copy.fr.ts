@@ -9,7 +9,7 @@ const copy: PageCopy = {
   ui: {
     eyebrow: 'Planifier',
     h1: 'Quand partir en Laponie',
-    heroAlt: "Couleurs d'automne de la ruska sur les fjälls autour du lac Kilpisjärvi, une cabane rouge au bord de l'eau",
+    heroAlt: "Deux rennes dans la forêt enneigée devant le Nova Skyland Hotel, à Rovaniemi",
     lead: "Mois par mois, quand on peut voir des aurores, quand il y a de la neige et quand les hébergements sont déjà complets.",
     seasonsEyebrow: 'Quatre saisons qui se chevauchent',
     seasonsH2: 'Choisissez le voyage que vous êtes venu chercher',

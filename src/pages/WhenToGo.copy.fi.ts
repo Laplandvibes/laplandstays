@@ -9,7 +9,7 @@ const copy: PageCopy = {
   ui: {
     eyebrow: 'Suunnittelu',
     h1: 'Milloin Lappiin',
-    heroAlt: "Ruskan värit Kilpisjärven ympäristön tuntureilla, punainen mökki rannalla",
+    heroAlt: "Kaksi poroa lumisessa metsässä Nova Skyland Hotelin edessä Rovaniemellä",
     lead: 'Kuukausi kerrallaan, milloin näkyy revontulia, milloin on lunta ja milloin majoitus on jo varattu.',
     seasonsEyebrow: 'Neljä kautta, jotka menevät osin päällekkäin',
     seasonsH2: 'Mitä haluat Lapissa nähdä',

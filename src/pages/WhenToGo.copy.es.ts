@@ -9,7 +9,7 @@ const copy: PageCopy = {
   ui: {
     eyebrow: 'Planificación',
     h1: 'Cuándo ir a Laponia',
-    heroAlt: "Colores otoñales de la ruska en los fjäll alrededor del lago Kilpisjärvi, con una cabaña roja en la orilla",
+    heroAlt: "Dos renos en el bosque nevado frente al Nova Skyland Hotel, en Rovaniemi",
     lead: 'Mes a mes, cuándo se ven auroras, cuándo hay nieve y cuándo están ya llenos los alojamientos.',
     seasonsEyebrow: 'Cuatro temporadas que se solapan',
     seasonsH2: 'Elija el viaje que busca',

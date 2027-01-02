@@ -6,6 +6,175 @@ import type { PhotoEntry } from './photoCredits'
  * Tarkistusten muistiinpanot ovat kuvarekisterissä, koska tämä tiedosto latautuu jokaisen kävijän selaimeen.
  */
 export const UUDET_KUVAT: Record<string, PhotoEntry> = {
+  // Yläkuvat 2.1.2027 (Vesa: yläkuva näyttää majoituksen, ei revontulta). Kohteiden omat kuvat Sembon hotellisivulta, ei rajausta tiedostossa.
+  'yla-inari': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Wilderness Hotel Nellim & Igloos, Inari", ja: "Wilderness Hotel Nellim & Igloos、イナリ", ko: "Wilderness Hotel Nellim & Igloos, 이나리", 'zh-CN': "Wilderness Hotel Nellim & Igloos、伊納里" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/25000000/24050000/24043900/24043818/ec4374b2.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/754136", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Wilderness Hotel Nellim & Igloos / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-levi': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Northern Lights Village Levi, Levi", ja: "Northern Lights Village Levi、レヴィ", ko: "Northern Lights Village Levi, 레비", 'zh-CN': "Northern Lights Village Levi、萊維" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/32000000/31370000/31367700/31367688/4e4a960b.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/1000377", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Northern Lights Village Levi / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-rovaniemi': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Villa Happy Fox, Rovaniemi", ja: "Villa Happy Fox、ロヴァニエミ", ko: "Villa Happy Fox, 로바니에미", 'zh-CN': "Villa Happy Fox、羅瓦涅米" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/47000000/46290000/46288600/46288575/79b4bd46.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/1845516", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Villa Happy Fox / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-saariselka': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Aurora Collection Saariselkä, Saariselkä", ja: "Aurora Collection Saariselkä、サーリセルカ", ko: "Aurora Collection Saariselkä, 사리셀카", 'zh-CN': "Aurora Collection Saariselkä、薩利色爾卡" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/74000000/73530000/73527000/73526981/3fd0eab2.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/3228607", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Aurora Collection Saariselkä / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-yllas': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Holiday Club Ylläs, Ylläs", ja: "Holiday Club Ylläs、ユッラス" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/46000000/45170000/45160300/45160255/9c169dce.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/1813210", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Holiday Club Ylläs / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-ruka': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Ski-Inn RukaValley, Ruka, Kuusamo" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/43000000/42700000/42692200/42692152/33d614c0.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/1782098", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Ski-Inn RukaValley / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-pyha': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Hotel Pyhätunturi, Pyhätunturi" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/3000000/2470000/2469100/2469006/9c75c20d.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/480856", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Hotel Pyhatunturi / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-levi': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Villa Mäkitupa, Levi", ja: "Villa Mäkitupa、レヴィ", ko: "Villa Mäkitupa, 레비", 'zh-CN': "Villa Mäkitupa、萊維" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/135000000/134350000/134343600/134343564/e386659c.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/28914218", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Villa Mäkitupa / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-saariselka': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Sielikkö Aurora Log Villas, Saariselkä", ja: "Sielikkö Aurora Log Villas、サーリセルカ", ko: "Sielikkö Aurora Log Villas, 사리셀카", 'zh-CN': "Sielikkö Aurora Log Villas、薩利色爾卡" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/120000000/120000000/119994700/119994696/dd6dc20f.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/18297095", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Sielikkö Aurora Log Villas / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-inari': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Wilderness Hotel Nangu & Igloos, Inari", ja: "Wilderness Hotel Nangu & Igloos、イナリ", ko: "Wilderness Hotel Nangu & Igloos, 이나리", 'zh-CN': "Wilderness Hotel Nangu & Igloos、伊納里" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/25000000/24050000/24043800/24043777/1b854762.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/766612", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Wilderness Hotel Nangu & Igloos / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-utsjoki': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Napakettu Holiday Village, Utsjoki" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/125000000/124570000/124563200/124563193/40953211.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/25203833", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Napakettu Holiday Village / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-muonio': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Arctic Skylight Lodge, Muonio" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/54000000/53310000/53308500/53308460/25d770ea.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/1915742", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Arctic Skylight Lodge / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-kittila': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Atlantis Village, Kittilä" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/31000000/30090000/30084700/30084679/b8954dfd.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/923244", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Atlantis Village / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-sodankyla': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Wilderness Hotel Muotka & Igloos, Sodankylä" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/25000000/24050000/24043800/24043751/7c42fcc1.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/766605", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Wilderness Hotel Muotka & Igloos / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-salla': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Sallatunturin Tuvat, Salla" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/24000000/23330000/23326800/23326749/74c9daa1.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/798910", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Sallatunturin Tuvat / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-kemijarvi': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Hotelli Suomutunturi, Kemijärvi" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/15000000/14740000/14733300/14733239/bd854903.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/302568", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Hotelli Suomutunturi / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-posio': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Livo Arctic, Posio" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/105000000/104090000/104084600/104084568/8f12cfc4.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/11426617", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Livo Arctic / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-mokit-pello': {
+    partnerCredit: 'Sembo',
+    place: { latin: "North Resort, Pello" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/140000000/139160000/139157900/139157804/f6528530.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/31022216", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "North Resort / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-etusivu': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Wilderness Hotel Muotka & Igloos, Saariselkä" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/25000000/24050000/24043800/24043751/377c4d2b.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/766605", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Wilderness Hotel Muotka & Igloos / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-tyypit': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Arctic Nook, Rovaniemi" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/120000000/119810000/119804800/119804775/4fe0c1f3.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/25359857", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Arctic Nook / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
+  'yla-milloin': {
+    partnerCredit: 'Sembo',
+    place: { latin: "Nova Skyland Hotel, Rovaniemi" },
+    receipt: {
+      source: 'Sembo', id: "i.travelapi.com/lodging/22000000/21040000/21030200/21030116/309124b2.jpg", url: "https://www.sembo.fi/travel/plan/hotel-selection/h0/hotel-details/905083", license: "Kohteen oma kuva Sembon hotellisivulla (affiliate-kumppani); jos Sembo tai Adtraction kieltää, kuva pois", author: "Nova Skyland Hotel / Sembo", date: 'ei tiedossa',
+      retrieved: '2027-01-02', priceEur: 0,
+    },
+  },
   'levi-talvi': {
     place: { latin: "Levi, Kittilä", ja: "レヴィ、キッティラ", ko: "레비, 키틸래", 'zh-CN': "萊維，基蒂萊" },
     receipt: {

@@ -25,7 +25,7 @@ const copy: ChromeCopy = {
     lead: 'Um iglu de vidro para ver a aurora boreal do travesseiro, uma cabana de troncos com sauna própria e o lago na porta, ou um bom hotel no vilarejo.',
     leadSummer: 'Uma cabana à beira do lago com sauna própria e o sol da meia-noite na janela, um lodge à margem de um rio ou um bom hotel no vilarejo.',
     disclosure: 'Esta página contém links publicitários.',
-    alt: "Uma casa de toras com as janelas acesas, auroras boreais verdes no céu estrelado e um pátio nevado à beira de um pinheiral",
+    alt: "Iglus com teto de vidro na neve profunda entre pinheiros, Wilderness Hotel Muotka, perto de Saariselkä",
     altSummer: 'Uma casinha vermelha numa encosta verde à beira do lago em Inari, numa noite de junho, com o lago calmo e o céu claro à esquerda',
   },
   editorial: {

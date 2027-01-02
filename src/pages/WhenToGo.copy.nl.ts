@@ -9,7 +9,7 @@ const copy: PageCopy = {
   ui: {
     eyebrow: 'Plannen',
     h1: 'Wanneer naar Lapland',
-    heroAlt: "Herfstkleuren van de ruska op de fjälls rond het Kilpisjärvi-meer, met een rode hut aan de oever",
+    heroAlt: "Twee rendieren in het besneeuwde bos voor het Nova Skyland Hotel in Rovaniemi",
     lead: 'Lees maand voor maand wanneer u het noorderlicht kunt zien, wanneer er sneeuw ligt en wanneer de accommodaties al vol zijn.',
     seasonsEyebrow: 'Vier overlappende seizoenen',
     seasonsH2: 'Kies de reis waarvoor u kwam',

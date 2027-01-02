@@ -14,6 +14,7 @@ import { DESTINATION_PLACEMENT, FEATURED_PARTNERS } from '../data/adSlots'
 import { useArviot } from '../data/arviot'
 import { PROPERTIES, propertyForQuery, bestGoogleRated, editorialPickNote } from '../data/properties'
 import { bookingForQuery } from '../data/propertyBooking'
+import { kuvanPaikka } from '../data/photoCredits'
 import { kohdekuva, YLAKUVAT, ylakuvaKortissa, type Korttikuva, type YlakuvaTunnus } from '../data/kuvat'
 import { useCopy as useChrome } from '../locales/copy'
 import { buildHotelSearchWithDates, buildAffiliateUrl, propertyLodgingLink, CABINS_API, type LomarengasArea } from '../lib/affiliate'
@@ -539,7 +540,7 @@ export default function DestinationPage(p: DestinationPageProps) {
 
       <div className="st-sivu">
         {/* The shared 2-level trail matches the BreadcrumbList JSON-LD; it is the ONLY visible breadcrumb. */}
-        <Ylaosa kuva={p.hero} alt={`${nimi}, ${regionLabel}`} murut={<PageBreadcrumb />} ylarivi={regionLabel} otsikko={sido(b.heroH1 ?? nimi)} johdanto={nb(b.tagline)}>
+        <Ylaosa kuva={p.hero} alt={kuvanPaikka(YLAKUVAT[p.hero].src, lang) ?? `${nimi}, ${regionLabel}`} murut={<PageBreadcrumb />} ylarivi={regionLabel} otsikko={sido(b.heroH1 ?? nimi)} johdanto={nb(b.tagline)}>
           {/* Päänappi vie sivun omaan majoituslistaan, varauspalvelun hintahaku on toisena (SAANNOT 137) */}
           {hasAnchors && <a href="#stay" className="ev-nappi ev-nappi--teko">{ui.findCabinH3(nimi)}<Nuoli suunta="alas" /></a>}
           <a href={searchUrl} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('lodging', `destination_overview_${sidSlug}`, searchUrl)} className={hasAnchors ? 'ev-nappi st-nappi-reuna' : 'ev-nappi ev-nappi--teko'}>{ui.seePricesIn(nimi)}<Nuoli suunta="ulos" /></a>

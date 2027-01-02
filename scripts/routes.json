@@ -53,7 +53,7 @@
     "copyFile": "src/pages/PropertyTypesPage.copy.{lang}.ts",
     "ogImage": "/og/property-types.jpg",
     "ogCard": {
-      "hero": "/images/hero-alt-2560.webp",
+      "hero": "/images/uusi/yla-tyypit.webp",
       "line": "Lapland Accommodation Types / Igloos, Cabins and Lodges",
       "lineFi": "Lapin majoitustyypit / Villat, mökit ja rinneasunnot",
       "lines": {
@@ -67,7 +67,8 @@
         "ja": "ラップランドの宿泊タイプ / ヴィラ、ロッジ、シャレー",
         "ko": "라플란드 숙소 유형 / 이글루·캐빈·로지 비교",
         "zh-CN": "拉普蘭住宿類型 / 別墅、小木屋與山莊"
-      }
+      },
+      "focus": "50% 52%"
     }
   },
   {
@@ -125,8 +126,8 @@
     },
     "ogImage": "/og/cabins-levi.jpg",
     "ogCard": {
-      "hero": "/images/uusi/kohde-levi-talvi.webp",
-      "focus": "50% 45%",
+      "hero": "/images/uusi/yla-mokit-levi.webp",
+      "focus": "50% 77%",
       "line": "Levi cabins / Log cabins and chalets to rent",
       "lineFi": "Levin mökit / Vuokramökit Lomarenkaalta",
       "lines": {
@@ -203,8 +204,8 @@
     },
     "ogImage": "/og/cabins-saariselka.jpg",
     "ogCard": {
-      "hero": "/images/uusi/jako-saariselka.webp",
-      "focus": "50% 100%",
+      "hero": "/images/uusi/yla-mokit-saariselka.webp",
+      "focus": "50% 40%",
       "line": "Saariselkä cabins / Holiday homes below Kaunispää",
       "lineFi": "Saariselän mökit / Vuokramökit Kaunispään juurella",
       "lines": {
@@ -281,8 +282,8 @@
     },
     "ogImage": "/og/cabins-inari.jpg",
     "ogCard": {
-      "hero": "/images/uusi/mokit-inari.webp",
-      "focus": "50% 75%",
+      "hero": "/images/uusi/yla-mokit-inari.webp",
+      "focus": "50% 58%",
       "line": "Cabins in Inari / Inari village, Ivalo and beyond",
       "lineFi": "Inarin mökit / Vuokramökit Inarista ja Ivalosta",
       "lines": {
@@ -333,8 +334,8 @@
     },
     "ogImage": "/og/cabins-utsjoki.jpg",
     "ogCard": {
-      "hero": "/images/uusi/alue-utsjoki.webp",
-      "focus": "50% 55%",
+      "hero": "/images/uusi/yla-mokit-utsjoki.webp",
+      "focus": "50% 50%",
       "line": "Cabins in Utsjoki / Utsjoki, Nuorgam and Karigasniemi",
       "lineFi": "Utsjoen mökit / Nuorgam, Karigasniemi ja Utsjoki",
       "lines": {
@@ -359,8 +360,8 @@
     },
     "ogImage": "/og/cabins-muonio.jpg",
     "ogCard": {
-      "hero": "/images/uusi/kausi-ruska.webp",
-      "focus": "50% 62%",
+      "hero": "/images/uusi/yla-mokit-muonio.webp",
+      "focus": "50% 55%",
       "line": "Cabins in Muonio / Olos and Muonio",
       "lineFi": "Muonion mökit / Majoitus Oloksella ja Muoniossa",
       "lines": {
@@ -385,9 +386,9 @@
     },
     "ogImage": "/og/cabins-kittila.jpg",
     "ogCard": {
-      "heroTalvi": "/images/uusi/alue-kittila-talvi.webp",
+      "heroTalvi": "/images/uusi/yla-mokit-kittila.webp",
       "heroKesa": "/images/uusi/alue-kittila.webp",
-      "focus": "50% 45%",
+      "focus": "50% 66%",
       "line": "Cabins in Kittilä / Raattama and the villages",
       "lineFi": "Kittilän mökit / Raattama ja Kittilän kylät",
       "lines": {
@@ -412,8 +413,8 @@
     },
     "ogImage": "/og/cabins-sodankyla.jpg",
     "ogCard": {
-      "hero": "/images/uusi/alue-sodankyla.webp",
-      "focus": "50% 78%",
+      "hero": "/images/uusi/yla-mokit-sodankyla.webp",
+      "focus": "50% 43%",
       "line": "Cabins in Sodankylä / Rentals outside Luosto and Saariselkä",
       "lineFi": "Sodankylän mökit / Majoitus vuokramökeissä",
       "lines": {
@@ -438,8 +439,8 @@
     },
     "ogImage": "/og/cabins-salla.jpg",
     "ogCard": {
-      "hero": "/images/uusi/alue-salla.webp",
-      "focus": "50% 25%",
+      "hero": "/images/uusi/yla-mokit-salla.webp",
+      "focus": "50% 42%",
       "line": "Cabins in Salla / Rental cabins at Sallatunturi",
       "lineFi": "Sallan mökit / Majoitus Sallatunturilla ja Sallassa",
       "lines": {
@@ -464,9 +465,9 @@
     },
     "ogImage": "/og/cabins-kemijarvi.jpg",
     "ogCard": {
-      "heroTalvi": "/images/uusi/alue-kemijarvi-talvi.webp",
+      "heroTalvi": "/images/uusi/yla-mokit-kemijarvi.webp",
       "heroKesa": "/images/uusi/alue-kemijarvi.webp",
-      "focus": "50% 100%",
+      "focus": "50% 42%",
       "line": "Cabins in Kemijärvi / Suomu and Kemijärvi",
       "lineFi": "Kemijärven mökit / Majoitus Suomulla ja Kemijärvellä",
       "lines": {
@@ -491,9 +492,9 @@
     },
     "ogImage": "/og/cabins-posio.jpg",
     "ogCard": {
-      "heroTalvi": "/images/uusi/alue-posio-talvi.webp",
+      "heroTalvi": "/images/uusi/yla-mokit-posio.webp",
       "heroKesa": "/images/uusi/alue-posio.webp",
-      "focus": "50% 65%",
+      "focus": "50% 55%",
       "line": "Cabins in Posio / Village and countryside rentals",
       "lineFi": "Posion mökit / Majoitus vuokramökeissä Posiolla",
       "lines": {
@@ -518,8 +519,8 @@
     },
     "ogImage": "/og/cabins-pello.jpg",
     "ogCard": {
-      "hero": "/images/uusi/alue-pello.webp",
-      "focus": "50% 72%",
+      "hero": "/images/uusi/yla-mokit-pello.webp",
+      "focus": "50% 53%",
       "line": "Cabins in Pello / Rentals from Lomarengas",
       "lineFi": "Pellon mökit / Majoitus vuokramökeissä Pellossa",
       "lines": {
@@ -541,8 +542,8 @@
     "copyFile": "src/pages/WhenToGo.copy.{lang}.ts",
     "ogImage": "/og/when-to-go.jpg",
     "ogCard": {
-      "hero": "/images/hero-whentogo-1920.webp",
-      "focus": "50% 62%",
+      "hero": "/images/uusi/yla-milloin.webp",
+      "focus": "50% 60%",
       "line": "When to Visit Lapland / Month by Month",
       "lineFi": "Milloin Lappiin / Kuukausi kuukaudelta",
       "lines": {
@@ -644,7 +645,7 @@
     ],
     "ogImage": "/og/destinations-levi.jpg",
     "ogCard": {
-      "heroTalvi": "/images/uusi/levi-talvi.webp",
+      "heroTalvi": "/images/uusi/yla-levi.webp",
       "heroKesa": "/images/uusi/levi-kesa.webp",
       "focus": "50% 60%",
       "line": "Levi Accommodation / Hotels, Cabins & Igloos",
@@ -671,8 +672,8 @@
     ],
     "ogImage": "/og/destinations-yllas.jpg",
     "ogCard": {
-      "hero": "/images/uusi/yllas-talvi.webp",
-      "focus": "50% 55%",
+      "hero": "/images/uusi/yla-yllas.webp",
+      "focus": "50% 58%",
       "line": "Ylläs Accommodation / Log Cabins & Chalets",
       "lineFi": "Ylläksen majoitus / Hirsimökit ja chaletit",
       "lines": {
@@ -697,8 +698,8 @@
     ],
     "ogImage": "/og/destinations-saariselka.jpg",
     "ogCard": {
-      "hero": "/images/uusi/jako-saariselka.webp",
-      "focus": "50% 70%",
+      "hero": "/images/uusi/yla-saariselka.webp",
+      "focus": "50% 50%",
       "line": "Saariselkä Glass Igloos & Accommodation",
       "lineFi": "Saariselän lasi-iglut / ja majoitus",
       "lines": {
@@ -723,8 +724,8 @@
     ],
     "ogImage": "/og/destinations-inari.jpg",
     "ogCard": {
-      "hero": "/images/uusi/inari-talvi.webp",
-      "focus": "50% 85%",
+      "hero": "/images/uusi/yla-inari.webp",
+      "focus": "50% 55%",
       "line": "Inari Accommodation / Lakeside Cabins & Aurora Villas",
       "lineFi": "Inarin majoitus / Rantamökit ja revontuli-villat",
       "lines": {
@@ -749,8 +750,8 @@
     ],
     "ogImage": "/og/destinations-ruka.jpg",
     "ogCard": {
-      "hero": "/images/uusi/ruka-talvi.webp",
-      "focus": "50% 60%",
+      "hero": "/images/uusi/yla-ruka.webp",
+      "focus": "50% 66%",
       "line": "Where to Stay in Ruka / Finland. Hotels, Apartments, Cabins",
       "lineFi": "Rukan majoitus / Hotellit, huoneistot ja mökit",
       "lines": {
@@ -775,9 +776,9 @@
     ],
     "ogImage": "/og/destinations-pyha-luosto.jpg",
     "ogCard": {
-      "heroTalvi": "/images/uusi/kohde-pyha-luosto-talvi.webp",
+      "heroTalvi": "/images/uusi/yla-pyha.webp",
       "heroKesa": "/images/uusi/kohde-pyha-luosto.webp",
-      "focus": "50% 45%",
+      "focus": "50% 50%",
       "line": "Pyhä and Luosto Hotels / Where to Stay in Two Fell Villages",
       "lineFi": "Pyhän ja Luoston majoitus / Hotellit, iglut ja mökit",
       "lines": {
@@ -803,8 +804,8 @@
     ],
     "ogImage": "/og/destinations-rovaniemi.jpg",
     "ogCard": {
-      "hero": "/images/uusi/rovaniemi-pajakyla.webp",
-      "focus": "50% 88%",
+      "hero": "/images/uusi/yla-rovaniemi.webp",
+      "focus": "50% 45%",
       "line": "Rovaniemi Accommodation / Hotels and Cabins, Area by Area",
       "lineFi": "Rovaniemen hotellit ja majoitus alueittain",
       "lines": {

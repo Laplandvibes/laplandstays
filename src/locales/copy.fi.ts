@@ -25,7 +25,7 @@ const copy: ChromeCopy = {
     lead: 'Lasi-iglu, jossa katsot revontulia suoraan tyynyltä, hirsimökki, jossa on oma sauna ja järvi heti pihalla, tai kunnon hotelli kylän keskellä.',
     leadSummer: 'Rantamökki, jossa on oma sauna ja yötön yö ikkunan takana, maja joen varrella tai kunnon hotelli kylän keskellä.',
     disclosure: 'Sivulla on mainoslinkkejä.',
-    alt: "Hirsitalo, jonka ikkunoissa palaa valo, vihreät revontulet tähtitaivaalla ja luminen piha mäntymetsän laidassa",
+    alt: "Lasikattoisia igluja syvässä lumessa mäntyjen keskellä, Wilderness Hotel Muotka Saariselän lähellä",
     altSummer: 'Punainen mökki vihreällä rantarinteellä Inarissa kesäkuisena yönä, vasemmalla tyyni järvi ja vaalea taivas',
   },
   editorial: {

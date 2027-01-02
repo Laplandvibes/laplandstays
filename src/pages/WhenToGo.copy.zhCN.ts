@@ -9,7 +9,7 @@ const copy: PageCopy = {
   ui: {
     eyebrow: '規劃',
     h1: '何時去拉普蘭',
-    heroAlt: "基爾皮斯耶爾維湖周圍山地的ruska秋色，湖畔有一間紅色小屋",
+    heroAlt: "羅瓦涅米Nova Skyland Hotel前方雪林中的兩頭馴鹿",
     lead: '逐月說明何時看得到極光、何時有雪，以及住宿何時已經訂滿。',
     seasonsEyebrow: '四個相互交疊的季節',
     seasonsH2: '選擇您想要的旅程',

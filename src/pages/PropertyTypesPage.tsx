@@ -188,18 +188,18 @@ const SLUG_NAME: Record<string, Record<Lang, string>> = {
 
 /** Hero-kuvan alt 12 kielellä (kuva: revontulet Ylläsjärven yllä, Pexels). */
 const HERO_ALT: Record<Lang, string> = {
-  en: 'Green aurora curtains over a dark spruce forest and a fence lit red, Ylläsjärvi in Finnish Lapland',
-  fi: 'Vihreät revontulet tumman kuusimetsän ja punaisena hohtavan aidan yllä Ylläsjärvellä Suomen Lapissa',
-  de: 'Grüne Polarlicht-Vorhänge über einem dunklen Fichtenwald und einem rot beleuchteten Zaun, Ylläsjärvi in Finnisch-Lappland',
-  ja: 'フィンランド・ラップランドのユッラスヤルヴィ、暗いトウヒの森と赤く照らされた柵の上に広がる緑のオーロラ',
-  es: 'Cortinas verdes de aurora boreal sobre un oscuro bosque de abetos y una valla iluminada de rojo, Ylläsjärvi, Laponia finlandesa',
-  'pt-BR': 'Cortinas verdes de aurora boreal sobre uma floresta escura de abetos e uma cerca iluminada de vermelho, Ylläsjärvi, Lapônia finlandesa',
-  'zh-CN': '芬蘭拉普蘭於拉斯耶爾維，綠色極光垂落在漆黑的雲杉林和一道被映成紅色的圍欄上空',
-  fr: "Rideaux verts d'aurore boréale au-dessus d'une sombre forêt d'épicéas et d'une clôture éclairée en rouge, Ylläsjärvi, Laponie finlandaise",
-  ko: '핀란드 라플란드 윌래스야르비, 어두운 가문비나무 숲과 붉게 비친 울타리 위로 펼쳐진 초록빛 오로라',
-  it: "Cortine verdi di aurora boreale sopra una scura foresta di abeti e una staccionata illuminata di rosso, Ylläsjärvi, Lapponia finlandese",
-  nl: 'Groene noorderlichtgordijnen boven een donker sparrenbos en een rood verlicht hek, Ylläsjärvi in Fins Lapland',
-  sv: 'Gröna norrskensdraperier över en mörk granskog och ett rödbelyst staket, Ylläsjärvi i finska Lappland',
+  en: "A dark wooden villa with large windows in a snowy forest, Arctic Nook in Rovaniemi",
+  fi: "Tumma puuhuvila, jossa on suuret ikkunat, lumisessa metsässä, Arctic Nook Rovaniemellä",
+  de: "Eine dunkle Holzvilla mit großen Fenstern im verschneiten Wald, Arctic Nook in Rovaniemi",
+  ja: "雪の森に立つ、大きな窓のある黒い木造ヴィラ。ロヴァニエミのArctic Nook",
+  es: "Una villa de madera oscura con grandes ventanales en un bosque nevado, Arctic Nook, en Rovaniemi",
+  "pt-BR": "Uma casa de madeira escura com janelas grandes em uma floresta nevada, Arctic Nook, em Rovaniemi",
+  "zh-CN": "雪林中有大片窗戶的深色木造別墅，羅瓦涅米的Arctic Nook",
+  ko: "눈 덮인 숲속, 큰 창이 있는 어두운 목조 빌라, 로바니에미의 Arctic Nook",
+  fr: "Une villa en bois sombre aux grandes fenêtres dans une forêt enneigée, Arctic Nook, à Rovaniemi",
+  it: "Una villa di legno scuro con grandi finestre in un bosco innevato, Arctic Nook, a Rovaniemi",
+  nl: "Een donkere houten villa met grote ramen in een besneeuwd bos, Arctic Nook in Rovaniemi",
+  sv: "En mörk trävilla med stora fönster i en snöig skog, Arctic Nook i Rovaniemi",
 }
 
 /** Link from the glass-igloo category to the igloo comparison page, in the languages that have one. */

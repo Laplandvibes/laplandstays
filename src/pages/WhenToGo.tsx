@@ -86,7 +86,7 @@ export default function WhenToGo() {
       />
 
       <div className="st-sivu">
-        <Ylaosa kuva="milloin" alt={ui.heroAlt} sijainti="50% 45%" murut={<PageBreadcrumb />} otsikko={sido(ui.h1)} johdanto={ui.lead}>
+        <Ylaosa kuva="milloin" alt={ui.heroAlt} murut={<PageBreadcrumb />} otsikko={sido(ui.h1)} johdanto={ui.lead}>
           <a href="#months" className="ev-nappi ev-nappi--teko">{ui.monthH2}<Nuoli suunta="alas" /></a>
         </Ylaosa>
 

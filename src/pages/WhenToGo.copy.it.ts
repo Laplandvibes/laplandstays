@@ -9,7 +9,7 @@ const copy: PageCopy = {
   ui: {
     eyebrow: 'Pianificazione',
     h1: 'Quando partire in Lapponia',
-    heroAlt: "Colori autunnali della ruska sui fjäll attorno al lago Kilpisjärvi, con una baita rossa sulla riva",
+    heroAlt: "Due renne nel bosco innevato davanti al Nova Skyland Hotel, a Rovaniemi",
     lead: "Qui vede mese per mese quando appare l'aurora, quando c'è la neve e quando gli alloggi sono già al completo.",
     seasonsEyebrow: 'Quattro stagioni che si sovrappongono',
     seasonsH2: 'Scelga il viaggio che è venuto a cercare',

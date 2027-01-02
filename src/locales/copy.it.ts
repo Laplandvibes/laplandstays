@@ -25,7 +25,7 @@ const copy: ChromeCopy = {
     lead: "Igloo di vetro con l'aurora boreale vista dal cuscino, chalet in tronchi con sauna privata in riva al lago o un vero hotel in paese.",
     leadSummer: "Uno chalet in riva al lago con sauna privata e il sole di mezzanotte fuori dalla finestra, un lodge lungo un fiume o un vero hotel in paese.",
     disclosure: 'Questa pagina contiene link pubblicitari.',
-    alt: "Una casa di tronchi con le finestre illuminate, aurore boreali verdi nel cielo stellato e un cortile innevato ai margini di una pineta",
+    alt: "Igloo con tetto di vetro nella neve alta tra i pini, Wilderness Hotel Muotka, vicino a Saariselkä",
     altSummer: 'Una casetta rossa su una riva verde a Inari in una notte di giugno, con il lago calmo e un cielo chiaro a sinistra',
   },
   editorial: {
