@@ -589,7 +589,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
   },
   'zh-CN': {
     successHeadline: '就快好了。',
-    successBody: '我已向 {email} 发送了一封邮件。请打开邮件并点击“Confirm subscription”。如果没有看到，请检查垃圾邮件文件夹。',
+    successBody: '我已向 {email} 傳送了一封郵件。請開啟郵件並點選「Confirm subscription」。如果沒有看到，請檢查垃圾郵件資料夾。',
     alreadyHeadline: '您已在訂閱列表中！',
     alreadyBody: '您的訂閱已經生效。有值得分享的內容時，我會告訴您。',
     emailPlaceholder: '您的電子郵件地址',
