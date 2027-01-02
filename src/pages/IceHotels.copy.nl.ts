@@ -58,7 +58,7 @@ const nl: IceHotelsCopy = {
   nightH2: 'Zo is een nacht in de sneeuw',
   night: [
     { title: 'Het blijft onder nul', body: "In de sneeuwiglo’s van Lucky Ranch is het altijd onder 0 °C. De kou hoort erbij. Wilt u een verwarmde kamer, kies dan een glazen iglo." },
-    { title: 'De slaapzak doet het werk', body: "Lucky Ranch stelt warme slaapzakken en warmwaterkruiken ter beschikking. U hoeft er zelf geen mee te nemen." },
+    { title: 'De slaapzak houdt u warm', body: "Lucky Ranch stelt warme slaapzakken en warmwaterkruiken ter beschikking. U hoeft er zelf geen mee te nemen." },
     { title: 'Een warme ruimte vlakbij', body: "Lucky Ranch heeft een warm basiskamp naast de iglo’s. Wordt het ’s nachts te koud, dan kunt u ergens terecht." },
     { title: 'Kinderen', body: "Lucky Ranch raadt zijn iglo’s aan voor gezonde volwassenen en kinderen. SnowVillage noemt geen leeftijdsgrens, dus vraag ernaar voordat u boekt." },
   ],

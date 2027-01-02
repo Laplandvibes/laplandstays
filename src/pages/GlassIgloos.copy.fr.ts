@@ -277,7 +277,7 @@ const fr: GlassIgloosCopy = {
   inclusionsEyebrow: 'Même nuit, autre tarif',
   inclusionsH2: 'Dîner, transferts et sauna inclus ?',
   inclusionsBody: [
-    'Exemples que nous avons pu vérifier sur les sites des resorts : Kakslauttanen propose un tarif d’hiver avec petit-déjeuner et dîner inclus. À Kakslauttanen, les transferts privés depuis l’aéroport ne sont inclus que dans le prix du Luxury Kelo-Glass Igloo, et le séjour Aurora Adventure Break de trois nuits du Wilderness Hotel Muotka comprend les transferts depuis l’aéroport d’Ivalo.',
+    'Voici des exemples que nous avons pu vérifier sur les sites des resorts. Kakslauttanen propose un tarif d’hiver avec petit-déjeuner et dîner inclus. À Kakslauttanen, les transferts privés depuis l’aéroport ne sont inclus que dans le prix du Luxury Kelo-Glass Igloo, et le séjour Aurora Adventure Break de trois nuits du Wilderness Hotel Muotka comprend les transferts depuis l’aéroport d’Ivalo.',
     'Ce que comprend un tarif dépend de la formule réservée, pas seulement du resort. Trois points méritent d’être vérifiés avant de réserver :',
   ],
   inclusions: [
@@ -325,7 +325,7 @@ const fr: GlassIgloosCopy = {
     },
     {
       title: 'Utiliser une alerte aurores',
-      body: 'Certains resorts envoient une alerte quand les aurores apparaissent : Aurora Village Ivalo le fait via une application. Vérifiez avant de réserver si votre resort en propose une. Si vos dates de voyage sont flexibles, les aurores sont généralement plus actives autour des équinoxes : mars est donc un bon mois.',
+      body: 'Certains resorts envoient une alerte quand les aurores apparaissent. Aurora Village Ivalo le fait via une application. Vérifiez avant de réserver si votre resort en propose une. Si vos dates de voyage sont flexibles, les aurores sont généralement plus actives autour des équinoxes, et mars est donc un bon mois.',
     },
     {
       title: 'Prévoir la soirée nuageuse à l’avance',

@@ -275,7 +275,7 @@ const it: GlassIgloosCopy = {
   inclusionsEyebrow: "Stessa notte, tariffa diversa",
   inclusionsH2: "Cena, trasferimenti e sauna inclusi?",
   inclusionsBody: [
-    "Esempi che abbiamo potuto verificare sui siti dei resort: Kakslauttanen vende una tariffa invernale con colazione e cena incluse. A Kakslauttanen i trasferimenti privati dall'aeroporto sono compresi solo nel prezzo del Luxury Kelo-Glass Igloo, mentre l'Aurora Adventure Break di tre notti del Wilderness Hotel Muotka include i trasferimenti dall'aeroporto di Ivalo.",
+    "Ecco alcuni esempi che abbiamo potuto verificare sui siti dei resort. Kakslauttanen vende una tariffa invernale con colazione e cena incluse. A Kakslauttanen i trasferimenti privati dall'aeroporto sono compresi solo nel prezzo del Luxury Kelo-Glass Igloo, mentre l'Aurora Adventure Break di tre notti del Wilderness Hotel Muotka include i trasferimenti dall'aeroporto di Ivalo.",
     "Che cosa comprende una tariffa dipende dal piano tariffario, non solo dal resort. Prima di prenotare conviene controllare tre cose:",
   ],
   inclusions: [
@@ -323,7 +323,7 @@ const it: GlassIgloosCopy = {
     },
     {
       title: "Sfrutti un avviso per l'aurora boreale",
-      body: "Alcuni resort avvisano quando compare l'aurora: Aurora Village Ivalo lo fa tramite app. Prima di prenotare, verifichi se il Suo resort ne ha uno. Se le Sue date sono flessibili, l'aurora tende a essere più attiva intorno agli equinozi, quindi marzo è un buon mese.",
+      body: "Alcuni resort avvisano quando compare l'aurora. Aurora Village Ivalo lo fa tramite app. Prima di prenotare, verifichi se il Suo resort ne ha uno. Se le Sue date sono flessibili, l'aurora tende a essere più attiva intorno agli equinozi, quindi marzo è un buon mese.",
     },
     {
       title: "Pianifichi in anticipo la serata nuvolosa",

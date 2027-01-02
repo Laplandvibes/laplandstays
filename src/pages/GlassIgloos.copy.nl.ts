@@ -275,7 +275,7 @@ const nl: GlassIgloosCopy = {
   inclusionsEyebrow: 'Zelfde nacht, ander tarief',
   inclusionsH2: 'Zijn diner, transfer en sauna inbegrepen?',
   inclusionsBody: [
-    'Voorbeelden die we op de eigen websites van de resorts konden bevestigen: Kakslauttanen verkoopt een wintertarief met ontbijt en diner inbegrepen. Bij Kakslauttanen zitten privé-luchthaventransfers alleen in de prijs van de Luxury Kelo-Glass Igloo, en de Aurora Adventure Break van drie nachten bij Wilderness Hotel Muotka is inclusief transfers vanaf de luchthaven van Ivalo.',
+    'Dit zijn voorbeelden die we op de eigen websites van de resorts konden bevestigen. Kakslauttanen verkoopt een wintertarief met ontbijt en diner inbegrepen. Bij Kakslauttanen zitten privé-luchthaventransfers alleen in de prijs van de Luxury Kelo-Glass Igloo, en de Aurora Adventure Break van drie nachten bij Wilderness Hotel Muotka is inclusief transfers vanaf de luchthaven van Ivalo.',
     'Wat er in de prijs zit, hangt af van het gekozen tarief, niet alleen van het resort. Drie dingen kunt u het best nagaan voordat u boekt:',
   ],
   inclusions: [
@@ -323,7 +323,7 @@ const nl: GlassIgloosCopy = {
     },
     {
       title: 'Gebruik een noorderlichtalarm',
-      body: 'Sommige resorts sturen een melding als het noorderlicht verschijnt: Aurora Village Ivalo doet dat via een app. Controleer voor het boeken of uw resort er een heeft. Is uw reisperiode flexibel, dan helpt het dat het noorderlicht rond de equinoxen doorgaans actiever is; maart is dus een goede maand.',
+      body: 'Sommige resorts sturen een melding als het noorderlicht verschijnt. Aurora Village Ivalo doet dat via een app. Controleer voor het boeken of uw resort er een heeft. Is uw reisperiode flexibel, dan helpt het dat het noorderlicht rond de equinoxen doorgaans actiever is; maart is dus een goede maand.',
     },
     {
       title: 'Plan de bewolkte avond vooraf',

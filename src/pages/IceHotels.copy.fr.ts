@@ -63,9 +63,9 @@ const fr: IceHotelsCopy = {
   nightH2: 'À quoi ressemble une nuit dans la neige',
   night: [
     { title: 'Sous zéro toute la nuit', body: "Dans les igloos de neige de Lucky Ranch, la température est toujours inférieure à 0 °C. Le froid fait partie de la nuit. Si vous voulez une chambre chauffée, choisissez un igloo de verre." },
-    { title: 'Tout repose sur le sac de couchage', body: "Lucky Ranch fournit des sacs de couchage chauds et des bouillottes. Inutile d’apporter les vôtres." },
+    { title: 'Le sac de couchage tient chaud', body: "Lucky Ranch fournit des sacs de couchage chauds et des bouillottes. Inutile d’apporter les vôtres." },
     { title: 'Une pièce chauffée juste à côté', body: "Lucky Ranch dispose d’un camp de base chauffé à côté des igloos. Si la nuit devient trop froide, vous avez un endroit où vous réchauffer." },
-    { title: 'Avec des enfants', body: "Lucky Ranch recommande ses igloos aux adultes et aux enfants en bonne santé. SnowVillage n’indique aucune limite d’âge : renseignez-vous avant de réserver." },
+    { title: 'Avec des enfants', body: "Lucky Ranch recommande ses igloos aux adultes et aux enfants en bonne santé. SnowVillage n’indique aucune limite d’âge, renseignez-vous donc avant de réserver." },
   ],
 
   visitsEyebrow: 'Sans y passer la nuit',

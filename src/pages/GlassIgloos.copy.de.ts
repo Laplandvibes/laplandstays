@@ -43,7 +43,7 @@ const de: GlassIgloosCopy = {
     {
       title: 'Schneeiglu (Schneehotel)',
       tagline: 'Ähnlicher Name, anderes Produkt',
-      body: 'Ein Zimmer aus Schnee und Eis, das jeden Winter neu gebaut wird und in dem die Temperatur unter 0 °C bleibt. Dezember, stellt Schlafsäcke für extreme Kälte bereit und rät von einer Übernachtung mit Kindern unter 5 Jahren ab. Ein Glasiglu ist ein warmes Zimmer mit Blick in den Himmel; hier ist die kalte Nacht selbst das Erlebnis.',
+      body: 'Ein Zimmer aus Schnee und Eis, das jeden Winter neu gebaut wird und in dem die Temperatur unter 0 °C bleibt. Ein Glasiglu ist ein warmes Zimmer mit Blick in den Himmel; hier ist die kalte Nacht selbst das Erlebnis.',
       forWho: 'Ideal für eine Nacht Abenteuer. Den meisten reicht eine Nacht.',
     },
   ],
@@ -273,7 +273,7 @@ const de: GlassIgloosCopy = {
   inclusionsEyebrow: 'Gleiche Nacht, anderer Tarif',
   inclusionsH2: 'Abendessen, Transfer und Sauna inklusive?',
   inclusionsBody: [
-    'Beispiele, die wir auf den eigenen Websites der Resorts bestätigen konnten: Kakslauttanen bietet eine Winterrate mit Frühstück und Abendessen an. Bei Kakslauttanen sind private Flughafentransfers nur im Preis des Luxury Kelo-Glass Igloo enthalten, und das Aurora Adventure Break des Wilderness Hotel Muotka mit drei Nächten schließt Transfers vom Flughafen Ivalo ein.',
+    'Hier sind Beispiele, die wir auf den eigenen Websites der Resorts bestätigen konnten. Kakslauttanen bietet eine Winterrate mit Frühstück und Abendessen an. Bei Kakslauttanen sind private Flughafentransfers nur im Preis des Luxury Kelo-Glass Igloo enthalten, und das Aurora Adventure Break des Wilderness Hotel Muotka mit drei Nächten schließt Transfers vom Flughafen Ivalo ein.',
     'Was im Preis enthalten ist, hängt vom gebuchten Tarif ab, nicht nur vom Resort. Drei Dinge sollten Sie vor der Buchung prüfen:',
   ],
   inclusions: [
@@ -321,7 +321,7 @@ const de: GlassIgloosCopy = {
     },
     {
       title: 'Einen Polarlicht-Alarm nutzen',
-      body: 'Manche Resorts melden sich, wenn das Polarlicht erscheint: Aurora Village Ivalo zum Beispiel per App. Prüfen Sie vor der Buchung, ob Ihr Resort so etwas hat. Wenn Ihre Reisedaten flexibel sind: Rund um die Tagundnachtgleichen ist das Polarlicht meist aktiver, der März ist deshalb ein guter Monat.',
+      body: 'Manche Resorts melden sich, wenn das Polarlicht erscheint. Aurora Village Ivalo macht das zum Beispiel per App. Prüfen Sie vor der Buchung, ob Ihr Resort so etwas hat. Wenn Ihre Reisedaten flexibel sind: Rund um die Tagundnachtgleichen ist das Polarlicht meist aktiver, der März ist deshalb ein guter Monat.',
     },
     {
       title: 'Den bewölkten Abend vorher planen',

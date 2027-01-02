@@ -204,7 +204,7 @@ const BOOKING_ROWS = [
   },
   {
     period: 'Tammi–maaliskuu',
-    body: 'Lunta on varmimmin, ja lumihotellit ovat auki (SnowVillage 25.12.–4.4.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
+    body: 'Lunta on varmimmin, lumihotellit ovat auki (SnowVillage 25.12.–4.4.) ja revontuliyöt jatkuvat. Maaliskuussa päivät pitenevät, mikä helpottaa safarien yhdistämistä iglu-yöhön.',
   },
   {
     period: 'Huhtikuusta eteenpäin',

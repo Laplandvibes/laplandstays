@@ -279,7 +279,7 @@ const sv: GlassIgloosCopy = {
   inclusionsEyebrow: 'Samma natt, olika pris',
   inclusionsH2: 'Ingår middag, transfer och bastu i priset?',
   inclusionsBody: [
-    'Exempel som vi kunde bekräfta på anläggningarnas egna webbplatser: Kakslauttanen säljer ett vinterpris med frukost och middag. På Kakslauttanen ingår privat flygplatstransfer bara i priset för Luxury Kelo-Glass Igloo, och i Wilderness Hotel Muotkas paket Aurora Adventure Break på tre nätter ingår transfer från Ivalo flygplats.',
+    'Här är exempel som vi kunde bekräfta på anläggningarnas egna webbplatser. Kakslauttanen säljer ett vinterpris med frukost och middag. På Kakslauttanen ingår privat flygplatstransfer bara i priset för Luxury Kelo-Glass Igloo, och i Wilderness Hotel Muotkas paket Aurora Adventure Break på tre nätter ingår transfer från Ivalo flygplats.',
     'Vad som ingår beror på prisalternativet, inte bara på anläggningen. Tre saker är värda att kolla innan du bokar:',
   ],
   inclusions: [
@@ -327,7 +327,7 @@ const sv: GlassIgloosCopy = {
     },
     {
       title: 'Ta hjälp av norrskenslarm',
-      body: 'En del anläggningar meddelar när norrskenet syns: Aurora Village Ivalo gör det via en app. Kolla före bokningen om din anläggning har något sådant. Är dina resdatum flexibla är det bra att veta att norrskenet brukar vara mer aktivt kring dagjämningarna, så mars är en bra månad.',
+      body: 'En del anläggningar meddelar när norrskenet syns. Aurora Village Ivalo gör det via en app. Kolla före bokningen om din anläggning har något sådant. Är dina resdatum flexibla är det bra att veta att norrskenet brukar vara mer aktivt kring dagjämningarna, så mars är en bra månad.',
     },
     {
       title: 'Planera den molniga kvällen i förväg',

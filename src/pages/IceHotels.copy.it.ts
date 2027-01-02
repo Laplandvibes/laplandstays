@@ -58,9 +58,9 @@ const it: IceHotelsCopy = {
   nightH2: "Com'è una notte nella neve",
   night: [
     { title: "La camera resta sotto zero", body: "Negli igloo di neve del Lucky Ranch la temperatura è sempre sotto 0 °C. Il freddo fa parte della notte. Se vuole una camera riscaldata, scelga un igloo di vetro." },
-    { title: "Il lavoro lo fa il sacco a pelo", body: "Il Lucky Ranch fornisce sacchi a pelo caldi e borse dell'acqua calda. Non occorre portare il proprio." },
+    { title: "A tenere caldo è il sacco a pelo", body: "Il Lucky Ranch fornisce sacchi a pelo caldi e borse dell'acqua calda. Non occorre portare il proprio." },
     { title: "Accanto c'è un ambiente caldo", body: "Il Lucky Ranch ha un campo base riscaldato accanto agli igloo. Se la notte si fa troppo fredda, c'è un posto dove rifugiarsi." },
-    { title: "Bambini", body: "Il Lucky Ranch consiglia i suoi igloo ad adulti e bambini in buona salute. Lo SnowVillage non indica limiti di età: chieda prima di prenotare." },
+    { title: "Bambini", body: "Il Lucky Ranch consiglia i suoi igloo ad adulti e bambini in buona salute. Lo SnowVillage non indica limiti di età, quindi chieda prima di prenotare." },
   ],
 
   visitsEyebrow: "Senza pernottare",

@@ -276,7 +276,7 @@ const zhCN: GlassIgloosCopy = {
   inclusionsEyebrow: '同樣一晚，房價不同',
   inclusionsH2: '房價包含晚餐、接駁與桑拿嗎？',
   inclusionsBody: [
-    '以下是我們能在各度假村官網確認的例子：Kakslauttanen有含早餐和晚餐的冬季房價。在Kakslauttanen，只有Luxury Kelo-Glass Igloo的房價包含私人機場接送；Wilderness Hotel Muotka為期三晚的Aurora Adventure Break則包含伊瓦洛機場的接送。',
+    '以下是我們能在各度假村官網確認的例子。Kakslauttanen有含早餐和晚餐的冬季房價。在Kakslauttanen，只有Luxury Kelo-Glass Igloo的房價包含私人機場接送；Wilderness Hotel Muotka為期三晚的Aurora Adventure Break則包含伊瓦洛機場的接送。',
     '房價包含哪些內容，取決於您選的房價方案，而不只是度假村本身。訂房前值得確認三件事：',
   ],
   inclusions: [
@@ -324,7 +324,7 @@ const zhCN: GlassIgloosCopy = {
     },
     {
       title: '善用極光通知',
-      body: '有些度假村會在極光出現時發出通知：例如Aurora Village Ivalo透過App通知。訂房前請先確認您選的度假村有沒有這項服務。如果您的旅行日期有彈性，春分和秋分前後的極光往往較活躍，所以3月是不錯的月份。',
+      body: '有些度假村會在極光出現時發出通知。例如Aurora Village Ivalo透過App通知。訂房前請先確認您選的度假村有沒有這項服務。如果您的旅行日期有彈性，春分和秋分前後的極光往往較活躍，所以3月是不錯的月份。',
     },
     {
       title: '事先規劃陰天的夜晚',

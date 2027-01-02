@@ -60,7 +60,7 @@ const sv: IceHotelsCopy = {
   nightH2: 'Så är det att sova i snö',
   night: [
     { title: 'Under noll hela natten', body: "I snöigloorna på Lucky Ranch är det alltid under 0 °C. Kylan hör till. Vill du ha ett uppvärmt rum väljer du en glasigloo." },
-    { title: 'Sovsäcken håller dig varm', body: "Lucky Ranch ger dig en varm sovsäck och en värmeflaska. Du behöver inte ta med någon egen." },
+    { title: 'Sovsäcken håller dig varm', body: "Lucky Ranch håller med varm sovsäck och värmeflaska. Du behöver inte ta med någon egen." },
     { title: 'Ett varmt rum alldeles intill', body: "Lucky Ranch har ett varmt basläger bredvid igloorna. Blir natten för kall har du någonstans att ta vägen." },
     { title: 'Barn', body: "Lucky Ranch rekommenderar sina igloor för friska vuxna och barn. SnowVillage anger ingen åldersgräns, så fråga innan du bokar." },
   ],

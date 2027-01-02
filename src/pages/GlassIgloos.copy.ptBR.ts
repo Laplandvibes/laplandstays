@@ -278,7 +278,7 @@ const ptBR: GlassIgloosCopy = {
   inclusionsEyebrow: 'Mesma noite, tarifa diferente',
   inclusionsH2: 'A diária inclui jantar, traslados e sauna?',
   inclusionsBody: [
-    'Exemplos que conseguimos confirmar nos sites dos próprios hotéis: o Kakslauttanen vende uma tarifa de inverno com café da manhã e jantar incluídos. No Kakslauttanen, os traslados privativos do aeroporto estão incluídos apenas no preço do Luxury Kelo-Glass Igloo, e o Aurora Adventure Break do Wilderness Hotel Muotka, um pacote de três noites, inclui traslados do aeroporto de Ivalo.',
+    'Estes são exemplos que conseguimos confirmar nos sites dos próprios hotéis. O Kakslauttanen vende uma tarifa de inverno com café da manhã e jantar incluídos. No Kakslauttanen, os traslados privativos do aeroporto estão incluídos apenas no preço do Luxury Kelo-Glass Igloo, e o Aurora Adventure Break do Wilderness Hotel Muotka, um pacote de três noites, inclui traslados do aeroporto de Ivalo.',
     'O que a diária inclui depende da tarifa escolhida, não só do hotel. Vale conferir três coisas antes de reservar:',
   ],
   inclusions: [
@@ -326,7 +326,7 @@ const ptBR: GlassIgloosCopy = {
     },
     {
       title: 'Use um alerta de aurora boreal',
-      body: 'Alguns hotéis avisam quando a aurora aparece: o Aurora Village Ivalo faz isso por aplicativo. Antes de reservar, veja se o seu hotel tem esse recurso. Se as suas datas forem flexíveis, a aurora costuma ser mais ativa perto dos equinócios, por isso março é um bom mês.',
+      body: 'Alguns hotéis avisam quando a aurora aparece. O Aurora Village Ivalo faz isso por aplicativo. Antes de reservar, veja se o seu hotel tem esse recurso. Se as suas datas forem flexíveis, a aurora costuma ser mais ativa perto dos equinócios, por isso março é um bom mês.',
     },
     {
       title: 'Planeje a noite nublada com antecedência',
