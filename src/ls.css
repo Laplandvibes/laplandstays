@@ -23,6 +23,8 @@
 .st-haku-valilehdet button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 0; min-height: 62px; padding: 7px 4px; border-radius: 12px; background: #fff; font: 700 14.5px/1.2 var(--font-body); color: #002F6C; text-align: center; text-wrap: balance; cursor: pointer; transition: background-color .15s ease; }
 .st-haku-valilehdet button > svg { flex: none; width: 20px; height: 20px; }
 .st-haku-valilehdet button:hover { background: #EFF5FC; }
+/* Italian "Autonoleggio" ja hollannin "Autoverhuur" ovat 360 px:llä kolmasosaa leveämpiä: lennot saa vähemmän, auto enemmän. */
+@media (max-width: 399.98px) { .st-haku-valilehdet { grid-template-columns: minmax(0, 1fr) minmax(0, .82fr) minmax(0, 1.18fr); } }
 .st-haku-valilehdet button[aria-selected="true"] { background: #002F6C; color: #fff; }
 .st-haku-valilehdet button:focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
 .st-haku-sisus { display: grid; gap: 18px; padding: 18px 16px 20px; }
