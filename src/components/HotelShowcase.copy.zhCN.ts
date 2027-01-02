@@ -55,6 +55,7 @@ const copy: HotelShowcaseCopy = {
     inari: "伊納里指南",
     'pyha-luosto': "皮哈與盧奧斯托指南",
   },
+  allNote: "在Trip.com瀏覽於拉斯的所有飯店與小屋。",
 }
 
 export default copy

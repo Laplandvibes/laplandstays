@@ -55,6 +55,7 @@ const copy: HotelShowcaseCopy = {
     inari: "イナリのガイド",
     'pyha-luosto': "ピュハ・ルオストのガイド",
   },
+  allNote: "Trip.comでユッラスのホテルとキャビンをすべて閲覧できます。",
 }
 
 export default copy

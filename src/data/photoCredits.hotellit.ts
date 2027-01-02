@@ -40,4 +40,5 @@ export const HOTELLIKUVAT: Record<string, PhotoEntry> = {
   'hotelli-hotelPyhatunturi': hotelli("Hotel Pyhätunturi", '480856', '3000000/2470000/2469100/2469006/10cbeae3.jpg'),
   'hotelli-luostotunturi': hotelli("Lapland Hotels Luostotunturi", '1727124', '3000000/2400000/2398400/2398365/730a3b59.jpg'),
   'hotelli-sundayMorning': hotelli("Sunday Morning Resort", '24893950', '124000000/123380000/123374000/123373980/dc7e2796.jpg'),
+  'jako-milloin': hotelli('Wilderness Hotel Muotka', '766605', '25000000/24050000/24043800/24043751/e60668fc.jpg'),
 }

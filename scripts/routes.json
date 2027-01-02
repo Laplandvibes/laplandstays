@@ -542,8 +542,8 @@
     "copyFile": "src/pages/WhenToGo.copy.{lang}.ts",
     "ogImage": "/og/when-to-go.jpg",
     "ogCard": {
-      "hero": "/images/uusi/hotelli-muotka.webp",
-      "focus": "50% 58%",
+      "hero": "/images/uusi/jako-milloin.webp",
+      "focus": "50% 70%",
       "line": "When to Visit Lapland / Month by Month",
       "lineFi": "Milloin Lappiin / Kuukausi kuukaudelta",
       "lines": {

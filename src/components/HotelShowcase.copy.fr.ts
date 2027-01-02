@@ -55,6 +55,7 @@ const copy: HotelShowcaseCopy = {
     inari: "Guide d’Inari",
     'pyha-luosto': "Guide de Pyhä et Luosto",
   },
+  allNote: "Parcourez tous les hôtels et chalets d'Ylläs sur Trip.com.",
 }
 
 export default copy

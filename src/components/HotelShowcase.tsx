@@ -85,7 +85,7 @@ export default function HotelShowcase() {
                   <p className="st-hotelliruutu-paikka">{nav[NAVI[h.paikka]]}</p>
                   <h3 translate="no">{h.nimi}</h3>
                   <p>{sidoLuvut(c.notes[k])}</p>
-                  <div className="st-hinnat">
+                  <div className="st-hotellihinta">
                     {hinnat.length > 1 && <span aria-hidden="true">{c.cta}</span>}
                     {hinnat.map((n) => (
                       <a key={n.sid} href={n.href} target="_blank" rel="sponsored nofollow noopener" aria-label={`${h.nimi}: ${c.cta}${n.palvelu ? `, ${n.palvelu}` : ''}`} onClick={() => trackAffiliateClick('lodging', n.sid, n.href)} className="ev-nappi">{n.palvelu ?? c.cta}<Nuoli suunta="ulos" /></a>
@@ -101,7 +101,8 @@ export default function HotelShowcase() {
               <div className="ev-kortti-teksti">
                 <p className="st-hotelliruutu-paikka">{nav[NAVI[paikka.paikka]]}</p>
                 <h3>{hakukortti.nimi}</h3>
-                <div className="st-hinnat">
+                <p>{c.allNote}</p>
+                <div className="st-hotellihinta">
                   <a href={hakukortti.href} target="_blank" rel="sponsored nofollow noopener" aria-label={`${hakukortti.nimi}: ${c.cta}`} onClick={() => trackAffiliateClick('lodging', hakukortti.sid, hakukortti.href)} className="ev-nappi">{c.cta}<Nuoli suunta="ulos" /></a>
                 </div>
               </div>

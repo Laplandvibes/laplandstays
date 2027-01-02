@@ -10,6 +10,8 @@ export type HotelShowcaseCopy = {
   notes: Record<HotelliAvain, string>
   /** Paikkakunnan kaikki majoitukset: hakulinkin avain (HOTEL_SEARCH_FOR) ja linkin nimi. */
   all: Record<HotelliPaikka, { haku: 'levi' | 'yllas' | 'saariselka' | 'inari' | 'ruka' | 'pyha' | 'luosto' | 'rovaniemi'; nimi: string }[]>
+  /** Kahden hotellin paikan hakukortin teksti (Ylläs). */
+  allNote: string
   /** Linkki paikkakunnan omalle sivulle. */
   guide: Record<HotelliPaikka, string>
 }
